@@ -11,21 +11,28 @@ retry <- function(action, times = 4) {
   stop(result)
 }
 
-find.accessions <- function(organisms, genes) {
-  found <- lapply(seq_len(nrow(genes)), function(i) {
-    titles <- strsplit(genes$names[i], ";")[[1]]
+# One search per gene, with all of its names and all the organisms
+find.accessions <- function(organisms, genes, limit = Inf) {
+  titles <- strsplit(genes$names, ";")
+  names(titles) <- genes$gene
+  found <- lapply(seq_along(titles), function(i) {
     x <- retry(function() {
-      acc.table.retrieve(clades = organisms, genes = titles, speciesLevel = FALSE)
+      acc.table.retrieve(clades = organisms, genes = titles[i], speciesLevel = FALSE,
+                         combine = TRUE, maxSeqs = limit)
     })
-    if (NROW(x) == 0) return(NULL)
-    x$gene <- genes$gene[i]
-    x[!duplicated(x$Acc), ]
+    if (NROW(x) == 0) NULL else x
   })
   do.call(rbind, found)
 }
 
-# The reason is empty for the sequences that are used, one per species and gene
-check.accessions <- function(x, genes, taxonomy, kingdom, rank, groups) {
+# Most common length of each gene, usually the part that most studies sequence
+usual.lengths <- function(x) {
+  tapply(x$Length, x$gene, function(y) as.numeric(names(which.max(table(y)))))
+}
+
+# The reason is empty for the candidates. There are two for each species and gene,
+# the longest and the one with the closest length to the usual one
+check.accessions <- function(x, genes, taxonomy, kingdom, rank, groups, usual = NULL) {
   x <- cbind(x[c("Species", "Acc", "AccVersion", "gene", "Length")],
              accept.names(x$Species, taxonomy, kingdom))
   longest <- as.numeric(genes$max_length[match(x$gene, genes$gene)])
@@ -39,11 +46,38 @@ check.accessions <- function(x, genes, taxonomy, kingdom, rank, groups) {
   x$reason[!x[[rank]] %in% groups] <- "Not in the group"
   x$reason[is.na(x$name)] <- "Name not in the Catalogue of Life"
 
+  valid <- x$reason == ""
+  if (is.null(usual)) usual <- usual.lengths(x[valid, ])
+  first <- function(x) !duplicated(x[c("gene", "name", "reason")])
   x <- x[order(x$reason != "", x$gene, x$name, -x$Length, x$Acc), ]
-  shorter <- x$reason == "" & duplicated(x[c("gene", "name", "reason")])
-  x$reason[shorter] <- "Longer sequence available"
+  longest <- first(x)
+  distance <- abs(x$Length - usual[x$gene])
+  closest <- order(x$gene, x$name, distance, x$Acc)
+  closest <- seq_len(nrow(x)) %in% closest[first(x[closest, ])]
+  x$reason[x$reason == "" & !longest & !closest] <- "Another sequence was chosen"
   row.names(x) <- NULL
   x
+}
+
+# Keep one candidate for each species and gene, the one with more sites in the part
+# of the gene that most species have
+choose.candidates <- function(accessions, downloaded) {
+  for (gene in names(downloaded)) {
+    sequences <- downloaded[[gene]]
+    names(sequences) <- sub(" .*", "", names(sequences))
+    rows <- which(accessions$reason == "" & accessions$gene == gene)
+    accessions$reason[rows[!accessions$Acc[rows] %in% names(sequences)]] <- "Not downloaded"
+    rows <- which(accessions$reason == "" & accessions$gene == gene)
+    if (!anyDuplicated(accessions$name[rows])) next
+    aligned <- sq.aln(sqs.object = list(Sequences = list(gene = list(Renamed = sequences))))
+    sites <- as.character(as.matrix(aligned$gene$Aln.Original)) != "-"
+    common <- colMeans(sites) >= 0.5
+    n <- rowSums(sites[, common, drop = FALSE])[accessions$Acc[rows]]
+    rows <- rows[order(-n, -accessions$Length[rows])]
+    worse <- rows[duplicated(accessions$name[rows])]
+    accessions$reason[worse] <- "Another sequence was chosen"
+  }
+  accessions
 }
 
 # Gene names in GenBank that are common in the group but are not in genes.csv
@@ -55,6 +89,25 @@ find.other.genes <- function(group) {
   if (NROW(x) == 0) return(NULL)
   x$known <- simple(x$Gene) %in% known
   x
+}
+
+# Coverage of a group, and the rule that it does not pass
+measure.group <- function(x, used, listed, targets) {
+  used <- used[used$reason == "", ]
+  targets <- targets[targets$gene %in% used$gene, ]
+  x$sequenced_percent <- percent(length(unique(used$name)), nrow(listed))
+  x$genera_percent <- percent(length(unique(used$genus)), length(unique(listed$genus)))
+  x$genes <- nrow(targets)
+  x$nuclear_genes <- sum(targets$genome == "nuclear")
+  x
+}
+
+failed.rule <- function(x) {
+  if (x$genes < rule("min_genes")) return("Too few genes")
+  if (x$nuclear_genes < rule("min_nuclear")) return("No nuclear genes")
+  if (x$sequenced_percent < rule("min_sequenced")) return("Few species with sequences")
+  if (x$genera_percent < rule("min_genera")) return("Few genera with sequences")
+  ""
 }
 
 # Collect everything needed to build the tree of one group. Returns its row
@@ -80,25 +133,18 @@ prepare.group <- function(x, taxonomy, view) {
   if (is.null(accessions)) return(wait("No sequences in GenBank"))
   accessions <- check.accessions(accessions, targets, taxonomy, x$kingdom, x$rank, x$group)
   used <- accessions$reason == ""
-  per.gene <- table(accessions$gene[used])
+  per.gene <- table(unique(accessions[used, c("gene", "name")])$gene)
   total <- length(unique(accessions$name[used]))
   common <- names(per.gene)[per.gene >= 4 &
                               percent(per.gene, total) >= rule("min_gene_coverage")]
   accessions$reason[used & !accessions$gene %in% common] <- "Gene with few species"
-  used <- accessions[accessions$reason == "", ]
   targets <- targets[targets$gene %in% common, ]
-
-  x$sequenced_percent <- percent(length(unique(used$name)), nrow(listed))
-  x$genera_percent <- percent(length(unique(used$genus)), length(unique(listed$genus)))
-  x$genes <- nrow(targets)
-  x$nuclear_genes <- sum(targets$genome == "nuclear")
   write.csv(accessions, file.path(data, "accessions.csv"), row.names = FALSE)
-  if (x$genes < rule("min_genes")) return(wait("Too few genes"))
-  if (x$nuclear_genes < rule("min_nuclear")) return(wait("No nuclear genes"))
-  if (x$sequenced_percent < rule("min_sequenced")) return(wait("Few species with sequences"))
-  if (x$genera_percent < rule("min_genera")) return(wait("Few genera with sequences"))
+  x <- measure.group(x, accessions, listed, targets)
+  if (failed.rule(x) != "") return(wait(failed.rule(x)))
 
-  relatives <- find.relatives(x, taxonomy, view, targets)
+  usual <- usual.lengths(accessions[accessions$reason == "", ])
+  relatives <- find.relatives(x, taxonomy, view, targets, usual)
   if (length(unique(relatives$name)) < 2) return(wait("No relatives with sequences"))
   accessions$role <- "group"
   accessions <- rbind(accessions, relatives)
@@ -117,6 +163,12 @@ prepare.group <- function(x, taxonomy, view) {
   }
 
   downloaded <- retry(function() sq.retrieve.indirect(used[c("Species", "Acc", "gene")]))
+  accessions <- choose.candidates(accessions, downloaded)
+  used <- accessions[accessions$reason == "", ]
+  downloaded <- lapply(downloaded, function(y) y[sub(" .*", "", names(y)) %in% used$Acc])
+  x <- measure.group(x, accessions[accessions$role == "group", ], listed, targets)
+  if (failed.rule(x) != "") return(wait(failed.rule(x)))
+
   found <- used[!duplicated(used$Species), ]
   curated <- sq.curate(filterTaxonomicCriteria = ".", sqs.object = downloaded, minSeqs = 4,
                        taxonomy = data.frame(name = found$Species, species = found$name,
@@ -142,8 +194,8 @@ prepare.group <- function(x, taxonomy, view) {
                      tips[c("role", "id", "genus", "family", "superfamily", "order",
                             "class", "phylum", "kingdom")])
   write.csv(tips, file.path(data, "taxonomy.csv"), row.names = FALSE)
-  missing <- listed[!listed$name %in% gsub("_", " ", tips$label), c("name", "genus", "family")]
-  write.csv(missing, file.path(folder, "missing_species.csv"), row.names = FALSE)
+  write.csv(listed[order(listed$name), c("name", "genus", "family")],
+            file.path(folder, "species.csv"), row.names = FALSE)
   if (!"outgroup" %in% tips$role) return(wait("No sequences for the outgroup"))
 
   settings <- c(rank = x$rank, group = x$group, version = release,
@@ -152,7 +204,7 @@ prepare.group <- function(x, taxonomy, view) {
                 bootstrap = rule("bootstrap"), trees = rule("trees"),
                 min_nodes = rule("min_nodes"), clock_sd = rule("clock_sd"),
                 clock_sd_high = rule("clock_sd_high"), seed = rule("seed"),
-                species = nrow(listed), genbank_date = format(Sys.Date()))
+                min_length = rule("min_length"), genbank_date = format(Sys.Date()))
   write.csv(data.frame(setting = names(settings), value = settings),
             file.path(data, "settings.csv"), row.names = FALSE)
   saveRDS(match.published(view, tips, x$rank, x$group), file.path(folder, "published.rds"))

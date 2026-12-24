@@ -31,7 +31,7 @@ tips.below <- function(tree, node) {
 
 parent <- function(tree, node) tree$edge[match(node, tree$edge[, 2]), 1]
 
-# Up to three steps from the group to the root. Each one has the families (or
+# Up to four steps from the group to the root. Each one has the families (or
 # genera) that join the group in the dated tree with most of its genera. The
 # classification completes the steps that are missing
 find.steps <- function(group, view) {
@@ -57,7 +57,7 @@ find.steps <- function(group, view) {
   if (!is.null(best)) {
     node <- best$node
     inside <- best$inside
-    while (length(steps) < 3) {
+    while (length(steps) < 4) {
       node <- parent(best$tree, node)
       if (is.na(node)) break
       now <- tips.below(best$tree, node)
@@ -72,7 +72,7 @@ find.steps <- function(group, view) {
   for (level in c("family", "superfamily", "order", "class")) {
     place <- setdiff(own[[level]], "")
     new <- setdiff(view$places[[view$rank]][view$places[[level]] %in% place], c(seen, ""))
-    if (length(steps) == 3 || length(new) == 0) next
+    if (length(steps) == 4 || length(new) == 0) next
     steps[[length(steps) + 1]] <- new
     seen <- c(seen, new)
   }
@@ -85,7 +85,7 @@ find.steps <- function(group, view) {
 }
 
 # Two relatives per step and one outgroup from the last step
-find.relatives <- function(x, taxonomy, view, targets) {
+find.relatives <- function(x, taxonomy, view, targets, usual) {
   steps <- find.steps(x$group, view)
   chosen <- NULL
   for (i in seq_along(steps)) {
@@ -95,13 +95,13 @@ find.relatives <- function(x, taxonomy, view, targets) {
       genera <- view$places$genus[view$places[[view$rank]] == unit]
       genera <- genera[order(-counts(view$genus.count, genera),
                              -counts(view$genus.size, genera), genera)]
-      found <- find.accessions(head(genera, 3), targets)
+      found <- find.accessions(head(genera, 3), targets, limit = 2000)
       if (is.null(found)) next
-      found <- check.accessions(found, targets, taxonomy, x$kingdom, view$rank, unit)
+      found <- check.accessions(found, targets, taxonomy, x$kingdom, view$rank, unit, usual)
       good <- found[found$reason == "", ]
       if (nrow(good) == 0) next
       # The species with more genes, and then with more sites
-      n.genes <- tapply(good$gene, good$name, length)
+      n.genes <- tapply(good$gene, good$name, function(y) length(unique(y)))
       sites <- tapply(good$Length, good$name, sum)
       if (max(n.genes) < rule("min_genes")) next
       name <- names(n.genes)[order(-n.genes, -sites)][1]
@@ -122,8 +122,7 @@ find.relatives <- function(x, taxonomy, view, targets) {
 
 # Small versions of the published trees with the same tips as ours. A family has
 # one tip per genus, a genus has one tip per species, and each relative has one
-# tip, from its genus or its family. Trees with only the relatives are also kept,
-# in case there are no trees with the group
+# tip, from its genus or its family. Trees with only the relatives are also used
 match.published <- function(view, tips, rank, group) {
   own <- tips[tips$role == "group", ]
   own <- if (rank == "family") unique(own$genus) else own$label
@@ -165,6 +164,12 @@ match.published <- function(view, tips, rank, group) {
     trees[[length(trees) + 1]] <- tree
     used <- rbind(used, cbind(view$info[i, ], has_group = any(tree$tip.label %in% own)))
   }
+
+  if (length(trees) == 0) return(list(trees = trees, info = used))
+  # One tree per study, the one with more of our tips
+  keep <- order(-sapply(trees, Ntip))
+  keep <- sort(keep[!duplicated(used$reference[keep])])
+  trees <- trees[keep]
   class(trees) <- "multiPhylo"
-  list(trees = trees, info = used)
+  list(trees = trees, info = used[keep, ])
 }

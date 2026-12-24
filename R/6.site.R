@@ -78,7 +78,8 @@ make.group.page <- function(x, all, trees) {
   place <- paste("https://github.com/datadiversitylab/vivero", c("raw", "tree"), release,
                  folder, sep = "/")
   dated <- x$ages_from != "none"
-  missing <- read.csv(file.path(folder, "missing_species.csv"))
+  species <- read.csv(file.path(folder, "species.csv"))
+  missing <- species[species$genes %in% c(NA, ""), ]
   absent <- if (nrow(missing) == 0) "All the species are in the tree." else
     paste0("<details><summary>", nrow(missing), " species are missing because they do not have ",
            "sequences that pass our rules</summary><p><em>",
@@ -103,6 +104,7 @@ make.group.page <- function(x, all, trees) {
     group = x$group, place = paste0("A ", x$rank, " in ", x$order, " (", x$class,
                                     "). Built in version ", x$version, "."),
     label = age.label(x$studies, x$ages_from), sampled = x$sampled, species = x$species,
+    one.gene = x$one_gene,
     n.genes = length(strsplit(x$genes, ";")[[1]]), supported = x$supported,
     crown = if (dated) paste0("<div><dt>Age of the group</dt><dd>", x$crown,
                               " Ma</dd></div>") else "",

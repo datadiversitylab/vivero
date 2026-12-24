@@ -37,9 +37,11 @@ test.vivero <- function() {
                      genus = sub("_.*", "", true$tip.label), kingdom = "Animalia",
                      class = "Test", order = "Test", family = "Test")
   write.csv(tips, file.path(folder, "data", "taxonomy.csv"), row.names = FALSE)
+  write.csv(data.frame(name = gsub("_", " ", tips$label[tips$role == "group"])),
+            file.path(folder, "species.csv"), row.names = FALSE)
   settings <- c(rank = "family", group = "Test", version = "0", outgroup = "O_a",
                 genes = "one;two", bootstrap = 1000, trees = 20, min_nodes = 2,
-                clock_sd = 0.2, clock_sd_high = 0.4, seed = 1, species = 6)
+                clock_sd = 0.2, clock_sd_high = 0.4, seed = 1, min_length = 200)
   write.csv(data.frame(setting = names(settings), value = settings),
             file.path(folder, "data", "settings.csv"), row.names = FALSE)
 

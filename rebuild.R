@@ -17,11 +17,12 @@ original <- file.path("groups", rank, group)
 folder <- file.path("work", "rebuild", group)
 unlink(folder, recursive = TRUE)
 dir.create(file.path(folder, "data"), recursive = TRUE)
+file.copy(file.path(original, "species.csv"), folder)
 file.copy(file.path(original, "data", c("sequences", "taxonomy.csv", "settings.csv")),
           file.path(folder, "data"), recursive = TRUE)
 
 taxonomy <- saved("taxonomy", read.taxonomy)
-published <- saved("published", function() read.published(taxonomy))
+published <- saved("dated-trees", function() read.published(taxonomy))
 tips <- read.csv(file.path(folder, "data", "taxonomy.csv"))
 view <- make.view(rank, tips$kingdom[1], taxonomy, published)
 saveRDS(match.published(view, tips, rank, group), file.path(folder, "published.rds"))

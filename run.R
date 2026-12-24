@@ -6,8 +6,8 @@
 # groups that are missing
 
 iqtree <- "iqtree3"
-only <- "Anthelidae"        # Names of groups, such as "Brachycentridae". NULL runs all of them
-testing <- FALSE    # TRUE writes everything in the test folder and nothing in Vivero
+only <- NULL        # Names of groups, such as "Brachycentridae". NULL runs all of them
+testing <- TRUE    # TRUE writes everything in the test folder and nothing in Vivero
 doi <- ""           # DOI for all the versions, from Zenodo
 
 # A test that stopped can leave R inside the test folder
@@ -20,8 +20,8 @@ invisible(Sys.setlocale("LC_COLLATE", "C"))
 options(timeout = 7200, reutils.email = "cromanpa@arizona.edu")
 if (Sys.getenv("ENTREZ_KEY") != "") options(reutils.api.key = Sys.getenv("ENTREZ_KEY"))
 for (file in list.files("R", full.names = TRUE)) source(file)
-if (!"boot.trees" %in% names(formals(tree.dating.sample)))
-  stop("Please install phruta 0.6.0 or later")
+if (!"combine" %in% names(formals(acc.table.retrieve)))
+  stop("Please install phruta 0.6.1 or later")
 
 # A test uses copies of the rules and shares the sources
 if (testing) {
@@ -53,7 +53,8 @@ if (!is.na(started) && difftime(Sys.time(), started, units = "days") < 30) {
   release <- paste0(year, ".", sum(startsWith(as.character(runs$version), year)) + 1)
   writeLines(release, "work/version.txt")
 }
-message("Vivero ", release)
+note <- function(...) message(format(Sys.time(), "%H:%M "), ...)
+note("Vivero ", release)
 if (!file.exists("work/tested.txt")) {
   test.vivero()
   file.create("work/tested.txt")
@@ -61,7 +62,7 @@ if (!file.exists("work/tested.txt")) {
 
 # Find the groups
 taxonomy <- saved("taxonomy", read.taxonomy)
-published <- saved("published", function() read.published(taxonomy))
+published <- saved("dated-trees", function() read.published(taxonomy))
 coverage <- rbind(saved("atlas", read.atlas), published$coverage)
 ranks <- strsplit(rules$value[rules$rule == "rank"], ";")[[1]]
 groups <- do.call(rbind, lapply(ranks, find.groups, taxonomy, coverage))
@@ -79,7 +80,7 @@ views <- list()
 for (i in which(chosen)) {
   file <- file.path("work", groups$rank[i], groups$group[i], "prepared.rds")
   if (!file.exists(file)) {
-    message("Preparing ", groups$group[i])
+    note("Preparing ", groups$group[i])
     key <- paste(groups$rank[i], groups$kingdom[i])
     if (is.null(views[[key]]))
       views[[key]] <- make.view(groups$rank[i], groups$kingdom[i], taxonomy, published)
@@ -99,6 +100,7 @@ cores <- max(1, parallel::detectCores() - 2)
 ready <- which(chosen & groups$status == "ready")
 jobs <- max(1, min(length(ready), cores))
 threads <- max(1, min(4, floor(cores / jobs)))
+note("Building ", length(ready), " groups")
 built <- parallel::mclapply(ready, function(i) {
   folder <- file.path("work", groups$rank[i], groups$group[i])
   if (file.exists(file.path(folder, "group.csv")))
@@ -168,5 +170,5 @@ if (any(groups$status[chosen] == "error")) {
   file.remove("work/version.txt")
 }
 print(table(groups$status[chosen]))
-message("Vivero ", release, " is ready")
+note("Vivero ", release, " is ready")
 if (testing) setwd("..")

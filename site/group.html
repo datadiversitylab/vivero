@@ -4,6 +4,7 @@
 <dl class="facts">
 <div><dt>Species in the tree</dt><dd>{{sampled}} of {{species}}</dd></div>
 <div><dt>Genes</dt><dd>{{n.genes}}</dd></div>
+<div><dt>Species with only one gene</dt><dd>{{one.gene}}</dd></div>
 <div><dt>Nodes with 95% support</dt><dd>{{supported}}%</dd></div>
 {{crown}}
 </dl>
@@ -30,7 +31,7 @@ tree &lt;- read.tree(paste0(address, "/tree.tre"))
 trees &lt;- read.tree(text = readLines(gzcon(url(paste0(address, "/trees.tre.gz"), "rb"))))</pre>
 <p>{{ages}}The <a href="{{folder}}/data">data folder</a> has the sequences, accession numbers, alignments, settings and versions.</p>
 <h2>What is in this tree</h2>
-<p>Genes: {{genes}}.</p>
+<p>Genes: {{genes}}. The <a href="{{address}}/species.csv">table of species</a> has the genes of each one. The position of species with only one gene is less certain.</p>
 <p>{{missing}}</p>
 {{related}}
 {{studies}}

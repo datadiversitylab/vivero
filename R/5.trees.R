@@ -22,6 +22,16 @@ date.group <- function(trees, settings, clock.sd) {
     })
 }
 
+# Remove sequences that are too short after the alignment
+drop.short <- function(alignment, shortest) {
+  type <- if (is.null(alignment$Aln.Masked)) "Aln.Original" else "Aln.Masked"
+  x <- as.matrix(alignment[[type]])
+  x <- x[rowSums(as.character(x) != "-") >= shortest, ]
+  if (nrow(x) < 4) return(NULL)
+  alignment[[type]] <- x
+  alignment
+}
+
 # Bootstrap trees without ages, for groups without published dated trees
 sample.bootstrap <- function(settings) {
   trees <- read.tree("3.Phylogeny/concat.ufboot")
@@ -44,6 +54,8 @@ build.group <- function(folder, threads) {
   sequences <- lapply(files, function(file) list(Renamed = read.FASTA(file)))
   names(sequences) <- sub("\\.fasta$", "", basename(files))
   alignments <- sq.aln(sqs.object = list(Sequences = sequences))
+  alignments <- lapply(alignments, drop.short, as.numeric(settings$min_length))
+  alignments <- Filter(Negate(is.null), alignments)
   tree.iqtree(aln.object = alignments, iqtree_exec = iqtree,
               Bootstrap = as.numeric(settings$bootstrap), outgroup = settings$outgroup,
               seed = as.numeric(settings$seed), threads = threads)
@@ -53,19 +65,18 @@ build.group <- function(folder, threads) {
   best <- root(best, settings$outgroup, resolve.root = TRUE)
   own <- intersect(best$tip.label, tips$label[tips$role == "group"])
 
-  # Trees with the group come first. Without them, the ages of the relatives
-  ages.from <- "none"
-  dated <- NULL
-  for (type in c("group", "relatives")) {
-    keep <- which(matched$info$has_group == (type == "group"))
-    high <- date.group(matched$trees[keep], settings, as.numeric(settings$clock_sd_high))
-    dated <- date.group(matched$trees[keep], settings, as.numeric(settings$clock_sd))
-    if (!is.null(dated)) {
-      ages.from <- type
-      info <- matched$info[keep, ]
-      break
-    }
-  }
+  # Species with each gene, and the species that are missing
+  species <- read.csv("species.csv")
+  with.gene <- sapply(alignments, function(x) {
+    gsub(" ", "_", species$name) %in% rownames(if (is.null(x$Aln.Masked)) x$Aln.Original else
+      x$Aln.Masked)
+  })
+  species$genes <- apply(with.gene, 1, function(x) paste(names(alignments)[x], collapse = ";"))
+  write.csv(species, "species.csv", row.names = FALSE)
+  n.genes <- rowSums(with.gene)
+
+  high <- date.group(matched$trees, settings, as.numeric(settings$clock_sd_high))
+  dated <- date.group(matched$trees, settings, as.numeric(settings$clock_sd))
   full <- if (is.null(dated)) best else dated$tree
   trees <- if (is.null(dated)) sample.bootstrap(settings) else dated$trees
 
@@ -88,8 +99,9 @@ build.group <- function(folder, threads) {
     rank = settings$rank, group = settings$group, version = settings$version,
     kingdom = tips$kingdom[1], class = tips$class[1], order = tips$order[1],
     family = tips$family[tips$role == "group"][1],
-    species = as.numeric(settings$species), sampled = length(own),
-    genes = settings$genes, studies = 0, ages_from = ages.from, stem = NA, crown = NA,
+    species = nrow(species), sampled = length(own), one_gene = sum(n.genes == 1),
+    genes = paste(names(alignments), collapse = ";"), studies = 0, ages_from = "none",
+    stem = NA, crown = NA,
     supported = round(100 * mean(tree$node.label[-1] >= 95)),
     monophyletic = is.monophyletic(best, own), threads = threads)
 
@@ -107,10 +119,11 @@ build.group <- function(folder, threads) {
     names(ages)[names(ages) == "age_high"] <- paste0("age_", settings$clock_sd_high)
     write.csv(ages, "ages.csv", row.names = FALSE)
 
-    used <- info[sort(unique(dated$calibrations$source.tree)), ]
+    used <- matched$info[sort(unique(dated$calibrations$source.tree)), ]
     write.csv(used, "data/published_trees.csv", row.names = FALSE)
     write.csv(dated$calibrations, "data/calibrations.csv", row.names = FALSE)
-    summary$studies <- length(unique(used$reference))
+    summary$studies <- nrow(used)
+    summary$ages_from <- if (any(used$has_group)) "group" else "relatives"
     summary$stem <- round(ages$age[1], 1)
     summary$crown <- round(ages$age[2], 1)
   }
@@ -143,6 +156,6 @@ release.group <- function(folder) {
   unlink(target, recursive = TRUE)
   dir.create(target, recursive = TRUE)
   files <- file.path(folder, c("tree.tre", "trees.tre.gz", "ages.csv",
-                               "missing_species.csv", "group.csv", "data"))
+                               "species.csv", "group.csv", "data"))
   file.copy(files[file.exists(files)], target, recursive = TRUE)
 }

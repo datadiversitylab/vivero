@@ -130,6 +130,8 @@ read.published <- function(taxonomy) {
   add <- function(x, source, reference) {
     x <- structure(unclass(x)[c("edge", "edge.length", "Nnode", "tip.label")], class = "phylo")
     if (is.null(x$edge.length)) return()
+    # Trees with most branches of zero length do not have useful ages
+    if (mean(x$edge.length == 0) > 0.5) return()
     # Dated trees are rooted, even with more than two groups at the root
     x$root.edge <- 0
     height <- node.depth.edgelength(x)[seq_len(Ntip(x))]
@@ -178,13 +180,17 @@ read.published <- function(taxonomy) {
     if (length(found) == 0) "" else names(which.max(found))
   })
 
-  # Species of the trees that the atlas does not count
-  extra <- which(info$source != "Phylogenetic Species Atlas" & info$kingdom != "")
-  coverage <- lapply(extra, function(i) {
-    label <- grep("_", trees[[i]]$tip.label, value = TRUE)
-    id <- accept.names(sub("_", " ", label), taxonomy, info$kingdom[i])$id
-    if (all(is.na(id))) return(NULL)
-    data.frame(tree = paste("Published", i), id = unique(id[!is.na(id)]), dated = TRUE)
+  # Species of the trees that the atlas does not count. The names of all the
+  # trees are matched together because each search is slow
+  coverage <- lapply(c("Animalia", "Plantae"), function(kingdom) {
+    extra <- which(info$source != "Phylogenetic Species Atlas" & info$kingdom == kingdom)
+    labels <- lapply(trees[extra], function(x) grep("_", x$tip.label, value = TRUE))
+    x <- data.frame(tree = rep(paste("Published", extra), lengths(labels)),
+                    label = unlist(labels))
+    names <- unique(x$label)
+    id <- accept.names(sub("_", " ", names), taxonomy, kingdom)$id
+    x$id <- id[match(x$label, names)]
+    unique(data.frame(x[!is.na(x$id), c("tree", "id")], dated = TRUE))
   })
   list(trees = trees, info = info, coverage = do.call(rbind, coverage))
 }
