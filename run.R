@@ -7,7 +7,7 @@
 
 iqtree <- "iqtree3"
 only <- "Anthelidae"        # Names of groups, such as "Brachycentridae". NULL runs all of them
-testing <- TRUE    # TRUE writes everything in the test folder and nothing in Vivero
+testing <- FALSE    # TRUE writes everything in the test folder and nothing in Vivero
 doi <- ""           # DOI for all the versions, from Zenodo
 
 # A test that stopped can leave R inside the test folder
