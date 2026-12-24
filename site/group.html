@@ -1,0 +1,38 @@
+<h1>{{group}}</h1>
+<p>{{place}}</p>
+<p><span class="label">{{label}}</span></p>
+<dl class="facts">
+<div><dt>Species in the tree</dt><dd>{{sampled}} of {{species}}</dd></div>
+<div><dt>Genes</dt><dd>{{n.genes}}</dd></div>
+<div><dt>Nodes with 95% support</dt><dd>{{supported}}%</dd></div>
+{{crown}}
+</dl>
+<figure>
+<img src="{{group}}.svg" alt="Summary tree of {{group}}">
+<figcaption>{{caption}}</figcaption>
+</figure>
+<h2>Get the trees</h2>
+<div class="downloads">
+<section>
+<h3>Tree set</h3>
+<p>{{trees}} trees that differ in {{differ}}. Use it for your analyses.</p>
+<a class="button" href="{{address}}/trees.tre.gz">Download the set</a>
+</section>
+<section>
+<h3>Summary tree</h3>
+<p>One tree for figures, teaching or a quick look.</p>
+<a class="button" href="{{address}}/tree.tre">Download the tree</a>
+</section>
+</div>
+<pre>library(ape)
+address &lt;- "{{address}}"
+tree &lt;- read.tree(paste0(address, "/tree.tre"))
+trees &lt;- read.tree(text = readLines(gzcon(url(paste0(address, "/trees.tre.gz"), "rb"))))</pre>
+<p>{{ages}}The <a href="{{folder}}/data">data folder</a> has the sequences, accession numbers, alignments, settings and versions.</p>
+<h2>What is in this tree</h2>
+<p>Genes: {{genes}}.</p>
+<p>{{missing}}</p>
+{{related}}
+{{studies}}
+<h2>How to cite</h2>
+<p>{{citation}}</p>

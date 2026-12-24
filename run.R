@@ -1,0 +1,172 @@
+# Vivero: dated trees for groups that do not have one
+#
+# In RStudio, use Background Jobs > Start Background Job and choose this file.
+# In the terminal, use Rscript run.R
+# If a run stops, start it again in the next 30 days and it continues with the
+# groups that are missing
+
+iqtree <- "iqtree3"
+only <- "Anthelidae"        # Names of groups, such as "Brachycentridae". NULL runs all of them
+testing <- TRUE    # TRUE writes everything in the test folder and nothing in Vivero
+doi <- ""           # DOI for all the versions, from Zenodo
+
+# A test that stopped can leave R inside the test folder
+while (basename(getwd()) == "test") setwd("..")
+
+library(ape)
+library(phruta)
+# The order of the names does not depend on the computer
+invisible(Sys.setlocale("LC_COLLATE", "C"))
+options(timeout = 7200, reutils.email = "cromanpa@arizona.edu")
+if (Sys.getenv("ENTREZ_KEY") != "") options(reutils.api.key = Sys.getenv("ENTREZ_KEY"))
+for (file in list.files("R", full.names = TRUE)) source(file)
+if (!"boot.trees" %in% names(formals(tree.dating.sample)))
+  stop("Please install phruta 0.6.0 or later")
+
+# A test uses copies of the rules and shares the sources
+if (testing) {
+  dir.create("test", showWarnings = FALSE)
+  dir.create("sources", showWarnings = FALSE)
+  file.copy(c("site", "rules.csv", "genes.csv", "sources.csv"), "test",
+            recursive = TRUE, overwrite = TRUE)
+  if (!file.exists("test/sources")) file.symlink(normalizePath("sources"), "test/sources")
+  setwd("test")
+  # The trees are built again, but the sequences are not downloaded again
+  file.remove(list.files("work", "^group.csv$", recursive = TRUE, full.names = TRUE))
+}
+
+read.text <- function(file) read.csv(file, colClasses = "character")
+rules <- read.text("rules.csv")
+genes <- read.text("genes.csv")
+sources <- read.text("sources.csv")
+
+# A recent run that did not finish keeps its version
+dir.create("register", showWarnings = FALSE)
+runs <- if (file.exists("register/runs.csv")) read.text("register/runs.csv")
+started <- file.mtime("work/version.txt")
+if (!is.na(started) && difftime(Sys.time(), started, units = "days") < 30) {
+  release <- readLines("work/version.txt")
+} else {
+  unlink("work", recursive = TRUE)
+  dir.create("work")
+  year <- format(Sys.Date(), "%Y")
+  release <- paste0(year, ".", sum(startsWith(as.character(runs$version), year)) + 1)
+  writeLines(release, "work/version.txt")
+}
+message("Vivero ", release)
+if (!file.exists("work/tested.txt")) {
+  test.vivero()
+  file.create("work/tested.txt")
+}
+
+# Find the groups
+taxonomy <- saved("taxonomy", read.taxonomy)
+published <- saved("published", function() read.published(taxonomy))
+coverage <- rbind(saved("atlas", read.atlas), published$coverage)
+ranks <- strsplit(rules$value[rules$rule == "rank"], ";")[[1]]
+groups <- do.call(rbind, lapply(ranks, find.groups, taxonomy, coverage))
+new <- c("sequenced_percent", "genera_percent", "genes", "nuclear_genes", "studies")
+groups[new] <- NA
+groups$version <- ""
+
+# Groups chosen by name are built even if they do not pass the first rules, but
+# only the groups that pass all the rules are released
+chosen <- if (is.null(only)) groups$status == "selected" else groups$group %in% only
+passed <- groups$status == "selected"
+
+# Look for sequences, one group at a time because of the limits of GenBank
+views <- list()
+for (i in which(chosen)) {
+  file <- file.path("work", groups$rank[i], groups$group[i], "prepared.rds")
+  if (!file.exists(file)) {
+    message("Preparing ", groups$group[i])
+    key <- paste(groups$rank[i], groups$kingdom[i])
+    if (is.null(views[[key]]))
+      views[[key]] <- make.view(groups$rank[i], groups$kingdom[i], taxonomy, published)
+    row <- tryCatch(prepare.group(groups[i, ], taxonomy, views[[key]]), error = function(e) {
+      message(conditionMessage(e))
+      transform(groups[i, ], status = "error", reason = conditionMessage(e))
+    })
+    if (row$status != "error") saveRDS(row, file)
+  } else {
+    row <- readRDS(file)
+  }
+  groups[i, ] <- row[names(groups)]
+}
+
+# Build the trees with all the cores minus two
+cores <- max(1, parallel::detectCores() - 2)
+ready <- which(chosen & groups$status == "ready")
+jobs <- max(1, min(length(ready), cores))
+threads <- max(1, min(4, floor(cores / jobs)))
+built <- parallel::mclapply(ready, function(i) {
+  folder <- file.path("work", groups$rank[i], groups$group[i])
+  if (file.exists(file.path(folder, "group.csv")))
+    return(read.group(file.path(folder, "group.csv")))
+  tryCatch(build.group(folder, threads), error = function(e) conditionMessage(e))
+}, mc.cores = jobs, mc.preschedule = FALSE)
+
+for (j in seq_along(ready)) {
+  i <- ready[j]
+  if (!is.data.frame(built[[j]])) {
+    groups$status[i] <- "error"
+    groups$reason[i] <- as.character(built[[j]])[1]
+    next
+  }
+  groups$studies[i] <- built[[j]]$studies
+  if (!passed[i]) next
+  if (!built[[j]]$monophyletic) {
+    groups$status[i] <- "review"
+    groups$reason[i] <- "The group is not monophyletic"
+  } else {
+    release.group(file.path("work", groups$rank[i], groups$group[i]))
+    groups$status[i] <- "released"
+  }
+}
+
+tested <- chosen & !passed & groups$status != "error"
+groups$status[tested] <- "not selected"
+
+# Released groups stay in Vivero, also when they are not part of this run
+old <- list.files("groups", "^group.csv$", recursive = TRUE, full.names = TRUE)
+for (file in old) {
+  x <- read.group(file)
+  i <- which(groups$rank == x$rank & groups$group == x$group)
+  if (length(i) == 0) next
+  groups$version[i] <- x$version
+  groups$studies[i] <- x$studies
+}
+
+# Keep the previous decisions of the groups that were not part of this run
+decisions <- groups
+if (!is.null(only) && file.exists("register/decisions.csv")) {
+  previous <- read.group("register/decisions.csv")
+  decisions <- rbind(groups[chosen, ], previous[!previous$group %in% only, ])
+}
+decisions <- decisions[order(decisions$rank, decisions$group), ]
+write.csv(decisions, "register/decisions.csv", row.names = FALSE, na = "")
+
+versions <- used.versions()
+runs <- rbind(runs[runs$version != release, ], data.frame(
+  version = release, date = format(Sys.Date()),
+  groups = if (is.null(only)) "all" else paste(only, collapse = ";"),
+  released = sum(groups$version == release),
+  errors = sum(groups$status[chosen] == "error"),
+  sources = paste(sources$source, sources$version, collapse = "; "),
+  R = versions$version[versions$name == "R"],
+  phruta = versions$version[versions$name == "phruta"],
+  iqtree = versions$version[versions$name == "IQ-TREE"]))
+write.csv(runs, "register/runs.csv", row.names = FALSE)
+
+make.site(decisions)
+
+# With errors, the next run continues with this version. Tests always continue
+if (any(groups$status[chosen] == "error")) {
+  message("These groups had errors: ",
+          paste(groups$group[chosen & groups$status == "error"], collapse = ", "))
+} else if (!testing) {
+  file.remove("work/version.txt")
+}
+print(table(groups$status[chosen]))
+message("Vivero ", release, " is ready")
+if (testing) setwd("..")

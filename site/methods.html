@@ -1,0 +1,26 @@
+<h1>Methods</h1>
+<p class="lead">The same steps and rules are used for every group. The code is in <a href="https://github.com/datadiversitylab/vivero">GitHub</a>.</p>
+<h2>Steps</h2>
+<ol>
+<li>We look for groups of animals and plants without a dated tree in the Phylogenetic Species Atlas, and then in other published dated trees.</li>
+<li>We search GenBank with <a href="https://docs.ropensci.org/phruta/">phruta</a>, match the names to the Catalogue of Life and keep the longest sequence for each species and gene.</li>
+<li>We choose the relatives and the outgroup from published dated trees. When there are none, we use the classification.</li>
+<li>We align the genes with DECIPHER and infer the trees with IQ-TREE.</li>
+<li>We date the trees with ages from published studies. Each tree of the set uses the ages of one study and the relationships of one bootstrap tree.</li>
+</ol>
+<h2>The two kinds of trees</h2>
+<p>The <strong>tree set</strong> has {{trees}} trees with different relationships and ages. It comes from bootstrap replicates and is not a Bayesian posterior.</p>
+<p>The <strong>summary tree</strong> has the relationships of the best tree with all the data. The age of each node is the median age of the common ancestor of its species in the tree set. The numbers in the nodes are the percent of the trees in the set that have that node.</p>
+<h2>What to keep in mind</h2>
+<ul>
+<li>The ages come from other studies and not from fossils. An error in those studies is also in our trees.</li>
+<li>When no dated study includes a group, we use the ages of its relatives. These trees have the label "Ages from relatives only".</li>
+<li>With ages from only one study, the intervals are too narrow. Published studies often reuse the same fossils, and this can also make the intervals narrow.</li>
+<li>Only species with sequences are in the trees. The list of missing species is in the page of each group.</li>
+<li>Names in GenBank can be wrong. We do not check the identification of each sequence.</li>
+<li>A species can be in the tree of its family and in the tree of its genus. The ages can be different.</li>
+</ul>
+<h2>Rules</h2>
+{{rules}}
+<h2>Sources</h2>
+{{sources}}
