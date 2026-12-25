@@ -6,8 +6,8 @@
 # groups that are missing
 
 iqtree <- "iqtree3"
-only <- c("Anthelidae", "Brachycentridae", "Mesembrinellidae")        # Names of groups, such as "Brachycentridae". NULL runs all of them
-build <- FALSE      # FALSE only checks which groups have enough sequences in GenBank
+only <- NULL        # Names of groups, such as "Brachycentridae". NULL runs all of them
+build <- TRUE      # FALSE only checks which groups have enough sequences in GenBank
 testing <- TRUE    # TRUE writes everything in the test folder and nothing in Vivero
 doi <- ""           # DOI for all the versions, from Zenodo
 
