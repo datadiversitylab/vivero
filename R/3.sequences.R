@@ -11,18 +11,26 @@ retry <- function(action, times = 4) {
   stop(result)
 }
 
-# One search per gene, with all of its names and all the organisms
-find.accessions <- function(organisms, genes, limit = Inf) {
+# One search per gene, with all of its names and up to 40 organisms. The result has
+# the accepted name of each sequence
+find.accessions <- function(organisms, genes, taxonomy, limit) {
   titles <- strsplit(genes$names, ";")
   names(titles) <- genes$gene
+  parts <- split(organisms, ceiling(seq_along(organisms) / 40))
   found <- lapply(seq_along(titles), function(i) {
-    x <- retry(function() {
-      acc.table.retrieve(clades = organisms, genes = titles[i], speciesLevel = FALSE,
-                         combine = TRUE, maxSeqs = limit)
-    })
-    if (NROW(x) == 0) NULL else x
+    do.call(rbind, lapply(parts, function(part) {
+      x <- retry(function() {
+        acc.table.retrieve(clades = part, genes = titles[i], speciesLevel = FALSE,
+                           combine = TRUE, maxSeqs = limit)
+      })
+      if (NROW(x) == 0) NULL else x
+    }))
   })
-  do.call(rbind, found)
+  found <- do.call(rbind, found)
+  if (is.null(found)) return(NULL)
+  found <- found[!duplicated(found[c("gene", "Acc")]), ]
+  cbind(found[c("Species", "Acc", "AccVersion", "gene", "Length")],
+        accept.names(found$Species, taxonomy))
 }
 
 # Most common length of each gene, usually the part that most studies sequence
@@ -33,9 +41,7 @@ usual.lengths <- function(x) {
 
 # The reason is empty for the candidates. There are two for each species and gene,
 # the longest and the one with the closest length to the usual one
-check.accessions <- function(x, genes, taxonomy, rank, groups, usual = NULL) {
-  x <- cbind(x[c("Species", "Acc", "AccVersion", "gene", "Length")],
-             accept.names(x$Species, taxonomy))
+check.accessions <- function(x, genes, rank, groups, usual = NULL) {
   longest <- as.numeric(genes$max_length[match(x$gene, genes$gene)])
   repeated <- x$Acc %in% x$Acc[duplicated(x$Acc)]
 
@@ -111,23 +117,33 @@ failed.rule <- function(x) {
   ""
 }
 
-# List the sequences of one group in GenBank, without downloading them, and check if
-# they are enough for a tree
+# List the sequences of one group in GenBank, without downloading them. GenBank can
+# have the genera in another family, so they are also in the search
 search.group <- function(x, taxonomy) {
+  genera <- unique(taxonomy$species$genus[taxonomy$species[[x$rank]] == x$group])
+  targets <- genes[grepl(x$kingdom, genes$kingdom), ]
+  list(accessions = find.accessions(unique(c(x$group, genera)), targets, taxonomy, 20000))
+}
+
+# Check if the sequences of one group are enough for a tree
+evaluate.group <- function(x, accessions, taxonomy) {
   listed <- taxonomy$species[taxonomy$species[[x$rank]] == x$group, ]
   targets <- genes[grepl(x$kingdom, genes$kingdom), ]
   x$status <- "waiting"
-  accessions <- find.accessions(x$group, targets, limit = 20000)
   if (is.null(accessions)) {
     x$reason <- "No sequences in GenBank"
     return(list(row = x))
   }
-  accessions <- check.accessions(accessions, targets, taxonomy, x$rank, x$group)
+  accessions <- check.accessions(accessions, targets, x$rank, x$group)
   used <- accessions$reason == ""
-  per.gene <- table(unique(accessions[used, c("gene", "name")])$gene)
-  total <- length(unique(accessions$name[used]))
-  common <- names(per.gene)[per.gene >= 4 &
-                              percent(per.gene, total) >= rule("min_gene_coverage")]
+  sequenced <- unique(accessions[used, c("gene", "name", "genus")])
+  n.species <- table(sequenced$gene)
+  n.genera <- table(unique(sequenced[c("gene", "genus")])$gene)
+  in.species <- percent(n.species, length(unique(sequenced$name))) >= rule("min_gene_coverage")
+  # With fewer than four genera, one or two of them could be half of the total
+  in.genera <- n.genera >= 4 &
+    percent(n.genera, length(unique(sequenced$genus))) >= rule("min_gene_genera")
+  common <- names(n.species)[n.species >= 4 & (in.species | in.genera)]
   accessions$reason[used & !accessions$gene %in% common] <- "Gene with few species"
   targets <- targets[targets$gene %in% common, ]
   x <- measure.group(x, accessions, listed, targets)

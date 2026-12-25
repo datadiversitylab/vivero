@@ -79,9 +79,12 @@ passed <- groups$status == "selected"
 # Check GenBank, one group at a time because of its limits
 kingdoms <- lapply(c(Animalia = "Animalia", Plantae = "Plantae"), one.kingdom, taxonomy = taxonomy)
 failures <- 0
+# The searches are saved, and they are used again when only the rules change
+search.file <- paste0("genbank-", substr(tools::md5sum("genes.csv"), 1, 8), ".rds")
+evaluated <- list()
 for (i in which(chosen)) {
   folder <- file.path("work", groups$rank[i], groups$group[i])
-  file <- file.path(folder, "search.rds")
+  file <- file.path(folder, search.file)
   if (!file.exists(file)) {
     note("Checking ", groups$group[i], " (", match(i, which(chosen)), " of ", sum(chosen), ")")
     found <- tryCatch(search.group(groups[i, ], kingdoms[[groups$kingdom[i]]]),
@@ -97,7 +100,10 @@ for (i in which(chosen)) {
     dir.create(folder, recursive = TRUE, showWarnings = FALSE)
     saveRDS(found, file)
   }
-  groups[i, ] <- readRDS(file)$row[names(groups)]
+  found <- evaluate.group(groups[i, ], readRDS(file)$accessions,
+                          kingdoms[[groups$kingdom[i]]])
+  groups[i, ] <- found$row[names(groups)]
+  if (build && found$row$status == "enough data") evaluated[[paste(i)]] <- found
 }
 
 # Download the sequences of the groups that pass the rules
@@ -109,8 +115,7 @@ for (i in which(chosen & build & groups$status == "enough data")) {
     key <- paste(groups$rank[i], groups$kingdom[i])
     if (is.null(views[[key]]))
       views[[key]] <- make.view(groups$rank[i], groups$kingdom[i], taxonomy, published)
-    found <- readRDS(file.path("work", groups$rank[i], groups$group[i], "search.rds"))
-    row <- tryCatch(prepare.group(found, kingdoms[[groups$kingdom[i]]], views[[key]]),
+    row <- tryCatch(prepare.group(evaluated[[paste(i)]], kingdoms[[groups$kingdom[i]]], views[[key]]),
                     error = function(e) {
       message(conditionMessage(e))
       transform(groups[i, ], status = "error", reason = conditionMessage(e))
