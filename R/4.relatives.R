@@ -97,7 +97,7 @@ find.relatives <- function(x, taxonomy, view, targets, usual) {
                              -counts(view$genus.size, genera), genera)]
       found <- find.accessions(head(genera, 3), targets, limit = 2000)
       if (is.null(found)) next
-      found <- check.accessions(found, targets, taxonomy, x$kingdom, view$rank, unit, usual)
+      found <- check.accessions(found, targets, taxonomy, view$rank, unit, usual)
       good <- found[found$reason == "", ]
       if (nrow(good) == 0) next
       # The species with more genes, and then with more sites

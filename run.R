@@ -6,7 +6,8 @@
 # groups that are missing
 
 iqtree <- "iqtree3"
-only <- NULL        # Names of groups, such as "Brachycentridae". NULL runs all of them
+only <- c("Anthelidae", "Brachycentridae", "Mesembrinellidae")        # Names of groups, such as "Brachycentridae". NULL runs all of them
+build <- FALSE      # FALSE only checks which groups have enough sequences in GenBank
 testing <- TRUE    # TRUE writes everything in the test folder and nothing in Vivero
 doi <- ""           # DOI for all the versions, from Zenodo
 
@@ -75,16 +76,42 @@ groups$version <- ""
 chosen <- if (is.null(only)) groups$status == "selected" else groups$group %in% only
 passed <- groups$status == "selected"
 
-# Look for sequences, one group at a time because of the limits of GenBank
-views <- list()
+# Check GenBank, one group at a time because of its limits
+kingdoms <- lapply(c(Animalia = "Animalia", Plantae = "Plantae"), one.kingdom, taxonomy = taxonomy)
+failures <- 0
 for (i in which(chosen)) {
+  folder <- file.path("work", groups$rank[i], groups$group[i])
+  file <- file.path(folder, "search.rds")
+  if (!file.exists(file)) {
+    note("Checking ", groups$group[i], " (", match(i, which(chosen)), " of ", sum(chosen), ")")
+    found <- tryCatch(search.group(groups[i, ], kingdoms[[groups$kingdom[i]]]),
+                      error = function(e) conditionMessage(e))
+    if (!is.list(found)) {
+      groups$status[i] <- "error"
+      groups$reason[i] <- found
+      failures <- failures + 1
+      if (failures == 3) stop("GenBank is not answering. Please start the run again later")
+      next
+    }
+    failures <- 0
+    dir.create(folder, recursive = TRUE, showWarnings = FALSE)
+    saveRDS(found, file)
+  }
+  groups[i, ] <- readRDS(file)$row[names(groups)]
+}
+
+# Download the sequences of the groups that pass the rules
+views <- list()
+for (i in which(chosen & build & groups$status == "enough data")) {
   file <- file.path("work", groups$rank[i], groups$group[i], "prepared.rds")
   if (!file.exists(file)) {
     note("Preparing ", groups$group[i])
     key <- paste(groups$rank[i], groups$kingdom[i])
     if (is.null(views[[key]]))
       views[[key]] <- make.view(groups$rank[i], groups$kingdom[i], taxonomy, published)
-    row <- tryCatch(prepare.group(groups[i, ], taxonomy, views[[key]]), error = function(e) {
+    found <- readRDS(file.path("work", groups$rank[i], groups$group[i], "search.rds"))
+    row <- tryCatch(prepare.group(found, kingdoms[[groups$kingdom[i]]], views[[key]]),
+                    error = function(e) {
       message(conditionMessage(e))
       transform(groups[i, ], status = "error", reason = conditionMessage(e))
     })
@@ -162,11 +189,12 @@ write.csv(runs, "register/runs.csv", row.names = FALSE)
 
 make.site(decisions)
 
-# With errors, the next run continues with this version. Tests always continue
+# With errors or without trees, the next run continues with this version. Tests
+# always continue
 if (any(groups$status[chosen] == "error")) {
   message("These groups had errors: ",
           paste(groups$group[chosen & groups$status == "error"], collapse = ", "))
-} else if (!testing) {
+} else if (build && !testing) {
   file.remove("work/version.txt")
 }
 print(table(groups$status[chosen]))

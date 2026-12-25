@@ -27,14 +27,15 @@ find.accessions <- function(organisms, genes, limit = Inf) {
 
 # Most common length of each gene, usually the part that most studies sequence
 usual.lengths <- function(x) {
+  if (nrow(x) == 0) return(numeric())
   tapply(x$Length, x$gene, function(y) as.numeric(names(which.max(table(y)))))
 }
 
 # The reason is empty for the candidates. There are two for each species and gene,
 # the longest and the one with the closest length to the usual one
-check.accessions <- function(x, genes, taxonomy, kingdom, rank, groups, usual = NULL) {
+check.accessions <- function(x, genes, taxonomy, rank, groups, usual = NULL) {
   x <- cbind(x[c("Species", "Acc", "AccVersion", "gene", "Length")],
-             accept.names(x$Species, taxonomy, kingdom))
+             accept.names(x$Species, taxonomy))
   longest <- as.numeric(genes$max_length[match(x$gene, genes$gene)])
   repeated <- x$Acc %in% x$Acc[duplicated(x$Acc)]
 
@@ -110,28 +111,18 @@ failed.rule <- function(x) {
   ""
 }
 
-# Collect everything needed to build the tree of one group. Returns its row
-prepare.group <- function(x, taxonomy, view) {
-  folder <- file.path("work", x$rank, x$group)
-  data <- file.path(folder, "data")
-  unlink(folder, recursive = TRUE)
-  dir.create(file.path(data, "sequences"), recursive = TRUE)
-  wait <- function(reason) {
-    x$status <- "waiting"
-    x$reason <- reason
-    x
-  }
-
-  listed <- taxonomy$species[taxonomy$species$kingdom == x$kingdom, ]
-  listed <- listed[listed[[x$rank]] == x$group, ]
+# List the sequences of one group in GenBank, without downloading them, and check if
+# they are enough for a tree
+search.group <- function(x, taxonomy) {
+  listed <- taxonomy$species[taxonomy$species[[x$rank]] == x$group, ]
   targets <- genes[grepl(x$kingdom, genes$kingdom), ]
-  other <- find.other.genes(x$group)
-  if (!is.null(other))
-    write.csv(other, file.path(data, "genes_in_genbank.csv"), row.names = FALSE)
-
-  accessions <- find.accessions(x$group, targets)
-  if (is.null(accessions)) return(wait("No sequences in GenBank"))
-  accessions <- check.accessions(accessions, targets, taxonomy, x$kingdom, x$rank, x$group)
+  x$status <- "waiting"
+  accessions <- find.accessions(x$group, targets, limit = 20000)
+  if (is.null(accessions)) {
+    x$reason <- "No sequences in GenBank"
+    return(list(row = x))
+  }
+  accessions <- check.accessions(accessions, targets, taxonomy, x$rank, x$group)
   used <- accessions$reason == ""
   per.gene <- table(unique(accessions[used, c("gene", "name")])$gene)
   total <- length(unique(accessions$name[used]))
@@ -139,9 +130,31 @@ prepare.group <- function(x, taxonomy, view) {
                               percent(per.gene, total) >= rule("min_gene_coverage")]
   accessions$reason[used & !accessions$gene %in% common] <- "Gene with few species"
   targets <- targets[targets$gene %in% common, ]
-  write.csv(accessions, file.path(data, "accessions.csv"), row.names = FALSE)
   x <- measure.group(x, accessions, listed, targets)
-  if (failed.rule(x) != "") return(wait(failed.rule(x)))
+  x$reason <- failed.rule(x)
+  if (x$reason == "") x$status <- "enough data"
+  list(row = x, accessions = accessions, targets = targets)
+}
+
+# Collect everything needed to build the tree of one group. Returns its row
+prepare.group <- function(found, taxonomy, view) {
+  x <- found$row
+  accessions <- found$accessions
+  targets <- found$targets
+  folder <- file.path("work", x$rank, x$group)
+  data <- file.path(folder, "data")
+  unlink(data, recursive = TRUE)
+  dir.create(file.path(data, "sequences"), recursive = TRUE)
+  wait <- function(reason) {
+    x$status <- "waiting"
+    x$reason <- reason
+    x
+  }
+
+  listed <- taxonomy$species[taxonomy$species[[x$rank]] == x$group, ]
+  other <- find.other.genes(x$group)
+  if (!is.null(other))
+    write.csv(other, file.path(data, "genes_in_genbank.csv"), row.names = FALSE)
 
   usual <- usual.lengths(accessions[accessions$reason == "", ])
   relatives <- find.relatives(x, taxonomy, view, targets, usual)

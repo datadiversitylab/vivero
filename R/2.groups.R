@@ -33,9 +33,6 @@ find.groups <- function(rank, taxonomy, coverage) {
 
   groups$status <- "selected"
   groups$reason <- ""
-  few <- groups$trees_percent < rule("min_in_trees")
-  groups$status[few] <- "not selected"
-  groups$reason[few] <- "Few species in published trees"
   has.tree <- groups$dated_percent >= rule("max_dated")
   groups$status[has.tree] <- "not selected"
   groups$reason[has.tree] <- "Already in a published dated tree"

@@ -7,7 +7,7 @@ The trees are in the [website](https://datadiversitylab.github.io/vivero/) and i
 - `tree.tre`, a summary tree with median ages. The numbers in the nodes are the percent of the tree set that has each node.
 - `trees.tre.gz`, a set of 100 trees that differ in relationships and ages. We recommend this set for analyses.
 - `ages.csv`, the age and 95% interval of each node.
-- `missing_species.csv`, the species without sequences.
+- `species.csv`, the species of the group and the genes of each one. Species without genes are not in the tree.
 - `data`, the sequences, accession numbers, alignments, settings and versions.
 
 When no dated study includes a group, the ages come from its relatives. Some groups do not have ages yet, and their trees only have relationships. The website has a label for each case.
@@ -23,6 +23,11 @@ Rscript run.R
 ```
 
 The first run downloads the sources and reads them, which is slow. If a run stops, start it again and it continues with the groups that are missing.
+
+There are two parts, and `build` at the top of `run.R` chooses between them:
+
+- With `build <- FALSE`, it checks which groups without a dated tree have enough sequences in GenBank. This can take a day. The answer is in `register/decisions.csv`, where the status is `enough data` or `waiting`.
+- With `build <- TRUE`, it also builds and dates the trees of the groups with enough data.
 
 To run only some groups, change `only` at the top of `run.R`.
 

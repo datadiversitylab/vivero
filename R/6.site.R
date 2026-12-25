@@ -144,13 +144,16 @@ make.site <- function(decisions) {
   write.page("index.html", "Vivero", fill("home.html", list(
     trees = trees, table = table, citation = make.citation())))
 
-  waiting <- decisions[decisions$status %in% c("waiting", "review", "error"), ]
+  few <- sum(decisions$status == "waiting")
+  waiting <- decisions[decisions$status %in% c("enough data", "review", "error"), ]
+  waiting$reason[waiting$status == "enough data"] <- "It has enough sequences, and the tree is next"
   waiting$reason[waiting$status == "error"] <- "The pipeline stopped"
   table <- "<p>There are no groups waiting.</p>"
   if (nrow(waiting) > 0)
     table <- make.table(data.frame(Group = waiting$group, Species = waiting$species,
                                    Reason = safe(waiting$reason)))
-  write.page("waiting.html", "Not yet - Vivero", fill("waiting.html", list(table = table)))
+  write.page("waiting.html", "Not yet - Vivero", fill("waiting.html", list(
+    table = table, few = few)))
 
   write.page("methods.html", "Methods - Vivero", fill("methods.html", list(
     trees = trees,

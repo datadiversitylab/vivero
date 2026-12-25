@@ -63,10 +63,16 @@ read.taxonomy <- function() {
   list(species = species, synonyms = synonyms)
 }
 
-# Accepted species for each name, with missing values when there is none
-accept.names <- function(x, taxonomy, kingdom) {
-  species <- taxonomy$species[taxonomy$species$kingdom == kingdom, ]
-  synonyms <- taxonomy$synonyms[taxonomy$synonyms$kingdom == kingdom, ]
+# The same name can be used for an animal and a plant
+one.kingdom <- function(taxonomy, kingdom) {
+  lapply(taxonomy, function(x) x[x$kingdom == kingdom, ])
+}
+
+# Accepted species for each name, with missing values when there is none. The
+# taxonomy must have only one kingdom
+accept.names <- function(x, taxonomy) {
+  species <- taxonomy$species
+  synonyms <- taxonomy$synonyms
   accepted <- match(x, species$name)
   synonym <- match(synonyms$id[match(x, synonyms$name)], species$id)
   found <- species[ifelse(is.na(accepted), synonym, accepted), ]
@@ -188,7 +194,7 @@ read.published <- function(taxonomy) {
     x <- data.frame(tree = rep(paste("Published", extra), lengths(labels)),
                     label = unlist(labels))
     names <- unique(x$label)
-    id <- accept.names(sub("_", " ", names), taxonomy, kingdom)$id
+    id <- accept.names(sub("_", " ", names), one.kingdom(taxonomy, kingdom))$id
     x$id <- id[match(x$label, names)]
     unique(data.frame(x[!is.na(x$id), c("tree", "id")], dated = TRUE))
   })
