@@ -33,6 +33,12 @@ To run only some groups, change `only` at the top of `run.R`.
 
 To test the pipeline works, change `testing` to `TRUE`. Everything is written in the `test` folder. The trees are built again in each test, but the sequences are downloaded only once.
 
+Note that you also need a free NCBI key. Without this API key, GenBank will likely refuse many of the requests. First, create the key in the settings of your [NCBI account](https://www.ncbi.nlm.nih.gov/account/). Then, run `file.edit("~/.Renviron")` in R, add this line with your key, and restart R:
+
+```
+ENTREZ_KEY=your_key
+```
+
 ## Change it
 
 - `rules.csv` has the criteria to include a group. To add genera, change `family` to `family;genus`.
