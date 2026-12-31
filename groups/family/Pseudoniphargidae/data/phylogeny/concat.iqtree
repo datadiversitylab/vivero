@@ -1,0 +1,307 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 40 taxa with 2 partitions and 794 total sites (23.1927% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	40	540	289	210	293	293	COI.fasta
+   2	DNA	11	254	78	41	183	183	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM+F+I+G4:COI.fasta,TN+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM+F+I+G4        -7239.127   14496.254 + 3.01e-314   14496.594 + 3.23e-314   14534.878 + 1.48e-323
+   2  TN+G4             -1028.252    2064.504 + 3.01e-314    2064.664 + 3.23e-314    2078.653 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM+F+I+G4     1.3917  TIM{9.32011,3.19232,32.6613}+F{0.271572,0.200305,0.192164,0.335959}+I{0.490833}+G4{0.590444}
+   2  TN+F+G4        0.1672  TN{2.12638,6.17953}+F{0.227611,0.286495,0.255205,0.230689}+G4{0.205606}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -8261.8035 (s.e. 382.6406)
+Unconstrained log-likelihood (without tree): -3353.5181
+Number of free parameters (#branches + #model parameters): 92
+Akaike information criterion (AIC) score: 16707.6071
+Corrected Akaike information criterion (AICc) score: 16732.0179
+Bayesian information criterion (BIC) score: 17137.8988
+
+Marginal log-likelihood of the tree: -8489.3611
+Marginal Akaike information criterion (mAIC) score: 17162.7222
+
+Total tree length (sum of branch lengths): 8.3303
+Sum of internal branch lengths: 1.5867 (19.0476% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0013) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Calliopius_ezoensis' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+           +---------------Microniphargus_leruthi
+        +--| (97)
+        |  |                        +--Pseudoniphargus_associatus
+        |  |                  +-----| (98)
+        |  |                  |     |        +---Pseudoniphargus_brevipedunculatus
+        |  |                  |     |     +--| (94)
+        |  |                  |     |     |  |  +--Pseudoniphargus_carpalis
+        |  |                  |     |     |  +--| (100)
+        |  |                  |     |     |     +--Pseudoniphargus_grandimanus
+        |  |                  |     |  +--| (83)
+        |  |                  |     |  |  +--Pseudoniphargus_gomerae
+        |  |                  |     +--| (45)
+        |  |                  |        |        +--Pseudoniphargus_cupicola
+        |  |                  |        |     +--| (85)
+        |  |                  |        |     |  +--Pseudoniphargus_multidens
+        |  |                  |        |  +--| (60)
+        |  |                  |        |  |  +--Pseudoniphargus_salinus
+        |  |                  |        +**| (30)
+        |  |                  |           +--Pseudoniphargus_pedunculatus
+        |  |               +--| (81)
+        |  |               |  |     +------Pseudoniphargus_mateusorum
+        |  |               |  +-----| (86)
+        |  |               |        +----------Pseudoniphargus_mercadali
+        |  |            +--| (48)
+        |  |            |  +----------------------Pseudoniphargus_italicus
+        |  |        +---| (61)
+        |  |        |   |                               +**Pseudoniphargus_branchiatus
+        |  |        |   |                       +-------| (100)
+        |  |        |   |                       |       +**Pseudoniphargus_gevi
+        |  |        |   |                    +--| (46)
+        |  |        |   |                    |  +-------------Pseudoniphargus_portosancti
+        |  |        |   |                 +--| (38)
+        |  |        |   |                 |  +---Pseudoniphargus_stocki
+        |  |        |   |              +--| (35)
+        |  |        |   |              |  |  +------------------Pseudoniphargus_grandis
+        |  |        |   |              |  +--| (66)
+        |  |        |   |              |     +--------Pseudoniphargus_morenoi
+        |  |        |   |           +--| (15)
+        |  |        |   |           |  +----------Pseudoniphargus_daviui
+        |  |        |   |        +--| (20)
+        |  |        |   |        |  |   +-----------Pseudoniphargus_latipes
+        |  |        |   |        |  +---| (72)
+        |  |        |   |        |      |     +------Pseudoniphargus_pedrerae
+        |  |        |   |        |      |  +--| (38)
+        |  |        |   |        |      |  |  +------------Pseudoniphargus_pityusensis
+        |  |        |   |        |      +--| (77)
+        |  |        |   |        |         +---------Pseudoniphargus_triasi
+        |  |        |   |     +--| (40)
+        |  |        |   |     |  |    +---Pseudoniphargus_longipes
+        |  |        |   |     |  +----| (98)
+        |  |        |   |     |       +-----Pseudoniphargus_ruffoi
+        |  |        |   |  +--| (47)
+        |  |        |   |  |  |  +------------Pseudoniphargus_djemoi
+        |  |        |   |  |  +--| (54)
+        |  |        |   |  |     +------Pseudoniphargus_sorbasiensis
+        |  |        |   +--| (48)
+        |  |        |      +--------Pseudoniphargus_elongatus
+        |  |     +--| (66)
+        |  |     |  |           +---------------Pseudoniphargus_burgensis
+        |  |     |  |     +-----| (98)
+        |  |     |  |     |     +----------------Pseudoniphargus_guernicae
+        |  |     |  |  +--| (75)
+        |  |     |  |  |  +--------Pseudoniphargus_gorbeanus
+        |  |     |  +--| (94)
+        |  |     |     |    +---------------Pseudoniphargus_incantatus
+        |  |     |     +----| (89)
+        |  |     |          +------------------Pseudoniphargus_jereanus
+        |  +-----| (98)
+        |        +----------Pseudoniphargus_unisexualis
+    +---| (96)
+    |   |          +------------------------Stygobromus_tenuis
+    |   +----------| (99)
+    |              +---------------------------------------Pseudocrangonyx_deureunensis
++---| (95)
+|   +----------------------------Gammarus_roeselii
+|
++--------------Niphargus_valachicus
+|
++-------------------------------------Calliopius_ezoensis
+
+Tree in newick format:
+
+((((Microniphargus_leruthi:0.2309261440,((((((Pseudoniphargus_associatus:0.0163258586,(((Pseudoniphargus_brevipedunculatus:0.0661627236,(Pseudoniphargus_carpalis:0.0219355309,Pseudoniphargus_grandimanus:0.0260041849)100:0.0348358494)94:0.0075386674,Pseudoniphargus_gomerae:0.0475371300)83:0.0040629566,(((Pseudoniphargus_cupicola:0.0458202407,Pseudoniphargus_multidens:0.0323330758)85:0.0070466525,Pseudoniphargus_salinus:0.0363756986)60:0.0100430131,Pseudoniphargus_pedunculatus:0.0229331181)30:0.0003297203)45:0.0226530420)98:0.0935269892,(Pseudoniphargus_mateusorum:0.1130681562,Pseudoniphargus_mercadali:0.1685530883)86:0.0902840920)81:0.0222768242,Pseudoniphargus_italicus:0.3347422058)48:0.0514612448,(((((((((Pseudoniphargus_branchiatus:0.0000023658,Pseudoniphargus_gevi:0.0000010053)100:0.1197984300,Pseudoniphargus_portosancti:0.2107021361)46:0.0221327527,Pseudoniphargus_stocki:0.0578927035)38:0.0365851348,(Pseudoniphargus_grandis:0.2721898250,Pseudoniphargus_morenoi:0.1359540630)66:0.0366862871)35:0.0476596614,Pseudoniphargus_daviui:0.1698711780)15:0.0038947206,(Pseudoniphargus_latipes:0.1771126090,((Pseudoniphargus_pedrerae:0.1023010190,Pseudoniphargus_pityusensis:0.1897394058)38:0.0391813839,Pseudoniphargus_triasi:0.1498990627)77:0.0268295414)72:0.0698655628)20:0.0133328810,(Pseudoniphargus_longipes:0.0598639446,Pseudoniphargus_ruffoi:0.0933000653)98:0.0819782071)40:0.0148928414,(Pseudoniphargus_djemoi:0.1911405800,Pseudoniphargus_sorbasiensis:0.1098629270)54:0.0384484687)47:0.0251879691,Pseudoniphargus_elongatus:0.1339074695)48:0.0128638764)61:0.0605733312,(((Pseudoniphargus_burgensis:0.2362728028,Pseudoniphargus_guernicae:0.2479588968)98:0.0884589502,Pseudoniphargus_gorbeanus:0.1377703919)75:0.0328682781,(Pseudoniphargus_incantatus:0.2338517809,Pseudoniphargus_jereanus:0.2751700777)89:0.0833035017)94:0.0369827525)66:0.0503194161,Pseudoniphargus_unisexualis:0.1573688313)98:0.0932312090)97:0.0469604080,(Stygobromus_tenuis:0.3601294103,Pseudocrangonyx_deureunensis:0.5698673466)99:0.1567139635)96:0.0569658940,Gammarus_roeselii:0.4178153928)95:0.0667403122,Niphargus_valachicus:0.2238554775,Calliopius_ezoensis:0.5472542655);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -8262.915160
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+          +---------------Microniphargus_leruthi
+       +--| (97)
+       |  |                        +--Pseudoniphargus_associatus
+       |  |                  +-----| (98)
+       |  |                  |     |        +---Pseudoniphargus_brevipedunculatus
+       |  |                  |     |     +--| (94)
+       |  |                  |     |     |  |  +--Pseudoniphargus_carpalis
+       |  |                  |     |     |  +--| (100)
+       |  |                  |     |     |     +--Pseudoniphargus_grandimanus
+       |  |                  |     |  +--| (83)
+       |  |                  |     |  |  +--Pseudoniphargus_gomerae
+       |  |                  |     +--| (45)
+       |  |                  |        |        +--Pseudoniphargus_cupicola
+       |  |                  |        |     +--| (85)
+       |  |                  |        |     |  +--Pseudoniphargus_multidens
+       |  |                  |        |  +--| (60)
+       |  |                  |        |  |  +--Pseudoniphargus_salinus
+       |  |                  |        +--| (30)
+       |  |                  |           +--Pseudoniphargus_pedunculatus
+       |  |               +--| (81)
+       |  |               |  |     +-------Pseudoniphargus_mateusorum
+       |  |               |  +-----| (86)
+       |  |               |        +----------Pseudoniphargus_mercadali
+       |  |            +--| (48)
+       |  |            |  +----------------------Pseudoniphargus_italicus
+       |  |        +---| (61)
+       |  |        |   |                               +--Pseudoniphargus_branchiatus
+       |  |        |   |                       +-------| (100)
+       |  |        |   |                       |       +--Pseudoniphargus_gevi
+       |  |        |   |                    +--| (46)
+       |  |        |   |                    |  +-------------Pseudoniphargus_portosancti
+       |  |        |   |                 +--| (38)
+       |  |        |   |                 |  +---Pseudoniphargus_stocki
+       |  |        |   |              +--| (35)
+       |  |        |   |              |  |  +------------------Pseudoniphargus_grandis
+       |  |        |   |              |  +--| (66)
+       |  |        |   |              |     +--------Pseudoniphargus_morenoi
+       |  |        |   |           +--| (34)
+       |  |        |   |           |  |    +--Pseudoniphargus_longipes
+       |  |        |   |           |  +----| (98)
+       |  |        |   |           |       +-----Pseudoniphargus_ruffoi
+       |  |        |   |        +--| (25)
+       |  |        |   |        |  +-----------Pseudoniphargus_daviui
+       |  |        |   |     +--| (40)
+       |  |        |   |     |  |   +-----------Pseudoniphargus_latipes
+       |  |        |   |     |  +---| (72)
+       |  |        |   |     |      |     +------Pseudoniphargus_pedrerae
+       |  |        |   |     |      |  +--| (59)
+       |  |        |   |     |      |  |  +---------Pseudoniphargus_triasi
+       |  |        |   |     |      +--| (77)
+       |  |        |   |     |         +------------Pseudoniphargus_pityusensis
+       |  |        |   |  +--| (47)
+       |  |        |   |  |  |  +------------Pseudoniphargus_djemoi
+       |  |        |   |  |  +--| (54)
+       |  |        |   |  |     +------Pseudoniphargus_sorbasiensis
+       |  |        |   +--| (48)
+       |  |        |      +--------Pseudoniphargus_elongatus
+       |  |     +--| (66)
+       |  |     |  |           +---------------Pseudoniphargus_burgensis
+       |  |     |  |     +-----| (98)
+       |  |     |  |     |     +----------------Pseudoniphargus_guernicae
+       |  |     |  |  +--| (75)
+       |  |     |  |  |  +--------Pseudoniphargus_gorbeanus
+       |  |     |  +--| (94)
+       |  |     |     |     +---------------Pseudoniphargus_incantatus
+       |  |     |     +-----| (89)
+       |  |     |           +------------------Pseudoniphargus_jereanus
+       |  +-----| (98)
+       |        +---------Pseudoniphargus_unisexualis
+    +--| (96)
+    |  |          +------------------------Stygobromus_tenuis
+    |  +----------| (99)
+    |             +--------------------------------------Pseudocrangonyx_deureunensis
++---| (95)
+|   +----------------------------Gammarus_roeselii
+|
++--------------Niphargus_valachicus
+|
++-------------------------------------Calliopius_ezoensis
+
+
+Consensus tree in newick format: 
+
+((((Microniphargus_leruthi:0.2310463223,((((((Pseudoniphargus_associatus:0.0156619106,(((Pseudoniphargus_brevipedunculatus:0.0661815517,(Pseudoniphargus_carpalis:0.0219353914,Pseudoniphargus_grandimanus:0.0260122425)100:0.0347867137)94:0.0075523563,Pseudoniphargus_gomerae:0.0478435344)83:0.0040878968,(((Pseudoniphargus_cupicola:0.0460083107,Pseudoniphargus_multidens:0.0323708898)85:0.0070920349,Pseudoniphargus_salinus:0.0364448438)60:0.0100602362,Pseudoniphargus_pedunculatus:0.0228910642)30:0.0003295176)45:0.0231191238)98:0.0945346489,(Pseudoniphargus_mateusorum:0.1149819723,Pseudoniphargus_mercadali:0.1678505419)86:0.0902125082)81:0.0207970333,Pseudoniphargus_italicus:0.3354355268)48:0.0496073337,(((((((((Pseudoniphargus_branchiatus:0.0000023227,Pseudoniphargus_gevi:0.0000023700)100:0.1200189485,Pseudoniphargus_portosancti:0.2112090822)46:0.0227444717,Pseudoniphargus_stocki:0.0590967918)38:0.0286476909,(Pseudoniphargus_grandis:0.2695901095,Pseudoniphargus_morenoi:0.1374659398)66:0.0420889910)35:0.0397691395,(Pseudoniphargus_longipes:0.0559929862,Pseudoniphargus_ruffoi:0.0972558158)98:0.0790205755)34:0.0158489664,Pseudoniphargus_daviui:0.1742154847)25:0.0193983825,(Pseudoniphargus_latipes:0.1783740907,((Pseudoniphargus_pedrerae:0.1125332584,Pseudoniphargus_triasi:0.1493748661)59:0.0346341107,Pseudoniphargus_pityusensis:0.1906364588)77:0.0150784999)72:0.0651857353)40:0.0166325168,(Pseudoniphargus_djemoi:0.1867842734,Pseudoniphargus_sorbasiensis:0.1129774469)54:0.0381683565)47:0.0212979247,Pseudoniphargus_elongatus:0.1322890307)48:0.0128996726)61:0.0622837930,(((Pseudoniphargus_burgensis:0.2357970495,Pseudoniphargus_guernicae:0.2462227944)98:0.0914887549,Pseudoniphargus_gorbeanus:0.1380513713)75:0.0301108993,(Pseudoniphargus_incantatus:0.2328713866,Pseudoniphargus_jereanus:0.2743064936)89:0.0862817414)94:0.0364630070)66:0.0555242327,Pseudoniphargus_unisexualis:0.1535938420)98:0.0919095504)97:0.0474843561,(Stygobromus_tenuis:0.3618858079,Pseudocrangonyx_deureunensis:0.5665572402)99:0.1591032309)96:0.0553217873,Gammarus_roeselii:0.4168157554)95:0.0689358427,Niphargus_valachicus:0.2238606383,Calliopius_ezoensis:0.5438550775);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 01:21:42 2026
+Total CPU time used: 19.65186 seconds (0h:0m:19s)
+Total wall-clock time used: 20.00851107 seconds (0h:0m:20s)
+

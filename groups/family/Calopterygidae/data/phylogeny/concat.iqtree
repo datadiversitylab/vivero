@@ -1,0 +1,576 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 105 taxa with 5 partitions and 7454 total sites (53.3496% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	57	412	178	113	267	267	16S.fasta
+   2	DNA	22	1863	145	21	1799	1799	18S.fasta
+   3	DNA	44	3412	421	188	3013	3013	28S.fasta
+   4	DNA	87	1366	710	534	739	739	COI.fasta
+   5	DNA	79	401	192	117	250	250	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TVM+F+I+G4:16S.fasta,HKY+I:18S.fasta,GTR+F+R3:28S.fasta,GTR+F+I+R4:COI.fasta,K3Pu+I+R3:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TVM+F+I+G4        -3382.127    6784.254 + 3.03e-314    6784.802 + 3.23e-314    6824.464 + 1.48e-323
+   2  HKY+I             -3220.051    6446.101 + 3.03e-314    6446.114 + 3.23e-314    6462.691 + 1.48e-323
+   3  GTR+F+R3          -8863.159   17752.318 + 3.03e-314   17752.425 + 3.23e-314   17832.074 + 1.48e-323
+   4  GTR+F+I+R4       -18473.435   36978.871 + 3.03e-314   36979.274 + 3.23e-314   37062.385 + 1.48e-323
+   5  K3Pu+I+R3         -3974.832    7965.665 + 3.03e-314    7966.032 + 3.23e-314    7997.617 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TVM+F+I+G4     0.6773  TVM{1.19002,9.92402,2.60298,0.55}+F{0.288175,0.16175,0.228595,0.321479}+I{0.573232}+G4{1.07659}
+   2  HKY+F+I        0.0450  HKY{2.16414}+F{0.240054,0.241801,0.272561,0.245584}+I{0.930734}
+   3  GTR+F+R3       0.1686  GTR{0.895196,1.41844,1.41365,0.477299,3.63492}+F{0.219959,0.270859,0.311438,0.197744}+R3{0.537827,0.0126512,0.382706,0.878616,0.0794675,8.26683}
+   4  GTR+F+I+R4     4.5681  GTR{2.15739,10.9886,4.57477,1.57599,46.6129}+F{0.305383,0.199084,0.190116,0.305416}+I{0.420649}+R4{0.198445,0.0794352,0.224722,1.06847,0.111723,2.98847,0.0444608,9.22714}
+   5  K3Pu+F+I+R3    0.6878  K3Pu{1.99185,1.57411}+F{0.224981,0.262079,0.299719,0.213221}+I{0.511767}+R3{0.30968,0.764236,0.142257,2.91534,0.0362961,9.60443}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -37755.3987 (s.e. 865.7199)
+Unconstrained log-likelihood (without tree): -32487.3197
+Number of free parameters (#branches + #model parameters): 262
+Akaike information criterion (AIC) score: 76034.7973
+Corrected Akaike information criterion (AICc) score: 76053.9618
+Bayesian information criterion (BIC) score: 77846.9219
+
+Marginal log-likelihood of the tree: -46381.3359
+Marginal Akaike information criterion (mAIC) score: 93286.6719
+
+Total tree length (sum of branch lengths): 3.9579
+Sum of internal branch lengths: 1.2922 (32.6476% of tree length)
+
+WARNING: 6 near-zero internal branches (<0.0001) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Euphaea_formosa' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                           +-------Archineura_incarnata
+                        +--| (98)
+                        |  +------Psolodesmus_mandarinus
+                     +--| (78)
+                     |  |     +-----Echo_modesta
+                     |  |  +**| (46)
+                     |  |  |  |          +**Mnais_andersoni
+                     |  |  |  |       +--| (84)
+                     |  |  |  |       |  +----Mnais_gregoryi
+                     |  |  |  |  +----| (96)
+                     |  |  |  |  |    +--Mnais_yunosukei
+                     |  |  |  +--| (97)
+                     |  |  |     |     +--Mnais_costalis
+                     |  |  |     |  +--| (97)
+                     |  |  |     |  |  +--Mnais_pruinosa
+                     |  |  |     +--| (93)
+                     |  |  |        +----Mnais_mneme
+                     |  +--| (68)
+                     |     +-----------------Sapho_ciliata
+                  +--| (50)
+                  |  |             +--Sapho_bicolor
+                  |  |          +--| (92)
+                  |  |          |  +--Sapho_orichalcea
+                  |  |     +----| (97)
+                  |  |     |    +--Umma_cincta
+                  |  |  +--| (65)
+                  |  |  |  |     +----Vestalaria_smaragdina
+                  |  |  |  |  +--| (99)
+                  |  |  |  |  |  +---Vestalaria_vinnula
+                  |  |  |  +--| (91)
+                  |  |  |     |              +--Vestalis_amabilis
+                  |  |  |     |           +--| (100)
+                  |  |  |     |           |  +--Vestalis_amethystina
+                  |  |  |     |        +--| (100)
+                  |  |  |     |        |  +--Vestalis_amoena
+                  |  |  |     |     +--| (98)
+                  |  |  |     |     |  +----Vestalis_beryllae
+                  |  |  |     |  +--| (92)
+                  |  |  |     |  |  |         +--Vestalis_apicalis
+                  |  |  |     |  |  |  +------| (100)
+                  |  |  |     |  |  |  |      +--Vestalis_gracilis
+                  |  |  |     |  |  +--| (96)
+                  |  |  |     |  |     |  +**Vestalis_amaryllis
+                  |  |  |     |  |     +--| (100)
+                  |  |  |     |  |        +**Vestalis_atropha
+                  |  |  |     +--| (92)
+                  |  |  |        |  +--Umma_gumma
+                  |  |  |        +--| (98)
+                  |  |  |           +---------------Umma_saphirina
+                  |  +**| (43)
+                  |     +-----Vestalaria_velata
+               +--| (63)
+               |  |  +----------Phaon_camerunensis
+               |  +--| (58)
+               |     +---------Iridictyon_trebbaui
+            +--| (78)
+            |  |           +--Atrocalopteryx_atrata
+            |  |        +--| (98)
+            |  |        |  |     +--Atrocalopteryx_melli
+            |  |        |  |  +--| (85)
+            |  |        |  |  |  +--Matrona_corephaea
+            |  |        |  +--| (99)
+            |  |        |     |        +--Matrona_basilaris
+            |  |        |     |     +--| (100)
+            |  |        |     |     |  +--Matrona_cyanoptera
+            |  |        |     |  +--| (99)
+            |  |        |     |  |  +--Matrona_nigripectus
+            |  |        |     +--| (100)
+            |  |        |        +--Matrona_japonica
+            |  |     +--| (100)
+            |  |     |  +-------Atrocalopteryx_oberthueri
+            |  |  +--| (100)
+            |  |  |  |      +-----Neurobasis_ianthinipennis
+            |  |  |  +------| (100)
+            |  |  |         |  +----Neurobasis_longipes
+            |  |  |         +--| (100)
+            |  |  |            +--Neurobasis_chinensis
+            |  +--| (100)
+            |     |              +--Calopteryx_aequabilis
+            |     |           +--| (100)
+            |     |           |  +--Calopteryx_amata
+            |     |        +--| (98)
+            |     |        |  +----------------Calopteryx_dimidiata
+            |     |     +--| (99)
+            |     |     |  +------Calopteryx_maculata
+            |     |  +--| (42)
+            |     |  |  +-----Calopteryx_cornelia
+            |     +--| (100)
+            |        |     +---Calopteryx_haemorrhoidalis
+            |        |  +--| (53)
+            |        |  |  |   +**Calopteryx_japonica
+            |        |  |  +---| (80)
+            |        |  |      +--Calopteryx_exul
+            |        +--| (97)
+            |           |        +--Calopteryx_splendens
+            |           |     +--| (92)
+            |           |     |  +--Calopteryx_xanthostoma
+            |           |  +--| (92)
+            |           |  |  +--Calopteryx_samarcandica
+            |           +--| (82)
+            |              +--Calopteryx_virgo
+         +--| (87)
+         |  |         +---Caliphaea_confusa
+         |  |  +------| (100)
+         |  |  |      +---Caliphaea_consimilis
+         |  +--| (85)
+         |     |            +----Noguchiphaea_mattii
+         |     +------------| (100)
+         |                  +----Noguchiphaea_yoshikoae
+      +--| (99)
+      |  |                           +--Hetaerina_americana
+      |  |                      +----| (100)
+      |  |                      |    +--Hetaerina_calverti
+      |  |                   +--| (78)
+      |  |                   |  |  +--Hetaerina_cruentata
+      |  |                   |  +--| (100)
+      |  |                   |     +----Hetaerina_vulnerata
+      |  |                +--| (96)
+      |  |                |  +-------Hetaerina_rudis
+      |  |             +--| (93)
+      |  |             |  +-----Hetaerina_sempronia
+      |  |          +--| (80)
+      |  |          |  |                    +----Hetaerina_caja
+      |  |          |  |                 +--| (50)
+      |  |          |  |                 |  |        +--Mnesarete_drepane
+      |  |          |  |                 |  |     +--| (100)
+      |  |          |  |                 |  |     |  +--Mnesarete_hauxwelli
+      |  |          |  |                 |  |  +--| (65)
+      |  |          |  |                 |  |  |  |  +--Mnesarete_metallica
+      |  |          |  |                 |  |  |  +--| (64)
+      |  |          |  |                 |  |  |     +------Mnesarete_astrape
+      |  |          |  |                 |  +--| (63)
+      |  |          |  |                 |     +------Mnesarete_aenea
+      |  |          |  |              +--| (42)
+      |  |          |  |              |  +-----Hetaerina_charca
+      |  |          |  |           +--| (27)
+      |  |          |  |           |  |     +--Hetaerina_westfalli
+      |  |          |  |           |  |  +--| (82)
+      |  |          |  |           |  |  |  +--Hetaerina_amazonica
+      |  |          |  |           |  +--| (100)
+      |  |          |  |           |     |     +--Hetaerina_curvicauda
+      |  |          |  |           |     |  +--| (100)
+      |  |          |  |           |     |  |  +--Hetaerina_indeprensa
+      |  |          |  |           |     +--| (96)
+      |  |          |  |           |        +--Mnesarete_williamsoni
+      |  |          |  |        +--| (52)
+      |  |          |  |        |  +--Mnesarete_smaragdina
+      |  |          |  |     +--| (60)
+      |  |          |  |     |  |     +-----Hetaerina_fuscoguttata
+      |  |          |  |     |  |  +--| (65)
+      |  |          |  |     |  |  |  |     +--Hetaerina_duplex
+      |  |          |  |     |  |  |  |  +--| (81)
+      |  |          |  |     |  |  |  |  |  +--Hetaerina_longipes
+      |  |          |  |     |  |  |  +--| (66)
+      |  |          |  |     |  |  |     |  +----Hetaerina_proxima
+      |  |          |  |     |  |  |     +**| (39)
+      |  |          |  |     |  |  |        |     +**Mnesarete_pudica
+      |  |          |  |     |  |  |        +-----| (100)
+      |  |          |  |     |  |  |              +--Mnesarete_fuscibasis
+      |  |          |  |     |  +--| (58)
+      |  |          |  |     |     +------Hetaerina_miniata
+      |  |          |  |  +--| (55)
+      |  |          |  |  |  |     +--Hetaerina_laesa
+      |  |          |  |  |  |  +--| (59)
+      |  |          |  |  |  |  |  |           +--Hetaerina_sanguinea
+      |  |          |  |  |  |  |  |        +**| (90)
+      |  |          |  |  |  |  |  |        |  +--Hetaerina_auripennis
+      |  |          |  |  |  |  |  |     +**| (34)
+      |  |          |  |  |  |  |  |     |  +-----Hetaerina_moribunda
+      |  |          |  |  |  |  |  |  +**| (36)
+      |  |          |  |  |  |  |  |  |  |  +---Mnesarete_guttifera
+      |  |          |  |  |  |  |  |  |  +--| (100)
+      |  |          |  |  |  |  |  |  |     +**Mnesarete_rhopalon
+      |  |          |  |  |  |  |  +--| (56)
+      |  |          |  |  |  |  |     +--Hetaerina_gallardi
+      |  |          |  |  |  +--| (61)
+      |  |          |  |  |     +--Hetaerina_rosea
+      |  |          |  +--| (98)
+      |  |          |     |  +--Mnesarete_cupraea
+      |  |          |     +--| (68)
+      |  |          |        |  +**Mnesarete_fulgida
+      |  |          |        +--| (81)
+      |  |          |           +**Mnesarete_devillei
+      |  +----------| (100)
+      |             |             +------Hetaerina_capitalis
+      |             |          +--| (92)
+      |             |          |  +---Hetaerina_majuscula
+      |             |       +--| (70)
+      |             |       |  |     +-----------------------Hetaerina_occisa
+      |             |       |  |  +--| (68)
+      |             |       |  |  |  +-------Hetaerina_pilula
+      |             |       |  +--| (70)
+      |             |       |     +**Hetaerina_infecta
+      |             |  +----| (88)
+      |             |  |    +----------Hetaerina_titia
+      |             +--| (85)
+      |                |      +--Ormenophlebia_imperatrix
+      |                +------| (100)
+      |                       +--Ormenophlebia_saltuum
+   +--| (94)
+   |  |  +------------Mesopodagrion_tibetanum
+   |  +--| (93)
+   |     +--------------------Labidiosticta_vallisi
++--| (47)
+|  +----------------------------Rhinocypha_tincta
+|
++---------Argiolestes_tuberculiferus
+|
++-------------Euphaea_formosa
+
+Tree in newick format:
+
+((((((((((Archineura_incarnata:0.0457758992,Psolodesmus_mandarinus:0.0384950356)98:0.0163546266,((Echo_modesta:0.0346653183,(((Mnais_andersoni:0.0000021284,Mnais_gregoryi:0.0319092981)84:0.0010923960,Mnais_yunosukei:0.0019530332)96:0.0301685805,((Mnais_costalis:0.0035795795,Mnais_pruinosa:0.0006299819)97:0.0177967428,Mnais_mneme:0.0318146627)93:0.0076637585)97:0.0087717856)46:0.0000021224,Sapho_ciliata:0.0999008796)68:0.0054308510)78:0.0213574384,((((Sapho_bicolor:0.0207716744,Sapho_orichalcea:0.0051390682)92:0.0108812655,Umma_cincta:0.0078037002)97:0.0315347896,((Vestalaria_smaragdina:0.0294720385,Vestalaria_vinnula:0.0249122107)99:0.0193089384,(((((Vestalis_amabilis:0.0079745841,Vestalis_amethystina:0.0068136547)100:0.0165501534,Vestalis_amoena:0.0158208594)100:0.0150676331,Vestalis_beryllae:0.0278144202)98:0.0174744535,((Vestalis_apicalis:0.0010049511,Vestalis_gracilis:0.0012343714)100:0.0411790610,(Vestalis_amaryllis:0.0000010051,Vestalis_atropha:0.0000010051)100:0.0122796804)96:0.0188127611)92:0.0097986369,(Umma_gumma:0.0204810081,Umma_saphirina:0.0880897555)98:0.0191201859)92:0.0071443281)91:0.0111847676)65:0.0058842501,Vestalaria_velata:0.0357138771)43:0.0000020116)50:0.0032436537,(Phaon_camerunensis:0.0649197551,Iridictyon_trebbaui:0.0594668378)58:0.0091354029)63:0.0021635587,((((Atrocalopteryx_atrata:0.0193201378,((Atrocalopteryx_melli:0.0182567447,Matrona_corephaea:0.0112316974)85:0.0042311531,(((Matrona_basilaris:0.0023826469,Matrona_cyanoptera:0.0025404853)100:0.0054947946,Matrona_nigripectus:0.0037078042)99:0.0032133525,Matrona_japonica:0.0128834780)100:0.0086213857)99:0.0074868924)98:0.0031629686,Atrocalopteryx_oberthueri:0.0480023130)100:0.0153743608,(Neurobasis_ianthinipennis:0.0327403016,(Neurobasis_longipes:0.0285330479,Neurobasis_chinensis:0.0206605387)100:0.0208816798)100:0.0408528570)100:0.0048146506,(((((Calopteryx_aequabilis:0.0083132890,Calopteryx_amata:0.0022506177)100:0.0181983725,Calopteryx_dimidiata:0.0933698245)98:0.0017466758,Calopteryx_maculata:0.0404057456)99:0.0149464168,Calopteryx_cornelia:0.0375618394)42:0.0080377886,((Calopteryx_haemorrhoidalis:0.0264224479,(Calopteryx_japonica:0.0000025724,Calopteryx_exul:0.0134658752)80:0.0234027738)53:0.0021435862,(((Calopteryx_splendens:0.0005622125,Calopteryx_xanthostoma:0.0002968526)92:0.0021466216,Calopteryx_samarcandica:0.0085304938)92:0.0123005227,Calopteryx_virgo:0.0207436424)82:0.0027801075)97:0.0165448742)100:0.0132625244)100:0.0155241340)78:0.0088639227,((Caliphaea_confusa:0.0244675109,Caliphaea_consimilis:0.0241786033)100:0.0405041182,(Noguchiphaea_mattii:0.0301989466,Noguchiphaea_yoshikoae:0.0301172555)100:0.0746101256)85:0.0124517303)87:0.0033385414,((((((Hetaerina_americana:0.0100657215,Hetaerina_calverti:0.0097539095)100:0.0297685098,(Hetaerina_cruentata:0.0192724466,Hetaerina_vulnerata:0.0278245091)100:0.0145290518)78:0.0041136200,Hetaerina_rudis:0.0439232894)96:0.0081024969,Hetaerina_sempronia:0.0354917817)93:0.0041501394,(((((((Hetaerina_caja:0.0287406170,(((Mnesarete_drepane:0.0025193664,Mnesarete_hauxwelli:0.0013663529)100:0.0123850137,(Mnesarete_metallica:0.0069747891,Mnesarete_astrape:0.0401501039)64:0.0037250573)65:0.0190902469,Mnesarete_aenea:0.0395121696)63:0.0097760365)50:0.0049226324,Hetaerina_charca:0.0338740734)42:0.0032208707,((Hetaerina_westfalli:0.0033604991,Hetaerina_amazonica:0.0040894445)82:0.0065780904,((Hetaerina_curvicauda:0.0003784391,Hetaerina_indeprensa:0.0022637637)100:0.0171395168,Mnesarete_williamsoni:0.0069467770)96:0.0058439559)100:0.0206288262)27:0.0006153725,Mnesarete_smaragdina:0.0139540443)52:0.0030801714,((Hetaerina_fuscoguttata:0.0378095984,((Hetaerina_duplex:0.0195593332,Hetaerina_longipes:0.0127918861)81:0.0069029109,(Hetaerina_proxima:0.0272182544,(Mnesarete_pudica:0.0000022405,Mnesarete_fuscibasis:0.0041797679)100:0.0333170099)39:0.0000020204)66:0.0055333720)65:0.0026348357,Hetaerina_miniata:0.0430055848)58:0.0023556076)60:0.0059608116,((Hetaerina_laesa:0.0059765891,((((Hetaerina_sanguinea:0.0008871747,Hetaerina_auripennis:0.0021456025)90:0.0000028017,Hetaerina_moribunda:0.0366857556)34:0.0000027713,(Mnesarete_guttifera:0.0251017343,Mnesarete_rhopalon:0.0000010051)100:0.0209120099)36:0.0000021808,Hetaerina_gallardi:0.0046693504)56:0.0015294315)59:0.0061063786,Hetaerina_rosea:0.0046609812)61:0.0144378784)55:0.0031595566,(Mnesarete_cupraea:0.0062263264,(Mnesarete_fulgida:0.0000023064,Mnesarete_devillei:0.0000022092)81:0.0034996859)68:0.0207889599)98:0.0190639887)80:0.0024074241,((((Hetaerina_capitalis:0.0389101193,Hetaerina_majuscula:0.0244726574)92:0.0019265870,((Hetaerina_occisa:0.1338149621,Hetaerina_pilula:0.0482445749)68:0.0085919019,Hetaerina_infecta:0.0000020531)70:0.0171169384)70:0.0085465936,Hetaerina_titia:0.0634860588)88:0.0325071524,(Ormenophlebia_imperatrix:0.0131776889,Ormenophlebia_saltuum:0.0079641725)100:0.0429035046)85:0.0141767532)100:0.0639526789)99:0.0164918119,(Mesopodagrion_tibetanum:0.0750561383,Labidiosticta_vallisi:0.1162975490)93:0.0100280924)94:0.0172526289,Rhinocypha_tincta:0.1612066006)47:0.0138301698,Argiolestes_tuberculiferus:0.0580055073,Euphaea_formosa:0.0806610631);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -37756.067044
+Robinson-Foulds distance between ML tree and consensus tree: 8
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                           +-------Archineura_incarnata
+                        +--| (98)
+                        |  +------Psolodesmus_mandarinus
+                     +--| (78)
+                     |  |     +-----Echo_modesta
+                     |  |  +--| (46)
+                     |  |  |  |          +--Mnais_andersoni
+                     |  |  |  |       +--| (84)
+                     |  |  |  |       |  +----Mnais_gregoryi
+                     |  |  |  |  +----| (96)
+                     |  |  |  |  |    +--Mnais_yunosukei
+                     |  |  |  +--| (97)
+                     |  |  |     |     +--Mnais_costalis
+                     |  |  |     |  +--| (97)
+                     |  |  |     |  |  +--Mnais_pruinosa
+                     |  |  |     +--| (93)
+                     |  |  |        +----Mnais_mneme
+                     |  +--| (68)
+                     |     +-----------------Sapho_ciliata
+                  +--| (50)
+                  |  |             +--Sapho_bicolor
+                  |  |          +--| (92)
+                  |  |          |  +--Sapho_orichalcea
+                  |  |     +----| (97)
+                  |  |     |    +--Umma_cincta
+                  |  |  +--| (65)
+                  |  |  |  |     +----Vestalaria_smaragdina
+                  |  |  |  |  +--| (99)
+                  |  |  |  |  |  +---Vestalaria_vinnula
+                  |  |  |  +--| (91)
+                  |  |  |     |              +--Vestalis_amabilis
+                  |  |  |     |           +--| (100)
+                  |  |  |     |           |  +--Vestalis_amethystina
+                  |  |  |     |        +--| (100)
+                  |  |  |     |        |  +--Vestalis_amoena
+                  |  |  |     |     +--| (98)
+                  |  |  |     |     |  +----Vestalis_beryllae
+                  |  |  |     |  +--| (92)
+                  |  |  |     |  |  |         +--Vestalis_apicalis
+                  |  |  |     |  |  |  +------| (100)
+                  |  |  |     |  |  |  |      +--Vestalis_gracilis
+                  |  |  |     |  |  +--| (96)
+                  |  |  |     |  |     |  +--Vestalis_amaryllis
+                  |  |  |     |  |     +--| (100)
+                  |  |  |     |  |        +--Vestalis_atropha
+                  |  |  |     +--| (92)
+                  |  |  |        |  +--Umma_gumma
+                  |  |  |        +--| (98)
+                  |  |  |           +---------------Umma_saphirina
+                  |  +--| (43)
+                  |     +-----Vestalaria_velata
+               +--| (63)
+               |  |  +----------Phaon_camerunensis
+               |  +--| (58)
+               |     +---------Iridictyon_trebbaui
+            +--| (78)
+            |  |           +--Atrocalopteryx_atrata
+            |  |        +--| (98)
+            |  |        |  |     +--Atrocalopteryx_melli
+            |  |        |  |  +--| (85)
+            |  |        |  |  |  +--Matrona_corephaea
+            |  |        |  +--| (99)
+            |  |        |     |        +--Matrona_basilaris
+            |  |        |     |     +--| (100)
+            |  |        |     |     |  +--Matrona_cyanoptera
+            |  |        |     |  +--| (99)
+            |  |        |     |  |  +--Matrona_nigripectus
+            |  |        |     +--| (100)
+            |  |        |        +--Matrona_japonica
+            |  |     +--| (100)
+            |  |     |  +-------Atrocalopteryx_oberthueri
+            |  |  +--| (100)
+            |  |  |  |      +----Neurobasis_ianthinipennis
+            |  |  |  +------| (100)
+            |  |  |         |  +----Neurobasis_longipes
+            |  |  |         +--| (100)
+            |  |  |            +--Neurobasis_chinensis
+            |  +--| (100)
+            |     |           +--Calopteryx_aequabilis
+            |     |        +--| (100)
+            |     |        |  +--Calopteryx_amata
+            |     |     +--| (98)
+            |     |     |  +---------------Calopteryx_dimidiata
+            |     |  +--| (99)
+            |     |  |  +------Calopteryx_maculata
+            |     +--| (100)
+            |        |  +------Calopteryx_cornelia
+            |        +--| (58)
+            |           |     +---Calopteryx_haemorrhoidalis
+            |           |  +--| (53)
+            |           |  |  |   +--Calopteryx_japonica
+            |           |  |  +---| (80)
+            |           |  |      +--Calopteryx_exul
+            |           +--| (97)
+            |              |        +--Calopteryx_splendens
+            |              |     +--| (92)
+            |              |     |  +--Calopteryx_xanthostoma
+            |              |  +--| (92)
+            |              |  |  +--Calopteryx_samarcandica
+            |              +--| (82)
+            |                 +--Calopteryx_virgo
+         +--| (87)
+         |  |         +---Caliphaea_confusa
+         |  |  +------| (100)
+         |  |  |      +---Caliphaea_consimilis
+         |  +--| (85)
+         |     |            +----Noguchiphaea_mattii
+         |     +------------| (100)
+         |                  +----Noguchiphaea_yoshikoae
+      +--| (99)
+      |  |                           +--Hetaerina_americana
+      |  |                      +----| (100)
+      |  |                      |    +--Hetaerina_calverti
+      |  |                   +--| (78)
+      |  |                   |  |  +--Hetaerina_cruentata
+      |  |                   |  +--| (100)
+      |  |                   |     +----Hetaerina_vulnerata
+      |  |                +--| (96)
+      |  |                |  +-------Hetaerina_rudis
+      |  |             +--| (93)
+      |  |             |  +-----Hetaerina_sempronia
+      |  |          +--| (80)
+      |  |          |  |                    +----Hetaerina_caja
+      |  |          |  |                 +--| (50)
+      |  |          |  |                 |  |        +--Mnesarete_drepane
+      |  |          |  |                 |  |     +--| (100)
+      |  |          |  |                 |  |     |  +--Mnesarete_hauxwelli
+      |  |          |  |                 |  |  +--| (65)
+      |  |          |  |                 |  |  |  |  +--Mnesarete_metallica
+      |  |          |  |                 |  |  |  +--| (64)
+      |  |          |  |                 |  |  |     +------Mnesarete_astrape
+      |  |          |  |                 |  +--| (63)
+      |  |          |  |                 |     +------Mnesarete_aenea
+      |  |          |  |              +--| (42)
+      |  |          |  |              |  +-----Hetaerina_charca
+      |  |          |  |           +--| (28)
+      |  |          |  |           |  +--Mnesarete_smaragdina
+      |  |          |  |        +--| (52)
+      |  |          |  |        |  |     +--Hetaerina_westfalli
+      |  |          |  |        |  |  +--| (82)
+      |  |          |  |        |  |  |  +--Hetaerina_amazonica
+      |  |          |  |        |  +--| (100)
+      |  |          |  |        |     |     +--Hetaerina_curvicauda
+      |  |          |  |        |     |  +--| (100)
+      |  |          |  |        |     |  |  +--Hetaerina_indeprensa
+      |  |          |  |        |     +--| (96)
+      |  |          |  |        |        +--Mnesarete_williamsoni
+      |  |          |  |     +--| (60)
+      |  |          |  |     |  |     +-----Hetaerina_fuscoguttata
+      |  |          |  |     |  |  +--| (65)
+      |  |          |  |     |  |  |  |        +--Hetaerina_duplex
+      |  |          |  |     |  |  |  |     +--| (81)
+      |  |          |  |     |  |  |  |     |  +--Hetaerina_longipes
+      |  |          |  |     |  |  |  |  +--| (40)
+      |  |          |  |     |  |  |  |  |  +---Hetaerina_proxima
+      |  |          |  |     |  |  |  +--| (66)
+      |  |          |  |     |  |  |     |     +--Mnesarete_pudica
+      |  |          |  |     |  |  |     +-----| (100)
+      |  |          |  |     |  |  |           +--Mnesarete_fuscibasis
+      |  |          |  |     |  +--| (58)
+      |  |          |  |     |     +------Hetaerina_miniata
+      |  |          |  |  +--| (55)
+      |  |          |  |  |  |     +--Hetaerina_laesa
+      |  |          |  |  |  |  +--| (59)
+      |  |          |  |  |  |  |  |           +--Hetaerina_sanguinea
+      |  |          |  |  |  |  |  |        +--| (90)
+      |  |          |  |  |  |  |  |        |  +--Hetaerina_auripennis
+      |  |          |  |  |  |  |  |     +--| (34)
+      |  |          |  |  |  |  |  |     |  +-----Hetaerina_moribunda
+      |  |          |  |  |  |  |  |  +--| (36)
+      |  |          |  |  |  |  |  |  |  |  +---Mnesarete_guttifera
+      |  |          |  |  |  |  |  |  |  +--| (100)
+      |  |          |  |  |  |  |  |  |     +--Mnesarete_rhopalon
+      |  |          |  |  |  |  |  +--| (56)
+      |  |          |  |  |  |  |     +--Hetaerina_gallardi
+      |  |          |  |  |  +--| (61)
+      |  |          |  |  |     +--Hetaerina_rosea
+      |  |          |  +--| (98)
+      |  |          |     |  +--Mnesarete_cupraea
+      |  |          |     +--| (68)
+      |  |          |        |  +--Mnesarete_fulgida
+      |  |          |        +--| (81)
+      |  |          |           +--Mnesarete_devillei
+      |  +----------| (100)
+      |             |             +------Hetaerina_capitalis
+      |             |          +--| (92)
+      |             |          |  +---Hetaerina_majuscula
+      |             |       +--| (70)
+      |             |       |  |     +-----------------------Hetaerina_occisa
+      |             |       |  |  +--| (68)
+      |             |       |  |  |  +-------Hetaerina_pilula
+      |             |       |  +--| (70)
+      |             |       |     +--Hetaerina_infecta
+      |             |  +----| (88)
+      |             |  |    +----------Hetaerina_titia
+      |             +--| (85)
+      |                |      +--Ormenophlebia_imperatrix
+      |                +------| (100)
+      |                       +--Ormenophlebia_saltuum
+   +--| (94)
+   |  |  +------------Mesopodagrion_tibetanum
+   |  +--| (93)
+   |     +--------------------Labidiosticta_vallisi
++--| (53)
+|  +----------Argiolestes_tuberculiferus
+|
++---------------------------Rhinocypha_tincta
+|
++-------------Euphaea_formosa
+
+
+Consensus tree in newick format: 
+
+((((((((((Archineura_incarnata:0.0456201979,Psolodesmus_mandarinus:0.0385583003)98:0.0167528204,((Echo_modesta:0.0346725392,(((Mnais_andersoni:0.0000020401,Mnais_gregoryi:0.0319525220)84:0.0010596933,Mnais_yunosukei:0.0019889873)96:0.0300931716,((Mnais_costalis:0.0035624187,Mnais_pruinosa:0.0006255199)97:0.0178029331,Mnais_mneme:0.0318020397)93:0.0076908495)97:0.0086912924)46:0.0000028750,Sapho_ciliata:0.1000383859)68:0.0051981705)78:0.0212720419,((((Sapho_bicolor:0.0204567956,Sapho_orichalcea:0.0050974598)92:0.0107017456,Umma_cincta:0.0083281369)97:0.0317957200,((Vestalaria_smaragdina:0.0295094852,Vestalaria_vinnula:0.0246519517)99:0.0194214883,(((((Vestalis_amabilis:0.0079376784,Vestalis_amethystina:0.0067730015)100:0.0167947210,Vestalis_amoena:0.0155095371)100:0.0149028209,Vestalis_beryllae:0.0278936909)98:0.0174732794,((Vestalis_apicalis:0.0010046445,Vestalis_gracilis:0.0012311845)100:0.0411805827,(Vestalis_amaryllis:0.0000022213,Vestalis_atropha:0.0000022213)100:0.0123087219)96:0.0188278352)92:0.0097209553,(Umma_gumma:0.0205859301,Umma_saphirina:0.0885554810)98:0.0193077309)92:0.0070672778)91:0.0112656037)65:0.0057319384,Vestalaria_velata:0.0357825284)43:0.0000021994)50:0.0031056218,(Phaon_camerunensis:0.0651349193,Iridictyon_trebbaui:0.0599955284)58:0.0100469049)63:0.0022446105,((((Atrocalopteryx_atrata:0.0193630355,((Atrocalopteryx_melli:0.0183203301,Matrona_corephaea:0.0110616973)85:0.0041530486,(((Matrona_basilaris:0.0023675840,Matrona_cyanoptera:0.0025322458)100:0.0054152440,Matrona_nigripectus:0.0037434457)99:0.0032394524,Matrona_japonica:0.0128482089)100:0.0085917932)99:0.0073971469)98:0.0031508365,Atrocalopteryx_oberthueri:0.0481643190)100:0.0153957148,(Neurobasis_ianthinipennis:0.0325910920,(Neurobasis_longipes:0.0280737428,Neurobasis_chinensis:0.0210382638)100:0.0211917424)100:0.0412396819)100:0.0057327788,((((Calopteryx_aequabilis:0.0083114638,Calopteryx_amata:0.0021796258)100:0.0191595907,Calopteryx_dimidiata:0.0922329430)98:0.0014335912,Calopteryx_maculata:0.0398918424)99:0.0187960463,(Calopteryx_cornelia:0.0387341363,((Calopteryx_haemorrhoidalis:0.0265590256,(Calopteryx_japonica:0.0000028236,Calopteryx_exul:0.0134907970)80:0.0231302371)53:0.0021445259,(((Calopteryx_splendens:0.0005571615,Calopteryx_xanthostoma:0.0002947623)92:0.0021915595,Calopteryx_samarcandica:0.0084316674)92:0.0122752031,Calopteryx_virgo:0.0207213684)82:0.0029401327)97:0.0160496902)58:0.0047265227)100:0.0131071474)100:0.0149742281)78:0.0089227688,((Caliphaea_confusa:0.0243903646,Caliphaea_consimilis:0.0243985171)100:0.0405944741,(Noguchiphaea_mattii:0.0307318669,Noguchiphaea_yoshikoae:0.0295825800)100:0.0753474722)85:0.0117579913)87:0.0036472655,((((((Hetaerina_americana:0.0100557823,Hetaerina_calverti:0.0097053797)100:0.0297954912,(Hetaerina_cruentata:0.0193253574,Hetaerina_vulnerata:0.0277108808)100:0.0145194061)78:0.0040863915,Hetaerina_rudis:0.0437918547)96:0.0081085607,Hetaerina_sempronia:0.0355566992)93:0.0041829454,(((((((Hetaerina_caja:0.0288156048,(((Mnesarete_drepane:0.0025251565,Mnesarete_hauxwelli:0.0013713263)100:0.0124308722,(Mnesarete_metallica:0.0069812835,Mnesarete_astrape:0.0401766343)64:0.0037238305)65:0.0191265780,Mnesarete_aenea:0.0395645625)63:0.0097706574)50:0.0049605858,Hetaerina_charca:0.0339435990)42:0.0000131651,Mnesarete_smaragdina:0.0104738585)28:0.0032316922,((Hetaerina_westfalli:0.0033764140,Hetaerina_amazonica:0.0040876656)82:0.0065712599,((Hetaerina_curvicauda:0.0003662768,Hetaerina_indeprensa:0.0022530344)100:0.0172963200,Mnesarete_williamsoni:0.0069467773)96:0.0059028406)100:0.0207391646)52:0.0034995602,((Hetaerina_fuscoguttata:0.0378742295,(((Hetaerina_duplex:0.0195025486,Hetaerina_longipes:0.0128419169)81:0.0068846598,Hetaerina_proxima:0.0272515225)40:0.0000023859,(Mnesarete_pudica:0.0000028482,Mnesarete_fuscibasis:0.0041838725)100:0.0333287526)66:0.0055269760)65:0.0026208508,Hetaerina_miniata:0.0430822447)58:0.0023568401)60:0.0059231405,((Hetaerina_laesa:0.0059452790,((((Hetaerina_sanguinea:0.0008823375,Hetaerina_auripennis:0.0021321100)90:0.0000024834,Hetaerina_moribunda:0.0367251912)34:0.0000021021,(Mnesarete_guttifera:0.0251280047,Mnesarete_rhopalon:0.0000022213)100:0.0209328045)36:0.0000024275,Hetaerina_gallardi:0.0047065099)56:0.0015274901)59:0.0061075345,Hetaerina_rosea:0.0046233670)61:0.0144260693)55:0.0031726062,(Mnesarete_cupraea:0.0061921029,(Mnesarete_fulgida:0.0000024099,Mnesarete_devillei:0.0000022213)81:0.0034927238)68:0.0206903589)98:0.0189991843)80:0.0026217120,((((Hetaerina_capitalis:0.0390703733,Hetaerina_majuscula:0.0244777809)92:0.0019674905,((Hetaerina_occisa:0.1337058991,Hetaerina_pilula:0.0484575240)68:0.0086734835,Hetaerina_infecta:0.0000028448)70:0.0171999971)70:0.0084659235,Hetaerina_titia:0.0635927569)88:0.0326137047,(Ormenophlebia_imperatrix:0.0131994746,Ormenophlebia_saltuum:0.0079844359)100:0.0430624629)85:0.0141461128)100:0.0633729149)99:0.0171743632,(Mesopodagrion_tibetanum:0.0764331602,Labidiosticta_vallisi:0.1158281988)93:0.0087845046)94:0.0182692922,Argiolestes_tuberculiferus:0.0612720769)53:0.0144883949,Rhinocypha_tincta:0.1582769511,Euphaea_formosa:0.0787702631);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Wed Dec 30 21:54:17 2026
+Total CPU time used: 282.538848 seconds (0h:4m:42s)
+Total wall-clock time used: 287.5248559 seconds (0h:4m:47s)
+

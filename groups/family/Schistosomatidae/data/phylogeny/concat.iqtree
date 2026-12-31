@@ -1,0 +1,393 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 59 taxa with 5 partitions and 8104 total sites (27.5365% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	44	1854	881	510	920	920	18S.fasta
+   2	DNA	51	3718	2164	1094	1051	1051	28S.fasta
+   3	DNA	57	480	325	227	209	209	COI.fasta
+   4	DNA	39	656	558	276	143	143	ITS.fasta
+   5	DNA	16	1396	976	638	413	413	ND1.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TN+I+R3:18S.fasta,TN+F+R3:28S.fasta,GTR+F+I+R3:COI.fasta,TPM3+G4:ITS.fasta,HKY+F+R3:ND1.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TN+I+R3          -11285.878   22587.757 + 3.01e-314   22587.835 + 3.23e-314   22631.958 + 1.48e-323
+   2  TN+F+R3          -25951.016   51922.033 + 3.01e-314   51922.092 + 3.23e-314   51984.242 + 1.48e-323
+   3  GTR+F+I+R3        -8695.215   17418.429 + 3.01e-314   17419.332 + 3.23e-314   17476.862 + 1.48e-323
+   4  TPM3+G4           -5874.759   11757.518 + 3.01e-314   11757.579 + 3.23e-314   11775.463 + 1.48e-323
+   5  HKY+F+R3         -11380.957   22779.913 + 3.01e-314   22780.043 + 3.23e-314   22827.086 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TN+F+I+R3      0.0767  TN{2.09284,3.81014}+F{0.244019,0.214931,0.280642,0.260408}+I{0.328342}+R3{0.545153,0.369942,0.103824,3.4051,0.0226816,19.6104}
+   2  TN+F+R3        0.1539  TN{1.94629,3.057}+F{0.236394,0.216339,0.298988,0.248279}+R3{0.772638,0.287041,0.151961,1.48898,0.0754003,7.32031}
+   3  GTR+F+I+R3     2.0644  GTR{0.204908,8.43828,2.49013,0.958486,1.89332}+F{0.217125,0.174649,0.263971,0.344255}+I{0.38533}+R3{0.293277,0.0288523,0.131427,1.09493,0.189966,4.46203}
+   4  TPM3+G4        0.5769  TPM3{0.586136,1.709}+FQ+G4{0.556011}
+   5  HKY+F+R3       4.3125  HKY{2.29376}+F{0.262379,0.171685,0.212218,0.353717}+R3{0.287236,0.00760221,0.314976,0.776917,0.397788,1.89324}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -63032.8691 (s.e. 716.9459)
+Unconstrained log-likelihood (without tree): -52909.5621
+Number of free parameters (#branches + #model parameters): 162
+Akaike information criterion (AIC) score: 126389.7382
+Corrected Akaike information criterion (AICc) score: 126396.3888
+Bayesian information criterion (BIC) score: 127523.7565
+
+Marginal log-likelihood of the tree: -69161.9847
+Marginal Akaike information criterion (mAIC) score: 138647.9694
+
+Total tree length (sum of branch lengths): 49.8563
+Sum of internal branch lengths: 11.7974 (23.6628% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0001) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+WARNING: 1 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon 'Edwardsia_timida' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                           +--Allobilharzia_visceralis
+                                        +--| (99)
+                                        |  +--Anserobilharzia_brantae
+                                     +--| (69)
+                                     |  +--Gigantobilharzia_ensenadensis
+                                  +--| (62)
+                                  |  |           +--Trichobilharzia_ocellata
+                                  |  |        +--| (100)
+                                  |  |        |  +--Trichobilharzia_szidati
+                                  |  |     +--| (50)
+                                  |  |     |  +--Trichobilharzia_anseri
+                                  |  |  +--| (49)
+                                  |  |  |  |     +--Trichobilharzia_physellae
+                                  |  |  |  |  +--| (82)
+                                  |  |  |  |  |  |     +--Trichobilharzia_querquedulae
+                                  |  |  |  |  |  |  +--| (96)
+                                  |  |  |  |  |  |  |  +--Trichobilharzia_franki
+                                  |  |  |  |  |  +--| (80)
+                                  |  |  |  |  |     +--Trichobilharzia_mergi
+                                  |  |  |  +--| (96)
+                                  |  |  |     |  +**Trichobilharzia_regenti
+                                  |  |  |     +--| (100)
+                                  |  |  |        +--Trichobilharzia_australis
+                                  |  +--| (99)
+                                  |     +--Trichobilharzia_stagnicolae
+                               +--| (96)
+                               |  |           +--Dendritobilharzia_pulverulenta
+                               |  |        +--| (80)
+                               |  |        |  |  +--Gigantobilharzia_huronensis
+                               |  |        |  +--| (87)
+                               |  |        |     +--Nasusbilharzia_melancorhypha
+                               |  |     +**| (45)
+                               |  |     |  +--Trichobilharzia_filiformis
+                               |  |  +--| (81)
+                               |  |  |  +--Gigantobilharzia_melanoidis
+                               |  +--| (78)
+                               |     +--Gigantobilharzia_patagonensis
+                            +--| (100)
+                            |  +--Bilharziella_polonica
+                         +--| (65)
+                         |  |  +--Heterobilharzia_americana
+                         |  +--| (100)
+                         |     +--Schistosomatium_douthitti
+                      +--| (49)
+                      |  +--Macrobilharzia_macrobilharzia
+                   +--| (75)
+                   |  |     +--Bivitellobilharzia_nairi
+                   |  |  +--| (98)
+                   |  |  |  +--Bivitellobilharzia_loxodontae
+                   |  +--| (79)
+                   |     |                                   +--Schistosoma_bovis
+                   |     |                                +--| (84)
+                   |     |                                |  +--Schistosoma_curassoni
+                   |     |                             +--| (87)
+                   |     |                             |  |  +--Schistosoma_guineensis
+                   |     |                             |  +--| (60)
+                   |     |                             |     +--Schistosoma_haematobium
+                   |     |                          +--| (84)
+                   |     |                          |  +--Schistosoma_intercalatum
+                   |     |                       +--| (100)
+                   |     |                       |  |  +--Schistosoma_leiperi
+                   |     |                       |  +--| (80)
+                   |     |                       |     +--Schistosoma_mattheei
+                   |     |                    +--| (99)
+                   |     |                    |  +--Schistosoma_margrebowiei
+                   |     |                 +--| (87)
+                   |     |                 |  |  +--Schistosoma_indicum
+                   |     |                 |  +--| (100)
+                   |     |                 |     |  +--Schistosoma_spindale
+                   |     |                 |     +--| (100)
+                   |     |                 |        +--Schistosoma_spindalis
+                   |     |              +--| (98)
+                   |     |              |  +--Schistosoma_nasale
+                   |     |           +--| (100)
+                   |     |           |  |  +--Schistosoma_mansoni
+                   |     |           |  +--| (100)
+                   |     |           |     +--Schistosoma_rodhaini
+                   |     |        +--| (93)
+                   |     |        |  +--Schistosoma_incognitum
+                   |     |     +--| (98)
+                   |     |     |  +--Schistosoma_turkestanicum
+                   |     |  +--| (96)
+                   |     |  |  |  +--Schistosoma_hippopotami
+                   |     |  |  +--| (96)
+                   |     |  |     +--Schistosoma_edwardiense
+                   |     +--| (100)
+                   |        |     +--Schistosoma_japonicum
+                   |        |  +--| (100)
+                   |        |  |  |  +--Schistosoma_malayensis
+                   |        |  |  +--| (100)
+                   |        |  |     +--Schistosoma_mekongi
+                   |        +--| (100)
+                   |           |  +--Schistosoma_ovuncatum
+                   |           +--| (100)
+                   |              +--Schistosoma_sinensium
+                +--| (85)
+                |  |     +--Austrobilharzia_terrigalensis
+                |  |  +--| (100)
+                |  |  |  +--Austrobilharzia_variglandis
+                |  +--| (100)
+                |     +--Ornithobilharzia_canaliculata
+         +------| (100)
+         |      +--Griphobilharzia_amoena
+      +--| (62)
+      |  +-------------Capitella_capitata
+   +--| (92)
+   |  |  +---Aplysia_juliana
+   |  +--| (70)
+   |     +-----------------------------------Caenorhabditis_elegans
++--| (92)
+|  |                       +-------------Gallus_gallus
+|  +-----------------------| (100)
+|                          +--------------------------------Homo_sapiens
+|
++-------------Apis_mellifera
+|
++---------Edwardsia_timida
+
+Tree in newick format:
+
+((((((((((((((Allobilharzia_visceralis:0.0337209287,Anserobilharzia_brantae:0.0477328640)99:0.0070526163,Gigantobilharzia_ensenadensis:0.0457885687)69:0.0070945021,((((Trichobilharzia_ocellata:0.0033360726,Trichobilharzia_szidati:0.0020575085)100:0.0114300166,Trichobilharzia_anseri:0.0368971606)50:0.0048472477,((Trichobilharzia_physellae:0.0093575871,((Trichobilharzia_querquedulae:0.0118578451,Trichobilharzia_franki:0.0318705465)96:0.0021164450,Trichobilharzia_mergi:0.0434891288)80:0.0037624196)82:0.0113436319,(Trichobilharzia_regenti:0.0000024308,Trichobilharzia_australis:0.0246189724)100:0.0216118416)96:0.0139440077)49:0.0024957735,Trichobilharzia_stagnicolae:0.0257903863)99:0.0236566762)62:0.0066574832,((((Dendritobilharzia_pulverulenta:0.0417172079,(Gigantobilharzia_huronensis:0.0385794675,Nasusbilharzia_melancorhypha:0.0624772279)87:0.0054863227)80:0.0077398696,Trichobilharzia_filiformis:0.0641981167)45:0.0000021232,Gigantobilharzia_melanoidis:0.0751607201)81:0.0037123102,Gigantobilharzia_patagonensis:0.0335974213)78:0.0110976181)96:0.0189108723,Bilharziella_polonica:0.0887588212)100:0.0676422030,(Heterobilharzia_americana:0.0280625296,Schistosomatium_douthitti:0.0344424582)100:0.1160486590)65:0.0136190089,Macrobilharzia_macrobilharzia:0.2474364003)49:0.0081831688,((Bivitellobilharzia_nairi:0.0175714299,Bivitellobilharzia_loxodontae:0.0334682937)98:0.0873669016,((((((((((((Schistosoma_bovis:0.0096140462,Schistosoma_curassoni:0.0101677126)84:0.0035376421,(Schistosoma_guineensis:0.0095347861,Schistosoma_haematobium:0.0235339988)60:0.0060221079)87:0.0075788462,Schistosoma_intercalatum:0.0135775689)84:0.0020399003,(Schistosoma_leiperi:0.0199660878,Schistosoma_mattheei:0.0266838400)80:0.0015213480)100:0.0171573944,Schistosoma_margrebowiei:0.1104348895)99:0.0090905383,(Schistosoma_indicum:0.0170785137,(Schistosoma_spindale:0.1170287284,Schistosoma_spindalis:0.0022384964)100:0.0206137646)100:0.0187282179)87:0.0050906519,Schistosoma_nasale:0.0540252016)98:0.0074327212,(Schistosoma_mansoni:0.0300295682,Schistosoma_rodhaini:0.0162685710)100:0.0353974513)100:0.0130874513,Schistosoma_incognitum:0.0988744661)93:0.0075029091,Schistosoma_turkestanicum:0.0782022345)98:0.0072650094,(Schistosoma_hippopotami:0.0469869167,Schistosoma_edwardiense:0.0263952968)96:0.0154455989)96:0.0098981892,((Schistosoma_japonicum:0.0343711628,(Schistosoma_malayensis:0.0325944620,Schistosoma_mekongi:0.0711384486)100:0.0357166331)100:0.0317832414,(Schistosoma_ovuncatum:0.0182647673,Schistosoma_sinensium:0.0226510832)100:0.0439943994)100:0.0428661269)100:0.0473419819)79:0.0166007106)75:0.0439773761,((Austrobilharzia_terrigalensis:0.0266486063,Austrobilharzia_variglandis:0.0400637821)100:0.0209172918,Ornithobilharzia_canaliculata:0.0556275509)100:0.0561914933)85:0.1281449491,Griphobilharzia_amoena:0.5283993489)100:2.0002812390,Capitella_capitata:3.8783178024)62:0.3081608061,(Aplysia_juliana:1.3693363531,Caenorhabditis_elegans:10.0409194419)70:0.8437547599)92:0.3284995719,(Gallus_gallus:3.9412184045,Homo_sapiens:9.2988212820)100:6.6923499510)92:0.5136025450,Apis_mellifera:4.0555064657,Edwardsia_timida:2.8523937440);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -63032.949626
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                           +--Allobilharzia_visceralis
+                                        +--| (99)
+                                        |  +--Anserobilharzia_brantae
+                                     +--| (69)
+                                     |  +--Gigantobilharzia_ensenadensis
+                                  +--| (62)
+                                  |  |           +--Trichobilharzia_ocellata
+                                  |  |        +--| (100)
+                                  |  |        |  +--Trichobilharzia_szidati
+                                  |  |     +--| (50)
+                                  |  |     |  +--Trichobilharzia_anseri
+                                  |  |  +--| (49)
+                                  |  |  |  |     +--Trichobilharzia_physellae
+                                  |  |  |  |  +--| (82)
+                                  |  |  |  |  |  |     +--Trichobilharzia_querquedulae
+                                  |  |  |  |  |  |  +--| (96)
+                                  |  |  |  |  |  |  |  +--Trichobilharzia_franki
+                                  |  |  |  |  |  +--| (80)
+                                  |  |  |  |  |     +--Trichobilharzia_mergi
+                                  |  |  |  +--| (96)
+                                  |  |  |     |  +--Trichobilharzia_regenti
+                                  |  |  |     +--| (100)
+                                  |  |  |        +--Trichobilharzia_australis
+                                  |  +--| (99)
+                                  |     +--Trichobilharzia_stagnicolae
+                               +--| (96)
+                               |  |           +--Dendritobilharzia_pulverulenta
+                               |  |        +--| (80)
+                               |  |        |  |  +--Gigantobilharzia_huronensis
+                               |  |        |  +--| (87)
+                               |  |        |     +--Nasusbilharzia_melancorhypha
+                               |  |     +--| (45)
+                               |  |     |  +--Trichobilharzia_filiformis
+                               |  |  +--| (81)
+                               |  |  |  +--Gigantobilharzia_melanoidis
+                               |  +--| (78)
+                               |     +--Gigantobilharzia_patagonensis
+                            +--| (100)
+                            |  +--Bilharziella_polonica
+                         +--| (65)
+                         |  |  +--Heterobilharzia_americana
+                         |  +--| (100)
+                         |     +--Schistosomatium_douthitti
+                      +--| (49)
+                      |  +--Macrobilharzia_macrobilharzia
+                   +--| (75)
+                   |  |     +--Bivitellobilharzia_nairi
+                   |  |  +--| (98)
+                   |  |  |  +--Bivitellobilharzia_loxodontae
+                   |  +--| (79)
+                   |     |                                   +--Schistosoma_bovis
+                   |     |                                +--| (84)
+                   |     |                                |  +--Schistosoma_curassoni
+                   |     |                             +--| (87)
+                   |     |                             |  |  +--Schistosoma_guineensis
+                   |     |                             |  +--| (60)
+                   |     |                             |     +--Schistosoma_haematobium
+                   |     |                          +--| (84)
+                   |     |                          |  +--Schistosoma_intercalatum
+                   |     |                       +--| (100)
+                   |     |                       |  |  +--Schistosoma_leiperi
+                   |     |                       |  +--| (80)
+                   |     |                       |     +--Schistosoma_mattheei
+                   |     |                    +--| (99)
+                   |     |                    |  +--Schistosoma_margrebowiei
+                   |     |                 +--| (87)
+                   |     |                 |  |  +--Schistosoma_indicum
+                   |     |                 |  +--| (100)
+                   |     |                 |     |  +--Schistosoma_spindale
+                   |     |                 |     +--| (100)
+                   |     |                 |        +--Schistosoma_spindalis
+                   |     |              +--| (98)
+                   |     |              |  +--Schistosoma_nasale
+                   |     |           +--| (100)
+                   |     |           |  |  +--Schistosoma_mansoni
+                   |     |           |  +--| (100)
+                   |     |           |     +--Schistosoma_rodhaini
+                   |     |        +--| (93)
+                   |     |        |  +--Schistosoma_incognitum
+                   |     |     +--| (98)
+                   |     |     |  +--Schistosoma_turkestanicum
+                   |     |  +--| (96)
+                   |     |  |  |  +--Schistosoma_hippopotami
+                   |     |  |  +--| (96)
+                   |     |  |     +--Schistosoma_edwardiense
+                   |     +--| (100)
+                   |        |     +--Schistosoma_japonicum
+                   |        |  +--| (100)
+                   |        |  |  |  +--Schistosoma_malayensis
+                   |        |  |  +--| (100)
+                   |        |  |     +--Schistosoma_mekongi
+                   |        +--| (100)
+                   |           |  +--Schistosoma_ovuncatum
+                   |           +--| (100)
+                   |              +--Schistosoma_sinensium
+                +--| (85)
+                |  |     +--Austrobilharzia_terrigalensis
+                |  |  +--| (100)
+                |  |  |  +--Austrobilharzia_variglandis
+                |  +--| (100)
+                |     +--Ornithobilharzia_canaliculata
+         +------| (100)
+         |      +--Griphobilharzia_amoena
+      +--| (62)
+      |  +-------------Capitella_capitata
+   +--| (92)
+   |  |  +---Aplysia_juliana
+   |  +--| (70)
+   |     +-----------------------------------Caenorhabditis_elegans
++--| (92)
+|  |                       +-------------Gallus_gallus
+|  +-----------------------| (100)
+|                          +--------------------------------Homo_sapiens
+|
++-------------Apis_mellifera
+|
++---------Edwardsia_timida
+
+
+Consensus tree in newick format: 
+
+((((((((((((((Allobilharzia_visceralis:0.0335774091,Anserobilharzia_brantae:0.0475168077)99:0.0070387745,Gigantobilharzia_ensenadensis:0.0455585864)69:0.0070349739,((((Trichobilharzia_ocellata:0.0033244946,Trichobilharzia_szidati:0.0020483556)100:0.0113410985,Trichobilharzia_anseri:0.0367454549)50:0.0049136784,((Trichobilharzia_physellae:0.0093128248,((Trichobilharzia_querquedulae:0.0118014840,Trichobilharzia_franki:0.0317543604)96:0.0017660993,Trichobilharzia_mergi:0.0435558064)80:0.0041456684)82:0.0112915482,(Trichobilharzia_regenti:0.0000020726,Trichobilharzia_australis:0.0245293724)100:0.0214955350)96:0.0139073352)49:0.0024435796,Trichobilharzia_stagnicolae:0.0256850494)99:0.0235914076)62:0.0066252532,((((Dendritobilharzia_pulverulenta:0.0415456530,(Gigantobilharzia_huronensis:0.0383987765,Nasusbilharzia_melancorhypha:0.0622294390)87:0.0054904039)80:0.0076884252,Trichobilharzia_filiformis:0.0638962395)45:0.0000022330,Gigantobilharzia_melanoidis:0.0748752987)81:0.0036876527,Gigantobilharzia_patagonensis:0.0334368112)78:0.0111012321)96:0.0188312258,Bilharziella_polonica:0.0883803566)100:0.0673460897,(Heterobilharzia_americana:0.0279864119,Schistosomatium_douthitti:0.0343017892)100:0.1155945314)65:0.0135877487,Macrobilharzia_macrobilharzia:0.2467327437)49:0.0081457183,((Bivitellobilharzia_nairi:0.0174737406,Bivitellobilharzia_loxodontae:0.0333901385)98:0.0870857479,((((((((((((Schistosoma_bovis:0.0095903443,Schistosoma_curassoni:0.0101252225)84:0.0034967560,(Schistosoma_guineensis:0.0094854769,Schistosoma_haematobium:0.0234384036)60:0.0060118379)87:0.0075540790,Schistosoma_intercalatum:0.0135267095)84:0.0020272051,(Schistosoma_leiperi:0.0198902459,Schistosoma_mattheei:0.0265708037)80:0.0015166394)100:0.0171009870,Schistosoma_margrebowiei:0.1100483741)99:0.0090493083,(Schistosoma_indicum:0.0170073599,(Schistosoma_spindale:0.1167360843,Schistosoma_spindalis:0.0022259065)100:0.0205331982)100:0.0186482990)87:0.0050782038,Schistosoma_nasale:0.0538381408)98:0.0073964588,(Schistosoma_mansoni:0.0299042816,Schistosoma_rodhaini:0.0161929016)100:0.0352688396)100:0.0130443268,Schistosoma_incognitum:0.0985493418)93:0.0074643857,Schistosoma_turkestanicum:0.0779390866)98:0.0072453989,(Schistosoma_hippopotami:0.0467795073,Schistosoma_edwardiense:0.0262561349)96:0.0153682871)96:0.0098666059,((Schistosoma_japonicum:0.0342362024,(Schistosoma_malayensis:0.0324702297,Schistosoma_mekongi:0.0709073417)100:0.0356013095)100:0.0316625956,(Schistosoma_ovuncatum:0.0181886995,Schistosoma_sinensium:0.0225471920)100:0.0438982508)100:0.0427421722)100:0.0471273727)79:0.0165468003)75:0.0438628771,((Austrobilharzia_terrigalensis:0.0265686337,Austrobilharzia_variglandis:0.0399129134)100:0.0208236233,Ornithobilharzia_canaliculata:0.0554423482)100:0.0559735640)85:0.1276175304,Griphobilharzia_amoena:0.5271813936)100:1.9920020045,Capitella_capitata:3.8714127484)62:0.3084564655,(Aplysia_juliana:1.3579375239,Caenorhabditis_elegans:9.9999988137)70:0.8491610526)92:0.3277948612,(Gallus_gallus:3.9537393905,Homo_sapiens:9.2965422251)100:6.6894037965)92:0.5140072780,Apis_mellifera:4.0481647545,Edwardsia_timida:2.8442694127);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 01:36:45 2026
+Total CPU time used: 297.211674 seconds (0h:4m:57s)
+Total wall-clock time used: 301.9388661 seconds (0h:5m:1s)
+

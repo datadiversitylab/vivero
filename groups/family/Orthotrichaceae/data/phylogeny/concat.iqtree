@@ -1,0 +1,1165 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 252 taxa with 6 partitions and 4233 total sites (47.1638% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	76	1035	411	170	401	401	28S.fasta
+   2	DNA	143	515	374	176	247	247	ITS.fasta
+   3	DNA	36	241	75	18	188	188	PSBA.fasta
+   4	DNA	94	853	395	312	468	468	RBCL.fasta
+   5	DNA	194	670	381	202	343	343	RPS4.fasta
+   6	DNA	207	919	325	188	660	660	TRNLF.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TN+R3:28S.fasta,HKY+F+R3:ITS.fasta,F81+F+R3:PSBA.fasta,TIM3+F+R2:RBCL.fasta,TVM+F+I+R3:RPS4.fasta,TPM3u+F+R4:TRNLF.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TN+R3             -7421.729   14857.457 + 3.05e-314   14857.566 + 3.23e-314   14892.053 + 1.48e-323
+   2  HKY+F+R3          -7050.203   14118.407 + 3.05e-314   14118.763 + 3.23e-314   14156.604 + 1.48e-323
+   3  F81+F+R3           -910.077    1836.154 + 3.05e-314    1836.775 + 3.23e-314    1864.033 + 1.48e-323
+   4  TIM3+F+R2         -5503.388   11024.776 + 3.05e-314   11024.990 + 3.23e-314   11067.515 + 1.48e-323
+   5  TVM+F+I+R3        -6818.905   13663.810 + 3.05e-314   13664.365 + 3.23e-314   13722.405 + 1.48e-323
+   6  TPM3u+F+R4        -7039.226   14102.453 + 3.05e-314   14102.797 + 3.23e-314   14160.332 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TN+F+R3        0.9463  TN{1.47207,2.73003}+F{0.238392,0.2555,0.321325,0.184783}+R3{0.877344,0.577264,0.103199,2.95286,0.0194566,9.70402}
+   2  HKY+F+R3       1.5637  HKY{2.28574}+F{0.220389,0.289031,0.311772,0.178808}+R3{0.658404,0.162118,0.211251,1.51901,0.130345,4.39117}
+   3  F81+F+R3       1.1378  F81+F{0.324646,0.197551,0.169055,0.308748}+R3{0.934516,0.355826,0.0612052,4.54707,0.00427837,90.9623}
+   4  TIM3+F+R2      0.6210  TIM3{1.4733,2.15286,4.45638}+F{0.335389,0.142549,0.193592,0.32847}+R2{0.90216,0.608316,0.0978397,4.61164}
+   5  TVM+F+I+R3     0.7677  TVM{1.19937,3.29156,0.428861,1.07954}+F{0.409634,0.130493,0.134961,0.324911}+I{0.286221}+R3{0.466757,0.410732,0.18288,2.29568,0.0641416,6.0562}
+   6  TPM3u+F+R4     1.2295  TPM3u{1.60863,3.49454}+F{0.299083,0.17,0.152611,0.378306}+R4{0.44153,0.0677049,0.446564,1.08859,0.10159,3.65906,0.0103159,10.8819}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -34321.4909 (s.e. 745.0494)
+Unconstrained log-likelihood (without tree): -20214.7432
+Number of free parameters (#branches + #model parameters): 559
+Akaike information criterion (AIC) score: 69760.9817
+Corrected Akaike information criterion (AICc) score: 69931.4364
+Bayesian information criterion (BIC) score: 73311.0042
+
+Marginal log-likelihood of the tree: -39531.1489
+Marginal Akaike information criterion (mAIC) score: 80180.2977
+
+Total tree length (sum of branch lengths): 3.0831
+Sum of internal branch lengths: 1.0235 (33.1977% of tree length)
+
+WARNING: 63 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Philonotis_fontana' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                        +--Australoria_bartramioides
+                     +--| (100)
+                     |  +----Australoria_chilensis
+                  +--| (84)
+                  |  |  +--Pentastichella_chilensis
+                  |  +--| (100)
+                  |     +--Pentastichella_pentasticha
+               +--| (78)
+               |  |     +--Codonoblepharon_pungens
+               |  |  +--| (100)
+               |  |  |  +---Codonoblepharon_forsteri
+               |  +--| (100)
+               |     |  +------Codonoblepharon_minutum
+               |     +--| (100)
+               |        +---Codonoblepharon_menziesii
+            +--| (65)
+            |  |                                    +--Bryomyces_phyllanthus
+            |  |                                 +--| (80)
+            |  |                                 |  |              +--Lewinskya_acuminata
+            |  |                                 |  |           +**| (10)
+            |  |                                 |  |           |  +--Lewinskya_pycnophylla
+            |  |                                 |  |        +**| (27)
+            |  |                                 |  |        |  |        +--Lewinskya_hookeri
+            |  |                                 |  |        |  |     +--| (98)
+            |  |                                 |  |        |  |     |  +--Lewinskya_vladikavkana
+            |  |                                 |  |        |  |  +**| (75)
+            |  |                                 |  |        |  |  |  +--Lewinskya_leiolecythis
+            |  |                                 |  |        |  +**| (67)
+            |  |                                 |  |        |     +--Lewinskya_iwatsukii
+            |  |                                 |  |     +--| (63)
+            |  |                                 |  |     |  +--Lewinskya_striata
+            |  |                                 |  |  +**| (7)
+            |  |                                 |  |  |  +**Lewinskya_bolanderi
+            |  |                                 |  +--| (48)
+            |  |                                 |     |           +--Lewinskya_affinis
+            |  |                                 |     |        +--| (84)
+            |  |                                 |     |        |  |     +**Lewinskya_arborescens
+            |  |                                 |     |        |  |  +**| (59)
+            |  |                                 |     |        |  |  |  |  +--Lewinskya_cyathiformis
+            |  |                                 |     |        |  |  |  +**| (83)
+            |  |                                 |     |        |  |  |     +--Lewinskya_sainsburyi
+            |  |                                 |     |        |  +**| (61)
+            |  |                                 |     |        |     +**Lewinskya_elongata
+            |  |                                 |     |     +--| (27)
+            |  |                                 |     |     |  |     +--Lewinskya_dasymitria
+            |  |                                 |     |     |  |  +--| (64)
+            |  |                                 |     |     |  |  |  |  +--Lewinskya_erosa
+            |  |                                 |     |     |  |  |  +--| (64)
+            |  |                                 |     |     |  |  |     |        +--Lewinskya_breviseta
+            |  |                                 |     |     |  |  |     |     +**| (57)
+            |  |                                 |     |     |  |  |     |     |  |           +--Lewinskya_iberica
+            |  |                                 |     |     |  |  |     |     |  |        +**| (74)
+            |  |                                 |     |     |  |  |     |     |  |        |  +--Lewinskya_spjutii
+            |  |                                 |     |     |  |  |     |     |  |     +**| (60)
+            |  |                                 |     |     |  |  |     |     |  |     |  +--Lewinskya_firma
+            |  |                                 |     |     |  |  |     |     |  |  +**| (78)
+            |  |                                 |     |     |  |  |     |     |  |  |  +--Lewinskya_tortidontia
+            |  |                                 |     |     |  |  |     |     |  +**| (53)
+            |  |                                 |     |     |  |  |     |     |     |  +--Pulvigera_papillosa
+            |  |                                 |     |     |  |  |     |     |     +--| (95)
+            |  |                                 |     |     |  |  |     |     |        |  +**Lewinskya_holzingeri
+            |  |                                 |     |     |  |  |     |     |        +**| (95)
+            |  |                                 |     |     |  |  |     |     |           +--Lewinskya_mandonii
+            |  |                                 |     |     |  |  |     |  +--| (60)
+            |  |                                 |     |     |  |  |     |  |  |           +**Lewinskya_fastigiata
+            |  |                                 |     |     |  |  |     |  |  |        +--| (96)
+            |  |                                 |     |     |  |  |     |  |  |        |  |  +**Lewinskya_leptocarpos
+            |  |                                 |     |     |  |  |     |  |  |        |  +--| (100)
+            |  |                                 |     |     |  |  |     |  |  |        |     +**Lewinskya_scissa
+            |  |                                 |     |     |  |  |     |  |  |     +--| (98)
+            |  |                                 |     |     |  |  |     |  |  |     |  |        +--Lewinskya_arida
+            |  |                                 |     |     |  |  |     |  |  |     |  |     +**| (85)
+            |  |                                 |     |     |  |  |     |  |  |     |  |     |  +--Lewinskya_pacifica
+            |  |                                 |     |     |  |  |     |  |  |     |  |  +**| (93)
+            |  |                                 |     |     |  |  |     |  |  |     |  |  |  +**Lewinskya_pseudoaffinis
+            |  |                                 |     |     |  |  |     |  |  |     |  +**| (93)
+            |  |                                 |     |     |  |  |     |  |  |     |     +**Lewinskya_praemorsa
+            |  |                                 |     |     |  |  |     |  |  |  +**| (94)
+            |  |                                 |     |     |  |  |     |  |  |  |  |     +--Lewinskya_armata
+            |  |                                 |     |     |  |  |     |  |  |  |  |  +**| (78)
+            |  |                                 |     |     |  |  |     |  |  |  |  |  |  +--Lewinskya_hortensis
+            |  |                                 |     |     |  |  |     |  |  |  |  +**| (94)
+            |  |                                 |     |     |  |  |     |  |  |  |     +--Lewinskya_incurvomarginata
+            |  |                                 |     |     |  |  |     |  |  +--| (95)
+            |  |                                 |     |     |  |  |     |  |     |        +--Lewinskya_incana
+            |  |                                 |     |     |  |  |     |  |     |     +--| (100)
+            |  |                                 |     |     |  |  |     |  |     |     |  +--Lewinskya_brotheri
+            |  |                                 |     |     |  |  |     |  |     |  +**| (99)
+            |  |                                 |     |     |  |  |     |  |     |  |  +**Lewinskya_tasmanica
+            |  |                                 |     |     |  |  |     |  |     +--| (97)
+            |  |                                 |     |     |  |  |     |  |        +--Lewinskya_elegantula
+            |  |                                 |     |     |  |  |     +--| (94)
+            |  |                                 |     |     |  |  |        |  +**Lewinskya_shawii
+            |  |                                 |     |     |  |  |        +**| (97)
+            |  |                                 |     |     |  |  |           +**Lewinskya_tanganyikae
+            |  |                                 |     |     |  +--| (42)
+            |  |                                 |     |     |     +--Lewinskya_killiasii
+            |  |                                 |     |  +**| (0)
+            |  |                                 |     |  |  +**Lewinskya_hortoniae
+            |  |                                 |     +**| (6)
+            |  |                                 |        |           +--Lewinskya_laevigata
+            |  |                                 |        |        +--| (94)
+            |  |                                 |        |        |  +--Lewinskya_speciosa
+            |  |                                 |        |     +**| (81)
+            |  |                                 |        |     |  +--Lewinskya_sordida
+            |  |                                 |        |  +--| (77)
+            |  |                                 |        |  |  +--Lewinskya_pylaisii
+            |  |                                 |        +**| (0)
+            |  |                                 |           |  +--Lewinskya_rupestris
+            |  |                                 |           +**| (1)
+            |  |                                 |              |  +--Lewinskya_transcaucasica
+            |  |                                 |              +**| (1)
+            |  |                                 |                 +**Orthotrichum_moravicum
+            |  |                              +--| (96)
+            |  |                              |  |                  +--Leratia_exigua
+            |  |                              |  |               +--| (98)
+            |  |                              |  |               |  +**Leratia_scaberrima
+            |  |                              |  |           +---| (98)
+            |  |                              |  |           |   |       +**Groutiella_chimborazensis
+            |  |                              |  |           |   |    +--| (100)
+            |  |                              |  |           |   |    |  +--Groutiella_tomentosa
+            |  |                              |  |           |   +----| (100)
+            |  |                              |  |           |        +--Groutiella_tumidula
+            |  |                              |  |        +--| (98)
+            |  |                              |  |        |  |   +--Zygodon_rupestris
+            |  |                              |  |        |  +---| (100)
+            |  |                              |  |        |      |  +--Zygodon_dentatus
+            |  |                              |  |        |      +--| (100)
+            |  |                              |  |        |         +--Zygodon_brevisetus
+            |  |                              |  |     +--| (82)
+            |  |                              |  |     |  |  +---Nyholmiella_gymnostoma
+            |  |                              |  |     |  +--| (97)
+            |  |                              |  |     |     |                 +--Orthotrichum_alpestre
+            |  |                              |  |     |     |              +--| (58)
+            |  |                              |  |     |     |              |  +**Orthotrichum_sibiricum
+            |  |                              |  |     |     |           +--| (93)
+            |  |                              |  |     |     |           |  |     +**Orthotrichum_callistomum
+            |  |                              |  |     |     |           |  |  +--| (99)
+            |  |                              |  |     |     |           |  |  |  +**Orthotrichum_hyperboreum
+            |  |                              |  |     |     |           |  +--| (60)
+            |  |                              |  |     |     |           |     +--Orthotrichum_stramineum
+            |  |                              |  |     |     |        +--| (91)
+            |  |                              |  |     |     |        |  +--Orthotrichum_jetteae
+            |  |                              |  |     |     |     +--| (74)
+            |  |                              |  |     |     |     |  |  +--Orthotrichum_schofieldii
+            |  |                              |  |     |     |     |  +**| (83)
+            |  |                              |  |     |     |     |     |     +--Orthotrichum_stellatum
+            |  |                              |  |     |     |     |     |  +--| (92)
+            |  |                              |  |     |     |     |     |  |  +--Orthotrichum_pilosissimum
+            |  |                              |  |     |     |     |     +--| (92)
+            |  |                              |  |     |     |     |        |  +---Orthotrichum_bartramii
+            |  |                              |  |     |     |     |        +--| (98)
+            |  |                              |  |     |     |     |           |     +--Orthotrichum_comosum
+            |  |                              |  |     |     |     |           |  +--| (99)
+            |  |                              |  |     |     |     |           |  |  +--Orthotrichum_sharpii
+            |  |                              |  |     |     |     |           +**| (73)
+            |  |                              |  |     |     |     |              +--Orthotrichum_patens
+            |  |                              |  |     |     |  +--| (84)
+            |  |                              |  |     |     |  |  |        +**Orthotrichum_assimile
+            |  |                              |  |     |     |  |  |     +--| (100)
+            |  |                              |  |     |     |  |  |     |  +--Orthotrichum_freyanum
+            |  |                              |  |     |     |  |  |  +--| (45)
+            |  |                              |  |     |     |  |  |  |  |                    +--Orthotrichum_crenulatum
+            |  |                              |  |     |     |  |  |  |  |                 +--| (71)
+            |  |                              |  |     |     |  |  |  |  |                 |  +--Orthotrichum_sprucei
+            |  |                              |  |     |     |  |  |  |  |              +--| (98)
+            |  |                              |  |     |     |  |  |  |  |              |  +--Orthotrichum_diaphanum
+            |  |                              |  |     |     |  |  |  |  |           +--| (70)
+            |  |                              |  |     |     |  |  |  |  |           |  |  +--Orthotrichum_pallens
+            |  |                              |  |     |     |  |  |  |  |           |  +--| (71)
+            |  |                              |  |     |     |  |  |  |  |           |     +--Orthotrichum_casasianum
+            |  |                              |  |     |     |  |  |  |  |        +**| (57)
+            |  |                              |  |     |     |  |  |  |  |        |  +--Orthotrichum_scanicum
+            |  |                              |  |     |     |  |  |  |  |     +--| (87)
+            |  |                              |  |     |     |  |  |  |  |     |  |  +--Orthotrichum_tenellum
+            |  |                              |  |     |     |  |  |  |  |     |  +--| (88)
+            |  |                              |  |     |     |  |  |  |  |     |     |  +**Orthotrichum_cucullatum
+            |  |                              |  |     |     |  |  |  |  |     |     +--| (95)
+            |  |                              |  |     |     |  |  |  |  |     |        +**Orthotrichum_norrisii
+            |  |                              |  |     |     |  |  |  |  |  +**| (58)
+            |  |                              |  |     |     |  |  |  |  |  |  |     +--Orthotrichum_rivulare
+            |  |                              |  |     |     |  |  |  |  |  |  |  +--| (84)
+            |  |                              |  |     |     |  |  |  |  |  |  |  |  +--Orthotrichum_tristriatum
+            |  |                              |  |     |     |  |  |  |  |  |  +**| (73)
+            |  |                              |  |     |     |  |  |  |  |  |     +--Orthotrichum_euryphyllum
+            |  |                              |  |     |     |  |  |  |  +--| (35)
+            |  |                              |  |     |     |  |  |  |     +--Orthotrichum_aequatoreum
+            |  |                              |  |     |     |  |  +--| (62)
+            |  |                              |  |     |     |  |     |              +**Orthotrichum_consimile
+            |  |                              |  |     |     |  |     |           +**| (99)
+            |  |                              |  |     |     |  |     |           |  +**Orthotrichum_columbicum
+            |  |                              |  |     |     |  |     |        +--| (45)
+            |  |                              |  |     |     |  |     |        |  +**Orthotrichum_persimile
+            |  |                              |  |     |     |  |     |     +--| (44)
+            |  |                              |  |     |     |  |     |     |  +--Orthotrichum_pulchellum
+            |  |                              |  |     |     |  |     |  +--| (42)
+            |  |                              |  |     |     |  |     |  |  |        +--Orthotrichum_crassifolium
+            |  |                              |  |     |     |  |     |  |  |     +**| (84)
+            |  |                              |  |     |     |  |     |  |  |     |  +--Orthotrichum_vermiferum
+            |  |                              |  |     |     |  |     |  |  |  +--| (85)
+            |  |                              |  |     |     |  |     |  |  |  |  +--Orthotrichum_pellucidum
+            |  |                              |  |     |     |  |     |  |  +--| (85)
+            |  |                              |  |     |     |  |     |  |     |     +**Orthotrichum_cupulatum
+            |  |                              |  |     |     |  |     |  |     |  +**| (92)
+            |  |                              |  |     |     |  |     |  |     |  |  +**Orthotrichum_bistratosum
+            |  |                              |  |     |     |  |     |  |     +--| (100)
+            |  |                              |  |     |     |  |     |  |        +--Orthotrichum_hallii
+            |  |                              |  |     |     |  |     +--| (84)
+            |  |                              |  |     |     |  |        |           +**Orthotrichum_calvum
+            |  |                              |  |     |     |  |        |        +--| (97)
+            |  |                              |  |     |     |  |        |        |  +**Orthotrichum_flowersii
+            |  |                              |  |     |     |  |        |     +--| (41)
+            |  |                              |  |     |     |  |        |     |  +--Orthotrichum_erubescens
+            |  |                              |  |     |     |  |        |  +**| (39)
+            |  |                              |  |     |     |  |        |  |  +--Orthotrichum_gigantosporum
+            |  |                              |  |     |     |  |        +--| (39)
+            |  |                              |  |     |     |  |           +--Orthotrichum_strangulatum
+            |  |                              |  |     |     +--| (98)
+            |  |                              |  |     |        |  +**Orthotrichum_confusum
+            |  |                              |  |     |        +**| (70)
+            |  |                              |  |     |           +--Orthotrichum_cylindrocarpum
+            |  |                              |  |  +**| (55)
+            |  |                              |  |  |  +--Atlantichella_calvescens
+            |  |                              |  +--| (93)
+            |  |                              |     +--Lewinskya_galiciae
+            |  |                           +--| (86)
+            |  |                           |  |                    +**Ulota_barclayi
+            |  |                           |  |                 +--| (94)
+            |  |                           |  |                 |  +**Ulota_japonica
+            |  |                           |  |              +--| (75)
+            |  |                           |  |              |  +--Ulota_viridis
+            |  |                           |  |           +--| (50)
+            |  |                           |  |           |  |     +--Ulota_cochleata
+            |  |                           |  |           |  |  +**| (92)
+            |  |                           |  |           |  |  |  |     +**Ulota_germana
+            |  |                           |  |           |  |  |  |  +--| (100)
+            |  |                           |  |           |  |  |  |  |  |  +--Ulota_fuegiana
+            |  |                           |  |           |  |  |  |  |  +**| (97)
+            |  |                           |  |           |  |  |  |  |     +--Ulota_maltana
+            |  |                           |  |           |  |  |  +--| (95)
+            |  |                           |  |           |  |  |     +--Ulota_membranata
+            |  |                           |  |           |  +--| (93)
+            |  |                           |  |           |     +--Ulota_yunnanensis
+            |  |                           |  |        +**| (52)
+            |  |                           |  |        |  |  +--Ulota_macrodontia
+            |  |                           |  |        |  +--| (99)
+            |  |                           |  |        |     +**Ulota_brachypoda
+            |  |                           |  |     +**| (32)
+            |  |                           |  |     |  |     +--Ulota_magellanica
+            |  |                           |  |     |  |  +**| (50)
+            |  |                           |  |     |  |  |  +--Ulota_streptodon
+            |  |                           |  |     |  +--| (95)
+            |  |                           |  |     |     +--Ulota_billbuckii
+            |  |                           |  |  +--| (82)
+            |  |                           |  |  |  |     +--Ulota_coarctata
+            |  |                           |  |  |  |  +**| (13)
+            |  |                           |  |  |  |  |  |     +**Ulota_macrospora
+            |  |                           |  |  |  |  |  |  +--| (76)
+            |  |                           |  |  |  |  |  |  |  +--Ulota_rehmannii
+            |  |                           |  |  |  |  |  +**| (52)
+            |  |                           |  |  |  |  |     +--Ulota_pycnophylla
+            |  |                           |  |  |  +**| (13)
+            |  |                           |  |  |     +--Ulota_megalospora
+            |  |                           |  +--| (85)
+            |  |                           |     +--Ulota_bruchii
+            |  |                     +-----| (65)
+            |  |                     |     |        +--Ulota_curvifolia
+            |  |                     |     |     +**| (99)
+            |  |                     |     |     |  +--Ulota_reptans
+            |  |                     |     |  +--| (91)
+            |  |                     |     |  |  |  +--Ulota_drummondii
+            |  |                     |     |  |  +**| (92)
+            |  |                     |     |  |     +--Ulota_hutchinsiae
+            |  |                     |     +--| (75)
+            |  |                     |        |  +**Ulota_robusta
+            |  |                     |        +--| (100)
+            |  |                     |           +--Ulota_splendida
+            |  |              +------| (82)
+            |  |              |      +--Ulota_longifolia
+            |  |           +--| (89)
+            |  |           |  |     +**Ulota_crispa
+            |  |           |  |  +**| (80)
+            |  |           |  |  |  +--Ulota_obtusiuscula
+            |  |           |  +--| (69)
+            |  |           |     |  +--Ulota_crispula
+            |  |           |     +--| (84)
+            |  |           |        +**Ulota_intermedia
+            |  |        +--| (90)
+            |  |        |  |  +--Ulota_lutea
+            |  |        |  +--| (99)
+            |  |        |     +--Ulota_perichaetialis
+            |  |     +--| (98)
+            |  |     |  |  +--Pulvigera_lyellii
+            |  |     |  +--| (97)
+            |  |     |     |     +--Pulvigera_howei
+            |  |     |     |  +--| (99)
+            |  |     |     |  |  +--Lewinskya_spanotricha
+            |  |     |     +--| (95)
+            |  |     |        +--Pulvigera_pringlei
+            |  |  +**| (80)
+            |  |  |  +**Lewinskya_ludificans
+            |  +--| (74)
+            |     |  +---Nyholmiella_obtusifolia
+            |     +--| (73)
+            |        |  +--Orthotrichum_anomalum
+            |        +--| (98)
+            |           |           +--Orthotrichum_macrocephalum
+            |           |        +--| (99)
+            |           |        |  |  +**Orthotrichum_pumilum
+            |           |        |  +--| (99)
+            |           |        |     +**Orthotrichum_schimperi
+            |           |     +--| (75)
+            |           |     |  |     +--Orthotrichum_handiense
+            |           |     |  |  +--| (78)
+            |           |     |  |  |  +--Orthotrichum_underwoodii
+            |           |     |  +--| (78)
+            |           |     |     +--Orthotrichum_shevockii
+            |           |  +--| (78)
+            |           |  |  |     +--Orthotrichum_vittii
+            |           |  |  |  +--| (87)
+            |           |  |  |  |  +--Orthotrichum_subexsertum
+            |           |  |  +--| (93)
+            |           |  |     +--Orthotrichum_pusillum
+            |           +--| (77)
+            |              +--Orthotrichum_consobrinum
+         +--| (98)
+         |  |     +--Sehnemobryum_paraguense
+         |  |  +--| (100)
+         |  |  |  +--Stoneobryum_mirum
+         |  +--| (75)
+         |     |     +--Zygodon_intermedius
+         |     |  +--| (96)
+         |     |  |  |     +--Zygodon_catarinoi
+         |     |  |  |  +--| (99)
+         |     |  |  |  |  +**Zygodon_stirtonii
+         |     |  |  +--| (100)
+         |     |  |     +--Zygodon_viridissimus
+         |     +--| (98)
+         |        |        +--Zygodon_campylophyllus
+         |        |     +--| (95)
+         |        |     |  |  +--Zygodon_hookeri
+         |        |     |  +--| (100)
+         |        |     |     +--Zygodon_peruvianus
+         |        |  +--| (94)
+         |        |  |  |  +--Zygodon_fragilifolius
+         |        |  |  +--| (100)
+         |        |  |     |  +--Zygodon_seriatus
+         |        |  |     +--| (100)
+         |        |  |        +--Zygodon_trichomitrius
+         |        +--| (98)
+         |           |  +--Zygodon_reinwardtii
+         |           +--| (92)
+         |              +--Zygodon_sibiricus
+      +--| (100)
+      |  |                                +**Cardotiella_quinquefaria
+      |  |                             +--| (100)
+      |  |                             |  +--Cardotiella_subappendiculata
+      |  |                          +--| (99)
+      |  |                          |  +**Cardotiella_secunda
+      |  |                       +--| (81)
+      |  |                       |  |     +**Macrocoma_tenuis
+      |  |                       |  |  +--| (93)
+      |  |                       |  |  |  +**Macrocoma_orthotrichoides
+      |  |                       |  +--| (97)
+      |  |                       |     +-----Macrocoma_lycopodioides
+      |  |                    +--| (75)
+      |  |                    |  +--Leiomitrium_plicatum
+      |  |                 +--| (94)
+      |  |                 |  +--Matteria_gracillima
+      |  |              +--| (86)
+      |  |              |  |        +---Aureomacromitrium_catharinense
+      |  |              |  |     +--| (96)
+      |  |              |  |     |  |        +--Pseudomacromitrium_argutum
+      |  |              |  |     |  |     +--| (83)
+      |  |              |  |     |  |     |  |  +--Pseudomacromitrium_carionis
+      |  |              |  |     |  |     |  +--| (98)
+      |  |              |  |     |  |     |     |  +---Pseudomacromitrium_cirrosum
+      |  |              |  |     |  |     |     +--| (96)
+      |  |              |  |     |  |     |        +--Pseudomacromitrium_podocarpi
+      |  |              |  |     |  |  +--| (84)
+      |  |              |  |     |  |  |  |  +--Pseudomacromitrium_longifolium
+      |  |              |  |     |  |  |  +**| (66)
+      |  |              |  |     |  |  |     +**Macromitrium_soulae
+      |  |              |  |     |  +--| (95)
+      |  |              |  |     |     +--Pseudomacromitrium_punctatum
+      |  |              |  |  +**| (72)
+      |  |              |  |  |  +--Groutiella_apiculata
+      |  |              |  +--| (98)
+      |  |              |     |  +--Macromitrium_blumei
+      |  |              |     +--| (95)
+      |  |              |        +--Macromitrium_sulcatum
+      |  |           +--| (68)
+      |  |           |  |           +--Desmotheca_apiculata
+      |  |           |  |        +--| (74)
+      |  |           |  |        |  +----Macromitrium_angustifolium
+      |  |           |  |     +--| (71)
+      |  |           |  |     |  |     +**Macromitrium_viticulosum
+      |  |           |  |     |  |  +**| (93)
+      |  |           |  |     |  |  |  +**Macromitrium_nanothecium
+      |  |           |  |     |  +--| (99)
+      |  |           |  |     |     +--Macromitrium_fimbriatum
+      |  |           |  |  +--| (90)
+      |  |           |  |  |  |                       +--Macromitrium_ferriei
+      |  |           |  |  |  |                    +--| (100)
+      |  |           |  |  |  |                    |  |  +**Macromitrium_japonicum
+      |  |           |  |  |  |                    |  +--| (100)
+      |  |           |  |  |  |                    |     +--Macromitrium_comatum
+      |  |           |  |  |  |                 +--| (98)
+      |  |           |  |  |  |                 |  |  +--Macromitrium_giraldii
+      |  |           |  |  |  |                 |  +--| (97)
+      |  |           |  |  |  |                 |     +--Macromitrium_nepalense
+      |  |           |  |  |  |              +--| (78)
+      |  |           |  |  |  |              |  |  +--Macromitrium_ousiense
+      |  |           |  |  |  |              |  +--| (30)
+      |  |           |  |  |  |              |     |  +--Macromitrium_rhacomitrioides
+      |  |           |  |  |  |              |     +--| (78)
+      |  |           |  |  |  |              |        |  +**Macromitrium_lanceolatum
+      |  |           |  |  |  |              |        +--| (100)
+      |  |           |  |  |  |              |           +**Macromitrium_orthostichum
+      |  |           |  |  |  |           +--| (78)
+      |  |           |  |  |  |           |  +**Macromitrium_prolongatum
+      |  |           |  |  |  |        +--| (68)
+      |  |           |  |  |  |        |  |  +--Macromitrium_fortunatii
+      |  |           |  |  |  |        |  +--| (96)
+      |  |           |  |  |  |        |     +--Macromitrium_tosae
+      |  |           |  |  |  |     +**| (12)
+      |  |           |  |  |  |     |  |  +**Macromitrium_gymnostomum
+      |  |           |  |  |  |     |  +--| (69)
+      |  |           |  |  |  |     |     +--Macromitrium_maolanense
+      |  |           |  |  |  |  +--| (8)
+      |  |           |  |  |  |  |  +--Macromitrium_taiheizanense
+      |  |           |  |  |  +**| (68)
+      |  |           |  |  |     +-----Macromitrium_archeri
+      |  |           |  +--| (89)
+      |  |           |     |  +--Macromitrium_microstomum
+      |  |           |     +--| (94)
+      |  |           |        +--Macromitrium_uraiense
+      |  |        +--| (99)
+      |  |        |  |  +--Macromitrium_incurvifolium
+      |  |        |  +--| (91)
+      |  |        |     |        +**Macromitrium_chloromitrium
+      |  |        |     |     +**| (73)
+      |  |        |     |     |  +**Macromitrium_urceolatum
+      |  |        |     |  +**| (86)
+      |  |        |     |  |  +--Macromitrium_serpens
+      |  |        |     +--| (95)
+      |  |        |        +**Macromitrium_pallidum
+      |  |     +--| (89)
+      |  |     |  |       +**Macromitrium_cuspidatum
+      |  |     |  +-------| (100)
+      |  |     |          +**Macromitrium_subtortum
+      |  |  +--| (89)
+      |  |  |  |                    +--Schlotheimia_torquata
+      |  |  |  |                 +**| (44)
+      |  |  |  |                 |  +--Schlotheimia_capillaris
+      |  |  |  |              +--| (60)
+      |  |  |  |              |  +--Schlotheimia_badiella
+      |  |  |  |           +**| (35)
+      |  |  |  |           |  |     +--Schlotheimia_elata
+      |  |  |  |           |  |  +--| (90)
+      |  |  |  |           |  |  |  +--Schlotheimia_jamesonii
+      |  |  |  |           |  +**| (34)
+      |  |  |  |           |     +--Schlotheimia_trichomitria
+      |  |  |  |        +--| (15)
+      |  |  |  |        |  +**Schlotheimia_fornicata
+      |  |  |  |     +**| (50)
+      |  |  |  |     |  +--Schlotheimia_squarrosa
+      |  |  |  |  +--| (99)
+      |  |  |  |  |  |        +--Schlotheimia_appressifolia
+      |  |  |  |  |  |     +--| (100)
+      |  |  |  |  |  |     |  +--Schlotheimia_tecta
+      |  |  |  |  |  |  +--| (57)
+      |  |  |  |  |  |  |  |  +--Schlotheimia_gracilescens
+      |  |  |  |  |  |  |  +--| (79)
+      |  |  |  |  |  |  |     |  +--Schlotheimia_merkelii
+      |  |  |  |  |  |  |     +--| (95)
+      |  |  |  |  |  |  |        +--Schlotheimia_spinomitria
+      |  |  |  |  |  +**| (59)
+      |  |  |  |  |     +--Schlotheimia_rugifolia
+      |  |  |  +--| (100)
+      |  |  |     |  +**Schlotheimia_ferruginea
+      |  |  |     +--| (93)
+      |  |  |        +--Schlotheimia_brownii
+      |  +--| (97)
+      |     |  +--Leratia_obtusifolia
+      |     +--| (100)
+      |        +----Leratia_neocaledonica
+   +--| (88)
+   |  |     +------------------------------------------------------Brachythecium_rutabulum
+   |  |  +--| (100)
+   |  |  |  +--Hypnum_cupressiforme
+   |  +--| (96)
+   |     +---------Bryum_argenteum
++--| (83)
+|  +--Rhizogonium_novae-hollandiae
+|
+|  +---Cryptopodium_bartramioides
++--| (85)
+|  +--------Plagiomnium_cuspidatum
+|
++----Philonotis_fontana
+
+Tree in newick format:
+
+(((((((((Australoria_bartramioides:0.0204350353,Australoria_chilensis:0.0363106485)100:0.0158403612,(Pentastichella_chilensis:0.0068879335,Pentastichella_pentasticha:0.0017124680)100:0.0131423924)84:0.0078289414,((Codonoblepharon_pungens:0.0136220521,Codonoblepharon_forsteri:0.0292603441)100:0.0057693793,(Codonoblepharon_minutum:0.0471234235,Codonoblepharon_menziesii:0.0310539185)100:0.0202158587)100:0.0111357412)78:0.0040183041,((((((((((Bryomyces_phyllanthus:0.0067565119,(((((Lewinskya_acuminata:0.0022931125,Lewinskya_pycnophylla:0.0014458276)10:0.0001042046,(((Lewinskya_hookeri:0.0019624104,Lewinskya_vladikavkana:0.0027171247)98:0.0025048186,Lewinskya_leiolecythis:0.0020711296)75:0.0000021364,Lewinskya_iwatsukii:0.0019095278)67:0.0000022103)27:0.0000023735,Lewinskya_striata:0.0010291669)63:0.0003995509,Lewinskya_bolanderi:0.0000010088)7:0.0000022223,((((Lewinskya_affinis:0.0029594975,((Lewinskya_arborescens:0.0000010088,(Lewinskya_cyathiformis:0.0017050967,Lewinskya_sainsburyi:0.0029244274)83:0.0000022072)59:0.0000022109,Lewinskya_elongata:0.0000024876)61:0.0000024234)84:0.0005825944,((Lewinskya_dasymitria:0.0034996054,(Lewinskya_erosa:0.0029252496,(((Lewinskya_breviseta:0.0015505952,((((Lewinskya_iberica:0.0015495442,Lewinskya_spjutii:0.0023207407)74:0.0000020333,Lewinskya_firma:0.0027674536)60:0.0000023838,Lewinskya_tortidontia:0.0027759171)78:0.0000020117,(Pulvigera_papillosa:0.0059438345,(Lewinskya_holzingeri:0.0000024374,Lewinskya_mandonii:0.0174949647)95:0.0000023246)95:0.0011584017)53:0.0000026420)57:0.0000024140,((((Lewinskya_fastigiata:0.0000022713,(Lewinskya_leptocarpos:0.0000025795,Lewinskya_scissa:0.0000021872)100:0.0024441707)96:0.0012683519,(((Lewinskya_arida:0.0024028474,Lewinskya_pacifica:0.0048510787)85:0.0000029616,Lewinskya_pseudoaffinis:0.0000010088)93:0.0000029053,Lewinskya_praemorsa:0.0000023738)93:0.0000023591)98:0.0009353652,((Lewinskya_armata:0.0022569497,Lewinskya_hortensis:0.0099079886)78:0.0000029070,Lewinskya_incurvomarginata:0.0045037107)94:0.0000025589)94:0.0000026377,(((Lewinskya_incana:0.0007474216,Lewinskya_brotheri:0.0023186971)100:0.0007415555,Lewinskya_tasmanica:0.0000010088)99:0.0000039825,Lewinskya_elegantula:0.0094226152)97:0.0007448665)95:0.0006514578)60:0.0006801127,(Lewinskya_shawii:0.0000024342,Lewinskya_tanganyikae:0.0000021482)97:0.0000022936)94:0.0031370756)64:0.0030676811)64:0.0004766696,Lewinskya_killiasii:0.0005227849)42:0.0003453971)27:0.0002492254,Lewinskya_hortoniae:0.0000010088)0:0.0000010326,((((Lewinskya_laevigata:0.0036311052,Lewinskya_speciosa:0.0013679061)94:0.0003627895,Lewinskya_sordida:0.0183134371)81:0.0000026246,Lewinskya_pylaisii:0.0009421122)77:0.0003854778,(Lewinskya_rupestris:0.0025808980,(Lewinskya_transcaucasica:0.0011704813,Orthotrichum_moravicum:0.0000010088)1:0.0000022539)1:0.0000024700)0:0.0000025280)6:0.0000021474)48:0.0007848483)80:0.0003000343,((((((Leratia_exigua:0.0170617712,Leratia_scaberrima:0.0000021928)98:0.0191851246,((Groutiella_chimborazensis:0.0000029883,Groutiella_tomentosa:0.0039877400)100:0.0007822281,Groutiella_tumidula:0.0070516434)100:0.0341002316)98:0.0255882859,(Zygodon_rupestris:0.0056869641,(Zygodon_dentatus:0.0099407996,Zygodon_brevisetus:0.0042617475)100:0.0048404375)100:0.0272963361)98:0.0170704987,(Nyholmiella_gymnostoma:0.0286131702,((((((Orthotrichum_alpestre:0.0072490708,Orthotrichum_sibiricum:0.0000023306)58:0.0038809063,((Orthotrichum_callistomum:0.0000029315,Orthotrichum_hyperboreum:0.0000026322)99:0.0021836543,Orthotrichum_stramineum:0.0041385198)60:0.0034595110)93:0.0035045583,Orthotrichum_jetteae:0.0051094914)91:0.0008664910,(Orthotrichum_schofieldii:0.0043189552,((Orthotrichum_stellatum:0.0073208714,Orthotrichum_pilosissimum:0.0042521893)92:0.0008933919,(Orthotrichum_bartramii:0.0297188660,((Orthotrichum_comosum:0.0048869779,Orthotrichum_sharpii:0.0048603746)99:0.0023201278,Orthotrichum_patens:0.0034998561)73:0.0000024568)98:0.0017639747)92:0.0006935196)83:0.0000020771)74:0.0077815432,(((Orthotrichum_assimile:0.0000022972,Orthotrichum_freyanum:0.0013727411)100:0.0061353612,(((((((Orthotrichum_crenulatum:0.0006249363,Orthotrichum_sprucei:0.0009111469)71:0.0049816187,Orthotrichum_diaphanum:0.0053018339)98:0.0019263133,(Orthotrichum_pallens:0.0021003604,Orthotrichum_casasianum:0.0040936220)71:0.0020936419)70:0.0029559415,Orthotrichum_scanicum:0.0069444465)57:0.0000022848,(Orthotrichum_tenellum:0.0031331215,(Orthotrichum_cucullatum:0.0000024632,Orthotrichum_norrisii:0.0000027323)95:0.0029611293)88:0.0030955736)87:0.0025963539,((Orthotrichum_rivulare:0.0031265635,Orthotrichum_tristriatum:0.0028521292)84:0.0031377320,Orthotrichum_euryphyllum:0.0046560394)73:0.0000029611)58:0.0000021338,Orthotrichum_aequatoreum:0.0058177044)35:0.0049658325)45:0.0153810960,(((((Orthotrichum_consimile:0.0000020063,Orthotrichum_columbicum:0.0000028272)99:0.0000024194,Orthotrichum_persimile:0.0000026038)45:0.0066273681,Orthotrichum_pulchellum:0.0138384881)44:0.0009291779,(((Orthotrichum_crassifolium:0.0118000195,Orthotrichum_vermiferum:0.0093396214)84:0.0000022742,Orthotrichum_pellucidum:0.0011838291)85:0.0003930761,((Orthotrichum_cupulatum:0.0000020200,Orthotrichum_bistratosum:0.0000025868)92:0.0000020616,Orthotrichum_hallii:0.0007220942)100:0.0014727923)85:0.0007305356)42:0.0062770323,((((Orthotrichum_calvum:0.0000020870,Orthotrichum_flowersii:0.0000021525)97:0.0067313545,Orthotrichum_erubescens:0.0035053919)41:0.0029257532,Orthotrichum_gigantosporum:0.0161510107)39:0.0000029882,Orthotrichum_strangulatum:0.0017045253)39:0.0033379534)84:0.0065360328)62:0.0031475314)84:0.0008839963,(Orthotrichum_confusum:0.0000021741,Orthotrichum_cylindrocarpum:0.0010248132)70:0.0000021951)98:0.0111589636)97:0.0043012077)82:0.0010626631,Atlantichella_calvescens:0.0099666750)55:0.0000028853,Lewinskya_galiciae:0.0024173207)93:0.0028985339)96:0.0021708178,(((((((Ulota_barclayi:0.0000023023,Ulota_japonica:0.0000029471)94:0.0018977896,Ulota_viridis:0.0016794860)75:0.0004866914,((Ulota_cochleata:0.0040471261,((Ulota_germana:0.0000027302,(Ulota_fuegiana:0.0040446512,Ulota_maltana:0.0033765219)97:0.0000646075)100:0.0103887169,Ulota_membranata:0.0026405629)95:0.0005265903)92:0.0000024189,Ulota_yunnanensis:0.0018072812)93:0.0011016331)50:0.0008847889,(Ulota_macrodontia:0.0046890990,Ulota_brachypoda:0.0000023867)99:0.0067419208)52:0.0000229980,((Ulota_magellanica:0.0017383963,Ulota_streptodon:0.0034786230)50:0.0000024200,Ulota_billbuckii:0.0034231703)95:0.0017233811)32:0.0000021289,((Ulota_coarctata:0.0018205964,((Ulota_macrospora:0.0000026103,Ulota_rehmannii:0.0024646370)76:0.0007995995,Ulota_pycnophylla:0.0029424906)52:0.0000020906)13:0.0000023641,Ulota_megalospora:0.0015478914)13:0.0000029978)82:0.0006916892,Ulota_bruchii:0.0039368788)85:0.0007192403)86:0.0009306765,(((Ulota_curvifolia:0.0007221511,Ulota_reptans:0.0017300705)99:0.0000430031,(Ulota_drummondii:0.0034542075,Ulota_hutchinsiae:0.0030156381)92:0.0000021679)91:0.0005185067,(Ulota_robusta:0.0000023979,Ulota_splendida:0.0089508828)100:0.0008125205)75:0.0011477336)65:0.0383370857,Ulota_longifolia:0.0011576147)82:0.0468202353,((Ulota_crispa:0.0000024403,Ulota_obtusiuscula:0.0028577500)80:0.0000018152,(Ulota_crispula:0.0036476016,Ulota_intermedia:0.0000024641)84:0.0014477746)69:0.0004782811)89:0.0006500052,(Ulota_lutea:0.0024386574,Ulota_perichaetialis:0.0028565813)99:0.0048241285)90:0.0020426420,(Pulvigera_lyellii:0.0063141963,((Pulvigera_howei:0.0009430580,Lewinskya_spanotricha:0.0084275943)99:0.0010502028,Pulvigera_pringlei:0.0112474091)95:0.0027880753)97:0.0045153065)98:0.0042357210,Lewinskya_ludificans:0.0000022842)80:0.0000023317,(Nyholmiella_obtusifolia:0.0295131364,(Orthotrichum_anomalum:0.0154393538,((((Orthotrichum_macrocephalum:0.0020931750,(Orthotrichum_pumilum:0.0000020385,Orthotrichum_schimperi:0.0000027420)99:0.0013707995)99:0.0027031221,((Orthotrichum_handiense:0.0033391983,Orthotrichum_underwoodii:0.0031084863)78:0.0035011271,Orthotrichum_shevockii:0.0020598729)78:0.0048387099)75:0.0055058933,((Orthotrichum_vittii:0.0018223128,Orthotrichum_subexsertum:0.0089961615)87:0.0005360951,Orthotrichum_pusillum:0.0043055675)93:0.0032474819)78:0.0134459116,Orthotrichum_consobrinum:0.0174478796)77:0.0017333719)98:0.0123232873)73:0.0036661265)74:0.0048842322)65:0.0024653815,((Sehnemobryum_paraguense:0.0059771155,Stoneobryum_mirum:0.0143664070)100:0.0191832411,((Zygodon_intermedius:0.0113718989,((Zygodon_catarinoi:0.0029865782,Zygodon_stirtonii:0.0000025093)99:0.0061082647,Zygodon_viridissimus:0.0007889324)100:0.0178202585)96:0.0009926967,(((Zygodon_campylophyllus:0.0213496966,(Zygodon_hookeri:0.0078516464,Zygodon_peruvianus:0.0093311728)100:0.0168654083)95:0.0141858950,(Zygodon_fragilifolius:0.0063111262,(Zygodon_seriatus:0.0061422619,Zygodon_trichomitrius:0.0028313333)100:0.0046408576)100:0.0017400000)94:0.0083142482,(Zygodon_reinwardtii:0.0037490905,Zygodon_sibiricus:0.0052282860)92:0.0011297696)98:0.0047854791)98:0.0128056693)75:0.0120081772)98:0.0153617177,(((((((((((Cardotiella_quinquefaria:0.0000024272,Cardotiella_subappendiculata:0.0015061365)100:0.0073676527,Cardotiella_secunda:0.0000028583)99:0.0070076614,((Macrocoma_tenuis:0.0000021130,Macrocoma_orthotrichoides:0.0000026099)93:0.0003081301,Macrocoma_lycopodioides:0.0380907498)97:0.0143980063)81:0.0036890986,Leiomitrium_plicatum:0.0078485008)75:0.0007841404,Matteria_gracillima:0.0189470195)94:0.0024221778,(((Aureomacromitrium_catharinense:0.0280803655,(((Pseudomacromitrium_argutum:0.0202918701,(Pseudomacromitrium_carionis:0.0026156213,(Pseudomacromitrium_cirrosum:0.0274150683,Pseudomacromitrium_podocarpi:0.0044321077)96:0.0091407830)98:0.0101437057)83:0.0029050228,(Pseudomacromitrium_longifolium:0.0074667537,Macromitrium_soulae:0.0000020872)66:0.0000028161)84:0.0033669354,Pseudomacromitrium_punctatum:0.0110687812)95:0.0035295341)96:0.0126934064,Groutiella_apiculata:0.0096102019)72:0.0000028731,(Macromitrium_blumei:0.0070633139,Macromitrium_sulcatum:0.0196099382)95:0.0078197143)98:0.0111885578)86:0.0021688217,((((Desmotheca_apiculata:0.0106307952,Macromitrium_angustifolium:0.0317608672)74:0.0091414776,((Macromitrium_viticulosum:0.0000027607,Macromitrium_nanothecium:0.0000022104)93:0.0000027966,Macromitrium_fimbriatum:0.0063775460)99:0.0161465150)71:0.0058963958,((((((((Macromitrium_ferriei:0.0054417013,(Macromitrium_japonicum:0.0000026033,Macromitrium_comatum:0.0056359183)100:0.0026982830)100:0.0015666888,(Macromitrium_giraldii:0.0021379235,Macromitrium_nepalense:0.0052497151)97:0.0042923072)98:0.0025597991,(Macromitrium_ousiense:0.0133455676,(Macromitrium_rhacomitrioides:0.0050817667,(Macromitrium_lanceolatum:0.0000029089,Macromitrium_orthostichum:0.0000028917)100:0.0097722404)78:0.0026367645)30:0.0020787761)78:0.0011083471,Macromitrium_prolongatum:0.0000010088)78:0.0005964331,(Macromitrium_fortunatii:0.0087955638,Macromitrium_tosae:0.0085652902)96:0.0059183841)68:0.0044028262,(Macromitrium_gymnostomum:0.0001701032,Macromitrium_maolanense:0.0059429376)69:0.0082272583)12:0.0000017580,Macromitrium_taiheizanense:0.0011611271)8:0.0010620972,Macromitrium_archeri:0.0383738464)68:0.0000024199)90:0.0051675640,(Macromitrium_microstomum:0.0202948053,Macromitrium_uraiense:0.0117503280)94:0.0064311199)89:0.0033083021)68:0.0008286636,(Macromitrium_incurvifolium:0.0173685733,(((Macromitrium_chloromitrium:0.0000010088,Macromitrium_urceolatum:0.0000010088)73:0.0000025326,Macromitrium_serpens:0.0031533380)86:0.0000022694,Macromitrium_pallidum:0.0000021664)95:0.0026024189)91:0.0040382886)99:0.0083798220,(Macromitrium_cuspidatum:0.0000027517,Macromitrium_subtortum:0.0000022179)100:0.0544870882)89:0.0049350237,(((((((Schlotheimia_torquata:0.0084604241,Schlotheimia_capillaris:0.0049447600)44:0.0002224965,Schlotheimia_badiella:0.0033077250)60:0.0030478271,((Schlotheimia_elata:0.0020236927,Schlotheimia_jamesonii:0.0040372834)90:0.0009942719,Schlotheimia_trichomitria:0.0091856111)34:0.0000028900)35:0.0000018288,Schlotheimia_fornicata:0.0000010088)15:0.0021446822,Schlotheimia_squarrosa:0.0033498717)50:0.0000527413,(((Schlotheimia_appressifolia:0.0030576869,Schlotheimia_tecta:0.0026313229)100:0.0070779838,(Schlotheimia_gracilescens:0.0041006451,(Schlotheimia_merkelii:0.0030212598,Schlotheimia_spinomitria:0.0009956207)95:0.0010118571)79:0.0009712308)57:0.0008696844,Schlotheimia_rugifolia:0.0093207446)59:0.0000027017)99:0.0086040348,(Schlotheimia_ferruginea:0.0000022458,Schlotheimia_brownii:0.0064646751)93:0.0061006219)100:0.0226741933)89:0.0043869767,(Leratia_obtusifolia:0.0183031001,Leratia_neocaledonica:0.0324894963)100:0.0217203074)97:0.0090978215)100:0.0175134267,((Brachythecium_rutabulum:0.3450116879,Hypnum_cupressiforme:0.0163596691)100:0.0183323711,Bryum_argenteum:0.0675733628)96:0.0067378916)88:0.0028138398,Rhizogonium_novae-hollandiae:0.0234247187)83:0.0020765456,(Cryptopodium_bartramioides:0.0280792113,Plagiomnium_cuspidatum:0.0617245273)85:0.0083599498,Philonotis_fontana:0.0352079136);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -34326.559557
+Robinson-Foulds distance between ML tree and consensus tree: 42
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                        +--Australoria_bartramioides
+                     +--| (100)
+                     |  +----Australoria_chilensis
+                  +--| (84)
+                  |  |  +--Pentastichella_chilensis
+                  |  +--| (100)
+                  |     +--Pentastichella_pentasticha
+               +--| (78)
+               |  |     +--Codonoblepharon_pungens
+               |  |  +--| (100)
+               |  |  |  +---Codonoblepharon_forsteri
+               |  +--| (100)
+               |     |  +------Codonoblepharon_minutum
+               |     +--| (100)
+               |        +---Codonoblepharon_menziesii
+            +--| (65)
+            |  |                                   +--Bryomyces_phyllanthus
+            |  |                                +--| (80)
+            |  |                                |  |                       +--Lewinskya_acuminata
+            |  |                                |  |                    +--| (55)
+            |  |                                |  |                    |  |        +--Lewinskya_hookeri
+            |  |                                |  |                    |  |     +--| (98)
+            |  |                                |  |                    |  |     |  +--Lewinskya_vladikavkana
+            |  |                                |  |                    |  |  +--| (75)
+            |  |                                |  |                    |  |  |  +--Lewinskya_leiolecythis
+            |  |                                |  |                    |  +--| (67)
+            |  |                                |  |                    |     +--Lewinskya_iwatsukii
+            |  |                                |  |                 +--| (55)
+            |  |                                |  |                 |  +--Lewinskya_striata
+            |  |                                |  |              +--| (63)
+            |  |                                |  |              |  +--Lewinskya_pycnophylla
+            |  |                                |  |           +--| (12)
+            |  |                                |  |           |  +--Lewinskya_rupestris
+            |  |                                |  |        +--| (7)
+            |  |                                |  |        |  |        +--Lewinskya_affinis
+            |  |                                |  |        |  |     +--| (84)
+            |  |                                |  |        |  |     |  |     +--Lewinskya_arborescens
+            |  |                                |  |        |  |     |  |  +--| (59)
+            |  |                                |  |        |  |     |  |  |  |  +--Lewinskya_cyathiformis
+            |  |                                |  |        |  |     |  |  |  +--| (83)
+            |  |                                |  |        |  |     |  |  |     +--Lewinskya_sainsburyi
+            |  |                                |  |        |  |     |  +--| (61)
+            |  |                                |  |        |  |     |     +--Lewinskya_elongata
+            |  |                                |  |        |  |  +--| (27)
+            |  |                                |  |        |  |  |  |     +--Lewinskya_dasymitria
+            |  |                                |  |        |  |  |  |  +--| (64)
+            |  |                                |  |        |  |  |  |  |  |  +--Lewinskya_erosa
+            |  |                                |  |        |  |  |  |  |  +--| (64)
+            |  |                                |  |        |  |  |  |  |     |        +--Lewinskya_breviseta
+            |  |                                |  |        |  |  |  |  |     |     +--| (57)
+            |  |                                |  |        |  |  |  |  |     |     |  |           +--Lewinskya_iberica
+            |  |                                |  |        |  |  |  |  |     |     |  |        +--| (74)
+            |  |                                |  |        |  |  |  |  |     |     |  |        |  +--Lewinskya_spjutii
+            |  |                                |  |        |  |  |  |  |     |     |  |     +--| (60)
+            |  |                                |  |        |  |  |  |  |     |     |  |     |  +--Lewinskya_firma
+            |  |                                |  |        |  |  |  |  |     |     |  |  +--| (78)
+            |  |                                |  |        |  |  |  |  |     |     |  |  |  +--Lewinskya_tortidontia
+            |  |                                |  |        |  |  |  |  |     |     |  +--| (53)
+            |  |                                |  |        |  |  |  |  |     |     |     |  +--Pulvigera_papillosa
+            |  |                                |  |        |  |  |  |  |     |     |     +--| (95)
+            |  |                                |  |        |  |  |  |  |     |     |        |  +--Lewinskya_holzingeri
+            |  |                                |  |        |  |  |  |  |     |     |        +--| (95)
+            |  |                                |  |        |  |  |  |  |     |     |           +--Lewinskya_mandonii
+            |  |                                |  |        |  |  |  |  |     |  +--| (60)
+            |  |                                |  |        |  |  |  |  |     |  |  |           +--Lewinskya_fastigiata
+            |  |                                |  |        |  |  |  |  |     |  |  |        +--| (96)
+            |  |                                |  |        |  |  |  |  |     |  |  |        |  |  +--Lewinskya_leptocarpos
+            |  |                                |  |        |  |  |  |  |     |  |  |        |  +--| (100)
+            |  |                                |  |        |  |  |  |  |     |  |  |        |     +--Lewinskya_scissa
+            |  |                                |  |        |  |  |  |  |     |  |  |     +--| (98)
+            |  |                                |  |        |  |  |  |  |     |  |  |     |  |        +--Lewinskya_arida
+            |  |                                |  |        |  |  |  |  |     |  |  |     |  |     +--| (85)
+            |  |                                |  |        |  |  |  |  |     |  |  |     |  |     |  +--Lewinskya_pacifica
+            |  |                                |  |        |  |  |  |  |     |  |  |     |  |  +--| (93)
+            |  |                                |  |        |  |  |  |  |     |  |  |     |  |  |  +--Lewinskya_pseudoaffinis
+            |  |                                |  |        |  |  |  |  |     |  |  |     |  +--| (93)
+            |  |                                |  |        |  |  |  |  |     |  |  |     |     +--Lewinskya_praemorsa
+            |  |                                |  |        |  |  |  |  |     |  |  |  +--| (94)
+            |  |                                |  |        |  |  |  |  |     |  |  |  |  |     +--Lewinskya_armata
+            |  |                                |  |        |  |  |  |  |     |  |  |  |  |  +--| (78)
+            |  |                                |  |        |  |  |  |  |     |  |  |  |  |  |  +--Lewinskya_hortensis
+            |  |                                |  |        |  |  |  |  |     |  |  |  |  +--| (94)
+            |  |                                |  |        |  |  |  |  |     |  |  |  |     +--Lewinskya_incurvomarginata
+            |  |                                |  |        |  |  |  |  |     |  |  +--| (95)
+            |  |                                |  |        |  |  |  |  |     |  |     |        +--Lewinskya_incana
+            |  |                                |  |        |  |  |  |  |     |  |     |     +--| (100)
+            |  |                                |  |        |  |  |  |  |     |  |     |     |  +--Lewinskya_brotheri
+            |  |                                |  |        |  |  |  |  |     |  |     |  +--| (99)
+            |  |                                |  |        |  |  |  |  |     |  |     |  |  +--Lewinskya_tasmanica
+            |  |                                |  |        |  |  |  |  |     |  |     +--| (97)
+            |  |                                |  |        |  |  |  |  |     |  |        +--Lewinskya_elegantula
+            |  |                                |  |        |  |  |  |  |     +--| (94)
+            |  |                                |  |        |  |  |  |  |        |  +--Lewinskya_shawii
+            |  |                                |  |        |  |  |  |  |        +--| (97)
+            |  |                                |  |        |  |  |  |  |           +--Lewinskya_tanganyikae
+            |  |                                |  |        |  |  |  +--| (42)
+            |  |                                |  |        |  |  |     +--Lewinskya_killiasii
+            |  |                                |  |        |  +--| (40)
+            |  |                                |  |        |     +--Lewinskya_transcaucasica
+            |  |                                |  |     +**| (17)
+            |  |                                |  |     |  |           +--Lewinskya_laevigata
+            |  |                                |  |     |  |        +--| (94)
+            |  |                                |  |     |  |        |  +--Lewinskya_speciosa
+            |  |                                |  |     |  |     +--| (81)
+            |  |                                |  |     |  |     |  +--Lewinskya_sordida
+            |  |                                |  |     |  |  +--| (77)
+            |  |                                |  |     |  |  |  +--Lewinskya_pylaisii
+            |  |                                |  |     |  +--| (33)
+            |  |                                |  |     |     +--Lewinskya_hortoniae
+            |  |                                |  |  +--| (24)
+            |  |                                |  |  |  +--Orthotrichum_moravicum
+            |  |                                |  +--| (48)
+            |  |                                |     +--Lewinskya_bolanderi
+            |  |                             +--| (96)
+            |  |                             |  |                  +--Leratia_exigua
+            |  |                             |  |               +--| (98)
+            |  |                             |  |               |  +--Leratia_scaberrima
+            |  |                             |  |           +---| (98)
+            |  |                             |  |           |   |       +--Groutiella_chimborazensis
+            |  |                             |  |           |   |    +--| (100)
+            |  |                             |  |           |   |    |  +--Groutiella_tomentosa
+            |  |                             |  |           |   +----| (100)
+            |  |                             |  |           |        +--Groutiella_tumidula
+            |  |                             |  |        +--| (98)
+            |  |                             |  |        |  |   +--Zygodon_rupestris
+            |  |                             |  |        |  +---| (100)
+            |  |                             |  |        |      |  +--Zygodon_dentatus
+            |  |                             |  |        |      +--| (100)
+            |  |                             |  |        |         +--Zygodon_brevisetus
+            |  |                             |  |     +--| (82)
+            |  |                             |  |     |  |  +---Nyholmiella_gymnostoma
+            |  |                             |  |     |  +--| (97)
+            |  |                             |  |     |     |                 +--Orthotrichum_alpestre
+            |  |                             |  |     |     |              +--| (58)
+            |  |                             |  |     |     |              |  +--Orthotrichum_sibiricum
+            |  |                             |  |     |     |           +--| (93)
+            |  |                             |  |     |     |           |  |     +--Orthotrichum_callistomum
+            |  |                             |  |     |     |           |  |  +--| (99)
+            |  |                             |  |     |     |           |  |  |  +--Orthotrichum_hyperboreum
+            |  |                             |  |     |     |           |  +--| (60)
+            |  |                             |  |     |     |           |     +--Orthotrichum_stramineum
+            |  |                             |  |     |     |        +--| (91)
+            |  |                             |  |     |     |        |  +--Orthotrichum_jetteae
+            |  |                             |  |     |     |     +--| (74)
+            |  |                             |  |     |     |     |  |  +--Orthotrichum_schofieldii
+            |  |                             |  |     |     |     |  +--| (83)
+            |  |                             |  |     |     |     |     |     +--Orthotrichum_stellatum
+            |  |                             |  |     |     |     |     |  +--| (92)
+            |  |                             |  |     |     |     |     |  |  +--Orthotrichum_pilosissimum
+            |  |                             |  |     |     |     |     +--| (92)
+            |  |                             |  |     |     |     |        |  +---Orthotrichum_bartramii
+            |  |                             |  |     |     |     |        +--| (98)
+            |  |                             |  |     |     |     |           |     +--Orthotrichum_comosum
+            |  |                             |  |     |     |     |           |  +--| (99)
+            |  |                             |  |     |     |     |           |  |  +--Orthotrichum_sharpii
+            |  |                             |  |     |     |     |           +--| (73)
+            |  |                             |  |     |     |     |              +--Orthotrichum_patens
+            |  |                             |  |     |     |  +--| (84)
+            |  |                             |  |     |     |  |  |           +--Orthotrichum_assimile
+            |  |                             |  |     |     |  |  |        +--| (100)
+            |  |                             |  |     |     |  |  |        |  +--Orthotrichum_freyanum
+            |  |                             |  |     |     |  |  |     +--| (45)
+            |  |                             |  |     |     |  |  |     |  |                 +--Orthotrichum_crenulatum
+            |  |                             |  |     |     |  |  |     |  |              +--| (71)
+            |  |                             |  |     |     |  |  |     |  |              |  +--Orthotrichum_sprucei
+            |  |                             |  |     |     |  |  |     |  |           +--| (98)
+            |  |                             |  |     |     |  |  |     |  |           |  +--Orthotrichum_diaphanum
+            |  |                             |  |     |     |  |  |     |  |        +--| (70)
+            |  |                             |  |     |     |  |  |     |  |        |  |  +--Orthotrichum_pallens
+            |  |                             |  |     |     |  |  |     |  |        |  +--| (71)
+            |  |                             |  |     |     |  |  |     |  |        |     +--Orthotrichum_casasianum
+            |  |                             |  |     |     |  |  |     |  |     +--| (57)
+            |  |                             |  |     |     |  |  |     |  |     |  +--Orthotrichum_scanicum
+            |  |                             |  |     |     |  |  |     |  |  +--| (87)
+            |  |                             |  |     |     |  |  |     |  |  |  |  +--Orthotrichum_tenellum
+            |  |                             |  |     |     |  |  |     |  |  |  +--| (88)
+            |  |                             |  |     |     |  |  |     |  |  |     |  +--Orthotrichum_cucullatum
+            |  |                             |  |     |     |  |  |     |  |  |     +--| (95)
+            |  |                             |  |     |     |  |  |     |  |  |        +--Orthotrichum_norrisii
+            |  |                             |  |     |     |  |  |     |  +--| (58)
+            |  |                             |  |     |     |  |  |     |     |     +--Orthotrichum_rivulare
+            |  |                             |  |     |     |  |  |     |     |  +--| (84)
+            |  |                             |  |     |     |  |  |     |     |  |  +--Orthotrichum_tristriatum
+            |  |                             |  |     |     |  |  |     |     +--| (73)
+            |  |                             |  |     |     |  |  |     |        +--Orthotrichum_euryphyllum
+            |  |                             |  |     |     |  |  |  +--| (45)
+            |  |                             |  |     |     |  |  |  |  +--Orthotrichum_aequatoreum
+            |  |                             |  |     |     |  |  +--| (62)
+            |  |                             |  |     |     |  |     |           +--Orthotrichum_consimile
+            |  |                             |  |     |     |  |     |        +--| (99)
+            |  |                             |  |     |     |  |     |        |  +--Orthotrichum_columbicum
+            |  |                             |  |     |     |  |     |     +--| (55)
+            |  |                             |  |     |     |  |     |     |  +--Orthotrichum_pulchellum
+            |  |                             |  |     |     |  |     |  +--| (46)
+            |  |                             |  |     |     |  |     |  |  |        +--Orthotrichum_crassifolium
+            |  |                             |  |     |     |  |     |  |  |     +--| (84)
+            |  |                             |  |     |     |  |     |  |  |     |  +--Orthotrichum_vermiferum
+            |  |                             |  |     |     |  |     |  |  |  +--| (85)
+            |  |                             |  |     |     |  |     |  |  |  |  +--Orthotrichum_pellucidum
+            |  |                             |  |     |     |  |     |  |  +--| (85)
+            |  |                             |  |     |     |  |     |  |     |     +--Orthotrichum_cupulatum
+            |  |                             |  |     |     |  |     |  |     |  +--| (92)
+            |  |                             |  |     |     |  |     |  |     |  |  +--Orthotrichum_bistratosum
+            |  |                             |  |     |     |  |     |  |     +--| (100)
+            |  |                             |  |     |     |  |     |  |        +--Orthotrichum_hallii
+            |  |                             |  |     |     |  |     +--| (84)
+            |  |                             |  |     |     |  |        |              +--Orthotrichum_calvum
+            |  |                             |  |     |     |  |        |           +--| (97)
+            |  |                             |  |     |     |  |        |           |  +--Orthotrichum_flowersii
+            |  |                             |  |     |     |  |        |        +--| (43)
+            |  |                             |  |     |     |  |        |        |  +--Orthotrichum_persimile
+            |  |                             |  |     |     |  |        |     +--| (43)
+            |  |                             |  |     |     |  |        |     |  +--Orthotrichum_gigantosporum
+            |  |                             |  |     |     |  |        |  +--| (35)
+            |  |                             |  |     |     |  |        |  |  +--Orthotrichum_erubescens
+            |  |                             |  |     |     |  |        +--| (42)
+            |  |                             |  |     |     |  |           +--Orthotrichum_strangulatum
+            |  |                             |  |     |     +--| (98)
+            |  |                             |  |     |        |     +**Orthotrichum_confusum
+            |  |                             |  |     |        |  +--|
+            |  |                             |  |     |        |  |  +**Orthotrichum_franciscanum
+            |  |                             |  |     |        +--| (70)
+            |  |                             |  |     |           +--Orthotrichum_cylindrocarpum
+            |  |                             |  |  +--| (55)
+            |  |                             |  |  |  +--Atlantichella_calvescens
+            |  |                             |  +--| (93)
+            |  |                             |     +--Lewinskya_galiciae
+            |  |                          +--| (86)
+            |  |                          |  |                       +--Ulota_barclayi
+            |  |                          |  |                    +--| (94)
+            |  |                          |  |                    |  +--Ulota_japonica
+            |  |                          |  |                 +--| (75)
+            |  |                          |  |                 |  +--Ulota_viridis
+            |  |                          |  |              +--| (50)
+            |  |                          |  |              |  |     +--Ulota_cochleata
+            |  |                          |  |              |  |  +--| (92)
+            |  |                          |  |              |  |  |  |     +--Ulota_germana
+            |  |                          |  |              |  |  |  |  +--| (100)
+            |  |                          |  |              |  |  |  |  |  |  +--Ulota_fuegiana
+            |  |                          |  |              |  |  |  |  |  +--| (97)
+            |  |                          |  |              |  |  |  |  |     +--Ulota_maltana
+            |  |                          |  |              |  |  |  +--| (95)
+            |  |                          |  |              |  |  |     +--Ulota_membranata
+            |  |                          |  |              |  +--| (93)
+            |  |                          |  |              |     +--Ulota_yunnanensis
+            |  |                          |  |           +--| (52)
+            |  |                          |  |           |  |  +--Ulota_macrodontia
+            |  |                          |  |           |  +--| (99)
+            |  |                          |  |           |     +--Ulota_brachypoda
+            |  |                          |  |        +--| (32)
+            |  |                          |  |        |  |     +--Ulota_magellanica
+            |  |                          |  |        |  |  +--| (50)
+            |  |                          |  |        |  |  |  +--Ulota_streptodon
+            |  |                          |  |        |  +--| (95)
+            |  |                          |  |        |     +--Ulota_billbuckii
+            |  |                          |  |     +--| (31)
+            |  |                          |  |     |  |     +--Ulota_macrospora
+            |  |                          |  |     |  |  +--| (76)
+            |  |                          |  |     |  |  |  +--Ulota_rehmannii
+            |  |                          |  |     |  +--| (52)
+            |  |                          |  |     |     +--Ulota_pycnophylla
+            |  |                          |  |  +--| (82)
+            |  |                          |  |  |  |  +--Ulota_coarctata
+            |  |                          |  |  |  +--| (48)
+            |  |                          |  |  |     +--Ulota_megalospora
+            |  |                          |  +--| (85)
+            |  |                          |     +--Ulota_bruchii
+            |  |                    +-----| (65)
+            |  |                    |     |        +--Ulota_curvifolia
+            |  |                    |     |     +--| (99)
+            |  |                    |     |     |  +--Ulota_reptans
+            |  |                    |     |  +--| (91)
+            |  |                    |     |  |  |  +--Ulota_drummondii
+            |  |                    |     |  |  +--| (92)
+            |  |                    |     |  |     +--Ulota_hutchinsiae
+            |  |                    |     +--| (75)
+            |  |                    |        |  +--Ulota_robusta
+            |  |                    |        +--| (100)
+            |  |                    |           +--Ulota_splendida
+            |  |              +-----| (82)
+            |  |              |     +--Ulota_longifolia
+            |  |           +--| (89)
+            |  |           |  |     +--Ulota_crispa
+            |  |           |  |  +--| (80)
+            |  |           |  |  |  +--Ulota_obtusiuscula
+            |  |           |  +--| (69)
+            |  |           |     |  +--Ulota_crispula
+            |  |           |     +--| (84)
+            |  |           |        +--Ulota_intermedia
+            |  |        +--| (90)
+            |  |        |  |  +--Ulota_lutea
+            |  |        |  +--| (99)
+            |  |        |     +--Ulota_perichaetialis
+            |  |     +--| (98)
+            |  |     |  |  +--Pulvigera_lyellii
+            |  |     |  +--| (97)
+            |  |     |     |     +--Pulvigera_howei
+            |  |     |     |  +--| (99)
+            |  |     |     |  |  +--Lewinskya_spanotricha
+            |  |     |     +--| (95)
+            |  |     |        +--Pulvigera_pringlei
+            |  |  +--| (80)
+            |  |  |  +--Lewinskya_ludificans
+            |  +--| (74)
+            |     |  +---Nyholmiella_obtusifolia
+            |     +--| (73)
+            |        |  +--Orthotrichum_anomalum
+            |        +--| (98)
+            |           |           +--Orthotrichum_macrocephalum
+            |           |        +--| (99)
+            |           |        |  |  +--Orthotrichum_pumilum
+            |           |        |  +--| (99)
+            |           |        |     +--Orthotrichum_schimperi
+            |           |     +--| (75)
+            |           |     |  |     +--Orthotrichum_handiense
+            |           |     |  |  +--| (78)
+            |           |     |  |  |  +--Orthotrichum_underwoodii
+            |           |     |  +--| (78)
+            |           |     |     +--Orthotrichum_shevockii
+            |           |  +--| (78)
+            |           |  |  |     +--Orthotrichum_vittii
+            |           |  |  |  +--| (87)
+            |           |  |  |  |  +--Orthotrichum_subexsertum
+            |           |  |  +--| (93)
+            |           |  |     +--Orthotrichum_pusillum
+            |           +--| (77)
+            |              +--Orthotrichum_consobrinum
+         +--| (98)
+         |  |     +--Sehnemobryum_paraguense
+         |  |  +--| (100)
+         |  |  |  +--Stoneobryum_mirum
+         |  +--| (75)
+         |     |     +--Zygodon_intermedius
+         |     |  +--| (96)
+         |     |  |  |     +--Zygodon_catarinoi
+         |     |  |  |  +--| (99)
+         |     |  |  |  |  +--Zygodon_stirtonii
+         |     |  |  +--| (100)
+         |     |  |     +--Zygodon_viridissimus
+         |     +--| (98)
+         |        |        +--Zygodon_campylophyllus
+         |        |     +--| (95)
+         |        |     |  |  +--Zygodon_hookeri
+         |        |     |  +--| (100)
+         |        |     |     +--Zygodon_peruvianus
+         |        |  +--| (94)
+         |        |  |  |  +--Zygodon_fragilifolius
+         |        |  |  +--| (100)
+         |        |  |     |  +--Zygodon_seriatus
+         |        |  |     +--| (100)
+         |        |  |        +--Zygodon_trichomitrius
+         |        +--| (98)
+         |           |  +--Zygodon_reinwardtii
+         |           +--| (92)
+         |              +--Zygodon_sibiricus
+      +--| (100)
+      |  |                                +--Cardotiella_quinquefaria
+      |  |                             +--| (100)
+      |  |                             |  +--Cardotiella_subappendiculata
+      |  |                          +--| (99)
+      |  |                          |  +--Cardotiella_secunda
+      |  |                       +--| (81)
+      |  |                       |  |     +--Macrocoma_tenuis
+      |  |                       |  |  +--| (93)
+      |  |                       |  |  |  +--Macrocoma_orthotrichoides
+      |  |                       |  +--| (97)
+      |  |                       |     +-----Macrocoma_lycopodioides
+      |  |                    +--| (75)
+      |  |                    |  +--Leiomitrium_plicatum
+      |  |                 +--| (94)
+      |  |                 |  +--Matteria_gracillima
+      |  |              +--| (86)
+      |  |              |  |        +---Aureomacromitrium_catharinense
+      |  |              |  |     +--| (96)
+      |  |              |  |     |  |        +--Pseudomacromitrium_argutum
+      |  |              |  |     |  |     +--| (83)
+      |  |              |  |     |  |     |  |  +--Pseudomacromitrium_carionis
+      |  |              |  |     |  |     |  +--| (98)
+      |  |              |  |     |  |     |     |  +---Pseudomacromitrium_cirrosum
+      |  |              |  |     |  |     |     +--| (96)
+      |  |              |  |     |  |     |        +--Pseudomacromitrium_podocarpi
+      |  |              |  |     |  |  +--| (84)
+      |  |              |  |     |  |  |  |  +--Pseudomacromitrium_longifolium
+      |  |              |  |     |  |  |  +--| (66)
+      |  |              |  |     |  |  |     +--Macromitrium_soulae
+      |  |              |  |     |  +--| (95)
+      |  |              |  |     |     +--Pseudomacromitrium_punctatum
+      |  |              |  |  +--| (72)
+      |  |              |  |  |  +--Groutiella_apiculata
+      |  |              |  +--| (98)
+      |  |              |     |  +--Macromitrium_blumei
+      |  |              |     +--| (95)
+      |  |              |        +--Macromitrium_sulcatum
+      |  |           +--| (68)
+      |  |           |  |           +--Desmotheca_apiculata
+      |  |           |  |        +--| (74)
+      |  |           |  |        |  +----Macromitrium_angustifolium
+      |  |           |  |     +--| (71)
+      |  |           |  |     |  |     +--Macromitrium_viticulosum
+      |  |           |  |     |  |  +--| (93)
+      |  |           |  |     |  |  |  +--Macromitrium_nanothecium
+      |  |           |  |     |  +--| (99)
+      |  |           |  |     |     +--Macromitrium_fimbriatum
+      |  |           |  |  +--| (90)
+      |  |           |  |  |  |                       +--Macromitrium_ferriei
+      |  |           |  |  |  |                    +--| (100)
+      |  |           |  |  |  |                    |  |  +--Macromitrium_japonicum
+      |  |           |  |  |  |                    |  +--| (100)
+      |  |           |  |  |  |                    |     +--Macromitrium_comatum
+      |  |           |  |  |  |                 +--| (98)
+      |  |           |  |  |  |                 |  |  +--Macromitrium_giraldii
+      |  |           |  |  |  |                 |  +--| (97)
+      |  |           |  |  |  |                 |     +--Macromitrium_nepalense
+      |  |           |  |  |  |              +--| (50)
+      |  |           |  |  |  |              |  |  +--Macromitrium_rhacomitrioides
+      |  |           |  |  |  |              |  +--| (78)
+      |  |           |  |  |  |              |     |  +--Macromitrium_lanceolatum
+      |  |           |  |  |  |              |     +--| (100)
+      |  |           |  |  |  |              |        +--Macromitrium_orthostichum
+      |  |           |  |  |  |           +--| (78)
+      |  |           |  |  |  |           |  +--Macromitrium_ousiense
+      |  |           |  |  |  |        +--| (78)
+      |  |           |  |  |  |        |  +--Macromitrium_prolongatum
+      |  |           |  |  |  |     +--| (68)
+      |  |           |  |  |  |     |  |  +--Macromitrium_fortunatii
+      |  |           |  |  |  |     |  +--| (96)
+      |  |           |  |  |  |     |     +--Macromitrium_tosae
+      |  |           |  |  |  |  +--| (36)
+      |  |           |  |  |  |  |  |     +--Macromitrium_gymnostomum
+      |  |           |  |  |  |  |  |  +--| (69)
+      |  |           |  |  |  |  |  |  |  +--Macromitrium_maolanense
+      |  |           |  |  |  |  |  +--| (35)
+      |  |           |  |  |  |  |     +-----Macromitrium_archeri
+      |  |           |  |  |  +--| (68)
+      |  |           |  |  |     +--Macromitrium_taiheizanense
+      |  |           |  +--| (89)
+      |  |           |     |  +--Macromitrium_microstomum
+      |  |           |     +--| (94)
+      |  |           |        +--Macromitrium_uraiense
+      |  |        +--| (99)
+      |  |        |  |  +--Macromitrium_incurvifolium
+      |  |        |  +--| (91)
+      |  |        |     |        +--Macromitrium_chloromitrium
+      |  |        |     |     +--| (73)
+      |  |        |     |     |  +--Macromitrium_urceolatum
+      |  |        |     |  +--| (86)
+      |  |        |     |  |  +--Macromitrium_serpens
+      |  |        |     +--| (95)
+      |  |        |        +--Macromitrium_pallidum
+      |  |     +--| (89)
+      |  |     |  |       +--Macromitrium_cuspidatum
+      |  |     |  +-------| (100)
+      |  |     |          +--Macromitrium_subtortum
+      |  |  +--| (89)
+      |  |  |  |                    +--Schlotheimia_torquata
+      |  |  |  |                 +--| (44)
+      |  |  |  |                 |  +--Schlotheimia_capillaris
+      |  |  |  |              +--| (60)
+      |  |  |  |              |  +--Schlotheimia_badiella
+      |  |  |  |           +--| (35)
+      |  |  |  |           |  |     +--Schlotheimia_elata
+      |  |  |  |           |  |  +--| (90)
+      |  |  |  |           |  |  |  +--Schlotheimia_jamesonii
+      |  |  |  |           |  +--| (34)
+      |  |  |  |           |     +--Schlotheimia_trichomitria
+      |  |  |  |        +--| (53)
+      |  |  |  |        |  +--Schlotheimia_squarrosa
+      |  |  |  |     +**| (50)
+      |  |  |  |     |  +--Schlotheimia_fornicata
+      |  |  |  |  +--| (99)
+      |  |  |  |  |  |        +--Schlotheimia_appressifolia
+      |  |  |  |  |  |     +--| (100)
+      |  |  |  |  |  |     |  +--Schlotheimia_tecta
+      |  |  |  |  |  |  +--| (57)
+      |  |  |  |  |  |  |  |  +--Schlotheimia_gracilescens
+      |  |  |  |  |  |  |  +--| (79)
+      |  |  |  |  |  |  |     |  +--Schlotheimia_merkelii
+      |  |  |  |  |  |  |     +--| (95)
+      |  |  |  |  |  |  |        +--Schlotheimia_spinomitria
+      |  |  |  |  |  +--| (59)
+      |  |  |  |  |     +--Schlotheimia_rugifolia
+      |  |  |  +--| (100)
+      |  |  |     |  +--Schlotheimia_ferruginea
+      |  |  |     +--| (93)
+      |  |  |        +--Schlotheimia_brownii
+      |  +--| (97)
+      |     |  +--Leratia_obtusifolia
+      |     +--| (100)
+      |        +----Leratia_neocaledonica
+   +--| (88)
+   |  |     +------------------------------------------------------Brachythecium_rutabulum
+   |  |  +--| (100)
+   |  |  |  +--Hypnum_cupressiforme
+   |  +--| (96)
+   |     +---------Bryum_argenteum
++--| (83)
+|  +--Rhizogonium_novae-hollandiae
+|
+|  +---Cryptopodium_bartramioides
++--| (85)
+|  +--------Plagiomnium_cuspidatum
+|
++----Philonotis_fontana
+
+
+Consensus tree in newick format: 
+
+(((((((((Australoria_bartramioides:0.0204081525,Australoria_chilensis:0.0362608572)100:0.0158318700,(Pentastichella_chilensis:0.0068792861,Pentastichella_pentasticha:0.0017112499)100:0.0131288966)84:0.0078215887,((Codonoblepharon_pungens:0.0136119921,Codonoblepharon_forsteri:0.0291936265)100:0.0057656280,(Codonoblepharon_minutum:0.0470878051,Codonoblepharon_menziesii:0.0310265693)100:0.0202016540)100:0.0111219727)78:0.0040147501,((((((((((Bryomyces_phyllanthus:0.0067476632,((((((((Lewinskya_acuminata:0.0023944480,(((Lewinskya_hookeri:0.0019595050,Lewinskya_vladikavkana:0.0027132968)98:0.0025005357,Lewinskya_leiolecythis:0.0020671059)75:0.0000021126,Lewinskya_iwatsukii:0.0019066041)67:0.0000021897)55:0.0000020738,Lewinskya_striata:0.0010279429)55:0.0003496968,Lewinskya_pycnophylla:0.0014418387)63:0.0000508219,Lewinskya_rupestris:0.0025802921)12:0.0000022767,(((Lewinskya_affinis:0.0029556060,((Lewinskya_arborescens:0.0000021617,(Lewinskya_cyathiformis:0.0016994550,Lewinskya_sainsburyi:0.0029159115)83:0.0000022304)59:0.0000021617,Lewinskya_elongata:0.0000023944)61:0.0000023944)84:0.0005812359,((Lewinskya_dasymitria:0.0034955161,(Lewinskya_erosa:0.0029206115,(((Lewinskya_breviseta:0.0015469116,((((Lewinskya_iberica:0.0015453271,Lewinskya_spjutii:0.0023181529)74:0.0000023089,Lewinskya_firma:0.0027596144)60:0.0000021623,Lewinskya_tortidontia:0.0027680429)78:0.0000021623,(Pulvigera_papillosa:0.0059302976,(Lewinskya_holzingeri:0.0000022304,Lewinskya_mandonii:0.0174533937)95:0.0000022304)95:0.0011546788)53:0.0000023944)57:0.0000023944,((((Lewinskya_fastigiata:0.0000028517,(Lewinskya_leptocarpos:0.0000024597,Lewinskya_scissa:0.0000024597)100:0.0024415872)96:0.0012667886,(((Lewinskya_arida:0.0024003320,Lewinskya_pacifica:0.0048456749)85:0.0000024597,Lewinskya_pseudoaffinis:0.0000024597)93:0.0000024597,Lewinskya_praemorsa:0.0000026402)93:0.0000026402)98:0.0009319474,((Lewinskya_armata:0.0022546185,Lewinskya_hortensis:0.0098838003)78:0.0000021508,Lewinskya_incurvomarginata:0.0044987486)94:0.0000022648)94:0.0000029594,(((Lewinskya_incana:0.0007452666,Lewinskya_brotheri:0.0023160463)100:0.0007146084,Lewinskya_tasmanica:0.0000022304)99:0.0000290529,Lewinskya_elegantula:0.0094131421)97:0.0007426275)95:0.0006487098)60:0.0006769987,(Lewinskya_shawii:0.0000022304,Lewinskya_tanganyikae:0.0000022304)97:0.0000022304)94:0.0031271510)64:0.0030662173)64:0.0004757273,Lewinskya_killiasii:0.0005213883)42:0.0003431725)27:0.0000102820,Lewinskya_transcaucasica:0.0011702516)40:0.0002404191)7:0.0000021608,((((Lewinskya_laevigata:0.0036267711,Lewinskya_speciosa:0.0013660902)94:0.0003620859,Lewinskya_sordida:0.0182997638)81:0.0000021994,Lewinskya_pylaisii:0.0009400478)77:0.0003719747,Lewinskya_hortoniae:0.0000024597)33:0.0000122753)17:0.0000012547,Orthotrichum_moravicum:0.0000020186)24:0.0000048797,Lewinskya_bolanderi:0.0000022304)48:0.0007777416)80:0.0002985432,((((((Leratia_exigua:0.0170270195,Leratia_scaberrima:0.0000020633)98:0.0191761797,((Groutiella_chimborazensis:0.0000022009,Groutiella_tomentosa:0.0039797644)100:0.0007794619,Groutiella_tumidula:0.0070373498)100:0.0340490496)98:0.0255621052,(Zygodon_rupestris:0.0056778229,(Zygodon_dentatus:0.0099231532,Zygodon_brevisetus:0.0042530798)100:0.0048327205)100:0.0272662087)98:0.0170484715,(Nyholmiella_gymnostoma:0.0285821545,((((((Orthotrichum_alpestre:0.0029126229,Orthotrichum_sibiricum:0.0000029003)58:0.0081821672,((Orthotrichum_callistomum:0.0000027199,Orthotrichum_hyperboreum:0.0000029003)99:0.0021535137,Orthotrichum_stramineum:0.0041398100)60:0.0034173839)93:0.0034974109,Orthotrichum_jetteae:0.0051041298)91:0.0008643292,(Orthotrichum_schofieldii:0.0043119809,((Orthotrichum_stellatum:0.0073118385,Orthotrichum_pilosissimum:0.0042460785)92:0.0008942887,(Orthotrichum_bartramii:0.0296822208,((Orthotrichum_comosum:0.0048792827,Orthotrichum_sharpii:0.0048548263)99:0.0023162941,Orthotrichum_patens:0.0034946461)73:0.0000021531)98:0.0017619605)92:0.0006907395)83:0.0000022713)74:0.0077692051,((((Orthotrichum_assimile:0.0000022468,Orthotrichum_freyanum:0.0013680604)100:0.0061345410,((((((Orthotrichum_crenulatum:0.0005096720,Orthotrichum_sprucei:0.0009333305)71:0.0050876130,Orthotrichum_diaphanum:0.0053043712)98:0.0019141268,(Orthotrichum_pallens:0.0020966467,Orthotrichum_casasianum:0.0040886011)71:0.0020921820)70:0.0029515644,Orthotrichum_scanicum:0.0069369758)57:0.0000026401,(Orthotrichum_tenellum:0.0031282841,(Orthotrichum_cucullatum:0.0000029003,Orthotrichum_norrisii:0.0000022382)95:0.0029566287)88:0.0030915917)87:0.0025932632,((Orthotrichum_rivulare:0.0031206618,Orthotrichum_tristriatum:0.0028484222)84:0.0031359707,Orthotrichum_euryphyllum:0.0046454344)73:0.0000022607)58:0.0049536372)45:0.0076429224,Orthotrichum_aequatoreum:0.0057223125)45:0.0077260746,((((Orthotrichum_consimile:0.0000020165,Orthotrichum_columbicum:0.0000026512)99:0.0066247662,Orthotrichum_pulchellum:0.0138286085)55:0.0009167438,(((Orthotrichum_crassifolium:0.0117774710,Orthotrichum_vermiferum:0.0093149408)84:0.0000020097,Orthotrichum_pellucidum:0.0011802741)85:0.0003919297,((Orthotrichum_cupulatum:0.0000029071,Orthotrichum_bistratosum:0.0000023944)92:0.0000020594,Orthotrichum_hallii:0.0007187550)100:0.0014689282)85:0.0007402025)46:0.0062713902,(((((Orthotrichum_calvum:0.0000027712,Orthotrichum_flowersii:0.0000021000)97:0.0076578707,Orthotrichum_persimile:0.0000029003)43:0.0000506241,Orthotrichum_gigantosporum:0.0144929031)43:0.0019630080,Orthotrichum_erubescens:0.0058127123)35:0.0000028952,Orthotrichum_strangulatum:0.0017241028)42:0.0033182719)84:0.0065377457)62:0.0031306164)84:0.0008824718,((Orthotrichum_confusum:0.0000000000,Orthotrichum_franciscanum:0.0000000000):0.0000029003,Orthotrichum_cylindrocarpum:0.0009236420)70:0.0001014969)98:0.0111483462)97:0.0042965984)82:0.0010626004,Atlantichella_calvescens:0.0099370298)55:0.0000021535,Lewinskya_galiciae:0.0024148794)93:0.0028975845)96:0.0021674221,((((((((Ulota_barclayi:0.0000021179,Ulota_japonica:0.0000022304)94:0.0018938887,Ulota_viridis:0.0016765683)75:0.0004860602,((Ulota_cochleata:0.0040439581,((Ulota_germana:0.0000029301,(Ulota_fuegiana:0.0040265722,Ulota_maltana:0.0018874921)97:0.0015416422)100:0.0103755110,Ulota_membranata:0.0026364005)95:0.0005258325)92:0.0000028635,Ulota_yunnanensis:0.0018022657)93:0.0010994119)50:0.0008884274,(Ulota_macrodontia:0.0046735998,Ulota_brachypoda:0.0000020633)99:0.0067263254)52:0.0000139421,((Ulota_magellanica:0.0017356042,Ulota_streptodon:0.0034673850)50:0.0000029870,Ulota_billbuckii:0.0034120756)95:0.0017203168)32:0.0000029639,((Ulota_macrospora:0.0000023944,Ulota_rehmannii:0.0024589626)76:0.0007970118,Ulota_pycnophylla:0.0029360036)52:0.0000023944)31:0.0000021554,(Ulota_coarctata:0.0018196148,Ulota_megalospora:0.0015450719)48:0.0000025067)82:0.0006902948,Ulota_bruchii:0.0039315047)85:0.0007179776)86:0.0009318301,(((Ulota_curvifolia:0.0007110625,Ulota_reptans:0.0017262364)99:0.0000531322,(Ulota_drummondii:0.0034492498,Ulota_hutchinsiae:0.0030111113)92:0.0000023285)91:0.0005165318,(Ulota_robusta:0.0000022009,Ulota_splendida:0.0089355312)100:0.0008097797)75:0.0011449698)65:0.0425120055,Ulota_longifolia:0.0011260567)82:0.0426256673,((Ulota_crispa:0.0000023102,Ulota_obtusiuscula:0.0028540071)80:0.0000023111,(Ulota_crispula:0.0036393050,Ulota_intermedia:0.0000023944)84:0.0014435282)69:0.0004757678)89:0.0006500264,(Ulota_lutea:0.0024340244,Ulota_perichaetialis:0.0028513148)99:0.0048202063)90:0.0020412433,(Pulvigera_lyellii:0.0063107801,((Pulvigera_howei:0.0009425739,Lewinskya_spanotricha:0.0083791310)99:0.0010470825,Pulvigera_pringlei:0.0112235606)95:0.0027815086)97:0.0045074066)98:0.0042325705,Lewinskya_ludificans:0.0000022304)80:0.0000026638,(Nyholmiella_obtusifolia:0.0294848470,(Orthotrichum_anomalum:0.0154234310,((((Orthotrichum_macrocephalum:0.0020897580,(Orthotrichum_pumilum:0.0000020484,Orthotrichum_schimperi:0.0000026512)99:0.0013693728)99:0.0027004464,((Orthotrichum_handiense:0.0033310248,Orthotrichum_underwoodii:0.0031071610)78:0.0034956624,Orthotrichum_shevockii:0.0020565532)78:0.0048300198)75:0.0055004275,((Orthotrichum_vittii:0.0018170034,Orthotrichum_subexsertum:0.0089691305)87:0.0005357357,Orthotrichum_pusillum:0.0042901685)93:0.0032384363)78:0.0134302731,Orthotrichum_consobrinum:0.0174230441)77:0.0017349084)98:0.0123134433)73:0.0036636308)74:0.0048761661)65:0.0024626606,((Sehnemobryum_paraguense:0.0059705861,Stoneobryum_mirum:0.0143511457)100:0.0191605864,((Zygodon_intermedius:0.0113576238,((Zygodon_catarinoi:0.0029803112,Zygodon_stirtonii:0.0000022304)99:0.0060960770,Zygodon_viridissimus:0.0007864669)100:0.0177808864)96:0.0009934126,(((Zygodon_campylophyllus:0.0213208031,(Zygodon_hookeri:0.0078293459,Zygodon_peruvianus:0.0093211276)100:0.0168395949)95:0.0141628714,(Zygodon_fragilifolius:0.0062974021,(Zygodon_seriatus:0.0061326817,Zygodon_trichomitrius:0.0028271612)100:0.0046326360)100:0.0017373326)94:0.0082953865,(Zygodon_reinwardtii:0.0037418840,Zygodon_sibiricus:0.0052116523)92:0.0011271770)98:0.0047800138)98:0.0127965036)75:0.0119958190)98:0.0153472608,(((((((((((Cardotiella_quinquefaria:0.0000020874,Cardotiella_subappendiculata:0.0015012713)100:0.0073606234,Cardotiella_secunda:0.0000024634)99:0.0070042989,((Macrocoma_tenuis:0.0000029984,Macrocoma_orthotrichoides:0.0000020633)93:0.0003071055,Macrocoma_lycopodioides:0.0380492500)97:0.0143676544)81:0.0036940693,Leiomitrium_plicatum:0.0078361220)75:0.0007824543,Matteria_gracillima:0.0189148573)94:0.0024207381,(((Aureomacromitrium_catharinense:0.0280444923,(((Pseudomacromitrium_argutum:0.0202777019,(Pseudomacromitrium_carionis:0.0026130004,(Pseudomacromitrium_cirrosum:0.0274352352,Pseudomacromitrium_podocarpi:0.0044343739)96:0.0091494671)98:0.0101291510)83:0.0029040159,(Pseudomacromitrium_longifolium:0.0026368817,Macromitrium_soulae:0.0000020633)66:0.0048014110)84:0.0033680994,Pseudomacromitrium_punctatum:0.0110580692)95:0.0035273421)96:0.0126892169,Groutiella_apiculata:0.0095908036)72:0.0000022227,(Macromitrium_blumei:0.0070490389,Macromitrium_sulcatum:0.0195676462)95:0.0077989185)98:0.0111732865)86:0.0021704556,((((Desmotheca_apiculata:0.0104834944,Macromitrium_angustifolium:0.0315357670)74:0.0092756218,((Macromitrium_viticulosum:0.0000027992,Macromitrium_nanothecium:0.0000020633)93:0.0000027088,Macromitrium_fimbriatum:0.0063377959)99:0.0161335862)71:0.0058829854,((((((((Macromitrium_ferriei:0.0053781499,(Macromitrium_japonicum:0.0000021598,Macromitrium_comatum:0.0056348502)100:0.0027111431)100:0.0013851208,(Macromitrium_giraldii:0.0019089824,Macromitrium_nepalense:0.0055207929)97:0.0043406345)98:0.0027391679,(Macromitrium_rhacomitrioides:0.0085937095,(Macromitrium_lanceolatum:0.0000020633,Macromitrium_orthostichum:0.0000020633)100:0.0097051932)78:0.0000022671)50:0.0008107868,Macromitrium_ousiense:0.0144657525)78:0.0005797862,Macromitrium_prolongatum:0.0000021457)78:0.0008064625,(Macromitrium_fortunatii:0.0091147503,Macromitrium_tosae:0.0083129380)96:0.0056295438)68:0.0045847169,((Macromitrium_gymnostomum:0.0001478409,Macromitrium_maolanense:0.0059597729)69:0.0025540699,Macromitrium_archeri:0.0383341970)35:0.0056578092)36:0.0009854132,Macromitrium_taiheizanense:0.0011572384)68:0.0000435740)90:0.0052044074,(Macromitrium_microstomum:0.0202814740,Macromitrium_uraiense:0.0117864919)94:0.0064652176)89:0.0032361368)68:0.0008285189,(Macromitrium_incurvifolium:0.0173563589,(((Macromitrium_chloromitrium:0.0000020633,Macromitrium_urceolatum:0.0000020633)73:0.0000020633,Macromitrium_serpens:0.0031377656)86:0.0000020633,Macromitrium_pallidum:0.0000020633)95:0.0025904747)91:0.0040135869)99:0.0083827470,(Macromitrium_cuspidatum:0.0000026568,Macromitrium_subtortum:0.0000020633)100:0.0543772938)89:0.0049253207,(((((((Schlotheimia_torquata:0.0084514011,Schlotheimia_capillaris:0.0049468955)44:0.0024346394,Schlotheimia_badiella:0.0033258862)60:0.0008317360,((Schlotheimia_elata:0.0020201660,Schlotheimia_jamesonii:0.0040315019)90:0.0009914970,Schlotheimia_trichomitria:0.0091885042)34:0.0000029696)35:0.0020276086,Schlotheimia_squarrosa:0.0033333606)53:0.0001682018,Schlotheimia_fornicata:0.0000020633)50:0.0000010967,(((Schlotheimia_appressifolia:0.0030533701,Schlotheimia_tecta:0.0026278110)100:0.0070720154,(Schlotheimia_gracilescens:0.0040955224,(Schlotheimia_merkelii:0.0030171263,Schlotheimia_spinomitria:0.0009937930)95:0.0010105292)79:0.0009698943)57:0.0008688928,Schlotheimia_rugifolia:0.0093111947)59:0.0000029090)99:0.0085974482,(Schlotheimia_ferruginea:0.0000028138,Schlotheimia_brownii:0.0064624459)93:0.0060943019)100:0.0226721358)89:0.0043758551,(Leratia_obtusifolia:0.0179632593,Leratia_neocaledonica:0.0323736803)100:0.0220972699)97:0.0090940228)100:0.0175013318,((Brachythecium_rutabulum:0.3448342358,Hypnum_cupressiforme:0.0163368950)100:0.0182976403,Bryum_argenteum:0.0675239535)96:0.0067412267)88:0.0028143531,Rhizogonium_novae-hollandiae:0.0234131871)83:0.0020773487,(Cryptopodium_bartramioides:0.0280609528,Plagiomnium_cuspidatum:0.0616767192)85:0.0083537724,Philonotis_fontana:0.0351502157);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 01:15:03 2026
+Total CPU time used: 4276.772809 seconds (1h:11m:16s)
+Total wall-clock time used: 4329.696083 seconds (1h:12m:9s)
+

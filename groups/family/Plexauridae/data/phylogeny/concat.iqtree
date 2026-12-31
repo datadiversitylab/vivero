@@ -1,0 +1,283 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 33 taxa with 3 partitions and 1914 total sites (34.8374% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	17	669	48	5	630	630	16S.fasta
+   2	DNA	21	725	124	40	412	412	COI.fasta
+   3	DNA	28	520	75	16	462	462	ND2.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: F81+F+I:16S.fasta,HKY+F+G4:COI.fasta,HKY+F+I:ND2.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  F81+F+I           -1224.924    2459.849 + 3.01e-314    2459.939 + 3.23e-314    2482.378 + 1.48e-323
+   2  HKY+F+G4          -2215.596    4443.192 + 3.01e-314    4443.309 + 3.23e-314    4470.709 + 1.48e-323
+   3  HKY+F+I           -1189.866    2391.731 + 3.01e-314    2391.895 + 3.23e-314    2417.254 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  F81+F+I        0.5909  F81+F{0.314105,0.173585,0.248456,0.263854}+I{0.925019}
+   2  HKY+F+G4       0.7807  HKY{6.64516}+F{0.266417,0.17028,0.203473,0.35983}+G4{0.507524}
+   3  HKY+F+I        1.8321  HKY{8.31068}+F{0.259688,0.168094,0.227113,0.345105}+I{0.876401}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -4611.7786 (s.e. 95.7879)
+Unconstrained log-likelihood (without tree): -6048.6819
+Number of free parameters (#branches + #model parameters): 79
+Akaike information criterion (AIC) score: 9381.5571
+Corrected Akaike information criterion (AICc) score: 9388.4492
+Bayesian information criterion (BIC) score: 9820.5562
+
+Marginal log-likelihood of the tree: -6336.2445
+Marginal Akaike information criterion (mAIC) score: 12830.4890
+
+Total tree length (sum of branch lengths): 11.9709
+Sum of internal branch lengths: 0.0275 (0.2297% of tree length)
+
+WARNING: 19 near-zero internal branches (<0.0005) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+WARNING: 1 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon 'Narella_versluysi' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                    +--Eunicea_calyculata
+                                 +--| (85)
+                                 |  +--Eunicea_mammosa
+                              +--| (73)
+                              |  |  +**Eunicea_succinea
+                              |  +**| (61)
+                              |     +**Eunicea_palmeri
+                           +--| (78)
+                           |  |     +**Eunicea_clavigera
+                           |  |  +--| (93)
+                           |  |  |  |  +**Eunicea_asperula
+                           |  |  |  +**| (78)
+                           |  |  |     +--Eunicea_laciniata
+                           |  +--| (87)
+                           |     +**Eunicea_tourneforti
+                        +**| (35)
+                        |  +--Eunicea_fusca
+                     +**| (54)
+                     |  |  +**Plexaura_homomalla
+                     |  +**| (60)
+                     |     +**Pseudoplexaura_wagenaari
+                  +--| (68)
+                  |  +**Eunicea_tayrona
+               +**| (11)
+               |  +**Pseudoplexaura_flagellosa
+            +**| (3)
+            |  |  +--Eunicea_laxispica
+            |  +**| (34)
+            |     +--Plexaura_kuna
+         +**| (68)
+         |  |           +--Eunicea_flexuosa
+         |  |        +**| (42)
+         |  |        |  +--Pseudoplexaura_porosa
+         |  |     +**| (28)
+         |  |     |  +**Eunicea_pallida
+         |  |  +**| (25)
+         |  |  |  +**Pseudoplexaura_tenuis
+         |  +**| (27)
+         |     +**Eunicea_knighti
+      +--| (54)
+      |  |     +**Muricea_atlantica
+      |  |  +**| (25)
+      |  |  |  |     +**Muricea_laxa
+      |  |  |  |  +**| (32)
+      |  |  |  |  |  +**Muricea_muricata
+      |  |  |  +**| (24)
+      |  |  |     |     +--Muricea_pinnata
+      |  |  |     |  +**| (50)
+      |  |  |     |  |  +**Muricea_pendula
+      |  |  |     +**| (44)
+      |  |  |        +**Muricea_fruticosa
+      |  +--| (78)
+      |     +**Muricea_elongata
+   +--| (46)
+   |  |  +----------------------------------------------------------Muricea_purpurea
+   |  +**| (17)
+   |     |  +--Swiftia_exserta
+   |     +--| (42)
+   |        +--Swiftia_sahlingi
++--| (81)
+|  +--Heteroxenia_fuscescens
+|
++--Narella_versluysi
+|
++--Acanthogorgia_spissa
+
+Tree in newick format:
+
+(((((((((((((Eunicea_calyculata:0.0024488396,Eunicea_mammosa:0.0012356400)85:0.0017746709,(Eunicea_succinea:0.0000011716,Eunicea_palmeri:0.0000011716)61:0.0000011715)73:0.0005305788,((Eunicea_clavigera:0.0000011716,(Eunicea_asperula:0.0000011716,Eunicea_laciniata:0.0010900673)78:0.0000011715)93:0.0005363586,Eunicea_tourneforti:0.0000011716)87:0.0005318216)78:0.0005381072,Eunicea_fusca:0.0005347120)35:0.0000011715,(Plexaura_homomalla:0.0000011716,Pseudoplexaura_wagenaari:0.0000011716)60:0.0000011715)54:0.0000020674,Eunicea_tayrona:0.0000011716)68:0.0005312996,Pseudoplexaura_flagellosa:0.0000011716)11:0.0000011715,(Eunicea_laxispica:0.0010683769,Plexaura_kuna:0.0016281470)34:0.0000021805)3:0.0000016726,((((Eunicea_flexuosa:0.0005241781,Pseudoplexaura_porosa:0.0010189512)42:0.0000034179,Eunicea_pallida:0.0000011716)28:0.0000024570,Pseudoplexaura_tenuis:0.0000011716)25:0.0000010668,Eunicea_knighti:0.0000011716)27:0.0000021001)68:0.0004238839,((Muricea_atlantica:0.0000011716,((Muricea_laxa:0.0000011716,Muricea_muricata:0.0000011716)32:0.0000011715,((Muricea_pinnata:0.0034355145,Muricea_pendula:0.0000011716)50:0.0000011715,Muricea_fruticosa:0.0000011716)44:0.0000011715)24:0.0000011715)25:0.0000011715,Muricea_elongata:0.0000011716)78:0.0079441582)54:0.0029331514,(Muricea_purpurea:11.7150599809,(Swiftia_exserta:0.0596447268,Swiftia_sahlingi:0.0188229780)42:0.0043079706)17:0.0000025990)46:0.0018784990,Heteroxenia_fuscescens:0.0771169231)81:0.0055407602,Narella_versluysi:0.0522826076,Acanthogorgia_spissa:0.0075163659);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -4612.930244
+Robinson-Foulds distance between ML tree and consensus tree: 8
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                    +--Eunicea_calyculata
+                                 +--| (85)
+                                 |  +--Eunicea_mammosa
+                              +--| (73)
+                              |  |  +--Eunicea_succinea
+                              |  +--| (61)
+                              |     +--Eunicea_palmeri
+                           +--| (78)
+                           |  |     +--Eunicea_clavigera
+                           |  |  +--| (93)
+                           |  |  |  |  +--Eunicea_asperula
+                           |  |  |  +--| (78)
+                           |  |  |     +--Eunicea_laciniata
+                           |  +--| (87)
+                           |     +--Eunicea_tourneforti
+                        +--| (35)
+                        |  +--Eunicea_fusca
+                     +--| (54)
+                     |  |  +--Plexaura_homomalla
+                     |  +--| (60)
+                     |     +--Pseudoplexaura_wagenaari
+                  +--| (68)
+                  |  +--Eunicea_tayrona
+               +--| (20)
+               |  |  +--Eunicea_laxispica
+               |  +--| (34)
+               |     +--Plexaura_kuna
+            +--| (68)
+            |  |              +--Eunicea_flexuosa
+            |  |           +--| (42)
+            |  |           |  +--Pseudoplexaura_porosa
+            |  |        +--| (28)
+            |  |        |  +--Eunicea_pallida
+            |  |     +--| (25)
+            |  |     |  +--Pseudoplexaura_tenuis
+            |  |  +**| (27)
+            |  |  |  +--Eunicea_knighti
+            |  +--| (48)
+            |     +--Pseudoplexaura_flagellosa
+         +--| (54)
+         |  |     +--Muricea_atlantica
+         |  |  +--| (46)
+         |  |  |  +--Muricea_elongata
+         |  +--| (78)
+         |     |     +--Muricea_laxa
+         |     |  +--| (32)
+         |     |  |  +--Muricea_muricata
+         |     +--| (24)
+         |        |     +--Muricea_pinnata
+         |        |  +--| (50)
+         |        |  |  +--Muricea_pendula
+         |        +--| (44)
+         |           +--Muricea_fruticosa
+      +--| (38)
+      |  +----------------------------------------------------------Muricea_purpurea
+   +--| (46)
+   |  |  +--Swiftia_exserta
+   |  +--| (42)
+   |     +--Swiftia_sahlingi
++--| (81)
+|  +--Heteroxenia_fuscescens
+|
++--Narella_versluysi
+|
++--Acanthogorgia_spissa
+
+
+Consensus tree in newick format: 
+
+(((((((((((((Eunicea_calyculata:0.0017256598,Eunicea_mammosa:0.0024227512)85:0.0017454388,(Eunicea_succinea:0.0000020211,Eunicea_palmeri:0.0000028795)61:0.0005263673)73:0.0000025323,((Eunicea_clavigera:0.0000020211,(Eunicea_asperula:0.0000028795,Eunicea_laciniata:0.0010667037)78:0.0000028795)93:0.0005239756,Eunicea_tourneforti:0.0000025323)87:0.0005262748)78:0.0005262643,Eunicea_fusca:0.0005261045)35:0.0000025323,(Plexaura_homomalla:0.0000025323,Pseudoplexaura_wagenaari:0.0000025323)60:0.0000025323)54:0.0000126148,Eunicea_tayrona:0.0000028795)68:0.0005106114,(Eunicea_laxispica:0.0010511621,Plexaura_kuna:0.0016017936)34:0.0000025323)20:0.0000025323,(((((Eunicea_flexuosa:0.0004709661,Pseudoplexaura_porosa:0.0010087845)42:0.0000462295,Eunicea_pallida:0.0000028795)28:0.0000023606,Pseudoplexaura_tenuis:0.0000028795)25:0.0000023606,Eunicea_knighti:0.0000028795)27:0.0000011161,Pseudoplexaura_flagellosa:0.0000028795)48:0.0000020965)68:0.0004300687,((Muricea_atlantica:0.0000022325,Muricea_elongata:0.0000028795)46:0.0000022325,((Muricea_laxa:0.0000025323,Muricea_muricata:0.0000025323)32:0.0000025323,((Muricea_pinnata:0.0033801551,Muricea_pendula:0.0000023498)50:0.0000020358,Muricea_fruticosa:0.0000023498)44:0.0000020072)24:0.0000025338)78:0.0077911583)54:0.0002202486,Muricea_purpurea:9.9999980422)38:0.0026697714,(Swiftia_exserta:0.0564772413,Swiftia_sahlingi:0.0177589293)42:0.0041889430)46:0.0018839420,Heteroxenia_fuscescens:0.0754084338)81:0.0054888846,Narella_versluysi:0.0499618289,Acanthogorgia_spissa:0.0071759904);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 00:48:12 2026
+Total CPU time used: 51.272981 seconds (0h:0m:51s)
+Total wall-clock time used: 52.18365979 seconds (0h:0m:52s)
+

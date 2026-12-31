@@ -1,0 +1,210 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 15 taxa with 3 partitions and 1793 total sites (36.2781% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	7	1085	83	19	978	978	18S.fasta
+   2	DNA	15	349	146	48	150	150	28S.fasta
+   3	DNA	12	359	120	67	249	249	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: K2P+I:18S.fasta,TPM3u:28S.fasta,GTR+G4:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  K2P+I             -2164.371    4334.743 + 3.03e-314    4334.765 + 3.23e-314    4349.711 + 1.48e-323
+   2  TPM3u             -1543.137    3092.274 + 3.03e-314    3092.344 + 3.23e-314    3103.839 + 1.48e-323
+   3  GTR+G4            -1582.149    3178.299 + 3.03e-314    3178.618 + 3.23e-314    3205.482 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  K2P+I          0.1231  K2P{3.87865}+FQ+I{0.647015}
+   2  TPM3u+F        0.9629  TPM3u{0.64227,1.8182}+F{0.303543,0.205215,0.213376,0.277866}
+   3  GTR+F+G4       3.6863  GTR{0.0001,6.48488,91.5796,0.0001,43.6839}+F{0.290273,0.22572,0.266429,0.217578}+G4{0.115273}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -5264.4841 (s.e. 123.1890)
+Unconstrained log-likelihood (without tree): -5769.6607
+Number of free parameters (#branches + #model parameters): 45
+Akaike information criterion (AIC) score: 10618.9682
+Corrected Akaike information criterion (AICc) score: 10621.3380
+Bayesian information criterion (BIC) score: 10866.0923
+
+Marginal log-likelihood of the tree: -6223.8573
+Marginal Akaike information criterion (mAIC) score: 12537.7146
+
+Total tree length (sum of branch lengths): 1.0694
+Sum of internal branch lengths: 0.1365 (12.7665% of tree length)
+
+WARNING: 3 near-zero internal branches (<0.0006) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Apis_mellifera' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                            +--Diadocidia_ferruginosa
+                         +--| (83)
+                         |  +--Diadocidia_spinosula
+                      +--| (62)
+                      |  |  +--Diadocidia_bruneicola
+                      |  +--| (89)
+                      |     +--Diadocidia_cizeki
+                   +**| (30)
+                   |  |        +**Diadocidia_valida
+                   |  |     +**| (47)
+                   |  |     |  +--Diadocidia_fissa
+                   |  |  +**| (38)
+                   |  |  |  +--Diadocidia_stanfordensis
+                   |  +--| (66)
+                   |     +--Diadocidia_hybrida
+                +--| (44)
+                |  |   +**Diadocidia_borealis
+                |  +---| (99)
+                |      +**Diadocidia_trispinosa
+             +--| (56)
+             |  +--Diadocidia_queenslandensis
+        +----| (84)
+        |    +----Diadocidia_globosa
++-------| (91)
+|       +-------------------------Exorista_larvarum
+|
++----------------------------------------Aedes_albopictus
+|
++-----------------------------------------------------------Apis_mellifera
+
+Tree in newick format:
+
+((((((((Diadocidia_ferruginosa:0.0153549775,Diadocidia_spinosula:0.0164705506)83:0.0073035969,(Diadocidia_bruneicola:0.0196879156,Diadocidia_cizeki:0.0231023621)89:0.0094050863)62:0.0044311916,(((Diadocidia_valida:0.0000023542,Diadocidia_fissa:0.0040247384)47:0.0000020591,Diadocidia_stanfordensis:0.0060105328)38:0.0000022478,Diadocidia_hybrida:0.0060155840)66:0.0227178705)30:0.0000022740,(Diadocidia_borealis:0.0000021189,Diadocidia_trispinosa:0.0000021627)99:0.0248913491)44:0.0031309306,Diadocidia_queenslandensis:0.0029292877)56:0.0044441616,Diadocidia_globosa:0.0328380023)84:0.0340325186,Exorista_larvarum:0.1597460587)91:0.0510580838,Aedes_albopictus:0.2559584319,Apis_mellifera:0.3658740009);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -5264.496659
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                            +--Diadocidia_ferruginosa
+                         +--| (83)
+                         |  +--Diadocidia_spinosula
+                      +--| (62)
+                      |  |  +--Diadocidia_bruneicola
+                      |  +--| (89)
+                      |     +--Diadocidia_cizeki
+                   +--| (30)
+                   |  |        +--Diadocidia_valida
+                   |  |     +--| (47)
+                   |  |     |  +--Diadocidia_fissa
+                   |  |  +--| (38)
+                   |  |  |  +--Diadocidia_stanfordensis
+                   |  +--| (66)
+                   |     +--Diadocidia_hybrida
+                +--| (44)
+                |  |   +--Diadocidia_borealis
+                |  +---| (99)
+                |      +--Diadocidia_trispinosa
+             +--| (56)
+             |  +--Diadocidia_queenslandensis
+        +----| (84)
+        |    +----Diadocidia_globosa
++-------| (91)
+|       +-------------------------Exorista_larvarum
+|
++----------------------------------------Aedes_albopictus
+|
++-----------------------------------------------------------Apis_mellifera
+
+
+Consensus tree in newick format: 
+
+((((((((Diadocidia_ferruginosa:0.0153553582,Diadocidia_spinosula:0.0164690410)83:0.0073225142,(Diadocidia_bruneicola:0.0196959593,Diadocidia_cizeki:0.0231001113)89:0.0094046289)62:0.0044366808,(((Diadocidia_valida:0.0000026873,Diadocidia_fissa:0.0040224952)47:0.0067042974,Diadocidia_stanfordensis:0.0059920223)38:0.0080701371,Diadocidia_hybrida:0.0059912518)66:0.0079235142)30:0.0000026208,(Diadocidia_borealis:0.0000024013,Diadocidia_trispinosa:0.0000022612)99:0.0249003672)44:0.0031309806,Diadocidia_queenslandensis:0.0029250452)56:0.0044524773,Diadocidia_globosa:0.0328332955)84:0.0340012662,Exorista_larvarum:0.1597789590)91:0.0509942200,Aedes_albopictus:0.2560024964,Apis_mellifera:0.3659048207);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Wed Dec 30 22:00:56 2026
+Total CPU time used: 3.956141 seconds (0h:0m:3s)
+Total wall-clock time used: 4.086750031 seconds (0h:0m:4s)
+

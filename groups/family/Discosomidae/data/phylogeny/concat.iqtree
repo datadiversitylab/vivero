@@ -1,0 +1,205 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 13 taxa with 4 partitions and 3192 total sites (27.4195% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	8	479	74	20	405	405	16S.fasta
+   2	DNA	9	1471	81	53	1148	1148	18S.fasta
+   3	DNA	11	627	125	81	468	468	COI.fasta
+   4	DNA	10	615	105	46	426	426	CYTB.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: HKY+G4:16S.fasta,TIM2e+G4:18S.fasta,TNe+G4:COI.fasta,TN+F+I:CYTB.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  HKY+G4            -1121.646    2249.292 + 3.03e-314    2249.343 + 3.23e-314    2261.807 + 1.48e-323
+   2  TIM2e+G4          -3666.592    7343.184 + 3.03e-314    7343.225 + 3.23e-314    7369.653 + 1.48e-323
+   3  TNe+G4            -2010.648    4029.296 + 3.03e-314    4029.361 + 3.23e-314    4047.060 + 1.48e-323
+   4  TN+F+I            -1962.935    3939.871 + 3.03e-314    3940.055 + 3.23e-314    3970.822 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  HKY+F+G4       0.8100  HKY{4.93919}+F{0.272364,0.188569,0.263022,0.276045}+G4{0.155279}
+   2  TIM2e+G4       0.5826  TIM2e{0.44669,1.30063,2.52475}+FQ+G4{1.06681}
+   3  TNe+G4         1.5338  TNe{5.25694,11.1993}+FQ+G4{0.148524}
+   4  TN+F+I         1.6021  TN{3.67458,11.0069}+F{0.243709,0.17616,0.261424,0.318708}+I{0.573471}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -8756.2904 (s.e. 133.7730)
+Unconstrained log-likelihood (without tree): -8858.3564
+Number of free parameters (#branches + #model parameters): 44
+Akaike information criterion (AIC) score: 17600.5808
+Corrected Akaike information criterion (AICc) score: 17601.8392
+Bayesian information criterion (BIC) score: 17867.5906
+
+Marginal log-likelihood of the tree: -11206.0693
+Marginal Akaike information criterion (mAIC) score: 22500.1385
+
+Total tree length (sum of branch lengths): 0.5117
+Sum of internal branch lengths: 0.1126 (22.0072% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0003) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Acropora_muricata' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+         +--Amplexidiscus_fenestrafer
+      +**| (31)
+      |  |        +--Discosoma_neglecta
+      |  |     +--| (95)
+      |  |     |  +--Discosoma_nummiforme
+      |  |  +--| (95)
+      |  |  |  +--Platyzoanthus_mussoides
+      |  +--| (76)
+      |     |  +--Discosoma_carlgreni
+      |     +--| (62)
+      |        +**Rhodactis_osculifera
+   +--| (70)
+   |  +--Rhodactis_indosinensis
++--| (87)
+|  +--Rhodactis_rhodostoma
+|
+|  +---Ricordea_florida
++--| (58)
+|  |  +--Corynactis_californica
+|  +--| (90)
+|     |              +----Antipathes_griggi
+|     +--------------| (100)
+|                    +--Bathypathes_patula
+|
++-----------------------------------------------------------Acropora_muricata
+
+Tree in newick format:
+
+((((Amplexidiscus_fenestrafer:0.0078171313,(((Discosoma_neglecta:0.0008075567,Discosoma_nummiforme:0.0012222313)95:0.0051612137,Platyzoanthus_mussoides:0.0034575349)95:0.0031031635,(Discosoma_carlgreni:0.0021466689,Rhodactis_osculifera:0.0000010005)62:0.0011549314)76:0.0016272997)31:0.0000020679,Rhodactis_indosinensis:0.0033837314)70:0.0018095217,Rhodactis_rhodostoma:0.0009588415)87:0.0061720131,(Ricordea_florida:0.0208414707,(Corynactis_californica:0.0139025104,(Antipathes_griggi:0.0269919753,Bathypathes_patula:0.0170749541)100:0.0770608023)90:0.0136103436)58:0.0029018310,Acropora_muricata:0.3004562336);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -8756.292159
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+         +--Amplexidiscus_fenestrafer
+      +--| (31)
+      |  |        +--Discosoma_neglecta
+      |  |     +--| (95)
+      |  |     |  +--Discosoma_nummiforme
+      |  |  +--| (95)
+      |  |  |  +--Platyzoanthus_mussoides
+      |  +--| (76)
+      |     |  +--Discosoma_carlgreni
+      |     +--| (62)
+      |        +--Rhodactis_osculifera
+   +--| (70)
+   |  +--Rhodactis_indosinensis
++--| (87)
+|  +--Rhodactis_rhodostoma
+|
+|  +---Ricordea_florida
++--| (58)
+|  |  +--Corynactis_californica
+|  +--| (90)
+|     |              +----Antipathes_griggi
+|     +--------------| (100)
+|                    +--Bathypathes_patula
+|
++-----------------------------------------------------------Acropora_muricata
+
+
+Consensus tree in newick format: 
+
+((((Amplexidiscus_fenestrafer:0.0078169011,(((Discosoma_neglecta:0.0008069927,Discosoma_nummiforme:0.0012230893)95:0.0051626083,Platyzoanthus_mussoides:0.0034577940)95:0.0031035788,(Discosoma_carlgreni:0.0021459951,Rhodactis_osculifera:0.0000025790)62:0.0011541579)76:0.0016264491)31:0.0000022302,Rhodactis_indosinensis:0.0033838967)70:0.0018098384,Rhodactis_rhodostoma:0.0009602495)87:0.0061746767,(Ricordea_florida:0.0208418010,(Corynactis_californica:0.0139021917,(Antipathes_griggi:0.0269842793,Bathypathes_patula:0.0170769900)100:0.0770686478)90:0.0136114595)58:0.0029017747,Acropora_muricata:0.3004521580);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Wed Dec 30 22:01:29 2026
+Total CPU time used: 3.764125 seconds (0h:0m:3s)
+Total wall-clock time used: 3.82159996 seconds (0h:0m:3s)
+

@@ -1,0 +1,267 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 27 taxa with 7 partitions and 4446 total sites (22.952% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	9	210	42	16	171	171	12S.fasta
+   2	DNA	13	226	86	35	144	144	16S.fasta
+   3	DNA	21	1823	198	91	1566	1566	18S.fasta
+   4	DNA	26	961	238	63	627	627	28S.fasta
+   5	DNA	24	621	297	216	334	334	COI.fasta
+   6	DNA	9	268	99	56	172	172	COII.fasta
+   7	DNA	21	337	114	81	223	223	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM2u+G4:12S.fasta,TPM3u+F+G4:16S.fasta,TN+I+G4:18S.fasta,TN+R2:28S.fasta,TIM2+F+R4:COI.fasta,TIM3+F+I+G4:COII.fasta,TPM2u+F+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM2u+G4           -576.187    1160.374 + 3.03e-314    1160.569 + 3.23e-314    1173.762 + 1.48e-323
+   2  TPM3u+F+G4        -1005.468    2024.937 + 3.03e-314    2025.451 + 3.23e-314    2048.881 + 1.48e-323
+   3  TN+I+G4           -4542.545    9095.090 + 3.03e-314    9095.123 + 3.23e-314    9122.631 + 1.48e-323
+   4  TN+R2             -3264.641    6539.282 + 3.03e-314    6539.345 + 3.23e-314    6563.622 + 1.48e-323
+   5  TIM2+F+R4         -5090.966   10207.933 + 3.03e-314   10208.532 + 3.23e-314   10265.540 + 1.48e-323
+   6  TIM3+F+I+G4       -1201.791    2421.581 + 3.03e-314    2422.279 + 3.23e-314    2453.900 + 1.48e-323
+   7  TPM2u+F+G4        -1803.419    3620.838 + 3.03e-314    3621.178 + 3.23e-314    3647.578 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM2u+F+G4     0.3691  TPM2u{4.64855,17.0437}+F{0.292247,0.219531,0.18727,0.300952}+G4{0.153511}
+   2  TPM3u+F+G4     0.3294  TPM3u{0.0906757,1.43503}+F{0.314601,0.16889,0.266335,0.250174}+G4{0.147305}
+   3  TN+F+I+G4      0.0992  TN{1.74952,3.38021}+F{0.240692,0.248019,0.280113,0.231176}+I{0.594035}+G4{0.418216}
+   4  TN+F+R2        0.1497  TN{1.08879,2.38256}+F{0.258173,0.247839,0.297495,0.196492}+R2{0.948079,0.631207,0.0519212,7.73415}
+   5  TIM2+F+R4      4.1712  TIM2{4.1874,6.55585,100}+F{0.325843,0.19704,0.172719,0.304398}+R4{0.561416,0.00291223,0.0960742,0.170518,0.299401,1.55324,0.0431096,11.9913}
+   6  TIM3+F+I+G4    4.2618  TIM3{0.141916,57.87,1.3455}+F{0.270612,0.201161,0.222281,0.305946}+I{0.157936}+G4{0.115294}
+   7  TPM2u+F+G4     0.7029  TPM2u{3.91217,6.57546}+F{0.225644,0.304134,0.278838,0.191385}+G4{0.086717}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -17461.6725 (s.e. 320.5937)
+Unconstrained log-likelihood (without tree): -15191.2966
+Number of free parameters (#branches + #model parameters): 109
+Akaike information criterion (AIC) score: 35141.3450
+Corrected Akaike information criterion (AICc) score: 35146.8755
+Bayesian information criterion (BIC) score: 35838.9189
+
+Marginal log-likelihood of the tree: -20601.0739
+Marginal Akaike information criterion (mAIC) score: 41420.1478
+
+Total tree length (sum of branch lengths): 8.8533
+Sum of internal branch lengths: 0.5404 (6.1036% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Usazoros_hubbardi' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                  +--Cryptocercus_clevelandi
+               +--| (95)
+               |  |        +--Cryptocercus_darwini
+               |  |     +--| (96)
+               |  |     |  +--Cryptocercus_garciai
+               |  |  +--| (90)
+               |  |  |  +--Cryptocercus_punctulatus
+               |  +--| (98)
+               |     +--Cryptocercus_wrighti
+            +--| (86)
+            |  |                 +--Cryptocercus_primarius
+            |  |              +--| (71)
+            |  |              |  +--Cryptocercus_matilei
+            |  |           +--| (97)
+            |  |           |  |  +--Cryptocercus_banshanmenensis
+            |  |           |  +--| (97)
+            |  |           |     +--Cryptocercus_wolongensis
+            |  |        +--| (77)
+            |  |        |  +--Cryptocercus_tianbaensis
+            |  |     +--| (46)
+            |  |     |  |     +--Cryptocercus_chengkouensis
+            |  |     |  |  +--| (100)
+            |  |     |  |  |  +--Cryptocercus_hirtus
+            |  |     |  +--| (100)
+            |  |     |     +--Cryptocercus_luanchuanensis
+            |  |  +--| (25)
+            |  |  |  |     +--Cryptocercus_laojunensis
+            |  |  |  |  +--| (100)
+            |  |  |  |  |  +--Cryptocercus_weixiensis
+            |  |  |  +--| (25)
+            |  |  |     |  +--Cryptocercus_meridianus
+            |  |  |     +--| (47)
+            |  |  |        +--Cryptocercus_pudacuoensis
+            |  +--| (96)
+            |     |  +--Cryptocercus_relictus
+            |     +--| (57)
+            |        |  +--Cryptocercus_kyebangensis
+            |        +--| (100)
+            |           +--Cryptocercus_changbaiensis
+         +--| (67)
+         |  |  +--Microcerotermes_crassus
+         |  +--| (99)
+         |     +--Neotermes_holmgreni
+      +--| (48)
+      |  +--Periplaneta_americana
+   +--| (60)
+   |  +--Panesthia_cribrata
++--| (45)
+|  +--Tenodera_aridifolia
+|
++----------------------------------------------------------Spodoptera_frugiperda
+|
++-----------------Usazoros_hubbardi
+
+Tree in newick format:
+
+(((((((Cryptocercus_clevelandi:0.0751710554,(((Cryptocercus_darwini:0.0042090256,Cryptocercus_garciai:0.0444902755)96:0.0068835730,Cryptocercus_punctulatus:0.0235094653)90:0.0097141449,Cryptocercus_wrighti:0.0783628441)98:0.0421805374)95:0.0298750581,((((((Cryptocercus_primarius:0.0117921676,Cryptocercus_matilei:0.0171930496)71:0.0024460251,(Cryptocercus_banshanmenensis:0.0168959797,Cryptocercus_wolongensis:0.0142724381)97:0.0092672715)97:0.0055367756,Cryptocercus_tianbaensis:0.0216699592)77:0.0059693821,((Cryptocercus_chengkouensis:0.0080759394,Cryptocercus_hirtus:0.0035204035)100:0.0114764485,Cryptocercus_luanchuanensis:0.0148772930)100:0.0286668409)46:0.0031843286,((Cryptocercus_laojunensis:0.0164265423,Cryptocercus_weixiensis:0.0052654662)100:0.0198299545,(Cryptocercus_meridianus:0.0219711267,Cryptocercus_pudacuoensis:0.0277059390)47:0.0042304039)25:0.0011417780)25:0.0047988010,(Cryptocercus_relictus:0.0211102081,(Cryptocercus_kyebangensis:0.0273662543,Cryptocercus_changbaiensis:0.0129529579)100:0.0171652440)57:0.0020717729)96:0.0377035228)86:0.0847634227,(Microcerotermes_crassus:0.2188547609,Neotermes_holmgreni:0.1045630838)99:0.0669997494)67:0.0514157731,Periplaneta_americana:0.1285257827)48:0.0357867311,Panesthia_cribrata:0.1905744156)60:0.0523867976,Tenodera_aridifolia:0.1727981096)45:0.0068778117,Spodoptera_frugiperda:5.3523594790,Usazoros_hubbardi:1.6784465213);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -17464.584272
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                  +--Cryptocercus_clevelandi
+               +--| (95)
+               |  |        +--Cryptocercus_darwini
+               |  |     +--| (96)
+               |  |     |  +--Cryptocercus_garciai
+               |  |  +--| (90)
+               |  |  |  +--Cryptocercus_punctulatus
+               |  +--| (98)
+               |     +--Cryptocercus_wrighti
+            +--| (86)
+            |  |                    +--Cryptocercus_primarius
+            |  |                 +--| (71)
+            |  |                 |  +--Cryptocercus_matilei
+            |  |              +--| (97)
+            |  |              |  |  +--Cryptocercus_banshanmenensis
+            |  |              |  +--| (97)
+            |  |              |     +--Cryptocercus_wolongensis
+            |  |           +--| (77)
+            |  |           |  +--Cryptocercus_tianbaensis
+            |  |        +--| (46)
+            |  |        |  |     +--Cryptocercus_chengkouensis
+            |  |        |  |  +--| (100)
+            |  |        |  |  |  +--Cryptocercus_hirtus
+            |  |        |  +--| (100)
+            |  |        |     +--Cryptocercus_luanchuanensis
+            |  |     +--| (14)
+            |  |     |  |  +--Cryptocercus_relictus
+            |  |     |  +--| (57)
+            |  |     |     |  +--Cryptocercus_kyebangensis
+            |  |     |     +--| (100)
+            |  |     |        +--Cryptocercus_changbaiensis
+            |  |  +--| (28)
+            |  |  |  |  +--Cryptocercus_laojunensis
+            |  |  |  +--| (100)
+            |  |  |     +--Cryptocercus_weixiensis
+            |  +--| (96)
+            |     |  +--Cryptocercus_meridianus
+            |     +--| (47)
+            |        +--Cryptocercus_pudacuoensis
+         +--| (67)
+         |  |  +--Microcerotermes_crassus
+         |  +--| (99)
+         |     +--Neotermes_holmgreni
+      +--| (48)
+      |  +--Periplaneta_americana
+   +--| (60)
+   |  +--Panesthia_cribrata
++--| (45)
+|  +--Tenodera_aridifolia
+|
++-----------------------------------------------------------Spodoptera_frugiperda
+|
++-----------------Usazoros_hubbardi
+
+
+Consensus tree in newick format: 
+
+(((((((Cryptocercus_clevelandi:0.0751214910,(((Cryptocercus_darwini:0.0042400741,Cryptocercus_garciai:0.0445052926)96:0.0069777512,Cryptocercus_punctulatus:0.0232143943)90:0.0095933238,Cryptocercus_wrighti:0.0784201693)98:0.0426663901)95:0.0303964015,(((((((Cryptocercus_primarius:0.0118607759,Cryptocercus_matilei:0.0172464227)71:0.0024759528,(Cryptocercus_banshanmenensis:0.0170183532,Cryptocercus_wolongensis:0.0142790798)97:0.0092814790)97:0.0056137410,Cryptocercus_tianbaensis:0.0216858406)77:0.0061066830,((Cryptocercus_chengkouensis:0.0080494392,Cryptocercus_hirtus:0.0035145898)100:0.0113428884,Cryptocercus_luanchuanensis:0.0148568426)100:0.0287759432)46:0.0038983607,(Cryptocercus_relictus:0.0201268354,(Cryptocercus_kyebangensis:0.0274210273,Cryptocercus_changbaiensis:0.0129407655)100:0.0178390603)57:0.0064687573)14:0.0000027728,(Cryptocercus_laojunensis:0.0164335675,Cryptocercus_weixiensis:0.0052553132)100:0.0201273565)28:0.0013262922,(Cryptocercus_meridianus:0.0219660634,Cryptocercus_pudacuoensis:0.0279095271)47:0.0030761045)96:0.0375816491)86:0.0852511577,(Microcerotermes_crassus:0.2200970901,Neotermes_holmgreni:0.1030574779)99:0.0665815537)67:0.0516035864,Periplaneta_americana:0.1285835077)48:0.0362057633,Panesthia_cribrata:0.1898096317)60:0.0524267457,Tenodera_aridifolia:0.1733436536)45:0.0091321452,Spodoptera_frugiperda:5.3457843257,Usazoros_hubbardi:1.6758374536);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Wed Dec 30 21:57:50 2026
+Total CPU time used: 40.122847 seconds (0h:0m:40s)
+Total wall-clock time used: 40.73336411 seconds (0h:0m:40s)
+

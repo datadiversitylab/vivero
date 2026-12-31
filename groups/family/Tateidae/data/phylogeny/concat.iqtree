@@ -1,0 +1,880 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 181 taxa with 5 partitions and 3275 total sites (45.4466% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	153	623	304	178	344	344	16S.fasta
+   2	DNA	63	492	106	33	416	416	18S.fasta
+   3	DNA	57	1178	381	189	830	830	28S.fasta
+   4	DNA	174	657	394	285	318	318	COI.fasta
+   5	DNA	48	325	122	88	210	210	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM+F+R3:16S.fasta,TIM3+I+R2:18S.fasta,TN+F+I+R2:28S.fasta,TIM+F+I+R5:COI.fasta,TIM+F+I+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM+F+R3          -5962.582   11947.164 + 3.01e-314   11947.596 + 3.23e-314   11995.944 + 1.48e-323
+   2  TIM3+I+R2         -1776.712    3567.424 + 3.01e-314    3567.656 + 3.23e-314    3596.813 + 1.48e-323
+   3  TN+F+I+R2         -5970.114   11958.228 + 3.01e-314   11958.383 + 3.23e-314   12003.873 + 1.48e-323
+   4  TIM+F+I+R5       -19266.675   38565.351 + 3.01e-314   38566.201 + 3.23e-314   38637.154 + 1.48e-323
+   5  TIM+F+I+G4        -2238.538    4495.077 + 3.01e-314    4495.648 + 3.23e-314    4529.131 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM+F+R3       0.6966  TIM{10.0364,2.16954,16.0763}+F{0.341178,0.151592,0.197538,0.309691}+R3{0.633692,0.0969948,0.282759,1.28423,0.0835488,6.88709}
+   2  TIM3+F+I+R2    0.1670  TIM3{1.84068,0.850712,4.8188}+F{0.261781,0.248878,0.256283,0.233058}+I{0.753542}+R2{0.219613,1.38369,0.0268451,25.9312}
+   3  TN+F+I+R2      0.2824  TN{1.6947,4.00431}+F{0.209431,0.266785,0.33025,0.193535}+I{0.588245}+R2{0.341493,1.23149,0.0702622,8.24705}
+   4  TIM+F+I+R5     3.3667  TIM{35.0731,2.93807,27.4213}+F{0.248795,0.165665,0.198055,0.387485}+I{0.460438}+R5{0.156597,0.119055,0.100601,0.93485,0.169356,2.0068,0.0749309,3.96104,0.0380778,6.58238}
+   5  TIM+F+I+G4     0.6594  TIM{4.25429,1.84963,8.14205}+F{0.221347,0.301977,0.270571,0.206105}+I{0.607203}+G4{1.81393}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -35179.9898 (s.e. 1178.3527)
+Unconstrained log-likelihood (without tree): -14712.2344
+Number of free parameters (#branches + #model parameters): 413
+Akaike information criterion (AIC) score: 71185.9796
+Corrected Akaike information criterion (AICc) score: 71305.5056
+Bayesian information criterion (BIC) score: 73702.8318
+
+Marginal log-likelihood of the tree: -38796.4157
+Marginal Akaike information criterion (mAIC) score: 78418.8314
+
+Total tree length (sum of branch lengths): 6.0485
+Sum of internal branch lengths: 1.4055 (23.2374% of tree length)
+
+WARNING: 9 near-zero internal branches (<0.0003) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Aplysia_parvula' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                             +--Austropyrgus_angasi
+                          +--| (100)
+                          |  |        +--Austropyrgus_cooma
+                          |  |     +--| (99)
+                          |  |     |  |     +--Austropyrgus_niger
+                          |  |     |  |  +--| (100)
+                          |  |     |  |  |  |  +--Austropyrgus_simsonianus
+                          |  |     |  |  |  +--| (100)
+                          |  |     |  |  |     +--Austropyrgus_sparsus
+                          |  |     |  +--| (100)
+                          |  |     |     +--Austropyrgus_turbatus
+                          |  |  +--| (97)
+                          |  |  |  +--Austropyrgus_lochi
+                          |  +--| (97)
+                          |     +--Austropyrgus_rectus
+                       +--| (100)
+                       |  |  +--Austropyrgus_grampianensis
+                       |  +--| (100)
+                       |     +--Westrapyrgus_westralis
+                    +--| (100)
+                    |  |  +--Insuladrobia_gemma
+                    |  +--| (100)
+                    |     |     +--Insuladrobia_beaumonti
+                    |     |  +--| (100)
+                    |     |  |  +**Insuladrobia_flexicolumella
+                    |     +--| (100)
+                    |        +--Insuladrobia_pusillior
+                 +--| (99)
+                 |  |  +--Posticobia_brazieri
+                 |  +--| (98)
+                 |     |  +--Tatea_huonensis
+                 |     +--| (100)
+                 |        +**Tatea_rufilabris
+              +--| (21)
+              |  |                    +--Caldicochlea_globosa
+              |  |                 +--| (100)
+              |  |                 |  +--Caldicochlea_harrisi
+              |  |              +--| (97)
+              |  |              |  |     +--Fonscochlea_accepta
+              |  |              |  |  +--| (100)
+              |  |              |  |  |  +--Fonscochlea_aquatica
+              |  |              |  +--| (97)
+              |  |              |     |  +--Fonscochlea_variabilis
+              |  |              |     +--| (100)
+              |  |              |        +--Fonscochlea_zeidleri
+              |  |           +--| (98)
+              |  |           |  |     +--Trochidrobia_punicea
+              |  |           |  |  +--| (100)
+              |  |           |  |  |  +--Trochidrobia_smithi
+              |  |           |  +--| (100)
+              |  |           |     +--Trochidrobia_minuta
+              |  |        +--| (96)
+              |  |        |  |                 +--Crosseana_crosseana
+              |  |        |  |              +--| (100)
+              |  |        |  |              |  +--Crosseana_fallax
+              |  |        |  |           +--| (100)
+              |  |        |  |           |  +--Crosseana_melanosoma
+              |  |        |  |        +--| (99)
+              |  |        |  |        |  +--Kanakyella_gentilsiana
+              |  |        |  |     +--| (57)
+              |  |        |  |     |  |           +--Hemistomia_cockerelli
+              |  |        |  |     |  |        +--| (100)
+              |  |        |  |     |  |        |  +--Hemistomia_fabrorum
+              |  |        |  |     |  |     +--| (99)
+              |  |        |  |     |  |     |  +--Hemistomia_nyo
+              |  |        |  |     |  |  +--| (100)
+              |  |        |  |     |  |  |  |        +--Hemistomia_eclima
+              |  |        |  |     |  |  |  |     +--| (100)
+              |  |        |  |     |  |  |  |     |  +--Hemistomia_minor
+              |  |        |  |     |  |  |  |  +--| (100)
+              |  |        |  |     |  |  |  |  |  +--Hemistomia_rusticorum
+              |  |        |  |     |  |  |  +--| (81)
+              |  |        |  |     |  |  |     |  +--Hemistomia_oxychila
+              |  |        |  |     |  |  |     +--| (57)
+              |  |        |  |     |  |  |        +--Hemistomia_winstonefi
+              |  |        |  |     |  +--| (66)
+              |  |        |  |     |     +--Novacaledonia_numee
+              |  |        |  |  +--| (85)
+              |  |        |  |  |  |  +--Leiorhagium_inplicatum
+              |  |        |  |  |  +--| (100)
+              |  |        |  |  |     |  +--Leiorhagium_kavuneva
+              |  |        |  |  |     +--| (99)
+              |  |        |  |  |        +--Leiorhagium_orokau
+              |  |        |  +--| (92)
+              |  |        |     +--Viriiella_touaouroua
+              |  |     +--| (89)
+              |  |     |  +--Fluvidona_orphana
+              |  |  +--| (28)
+              |  |  |  |     +--Potamolithus_ribeirensis
+              |  |  |  |  +--| (83)
+              |  |  |  |  |  +--Potamolithus_simplex
+              |  |  |  +--| (100)
+              |  |  |     |           +--Potamolithus_agapetus
+              |  |  |     |        +--| (98)
+              |  |  |     |        |  +--Potamolithus_nelidae
+              |  |  |     |     +--| (100)
+              |  |  |     |     |  |  +--Potamolithus_buschii
+              |  |  |     |     |  +--| (99)
+              |  |  |     |     |     +--Potamolithus_supersulcatus
+              |  |  |     |  +--| (95)
+              |  |  |     |  |  +--Potamolithus_elenae
+              |  |  |     +--| (94)
+              |  |  |        |     +--Potamolithus_australis
+              |  |  |        |  +--| (99)
+              |  |  |        |  |  +--Potamolithus_santiagensis
+              |  |  |        +--| (95)
+              |  |  |           +--Potamolithus_nezibrus
+              |  +--| (34)
+              |     |        +--Carnarvoncochlea_carnarvonensis
+              |     |     +--| (100)
+              |     |     |  |     +--Conondalia_buzwilsoni
+              |     |     |  |  +--| (79)
+              |     |     |  |  |  |                       +--Edgbastonia_acuminata
+              |     |     |  |  |  |                    +--| (100)
+              |     |     |  |  |  |                    |  |  +--Edgbastonia_rugosa
+              |     |     |  |  |  |                    |  +--| (99)
+              |     |     |  |  |  |                    |     +--Edgbastonia_zeidlerorum
+              |     |     |  |  |  |                 +--| (72)
+              |     |     |  |  |  |                 |  +--Edgbastonia_chillagoensis
+              |     |     |  |  |  |              +--| (63)
+              |     |     |  |  |  |              |  |        +--Edgbastonia_coreena
+              |     |     |  |  |  |              |  |     +--| (87)
+              |     |     |  |  |  |              |  |     |  +--Edgbastonia_edgbastonensis
+              |     |     |  |  |  |              |  |  +--| (78)
+              |     |     |  |  |  |              |  |  |  +--Edgbastonia_hufferensis
+              |     |     |  |  |  |              |  +--| (70)
+              |     |     |  |  |  |              |     +--Edgbastonia_pallida
+              |     |     |  |  |  |           +--| (49)
+              |     |     |  |  |  |           |  +--Edgbastonia_alanwillsi
+              |     |     |  |  |  |        +--| (55)
+              |     |     |  |  |  |        |  |  +--Edgbastonia_pagoda
+              |     |     |  |  |  |        |  +--| (79)
+              |     |     |  |  |  |        |     +--Edgbastonia_jesswisseae
+              |     |     |  |  |  |     +--| (81)
+              |     |     |  |  |  |     |  |  +--Edgbastonia_colmani
+              |     |     |  |  |  |     |  +--| (80)
+              |     |     |  |  |  |     |     +--Edgbastonia_corrugata
+              |     |     |  |  |  |  +--| (99)
+              |     |     |  |  |  |  |  +--Edgbastonia_routhensis
+              |     |     |  |  |  +--| (99)
+              |     |     |  |  |     +--Springvalia_isolata
+              |     |     |  +--| (75)
+              |     |     |     |     +--Eulodrobia_carinata
+              |     |     |     |  +--| (100)
+              |     |     |     |  |  |  +--Eulodrobia_eulo
+              |     |     |     |  |  +--| (97)
+              |     |     |     |  |     |     +--Eulodrobia_fenshami
+              |     |     |     |  |     |  +--| (100)
+              |     |     |     |  |     |  |  +--Eulodrobia_bundoona
+              |     |     |     |  |     +--| (97)
+              |     |     |     |  |        +--Eulodrobia_ovata
+              |     |     |     +--| (97)
+              |     |     |        |  +--Jardinella_thaanumi
+              |     |     |        +--| (100)
+              |     |     |           +--Jardinella_tumorosa
+              |     |  +--| (69)
+              |     |  |  |                 +--Catapyrgus_matapango
+              |     |  |  |              +--| (100)
+              |     |  |  |              |  +--Catapyrgus_jami
+              |     |  |  |           +--| (82)
+              |     |  |  |           |  +--Meridiopyrgus_murihiku
+              |     |  |  |        +--| (85)
+              |     |  |  |        |  |     +--Opacuincola_delira
+              |     |  |  |        |  |  +--| (100)
+              |     |  |  |        |  |  |  +--Opacuincola_mete
+              |     |  |  |        |  +--| (100)
+              |     |  |  |        |     |        +--Opacuincola_dulcinella
+              |     |  |  |        |     |     +--| (98)
+              |     |  |  |        |     |     |  |     +--Opacuincola_johannstraussi
+              |     |  |  |        |     |     |  |  +--| (100)
+              |     |  |  |        |     |     |  |  |  +--Opacuincola_josefstraussi
+              |     |  |  |        |     |     |  +--| (98)
+              |     |  |  |        |     |     |     |  +--Opacuincola_ngatapuna
+              |     |  |  |        |     |     |     +--| (100)
+              |     |  |  |        |     |     |        +--Opacuincola_gretathunbergae
+              |     |  |  |        |     |  +--| (80)
+              |     |  |  |        |     |  |  +--Opacuincola_permutata
+              |     |  |  |        |     +--| (100)
+              |     |  |  |        |        +--Opacuincola_lisannea
+              |     |  |  |     +--| (100)
+              |     |  |  |     |  +--Rakiurapyrgus_cresswelli
+              |     |  |  |  +--| (61)
+              |     |  |  |  |  |     +--Hadopyrgus_ngataana
+              |     |  |  |  |  |  +--| (76)
+              |     |  |  |  |  |  |  +--Paxillostium_nanum
+              |     |  |  |  |  +--| (90)
+              |     |  |  |  |     |     +--Leptopyrgus_manneringi
+              |     |  |  |  |     |  +--| (100)
+              |     |  |  |  |     |  |  |  +--Leptopyrgus_melbourni
+              |     |  |  |  |     |  |  +--| (99)
+              |     |  |  |  |     |  |     +--Leptopyrgus_tainui
+              |     |  |  |  |     +--| (90)
+              |     |  |  |  |        |  +--Obtusopyrgus_alpinus
+              |     |  |  |  |        +--| (99)
+              |     |  |  |  |           +--Tongapyrgus_kohitatea
+              |     |  |  +--| (99)
+              |     |  |     |                       +**Fluviopupa_adkinsi
+              |     |  |     |                    +**| (84)
+              |     |  |     |                    |  |  +--Fluviopupa_bakeri
+              |     |  |     |                    |  +**| (72)
+              |     |  |     |                    |     +--Fluviopupa_torresiana
+              |     |  |     |                 +--| (40)
+              |     |  |     |                 |  |     +**Fluviopupa_brevior
+              |     |  |     |                 |  |  +--| (34)
+              |     |  |     |                 |  |  |  +**Fluviopupa_pikinini
+              |     |  |     |                 |  +--| (31)
+              |     |  |     |                 |     +--Fluviopupa_tangbunia
+              |     |  |     |              +--| (91)
+              |     |  |     |              |  |        +**Fluviopupa_freswota
+              |     |  |     |              |  |     +--| (98)
+              |     |  |     |              |  |     |  |  +--Fluviopupa_herminae
+              |     |  |     |              |  |     |  +**| (28)
+              |     |  |     |              |  |     |     +**Fluviopupa_malekulana
+              |     |  |     |              |  |  +--| (34)
+              |     |  |     |              |  |  |  +--Fluviopupa_narii
+              |     |  |     |              |  +--| (74)
+              |     |  |     |              |     +**Fluviopupa_pentecostata
+              |     |  |     |           +--| (91)
+              |     |  |     |           |  |                    +--Fluviopupa_bula
+              |     |  |     |           |  |                 +**| (64)
+              |     |  |     |           |  |                 |  |  +**Fluviopupa_derua
+              |     |  |     |           |  |                 |  +--| (65)
+              |     |  |     |           |  |                 |     |     +--Fluviopupa_forsteri
+              |     |  |     |           |  |                 |     |  +--| (100)
+              |     |  |     |           |  |                 |     |  |  +--Fluviopupa_tunuloa
+              |     |  |     |           |  |                 |     +--| (96)
+              |     |  |     |           |  |                 |        |  +--Fluviopupa_raradamu
+              |     |  |     |           |  |                 |        +--| (93)
+              |     |  |     |           |  |                 |           +--Fluviopupa_vakalevu
+              |     |  |     |           |  |              +--| (65)
+              |     |  |     |           |  |              |  +**Fluviopupa_vatukuca
+              |     |  |     |           |  |           +--| (68)
+              |     |  |     |           |  |           |  +**Fluviopupa_drau
+              |     |  |     |           |  |        +--| (100)
+              |     |  |     |           |  |        |  +--Fluviopupa_dumontdurvilli
+              |     |  |     |           |  |     +--| (99)
+              |     |  |     |           |  |     |  +--Fluviopupa_erromangoana
+              |     |  |     |           |  |  +--| (98)
+              |     |  |     |           |  |  |  |        +--Fluviopupa_daunivucu
+              |     |  |     |           |  |  |  |     +--| (100)
+              |     |  |     |           |  |  |  |     |  |           +--Fluviopupa_irinimeke
+              |     |  |     |           |  |  |  |     |  |        +**| (81)
+              |     |  |     |           |  |  |  |     |  |        |  |           +**Fluviopupa_lailai
+              |     |  |     |           |  |  |  |     |  |        |  |        +**| (84)
+              |     |  |     |           |  |  |  |     |  |        |  |        |  +**Fluviopupa_savuione
+              |     |  |     |           |  |  |  |     |  |        |  |     +**| (90)
+              |     |  |     |           |  |  |  |     |  |        |  |     |  +--Fluviopupa_nagodro
+              |     |  |     |           |  |  |  |     |  |        |  |  +--| (99)
+              |     |  |     |           |  |  |  |     |  |        |  |  |  +--Fluviopupa_vulavula
+              |     |  |     |           |  |  |  |     |  |        |  +--| (97)
+              |     |  |     |           |  |  |  |     |  |        |     +--Fluviopupa_mekeniyaqona
+              |     |  |     |           |  |  |  |     |  |     +**| (85)
+              |     |  |     |           |  |  |  |     |  |     |  +**Fluviopupa_mekewesi
+              |     |  |     |           |  |  |  |     |  |  +--| (87)
+              |     |  |     |           |  |  |  |     |  |  |  +--Fluviopupa_pupoidea
+              |     |  |     |           |  |  |  |     |  +--| (98)
+              |     |  |     |           |  |  |  |     |     +**Fluviopupa_vakamalolo
+              |     |  |     |           |  |  |  |  +--| (98)
+              |     |  |     |           |  |  |  |  |  +--Fluviopupa_dromodromo
+              |     |  |     |           |  |  |  +--| (98)
+              |     |  |     |           |  |  |     |     +--Fluviopupa_moolae
+              |     |  |     |           |  |  |     |  +--| (100)
+              |     |  |     |           |  |  |     |  |  |  +--Fluviopupa_namosi
+              |     |  |     |           |  |  |     |  |  +--| (98)
+              |     |  |     |           |  |  |     |  |     |  +--Fluviopupa_tasmani
+              |     |  |     |           |  |  |     |  |     +--| (100)
+              |     |  |     |           |  |  |     |  |        +--Fluviopupa_uka
+              |     |  |     |           |  |  |     +--| (100)
+              |     |  |     |           |  |  |        +--Fluviopupa_seasea
+              |     |  |     |           |  +--| (94)
+              |     |  |     |           |     +--Fluviopupa_riva
+              |     |  |     |        +--| (92)
+              |     |  |     |        |  |        +--Fluviopupa_espiritusantoana
+              |     |  |     |        |  |     +--| (90)
+              |     |  |     |        |  |     |  +--Fluviopupa_pascali
+              |     |  |     |        |  |  +--| (100)
+              |     |  |     |        |  |  |  |  +--Fluviopupa_rurutua
+              |     |  |     |        |  |  |  +--| (91)
+              |     |  |     |        |  |  |     +--Fluviopupa_tubuaia
+              |     |  |     |        |  +--| (100)
+              |     |  |     |        |     |  +--Fluviopupa_jeanyvesi
+              |     |  |     |        |     +--| (100)
+              |     |  |     |        |        +--Fluviopupa_raivavaeensis
+              |     |  |     |     +--| (94)
+              |     |  |     |     |  |     +--Fluviopupa_gracilis
+              |     |  |     |     |  |  +--| (98)
+              |     |  |     |     |  |  |  +--Fluviopupa_oscitans
+              |     |  |     |     |  +--| (100)
+              |     |  |     |     |     +--Fluviopupa_ramsayi
+              |     |  |     |  +--| (100)
+              |     |  |     |  |  +--Halopyrgus_pagodulus
+              |     |  |     +--| (93)
+              |     |  |        |  +--Halopyrgus_pupoides
+              |     |  |        +--| (82)
+              |     |  |           |              +--Potamopyrgus_antipodarum
+              |     |  |           |           +**| (78)
+              |     |  |           |           |  +**Potamopyrgus_doci
+              |     |  |           |        +--| (79)
+              |     |  |           |        |  +--Potamopyrgus_oppidanus
+              |     |  |           |     +--| (77)
+              |     |  |           |     |  |  +--Potamopyrgus_kaitunuparaoa
+              |     |  |           |     |  +--| (94)
+              |     |  |           |     |     +--Potamopyrgus_troglodytes
+              |     |  |           |  +--| (83)
+              |     |  |           |  |  +--Potamopyrgus_estuarinus
+              |     |  |           +--| (86)
+              |     |  |              |     +--Sororipyrgus_kutukutu
+              |     |  |              |  +--| (100)
+              |     |  |              |  |  +--Sororipyrgus_marshalli
+              |     |  |              +--| (98)
+              |     |  |                 +--Sororipyrgus_raki
+              |     +--| (75)
+              |        +--Pseudotricula_eberhardi
+           +--| (100)
+           |  |           +--Sulawesidrobia_abreui
+           |  |        +--| (100)
+           |  |        |  |        +--Sulawesidrobia_mahalonaensis
+           |  |        |  |     +--| (100)
+           |  |        |  |     |  +--Sulawesidrobia_yunusi
+           |  |        |  |  +--| (68)
+           |  |        |  |  |  +--Sulawesidrobia_perempuan
+           |  |        |  +--| (96)
+           |  |        |     +--Sulawesidrobia_soedjatmokoi
+           |  |     +--| (97)
+           |  |     |  |  +--Sulawesidrobia_datar
+           |  |     |  +--| (100)
+           |  |     |     +--Sulawesidrobia_megalodon
+           |  |  +--| (93)
+           |  |  |  |        +--Sulawesidrobia_bonnei
+           |  |  |  |     +--| (100)
+           |  |  |  |     |  +--Sulawesidrobia_posoensis
+           |  |  |  |  +--| (97)
+           |  |  |  |  |  +--Sulawesidrobia_kerajaan
+           |  |  |  +--| (99)
+           |  |  |     |  +--Sulawesidrobia_botak
+           |  |  |     +--| (97)
+           |  |  |        +--Sulawesidrobia_bulat
+           |  +--| (100)
+           |     |     +--Sulawesidrobia_anceps
+           |     |  +--| (98)
+           |     |  |  |           +--Sulawesidrobia_carsonae
+           |     |  |  |        +--| (99)
+           |     |  |  |        |  +--Sulawesidrobia_ehrlichi
+           |     |  |  |     +--| (74)
+           |     |  |  |     |  +--Sulawesidrobia_crutzeni
+           |     |  |  |  +--| (100)
+           |     |  |  |  |  +--Sulawesidrobia_wilsoni
+           |     |  |  +--| (100)
+           |     |  |     +--Sulawesidrobia_dinersteini
+           |     +--| (100)
+           |        +--Sulawesidrobia_bicolor
+        +--| (96)
+        |  +------Coxiella_striata
+     +--| (100)
+     |  +------------------------Hydrobia_acuta
++----| (100)
+|    +--------Crepidula_fornicata
+|
++-----------Melanella_acicula
+|
++----------------------------------------------------------Aplysia_parvula
+
+Tree in newick format:
+
+((((((((((Austropyrgus_angasi:0.0099583222,(((Austropyrgus_cooma:0.0097057981,((Austropyrgus_niger:0.0027031057,(Austropyrgus_simsonianus:0.0010201952,Austropyrgus_sparsus:0.0005110156)100:0.0034910665)100:0.0026144572,Austropyrgus_turbatus:0.0062709146)100:0.0035771203)99:0.0019552325,Austropyrgus_lochi:0.0073898843)97:0.0005683477,Austropyrgus_rectus:0.0063943161)97:0.0031374824)100:0.0046321285,(Austropyrgus_grampianensis:0.0116449563,Westrapyrgus_westralis:0.0176917609)100:0.0034935031)100:0.0078785256,(Insuladrobia_gemma:0.0094449497,((Insuladrobia_beaumonti:0.0057359601,Insuladrobia_flexicolumella:0.0000028010)100:0.0044321094,Insuladrobia_pusillior:0.0127684693)100:0.0085757018)100:0.0232390504)100:0.0253535545,(Posticobia_brazieri:0.0429032924,(Tatea_huonensis:0.0036825971,Tatea_rufilabris:0.0000024785)100:0.0659792231)98:0.0063121597)99:0.0197112995,(((((((Caldicochlea_globosa:0.0134902659,Caldicochlea_harrisi:0.0207447938)100:0.0239077978,((Fonscochlea_accepta:0.0059425175,Fonscochlea_aquatica:0.0042237345)100:0.0194489764,(Fonscochlea_variabilis:0.0231258258,Fonscochlea_zeidleri:0.0295805322)100:0.0244901087)97:0.0050631700)97:0.0057678304,((Trochidrobia_punicea:0.0352942226,Trochidrobia_smithi:0.0165987851)100:0.0031030032,Trochidrobia_minuta:0.0287815222)100:0.0167255850)98:0.0091034044,((((((Crosseana_crosseana:0.0189961155,Crosseana_fallax:0.0135955574)100:0.0165907303,Crosseana_melanosoma:0.0297035429)100:0.0165746478,Kanakyella_gentilsiana:0.0643749464)99:0.0063876089,((((Hemistomia_cockerelli:0.0138921161,Hemistomia_fabrorum:0.0089972308)100:0.0076998751,Hemistomia_nyo:0.0208346035)99:0.0087392448,(((Hemistomia_eclima:0.0128065463,Hemistomia_minor:0.0079233708)100:0.0084126683,Hemistomia_rusticorum:0.0253170719)100:0.0031092387,(Hemistomia_oxychila:0.0414062990,Hemistomia_winstonefi:0.0169846305)57:0.0034342365)81:0.0045905850)100:0.0134286314,Novacaledonia_numee:0.0489855726)66:0.0048161513)57:0.0025910806,(Leiorhagium_inplicatum:0.0192693571,(Leiorhagium_kavuneva:0.0292086894,Leiorhagium_orokau:0.0215558305)99:0.0054742095)100:0.0388964565)85:0.0029882133,Viriiella_touaouroua:0.0545198467)92:0.0034922101)96:0.0087118061,Fluvidona_orphana:0.0443574898)89:0.0114924400,((Potamolithus_ribeirensis:0.0297040465,Potamolithus_simplex:0.0181494175)83:0.0003445747,((((Potamolithus_agapetus:0.0151400485,Potamolithus_nelidae:0.0242474166)98:0.0027374762,(Potamolithus_buschii:0.0127070613,Potamolithus_supersulcatus:0.0166752485)99:0.0025602257)100:0.0071671941,Potamolithus_elenae:0.0116193372)95:0.0022123967,((Potamolithus_australis:0.0068161842,Potamolithus_santiagensis:0.0223096629)99:0.0047249873,Potamolithus_nezibrus:0.0174105993)95:0.0029340769)94:0.0031970732)100:0.0118272239)28:0.0059450295,(((Carnarvoncochlea_carnarvonensis:0.0280579026,((Conondalia_buzwilsoni:0.0469794048,((((((((Edgbastonia_acuminata:0.0029648971,(Edgbastonia_rugosa:0.0004871497,Edgbastonia_zeidlerorum:0.0028112762)99:0.0011158973)100:0.0183601288,Edgbastonia_chillagoensis:0.0255991821)72:0.0081530629,(((Edgbastonia_coreena:0.0015725045,Edgbastonia_edgbastonensis:0.0022249133)87:0.0081915853,Edgbastonia_hufferensis:0.0233333791)78:0.0024713870,Edgbastonia_pallida:0.0211120278)70:0.0032860042)63:0.0006254273,Edgbastonia_alanwillsi:0.0265914069)49:0.0008612089,(Edgbastonia_pagoda:0.0086939919,Edgbastonia_jesswisseae:0.0244482851)79:0.0061977655)55:0.0012758796,(Edgbastonia_colmani:0.0189482514,Edgbastonia_corrugata:0.0355302157)80:0.0059106924)81:0.0011873665,Edgbastonia_routhensis:0.0287324653)99:0.0060244853,Springvalia_isolata:0.0262998134)99:0.0075472581)79:0.0007639695,((Eulodrobia_carinata:0.0289314219,(Eulodrobia_eulo:0.0116188785,((Eulodrobia_fenshami:0.0030970841,Eulodrobia_bundoona:0.0020787171)100:0.0037771952,Eulodrobia_ovata:0.0163516379)97:0.0017634372)97:0.0086094291)100:0.0101979590,(Jardinella_thaanumi:0.0332998966,Jardinella_tumorosa:0.0284519917)100:0.0152545519)97:0.0057342598)75:0.0024495780)100:0.0187791395,((((((Catapyrgus_matapango:0.0072988789,Catapyrgus_jami:0.0204291478)100:0.0181614629,Meridiopyrgus_murihiku:0.0273929518)82:0.0031291952,((Opacuincola_delira:0.0150348536,Opacuincola_mete:0.0162130862)100:0.0051896697,(((Opacuincola_dulcinella:0.0059481897,((Opacuincola_johannstraussi:0.0018510139,Opacuincola_josefstraussi:0.0014355294)100:0.0041697063,(Opacuincola_ngatapuna:0.0008120956,Opacuincola_gretathunbergae:0.0031583547)100:0.0032250040)98:0.0011496663)98:0.0014763795,Opacuincola_permutata:0.0098359518)80:0.0018499082,Opacuincola_lisannea:0.0195304166)100:0.0126266193)100:0.0095976421)85:0.0022895367,Rakiurapyrgus_cresswelli:0.0272958380)100:0.0085832031,((Hadopyrgus_ngataana:0.0249325235,Paxillostium_nanum:0.0520627463)76:0.0066949532,((Leptopyrgus_manneringi:0.0244902755,(Leptopyrgus_melbourni:0.0127390716,Leptopyrgus_tainui:0.0135579565)99:0.0037100248)100:0.0075158608,(Obtusopyrgus_alpinus:0.0456675169,Tongapyrgus_kohitatea:0.0267903751)99:0.0061455146)90:0.0060460074)90:0.0044453964)61:0.0040524664,((((((((Fluviopupa_adkinsi:0.0000010005,(Fluviopupa_bakeri:0.0004127778,Fluviopupa_torresiana:0.0006519229)72:0.0000022900)84:0.0000022233,((Fluviopupa_brevior:0.0000021093,Fluviopupa_pikinini:0.0000022483)34:0.0019984536,Fluviopupa_tangbunia:0.0003138942)31:0.0006693042)40:0.0006638143,(((Fluviopupa_freswota:0.0000010005,(Fluviopupa_herminae:0.0004751566,Fluviopupa_malekulana:0.0000010005)28:0.0000028858)98:0.0022115716,Fluviopupa_narii:0.0122564769)34:0.0022592741,Fluviopupa_pentecostata:0.0000029671)74:0.0004478968)91:0.0082401387,(((((((Fluviopupa_bula:0.0006775967,(Fluviopupa_derua:0.0000021793,((Fluviopupa_forsteri:0.0013213834,Fluviopupa_tunuloa:0.0006131585)100:0.0036609418,(Fluviopupa_raradamu:0.0126276348,Fluviopupa_vakalevu:0.0075104564)93:0.0013539364)96:0.0041708563)65:0.0003282374)64:0.0000025573,Fluviopupa_vatukuca:0.0000010005)65:0.0016499685,Fluviopupa_drau:0.0001870804)68:0.0011757657,Fluviopupa_dumontdurvilli:0.0008526513)100:0.0052785099,Fluviopupa_erromangoana:0.0082901309)99:0.0005271902,(((Fluviopupa_daunivucu:0.0015173598,((((Fluviopupa_irinimeke:0.0013302398,((((Fluviopupa_lailai:0.0000010005,Fluviopupa_savuione:0.0000010005)84:0.0000023744,Fluviopupa_nagodro:0.0004109567)90:0.0000024563,Fluviopupa_vulavula:0.0008250657)99:0.0004102840,Fluviopupa_mekeniyaqona:0.0008484169)97:0.0004153538)81:0.0000026151,Fluviopupa_mekewesi:0.0000010005)85:0.0000028182,Fluviopupa_pupoidea:0.0009834628)87:0.0003441870,Fluviopupa_vakamalolo:0.0000026087)98:0.0008404927)100:0.0051781392,Fluviopupa_dromodromo:0.0068475779)98:0.0012915269,((Fluviopupa_moolae:0.0004360762,(Fluviopupa_namosi:0.0003403403,(Fluviopupa_tasmani:0.0016970840,Fluviopupa_uka:0.0011259517)100:0.0007471415)98:0.0003391344)100:0.0077124730,Fluviopupa_seasea:0.0040979818)100:0.0033262671)98:0.0010941013)98:0.0028938573,Fluviopupa_riva:0.0035859797)94:0.0016788601)91:0.0069270414,(((Fluviopupa_espiritusantoana:0.0028389078,Fluviopupa_pascali:0.0023229633)90:0.0013412329,(Fluviopupa_rurutua:0.0007038449,Fluviopupa_tubuaia:0.0009691386)91:0.0003525525)100:0.0095306069,(Fluviopupa_jeanyvesi:0.0034880538,Fluviopupa_raivavaeensis:0.0039885547)100:0.0046227132)100:0.0097609354)92:0.0049243270,((Fluviopupa_gracilis:0.0013461045,Fluviopupa_oscitans:0.0032898007)98:0.0009823350,Fluviopupa_ramsayi:0.0017151797)100:0.0117836560)94:0.0082530965,Halopyrgus_pagodulus:0.0328265185)100:0.0228460576,(Halopyrgus_pupoides:0.0218938347,(((((Potamopyrgus_antipodarum:0.0030243520,Potamopyrgus_doci:0.0000010005)78:0.0002248307,Potamopyrgus_oppidanus:0.0031647559)79:0.0056497395,(Potamopyrgus_kaitunuparaoa:0.0066500136,Potamopyrgus_troglodytes:0.0036145840)94:0.0058971655)77:0.0083061922,Potamopyrgus_estuarinus:0.0100810016)83:0.0097424112,((Sororipyrgus_kutukutu:0.0144833355,Sororipyrgus_marshalli:0.0189756833)100:0.0055298175,Sororipyrgus_raki:0.0232544340)98:0.0070524450)86:0.0104276634)82:0.0098844409)93:0.0033646070)99:0.0133094242)69:0.0029015945,Pseudotricula_eberhardi:0.0751248667)75:0.0026351692)34:0.0120819697)21:0.0060301877,((((Sulawesidrobia_abreui:0.0101463059,(((Sulawesidrobia_mahalonaensis:0.0085336069,Sulawesidrobia_yunusi:0.0146910341)100:0.0085514568,Sulawesidrobia_perempuan:0.0163127023)68:0.0034549194,Sulawesidrobia_soedjatmokoi:0.0164283619)96:0.0034280104)100:0.0108180493,(Sulawesidrobia_datar:0.0036481796,Sulawesidrobia_megalodon:0.0100351304)100:0.0372052143)97:0.0075116096,(((Sulawesidrobia_bonnei:0.0004490490,Sulawesidrobia_posoensis:0.0004338868)100:0.0021510337,Sulawesidrobia_kerajaan:0.0010139037)97:0.0011691734,(Sulawesidrobia_botak:0.0045557677,Sulawesidrobia_bulat:0.0061001131)97:0.0015001577)99:0.0117732423)93:0.0055527132,((Sulawesidrobia_anceps:0.0091453116,((((Sulawesidrobia_carsonae:0.0028096929,Sulawesidrobia_ehrlichi:0.0019596699)99:0.0015767035,Sulawesidrobia_crutzeni:0.0057914149)74:0.0005664273,Sulawesidrobia_wilsoni:0.0045994416)100:0.0058084590,Sulawesidrobia_dinersteini:0.0063944705)100:0.0040567343)98:0.0032906391,Sulawesidrobia_bicolor:0.0144439432)100:0.0093892962)100:0.0400650300)100:0.0556405619,Coxiella_striata:0.1669044313)96:0.0154227927,Hydrobia_acuta:0.5382745553)100:0.0577525365,Crepidula_fornicata:0.1914934499)100:0.1233064581,Melanella_acicula:0.2512191488,Aplysia_parvula:1.2537941884);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -35180.478352
+Robinson-Foulds distance between ML tree and consensus tree: 14
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                   +--Austropyrgus_angasi
+                                +--| (100)
+                                |  |        +--Austropyrgus_cooma
+                                |  |     +--| (99)
+                                |  |     |  |     +--Austropyrgus_niger
+                                |  |     |  |  +--| (100)
+                                |  |     |  |  |  |  +--Austropyrgus_simsonianus
+                                |  |     |  |  |  +--| (100)
+                                |  |     |  |  |     +--Austropyrgus_sparsus
+                                |  |     |  +--| (100)
+                                |  |     |     +--Austropyrgus_turbatus
+                                |  |  +--| (97)
+                                |  |  |  +--Austropyrgus_lochi
+                                |  +--| (97)
+                                |     +--Austropyrgus_rectus
+                             +--| (100)
+                             |  |  +--Austropyrgus_grampianensis
+                             |  +--| (100)
+                             |     +--Westrapyrgus_westralis
+                          +--| (100)
+                          |  |  +--Insuladrobia_gemma
+                          |  +--| (100)
+                          |     |     +--Insuladrobia_beaumonti
+                          |     |  +--| (100)
+                          |     |  |  +--Insuladrobia_flexicolumella
+                          |     +--| (100)
+                          |        +--Insuladrobia_pusillior
+                       +--| (99)
+                       |  |  +--Posticobia_brazieri
+                       |  +--| (98)
+                       |     |  +--Tatea_huonensis
+                       |     +--| (100)
+                       |        +--Tatea_rufilabris
+                    +--| (70)
+                    |  |           +--Sulawesidrobia_abreui
+                    |  |        +--| (100)
+                    |  |        |  |        +--Sulawesidrobia_mahalonaensis
+                    |  |        |  |     +--| (100)
+                    |  |        |  |     |  +--Sulawesidrobia_yunusi
+                    |  |        |  |  +--| (68)
+                    |  |        |  |  |  +--Sulawesidrobia_perempuan
+                    |  |        |  +--| (96)
+                    |  |        |     +--Sulawesidrobia_soedjatmokoi
+                    |  |     +--| (97)
+                    |  |     |  |  +--Sulawesidrobia_datar
+                    |  |     |  +--| (100)
+                    |  |     |     +--Sulawesidrobia_megalodon
+                    |  |  +--| (93)
+                    |  |  |  |        +--Sulawesidrobia_bonnei
+                    |  |  |  |     +--| (100)
+                    |  |  |  |     |  +--Sulawesidrobia_posoensis
+                    |  |  |  |  +--| (97)
+                    |  |  |  |  |  +--Sulawesidrobia_kerajaan
+                    |  |  |  +--| (99)
+                    |  |  |     |  +--Sulawesidrobia_botak
+                    |  |  |     +--| (97)
+                    |  |  |        +--Sulawesidrobia_bulat
+                    |  +--| (100)
+                    |     |     +--Sulawesidrobia_anceps
+                    |     |  +--| (98)
+                    |     |  |  |           +--Sulawesidrobia_carsonae
+                    |     |  |  |        +--| (99)
+                    |     |  |  |        |  +--Sulawesidrobia_ehrlichi
+                    |     |  |  |     +--| (74)
+                    |     |  |  |     |  +--Sulawesidrobia_crutzeni
+                    |     |  |  |  +--| (100)
+                    |     |  |  |  |  +--Sulawesidrobia_wilsoni
+                    |     |  |  +--| (100)
+                    |     |  |     +--Sulawesidrobia_dinersteini
+                    |     +--| (100)
+                    |        +--Sulawesidrobia_bicolor
+                 +--| (59)
+                 |  |        +--Carnarvoncochlea_carnarvonensis
+                 |  |     +--| (100)
+                 |  |     |  |     +--Conondalia_buzwilsoni
+                 |  |     |  |  +--| (79)
+                 |  |     |  |  |  |                       +--Edgbastonia_acuminata
+                 |  |     |  |  |  |                    +--| (100)
+                 |  |     |  |  |  |                    |  |  +--Edgbastonia_rugosa
+                 |  |     |  |  |  |                    |  +--| (99)
+                 |  |     |  |  |  |                    |     +--Edgbastonia_zeidlerorum
+                 |  |     |  |  |  |                 +--| (72)
+                 |  |     |  |  |  |                 |  +--Edgbastonia_chillagoensis
+                 |  |     |  |  |  |              +--| (63)
+                 |  |     |  |  |  |              |  |        +--Edgbastonia_coreena
+                 |  |     |  |  |  |              |  |     +--| (87)
+                 |  |     |  |  |  |              |  |     |  +--Edgbastonia_edgbastonensis
+                 |  |     |  |  |  |              |  |  +--| (78)
+                 |  |     |  |  |  |              |  |  |  +--Edgbastonia_hufferensis
+                 |  |     |  |  |  |              |  +--| (70)
+                 |  |     |  |  |  |              |     +--Edgbastonia_pallida
+                 |  |     |  |  |  |           +--| (49)
+                 |  |     |  |  |  |           |  +--Edgbastonia_alanwillsi
+                 |  |     |  |  |  |        +--| (55)
+                 |  |     |  |  |  |        |  |  +--Edgbastonia_pagoda
+                 |  |     |  |  |  |        |  +--| (79)
+                 |  |     |  |  |  |        |     +--Edgbastonia_jesswisseae
+                 |  |     |  |  |  |     +--| (81)
+                 |  |     |  |  |  |     |  |  +--Edgbastonia_colmani
+                 |  |     |  |  |  |     |  +--| (80)
+                 |  |     |  |  |  |     |     +--Edgbastonia_corrugata
+                 |  |     |  |  |  |  +--| (99)
+                 |  |     |  |  |  |  |  +--Edgbastonia_routhensis
+                 |  |     |  |  |  +--| (99)
+                 |  |     |  |  |     +--Springvalia_isolata
+                 |  |     |  +--| (75)
+                 |  |     |     |     +--Eulodrobia_carinata
+                 |  |     |     |  +--| (100)
+                 |  |     |     |  |  |  +--Eulodrobia_eulo
+                 |  |     |     |  |  +--| (97)
+                 |  |     |     |  |     |     +--Eulodrobia_fenshami
+                 |  |     |     |  |     |  +--| (100)
+                 |  |     |     |  |     |  |  +--Eulodrobia_bundoona
+                 |  |     |     |  |     +--| (97)
+                 |  |     |     |  |        +--Eulodrobia_ovata
+                 |  |     |     +--| (97)
+                 |  |     |        |  +--Jardinella_thaanumi
+                 |  |     |        +--| (100)
+                 |  |     |           +--Jardinella_tumorosa
+                 |  |  +--| (69)
+                 |  |  |  |                 +--Catapyrgus_matapango
+                 |  |  |  |              +--| (100)
+                 |  |  |  |              |  +--Catapyrgus_jami
+                 |  |  |  |           +--| (82)
+                 |  |  |  |           |  +--Meridiopyrgus_murihiku
+                 |  |  |  |        +--| (85)
+                 |  |  |  |        |  |     +--Opacuincola_delira
+                 |  |  |  |        |  |  +--| (100)
+                 |  |  |  |        |  |  |  +--Opacuincola_mete
+                 |  |  |  |        |  +--| (100)
+                 |  |  |  |        |     |        +--Opacuincola_dulcinella
+                 |  |  |  |        |     |     +--| (98)
+                 |  |  |  |        |     |     |  |     +--Opacuincola_johannstraussi
+                 |  |  |  |        |     |     |  |  +--| (100)
+                 |  |  |  |        |     |     |  |  |  +--Opacuincola_josefstraussi
+                 |  |  |  |        |     |     |  +--| (98)
+                 |  |  |  |        |     |     |     |  +--Opacuincola_ngatapuna
+                 |  |  |  |        |     |     |     +--| (100)
+                 |  |  |  |        |     |     |        +--Opacuincola_gretathunbergae
+                 |  |  |  |        |     |  +--| (80)
+                 |  |  |  |        |     |  |  +--Opacuincola_permutata
+                 |  |  |  |        |     +--| (100)
+                 |  |  |  |        |        +--Opacuincola_lisannea
+                 |  |  |  |     +--| (100)
+                 |  |  |  |     |  +--Rakiurapyrgus_cresswelli
+                 |  |  |  |  +--| (61)
+                 |  |  |  |  |  |     +--Hadopyrgus_ngataana
+                 |  |  |  |  |  |  +--| (76)
+                 |  |  |  |  |  |  |  +--Paxillostium_nanum
+                 |  |  |  |  |  +--| (90)
+                 |  |  |  |  |     |     +--Leptopyrgus_manneringi
+                 |  |  |  |  |     |  +--| (100)
+                 |  |  |  |  |     |  |  |  +--Leptopyrgus_melbourni
+                 |  |  |  |  |     |  |  +--| (99)
+                 |  |  |  |  |     |  |     +--Leptopyrgus_tainui
+                 |  |  |  |  |     +--| (90)
+                 |  |  |  |  |        |  +--Obtusopyrgus_alpinus
+                 |  |  |  |  |        +--| (99)
+                 |  |  |  |  |           +--Tongapyrgus_kohitatea
+                 |  |  |  +--| (99)
+                 |  |  |     |                          +--Fluviopupa_adkinsi
+                 |  |  |     |                       +--| (84)
+                 |  |  |     |                       |  |  +--Fluviopupa_bakeri
+                 |  |  |     |                       |  +--| (72)
+                 |  |  |     |                       |     +--Fluviopupa_torresiana
+                 |  |  |     |                    +--| (63)
+                 |  |  |     |                    |  |  +--Fluviopupa_brevior
+                 |  |  |     |                    |  +--| (57)
+                 |  |  |     |                    |     +--Fluviopupa_tangbunia
+                 |  |  |     |                 +--| (40)
+                 |  |  |     |                 |  +--Fluviopupa_pikinini
+                 |  |  |     |              +--| (91)
+                 |  |  |     |              |  |           +--Fluviopupa_freswota
+                 |  |  |     |              |  |        +--| (39)
+                 |  |  |     |              |  |        |  +--Fluviopupa_malekulana
+                 |  |  |     |              |  |     +--| (98)
+                 |  |  |     |              |  |     |  +--Fluviopupa_herminae
+                 |  |  |     |              |  |  +--| (65)
+                 |  |  |     |              |  |  |  +--Fluviopupa_pentecostata
+                 |  |  |     |              |  +--| (74)
+                 |  |  |     |              |     +--Fluviopupa_narii
+                 |  |  |     |           +--| (91)
+                 |  |  |     |           |  |                    +--Fluviopupa_bula
+                 |  |  |     |           |  |                 +--| (64)
+                 |  |  |     |           |  |                 |  |  +--Fluviopupa_derua
+                 |  |  |     |           |  |                 |  +--| (65)
+                 |  |  |     |           |  |                 |     |     +--Fluviopupa_forsteri
+                 |  |  |     |           |  |                 |     |  +--| (100)
+                 |  |  |     |           |  |                 |     |  |  +--Fluviopupa_tunuloa
+                 |  |  |     |           |  |                 |     +--| (96)
+                 |  |  |     |           |  |                 |        |  +--Fluviopupa_raradamu
+                 |  |  |     |           |  |                 |        +--| (93)
+                 |  |  |     |           |  |                 |           +--Fluviopupa_vakalevu
+                 |  |  |     |           |  |              +--| (65)
+                 |  |  |     |           |  |              |  +--Fluviopupa_vatukuca
+                 |  |  |     |           |  |           +--| (68)
+                 |  |  |     |           |  |           |  +--Fluviopupa_drau
+                 |  |  |     |           |  |        +--| (100)
+                 |  |  |     |           |  |        |  +--Fluviopupa_dumontdurvilli
+                 |  |  |     |           |  |     +--| (99)
+                 |  |  |     |           |  |     |  +--Fluviopupa_erromangoana
+                 |  |  |     |           |  |  +--| (98)
+                 |  |  |     |           |  |  |  |        +--Fluviopupa_daunivucu
+                 |  |  |     |           |  |  |  |     +--| (100)
+                 |  |  |     |           |  |  |  |     |  |           +--Fluviopupa_irinimeke
+                 |  |  |     |           |  |  |  |     |  |        +--| (81)
+                 |  |  |     |           |  |  |  |     |  |        |  |           +--Fluviopupa_lailai
+                 |  |  |     |           |  |  |  |     |  |        |  |        +--| (84)
+                 |  |  |     |           |  |  |  |     |  |        |  |        |  +--Fluviopupa_savuione
+                 |  |  |     |           |  |  |  |     |  |        |  |     +--| (90)
+                 |  |  |     |           |  |  |  |     |  |        |  |     |  +--Fluviopupa_nagodro
+                 |  |  |     |           |  |  |  |     |  |        |  |  +--| (99)
+                 |  |  |     |           |  |  |  |     |  |        |  |  |  +--Fluviopupa_vulavula
+                 |  |  |     |           |  |  |  |     |  |        |  +--| (97)
+                 |  |  |     |           |  |  |  |     |  |        |     +--Fluviopupa_mekeniyaqona
+                 |  |  |     |           |  |  |  |     |  |     +--| (85)
+                 |  |  |     |           |  |  |  |     |  |     |  +--Fluviopupa_mekewesi
+                 |  |  |     |           |  |  |  |     |  |  +--| (87)
+                 |  |  |     |           |  |  |  |     |  |  |  +--Fluviopupa_pupoidea
+                 |  |  |     |           |  |  |  |     |  +--| (98)
+                 |  |  |     |           |  |  |  |     |     +--Fluviopupa_vakamalolo
+                 |  |  |     |           |  |  |  |  +--| (98)
+                 |  |  |     |           |  |  |  |  |  +--Fluviopupa_dromodromo
+                 |  |  |     |           |  |  |  +--| (98)
+                 |  |  |     |           |  |  |     |     +--Fluviopupa_moolae
+                 |  |  |     |           |  |  |     |  +--| (100)
+                 |  |  |     |           |  |  |     |  |  |  +--Fluviopupa_namosi
+                 |  |  |     |           |  |  |     |  |  +--| (98)
+                 |  |  |     |           |  |  |     |  |     |  +--Fluviopupa_tasmani
+                 |  |  |     |           |  |  |     |  |     +--| (100)
+                 |  |  |     |           |  |  |     |  |        +--Fluviopupa_uka
+                 |  |  |     |           |  |  |     +--| (100)
+                 |  |  |     |           |  |  |        +--Fluviopupa_seasea
+                 |  |  |     |           |  +--| (94)
+                 |  |  |     |           |     +--Fluviopupa_riva
+                 |  |  |     |        +--| (92)
+                 |  |  |     |        |  |        +--Fluviopupa_espiritusantoana
+                 |  |  |     |        |  |     +--| (90)
+                 |  |  |     |        |  |     |  +--Fluviopupa_pascali
+                 |  |  |     |        |  |  +--| (100)
+                 |  |  |     |        |  |  |  |  +--Fluviopupa_rurutua
+                 |  |  |     |        |  |  |  +--| (91)
+                 |  |  |     |        |  |  |     +--Fluviopupa_tubuaia
+                 |  |  |     |        |  +--| (100)
+                 |  |  |     |        |     |  +--Fluviopupa_jeanyvesi
+                 |  |  |     |        |     +--| (100)
+                 |  |  |     |        |        +--Fluviopupa_raivavaeensis
+                 |  |  |     |     +--| (94)
+                 |  |  |     |     |  |     +--Fluviopupa_gracilis
+                 |  |  |     |     |  |  +--| (98)
+                 |  |  |     |     |  |  |  +--Fluviopupa_oscitans
+                 |  |  |     |     |  +--| (100)
+                 |  |  |     |     |     +--Fluviopupa_ramsayi
+                 |  |  |     |  +--| (100)
+                 |  |  |     |  |  +--Halopyrgus_pagodulus
+                 |  |  |     +--| (93)
+                 |  |  |        |  +--Halopyrgus_pupoides
+                 |  |  |        +--| (82)
+                 |  |  |           |              +--Potamopyrgus_antipodarum
+                 |  |  |           |           +--| (78)
+                 |  |  |           |           |  +--Potamopyrgus_doci
+                 |  |  |           |        +--| (79)
+                 |  |  |           |        |  +--Potamopyrgus_oppidanus
+                 |  |  |           |     +--| (77)
+                 |  |  |           |     |  |  +--Potamopyrgus_kaitunuparaoa
+                 |  |  |           |     |  +--| (94)
+                 |  |  |           |     |     +--Potamopyrgus_troglodytes
+                 |  |  |           |  +--| (83)
+                 |  |  |           |  |  +--Potamopyrgus_estuarinus
+                 |  |  |           +--| (86)
+                 |  |  |              |     +--Sororipyrgus_kutukutu
+                 |  |  |              |  +--| (100)
+                 |  |  |              |  |  +--Sororipyrgus_marshalli
+                 |  |  |              +--| (98)
+                 |  |  |                 +--Sororipyrgus_raki
+                 |  +--| (75)
+                 |     +--Pseudotricula_eberhardi
+              +--| (61)
+              |  |     +--Potamolithus_ribeirensis
+              |  |  +--| (83)
+              |  |  |  +--Potamolithus_simplex
+              |  +--| (100)
+              |     |           +--Potamolithus_agapetus
+              |     |        +--| (98)
+              |     |        |  +--Potamolithus_nelidae
+              |     |     +--| (100)
+              |     |     |  |  +--Potamolithus_buschii
+              |     |     |  +--| (99)
+              |     |     |     +--Potamolithus_supersulcatus
+              |     |  +--| (95)
+              |     |  |  +--Potamolithus_elenae
+              |     +--| (94)
+              |        |     +--Potamolithus_australis
+              |        |  +--| (99)
+              |        |  |  +--Potamolithus_santiagensis
+              |        +--| (95)
+              |           +--Potamolithus_nezibrus
+           +--| (100)
+           |  |              +--Caldicochlea_globosa
+           |  |           +--| (100)
+           |  |           |  +--Caldicochlea_harrisi
+           |  |        +--| (97)
+           |  |        |  |     +--Fonscochlea_accepta
+           |  |        |  |  +--| (100)
+           |  |        |  |  |  +--Fonscochlea_aquatica
+           |  |        |  +--| (97)
+           |  |        |     |  +--Fonscochlea_variabilis
+           |  |        |     +--| (100)
+           |  |        |        +--Fonscochlea_zeidleri
+           |  |     +--| (98)
+           |  |     |  |     +--Trochidrobia_punicea
+           |  |     |  |  +--| (100)
+           |  |     |  |  |  +--Trochidrobia_smithi
+           |  |     |  +--| (100)
+           |  |     |     +--Trochidrobia_minuta
+           |  |  +--| (96)
+           |  |  |  |                 +--Crosseana_crosseana
+           |  |  |  |              +--| (100)
+           |  |  |  |              |  +--Crosseana_fallax
+           |  |  |  |           +--| (100)
+           |  |  |  |           |  +--Crosseana_melanosoma
+           |  |  |  |        +--| (99)
+           |  |  |  |        |  +--Kanakyella_gentilsiana
+           |  |  |  |     +--| (57)
+           |  |  |  |     |  |           +--Hemistomia_cockerelli
+           |  |  |  |     |  |        +--| (100)
+           |  |  |  |     |  |        |  +--Hemistomia_fabrorum
+           |  |  |  |     |  |     +--| (99)
+           |  |  |  |     |  |     |  +--Hemistomia_nyo
+           |  |  |  |     |  |  +--| (100)
+           |  |  |  |     |  |  |  |        +--Hemistomia_eclima
+           |  |  |  |     |  |  |  |     +--| (100)
+           |  |  |  |     |  |  |  |     |  +--Hemistomia_minor
+           |  |  |  |     |  |  |  |  +--| (100)
+           |  |  |  |     |  |  |  |  |  +--Hemistomia_rusticorum
+           |  |  |  |     |  |  |  +--| (81)
+           |  |  |  |     |  |  |     |  +--Hemistomia_oxychila
+           |  |  |  |     |  |  |     +--| (57)
+           |  |  |  |     |  |  |        +--Hemistomia_winstonefi
+           |  |  |  |     |  +--| (66)
+           |  |  |  |     |     +--Novacaledonia_numee
+           |  |  |  |  +--| (85)
+           |  |  |  |  |  |  +--Leiorhagium_inplicatum
+           |  |  |  |  |  +--| (100)
+           |  |  |  |  |     |  +--Leiorhagium_kavuneva
+           |  |  |  |  |     +--| (99)
+           |  |  |  |  |        +--Leiorhagium_orokau
+           |  |  |  +--| (92)
+           |  |  |     +--Viriiella_touaouroua
+           |  +--| (89)
+           |     +--Fluvidona_orphana
+        +--| (96)
+        |  +-------Coxiella_striata
+     +--| (100)
+     |  +------------------------Hydrobia_acuta
++----| (100)
+|    +--------Crepidula_fornicata
+|
++-----------Melanella_acicula
+|
++-----------------------------------------------------------Aplysia_parvula
+
+
+Consensus tree in newick format: 
+
+((((((((((((Austropyrgus_angasi:0.0099771086,(((Austropyrgus_cooma:0.0097290990,((Austropyrgus_niger:0.0027080482,(Austropyrgus_simsonianus:0.0010235870,Austropyrgus_sparsus:0.0005132343)100:0.0034992272)100:0.0026186920,Austropyrgus_turbatus:0.0062811848)100:0.0035867511)99:0.0019564174,Austropyrgus_lochi:0.0073948060)97:0.0005631242,Austropyrgus_rectus:0.0064148185)97:0.0031565367)100:0.0046628895,(Austropyrgus_grampianensis:0.0116796104,Westrapyrgus_westralis:0.0177421517)100:0.0034768275)100:0.0078699828,(Insuladrobia_gemma:0.0093954631,((Insuladrobia_beaumonti:0.0057489960,Insuladrobia_flexicolumella:0.0000021217)100:0.0044443929,Insuladrobia_pusillior:0.0127904337)100:0.0086143780)100:0.0233334500)100:0.0246480560,(Posticobia_brazieri:0.0427531409,(Tatea_huonensis:0.0036972122,Tatea_rufilabris:0.0000020108)100:0.0663024510)98:0.0070960796)99:0.0200520075,((((Sulawesidrobia_abreui:0.0101509669,(((Sulawesidrobia_mahalonaensis:0.0085568745,Sulawesidrobia_yunusi:0.0147206100)100:0.0085585553,Sulawesidrobia_perempuan:0.0163500610)68:0.0035151492,Sulawesidrobia_soedjatmokoi:0.0164270390)96:0.0034511040)100:0.0108913421,(Sulawesidrobia_datar:0.0036319944,Sulawesidrobia_megalodon:0.0100853958)100:0.0372729024)97:0.0074632608,(((Sulawesidrobia_bonnei:0.0004500011,Sulawesidrobia_posoensis:0.0004351208)100:0.0021585118,Sulawesidrobia_kerajaan:0.0010136530)97:0.0011578125,(Sulawesidrobia_botak:0.0045754961,Sulawesidrobia_bulat:0.0061051041)97:0.0015083436)99:0.0119896390)93:0.0049103533,((Sulawesidrobia_anceps:0.0090902971,((((Sulawesidrobia_carsonae:0.0028131464,Sulawesidrobia_ehrlichi:0.0019657631)99:0.0015806393,Sulawesidrobia_crutzeni:0.0058037707)74:0.0005673168,Sulawesidrobia_wilsoni:0.0046051937)100:0.0058270793,Sulawesidrobia_dinersteini:0.0064009328)100:0.0040729861)98:0.0032591204,Sulawesidrobia_bicolor:0.0145181535)100:0.0099794848)100:0.0450834462)70:0.0114037954,(((Carnarvoncochlea_carnarvonensis:0.0281859532,((Conondalia_buzwilsoni:0.0471024257,((((((((Edgbastonia_acuminata:0.0029737335,(Edgbastonia_rugosa:0.0004887082,Edgbastonia_zeidlerorum:0.0028190013)99:0.0011165140)100:0.0184257429,Edgbastonia_chillagoensis:0.0256961662)72:0.0081724192,(((Edgbastonia_coreena:0.0015776637,Edgbastonia_edgbastonensis:0.0022288839)87:0.0082233162,Edgbastonia_hufferensis:0.0233902971)78:0.0024511612,Edgbastonia_pallida:0.0211750696)70:0.0033073578)63:0.0006178297,Edgbastonia_alanwillsi:0.0266631635)49:0.0008729089,(Edgbastonia_pagoda:0.0087132260,Edgbastonia_jesswisseae:0.0245072419)79:0.0062194164)55:0.0012776761,(Edgbastonia_colmani:0.0190026267,Edgbastonia_corrugata:0.0356319102)80:0.0059167399)81:0.0011615635,Edgbastonia_routhensis:0.0288474964)99:0.0060747745,Springvalia_isolata:0.0263623285)99:0.0075992275)79:0.0007677529,((Eulodrobia_carinata:0.0290101125,(Eulodrobia_eulo:0.0116630590,((Eulodrobia_fenshami:0.0031113413,Eulodrobia_bundoona:0.0020756398)100:0.0037922850,Eulodrobia_ovata:0.0163928605)97:0.0017508549)97:0.0086498769)100:0.0102396734,(Jardinella_thaanumi:0.0333707482,Jardinella_tumorosa:0.0285442321)100:0.0152764078)97:0.0057231760)75:0.0024563788)100:0.0188676672,((((((Catapyrgus_matapango:0.0073250987,Catapyrgus_jami:0.0204484918)100:0.0181726963,Meridiopyrgus_murihiku:0.0274245630)82:0.0031322289,((Opacuincola_delira:0.0150441242,Opacuincola_mete:0.0162604285)100:0.0051955857,(((Opacuincola_dulcinella:0.0059595516,((Opacuincola_johannstraussi:0.0018548869,Opacuincola_josefstraussi:0.0014390920)100:0.0041800807,(Opacuincola_ngatapuna:0.0008148370,Opacuincola_gretathunbergae:0.0031633631)100:0.0032283597)98:0.0011532633)98:0.0014967198,Opacuincola_permutata:0.0098439635)80:0.0018532071,Opacuincola_lisannea:0.0195382187)100:0.0126637501)100:0.0096099946)85:0.0022937203,Rakiurapyrgus_cresswelli:0.0273183837)100:0.0085932174,((Hadopyrgus_ngataana:0.0249559131,Paxillostium_nanum:0.0521989539)76:0.0067154215,((Leptopyrgus_manneringi:0.0245581100,(Leptopyrgus_melbourni:0.0127553255,Leptopyrgus_tainui:0.0135899790)99:0.0037064732)100:0.0075346621,(Obtusopyrgus_alpinus:0.0458394651,Tongapyrgus_kohitatea:0.0268769588)99:0.0060886275)90:0.0060479113)90:0.0044615576)61:0.0040245519,(((((((((Fluviopupa_adkinsi:0.0000025282,(Fluviopupa_bakeri:0.0004139899,Fluviopupa_torresiana:0.0006531686)72:0.0000027912)84:0.0000027912,(Fluviopupa_brevior:0.0020036929,Fluviopupa_tangbunia:0.0003147785)57:0.0006710282)63:0.0006622202,Fluviopupa_pikinini:0.0000025700)40:0.0000027912,((((Fluviopupa_freswota:0.0000025282,Fluviopupa_malekulana:0.0000025282)39:0.0000025282,Fluviopupa_herminae:0.0004178431)98:0.0038843333,Fluviopupa_pentecostata:0.0000025282)65:0.0003842905,Fluviopupa_narii:0.0113614339)74:0.0006932756)91:0.0081933810,(((((((Fluviopupa_bula:0.0006795926,(Fluviopupa_derua:0.0000025282,((Fluviopupa_forsteri:0.0013255097,Fluviopupa_tunuloa:0.0006145103)100:0.0036659359,(Fluviopupa_raradamu:0.0126548556,Fluviopupa_vakalevu:0.0075270092)93:0.0013575774)96:0.0041764443)65:0.0003291207)64:0.0000021959,Fluviopupa_vatukuca:0.0000025282)65:0.0016517105,Fluviopupa_drau:0.0001873711)68:0.0011772993,Fluviopupa_dumontdurvilli:0.0008531403)100:0.0052851769,Fluviopupa_erromangoana:0.0083004005)99:0.0005280398,(((Fluviopupa_daunivucu:0.0015190066,((((Fluviopupa_irinimeke:0.0013329947,((((Fluviopupa_lailai:0.0000025282,Fluviopupa_savuione:0.0000025282)84:0.0000025282,Fluviopupa_nagodro:0.0004120281)90:0.0000025282,Fluviopupa_vulavula:0.0008269118)99:0.0004109569,Fluviopupa_mekeniyaqona:0.0008500466)97:0.0004173704)81:0.0000027912,Fluviopupa_mekewesi:0.0000025282)85:0.0000027912,Fluviopupa_pupoidea:0.0009857200)87:0.0003455306,Fluviopupa_vakamalolo:0.0000025282)98:0.0008450024)100:0.0051799072,Fluviopupa_dromodromo:0.0068582016)98:0.0012954152,((Fluviopupa_moolae:0.0004378599,(Fluviopupa_namosi:0.0003411091,(Fluviopupa_tasmani:0.0017025029,Fluviopupa_uka:0.0011283886)100:0.0007494422)98:0.0003398916)100:0.0077221351,Fluviopupa_seasea:0.0041052090)100:0.0033300687)98:0.0010952977)98:0.0029000552,Fluviopupa_riva:0.0035867068)94:0.0016910301)91:0.0069433306,(((Fluviopupa_espiritusantoana:0.0028430351,Fluviopupa_pascali:0.0023275459)90:0.0013427913,(Fluviopupa_rurutua:0.0007057842,Fluviopupa_tubuaia:0.0009711469)91:0.0003535137)100:0.0095440050,(Fluviopupa_jeanyvesi:0.0034920777,Fluviopupa_raivavaeensis:0.0039944754)100:0.0046269722)100:0.0097682003)92:0.0049310066,((Fluviopupa_gracilis:0.0013480260,Fluviopupa_oscitans:0.0032966011)98:0.0009830472,Fluviopupa_ramsayi:0.0017178493)100:0.0117985109)94:0.0082161054,Halopyrgus_pagodulus:0.0329544334)100:0.0229598033,(Halopyrgus_pupoides:0.0219684936,(((((Potamopyrgus_antipodarum:0.0024616655,Potamopyrgus_doci:0.0000025700)78:0.0007950898,Potamopyrgus_oppidanus:0.0031694603)79:0.0056762605,(Potamopyrgus_kaitunuparaoa:0.0067662078,Potamopyrgus_troglodytes:0.0036313325)94:0.0057838675)77:0.0083288004,Potamopyrgus_estuarinus:0.0101020095)83:0.0097517969,((Sororipyrgus_kutukutu:0.0144997428,Sororipyrgus_marshalli:0.0190286026)100:0.0055321772,Sororipyrgus_raki:0.0232949255)98:0.0070666263)86:0.0104177170)82:0.0098982659)93:0.0033505794)99:0.0135528387)69:0.0030349766,Pseudotricula_eberhardi:0.0754627514)75:0.0024442315)59:0.0037786583,((Potamolithus_ribeirensis:0.0298787333,Potamolithus_simplex:0.0182822711)83:0.0001353565,((((Potamolithus_agapetus:0.0151954238,Potamolithus_nelidae:0.0242983701)98:0.0027290958,(Potamolithus_buschii:0.0127424251,Potamolithus_supersulcatus:0.0167107387)99:0.0025756324)100:0.0072209505,Potamolithus_elenae:0.0116167619)95:0.0022339375,((Potamolithus_australis:0.0068422290,Potamolithus_santiagensis:0.0223343227)99:0.0046942947,Potamolithus_nezibrus:0.0174713109)95:0.0029178356)94:0.0033356900)100:0.0131168397)61:0.0053324528,(((((Caldicochlea_globosa:0.0135116697,Caldicochlea_harrisi:0.0208459248)100:0.0239755766,((Fonscochlea_accepta:0.0060364029,Fonscochlea_aquatica:0.0041428899)100:0.0194828560,(Fonscochlea_variabilis:0.0231744853,Fonscochlea_zeidleri:0.0296404519)100:0.0244488502)97:0.0051790446)97:0.0059567142,((Trochidrobia_punicea:0.0351756166,Trochidrobia_smithi:0.0166219972)100:0.0030185160,Trochidrobia_minuta:0.0290379930)100:0.0166602734)98:0.0094898493,((((((Crosseana_crosseana:0.0190480888,Crosseana_fallax:0.0136405205)100:0.0165352073,Crosseana_melanosoma:0.0299672309)100:0.0167953045,Kanakyella_gentilsiana:0.0639259447)99:0.0068517448,((((Hemistomia_cockerelli:0.0138923551,Hemistomia_fabrorum:0.0090486299)100:0.0077144674,Hemistomia_nyo:0.0208675896)99:0.0088063806,(((Hemistomia_eclima:0.0128459505,Hemistomia_minor:0.0079380211)100:0.0084378041,Hemistomia_rusticorum:0.0254018638)100:0.0030474091,(Hemistomia_oxychila:0.0414591701,Hemistomia_winstonefi:0.0170957604)57:0.0034295985)81:0.0046070188)100:0.0132905618,Novacaledonia_numee:0.0493100688)66:0.0044410507)57:0.0026501047,(Leiorhagium_inplicatum:0.0193419026,(Leiorhagium_kavuneva:0.0292936086,Leiorhagium_orokau:0.0216161293)99:0.0053723950)100:0.0390228989)85:0.0029857565,Viriiella_touaouroua:0.0532775885)92:0.0035035973)96:0.0090979971,Fluvidona_orphana:0.0448476314)89:0.0082912594)100:0.0551108223,Coxiella_striata:0.1761999899)96:0.0151940212,Hydrobia_acuta:0.5388813045)100:0.0583388910,Crepidula_fornicata:0.1905942341)100:0.1237947593,Melanella_acicula:0.2514389270,Aplysia_parvula:1.2527199413);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 02:03:44 2026
+Total CPU time used: 711.413347 seconds (0h:11m:51s)
+Total wall-clock time used: 721.783592 seconds (0h:12m:1s)
+

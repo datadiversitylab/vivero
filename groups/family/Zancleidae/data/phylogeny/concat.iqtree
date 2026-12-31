@@ -1,0 +1,220 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 16 taxa with 5 partitions and 4979 total sites (50.4205% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	9	311	49	19	260	260	16S.fasta
+   2	DNA	7	1569	72	26	1435	1435	18S.fasta
+   3	DNA	7	2300	60	20	2188	2188	28S.fasta
+   4	DNA	13	413	148	96	278	278	COI.fasta
+   5	DNA	11	386	53	8	299	299	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2+F+R2:16S.fasta,TN+F+I:18S.fasta,TN+F+I:28S.fasta,GTR+F+I+G4:COI.fasta,F81:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2+F+R2          -781.939    1581.878 + 3.01e-314    1582.476 + 3.23e-314    1615.536 + 1.48e-323
+   2  TN+F+I            -2983.535    5981.070 + 3.01e-314    5981.142 + 3.23e-314    6018.577 + 1.48e-323
+   3  TN+F+I            -3902.080    7818.160 + 3.01e-314    7818.208 + 3.23e-314    7858.344 + 1.48e-323
+   4  GTR+F+I+G4        -2081.615    4185.231 + 3.01e-314    4185.889 + 3.23e-314    4229.489 + 1.48e-323
+   5  F81               -1020.023    2042.047 + 3.01e-314    2042.057 + 3.23e-314    2046.003 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F+R2      1.3576  TIM2{18.7211,32.5273,99.9987}+F{0.262986,0.186872,0.222585,0.327557}+R2{0.941436,0.283994,0.0585639,12.51}
+   2  TN+F+I         0.3531  TN{2.15247,6.27698}+F{0.273454,0.195713,0.262646,0.268186}+I{0.759374}
+   3  TN+F+I         0.1851  TN{2.82484,5.83128}+F{0.282954,0.202364,0.275353,0.239328}+I{0.821788}
+   4  GTR+F+I+G4     7.5302  GTR{0.0001,2.72612,15.6425,0.0001,32.6556}+F{0.312776,0.20269,0.247262,0.237272}+I{0.461904}+G4{0.41379}
+   5  F81+F          1.2099  F81+F{0.251797,0.234789,0.242215,0.2712}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -10761.6661 (s.e. 162.4578)
+Unconstrained log-likelihood (without tree): -11914.3396
+Number of free parameters (#branches + #model parameters): 66
+Akaike information criterion (AIC) score: 21655.3322
+Corrected Akaike information criterion (AICc) score: 21657.1327
+Bayesian information criterion (BIC) score: 22085.1892
+
+Marginal log-likelihood of the tree: -13955.8228
+Marginal Akaike information criterion (mAIC) score: 28043.6457
+
+Total tree length (sum of branch lengths): 0.4244
+Sum of internal branch lengths: 0.0610 (14.3732% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Sertularia_cupressina' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                  +--Zanclea_alba
+               +--| (34)
+               |  |           +--Zanclea_costata
+               |  |        +--| (71)
+               |  |        |  |  +--Zanclea_implexa
+               |  |        |  +--| (66)
+               |  |        |     +--Zanclea_sessilis
+               |  |     +--| (41)
+               |  |     |  +--Zanclea_giancarloi
+               |  |  +--| (43)
+               |  |  |  |  +--Zanclea_gallii
+               |  |  |  +--| (92)
+               |  |  |     +--Zanclea_sango
+               |  +**| (34)
+               |     +--Zanclea_tipis
+            +--| (27)
+            |  +--Zanclea_prolifera
+     +------| (97)
+     |      |     +----Apatizanclea_divergens
+     |      |  +--| (84)
+     |      |  |  +--Apatizanclea_mayeri
+     |      +--| (34)
+     |         |  +--Halocoryne_epizoica
+     |         +--| (91)
+     |            +--------Halocoryne_protecta
++----| (76)
+|    +-------Hydractinia_symbiolongicarpus
+|
++------------------------Hydra_vulgaris
+|
++-----------------------------------------------------------Sertularia_cupressina
+
+Tree in newick format:
+
+(((((Zanclea_alba:0.0016506524,((((Zanclea_costata:0.0045070242,(Zanclea_implexa:0.0038538982,Zanclea_sessilis:0.0035837512)66:0.0025622339)71:0.0029067652,Zanclea_giancarloi:0.0051816087)41:0.0009154932,(Zanclea_gallii:0.0049109189,Zanclea_sango:0.0027750225)92:0.0044436439)43:0.0015905307,Zanclea_tipis:0.0087191051)34:0.0000385537)34:0.0011964765,Zanclea_prolifera:0.0104039376)27:0.0004182982,((Apatizanclea_divergens:0.0158586283,Apatizanclea_mayeri:0.0089175959)84:0.0039389473,(Halocoryne_epizoica:0.0106112797,Halocoryne_protecta:0.0261841565)91:0.0075743675)34:0.0008138671)97:0.0205126540,Hydractinia_symbiolongicarpus:0.0222967058)76:0.0140902611,Hydra_vulgaris:0.0698731757,Sertularia_cupressina:0.1640871388);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -10761.667244
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                  +--Zanclea_alba
+               +--| (34)
+               |  |           +--Zanclea_costata
+               |  |        +--| (71)
+               |  |        |  |  +--Zanclea_implexa
+               |  |        |  +--| (66)
+               |  |        |     +--Zanclea_sessilis
+               |  |     +--| (41)
+               |  |     |  +--Zanclea_giancarloi
+               |  |  +--| (43)
+               |  |  |  |  +--Zanclea_gallii
+               |  |  |  +--| (92)
+               |  |  |     +--Zanclea_sango
+               |  +--| (34)
+               |     +--Zanclea_tipis
+            +--| (27)
+            |  +--Zanclea_prolifera
+     +------| (97)
+     |      |     +----Apatizanclea_divergens
+     |      |  +--| (84)
+     |      |  |  +--Apatizanclea_mayeri
+     |      +--| (34)
+     |         |  +--Halocoryne_epizoica
+     |         +--| (91)
+     |            +--------Halocoryne_protecta
++----| (76)
+|    +-------Hydractinia_symbiolongicarpus
+|
++------------------------Hydra_vulgaris
+|
++-----------------------------------------------------------Sertularia_cupressina
+
+
+Consensus tree in newick format: 
+
+(((((Zanclea_alba:0.0016383017,((((Zanclea_costata:0.0045309860,(Zanclea_implexa:0.0038558116,Zanclea_sessilis:0.0035804913)66:0.0025833377)71:0.0028909265,Zanclea_giancarloi:0.0051819646)41:0.0009071406,(Zanclea_gallii:0.0049104546,Zanclea_sango:0.0027749387)92:0.0044459074)43:0.0015597054,Zanclea_tipis:0.0087276006)34:0.0001200066)34:0.0012357589,Zanclea_prolifera:0.0103813349)27:0.0002998728,((Apatizanclea_divergens:0.0158582091,Apatizanclea_mayeri:0.0089142449)84:0.0039418063,(Halocoryne_epizoica:0.0106107907,Halocoryne_protecta:0.0261786411)91:0.0075716621)34:0.0008128199)97:0.0206133142,Hydractinia_symbiolongicarpus:0.0222666486)76:0.0141095152,Hydra_vulgaris:0.0698497589,Sertularia_cupressina:0.1641005987);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 02:06:59 2026
+Total CPU time used: 5.679967 seconds (0h:0m:5s)
+Total wall-clock time used: 5.798442125 seconds (0h:0m:5s)
+

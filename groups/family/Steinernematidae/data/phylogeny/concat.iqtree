@@ -1,0 +1,464 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 77 taxa with 5 partitions and 3402 total sites (47.679% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	35	257	112	52	91	91	12S.fasta
+   2	DNA	26	1373	595	281	728	728	18S.fasta
+   3	DNA	47	714	488	286	262	262	28S.fasta
+   4	DNA	41	526	346	198	226	226	COI.fasta
+   5	DNA	70	532	478	336	71	71	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM3u+F+R2:12S.fasta,TIM2+F+R2:18S.fasta,TIM3+F+R3:28S.fasta,TIM+F+I+R3:COI.fasta,TIM3+I+R3:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM3u+F+R2        -1796.003    3608.006 + 3.03e-314    3608.587 + 3.23e-314    3636.399 + 1.48e-323
+   2  TIM2+F+R2         -7560.517   15139.034 + 3.03e-314   15139.166 + 3.23e-314   15186.057 + 1.48e-323
+   3  TIM3+F+R3         -6843.799   13709.598 + 3.03e-314   13709.974 + 3.23e-314   13759.877 + 1.48e-323
+   4  TIM+F+I+R3        -6734.613   13493.226 + 3.03e-314   13493.835 + 3.23e-314   13544.410 + 1.48e-323
+   5  TIM3+I+R3         -8261.954   16541.908 + 3.03e-314   16542.252 + 3.23e-314   16580.397 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM3u+F+R2     0.7983  TPM3u{0.449866,2.00644}+F{0.36831,0.136195,0.218493,0.277002}+R2{0.904287,0.562339,0.0957131,5.13497}
+   2  TIM2+F+R2      0.3634  TIM2{1.37961,2.23454,3.82059}+F{0.27786,0.203225,0.258878,0.260037}+R2{0.848078,0.52927,0.151922,3.62776}
+   3  TIM3+F+R3      0.6658  TIM3{0.640439,1.91525,3.59634}+F{0.273033,0.192968,0.300359,0.233641}+R3{0.461319,0.149608,0.45657,1.13375,0.0821114,5.03397}
+   4  TIM+F+I+R3     3.0923  TIM{14.7502,3.47768,7.5292}+F{0.25298,0.165118,0.206621,0.375281}+I{0.26015}+R3{0.437381,0.110988,0.191363,1.51427,0.111107,5.95537}
+   5  TIM3+F+I+R3    1.1204  TIM3{1.04458,1.88741,2.94154}+F{0.255679,0.201042,0.258935,0.284343}+I{0.0859947}+R3{0.478864,0.570643,0.375912,1.28417,0.059229,4.11967}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -31056.3109 (s.e. 557.1588)
+Unconstrained log-likelihood (without tree): -18863.1573
+Number of free parameters (#branches + #model parameters): 202
+Akaike information criterion (AIC) score: 62516.6217
+Corrected Akaike information criterion (AICc) score: 62542.2585
+Bayesian information criterion (BIC) score: 63755.3097
+
+Marginal log-likelihood of the tree: -35290.6932
+Marginal Akaike information criterion (mAIC) score: 70985.3864
+
+Total tree length (sum of branch lengths): 5.1843
+Sum of internal branch lengths: 1.1544 (22.2667% of tree length)
+
+WARNING: 3 near-zero internal branches (<0.0003) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Plectus_murrayi' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                 +--Steinernema_abbasi
+                              +--| (100)
+                              |  +--Steinernema_yirgalemense
+                           +--| (74)
+                           |  |     +--Steinernema_bicornutum
+                           |  |  +--| (100)
+                           |  |  |  +--Steinernema_ceratophorum
+                           |  +--| (83)
+                           |     +-----Steinernema_pakistanense
+                        +--| (100)
+                        |  +--Steinernema_riobrave
+                     +--| (70)
+                     |  |        +--Steinernema_carpocapsae
+                     |  |     +--| (74)
+                     |  |     |  |     +--Steinernema_surkhetense
+                     |  |     |  |  +--| (72)
+                     |  |     |  |  |  +--Steinernema_backanense
+                     |  |     |  +**| (45)
+                     |  |     |     +--Steinernema_sasonense
+                     |  |  +--| (49)
+                     |  |  |  |        +--Steinernema_huense
+                     |  |  |  |     +--| (92)
+                     |  |  |  |     |  +--Steinernema_cumgarense
+                     |  |  |  |  +--| (94)
+                     |  |  |  |  |  |  +--Steinernema_tami
+                     |  |  |  |  |  +--| (100)
+                     |  |  |  |  |     +**Steinernema_minutum
+                     |  |  |  +--| (97)
+                     |  |  |     +--Steinernema_eapokense
+                     |  +--| (96)
+                     |     +--Steinernema_cameroonense
+                  +--| (67)
+                  |  |                       +--Steinernema_apuliae
+                  |  |                    +--| (62)
+                  |  |                    |  +--Steinernema_boemarei
+                  |  |                 +--| (89)
+                  |  |                 |  |  +--Steinernema_arenarium
+                  |  |                 |  +--| (99)
+                  |  |                 |     +--Steinernema_vulcanicum
+                  |  |              +--| (61)
+                  |  |              |  |  +--Steinernema_cubanum
+                  |  |              |  +--| (100)
+                  |  |              |     +--Steinernema_glaseri
+                  |  |           +--| (74)
+                  |  |           |  |              +--Steinernema_hermaphroditum
+                  |  |           |  |           +--| (91)
+                  |  |           |  |           |  +--Steinernema_innovationi
+                  |  |           |  |        +--| (87)
+                  |  |           |  |        |  +----------Steinernema_lamjungense
+                  |  |           |  |     +--| (87)
+                  |  |           |  |     |  +--Steinernema_taiwanensis
+                  |  |           |  |  +--| (68)
+                  |  |           |  |  |  +--Steinernema_longicaudum
+                  |  |           |  +--| (62)
+                  |  |           |     |        +--Steinernema_karii
+                  |  |           |     |     +--| (97)
+                  |  |           |     |     |  +**Steinernema_loci
+                  |  |           |     |  +--| (99)
+                  |  |           |     |  |  +--Steinernema_indicum
+                  |  |           |     +--| (85)
+                  |  |           |        +--Steinernema_khoisanae
+                  |  |        +--| (99)
+                  |  |        |  |  +--Steinernema_diaprepesi
+                  |  |        |  +--| (75)
+                  |  |        |     +--Steinernema_puertoricense
+                  |  |     +--| (64)
+                  |  |     |  |        +--Steinernema_costaricense
+                  |  |     |  |     +--| (93)
+                  |  |     |  |     |  +--Steinernema_scarabaei
+                  |  |     |  |  +--| (61)
+                  |  |     |  |  |  |                          +--Steinernema_feltiae
+                  |  |     |  |  |  |                       +--| (99)
+                  |  |     |  |  |  |                       |  +--Steinernema_puntauvense
+                  |  |     |  |  |  |                    +--| (68)
+                  |  |     |  |  |  |                    |  |     +**Steinernema_jollieti
+                  |  |     |  |  |  |                    |  |  +--| (90)
+                  |  |     |  |  |  |                    |  |  |  |  +--Steinernema_akhursti
+                  |  |     |  |  |  |                    |  |  |  +--| (61)
+                  |  |     |  |  |  |                    |  |  |     +--Steinernema_hebeiense
+                  |  |     |  |  |  |                    |  +--| (86)
+                  |  |     |  |  |  |                    |     +----------Steinernema_cholashanense
+                  |  |     |  |  |  |                 +--| (81)
+                  |  |     |  |  |  |                 |  +--Steinernema_weiseri
+                  |  |     |  |  |  |              +--| (84)
+                  |  |     |  |  |  |              |  |  +--Steinernema_litorale
+                  |  |     |  |  |  |              |  +--| (90)
+                  |  |     |  |  |  |              |     |  +--Steinernema_citrae
+                  |  |     |  |  |  |              |     +--| (90)
+                  |  |     |  |  |  |              |        +**Steinernema_nguyeni
+                  |  |     |  |  |  |           +--| (20)
+                  |  |     |  |  |  |           |  +--Steinernema_oregonense
+                  |  |     |  |  |  |        +--| (20)
+                  |  |     |  |  |  |        |  |     +--Steinernema_kraussei
+                  |  |     |  |  |  |        |  |  +--| (100)
+                  |  |     |  |  |  |        |  |  |  +--Steinernema_silvaticum
+                  |  |     |  |  |  |        |  +--| (89)
+                  |  |     |  |  |  |        |     +**Steinernema_xinbinense
+                  |  |     |  |  |  |     +--| (87)
+                  |  |     |  |  |  |     |  +--Steinernema_tielingense
+                  |  |     |  |  |  |  +--| (88)
+                  |  |     |  |  |  |  |  +--Steinernema_texanum
+                  |  |     |  |  |  +--| (66)
+                  |  |     |  |  |     |  +--Steinernema_kushidai
+                  |  |     |  |  |     +--| (76)
+                  |  |     |  |  |        +--Steinernema_australe
+                  |  |     |  +--| (58)
+                  |  |     |     |  +--Steinernema_sangi
+                  |  |     |     +--| (75)
+                  |  |     |        +--Steinernema_populi
+                  |  |  +--| (86)
+                  |  |  |  |           +**Steinernema_nyetense
+                  |  |  |  |        +--| (100)
+                  |  |  |  |        |  +--Steinernema_bertusi
+                  |  |  |  |     +--| (97)
+                  |  |  |  |     |  +--Steinernema_sacchari
+                  |  |  |  |  +--| (100)
+                  |  |  |  |  |  +**Steinernema_fabii
+                  |  |  |  +--| (94)
+                  |  |  |     +--Steinernema_unicornum
+                  |  +**| (54)
+                  |     |     +--Steinernema_rarum
+                  |     |  +--| (88)
+                  |     |  |  +--Steinernema_borjomiense
+                  |     +--| (83)
+                  |        +--Steinernema_neocurtillae
+               +--| (97)
+               |  |  +--Steinernema_affine
+               |  +--| (99)
+               |     |  +--Steinernema_intermedium
+               |     +--| (73)
+               |        |  +--Steinernema_poinari
+               |        +**| (60)
+               |           +**Steinernema_thesami
+         +-----| (100)
+         |     |  +--Steinernema_monticolum
+         |     +--| (97)
+         |        |    +**Steinernema_scapterisci
+         |        +----| (97)
+         |             +-----------Steinernema_siamkayai
+      +--| (97)
+      |  |    +--------------------------------------------Sarcophaga_crassipalpis
+      |  +----| (90)
+      |       |  +---------------Oscheius_tipulae
+      |       +--| (90)
+      |          +----------------Mikenema_lamothei
++-----| (100)
+|     |  +----Acrobeloides_bodenheimeri
+|     +--| (99)
+|        +----------------Mesocriconema_xenoplax
+|
++---------------------Enterobius_vermicularis
+|
++------Plectus_murrayi
+
+Tree in newick format:
+
+((((((((((Steinernema_abbasi:0.0391686886,Steinernema_yirgalemense:0.0246388866)100:0.0235849990,((Steinernema_bicornutum:0.0322954656,Steinernema_ceratophorum:0.0269122265)100:0.0186752978,Steinernema_pakistanense:0.1005284864)83:0.0043998944)74:0.0041370920,Steinernema_riobrave:0.0611605547)100:0.0143581989,(((Steinernema_carpocapsae:0.0298916476,((Steinernema_surkhetense:0.0212065653,Steinernema_backanense:0.0091472731)72:0.0016000813,Steinernema_sasonense:0.0120084435)45:0.0000021156)74:0.0089185630,(((Steinernema_huense:0.0046012490,Steinernema_cumgarense:0.0125755484)92:0.0025506712,(Steinernema_tami:0.0506804484,Steinernema_minutum:0.0000026467)100:0.0310007512)94:0.0014875868,Steinernema_eapokense:0.0031517882)97:0.0113743845)49:0.0096068092,Steinernema_cameroonense:0.0153584797)96:0.0162563248)70:0.0060628002,((((((((Steinernema_apuliae:0.0323559107,Steinernema_boemarei:0.0160738520)62:0.0021818971,(Steinernema_arenarium:0.0033463033,Steinernema_vulcanicum:0.0067199159)99:0.0083102486)89:0.0038024919,(Steinernema_cubanum:0.0140041807,Steinernema_glaseri:0.0049265022)100:0.0149860607)61:0.0032116245,(((((Steinernema_hermaphroditum:0.0043392301,Steinernema_innovationi:0.0387718597)91:0.0033381027,Steinernema_lamjungense:0.1833441274)87:0.0042572756,Steinernema_taiwanensis:0.0069332839)87:0.0039055334,Steinernema_longicaudum:0.0144365317)68:0.0053256243,(((Steinernema_karii:0.0163362388,Steinernema_loci:0.0000021339)97:0.0026590143,Steinernema_indicum:0.0104848098)99:0.0068856596,Steinernema_khoisanae:0.0178852730)85:0.0060753400)62:0.0031413437)74:0.0030104037,(Steinernema_diaprepesi:0.0235011900,Steinernema_puertoricense:0.0129197397)75:0.0011235324)99:0.0161457013,(((Steinernema_costaricense:0.0264258611,Steinernema_scarabaei:0.0193777473)93:0.0145849623,(((((((((Steinernema_feltiae:0.0139756058,Steinernema_puntauvense:0.0112654935)99:0.0133541574,((Steinernema_jollieti:0.0000021828,(Steinernema_akhursti:0.0346668387,Steinernema_hebeiense:0.0509435590)61:0.0019689599)90:0.0204369213,Steinernema_cholashanense:0.1862760166)86:0.0336247158)68:0.0037804196,Steinernema_weiseri:0.0182752149)81:0.0032580114,(Steinernema_litorale:0.0321231564,(Steinernema_citrae:0.0141224380,Steinernema_nguyeni:0.0000020374)90:0.0163822612)90:0.0328193948)84:0.0044784241,Steinernema_oregonense:0.0191654307)20:0.0015430814,((Steinernema_kraussei:0.0080821808,Steinernema_silvaticum:0.0315960951)100:0.0068635697,Steinernema_xinbinense:0.0000022866)89:0.0046097254)20:0.0008022116,Steinernema_tielingense:0.0014859615)87:0.0035742280,Steinernema_texanum:0.0407238668)88:0.0064317541,(Steinernema_kushidai:0.0078921984,Steinernema_australe:0.0169433750)76:0.0154366803)66:0.0035887880)61:0.0039530664,(Steinernema_sangi:0.0146229114,Steinernema_populi:0.0194534951)75:0.0063917041)58:0.0034520693)64:0.0022772684,((((Steinernema_nyetense:0.0000024991,Steinernema_bertusi:0.0048750054)100:0.0074531281,Steinernema_sacchari:0.0025237485)97:0.0036746627,Steinernema_fabii:0.0000020453)100:0.0188768226,Steinernema_unicornum:0.0245048153)94:0.0071340202)86:0.0048445300,((Steinernema_rarum:0.0618622370,Steinernema_borjomiense:0.0232356694)88:0.0036698313,Steinernema_neocurtillae:0.0237470203)83:0.0116440454)54:0.0000024552)67:0.0084951201,(Steinernema_affine:0.0300184758,(Steinernema_intermedium:0.0016748294,(Steinernema_poinari:0.0215413437,Steinernema_thesami:0.0000010132)60:0.0000022631)73:0.0038809820)99:0.0403881625)97:0.0400151195,(Steinernema_monticolum:0.0092722977,(Steinernema_scapterisci:0.0000020750,Steinernema_siamkayai:0.2111587263)97:0.0864842358)97:0.0518057021)100:0.1065165698,(Sarcophaga_crassipalpis:0.7635390376,(Oscheius_tipulae:0.2673851668,Mikenema_lamothei:0.2991077943)90:0.0150181071)90:0.0844925055)97:0.0503733971,(Acrobeloides_bodenheimeri:0.0862844463,Mesocriconema_xenoplax:0.2848668834)99:0.0631977626)100:0.1004142695,Enterobius_vermicularis:0.3782571756,Plectus_murrayi:0.1189300118);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -31056.854250
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                 +--Steinernema_abbasi
+                              +--| (100)
+                              |  +--Steinernema_yirgalemense
+                           +--| (74)
+                           |  |     +--Steinernema_bicornutum
+                           |  |  +--| (100)
+                           |  |  |  +--Steinernema_ceratophorum
+                           |  +--| (83)
+                           |     +-----Steinernema_pakistanense
+                        +--| (100)
+                        |  +--Steinernema_riobrave
+                     +--| (70)
+                     |  |        +--Steinernema_carpocapsae
+                     |  |     +--| (74)
+                     |  |     |  |     +--Steinernema_surkhetense
+                     |  |     |  |  +--| (72)
+                     |  |     |  |  |  +--Steinernema_backanense
+                     |  |     |  +--| (45)
+                     |  |     |     +--Steinernema_sasonense
+                     |  |  +--| (49)
+                     |  |  |  |        +--Steinernema_huense
+                     |  |  |  |     +--| (92)
+                     |  |  |  |     |  +--Steinernema_cumgarense
+                     |  |  |  |  +--| (94)
+                     |  |  |  |  |  |  +--Steinernema_tami
+                     |  |  |  |  |  +--| (100)
+                     |  |  |  |  |     +--Steinernema_minutum
+                     |  |  |  +--| (97)
+                     |  |  |     +--Steinernema_eapokense
+                     |  +--| (96)
+                     |     +--Steinernema_cameroonense
+                  +--| (67)
+                  |  |                       +--Steinernema_apuliae
+                  |  |                    +--| (62)
+                  |  |                    |  +--Steinernema_boemarei
+                  |  |                 +--| (89)
+                  |  |                 |  |  +--Steinernema_arenarium
+                  |  |                 |  +--| (99)
+                  |  |                 |     +--Steinernema_vulcanicum
+                  |  |              +--| (61)
+                  |  |              |  |  +--Steinernema_cubanum
+                  |  |              |  +--| (100)
+                  |  |              |     +--Steinernema_glaseri
+                  |  |           +--| (74)
+                  |  |           |  |              +--Steinernema_hermaphroditum
+                  |  |           |  |           +--| (91)
+                  |  |           |  |           |  +--Steinernema_innovationi
+                  |  |           |  |        +--| (87)
+                  |  |           |  |        |  +----------Steinernema_lamjungense
+                  |  |           |  |     +--| (87)
+                  |  |           |  |     |  +--Steinernema_taiwanensis
+                  |  |           |  |  +--| (68)
+                  |  |           |  |  |  +--Steinernema_longicaudum
+                  |  |           |  +--| (62)
+                  |  |           |     |        +--Steinernema_karii
+                  |  |           |     |     +--| (97)
+                  |  |           |     |     |  +--Steinernema_loci
+                  |  |           |     |  +--| (99)
+                  |  |           |     |  |  +--Steinernema_indicum
+                  |  |           |     +--| (85)
+                  |  |           |        +--Steinernema_khoisanae
+                  |  |        +--| (99)
+                  |  |        |  |  +--Steinernema_diaprepesi
+                  |  |        |  +--| (75)
+                  |  |        |     +--Steinernema_puertoricense
+                  |  |     +--| (64)
+                  |  |     |  |        +--Steinernema_costaricense
+                  |  |     |  |     +--| (93)
+                  |  |     |  |     |  +--Steinernema_scarabaei
+                  |  |     |  |  +--| (61)
+                  |  |     |  |  |  |                    +--Steinernema_feltiae
+                  |  |     |  |  |  |                 +--| (99)
+                  |  |     |  |  |  |                 |  +--Steinernema_puntauvense
+                  |  |     |  |  |  |              +--| (68)
+                  |  |     |  |  |  |              |  |     +--Steinernema_jollieti
+                  |  |     |  |  |  |              |  |  +--| (90)
+                  |  |     |  |  |  |              |  |  |  |  +--Steinernema_akhursti
+                  |  |     |  |  |  |              |  |  |  +--| (61)
+                  |  |     |  |  |  |              |  |  |     +--Steinernema_hebeiense
+                  |  |     |  |  |  |              |  +--| (86)
+                  |  |     |  |  |  |              |     +----------Steinernema_cholashanense
+                  |  |     |  |  |  |           +--| (81)
+                  |  |     |  |  |  |           |  +--Steinernema_weiseri
+                  |  |     |  |  |  |        +--| (84)
+                  |  |     |  |  |  |        |  |  +--Steinernema_litorale
+                  |  |     |  |  |  |        |  +--| (90)
+                  |  |     |  |  |  |        |     |  +--Steinernema_citrae
+                  |  |     |  |  |  |        |     +--| (90)
+                  |  |     |  |  |  |        |        +--Steinernema_nguyeni
+                  |  |     |  |  |  |     +--| (87)
+                  |  |     |  |  |  |     |  |        +--Steinernema_kraussei
+                  |  |     |  |  |  |     |  |     +--| (100)
+                  |  |     |  |  |  |     |  |     |  +--Steinernema_silvaticum
+                  |  |     |  |  |  |     |  |  +--| (89)
+                  |  |     |  |  |  |     |  |  |  +--Steinernema_xinbinense
+                  |  |     |  |  |  |     |  +--| (42)
+                  |  |     |  |  |  |     |     |  +--Steinernema_oregonense
+                  |  |     |  |  |  |     |     +--| (52)
+                  |  |     |  |  |  |     |        +--Steinernema_tielingense
+                  |  |     |  |  |  |  +--| (88)
+                  |  |     |  |  |  |  |  +--Steinernema_texanum
+                  |  |     |  |  |  +--| (66)
+                  |  |     |  |  |     |  +--Steinernema_kushidai
+                  |  |     |  |  |     +--| (76)
+                  |  |     |  |  |        +--Steinernema_australe
+                  |  |     |  +--| (58)
+                  |  |     |     |  +--Steinernema_sangi
+                  |  |     |     +--| (75)
+                  |  |     |        +--Steinernema_populi
+                  |  |  +--| (86)
+                  |  |  |  |           +--Steinernema_nyetense
+                  |  |  |  |        +--| (100)
+                  |  |  |  |        |  +--Steinernema_bertusi
+                  |  |  |  |     +--| (97)
+                  |  |  |  |     |  +--Steinernema_sacchari
+                  |  |  |  |  +--| (100)
+                  |  |  |  |  |  +--Steinernema_fabii
+                  |  |  |  +--| (94)
+                  |  |  |     +--Steinernema_unicornum
+                  |  +--| (54)
+                  |     |     +--Steinernema_rarum
+                  |     |  +--| (88)
+                  |     |  |  +--Steinernema_borjomiense
+                  |     +--| (83)
+                  |        +--Steinernema_neocurtillae
+               +--| (97)
+               |  |  +--Steinernema_affine
+               |  +--| (99)
+               |     |  +--Steinernema_intermedium
+               |     +--| (73)
+               |        |  +--Steinernema_poinari
+               |        +--| (60)
+               |           +--Steinernema_thesami
+         +-----| (100)
+         |     |  +--Steinernema_monticolum
+         |     +--| (97)
+         |        |    +--Steinernema_scapterisci
+         |        +----| (97)
+         |             +-----------Steinernema_siamkayai
+      +--| (97)
+      |  |    +--------------------------------------------Sarcophaga_crassipalpis
+      |  +----| (90)
+      |       |  +---------------Oscheius_tipulae
+      |       +--| (90)
+      |          +----------------Mikenema_lamothei
++-----| (100)
+|     |  +----Acrobeloides_bodenheimeri
+|     +--| (99)
+|        +----------------Mesocriconema_xenoplax
+|
++---------------------Enterobius_vermicularis
+|
++------Plectus_murrayi
+
+
+Consensus tree in newick format: 
+
+((((((((((Steinernema_abbasi:0.0391479538,Steinernema_yirgalemense:0.0245957092)100:0.0235741814,((Steinernema_bicornutum:0.0322389226,Steinernema_ceratophorum:0.0269061789)100:0.0186563615,Steinernema_pakistanense:0.1004624985)83:0.0043821079)74:0.0041327711,Steinernema_riobrave:0.0611468656)100:0.0143394488,(((Steinernema_carpocapsae:0.0298660073,((Steinernema_surkhetense:0.0211697279,Steinernema_backanense:0.0091894446)72:0.0015969607,Steinernema_sasonense:0.0119715151)45:0.0000027265)74:0.0088847788,(((Steinernema_huense:0.0045993811,Steinernema_cumgarense:0.0125773783)92:0.0025436637,(Steinernema_tami:0.0507387392,Steinernema_minutum:0.0000020712)100:0.0309519669)94:0.0014888724,Steinernema_eapokense:0.0031528104)97:0.0113383962)49:0.0096957653,Steinernema_cameroonense:0.0154017382)96:0.0161628553)70:0.0060378043,((((((((Steinernema_apuliae:0.0323295783,Steinernema_boemarei:0.0160437833)62:0.0021791811,(Steinernema_arenarium:0.0033468120,Steinernema_vulcanicum:0.0067163688)99:0.0082985835)89:0.0037920990,(Steinernema_cubanum:0.0139928518,Steinernema_glaseri:0.0049217796)100:0.0149743370)61:0.0031933486,(((((Steinernema_hermaphroditum:0.0043448899,Steinernema_innovationi:0.0387787393)91:0.0033568832,Steinernema_lamjungense:0.1833539363)87:0.0042066090,Steinernema_taiwanensis:0.0069315519)87:0.0039069177,Steinernema_longicaudum:0.0144218681)68:0.0053047116,(((Steinernema_karii:0.0163244345,Steinernema_loci:0.0000028393)97:0.0026546366,Steinernema_indicum:0.0104852544)99:0.0068764993,Steinernema_khoisanae:0.0178604510)85:0.0060936291)62:0.0031547158)74:0.0029416229,(Steinernema_diaprepesi:0.0235367353,Steinernema_puertoricense:0.0128484437)75:0.0011729280)99:0.0161748628,(((Steinernema_costaricense:0.0261723801,Steinernema_scarabaei:0.0193544056)93:0.0147999981,(((((((Steinernema_feltiae:0.0141496718,Steinernema_puntauvense:0.0112573737)99:0.0132055072,((Steinernema_jollieti:0.0000029063,(Steinernema_akhursti:0.0338199839,Steinernema_hebeiense:0.0509478568)61:0.0030462214)90:0.0200054189,Steinernema_cholashanense:0.1863683203)86:0.0337720513)68:0.0036305476,Steinernema_weiseri:0.0187830779)81:0.0032579186,(Steinernema_litorale:0.0320240942,(Steinernema_citrae:0.0141235798,Steinernema_nguyeni:0.0000024965)90:0.0163899393)90:0.0332002919)84:0.0038237167,(((Steinernema_kraussei:0.0081491322,Steinernema_silvaticum:0.0315565350)100:0.0068647507,Steinernema_xinbinense:0.0000028393)89:0.0046611878,(Steinernema_oregonense:0.0192319024,Steinernema_tielingense:0.0028495121)52:0.0000029585)42:0.0019232486)87:0.0046693129,Steinernema_texanum:0.0412552398)88:0.0058898368,(Steinernema_kushidai:0.0077562996,Steinernema_australe:0.0172915625)76:0.0158106304)66:0.0032262581)61:0.0039590606,(Steinernema_sangi:0.0146722656,Steinernema_populi:0.0192768116)75:0.0062830820)58:0.0034899408)64:0.0023004368,((((Steinernema_nyetense:0.0000027738,Steinernema_bertusi:0.0048753675)100:0.0074549431,Steinernema_sacchari:0.0025241674)97:0.0036759692,Steinernema_fabii:0.0000024351)100:0.0188502784,Steinernema_unicornum:0.0245853154)94:0.0071213731)86:0.0048545596,((Steinernema_rarum:0.0618600542,Steinernema_borjomiense:0.0232179795)88:0.0035703556,Steinernema_neocurtillae:0.0237193969)83:0.0116687234)54:0.0000022849)67:0.0084772749,(Steinernema_affine:0.0299811685,(Steinernema_intermedium:0.0016154920,(Steinernema_poinari:0.0000020148,Steinernema_thesami:0.0000028393)60:0.0215692539)73:0.0039641341)99:0.0404102668)97:0.0399487543,(Steinernema_monticolum:0.0092837152,(Steinernema_scapterisci:0.0000021934,Steinernema_siamkayai:0.2108933344)97:0.0863995598)97:0.0516899537)100:0.1064281570,(Sarcophaga_crassipalpis:0.7633601423,(Oscheius_tipulae:0.2671324567,Mikenema_lamothei:0.2984594458)90:0.0152079444)90:0.0842354401)97:0.0503237425,(Acrobeloides_bodenheimeri:0.0862178433,Mesocriconema_xenoplax:0.2846076329)99:0.0631192520)100:0.1002795995,Enterobius_vermicularis:0.3779422835,Plectus_murrayi:0.1187483083);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 01:52:34 2026
+Total CPU time used: 332.895479 seconds (0h:5m:32s)
+Total wall-clock time used: 337.1415291 seconds (0h:5m:37s)
+

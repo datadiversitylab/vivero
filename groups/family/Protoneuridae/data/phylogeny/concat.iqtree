@@ -1,0 +1,398 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 62 taxa with 3 partitions and 1265 total sites (36.2349% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	41	502	250	187	297	297	COI.fasta
+   2	DNA	39	435	211	174	238	238	COII.fasta
+   3	DNA	38	328	124	83	221	221	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2+F+I+G4:COI.fasta,TIM2+F+I+G4:COII.fasta,TN+F+I+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2+F+I+G4       -6779.463   13576.926 + 3.03e-314   13577.292 + 3.23e-314   13614.894 + 1.48e-323
+   2  TIM2+F+I+G4       -5817.203   11652.405 + 3.03e-314   11652.829 + 3.23e-314   11689.084 + 1.48e-323
+   3  TN+F+I+G4         -2333.709    4683.418 + 3.03e-314    4683.869 + 3.23e-314    4713.762 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F+I+G4    1.5836  TIM2{4.1304,9.98629,100}+F{0.288661,0.217907,0.192353,0.301079}+I{0.506689}+G4{0.452931}
+   2  TIM2+F+I+G4    0.9727  TIM2{3.62518,10.8204,49.0462}+F{0.336384,0.193316,0.177116,0.293184}+I{0.502974}+G4{0.67125}
+   3  TN+F+I+G4      0.1430  TN{2.79335,5.42587}+F{0.222049,0.344379,0.274859,0.158713}+I{0.573833}+G4{1.04366}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -14911.2850 (s.e. 519.6137)
+Unconstrained log-likelihood (without tree): -5351.4073
+Number of free parameters (#branches + #model parameters): 146
+Akaike information criterion (AIC) score: 30114.5701
+Corrected Akaike information criterion (AICc) score: 30152.9636
+Bayesian information criterion (BIC) score: 30865.4229
+
+Marginal log-likelihood of the tree: -16255.5403
+Marginal Akaike information criterion (mAIC) score: 32803.0806
+
+Total tree length (sum of branch lengths): 13.6325
+Sum of internal branch lengths: 3.9377 (28.8847% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0008) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Calopteryx_aequabilis' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                            +-------Amazoneura_ephippigera
+                             +--------------| (100)
+                             |              +----Amazoneura_westfalli
+                          +--| (92)
+                          |  |              +--Forcepsioneura_gabriela
+                          |  |        +-----| (100)
+                          |  |        |     +--Forcepsioneura_garrisoni
+                          |  |   +----| (96)
+                          |  |   |    |  +--Forcepsioneura_sancta
+                          |  |   |    +--| (89)
+                          |  |   |       +------------Forcepsioneura_serrabonita
+                          |  +---| (97)
+                          |      +---------Roppaneura_beckeri
+                       +--| (55)
+                       |  +----------------------Psaironeura_remissa
+                   +---| (68)
+                   |   |        +--------------Neoneura_aaroni
+                   |   |     +--| (91)
+                   |   |     |  |    +---Psaironeura_tenuissima
+                   |   |     |  +----| (99)
+                   |   |     |       +-------Phasmoneura_janirae
+                   |   +-----| (92)
+                   |         +-----------Psaironeura_bifurcata
+                +--| (51)
+                |  +-------------Idioneura_ancilla
+             +--| (51)
+             |  +--------------------Peristicta_aeneoviridis
+          +--| (59)
+          |  |                       +-------------Drepanoneura_muzoni
+          |  |                    +--| (86)
+          |  |                    |  +----------------------Drepanoneura_loutoni
+          |  |         +----------| (99)
+          |  |         |          +--------------------Drepanoneura_tennesseni
+          |  |     +---| (69)
+          |  |     |   +-----------------Epipleoneura_humeralis
+          |  |  +--| (64)
+          |  |  |  |             +---------------Epipleoneura_fuscaenea
+          |  |  |  |         +---| (93)
+          |  |  |  |         |   |     +------Epipleoneura_metallica
+          |  |  |  |         |   +-----| (98)
+          |  |  |  |         |         +-------Epipleoneura_venezuelensis
+          |  |  |  |      +--| (75)
+          |  |  |  |      |  +--------------Epipleoneura_machadoi
+          |  |  |  |   +--| (92)
+          |  |  |  |   |  +----------------Epipleoneura_lamina
+          |  |  |  +---| (94)
+          |  |  |      |              +--Epipleoneura_spatulata
+          |  |  |      +--------------| (100)
+          |  |  |                     +**Epipleoneura_tariana
+          |  +--| (50)
+          |     |                         +--Protoneura_ailsa
+          |     |                   +-----| (94)
+          |     |                   |     +--Protoneura_romanae
+          |     |                +--| (55)
+          |     |                |  |            +--Protoneura_calverti
+          |     |                |  |     +------| (100)
+          |     |                |  |     |      +--Protoneura_tenuis
+          |     |                |  +-----| (98)
+          |     |                |        |     +-----------Protoneura_macintyrei
+          |     |                |        |  +--| (76)
+          |     |                |        |  |  +--Protoneura_scintilla
+          |     |                |        +--| (92)
+          |     |                |           |  +------Protoneura_woytkowskii
+          |     |                |           +--| (69)
+          |     |                |              +------Protoneura_klugi
+          |     |             +--| (75)
+          |     |             |  +--------------Protoneura_peramans
+          |     |          +--| (55)
+          |     |          |  |          +-----Protoneura_amatoria
+          |     |          |  +----------| (100)
+          |     |          |             +----Protoneura_sulfurata
+          |     |       +--| (69)
+          |     |       |  |      +------Protoneura_viridis
+          |     |       |  +------| (99)
+          |     |       |         +----------------Protoneura_capillaris
+          |     |    +--| (96)
+          |     |    |  |     +-------------------Protoneura_paucinervis
+          |     |    |  +-----| (88)
+          |     |    |        |      +----------Protoneura_caligata
+          |     |    |        +------| (97)
+          |     |    |               +-----------------Protoneura_sanguinipes
+          |     +----| (82)
+          |          +-----------Protoneura_cara
+      +---| (98)
+      |   |                                +---------Neoneura_bilinearis
+      |   |                             +--| (99)
+      |   |                             |  +---------Neoneura_confundens
+      |   |            +----------------| (100)
+      |   |            |                +---------------Neoneura_joana
+      |   |        +---| (75)
+      |   |        |   |   +-----------------------Neoneura_denticulata
+      |   |        |   +---| (98)
+      |   |        |       +---------Neoneura_myrthea
+      |   |     +--| (64)
+      |   |     |  |  +------------------Neoneura_fulvicollis
+      |   |     |  +--| (55)
+      |   |     |     |                   +**Neoneura_sylvatica
+      |   |     |     |                +**| (68)
+      |   |     |     |                |  +--Neoneura_ethela
+      |   |     |     |             +--| (98)
+      |   |     |     |             |  +**Neoneura_leonardoi
+      |   |     |     +-------------| (100)
+      |   |     |                   +**Neoneura_kiautai
+      |   |  +--| (76)
+      |   |  |  |                  +---------Neoneura_amelia
+      |   |  |  |           +------| (99)
+      |   |  |  |           |      +-------Neoneura_maria
+      |   |  |  +-----------| (96)
+      |   |  |              +----Neoneura_esthera
+      |   +--| (60)
+      |      |     +----------------------Phasmoneura_exigua
+      |      |  +--| (79)
+      |      |  |  +--------------Peristicta_forceps
+      |      +--| (83)
+      |         +-----------------------Epipleoneura_williamsoni
++-----| (99)
+|     |  +-----------------------Ischnura_elegans
+|     +--| (96)
+|        +------------------Platycnemis_pennipes
+|
++----------------------------------Calopteryx_aequabilis
+|
++-------------------Rhinocypha_tincta
+
+Tree in newick format:
+
+((((((((((Amazoneura_ephippigera:0.1159182348,Amazoneura_westfalli:0.0721255920)100:0.2124966053,(((Forcepsioneura_gabriela:0.0210693130,Forcepsioneura_garrisoni:0.0103634132)100:0.0850005823,(Forcepsioneura_sancta:0.0170623308,Forcepsioneura_serrabonita:0.1848935519)89:0.0032077699)96:0.0749103677,Roppaneura_beckeri:0.1400901540)97:0.0641903082)92:0.0427087385,Psaironeura_remissa:0.3126627727)55:0.0233764481,((Neoneura_aaroni:0.2107054262,(Psaironeura_tenuissima:0.0621835408,Phasmoneura_janirae:0.1106472618)99:0.0741575751)91:0.0305020953,Psaironeura_bifurcata:0.1690609163)92:0.0841249260)68:0.0624853722,Idioneura_ancilla:0.1904112083)51:0.0171407932,Peristicta_aeneoviridis:0.2935523217)51:0.0243546556,(((((Drepanoneura_muzoni:0.1899507144,Drepanoneura_loutoni:0.3210151086)86:0.0362360365,Drepanoneura_tennesseni:0.2877252364)99:0.1521423871,Epipleoneura_humeralis:0.2549573452)69:0.0629221624,((((Epipleoneura_fuscaenea:0.2301398451,(Epipleoneura_metallica:0.1054271061,Epipleoneura_venezuelensis:0.1179009323)98:0.0839613893)93:0.0589054142,Epipleoneura_machadoi:0.2084447924)75:0.0072241316,Epipleoneura_lamina:0.2302939436)92:0.0405323882,(Epipleoneura_spatulata:0.0030497181,Epipleoneura_tariana:0.0000010117)100:0.2119469342)94:0.0555723911)64:0.0338241249,(((((((Protoneura_ailsa:0.0024731536,Protoneura_romanae:0.0182853060)94:0.0892002751,((Protoneura_calverti:0.0252462814,Protoneura_tenuis:0.0093777650)100:0.1063714175,((Protoneura_macintyrei:0.1675976363,Protoneura_scintilla:0.0246095356)76:0.0184149488,(Protoneura_woytkowskii:0.1050672242,Protoneura_klugi:0.0977130818)69:0.0135775826)92:0.0305633368)98:0.0844674898)55:0.0064654737,Protoneura_peramans:0.2057762299)75:0.0312888812,(Protoneura_amatoria:0.0816214050,Protoneura_sulfurata:0.0762687605)100:0.1580996482)55:0.0180262147,(Protoneura_viridis:0.1034907434,Protoneura_capillaris:0.2407053550)99:0.1041207615)69:0.0339897199,(Protoneura_paucinervis:0.2711216665,(Protoneura_caligata:0.1595709663,Protoneura_sanguinipes:0.2473722060)97:0.1041627195)88:0.0859765273)96:0.0414975733,Protoneura_cara:0.1685728253)82:0.0774780674)50:0.0284583005)59:0.0265268138,((((((Neoneura_bilinearis:0.1463692053,Neoneura_confundens:0.1479390480)99:0.0272495570,Neoneura_joana:0.2186643606)100:0.2322516128,(Neoneura_denticulata:0.3268649162,Neoneura_myrthea:0.1427684285)98:0.0676883099)75:0.0582140175,(Neoneura_fulvicollis:0.2679182464,(((Neoneura_sylvatica:0.0000024093,Neoneura_ethela:0.0031017061)68:0.0000024133,Neoneura_leonardoi:0.0000022899)98:0.0250356035,Neoneura_kiautai:0.0000024470)100:0.1926517466)55:0.0485855899)64:0.0221193913,((Neoneura_amelia:0.1488135633,Neoneura_maria:0.1182079079)99:0.1006568615,Neoneura_esthera:0.0767302015)96:0.1688896105)76:0.0443397768,((Phasmoneura_exigua:0.3211984777,Peristicta_forceps:0.2141274019)79:0.0448067965,Epipleoneura_williamsoni:0.3373882099)83:0.0491255779)60:0.0519841191)98:0.0604033601,(Ischnura_elegans:0.3291440732,Platycnemis_pennipes:0.2662761562)96:0.0523054491)99:0.0907891759,Calopteryx_aequabilis:0.4816481929,Rhinocypha_tincta:0.2831195657);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -14911.285383
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                            +-------Amazoneura_ephippigera
+                             +--------------| (100)
+                             |              +----Amazoneura_westfalli
+                          +--| (92)
+                          |  |              +--Forcepsioneura_gabriela
+                          |  |        +-----| (100)
+                          |  |        |     +--Forcepsioneura_garrisoni
+                          |  |   +----| (96)
+                          |  |   |    |  +--Forcepsioneura_sancta
+                          |  |   |    +--| (89)
+                          |  |   |       +------------Forcepsioneura_serrabonita
+                          |  +---| (97)
+                          |      +---------Roppaneura_beckeri
+                       +--| (55)
+                       |  +----------------------Psaironeura_remissa
+                   +---| (68)
+                   |   |        +--------------Neoneura_aaroni
+                   |   |     +--| (91)
+                   |   |     |  |    +---Psaironeura_tenuissima
+                   |   |     |  +----| (99)
+                   |   |     |       +-------Phasmoneura_janirae
+                   |   +-----| (92)
+                   |         +-----------Psaironeura_bifurcata
+                +--| (51)
+                |  +-------------Idioneura_ancilla
+             +--| (51)
+             |  +--------------------Peristicta_aeneoviridis
+          +--| (59)
+          |  |                       +------------Drepanoneura_muzoni
+          |  |                    +--| (86)
+          |  |                    |  +----------------------Drepanoneura_loutoni
+          |  |         +----------| (99)
+          |  |         |          +--------------------Drepanoneura_tennesseni
+          |  |     +---| (69)
+          |  |     |   +-----------------Epipleoneura_humeralis
+          |  |  +--| (64)
+          |  |  |  |             +---------------Epipleoneura_fuscaenea
+          |  |  |  |         +---| (93)
+          |  |  |  |         |   |     +------Epipleoneura_metallica
+          |  |  |  |         |   +-----| (98)
+          |  |  |  |         |         +-------Epipleoneura_venezuelensis
+          |  |  |  |      +--| (75)
+          |  |  |  |      |  +--------------Epipleoneura_machadoi
+          |  |  |  |   +--| (92)
+          |  |  |  |   |  +---------------Epipleoneura_lamina
+          |  |  |  +---| (94)
+          |  |  |      |              +--Epipleoneura_spatulata
+          |  |  |      +--------------| (100)
+          |  |  |                     +--Epipleoneura_tariana
+          |  +--| (50)
+          |     |                         +--Protoneura_ailsa
+          |     |                   +-----| (94)
+          |     |                   |     +--Protoneura_romanae
+          |     |                +--| (55)
+          |     |                |  |            +--Protoneura_calverti
+          |     |                |  |     +------| (100)
+          |     |                |  |     |      +--Protoneura_tenuis
+          |     |                |  +-----| (98)
+          |     |                |        |     +-----------Protoneura_macintyrei
+          |     |                |        |  +--| (76)
+          |     |                |        |  |  +--Protoneura_scintilla
+          |     |                |        +--| (92)
+          |     |                |           |  +------Protoneura_woytkowskii
+          |     |                |           +--| (69)
+          |     |                |              +------Protoneura_klugi
+          |     |             +--| (75)
+          |     |             |  +--------------Protoneura_peramans
+          |     |          +--| (55)
+          |     |          |  |          +----Protoneura_amatoria
+          |     |          |  +----------| (100)
+          |     |          |             +----Protoneura_sulfurata
+          |     |       +--| (69)
+          |     |       |  |      +------Protoneura_viridis
+          |     |       |  +------| (99)
+          |     |       |         +----------------Protoneura_capillaris
+          |     |    +--| (96)
+          |     |    |  |     +------------------Protoneura_paucinervis
+          |     |    |  +-----| (88)
+          |     |    |        |      +----------Protoneura_caligata
+          |     |    |        +------| (97)
+          |     |    |               +-----------------Protoneura_sanguinipes
+          |     +----| (82)
+          |          +-----------Protoneura_cara
+      +---| (98)
+      |   |                                +---------Neoneura_bilinearis
+      |   |                             +--| (99)
+      |   |                             |  +---------Neoneura_confundens
+      |   |            +----------------| (100)
+      |   |            |                +---------------Neoneura_joana
+      |   |        +---| (75)
+      |   |        |   |   +-----------------------Neoneura_denticulata
+      |   |        |   +---| (98)
+      |   |        |       +---------Neoneura_myrthea
+      |   |     +--| (64)
+      |   |     |  |  +------------------Neoneura_fulvicollis
+      |   |     |  +--| (55)
+      |   |     |     |                   +--Neoneura_sylvatica
+      |   |     |     |                +--| (68)
+      |   |     |     |                |  +--Neoneura_ethela
+      |   |     |     |             +--| (98)
+      |   |     |     |             |  +--Neoneura_leonardoi
+      |   |     |     +-------------| (100)
+      |   |     |                   +--Neoneura_kiautai
+      |   |  +--| (76)
+      |   |  |  |                  +---------Neoneura_amelia
+      |   |  |  |           +------| (99)
+      |   |  |  |           |      +-------Neoneura_maria
+      |   |  |  +-----------| (96)
+      |   |  |              +----Neoneura_esthera
+      |   +--| (60)
+      |      |     +----------------------Phasmoneura_exigua
+      |      |  +--| (79)
+      |      |  |  +--------------Peristicta_forceps
+      |      +--| (83)
+      |         +-----------------------Epipleoneura_williamsoni
++-----| (99)
+|     |  +-----------------------Ischnura_elegans
+|     +--| (96)
+|        +------------------Platycnemis_pennipes
+|
++----------------------------------Calopteryx_aequabilis
+|
++-------------------Rhinocypha_tincta
+
+
+Consensus tree in newick format: 
+
+((((((((((Amazoneura_ephippigera:0.1159159318,Amazoneura_westfalli:0.0721307502)100:0.2124732924,(((Forcepsioneura_gabriela:0.0210747058,Forcepsioneura_garrisoni:0.0103630559)100:0.0850139081,(Forcepsioneura_sancta:0.0170601195,Forcepsioneura_serrabonita:0.1849061283)89:0.0032083201)96:0.0748941118,Roppaneura_beckeri:0.1401439963)97:0.0642174808)92:0.0427326177,Psaironeura_remissa:0.3126590092)55:0.0233791626,((Neoneura_aaroni:0.2107130142,(Psaironeura_tenuissima:0.0621911726,Phasmoneura_janirae:0.1106496856)99:0.0741570904)91:0.0305214258,Psaironeura_bifurcata:0.1690579304)92:0.0841354431)68:0.0625028226,Idioneura_ancilla:0.1903504042)51:0.0171440846,Peristicta_aeneoviridis:0.2936025399)51:0.0243411360,(((((Drepanoneura_muzoni:0.1887861220,Drepanoneura_loutoni:0.3215316714)86:0.0383082686,Drepanoneura_tennesseni:0.2874174536)99:0.1500716121,Epipleoneura_humeralis:0.2544212082)69:0.0639060672,((((Epipleoneura_fuscaenea:0.2301217398,(Epipleoneura_metallica:0.1054231773,Epipleoneura_venezuelensis:0.1179153445)98:0.0839773093)93:0.0589527537,Epipleoneura_machadoi:0.2084313076)75:0.0070644767,Epipleoneura_lamina:0.2303358452)92:0.0406710421,(Epipleoneura_spatulata:0.0030475402,Epipleoneura_tariana:0.0000021264)100:0.2119809630)94:0.0555977501)64:0.0338266567,(((((((Protoneura_ailsa:0.0025832789,Protoneura_romanae:0.0181863687)94:0.0892709901,((Protoneura_calverti:0.0252430805,Protoneura_tenuis:0.0093778100)100:0.1063589795,((Protoneura_macintyrei:0.1675861130,Protoneura_scintilla:0.0246006560)76:0.0185006480,(Protoneura_woytkowskii:0.1049418600,Protoneura_klugi:0.0977483868)69:0.0137353061)92:0.0305327881)98:0.0842060354)55:0.0071079457,Protoneura_peramans:0.2059211762)75:0.0307682905,(Protoneura_amatoria:0.0813709167,Protoneura_sulfurata:0.0764540439)100:0.1583844451)55:0.0180389455,(Protoneura_viridis:0.1034910088,Protoneura_capillaris:0.2407054712)99:0.1041407357)69:0.0339555247,(Protoneura_paucinervis:0.2711752336,(Protoneura_caligata:0.1595820263,Protoneura_sanguinipes:0.2473716188)97:0.1041306184)88:0.0859923242)96:0.0414193704,Protoneura_cara:0.1685953728)82:0.0775271437)50:0.0284528562)59:0.0265245352,((((((Neoneura_bilinearis:0.1463619408,Neoneura_confundens:0.1479520370)99:0.0272380390,Neoneura_joana:0.2186952677)100:0.2322607715,(Neoneura_denticulata:0.3268543290,Neoneura_myrthea:0.1427779779)98:0.0676938758)75:0.0582023739,(Neoneura_fulvicollis:0.2679586836,(((Neoneura_sylvatica:0.0000026705,Neoneura_ethela:0.0031009592)68:0.0000024973,Neoneura_leonardoi:0.0000024943)98:0.0250466175,Neoneura_kiautai:0.0000024943)100:0.1924482126)55:0.0488529462)64:0.0220458596,((Neoneura_amelia:0.1488102886,Neoneura_maria:0.1182238307)99:0.1006655555,Neoneura_esthera:0.0767281477)96:0.1689543682)76:0.0443663333,((Phasmoneura_exigua:0.3211644810,Peristicta_forceps:0.2141180716)79:0.0448923440,Epipleoneura_williamsoni:0.3374841797)83:0.0490414184)60:0.0519747390)98:0.0604140224,(Ischnura_elegans:0.3291781693,Platycnemis_pennipes:0.2662775885)96:0.0523110550)99:0.0907896613,Calopteryx_aequabilis:0.4816457513,Rhinocypha_tincta:0.2831506363);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 01:15:35 2026
+Total CPU time used: 48.498729 seconds (0h:0m:48s)
+Total wall-clock time used: 49.04174304 seconds (0h:0m:49s)
+

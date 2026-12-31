@@ -1,0 +1,241 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 22 taxa with 4 partitions and 5487 total sites (26.055% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	16	1751	270	154	1423	1423	18S.fasta
+   2	DNA	15	2471	304	203	2085	2085	28S.fasta
+   3	DNA	21	669	272	183	393	393	COI.fasta
+   4	DNA	17	596	215	63	366	366	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TNe+G4:18S.fasta,TN+F+G4:28S.fasta,HKY+F+G4:COI.fasta,TN+G4:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TNe+G4            -4833.668    9675.336 + 3.03e-314    9675.359 + 3.23e-314    9697.208 + 1.48e-323
+   2  TN+F+G4           -5711.363   11436.726 + 3.03e-314   11436.772 + 3.23e-314   11477.413 + 1.48e-323
+   3  HKY+F+G4          -3498.544    7009.088 + 3.03e-314    7009.215 + 3.23e-314    7036.123 + 1.48e-323
+   4  TN+G4             -2136.366    4280.731 + 3.03e-314    4280.799 + 3.23e-314    4298.292 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TNe+G4         0.4129  TNe{2.82229,4.93472}+FQ+G4{0.165911}
+   2  TN+F+G4        0.4240  TN{3.68922,7.71246}+F{0.262903,0.226185,0.299521,0.211391}+G4{0.281137}
+   3  HKY+F+G4       3.6458  HKY{5.42007}+F{0.270092,0.166849,0.211264,0.351794}+G4{0.18581}
+   4  TN+F+G4        2.1432  TN{2.18474,4.65247}+F{0.219881,0.238579,0.297117,0.244423}+G4{0.667993}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -16164.9928 (s.e. 215.2289)
+Unconstrained log-likelihood (without tree): -22584.4550
+Number of free parameters (#branches + #model parameters): 64
+Akaike information criterion (AIC) score: 32457.9855
+Corrected Akaike information criterion (AICc) score: 32459.5200
+Bayesian information criterion (BIC) score: 32881.0343
+
+Marginal log-likelihood of the tree: -20450.4750
+Marginal Akaike information criterion (mAIC) score: 41028.9500
+
+Total tree length (sum of branch lengths): 0.9855
+Sum of internal branch lengths: 0.2523 (25.6050% of tree length)
+
+WARNING: 3 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Amphimedon_nodosa' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                          +--Aiolochroia_crassa
+                       +--| (94)
+                       |  +--Verongula_gigantea
+                    +--| (89)
+                    |  |  +**Verongula_reiswigi
+                    |  +--| (100)
+                    |     +**Verongula_rigida
+                 +--| (86)
+                 |  |                 +--Aplysina_aerophoba
+                 |  |              +--| (57)
+                 |  |              |  |  +--Aplysina_cavernicola
+                 |  |              |  +--| (66)
+                 |  |              |     +**Aplysina_insularis
+                 |  |           +**| (48)
+                 |  |           |  |     +--Aplysina_fistularis
+                 |  |           |  |  +--| (88)
+                 |  |           |  |  |  |     +--Aplysina_clathrata
+                 |  |           |  |  |  |  +--| (80)
+                 |  |           |  |  |  |  |  +--Aplysina_revillagigedi
+                 |  |           |  |  |  +--| (85)
+                 |  |           |  |  |     +**Aplysina_gerardogreeni
+                 |  |           |  +**| (59)
+                 |  |           |     +**Aplysina_fulva
+                 |  |        +--| (33)
+                 |  |        |  +--Aplysina_caissara
+                 |  |     +--| (52)
+                 |  |     |  +--Aplysina_cauliformis
+                 |  |  +**| (27)
+                 |  |  |  +--Aplysina_lacunosa
+                 |  +--| (97)
+                 |     +--Aplysina_archeri
+         +-------| (100)
+         |       +-------Ianthella_basta
+      +--| (55)
+      |  +-------------------------------------------------Chondrilla_australiensis
++-----| (65)
+|     +------------------Chondrosia_reniformis
+|
+|                          +--------Cacospongia_mycofijiensis
++--------------------------| (100)
+|                          +-----Dysidea_arenaria
+|
++----------------------------------------------Amphimedon_nodosa
+
+Tree in newick format:
+
+(((((((Aiolochroia_crassa:0.0187028017,Verongula_gigantea:0.0020338198)94:0.0061507821,(Verongula_reiswigi:0.0000020229,Verongula_rigida:0.0000023112)100:0.0045132823)89:0.0079276815,((((((Aplysina_aerophoba:0.0032033477,(Aplysina_cavernicola:0.0068442975,Aplysina_insularis:0.0000021688)66:0.0003051392)57:0.0003544125,((Aplysina_fistularis:0.0009527273,((Aplysina_clathrata:0.0003913747,Aplysina_revillagigedi:0.0003877933)80:0.0003924747,Aplysina_gerardogreeni:0.0000010006)85:0.0019554870)88:0.0006313319,Aplysina_fulva:0.0000010006)59:0.0000010006)48:0.0000023227,Aplysina_caissara:0.0079004794)33:0.0001917110,Aplysina_cauliformis:0.0003990443)52:0.0002024094,Aplysina_lacunosa:0.0005882268)27:0.0000020079,Aplysina_archeri:0.0022435999)97:0.0097485860)86:0.0062941804,Ianthella_basta:0.0397539339)100:0.0388579445,Chondrilla_australiensis:0.2437769256)55:0.0125839695,Chondrosia_reniformis:0.0929217575)65:0.0326055166,(Cacospongia_mycofijiensis:0.0467427003,Dysidea_arenaria:0.0332367966)100:0.1341229936,Amphimedon_nodosa:0.2285387340);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -16165.012429
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                          +--Aiolochroia_crassa
+                       +--| (94)
+                       |  +--Verongula_gigantea
+                    +--| (89)
+                    |  |  +--Verongula_reiswigi
+                    |  +--| (100)
+                    |     +--Verongula_rigida
+                 +--| (86)
+                 |  |              +--Aplysina_aerophoba
+                 |  |           +--| (57)
+                 |  |           |  |  +--Aplysina_cavernicola
+                 |  |           |  +--| (66)
+                 |  |           |     +--Aplysina_insularis
+                 |  |        +--| (48)
+                 |  |        |  |     +--Aplysina_fistularis
+                 |  |        |  |  +--| (88)
+                 |  |        |  |  |  |     +--Aplysina_clathrata
+                 |  |        |  |  |  |  +--| (80)
+                 |  |        |  |  |  |  |  +--Aplysina_revillagigedi
+                 |  |        |  |  |  +--| (85)
+                 |  |        |  |  |     +--Aplysina_gerardogreeni
+                 |  |        |  +--| (59)
+                 |  |        |     +--Aplysina_fulva
+                 |  |     +--| (33)
+                 |  |     |  +--Aplysina_caissara
+                 |  |  +--| (52)
+                 |  |  |  +--Aplysina_cauliformis
+                 |  +--| (97)
+                 |     |  +--Aplysina_archeri
+                 |     +--| (43)
+                 |        +--Aplysina_lacunosa
+         +-------| (100)
+         |       +-------Ianthella_basta
+      +--| (55)
+      |  +-------------------------------------------------Chondrilla_australiensis
++-----| (65)
+|     +------------------Chondrosia_reniformis
+|
+|                          +--------Cacospongia_mycofijiensis
++--------------------------| (100)
+|                          +-----Dysidea_arenaria
+|
++----------------------------------------------Amphimedon_nodosa
+
+
+Consensus tree in newick format: 
+
+(((((((Aiolochroia_crassa:0.0187028255,Verongula_gigantea:0.0020325835)94:0.0061504984,(Verongula_reiswigi:0.0000020154,Verongula_rigida:0.0000020585)100:0.0045131627)89:0.0079194148,(((((Aplysina_aerophoba:0.0032029081,(Aplysina_cavernicola:0.0068433998,Aplysina_insularis:0.0000025502)66:0.0003048828)57:0.0003541120,((Aplysina_fistularis:0.0009518626,((Aplysina_clathrata:0.0003905020,Aplysina_revillagigedi:0.0003870205)80:0.0003916303,Aplysina_gerardogreeni:0.0000029495)85:0.0019534980)88:0.0006296032,Aplysina_fulva:0.0000024266)59:0.0000027896)48:0.0000153150,Aplysina_caissara:0.0078999564)33:0.0001786114,Aplysina_cauliformis:0.0003994236)52:0.0002032682,(Aplysina_archeri:0.0022432752,Aplysina_lacunosa:0.0005876153)43:0.0000024266)97:0.0097646185)86:0.0063043499,Ianthella_basta:0.0397481475)100:0.0388823366,Chondrilla_australiensis:0.2437826437)55:0.0125276245,Chondrosia_reniformis:0.0929317869)65:0.0326527929,(Cacospongia_mycofijiensis:0.0467500817,Dysidea_arenaria:0.0332335333)100:0.1341093283,Amphimedon_nodosa:0.2285134434);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Wed Dec 30 21:39:33 2026
+Total CPU time used: 21.367813 seconds (0h:0m:21s)
+Total wall-clock time used: 21.742908 seconds (0h:0m:21s)
+

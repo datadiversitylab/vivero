@@ -1,0 +1,290 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 35 taxa with 3 partitions and 1229 total sites (11.9121% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	27	335	99	61	230	230	16S.fasta
+   2	DNA	33	566	241	208	344	344	COI.fasta
+   3	DNA	31	328	119	93	212	212	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM+F+R2:16S.fasta,TVM+F+I+G4:COI.fasta,TNe+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM+F+R2          -1643.794    3305.588 + 3.01e-314    3306.141 + 3.23e-314    3339.915 + 1.48e-323
+   2  TVM+F+I+G4        -6467.445   12954.889 + 3.01e-314   12955.286 + 3.23e-314   12998.275 + 1.48e-323
+   3  TNe+G4            -2126.644    4261.288 + 3.01e-314    4261.412 + 3.23e-314    4276.461 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM+F+R2       0.2334  TIM{8.7805,4.01313,15.1011}+F{0.289047,0.162555,0.239589,0.308808}+R2{0.859953,0.242581,0.140047,5.6509}
+   2  TVM+F+I+G4     1.8553  TVM{0.223955,13.8258,3.40003,1.37544}+F{0.239522,0.160059,0.221047,0.379372}+I{0.576231}+G4{0.639032}
+   3  TNe+G4         0.3071  TNe{3.29373,8.69639}+FQ+G4{0.211979}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -10226.8577 (s.e. 379.2582)
+Unconstrained log-likelihood (without tree): -4563.9755
+Number of free parameters (#branches + #model parameters): 89
+Akaike information criterion (AIC) score: 20631.7154
+Corrected Akaike information criterion (AICc) score: 20645.7804
+Bayesian information criterion (BIC) score: 21086.8575
+
+Marginal log-likelihood of the tree: -11038.1064
+Marginal Akaike information criterion (mAIC) score: 22254.2127
+
+Total tree length (sum of branch lengths): 4.9320
+Sum of internal branch lengths: 1.4901 (30.2125% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0008) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Aplysia_californica' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                   +--Catriona_aurantia
+                                +--| (94)
+                                |  +--Tenellia_gymnota
+                            +---| (100)
+                            |   +--Tenellia_columbiana
+                         +--| (90)
+                         |  +-----Tenellia_adspersa
+                      +--| (39)
+                      |  |     +----Phestilla_lugubris
+                      |  +-----| (100)
+                      |        +----Phestilla_melanobrachia
+                   +--| (31)
+                   |  |      +-----Tenellia_lenkae
+                   |  |   +--| (99)
+                   |  |   |  +--Tenellia_ornata
+                   |  +---| (94)
+                   |      |  +----Tenellia_speciosa
+                   |      +--| (85)
+                   |         +-----Tenellia_kanga
+                +--| (100)
+                |  |                    +--Diaphoreolis_flavovulta
+                |  |                 +--| (89)
+                |  |                 |  +--Diaphoreolis_viridis
+                |  |              +--| (100)
+                |  |              |  +--Diaphoreolis_zvezda
+                |  |           +--| (100)
+                |  |           |  +--Diaphoreolis_lagunae
+                |  |        +--| (72)
+                |  |        |  |     +--Tenellia_yamasui
+                |  |        |  +-----| (100)
+                |  |        |        +--Tenellia_puti
+                |  |     +--| (44)
+                |  |     |  +-----Tenellia_foliata
+                |  |  +--| (63)
+                |  |  |  |  +---Tenellia_albocrusta
+                |  |  |  +--| (71)
+                |  |  |     +--------Tenellia_granosa
+                |  +--| (36)
+                |     |     +------Phestilla_sibogae
+                |     |  +--| (42)
+                |     |  |  |    +--Trinchesia_caerulea
+                |     |  |  +----| (100)
+                |     |  |       +--Trinchesia_cuanensis
+                |     +**| (14)
+                |        +-----Tenellia_nakapila
+             +--| (61)
+             |  |          +--Tenellia_fulgens
+             |  |       +--| (87)
+             |  |       |  |  +--Tenellia_nepunicea
+             |  |       |  +--| (100)
+             |  |       |     +--Tenellia_pustulata
+             |  |    +--| (87)
+             |  |    |  +--Tenellia_willowsi
+             |  +----| (100)
+             |       +---Tenellia_ninel
+          +--| (100)
+          |  |     +--Rubramoena_amoena
+          |  +-----| (100)
+          |        +--Rubramoena_rubescens
+      +---| (99)
+      |   +------Eubranchus_tricolor
++-----| (98)
+|     |  +------Coryphellina_exoptata
+|     +--| (100)
+|        +------Phidiana_hiltoni
+|
++----Candiella_odhneri
+|
++-----------------------------------------------------------Aplysia_californica
+
+Tree in newick format:
+
+(((((((((((Catriona_aurantia:0.0468000197,Tenellia_gymnota:0.0039442340)94:0.0159655305,Tenellia_columbiana:0.0104833428)100:0.0823751037,Tenellia_adspersa:0.1164953159)90:0.0389839536,(Phestilla_lugubris:0.0957237014,Phestilla_melanobrachia:0.0957351508)100:0.1059449088)39:0.0109436122,((Tenellia_lenkae:0.1073288565,Tenellia_ornata:0.0640140268)99:0.0398273603,(Tenellia_speciosa:0.0924230727,Tenellia_kanga:0.1193340028)85:0.0207220046)94:0.0779384051)31:0.0103238885,(((((((Diaphoreolis_flavovulta:0.0487023578,Diaphoreolis_viridis:0.0322853327)89:0.0162358471,Diaphoreolis_zvezda:0.0190606477)100:0.0501643342,Diaphoreolis_lagunae:0.0381110328)100:0.0515872667,(Tenellia_yamasui:0.0337355217,Tenellia_puti:0.0415831346)100:0.1162530026)72:0.0319347755,Tenellia_foliata:0.1192810675)44:0.0059830774,(Tenellia_albocrusta:0.0711801392,Tenellia_granosa:0.1569256556)71:0.0405718939)63:0.0185611815,((Phestilla_sibogae:0.1333229769,(Trinchesia_caerulea:0.0042543844,Trinchesia_cuanensis:0.0640459691)100:0.0909667548)42:0.0249947691,Tenellia_nakapila:0.1092126808)14:0.0000023117)36:0.0118710186)100:0.0572426193,(((Tenellia_fulgens:0.0364667862,(Tenellia_nepunicea:0.0115051485,Tenellia_pustulata:0.0322498864)100:0.0186594950)87:0.0039677885,Tenellia_willowsi:0.0201806138)87:0.0077418799,Tenellia_ninel:0.0830132388)100:0.0894911758)61:0.0345945504,(Rubramoena_amoena:0.0580370155,Rubramoena_rubescens:0.0631891971)100:0.1084754793)100:0.0591485294,Eubranchus_tricolor:0.1210696678)99:0.0814973666,(Coryphellina_exoptata:0.1339578717,Phidiana_hiltoni:0.1338001459)100:0.0624219245)98:0.1046716915,Candiella_odhneri:0.0950514173,Aplysia_californica:1.0293832191);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -10229.040771
+Robinson-Foulds distance between ML tree and consensus tree: 8
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                  +--Catriona_aurantia
+                               +--| (94)
+                               |  +--Tenellia_gymnota
+                           +---| (100)
+                           |   +--Tenellia_columbiana
+                        +--| (90)
+                        |  +-----Tenellia_adspersa
+                     +--| (44)
+                     |  |       +----Phestilla_lugubris
+                     |  |  +----| (100)
+                     |  |  |    +----Phestilla_melanobrachia
+                     |  +--| (39)
+                     |     +---Tenellia_nakapila
+                  +--| (21)
+                  |  |                    +--Diaphoreolis_flavovulta
+                  |  |                 +--| (89)
+                  |  |                 |  +--Diaphoreolis_viridis
+                  |  |              +--| (100)
+                  |  |              |  +--Diaphoreolis_zvezda
+                  |  |           +--| (100)
+                  |  |           |  +--Diaphoreolis_lagunae
+                  |  |        +--| (72)
+                  |  |        |  |     +--Tenellia_yamasui
+                  |  |        |  +-----| (100)
+                  |  |        |        +--Tenellia_puti
+                  |  |     +--| (44)
+                  |  |     |  +-----Tenellia_foliata
+                  |  |  +--| (63)
+                  |  |  |  |  +---Tenellia_albocrusta
+                  |  |  |  +--| (71)
+                  |  |  |     +--------Tenellia_granosa
+                  |  +--| (42)
+                  |     |  +------Phestilla_sibogae
+                  |     +--| (42)
+                  |        |    +--Trinchesia_caerulea
+                  |        +----| (100)
+                  |             +--Trinchesia_cuanensis
+               +--| (100)
+               |  |      +-----Tenellia_lenkae
+               |  |   +--| (99)
+               |  |   |  +--Tenellia_ornata
+               |  +---| (94)
+               |      |  +----Tenellia_speciosa
+               |      +--| (85)
+               |         +-----Tenellia_kanga
+            +--| (61)
+            |  |          +--Tenellia_fulgens
+            |  |       +--| (87)
+            |  |       |  |  +--Tenellia_nepunicea
+            |  |       |  +--| (100)
+            |  |       |     +--Tenellia_pustulata
+            |  |    +--| (87)
+            |  |    |  +--Tenellia_willowsi
+            |  +----| (100)
+            |       +---Tenellia_ninel
+         +--| (100)
+         |  |     +--Rubramoena_amoena
+         |  +-----| (100)
+         |        +--Rubramoena_rubescens
+     +---| (99)
+     |   +-----Eubranchus_tricolor
++----| (98)
+|    |  +------Coryphellina_exoptata
+|    +--| (100)
+|       +------Phidiana_hiltoni
+|
++----Candiella_odhneri
+|
++-----------------------------------------------------------Aplysia_californica
+
+
+Consensus tree in newick format: 
+
+(((((((((((Catriona_aurantia:0.0470146576,Tenellia_gymnota:0.0038819289)94:0.0162807257,Tenellia_columbiana:0.0100982380)100:0.0841053665,Tenellia_adspersa:0.1142812852)90:0.0364777254,((Phestilla_lugubris:0.0948401597,Phestilla_melanobrachia:0.0966570926)100:0.0941435427,Tenellia_nakapila:0.0806004489)39:0.0158134423)44:0.0219719649,(((((((Diaphoreolis_flavovulta:0.0487958326,Diaphoreolis_viridis:0.0322661197)89:0.0163545873,Diaphoreolis_zvezda:0.0190178191)100:0.0506154396,Diaphoreolis_lagunae:0.0375626755)100:0.0553628067,(Tenellia_yamasui:0.0352702073,Tenellia_puti:0.0412166058)100:0.1100246685)72:0.0307847521,Tenellia_foliata:0.1181237504)44:0.0067601910,(Tenellia_albocrusta:0.0719714718,Tenellia_granosa:0.1561080924)71:0.0408726561)63:0.0149256105,(Phestilla_sibogae:0.1347204744,(Trinchesia_caerulea:0.0041976381,Trinchesia_cuanensis:0.0641001821)100:0.0876269274)42:0.0287577626)42:0.0139912007)21:0.0098225956,((Tenellia_lenkae:0.1090142883,Tenellia_ornata:0.0627642070)99:0.0405085921,(Tenellia_speciosa:0.0928683183,Tenellia_kanga:0.1184866662)85:0.0207046767)94:0.0725163488)100:0.0491541588,(((Tenellia_fulgens:0.0364326676,(Tenellia_nepunicea:0.0115321612,Tenellia_pustulata:0.0322767758)100:0.0186570409)87:0.0039597902,Tenellia_willowsi:0.0202313302)87:0.0074567044,Tenellia_ninel:0.0833953243)100:0.0910273830)61:0.0354166625,(Rubramoena_amoena:0.0591778529,Rubramoena_rubescens:0.0621141770)100:0.1135716328)100:0.0563473889,Eubranchus_tricolor:0.1194324493)99:0.0807478167,(Coryphellina_exoptata:0.1333854935,Phidiana_hiltoni:0.1343325904)100:0.0658108375)98:0.0968015512,Candiella_odhneri:0.0993680345,Aplysia_californica:1.0271470798);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 02:00:06 2026
+Total CPU time used: 16.390393 seconds (0h:0m:16s)
+Total wall-clock time used: 16.71874809 seconds (0h:0m:16s)
+

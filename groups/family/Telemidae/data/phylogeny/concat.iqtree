@@ -1,0 +1,450 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 75 taxa with 3 partitions and 1037 total sites (32.7085% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	18	395	155	107	242	242	COI.fasta
+   2	DNA	74	316	140	111	188	188	H3.fasta
+   3	DNA	67	326	157	139	173	173	WG.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM3+F+G4:COI.fasta,TPM2u+I+G4:H3.fasta,TIM2+I+G4:WG.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM3+F+G4         -2808.064    5632.127 + 3.03e-314    5632.500 + 3.23e-314    5663.958 + 1.48e-323
+   2  TPM2u+I+G4        -4635.667    9281.334 + 3.03e-314    9281.528 + 3.23e-314    9300.113 + 1.48e-323
+   3  TIM2+I+G4         -4844.384    9700.769 + 3.03e-314    9701.032 + 3.23e-314    9723.490 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM3+F+G4      1.6748  TIM3{0.0682225,6.79713,1.4768}+F{0.249498,0.181656,0.239466,0.329379}+G4{0.143763}
+   2  TPM2u+F+I+G4   0.6118  TPM2u{2.01491,7.4843}+F{0.225577,0.326505,0.259558,0.18836}+I{0.571599}+G4{0.922749}
+   3  TIM2+F+I+G4    0.5587  TIM2{2.35332,6.54916,10.9478}+F{0.285185,0.22513,0.251396,0.238289}+I{0.498971}+G4{1.24593}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -12226.5355 (s.e. 505.8554)
+Unconstrained log-likelihood (without tree): -3869.7095
+Number of free parameters (#branches + #model parameters): 171
+Akaike information criterion (AIC) score: 24795.0711
+Corrected Akaike information criterion (AICc) score: 24863.0757
+Bayesian information criterion (BIC) score: 25640.5100
+
+Marginal log-likelihood of the tree: -13009.8703
+Marginal Akaike information criterion (mAIC) score: 26361.7407
+
+Total tree length (sum of branch lengths): 9.3899
+Sum of internal branch lengths: 2.3918 (25.4724% of tree length)
+
+WARNING: 6 near-zero internal branches (<0.0010) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Amblyomma_variegatum' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                                          +---Pinelema_bailongensis
+                                                       +--| (95)
+                                                       |  +--Pinelema_zonaria
+                                                    +--| (57)
+                                                    |  +--Pinelema_liangxi
+                                                 +**| (22)
+                                                 |  +---Pinelema_cunfengensis
+                                              +--| (68)
+                                              |  |                    +---Pinelema_cheni
+                                              |  |                 +--| (92)
+                                              |  |                 |  |  +--Pinelema_cordata
+                                              |  |                 |  +--| (95)
+                                              |  |                 |     +---Pinelema_wangshang
+                                              |  |              +--| (85)
+                                              |  |              |  +---------Pinelema_yashanensis
+                                              |  |           +**| (15)
+                                              |  |           |  +--Pinelema_qingfengensis
+                                              |  |        +**| (17)
+                                              |  |        |  |  +---Pinelema_lizhuang
+                                              |  |        |  +--| (77)
+                                              |  |        |     +--Pinelema_yunchuni
+                                              |  |     +--| (77)
+                                              |  |     |  |  +--Pinelema_huoyan
+                                              |  |     |  +--| (85)
+                                              |  |     |     +--Pinelema_bifida
+                                              |  |  +**| (60)
+                                              |  |  |  |     +--Pinelema_strentarsi
+                                              |  |  |  |  +--| (78)
+                                              |  |  |  |  |  +--Pinelema_shiba
+                                              |  |  |  +--| (78)
+                                              |  |  |     |     +---Pinelema_wenyang
+                                              |  |  |     |  +--| (90)
+                                              |  |  |     |  |  |  +--Pinelema_xiushuiensis
+                                              |  |  |     |  |  +--| (96)
+                                              |  |  |     |  |     |  +--Pinelema_adunca
+                                              |  |  |     |  |     +--| (98)
+                                              |  |  |     |  |        +--Pinelema_spirae
+                                              |  |  |     +**| (42)
+                                              |  |  |        |  +--Pinelema_biyunensis
+                                              |  |  |        +--| (89)
+                                              |  |  |           +--Pinelema_renalis
+                                              |  +--| (68)
+                                              |     |  +--Pinelema_podiensis
+                                              |     +--| (80)
+                                              |        +--Pinelema_tortutheca
+                                           +--| (91)
+                                           |  +--Pinelema_zhewang
+                                        +--| (95)
+                                        |  +--Pinelema_zhenzhuang
+                                     +--| (95)
+                                     |  |  +--Pinelema_nuocnutensis
+                                     |  +--| (99)
+                                     |     +--Pinelema_xiezi
+                                  +--| (80)
+                                  |  |       +---Pinelema_feilong
+                                  |  +-------| (100)
+                                  |          |  +--Pinelema_huobaensis
+                                  |          +--| (98)
+                                  |             +--Pinelema_vesiculata
+                               +--| (31)
+                               |  +-------Pinelema_pacchanensis
+                            +--| (31)
+                            |  |  +-------Pinelema_breviseta
+                            |  +--| (86)
+                            |     +-----Pinelema_dengi
+                         +--| (73)
+                         |  +-----Pinelema_daguaiwan
+                      +--| (49)
+                      |  |  +-------Pinelema_circularis
+                      |  +--| (78)
+                      |     |  +-----------Pinelema_cucphongensis
+                      |     +--| (88)
+                      |        +-------Pinelema_tham
+                   +--| (52)
+                   |  +--Pinelema_mikrosphaira
+                +--| (43)
+                |  |              +--Pinelema_cucurbitina
+                |  |           +--| (54)
+                |  |           |  |  +--Pinelema_dongbei
+                |  |           |  +--| (70)
+                |  |           |     +--Pinelema_spinafemora
+                |  |        +--| (55)
+                |  |        |  +--Pinelema_oculata
+                |  |     +--| (99)
+                |  |     |  +--Pinelema_conglobare
+                |  |  +--| (94)
+                |  |  |  |        +--Pinelema_exiloculata
+                |  |  |  |     +**| (52)
+                |  |  |  |     |  +--Pinelema_pedati
+                |  |  |  |  +--| (95)
+                |  |  |  |  |  +**Pinelema_grandidens
+                |  |  |  +--| (50)
+                |  |  |     +--------Pinelema_laensis
+                |  +--| (45)
+                |     |     +---------------------Pinelema_bella
+                |     |  +--| (63)
+                |     |  |  |  +---Pinelema_curcici
+                |     |  |  +--| (99)
+                |     |  |     +---Pinelema_spirulata
+                |     +--| (63)
+                |        +---Pinelema_damtaoensis
+             +--| (43)
+             |  +------Pinelema_yaosaensis
+        +----| (95)
+        |    +--Usofila_pacifica
+   +----| (94)
+   |    |                   +---------Telema_tenella
+   |    |         +---------| (100)
+   |    |         |         |             +---Telema_auricoma
+   |    |         |         +-------------| (100)
+   |    |         |                       |  +--Telema_guihua
+   |    |         |                       +--| (99)
+   |    |         |                          +--Telema_wunderlichi
+   |    |      +--| (92)
+   |    |      |  |            +----------Apneumonella_jacobsoni
+   |    |      |  +------------| (99)
+   |    |      |               |   +-------------------Seychellia_wiljoi
+   |    |      |               +---| (96)
+   |    |      |                   |             +-----Telemofila_fabata
+   |    |      |                   +-------------| (100)
+   |    |      |                                 +--Telemofila_samosirensis
+   |    |   +--| (64)
+   |    |   |  |                      +--Mekonglema_bailang
+   |    |   |  |                   +--| (66)
+   |    |   |  |                   |  |  +-------Mekonglema_kaorao
+   |    |   |  |                   |  +--| (67)
+   |    |   |  |                   |     |  +--Mekonglema_walayaku
+   |    |   |  |                   |     +--| (68)
+   |    |   |  |                   |        +-----Mekonglema_yan
+   |    |   |  |          +--------| (83)
+   |    |   |  |          |        +--Mekonglema_xinpingi
+   |    |   |  |       +--| (46)
+   |    |   |  |       |  |  +------------Siamlema_changhai
+   |    |   |  |       |  +--| (79)
+   |    |   |  |       |     +-----------Siamlema_suea
+   |    |   |  +-------| (98)
+   |    |   |          |        +--Sundalema_anguina
+   |    |   |          |   +----| (100)
+   |    |   |          |   |    +------Sundalema_bonjol
+   |    |   |          +---| (100)
+   |    |   |              +--------Sundalema_khaorakkiat
+   |    +---| (93)
+   |        +--------------------Zhuanlema_peteri
++--| (98)
+|  +-----------------------------Poecilotheria_regalis
+|
++---------------Selenops_nesophilus
+|
++-------------------------------------------------------Amblyomma_variegatum
+
+Tree in newick format:
+
+(((((((((((((((((((Pinelema_bailongensis:0.0710583216,Pinelema_zonaria:0.0400574581)95:0.0110406809,Pinelema_liangxi:0.0418961734)57:0.0063771445,Pinelema_cunfengensis:0.0689537470)22:0.0000027018,(((((((Pinelema_cheni:0.0606826453,(Pinelema_cordata:0.0509552903,Pinelema_wangshang:0.0707197012)95:0.0127303703)92:0.0059383569,Pinelema_yashanensis:0.1478453147)85:0.0068494130,Pinelema_qingfengensis:0.0250974840)15:0.0000020555,(Pinelema_lizhuang:0.0664365368,Pinelema_yunchuni:0.0489066679)77:0.0061073014)17:0.0000022992,(Pinelema_huoyan:0.0345017688,Pinelema_bifida:0.0218331078)85:0.0123950890)77:0.0040781259,((Pinelema_strentarsi:0.0518197166,Pinelema_shiba:0.0392495993)78:0.0104241914,((Pinelema_wenyang:0.0653321471,(Pinelema_xiushuiensis:0.0295691618,(Pinelema_adunca:0.0436879400,Pinelema_spirae:0.0129516486)98:0.0036505134)96:0.0124823104)90:0.0074414505,(Pinelema_biyunensis:0.0392157860,Pinelema_renalis:0.0321866813)89:0.0057735746)42:0.0000027430)78:0.0075831181)60:0.0000026044,(Pinelema_podiensis:0.0505775381,Pinelema_tortutheca:0.0095505068)80:0.0056403511)68:0.0134936683)68:0.0050425391,Pinelema_zhewang:0.0307963183)91:0.0107893769,Pinelema_zhenzhuang:0.0529510855)95:0.0191548461,(Pinelema_nuocnutensis:0.0270169933,Pinelema_xiezi:0.0534318969)99:0.0230321783)95:0.0196433532,(Pinelema_feilong:0.0674573061,(Pinelema_huobaensis:0.0390137846,Pinelema_vesiculata:0.0221052998)98:0.0232561103)100:0.1250392468)80:0.0107938187,Pinelema_pacchanensis:0.1265525206)31:0.0088281647,(Pinelema_breviseta:0.1206759109,Pinelema_dengi:0.0926334606)86:0.0224511870)31:0.0031307865,Pinelema_daguaiwan:0.0986280845)73:0.0204574889,(Pinelema_circularis:0.1217582483,(Pinelema_cucphongensis:0.1846617802,Pinelema_tham:0.1168095697)88:0.0171119298)78:0.0292525824)49:0.0082326713,Pinelema_mikrosphaira:0.0355914173)52:0.0147624158,(((((Pinelema_cucurbitina:0.0332310456,(Pinelema_dongbei:0.0369403572,Pinelema_spinafemora:0.0303284056)70:0.0016474945)54:0.0032156354,Pinelema_oculata:0.0209432440)55:0.0037974946,Pinelema_conglobare:0.0324738823)99:0.0140703661,(((Pinelema_exiloculata:0.0362055442,Pinelema_pedati:0.0292500287)52:0.0000028553,Pinelema_grandidens:0.0000010000)95:0.0021445959,Pinelema_laensis:0.1314191196)50:0.0034500481)94:0.0168415097,((Pinelema_bella:0.3223978000,(Pinelema_curcici:0.0672983714,Pinelema_spirulata:0.0714504866)99:0.0273839194)63:0.0314161639,Pinelema_damtaoensis:0.0636100327)63:0.0184921411)45:0.0146344585)43:0.0227212909,Pinelema_yaosaensis:0.1047346882)43:0.0085075052,Usofila_pacifica:0.0564229205)95:0.0813968115,((((Telema_tenella:0.1536677847,(Telema_auricoma:0.0671861371,(Telema_guihua:0.0352994476,Telema_wunderlichi:0.0207456026)99:0.0376397418)100:0.2086318988)100:0.1553285621,(Apneumonella_jacobsoni:0.1700433819,(Seychellia_wiljoi:0.2962653992,(Telemofila_fabata:0.0934761334,Telemofila_samosirensis:0.0544866442)100:0.2080903668)96:0.0707984728)99:0.1977069812)92:0.0499346898,((((Mekonglema_bailang:0.0223288431,(Mekonglema_kaorao:0.1185283914,(Mekonglema_walayaku:0.0464790001,Mekonglema_yan:0.0933085149)68:0.0143136434)67:0.0075662218)66:0.0052546314,Mekonglema_xinpingi:0.0246754522)83:0.1319723604,(Siamlema_changhai:0.1968398368,Siamlema_suea:0.1765715919)79:0.0324106863)46:0.0228521795,((Sundalema_anguina:0.0446946525,Sundalema_bonjol:0.1076720557)100:0.0739875968,Sundalema_khaorakkiat:0.1297735764)100:0.0657029947)98:0.1219035158)64:0.0468657853,Zhuanlema_peteri:0.3050382971)93:0.0652713182)94:0.0770165916,Poecilotheria_regalis:0.4432063048)98:0.0558680477,Selenops_nesophilus:0.2315776891,Amblyomma_variegatum:0.8163348279);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -12226.569746
+Robinson-Foulds distance between ML tree and consensus tree: 8
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                                       +---Pinelema_bailongensis
+                                                    +--| (95)
+                                                    |  +--Pinelema_zonaria
+                                                 +--| (57)
+                                                 |  +--Pinelema_liangxi
+                                              +--| (22)
+                                              |  +---Pinelema_cunfengensis
+                                           +--| (68)
+                                           |  |                 +---Pinelema_cheni
+                                           |  |              +--| (92)
+                                           |  |              |  |  +--Pinelema_cordata
+                                           |  |              |  +--| (95)
+                                           |  |              |     +---Pinelema_wangshang
+                                           |  |           +--| (85)
+                                           |  |           |  +---------Pinelema_yashanensis
+                                           |  |        +--| (32)
+                                           |  |        |  |  +---Pinelema_lizhuang
+                                           |  |        |  +--| (77)
+                                           |  |        |     +--Pinelema_yunchuni
+                                           |  |     +--| (77)
+                                           |  |     |  |     +--Pinelema_huoyan
+                                           |  |     |  |  +--| (85)
+                                           |  |     |  |  |  +--Pinelema_bifida
+                                           |  |     |  +--| (46)
+                                           |  |     |     +--Pinelema_qingfengensis
+                                           |  |  +--| (60)
+                                           |  |  |  |     +--Pinelema_strentarsi
+                                           |  |  |  |  +--| (78)
+                                           |  |  |  |  |  +--Pinelema_shiba
+                                           |  |  |  +--| (78)
+                                           |  |  |     |     +---Pinelema_wenyang
+                                           |  |  |     |  +--| (90)
+                                           |  |  |     |  |  |  +--Pinelema_xiushuiensis
+                                           |  |  |     |  |  +--| (96)
+                                           |  |  |     |  |     |  +--Pinelema_adunca
+                                           |  |  |     |  |     +--| (98)
+                                           |  |  |     |  |        +--Pinelema_spirae
+                                           |  |  |     +--| (42)
+                                           |  |  |        |  +--Pinelema_biyunensis
+                                           |  |  |        +--| (89)
+                                           |  |  |           +--Pinelema_renalis
+                                           |  +--| (68)
+                                           |     |  +--Pinelema_podiensis
+                                           |     +--| (80)
+                                           |        +--Pinelema_tortutheca
+                                        +--| (91)
+                                        |  +--Pinelema_zhewang
+                                     +--| (95)
+                                     |  +--Pinelema_zhenzhuang
+                                  +--| (95)
+                                  |  |  +--Pinelema_nuocnutensis
+                                  |  +--| (99)
+                                  |     +--Pinelema_xiezi
+                               +--| (80)
+                               |  |       +---Pinelema_feilong
+                               |  +-------| (100)
+                               |          |  +--Pinelema_huobaensis
+                               |          +--| (98)
+                               |             +--Pinelema_vesiculata
+                            +--| (45)
+                            |  +-----Pinelema_daguaiwan
+                         +--| (73)
+                         |  |     +-------Pinelema_breviseta
+                         |  |  +--| (86)
+                         |  |  |  +-----Pinelema_dengi
+                         |  +--| (40)
+                         |     +--------Pinelema_pacchanensis
+                      +--| (49)
+                      |  |  +-------Pinelema_circularis
+                      |  +--| (78)
+                      |     |  +-----------Pinelema_cucphongensis
+                      |     +--| (88)
+                      |        +-------Pinelema_tham
+                   +--| (52)
+                   |  +--Pinelema_mikrosphaira
+                +--| (43)
+                |  |              +--Pinelema_cucurbitina
+                |  |           +--| (54)
+                |  |           |  |  +--Pinelema_dongbei
+                |  |           |  +--| (70)
+                |  |           |     +--Pinelema_spinafemora
+                |  |        +--| (55)
+                |  |        |  +--Pinelema_oculata
+                |  |     +--| (99)
+                |  |     |  +--Pinelema_conglobare
+                |  |  +--| (94)
+                |  |  |  |        +--Pinelema_exiloculata
+                |  |  |  |     +--| (52)
+                |  |  |  |     |  +--Pinelema_pedati
+                |  |  |  |  +--| (95)
+                |  |  |  |  |  +--Pinelema_grandidens
+                |  |  |  +--| (50)
+                |  |  |     +--------Pinelema_laensis
+                |  +--| (45)
+                |     |     +---------------------Pinelema_bella
+                |     |  +--| (63)
+                |     |  |  |  +---Pinelema_curcici
+                |     |  |  +--| (99)
+                |     |  |     +---Pinelema_spirulata
+                |     +--| (63)
+                |        +---Pinelema_damtaoensis
+             +--| (43)
+             |  +------Pinelema_yaosaensis
+        +----| (95)
+        |    +--Usofila_pacifica
+   +----| (94)
+   |    |                   +---------Telema_tenella
+   |    |         +---------| (100)
+   |    |         |         |             +---Telema_auricoma
+   |    |         |         +-------------| (100)
+   |    |         |                       |  +--Telema_guihua
+   |    |         |                       +--| (99)
+   |    |         |                          +--Telema_wunderlichi
+   |    |      +--| (92)
+   |    |      |  |            +----------Apneumonella_jacobsoni
+   |    |      |  +------------| (99)
+   |    |      |               |   +-------------------Seychellia_wiljoi
+   |    |      |               +---| (96)
+   |    |      |                   |             +-----Telemofila_fabata
+   |    |      |                   +-------------| (100)
+   |    |      |                                 +--Telemofila_samosirensis
+   |    |   +--| (64)
+   |    |   |  |                      +--Mekonglema_bailang
+   |    |   |  |                   +--| (66)
+   |    |   |  |                   |  |  +-------Mekonglema_kaorao
+   |    |   |  |                   |  +--| (67)
+   |    |   |  |                   |     |  +--Mekonglema_walayaku
+   |    |   |  |                   |     +--| (68)
+   |    |   |  |                   |        +-----Mekonglema_yan
+   |    |   |  |          +--------| (83)
+   |    |   |  |          |        +--Mekonglema_xinpingi
+   |    |   |  |       +--| (46)
+   |    |   |  |       |  |  +------------Siamlema_changhai
+   |    |   |  |       |  +--| (79)
+   |    |   |  |       |     +-----------Siamlema_suea
+   |    |   |  +-------| (98)
+   |    |   |          |        +--Sundalema_anguina
+   |    |   |          |   +----| (100)
+   |    |   |          |   |    +------Sundalema_bonjol
+   |    |   |          +---| (100)
+   |    |   |              +--------Sundalema_khaorakkiat
+   |    +---| (93)
+   |        +--------------------Zhuanlema_peteri
++--| (98)
+|  +-----------------------------Poecilotheria_regalis
+|
++--------------Selenops_nesophilus
+|
++-------------------------------------------------------Amblyomma_variegatum
+
+
+Consensus tree in newick format: 
+
+((((((((((((((((((Pinelema_bailongensis:0.0709667226,Pinelema_zonaria:0.0399854984)95:0.0110062413,Pinelema_liangxi:0.0417937942)57:0.0063735883,Pinelema_cunfengensis:0.0687552547)22:0.0000020738,((((((Pinelema_cheni:0.0605781619,(Pinelema_cordata:0.0508483471,Pinelema_wangshang:0.0705981613)95:0.0127200721)92:0.0059284592,Pinelema_yashanensis:0.1475265615)85:0.0068348223,(Pinelema_lizhuang:0.0663095841,Pinelema_yunchuni:0.0488254157)77:0.0060966480)32:0.0000023040,((Pinelema_huoyan:0.0344640308,Pinelema_bifida:0.0217898434)85:0.0123478245,Pinelema_qingfengensis:0.0250455577)46:0.0000021915)77:0.0040663613,((Pinelema_strentarsi:0.0517347013,Pinelema_shiba:0.0391752524)78:0.0103891169,((Pinelema_wenyang:0.0652030188,(Pinelema_xiushuiensis:0.0295304212,(Pinelema_adunca:0.0436011542,Pinelema_spirae:0.0129271541)98:0.0036415311)96:0.0124569492)90:0.0074305578,(Pinelema_biyunensis:0.0391364028,Pinelema_renalis:0.0321238046)89:0.0057658810)42:0.0000026714)78:0.0075697165)60:0.0000026982,(Pinelema_podiensis:0.0504724780,Pinelema_tortutheca:0.0095298893)80:0.0056301855)68:0.0134875299)68:0.0050650833,Pinelema_zhewang:0.0307057077)91:0.0106872097,Pinelema_zhenzhuang:0.0525522815)95:0.0186937935,(Pinelema_nuocnutensis:0.0266832831,Pinelema_xiezi:0.0535555986)99:0.0237486226)95:0.0220475420,(Pinelema_feilong:0.0668582269,(Pinelema_huobaensis:0.0388713375,Pinelema_vesiculata:0.0220536741)98:0.0238722969)100:0.1216800214)80:0.0127169454,Pinelema_daguaiwan:0.0964150939)45:0.0039788454,((Pinelema_breviseta:0.1210022159,Pinelema_dengi:0.0907061383)86:0.0192596998,Pinelema_pacchanensis:0.1299228178)40:0.0055342455)73:0.0234103822,(Pinelema_circularis:0.1210070161,(Pinelema_cucphongensis:0.1844167224,Pinelema_tham:0.1165005144)88:0.0175275403)78:0.0291457832)49:0.0078214895,Pinelema_mikrosphaira:0.0357713262)52:0.0148694569,(((((Pinelema_cucurbitina:0.0331155675,(Pinelema_dongbei:0.0368887273,Pinelema_spinafemora:0.0302776146)70:0.0016438906)54:0.0032064911,Pinelema_oculata:0.0209123215)55:0.0037863684,Pinelema_conglobare:0.0324312889)99:0.0139947410,(((Pinelema_exiloculata:0.0361532105,Pinelema_pedati:0.0292102885)52:0.0000029391,Pinelema_grandidens:0.0000025516)95:0.0021367605,Pinelema_laensis:0.1312191363)50:0.0034593250)94:0.0166843070,((Pinelema_bella:0.3218981826,(Pinelema_curcici:0.0670701313,Pinelema_spirulata:0.0713957697)99:0.0273372210)63:0.0312849621,Pinelema_damtaoensis:0.0635070376)63:0.0186628876)45:0.0143388222)43:0.0223490201,Pinelema_yaosaensis:0.1049105907)43:0.0125439467,Usofila_pacifica:0.0545699830)95:0.0775444524,((((Telema_tenella:0.1531218036,(Telema_auricoma:0.0670487208,(Telema_guihua:0.0352287213,Telema_wunderlichi:0.0206265349)99:0.0375980512)100:0.2081450880)100:0.1548698516,(Apneumonella_jacobsoni:0.1686581692,(Seychellia_wiljoi:0.2950349582,(Telemofila_fabata:0.0932961510,Telemofila_samosirensis:0.0544004511)100:0.2073845676)96:0.0715930683)99:0.1963282307)92:0.0496710933,((((Mekonglema_bailang:0.0222943684,(Mekonglema_kaorao:0.1183449526,(Mekonglema_walayaku:0.0464097023,Mekonglema_yan:0.0931586522)68:0.0142841278)67:0.0075543207)66:0.0052413001,Mekonglema_xinpingi:0.0246369800)83:0.1317387860,(Siamlema_changhai:0.1965292127,Siamlema_suea:0.1759322348)79:0.0323618395)46:0.0228260312,((Sundalema_anguina:0.0446048026,Sundalema_bonjol:0.1074434248)100:0.0740737317,Sundalema_khaorakkiat:0.1293564782)100:0.0654906658)98:0.1218215759)64:0.0468803597,Zhuanlema_peteri:0.3048304508)93:0.0643683132)94:0.0766828378,Poecilotheria_regalis:0.4391712133)98:0.0556561510,Selenops_nesophilus:0.2291714438,Amblyomma_variegatum:0.8133873132);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 01:54:48 2026
+Total CPU time used: 81.973084 seconds (0h:1m:21s)
+Total wall-clock time used: 83.09884501 seconds (0h:1m:23s)
+

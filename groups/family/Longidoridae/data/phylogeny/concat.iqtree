@@ -1,0 +1,927 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 193 taxa with 4 partitions and 3429 total sites (38.8775% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	101	1765	790	365	1047	1047	18S.fasta
+   2	DNA	143	668	449	269	294	294	28S.fasta
+   3	DNA	130	377	294	194	139	139	COI.fasta
+   4	DNA	132	619	513	247	151	151	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: GTR+I+R4:18S.fasta,TIM3+R4:28S.fasta,TIM+F+I+R5:COI.fasta,TIM3+R4:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  GTR+I+R4         -12913.514   25853.028 + 3.01e-314   25853.236 + 3.23e-314   25924.215 + 1.48e-323
+   2  TIM3+R4          -11476.054   22972.109 + 3.01e-314   22972.444 + 3.23e-314   23017.152 + 1.48e-323
+   3  TIM+F+I+R5       -17824.870   35681.741 + 3.01e-314   35683.252 + 3.23e-314   35744.657 + 1.48e-323
+   4  TIM3+R4          -10712.147   21444.294 + 3.01e-314   21444.656 + 3.23e-314   21488.575 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  GTR+F+I+R4     0.1012  GTR{1.08903,2.22566,1.61081,0.644067,4.60628}+F{0.276965,0.212945,0.261196,0.248894}+I{0.332469}+R4{0.511056,0.427693,0.117969,2.73218,0.0300991,9.13284,0.0084079,21.9108}
+   2  TIM3+F+R4      0.3308  TIM3{0.481439,1.91281,4.32077}+F{0.254693,0.23814,0.315583,0.191584}+R4{0.499277,0.061089,0.263172,0.651723,0.168582,2.23956,0.0689683,6.09606}
+   3  TIM+F+I+R5     7.1845  TIM{11.8334,2.61385,46.579}+F{0.246545,0.161264,0.234153,0.358037}+I{0.345353}+R5{0.265627,0.0430319,0.0603773,0.379849,0.142027,0.855237,0.0371283,1.91064,0.149488,5.17253}
+   4  TIM3+F+R4      0.5182  TIM3{0.807005,1.58953,2.82866}+F{0.234373,0.232123,0.280241,0.253263}+R4{0.619299,0.238574,0.236344,1.36425,0.116857,2.91253,0.0275,6.88977}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+
+**NOTE**: Consensus tree has higher likelihood than ML tree found! Please use consensus tree below.
+Log-likelihood of the tree: -52707.2224 (s.e. 1570.2981)
+Unconstrained log-likelihood (without tree): -19787.3756
+Number of free parameters (#branches + #model parameters): 440
+Akaike information criterion (AIC) score: 106294.4448
+Corrected Akaike information criterion (AICc) score: 106424.3243
+Bayesian information criterion (BIC) score: 108996.0554
+
+Marginal log-likelihood of the tree: -56826.2129
+Marginal Akaike information criterion (mAIC) score: 114532.4258
+
+Total tree length (sum of branch lengths): 23.5705
+Sum of internal branch lengths: 5.5836 (23.6890% of tree length)
+
+WARNING: 6 near-zero internal branches (<0.0003) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Trichuris_ovis' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                                         +--Longidorus_aetnaeus
+                                                      +--| (100)
+                                                      |  +--Longidorus_leptocephalus
+                                                   +--| (100)
+                                                   |  |           +--Longidorus_artemisiae
+                                                   |  |        +--| (55)
+                                                   |  |        |  |     +--Longidorus_intermedius
+                                                   |  |        |  |  +--| (100)
+                                                   |  |        |  |  |  +--Longidorus_piceicola
+                                                   |  |        |  +--| (92)
+                                                   |  |        |     +--Longidorus_fragilis
+                                                   |  |     +--| (59)
+                                                   |  |     |  +--Longidorus_elongatus
+                                                   |  |  +--| (100)
+                                                   |  |  |  +--Longidorus_uroshis
+                                                   |  +--| (96)
+                                                   |     |  +--Longidorus_distinctus
+                                                   |     +--| (94)
+                                                   |        |  +--Longidorus_juvenilis
+                                                   |        +--| (97)
+                                                   |           |  +--Longidorus_crassus
+                                                   |           +--| (100)
+                                                   |              +--Longidorus_grandis
+                                                +**| (72)
+                                                |  |                    +--Longidorus_andalusicus
+                                                |  |                 +--| (100)
+                                                |  |                 |  +--Longidorus_orientalis
+                                                |  |              +--| (99)
+                                                |  |              |  +--Longidorus_oleae
+                                                |  |           +--| (92)
+                                                |  |           |  +--Longidorus_vineacola
+                                                |  |        +--| (60)
+                                                |  |        |  |     +--Longidorus_lusitanicus
+                                                |  |        |  |  +--| (67)
+                                                |  |        |  |  |  |     +--Longidorus_magnus
+                                                |  |        |  |  |  |  +--| (100)
+                                                |  |        |  |  |  |  |  +--Longidorus_vinearum
+                                                |  |        |  |  |  +--| (75)
+                                                |  |        |  |  |     |     +--Longidorus_silvestris
+                                                |  |        |  |  |     |  +--| (100)
+                                                |  |        |  |  |     |  |  +--Longidorus_wicuolea
+                                                |  |        |  |  |     +--| (73)
+                                                |  |        |  |  |        +--Longidorus_oakgracilis
+                                                |  |        |  +--| (54)
+                                                |  |        |     |  +--Longidorus_onubensis
+                                                |  |        |     +--| (95)
+                                                |  |        |        |  +--Longidorus_goodeyi
+                                                |  |        |        +--| (97)
+                                                |  |        |           +--Longidorus_panderaltum
+                                                |  |     +--| (69)
+                                                |  |     |  |        +--Longidorus_baeticus
+                                                |  |     |  |     +--| (94)
+                                                |  |     |  |     |  +--Longidorus_fasciatus
+                                                |  |     |  |  +--| (88)
+                                                |  |     |  |  |  +--Longidorus_macrodorus
+                                                |  |     |  +--| (87)
+                                                |  |     |     |  +--Longidorus_iuglandis
+                                                |  |     |     +--| (100)
+                                                |  |     |        +--Longidorus_nevesi
+                                                |  |  +--| (99)
+                                                |  |  |  +--Longidorus_crataegi
+                                                |  +--| (97)
+                                                |     +--Longidorus_oakcrassus
+                                             +--| (48)
+                                             |  |  +--Paralongidorus_iranicus
+                                             |  +--| (88)
+                                             |     +--Siddiqia_paramaxima
+                                          +--| (98)
+                                          |  |                       +--Longidorus_attenuatus
+                                          |  |                    +--| (91)
+                                          |  |                    |  |        +--Longidorus_iranicus
+                                          |  |                    |  |     +--| (100)
+                                          |  |                    |  |     |  +--Longidorus_pseudoelongatus
+                                          |  |                    |  |  +--| (100)
+                                          |  |                    |  |  |  +--Longidorus_pauli
+                                          |  |                    |  +--| (100)
+                                          |  |                    |     +--Longidorus_proximus
+                                          |  |                 +--| (85)
+                                          |  |                 |  |        +--Longidorus_athesinus
+                                          |  |                 |  |     +--| (93)
+                                          |  |                 |  |     |  +--Longidorus_kuiperi
+                                          |  |                 |  |  +--| (86)
+                                          |  |                 |  |  |  +--Longidorus_glycines
+                                          |  |                 |  +--| (77)
+                                          |  |                 |     +--Longidorus_closelongatus
+                                          |  |              +--| (66)
+                                          |  |              |  +--Longidorus_dunensis
+                                          |  |           +--| (70)
+                                          |  |           |  |     +--Longidorus_apulus
+                                          |  |           |  |  +--| (89)
+                                          |  |           |  |  |  +--Siddiqia_litoralis
+                                          |  |           |  +--| (80)
+                                          |  |           |     +--Longidorus_edmundsi
+                                          |  |        +--| (77)
+                                          |  |        |  +--Longidorus_euonymus
+                                          |  |     +--| (56)
+                                          |  |     |  |  +--Longidorus_indalus
+                                          |  |     |  +--| (81)
+                                          |  |     |     |           +--Longidorus_rubi
+                                          |  |     |     |        +--| (93)
+                                          |  |     |     |        |  +--Longidorus_vallensis
+                                          |  |     |     |     +**| (40)
+                                          |  |     |     |     |  |     +--Longidorus_carpetanensis
+                                          |  |     |     |     |  |  +--| (100)
+                                          |  |     |     |     |  |  |  +--Longidorus_pacensis
+                                          |  |     |     |     |  +--| (93)
+                                          |  |     |     |     |     |  +--Longidorus_maginicus
+                                          |  |     |     |     |     +--| (94)
+                                          |  |     |     |     |        +--Longidorus_pini
+                                          |  |     |     |  +--| (87)
+                                          |  |     |     |  |  +--Longidorus_asiaticus
+                                          |  |     |     +--| (59)
+                                          |  |     |        |  +--Longidorus_alvegus
+                                          |  |     |        +--| (59)
+                                          |  |     |           +--Longidorus_persicus
+                                          |  |  +--| (65)
+                                          |  |  |  |  +--Longidorus_breviannulatus
+                                          |  |  |  +--| (95)
+                                          |  |  |     |  +--Longidorus_juglandicola
+                                          |  |  |     +--| (96)
+                                          |  |  |        |  +--Longidorus_biformis
+                                          |  |  |        +--| (100)
+                                          |  |  |           +--Longidorus_paralongicaudatus
+                                          |  +**| (30)
+                                          |     |        +**Longidorus_profundorum
+                                          |     |     +--| (100)
+                                          |     |     |  +--Longidorus_raskii
+                                          |     |  +--| (100)
+                                          |     |  |  +**Longidorus_arthensis
+                                          |     +--| (96)
+                                          |        +--Longidorus_danuvii
+                                       +--| (45)
+                                       |  |  +--Longidorus_iliturgiensis
+                                       |  +--| (76)
+                                       |     +--Longidorus_tabrizicus
+                                    +--| (83)
+                                    |  |     +--Longidorus_africanus
+                                    |  |  +--| (53)
+                                    |  |  |  |        +--Longidorus_caespiticola
+                                    |  |  |  |     +--| (55)
+                                    |  |  |  |     |  |  +--Longidorus_lignosus
+                                    |  |  |  |     |  +--| (89)
+                                    |  |  |  |     |     +--Longidorus_poessneckensis
+                                    |  |  |  |  +--| (100)
+                                    |  |  |  |  |  |  +--Longidorus_helveticus
+                                    |  |  |  |  |  +--| (100)
+                                    |  |  |  |  |     |  +--Longidorus_macrosoma
+                                    |  |  |  |  |     +--| (99)
+                                    |  |  |  |  |        +--Longidorus_pius
+                                    |  |  |  +--| (99)
+                                    |  |  |     +--Paralongidorus_bikanerensis
+                                    |  +--| (40)
+                                    |     |        +--Paralongidorus_lusitanicus
+                                    |     |     +--| (100)
+                                    |     |     |  +--Paralongidorus_plesioepimikis
+                                    |     |  +--| (96)
+                                    |     |  |  +--Siddiqia_maxima
+                                    |     +--| (96)
+                                    |        +--Siddiqia_rex
+                                 +--| (90)
+                                 |  |     +--Longidorus_hangzhouensis
+                                 |  |  +--| (100)
+                                 |  |  |  +--Longidorus_camelliae
+                                 |  +--| (98)
+                                 |     |  +---Longidorus_henanus
+                                 |     +--| (97)
+                                 |        |     +--Longidorus_jonesi
+                                 |        |  +--| (100)
+                                 |        |  |  +--Longidorus_diadecturus
+                                 |        +--| (100)
+                                 |           +--Longidorus_litchii
+                              +--| (95)
+                              |  +--Paralongidorus_sali
+                           +--| (100)
+                           |  +--Longidorus_pisi
+                        +--| (100)
+                        |  +--Longidorus_laevicapitatus
+                     +--| (99)
+                     |  |                                   +--Xiphinema_andalusiense
+                     |  |                                +--| (98)
+                     |  |                                |  +--Xiphinema_cadavalense
+                     |  |                             +--| (100)
+                     |  |                             |  +--Xiphinema_baetica
+                     |  |                          +--| (91)
+                     |  |                          |  |           +--Xiphinema_belmontense
+                     |  |                          |  |        +--| (98)
+                     |  |                          |  |        |  +**Xiphinema_abrantinum
+                     |  |                          |  |     +--| (94)
+                     |  |                          |  |     |  |  +--Xiphinema_pseudocoxi
+                     |  |                          |  |     |  +**| (83)
+                     |  |                          |  |     |     +--Xiphinema_dentatum
+                     |  |                          |  |  +--| (93)
+                     |  |                          |  |  |  |     +--Xiphinema_ingens
+                     |  |                          |  |  |  |  +--| (100)
+                     |  |                          |  |  |  |  |  +**Xiphinema_artemisiae
+                     |  |                          |  |  |  +--| (93)
+                     |  |                          |  |  |     +--Xiphinema_macroacanthum
+                     |  |                          |  +--| (93)
+                     |  |                          |     |        +--Xiphinema_diversicaudatum
+                     |  |                          |     |     +--| (100)
+                     |  |                          |     |     |  +--Xiphinema_bakeri
+                     |  |                          |     |  +--| (90)
+                     |  |                          |     |  |  +--Xiphinema_turdetanense
+                     |  |                          |     +--| (89)
+                     |  |                          |        +--Xiphinema_globosum
+                     |  |                       +--| (98)
+                     |  |                       |  +--Xiphinema_cretense
+                     |  |                    +--| (99)
+                     |  |                    |  |  +--Xiphinema_coxi
+                     |  |                    |  +--| (99)
+                     |  |                    |     +--Xiphinema_basiri
+                     |  |                 +--| (100)
+                     |  |                 |  +--Xiphinema_index
+                     |  |              +--| (86)
+                     |  |              |  |                 +--Xiphinema_barense
+                     |  |              |  |              +--| (95)
+                     |  |              |  |              |  |                       +--Xiphinema_celtiense
+                     |  |              |  |              |  |                    +--| (70)
+                     |  |              |  |              |  |                    |  |  +--Xiphinema_gersoni
+                     |  |              |  |              |  |                    |  +--| (63)
+                     |  |              |  |              |  |                    |     +--Xiphinema_mengibarense
+                     |  |              |  |              |  |                 +--| (53)
+                     |  |              |  |              |  |                 |  +--Xiphinema_iznajarense
+                     |  |              |  |              |  |              +--| (45)
+                     |  |              |  |              |  |              |  +--Xiphinema_hispanum
+                     |  |              |  |              |  |           +--| (56)
+                     |  |              |  |              |  |           |  |  +--Xiphinema_hispidum
+                     |  |              |  |              |  |           |  +--| (87)
+                     |  |              |  |              |  |           |     +--Xiphinema_histriae
+                     |  |              |  |              |  |        +--| (68)
+                     |  |              |  |              |  |        |  |     +--Xiphinema_italiae
+                     |  |              |  |              |  |        |  |  +--| (92)
+                     |  |              |  |              |  |        |  |  |  +--Xiphinema_meridianum
+                     |  |              |  |              |  |        |  +--| (91)
+                     |  |              |  |              |  |        |     +--Xiphinema_pyrenaicum
+                     |  |              |  |              |  |     +--| (63)
+                     |  |              |  |              |  |     |  +--Xiphinema_aceri
+                     |  |              |  |              |  |  +--| (82)
+                     |  |              |  |              |  |  |  +--Xiphinema_sphaerocephalum
+                     |  |              |  |              |  +--| (91)
+                     |  |              |  |              |     |  +--Longidorus_cretensis
+                     |  |              |  |              |     +**| (76)
+                     |  |              |  |              |        +--Xiphinema_zagrosense
+                     |  |              |  |           +--| (76)
+                     |  |              |  |           |  +--Xiphinema_vuittenezi
+                     |  |              |  |        +--| (91)
+                     |  |              |  |        |  |  +--Xiphinema_nuragicum
+                     |  |              |  |        |  +--| (73)
+                     |  |              |  |        |     |  +--Xiphinema_herakliense
+                     |  |              |  |        |     +--| (73)
+                     |  |              |  |        |        +--Xiphinema_israeliae
+                     |  |              |  |     +--| (97)
+                     |  |              |  |     |  |  +--Xiphinema_conurum
+                     |  |              |  |     |  +--| (95)
+                     |  |              |  |     |     +--Xiphinema_robbinsi
+                     |  |              |  |  +--| (94)
+                     |  |              |  |  |  |        +--Xiphinema_ifacolum
+                     |  |              |  |  |  |     +--| (99)
+                     |  |              |  |  |  |     |  +--Xiphinema_paritaliae
+                     |  |              |  |  |  |  +--| (95)
+                     |  |              |  |  |  |  |  |  +--Xiphinema_oleae
+                     |  |              |  |  |  |  |  +--| (100)
+                     |  |              |  |  |  |  |     +--Xiphinema_turcicum
+                     |  |              |  |  |  +--| (95)
+                     |  |              |  |  |     |  +--Xiphinema_lupini
+                     |  |              |  |  |     +--| (100)
+                     |  |              |  |  |        +--Xiphinema_lapidosum
+                     |  |              |  +--| (89)
+                     |  |              |     +--Xiphinema_hunaniense
+                     |  |           +**| (71)
+                     |  |           |  |     +--Xiphinema_chambersi
+                     |  |           |  |  +--| (100)
+                     |  |           |  |  |  +--Xiphinema_naturale
+                     |  |           |  +--| (96)
+                     |  |           |     |        +--Xiphinema_elongatum
+                     |  |           |     |     +--| (100)
+                     |  |           |     |     |  +--Xiphinema_savanicola
+                     |  |           |     |  +--| (100)
+                     |  |           |     |  |  +--Xiphinema_insigne
+                     |  |           |     +--| (95)
+                     |  |           |        +--Xiphinema_setariae
+                     |  |        +--| (99)
+                     |  |        |  +----Xiphinema_radicicola
+                     |  |     +--| (98)
+                     |  |     |  |  +--Xiphinema_brasiliense
+                     |  |     |  +--| (100)
+                     |  |     |     +--Xiphinema_ensiculiferum
+                     |  |  +--| (98)
+                     |  |  |  |     +--Xiphinema_krugi
+                     |  |  |  |  +--| (98)
+                     |  |  |  |  |  +--Xiphinema_costaricense
+                     |  |  |  +--| (97)
+                     |  |  |     |  +--Xiphinema_longicaudatum
+                     |  |  |     +--| (98)
+                     |  |  |        +--Xiphinema_variegatum
+                     |  +--| (100)
+                     |     +--Xiphinema_surinamense
+                  +--| (99)
+                  |  |          +---Xiphidorus_balcarceanus
+                  |  |       +--| (100)
+                  |  |       |  +--Xiphidorus_yepesara
+                  |  |  +----| (100)
+                  |  |  |    +--Xiphidorus_minor
+                  |  +--| (95)
+                  |     |                             +--Xiphinema_americanum
+                  |     |                          +--| (74)
+                  |     |                          |  |        +--Xiphinema_brevicolle
+                  |     |                          |  |     +--| (100)
+                  |     |                          |  |     |  |  +--Xiphinema_brevicollum
+                  |     |                          |  |     |  +--| (100)
+                  |     |                          |  |     |     +--Xiphinema_parataylori
+                  |     |                          |  |  +--| (99)
+                  |     |                          |  |  |  |  +--Xiphinema_inaequale
+                  |     |                          |  |  |  +--| (100)
+                  |     |                          |  |  |     +--Xiphinema_lambertii
+                  |     |                          |  +--| (90)
+                  |     |                          |     +--Xiphinema_primum
+                  |     |                       +--| (83)
+                  |     |                       |  |     +--Xiphinema_oxycaudatum
+                  |     |                       |  |  +--| (95)
+                  |     |                       |  |  |  +--Xiphinema_peruvianum
+                  |     |                       |  +--| (66)
+                  |     |                       |     |  +--Xiphinema_citricolum
+                  |     |                       |     +--| (58)
+                  |     |                       |        |     +--Xiphinema_floridae
+                  |     |                       |        |  +--| (62)
+                  |     |                       |        |  |  +--Xiphinema_luci
+                  |     |                       |        +--| (89)
+                  |     |                       |           +--Xiphinema_georgianum
+                  |     |                    +--| (70)
+                  |     |                    |  |     +--Xiphinema_santos
+                  |     |                    |  |  +--| (87)
+                  |     |                    |  |  |  +--Xiphinema_laevistriatum
+                  |     |                    |  +--| (62)
+                  |     |                    |     |  +--Xiphinema_californicum
+                  |     |                    |     +--| (85)
+                  |     |                    |        +**Xiphinema_pacificum
+                  |     |                 +--| (72)
+                  |     |                 |  +--Xiphinema_tarjanense
+                  |     |              +--| (27)
+                  |     |              |  +--Xiphinema_rivesi
+                  |     |           +--| (100)
+                  |     |           |  |  +--Xiphinema_thornei
+                  |     |           |  +--| (34)
+                  |     |           |     +**Xiphinema_utahense
+                  |     |        +--| (96)
+                  |     |        |  +--Xiphinema_simile
+                  |     |     +--| (84)
+                  |     |     |  |                    +--Xiphinema_pachtaicum
+                  |     |     |  |                 +--| (100)
+                  |     |     |  |                 |  +--Xiphinema_incertum
+                  |     |     |  |              +--| (99)
+                  |     |     |  |              |  +--Xiphinema_astaregiense
+                  |     |     |  |           +--| (100)
+                  |     |     |  |           |  +--Xiphinema_parapachydermum
+                  |     |     |  |        +--| (100)
+                  |     |     |  |        |  +--Xiphinema_plesiopachtaicum
+                  |     |     |  |     +--| (100)
+                  |     |     |  |     |  +--Xiphinema_pachydermum
+                  |     |     |  |  +--| (94)
+                  |     |     |  |  |  +--Xiphinema_vallense
+                  |     |     |  +--| (92)
+                  |     |     |     |  +--Xiphinema_brevisicum
+                  |     |     |     +--| (84)
+                  |     |     |        |  +--Xiphinema_duriense
+                  |     |     |        +--| (100)
+                  |     |     |           +--Xiphinema_opisthohysterum
+                  |     |  +--| (87)
+                  |     |  |  +---Xiphinema_parasimile
+                  |     +--| (100)
+                  |        |  +--Xiphinema_madeirense
+                  |        +--| (100)
+                  |           +--Xiphinema_paratenuicutis
+               +--| (98)
+               |  +-----Mesodorylaimus_subtilis
+            +--| (99)
+            |  +---------------Aetholaimus_rotundicauda
++-----------| (100)
+|           +-------------Tylencholaimus_ibericus
+|
+|            +-----------------------------------Romanomermis_wuchangensis
++------------| (100)
+|            +------------------Mylonchulus_hawaiiensis
+|
++-----------------------------------------------------------Trichuris_ovis
+
+Tree in newick format:
+
+(((((((((((((((((Longidorus_aetnaeus:0.0184116077,Longidorus_leptocephalus:0.0339481898)100:0.0484698732,((((Longidorus_artemisiae:0.0491527390,((Longidorus_intermedius:0.0306797525,Longidorus_piceicola:0.0121744831)100:0.0133771537,Longidorus_fragilis:0.0305297193)92:0.0054873997)55:0.0033801183,Longidorus_elongatus:0.0215950492)59:0.0081644633,Longidorus_uroshis:0.0395202309)100:0.0179532686,(Longidorus_distinctus:0.0469779693,(Longidorus_juvenilis:0.0440043442,(Longidorus_crassus:0.0270351812,Longidorus_grandis:0.0160852236)100:0.0361570907)97:0.0106807429)94:0.0154556505)96:0.0059561634)100:0.0095530686,(((((((Longidorus_andalusicus:0.0309544939,Longidorus_orientalis:0.1326952119)100:0.0266972342,Longidorus_oleae:0.0356951182)99:0.0093542956,Longidorus_vineacola:0.0397655752)92:0.0237636040,((Longidorus_lusitanicus:0.0383480454,((Longidorus_magnus:0.0386456699,Longidorus_vinearum:0.0244715303)100:0.0167063892,((Longidorus_silvestris:0.0173407503,Longidorus_wicuolea:0.0391927536)100:0.0319656524,Longidorus_oakgracilis:0.0817088068)73:0.0044209189)75:0.0045384813)67:0.0038271880,(Longidorus_onubensis:0.0406443990,(Longidorus_goodeyi:0.0043844192,Longidorus_panderaltum:0.0196078092)97:0.0162522648)95:0.0086488953)54:0.0039135038)60:0.0008271191,(((Longidorus_baeticus:0.0459519830,Longidorus_fasciatus:0.0556980121)94:0.0145642760,Longidorus_macrodorus:0.0622130440)88:0.0071646068,(Longidorus_iuglandis:0.0143569040,Longidorus_nevesi:0.0148127884)100:0.0349098864)87:0.0079609493)69:0.0151784209,Longidorus_crataegi:0.0726144654)99:0.0092270699,Longidorus_oakcrassus:0.0588792142)97:0.0061010905)72:0.0000021873,(Paralongidorus_iranicus:0.0720124721,Siddiqia_paramaxima:0.0425519795)88:0.0398727685)48:0.0059772409,((((((((Longidorus_attenuatus:0.0196890406,(((Longidorus_iranicus:0.0241573343,Longidorus_pseudoelongatus:0.0380889695)100:0.0249409053,Longidorus_pauli:0.0428085904)100:0.0069801080,Longidorus_proximus:0.0210904247)100:0.0158656104)91:0.0085856456,(((Longidorus_athesinus:0.0511781750,Longidorus_kuiperi:0.0312539322)93:0.0218912677,Longidorus_glycines:0.0332467074)86:0.0113710338,Longidorus_closelongatus:0.0300272361)77:0.0079843094)85:0.0170995147,Longidorus_dunensis:0.0487866375)66:0.0011933809,((Longidorus_apulus:0.0114807270,Siddiqia_litoralis:0.1106833887)89:0.0209645445,Longidorus_edmundsi:0.0790043396)80:0.0162181614)70:0.0114891295,Longidorus_euonymus:0.0592156978)77:0.0121480281,(Longidorus_indalus:0.0944483221,((((Longidorus_rubi:0.0253390730,Longidorus_vallensis:0.0573209438)93:0.0337961788,((Longidorus_carpetanensis:0.0058478384,Longidorus_pacensis:0.0707417825)100:0.0269247234,(Longidorus_maginicus:0.0279188214,Longidorus_pini:0.0537819396)94:0.0023196987)93:0.0408935388)40:0.0000029685,Longidorus_asiaticus:0.1051541377)87:0.0116044545,(Longidorus_alvegus:0.0291207403,Longidorus_persicus:0.1275852181)59:0.0281134929)59:0.0043981280)81:0.0025001729)56:0.0022913308,(Longidorus_breviannulatus:0.0357534656,(Longidorus_juglandicola:0.0308016021,(Longidorus_biformis:0.0263800864,Longidorus_paralongicaudatus:0.0132269480)100:0.0164677335)96:0.0140254961)95:0.0155961933)65:0.0025617138,(((Longidorus_profundorum:0.0000021654,Longidorus_raskii:0.0061205162)100:0.1130209807,Longidorus_arthensis:0.0000026962)100:0.0259238050,Longidorus_danuvii:0.0280690818)96:0.0200182878)30:0.0000026303)98:0.0330036294,(Longidorus_iliturgiensis:0.1275802640,Longidorus_tabrizicus:0.1710909934)76:0.0111267608)45:0.0136170929,((Longidorus_africanus:0.1035568426,(((Longidorus_caespiticola:0.0530694700,(Longidorus_lignosus:0.0610746345,Longidorus_poessneckensis:0.0478241776)89:0.0151161733)55:0.0051342916,(Longidorus_helveticus:0.0491539721,(Longidorus_macrosoma:0.0251378941,Longidorus_pius:0.0831871467)99:0.0128440680)100:0.0211631510)100:0.0461565626,Paralongidorus_bikanerensis:0.0700533553)99:0.0271675365)53:0.0067069493,(((Paralongidorus_lusitanicus:0.0533537272,Paralongidorus_plesioepimikis:0.0237331404)100:0.0273213538,Siddiqia_maxima:0.0207290348)96:0.0207013447,Siddiqia_rex:0.0459143128)96:0.0516321282)40:0.0105664640)83:0.0122918015,((Longidorus_hangzhouensis:0.0391571268,Longidorus_camelliae:0.0473070670)100:0.1754144614,(Longidorus_henanus:0.2390095276,((Longidorus_jonesi:0.0288856307,Longidorus_diadecturus:0.0664892305)100:0.1149013781,Longidorus_litchii:0.0431119561)100:0.1161967872)97:0.0332195200)98:0.0271420861)90:0.0038345800,Paralongidorus_sali:0.1381792837)95:0.0079471447,Longidorus_pisi:0.1984061207)100:0.0158024702,Longidorus_laevicapitatus:0.1576151313)100:0.0347276487,((((((((((((Xiphinema_andalusiense:0.0343855608,Xiphinema_cadavalense:0.0259108595)98:0.0083635839,Xiphinema_baetica:0.0299092862)100:0.0161567272,((((Xiphinema_belmontense:0.0280533823,Xiphinema_abrantinum:0.0000024591)98:0.0085282596,(Xiphinema_pseudocoxi:0.0370817510,Xiphinema_dentatum:0.0694011454)83:0.0000029863)94:0.0092949193,((Xiphinema_ingens:0.0150601227,Xiphinema_artemisiae:0.0000023207)100:0.0268408168,Xiphinema_macroacanthum:0.0855314722)93:0.0025985622)93:0.0021392446,(((Xiphinema_diversicaudatum:0.0165088155,Xiphinema_bakeri:0.0149055573)100:0.0084733275,Xiphinema_turdetanense:0.0398612761)90:0.0049567158,Xiphinema_globosum:0.0131916512)89:0.0045425607)93:0.0093104960)91:0.0018360059,Xiphinema_cretense:0.0371520372)98:0.0036598824,(Xiphinema_coxi:0.0427235516,Xiphinema_basiri:0.0384035981)99:0.0123402069)99:0.0171881499,Xiphinema_index:0.0532002183)100:0.0264667014,((((((Xiphinema_barense:0.0187577298,((((((((Xiphinema_celtiense:0.0147842125,(Xiphinema_gersoni:0.0579608459,Xiphinema_mengibarense:0.0539464358)63:0.0110182641)70:0.0140140523,Xiphinema_iznajarense:0.0411495893)53:0.0073537644,Xiphinema_hispanum:0.0287964206)45:0.0017629126,(Xiphinema_hispidum:0.0383183122,Xiphinema_histriae:0.0234402554)87:0.0153827893)56:0.0044471150,((Xiphinema_italiae:0.0627104484,Xiphinema_meridianum:0.0652918920)92:0.0260629636,Xiphinema_pyrenaicum:0.0248559641)91:0.0118697676)68:0.0113782841,Xiphinema_aceri:0.0203565025)63:0.0038095043,Xiphinema_sphaerocephalum:0.0315941321)82:0.0101373534,(Longidorus_cretensis:0.1177200120,Xiphinema_zagrosense:0.0256725500)76:0.0000026893)91:0.0088703901)95:0.0116038646,Xiphinema_vuittenezi:0.0399036580)76:0.0028849724,(Xiphinema_nuragicum:0.0294842587,(Xiphinema_herakliense:0.0529977746,Xiphinema_israeliae:0.0815826589)73:0.0045434789)73:0.0119195518)91:0.0144576922,(Xiphinema_conurum:0.0689456886,Xiphinema_robbinsi:0.0600870537)95:0.0167790196)97:0.0523677822,(((Xiphinema_ifacolum:0.0659744618,Xiphinema_paritaliae:0.0783783762)99:0.0342231594,(Xiphinema_oleae:0.0780204685,Xiphinema_turcicum:0.0477926412)100:0.0148576636)95:0.0204799482,(Xiphinema_lupini:0.0550472549,Xiphinema_lapidosum:0.0359925334)100:0.0317902177)95:0.0082107037)94:0.0123833765,Xiphinema_hunaniense:0.1324852652)89:0.0051521195)86:0.0057267221,((Xiphinema_chambersi:0.0197503143,Xiphinema_naturale:0.0045928161)100:0.0357803162,(((Xiphinema_elongatum:0.0041270702,Xiphinema_savanicola:0.0756614532)100:0.0436370724,Xiphinema_insigne:0.0631706034)100:0.0562189698,Xiphinema_setariae:0.1530858233)95:0.0137636295)96:0.0117311063)71:0.0000021944,Xiphinema_radicicola:0.3164980849)99:0.0294522954,(Xiphinema_brasiliense:0.0278665369,Xiphinema_ensiculiferum:0.0179888438)100:0.0722058871)98:0.0205259286,((Xiphinema_krugi:0.1950571516,Xiphinema_costaricense:0.0964169742)98:0.0250518110,(Xiphinema_longicaudatum:0.0729461867,Xiphinema_variegatum:0.1103221705)98:0.0349105486)97:0.0131989965)98:0.0266336950,Xiphinema_surinamense:0.0826589585)100:0.0344323181)99:0.0202138553,(((Xiphidorus_balcarceanus:0.2437088438,Xiphidorus_yepesara:0.1658694440)100:0.0424675002,Xiphidorus_minor:0.0718978717)100:0.2925454671,((((((((((Xiphinema_americanum:0.0065404172,(((Xiphinema_brevicolle:0.0235418667,(Xiphinema_brevicollum:0.0027417045,Xiphinema_parataylori:0.0080889630)100:0.0207097215)100:0.0079419257,(Xiphinema_inaequale:0.0195594150,Xiphinema_lambertii:0.0215661639)100:0.0124582428)99:0.0052115178,Xiphinema_primum:0.0474948057)90:0.0106939495)74:0.0017329618,((Xiphinema_oxycaudatum:0.0971768976,Xiphinema_peruvianum:0.0027368227)95:0.0147135888,(Xiphinema_citricolum:0.0051151427,((Xiphinema_floridae:0.0168797668,Xiphinema_luci:0.0238590291)62:0.0060145488,Xiphinema_georgianum:0.0198289981)89:0.0090549422)58:0.0018188571)66:0.0013866915)83:0.0088355569,((Xiphinema_santos:0.0252408719,Xiphinema_laevistriatum:0.0061055127)87:0.0035670909,(Xiphinema_californicum:0.0080392779,Xiphinema_pacificum:0.0000010000)85:0.0080172279)62:0.0075527006)70:0.0121317825,Xiphinema_tarjanense:0.0082962823)72:0.0065558238,Xiphinema_rivesi:0.0078618416)27:0.0015242422,(Xiphinema_thornei:0.0071327537,Xiphinema_utahense:0.0000021697)34:0.0021685023)100:0.0837947781,Xiphinema_simile:0.1275932051)96:0.0199035233,(((((((Xiphinema_pachtaicum:0.0204654958,Xiphinema_incertum:0.0163802237)100:0.0327324398,Xiphinema_astaregiense:0.0750333512)99:0.0083638362,Xiphinema_parapachydermum:0.0421244285)100:0.0138244858,Xiphinema_plesiopachtaicum:0.0181202704)100:0.0634506736,Xiphinema_pachydermum:0.1317485230)100:0.0318390333,Xiphinema_vallense:0.1377665256)94:0.0174400896,(Xiphinema_brevisicum:0.0905362460,(Xiphinema_duriense:0.0556623692,Xiphinema_opisthohysterum:0.0478629476)100:0.0569298508)84:0.0085669894)92:0.0047083376)84:0.0032476181,Xiphinema_parasimile:0.2568513115)87:0.0031955916,(Xiphinema_madeirense:0.0377316702,Xiphinema_paratenuicutis:0.0695918315)100:0.0939308960)100:0.0237248130)95:0.0057234936)99:0.1864140201,Mesodorylaimus_subtilis:0.3690784574)98:0.1507103865,Aetholaimus_rotundicauda:0.8933619587)99:0.1262883311,Tylencholaimus_ibericus:0.7577248435)100:0.6442547623,(Romanomermis_wuchangensis:1.9148090431,Mylonchulus_hawaiiensis:1.0555902717)100:0.7060852553,Trichuris_ovis:3.1714486855);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -52706.986232
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                                         +--Longidorus_aetnaeus
+                                                      +--| (100)
+                                                      |  +--Longidorus_leptocephalus
+                                                   +--| (100)
+                                                   |  |           +--Longidorus_artemisiae
+                                                   |  |        +--| (55)
+                                                   |  |        |  |     +--Longidorus_intermedius
+                                                   |  |        |  |  +--| (100)
+                                                   |  |        |  |  |  +--Longidorus_piceicola
+                                                   |  |        |  +--| (92)
+                                                   |  |        |     +--Longidorus_fragilis
+                                                   |  |     +--| (59)
+                                                   |  |     |  +--Longidorus_elongatus
+                                                   |  |  +--| (100)
+                                                   |  |  |  +--Longidorus_uroshis
+                                                   |  +--| (96)
+                                                   |     |  +--Longidorus_distinctus
+                                                   |     +--| (94)
+                                                   |        |  +--Longidorus_juvenilis
+                                                   |        +--| (97)
+                                                   |           |  +--Longidorus_crassus
+                                                   |           +--| (100)
+                                                   |              +--Longidorus_grandis
+                                                +--| (72)
+                                                |  |                    +--Longidorus_andalusicus
+                                                |  |                 +--| (100)
+                                                |  |                 |  +--Longidorus_orientalis
+                                                |  |              +--| (99)
+                                                |  |              |  +--Longidorus_oleae
+                                                |  |           +--| (92)
+                                                |  |           |  +--Longidorus_vineacola
+                                                |  |        +--| (60)
+                                                |  |        |  |     +--Longidorus_lusitanicus
+                                                |  |        |  |  +--| (67)
+                                                |  |        |  |  |  |     +--Longidorus_magnus
+                                                |  |        |  |  |  |  +--| (100)
+                                                |  |        |  |  |  |  |  +--Longidorus_vinearum
+                                                |  |        |  |  |  +--| (75)
+                                                |  |        |  |  |     |     +--Longidorus_silvestris
+                                                |  |        |  |  |     |  +--| (100)
+                                                |  |        |  |  |     |  |  +--Longidorus_wicuolea
+                                                |  |        |  |  |     +--| (73)
+                                                |  |        |  |  |        +--Longidorus_oakgracilis
+                                                |  |        |  +--| (54)
+                                                |  |        |     |  +--Longidorus_onubensis
+                                                |  |        |     +--| (95)
+                                                |  |        |        |  +--Longidorus_goodeyi
+                                                |  |        |        +--| (97)
+                                                |  |        |           +--Longidorus_panderaltum
+                                                |  |     +--| (69)
+                                                |  |     |  |        +--Longidorus_baeticus
+                                                |  |     |  |     +--| (94)
+                                                |  |     |  |     |  +--Longidorus_fasciatus
+                                                |  |     |  |  +--| (88)
+                                                |  |     |  |  |  +--Longidorus_macrodorus
+                                                |  |     |  +--| (87)
+                                                |  |     |     |  +--Longidorus_iuglandis
+                                                |  |     |     +--| (100)
+                                                |  |     |        +--Longidorus_nevesi
+                                                |  |  +--| (99)
+                                                |  |  |  +--Longidorus_crataegi
+                                                |  +--| (97)
+                                                |     +--Longidorus_oakcrassus
+                                             +--| (48)
+                                             |  |  +--Paralongidorus_iranicus
+                                             |  +--| (88)
+                                             |     +--Siddiqia_paramaxima
+                                          +--| (98)
+                                          |  |                       +--Longidorus_attenuatus
+                                          |  |                    +--| (91)
+                                          |  |                    |  |        +--Longidorus_iranicus
+                                          |  |                    |  |     +--| (100)
+                                          |  |                    |  |     |  +--Longidorus_pseudoelongatus
+                                          |  |                    |  |  +--| (100)
+                                          |  |                    |  |  |  +--Longidorus_pauli
+                                          |  |                    |  +--| (100)
+                                          |  |                    |     +--Longidorus_proximus
+                                          |  |                 +--| (85)
+                                          |  |                 |  |        +--Longidorus_athesinus
+                                          |  |                 |  |     +--| (93)
+                                          |  |                 |  |     |  +--Longidorus_kuiperi
+                                          |  |                 |  |  +--| (86)
+                                          |  |                 |  |  |  +--Longidorus_glycines
+                                          |  |                 |  +--| (77)
+                                          |  |                 |     +--Longidorus_closelongatus
+                                          |  |              +--| (66)
+                                          |  |              |  +--Longidorus_dunensis
+                                          |  |           +--| (70)
+                                          |  |           |  |     +--Longidorus_apulus
+                                          |  |           |  |  +--| (89)
+                                          |  |           |  |  |  +--Siddiqia_litoralis
+                                          |  |           |  +--| (80)
+                                          |  |           |     +--Longidorus_edmundsi
+                                          |  |        +--| (77)
+                                          |  |        |  +--Longidorus_euonymus
+                                          |  |     +--| (56)
+                                          |  |     |  |  +--Longidorus_indalus
+                                          |  |     |  +--| (81)
+                                          |  |     |     |        +--Longidorus_rubi
+                                          |  |     |     |     +--| (93)
+                                          |  |     |     |     |  +--Longidorus_vallensis
+                                          |  |     |     |  +--| (87)
+                                          |  |     |     |  |  |  +--Longidorus_asiaticus
+                                          |  |     |     |  |  +--| (53)
+                                          |  |     |     |  |     |     +--Longidorus_carpetanensis
+                                          |  |     |     |  |     |  +--| (100)
+                                          |  |     |     |  |     |  |  +--Longidorus_pacensis
+                                          |  |     |     |  |     +--| (93)
+                                          |  |     |     |  |        |  +--Longidorus_maginicus
+                                          |  |     |     |  |        +--| (94)
+                                          |  |     |     |  |           +--Longidorus_pini
+                                          |  |     |     +--| (59)
+                                          |  |     |        |  +--Longidorus_alvegus
+                                          |  |     |        +--| (59)
+                                          |  |     |           +--Longidorus_persicus
+                                          |  |  +--| (65)
+                                          |  |  |  |  +--Longidorus_breviannulatus
+                                          |  |  |  +--| (95)
+                                          |  |  |     |  +--Longidorus_juglandicola
+                                          |  |  |     +--| (96)
+                                          |  |  |        |  +--Longidorus_biformis
+                                          |  |  |        +--| (100)
+                                          |  |  |           +--Longidorus_paralongicaudatus
+                                          |  +--| (30)
+                                          |     |        +--Longidorus_profundorum
+                                          |     |     +--| (100)
+                                          |     |     |  +--Longidorus_raskii
+                                          |     |  +--| (100)
+                                          |     |  |  +--Longidorus_arthensis
+                                          |     +--| (96)
+                                          |        +--Longidorus_danuvii
+                                       +--| (45)
+                                       |  |  +--Longidorus_iliturgiensis
+                                       |  +--| (76)
+                                       |     +--Longidorus_tabrizicus
+                                    +--| (83)
+                                    |  |     +--Longidorus_africanus
+                                    |  |  +--| (53)
+                                    |  |  |  |        +--Longidorus_caespiticola
+                                    |  |  |  |     +--| (55)
+                                    |  |  |  |     |  |  +--Longidorus_lignosus
+                                    |  |  |  |     |  +--| (89)
+                                    |  |  |  |     |     +--Longidorus_poessneckensis
+                                    |  |  |  |  +--| (100)
+                                    |  |  |  |  |  |  +--Longidorus_helveticus
+                                    |  |  |  |  |  +--| (100)
+                                    |  |  |  |  |     |  +--Longidorus_macrosoma
+                                    |  |  |  |  |     +--| (99)
+                                    |  |  |  |  |        +--Longidorus_pius
+                                    |  |  |  +--| (99)
+                                    |  |  |     +--Paralongidorus_bikanerensis
+                                    |  +--| (40)
+                                    |     |        +--Paralongidorus_lusitanicus
+                                    |     |     +--| (100)
+                                    |     |     |  +--Paralongidorus_plesioepimikis
+                                    |     |  +--| (96)
+                                    |     |  |  +--Siddiqia_maxima
+                                    |     +--| (96)
+                                    |        +--Siddiqia_rex
+                                 +--| (90)
+                                 |  |     +--Longidorus_hangzhouensis
+                                 |  |  +--| (100)
+                                 |  |  |  +--Longidorus_camelliae
+                                 |  +--| (98)
+                                 |     |  +---Longidorus_henanus
+                                 |     +--| (97)
+                                 |        |     +--Longidorus_jonesi
+                                 |        |  +--| (100)
+                                 |        |  |  +--Longidorus_diadecturus
+                                 |        +--| (100)
+                                 |           +--Longidorus_litchii
+                              +--| (95)
+                              |  +--Paralongidorus_sali
+                           +--| (100)
+                           |  +--Longidorus_pisi
+                        +--| (100)
+                        |  +--Longidorus_laevicapitatus
+                     +--| (99)
+                     |  |                                   +--Xiphinema_andalusiense
+                     |  |                                +--| (98)
+                     |  |                                |  +--Xiphinema_cadavalense
+                     |  |                             +--| (100)
+                     |  |                             |  +--Xiphinema_baetica
+                     |  |                          +--| (91)
+                     |  |                          |  |           +--Xiphinema_belmontense
+                     |  |                          |  |        +--| (98)
+                     |  |                          |  |        |  +--Xiphinema_abrantinum
+                     |  |                          |  |     +--| (94)
+                     |  |                          |  |     |  |  +--Xiphinema_pseudocoxi
+                     |  |                          |  |     |  +--| (83)
+                     |  |                          |  |     |     +--Xiphinema_dentatum
+                     |  |                          |  |  +--| (93)
+                     |  |                          |  |  |  |     +--Xiphinema_ingens
+                     |  |                          |  |  |  |  +--| (100)
+                     |  |                          |  |  |  |  |  +--Xiphinema_artemisiae
+                     |  |                          |  |  |  +--| (93)
+                     |  |                          |  |  |     +--Xiphinema_macroacanthum
+                     |  |                          |  +--| (93)
+                     |  |                          |     |        +--Xiphinema_diversicaudatum
+                     |  |                          |     |     +--| (100)
+                     |  |                          |     |     |  +--Xiphinema_bakeri
+                     |  |                          |     |  +--| (90)
+                     |  |                          |     |  |  +--Xiphinema_turdetanense
+                     |  |                          |     +--| (89)
+                     |  |                          |        +--Xiphinema_globosum
+                     |  |                       +--| (98)
+                     |  |                       |  +--Xiphinema_cretense
+                     |  |                    +--| (99)
+                     |  |                    |  |  +--Xiphinema_coxi
+                     |  |                    |  +--| (99)
+                     |  |                    |     +--Xiphinema_basiri
+                     |  |                 +--| (100)
+                     |  |                 |  +--Xiphinema_index
+                     |  |              +--| (86)
+                     |  |              |  |                 +--Xiphinema_barense
+                     |  |              |  |              +--| (95)
+                     |  |              |  |              |  |                       +--Xiphinema_celtiense
+                     |  |              |  |              |  |                    +--| (70)
+                     |  |              |  |              |  |                    |  |  +--Xiphinema_gersoni
+                     |  |              |  |              |  |                    |  +--| (63)
+                     |  |              |  |              |  |                    |     +--Xiphinema_mengibarense
+                     |  |              |  |              |  |                 +--| (53)
+                     |  |              |  |              |  |                 |  +--Xiphinema_iznajarense
+                     |  |              |  |              |  |              +--| (45)
+                     |  |              |  |              |  |              |  +--Xiphinema_hispanum
+                     |  |              |  |              |  |           +--| (56)
+                     |  |              |  |              |  |           |  |  +--Xiphinema_hispidum
+                     |  |              |  |              |  |           |  +--| (87)
+                     |  |              |  |              |  |           |     +--Xiphinema_histriae
+                     |  |              |  |              |  |        +--| (68)
+                     |  |              |  |              |  |        |  |     +--Xiphinema_italiae
+                     |  |              |  |              |  |        |  |  +--| (92)
+                     |  |              |  |              |  |        |  |  |  +--Xiphinema_meridianum
+                     |  |              |  |              |  |        |  +--| (91)
+                     |  |              |  |              |  |        |     +--Xiphinema_pyrenaicum
+                     |  |              |  |              |  |     +--| (63)
+                     |  |              |  |              |  |     |  +--Xiphinema_aceri
+                     |  |              |  |              |  |  +--| (82)
+                     |  |              |  |              |  |  |  +--Xiphinema_sphaerocephalum
+                     |  |              |  |              |  +--| (91)
+                     |  |              |  |              |     |  +--Longidorus_cretensis
+                     |  |              |  |              |     +--| (76)
+                     |  |              |  |              |        +--Xiphinema_zagrosense
+                     |  |              |  |           +--| (76)
+                     |  |              |  |           |  +--Xiphinema_vuittenezi
+                     |  |              |  |        +--| (91)
+                     |  |              |  |        |  |  +--Xiphinema_nuragicum
+                     |  |              |  |        |  +--| (73)
+                     |  |              |  |        |     |  +--Xiphinema_herakliense
+                     |  |              |  |        |     +--| (73)
+                     |  |              |  |        |        +--Xiphinema_israeliae
+                     |  |              |  |     +--| (97)
+                     |  |              |  |     |  |  +--Xiphinema_conurum
+                     |  |              |  |     |  +--| (95)
+                     |  |              |  |     |     +--Xiphinema_robbinsi
+                     |  |              |  |  +--| (94)
+                     |  |              |  |  |  |        +--Xiphinema_ifacolum
+                     |  |              |  |  |  |     +--| (99)
+                     |  |              |  |  |  |     |  +--Xiphinema_paritaliae
+                     |  |              |  |  |  |  +--| (95)
+                     |  |              |  |  |  |  |  |  +--Xiphinema_oleae
+                     |  |              |  |  |  |  |  +--| (100)
+                     |  |              |  |  |  |  |     +--Xiphinema_turcicum
+                     |  |              |  |  |  +--| (95)
+                     |  |              |  |  |     |  +--Xiphinema_lupini
+                     |  |              |  |  |     +--| (100)
+                     |  |              |  |  |        +--Xiphinema_lapidosum
+                     |  |              |  +--| (89)
+                     |  |              |     +--Xiphinema_hunaniense
+                     |  |           +--| (71)
+                     |  |           |  |     +--Xiphinema_chambersi
+                     |  |           |  |  +--| (100)
+                     |  |           |  |  |  +--Xiphinema_naturale
+                     |  |           |  +--| (96)
+                     |  |           |     |        +--Xiphinema_elongatum
+                     |  |           |     |     +--| (100)
+                     |  |           |     |     |  +--Xiphinema_savanicola
+                     |  |           |     |  +--| (100)
+                     |  |           |     |  |  +--Xiphinema_insigne
+                     |  |           |     +--| (95)
+                     |  |           |        +--Xiphinema_setariae
+                     |  |        +--| (99)
+                     |  |        |  +----Xiphinema_radicicola
+                     |  |     +--| (98)
+                     |  |     |  |  +--Xiphinema_brasiliense
+                     |  |     |  +--| (100)
+                     |  |     |     +--Xiphinema_ensiculiferum
+                     |  |  +--| (98)
+                     |  |  |  |     +--Xiphinema_krugi
+                     |  |  |  |  +--| (98)
+                     |  |  |  |  |  +--Xiphinema_costaricense
+                     |  |  |  +--| (97)
+                     |  |  |     |  +--Xiphinema_longicaudatum
+                     |  |  |     +--| (98)
+                     |  |  |        +--Xiphinema_variegatum
+                     |  +--| (100)
+                     |     +--Xiphinema_surinamense
+                  +--| (99)
+                  |  |          +---Xiphidorus_balcarceanus
+                  |  |       +--| (100)
+                  |  |       |  +--Xiphidorus_yepesara
+                  |  |  +----| (100)
+                  |  |  |    +--Xiphidorus_minor
+                  |  +--| (95)
+                  |     |                                +--Xiphinema_americanum
+                  |     |                             +--| (74)
+                  |     |                             |  |        +--Xiphinema_brevicolle
+                  |     |                             |  |     +--| (100)
+                  |     |                             |  |     |  |  +--Xiphinema_brevicollum
+                  |     |                             |  |     |  +--| (100)
+                  |     |                             |  |     |     +--Xiphinema_parataylori
+                  |     |                             |  |  +--| (99)
+                  |     |                             |  |  |  |  +--Xiphinema_inaequale
+                  |     |                             |  |  |  +--| (100)
+                  |     |                             |  |  |     +--Xiphinema_lambertii
+                  |     |                             |  +--| (90)
+                  |     |                             |     +--Xiphinema_primum
+                  |     |                          +--| (83)
+                  |     |                          |  |     +--Xiphinema_oxycaudatum
+                  |     |                          |  |  +--| (95)
+                  |     |                          |  |  |  +--Xiphinema_peruvianum
+                  |     |                          |  +--| (66)
+                  |     |                          |     |  +--Xiphinema_citricolum
+                  |     |                          |     +--| (58)
+                  |     |                          |        |     +--Xiphinema_floridae
+                  |     |                          |        |  +--| (62)
+                  |     |                          |        |  |  +--Xiphinema_luci
+                  |     |                          |        +--| (89)
+                  |     |                          |           +--Xiphinema_georgianum
+                  |     |                       +--| (70)
+                  |     |                       |  |     +--Xiphinema_santos
+                  |     |                       |  |  +--| (87)
+                  |     |                       |  |  |  +--Xiphinema_laevistriatum
+                  |     |                       |  +--| (62)
+                  |     |                       |     |  +--Xiphinema_californicum
+                  |     |                       |     +--| (85)
+                  |     |                       |        +--Xiphinema_pacificum
+                  |     |                    +--| (72)
+                  |     |                    |  +--Xiphinema_tarjanense
+                  |     |                 +--| (49)
+                  |     |                 |  +--Xiphinema_thornei
+                  |     |              +--| (70)
+                  |     |              |  +--Xiphinema_utahense
+                  |     |           +--| (100)
+                  |     |           |  +--Xiphinema_rivesi
+                  |     |        +--| (96)
+                  |     |        |  +--Xiphinema_simile
+                  |     |     +--| (84)
+                  |     |     |  |                    +--Xiphinema_pachtaicum
+                  |     |     |  |                 +--| (100)
+                  |     |     |  |                 |  +--Xiphinema_incertum
+                  |     |     |  |              +--| (99)
+                  |     |     |  |              |  +--Xiphinema_astaregiense
+                  |     |     |  |           +--| (100)
+                  |     |     |  |           |  +--Xiphinema_parapachydermum
+                  |     |     |  |        +--| (100)
+                  |     |     |  |        |  +--Xiphinema_plesiopachtaicum
+                  |     |     |  |     +--| (100)
+                  |     |     |  |     |  +--Xiphinema_pachydermum
+                  |     |     |  |  +--| (94)
+                  |     |     |  |  |  +--Xiphinema_vallense
+                  |     |     |  +--| (92)
+                  |     |     |     |  +--Xiphinema_brevisicum
+                  |     |     |     +--| (84)
+                  |     |     |        |  +--Xiphinema_duriense
+                  |     |     |        +--| (100)
+                  |     |     |           +--Xiphinema_opisthohysterum
+                  |     |  +--| (87)
+                  |     |  |  +---Xiphinema_parasimile
+                  |     +--| (100)
+                  |        |  +--Xiphinema_madeirense
+                  |        +--| (100)
+                  |           +--Xiphinema_paratenuicutis
+               +--| (98)
+               |  +-----Mesodorylaimus_subtilis
+            +--| (99)
+            |  +---------------Aetholaimus_rotundicauda
++-----------| (100)
+|           +-------------Tylencholaimus_ibericus
+|
+|            +-----------------------------------Romanomermis_wuchangensis
++------------| (100)
+|            +------------------Mylonchulus_hawaiiensis
+|
++-----------------------------------------------------------Trichuris_ovis
+
+
+Consensus tree in newick format: 
+
+(((((((((((((((((Longidorus_aetnaeus:0.0184173759,Longidorus_leptocephalus:0.0339447434)100:0.0484526491,((((Longidorus_artemisiae:0.0491563533,((Longidorus_intermedius:0.0306898776,Longidorus_piceicola:0.0121778350)100:0.0133798832,Longidorus_fragilis:0.0305249500)92:0.0054832630)55:0.0033803356,Longidorus_elongatus:0.0216002787)59:0.0081647382,Longidorus_uroshis:0.0395272506)100:0.0179687813,(Longidorus_distinctus:0.0469656731,(Longidorus_juvenilis:0.0440472563,(Longidorus_crassus:0.0270380222,Longidorus_grandis:0.0160807662)100:0.0361574261)97:0.0106838726)94:0.0154512399)96:0.0059547493)100:0.0095518025,(((((((Longidorus_andalusicus:0.0309719234,Longidorus_orientalis:0.1328011572)100:0.0266424861,Longidorus_oleae:0.0357073802)99:0.0093555217,Longidorus_vineacola:0.0397748445)92:0.0237491766,((Longidorus_lusitanicus:0.0383555640,((Longidorus_magnus:0.0386471733,Longidorus_vinearum:0.0244758083)100:0.0167038435,((Longidorus_silvestris:0.0173346134,Longidorus_wicuolea:0.0391999145)100:0.0319706757,Longidorus_oakgracilis:0.0817095542)73:0.0044171866)75:0.0045358723)67:0.0038263940,(Longidorus_onubensis:0.0406522392,(Longidorus_goodeyi:0.0043886904,Longidorus_panderaltum:0.0196040666)97:0.0162479627)95:0.0086418058)54:0.0039130777)60:0.0008380216,(((Longidorus_baeticus:0.0459530626,Longidorus_fasciatus:0.0557141579)94:0.0145623552,Longidorus_macrodorus:0.0622216927)88:0.0071618888,(Longidorus_iuglandis:0.0143575351,Longidorus_nevesi:0.0148138760)100:0.0349120650)87:0.0079525835)69:0.0151809052,Longidorus_crataegi:0.0726481670)99:0.0092159976,Longidorus_oakcrassus:0.0588387470)97:0.0060669435)72:0.0004562157,(Paralongidorus_iranicus:0.0720431129,Siddiqia_paramaxima:0.0425191929)88:0.0398168727)48:0.0054379646,((((((((Longidorus_attenuatus:0.0196969402,(((Longidorus_iranicus:0.0241596324,Longidorus_pseudoelongatus:0.0380920173)100:0.0249450402,Longidorus_pauli:0.0428009517)100:0.0069798982,Longidorus_proximus:0.0210890682)100:0.0158649258)91:0.0085841947,(((Longidorus_athesinus:0.0511841309,Longidorus_kuiperi:0.0312639443)93:0.0218811860,Longidorus_glycines:0.0332508400)86:0.0113682656,Longidorus_closelongatus:0.0300135562)77:0.0079689409)85:0.0171003921,Longidorus_dunensis:0.0488049306)66:0.0011947716,((Longidorus_apulus:0.0114453025,Siddiqia_litoralis:0.1107069500)89:0.0209770044,Longidorus_edmundsi:0.0790147934)80:0.0162064081)70:0.0114812235,Longidorus_euonymus:0.0592266122)77:0.0121346643,(Longidorus_indalus:0.0944540829,(((Longidorus_rubi:0.0253449217,Longidorus_vallensis:0.0573152972)93:0.0338090676,(Longidorus_asiaticus:0.1051301466,((Longidorus_carpetanensis:0.0058486018,Longidorus_pacensis:0.0707438464)100:0.0268919459,(Longidorus_maginicus:0.0279365100,Longidorus_pini:0.0537765943)94:0.0023291570)93:0.0408733520)53:0.0000026800)87:0.0115976032,(Longidorus_alvegus:0.0290367902,Longidorus_persicus:0.1277129010)59:0.0281928984)59:0.0044008237)81:0.0025057649)56:0.0022958121,(Longidorus_breviannulatus:0.0357540617,(Longidorus_juglandicola:0.0308056589,(Longidorus_biformis:0.0263792913,Longidorus_paralongicaudatus:0.0132264018)100:0.0164778790)96:0.0140121703)95:0.0155912099)65:0.0025839915,(((Longidorus_profundorum:0.0000029819,Longidorus_raskii:0.0061213808)100:0.1130335925,Longidorus_arthensis:0.0000021029)100:0.0259330013,Longidorus_danuvii:0.0280546820)96:0.0200172387)30:0.0000021234)98:0.0330243547,(Longidorus_iliturgiensis:0.1275662194,Longidorus_tabrizicus:0.1711129744)76:0.0111183294)45:0.0135915317,((Longidorus_africanus:0.1035677980,(((Longidorus_caespiticola:0.0530753720,(Longidorus_lignosus:0.0610809025,Longidorus_poessneckensis:0.0478441503)89:0.0151215433)55:0.0051242829,(Longidorus_helveticus:0.0491427861,(Longidorus_macrosoma:0.0248890456,Longidorus_pius:0.0829555967)99:0.0131503146)100:0.0211454711)100:0.0461678110,Paralongidorus_bikanerensis:0.0700417428)99:0.0271906418)53:0.0067057160,(((Paralongidorus_lusitanicus:0.0533662016,Paralongidorus_plesioepimikis:0.0237357417)100:0.0273210236,Siddiqia_maxima:0.0207344429)96:0.0207070725,Siddiqia_rex:0.0459257331)96:0.0516471066)40:0.0105697448)83:0.0122952496,((Longidorus_hangzhouensis:0.0391624769,Longidorus_camelliae:0.0473223302)100:0.1754503846,(Longidorus_henanus:0.2391139427,((Longidorus_jonesi:0.0288779616,Longidorus_diadecturus:0.0665105633)100:0.1149582726,Longidorus_litchii:0.0431349435)100:0.1162200497)97:0.0332074130)98:0.0271344378)90:0.0038373059,Paralongidorus_sali:0.1382461708)95:0.0079493759,Longidorus_pisi:0.1984541466)100:0.0157986612,Longidorus_laevicapitatus:0.1576588813)100:0.0347560266,((((((((((((Xiphinema_andalusiense:0.0343954766,Xiphinema_cadavalense:0.0259183172)98:0.0083641604,Xiphinema_baetica:0.0299174716)100:0.0161596464,((((Xiphinema_belmontense:0.0280629514,Xiphinema_abrantinum:0.0000024639)98:0.0085253392,(Xiphinema_pseudocoxi:0.0371019274,Xiphinema_dentatum:0.0694181990)83:0.0000020650)94:0.0092932776,((Xiphinema_ingens:0.0150894570,Xiphinema_artemisiae:0.0000025801)100:0.0268350897,Xiphinema_macroacanthum:0.0855674059)93:0.0025824266)93:0.0021383240,(((Xiphinema_diversicaudatum:0.0165145965,Xiphinema_bakeri:0.0149087146)100:0.0084735896,Xiphinema_turdetanense:0.0398747717)90:0.0049592476,Xiphinema_globosum:0.0131978157)89:0.0045452714)93:0.0093127272)91:0.0018373149,Xiphinema_cretense:0.0371583904)98:0.0036607094,(Xiphinema_coxi:0.0427411675,Xiphinema_basiri:0.0384143058)99:0.0123387803)99:0.0171950322,Xiphinema_index:0.0532113344)100:0.0264726507,((((((Xiphinema_barense:0.0187669848,((((((((Xiphinema_celtiense:0.0147884695,(Xiphinema_gersoni:0.0579801107,Xiphinema_mengibarense:0.0539613904)63:0.0110231971)70:0.0140189684,Xiphinema_iznajarense:0.0411645727)53:0.0073548111,Xiphinema_hispanum:0.0288053691)45:0.0017625143,(Xiphinema_hispidum:0.0383411962,Xiphinema_histriae:0.0234435094)87:0.0153775123)56:0.0044502530,((Xiphinema_italiae:0.0627349212,Xiphinema_meridianum:0.0653104852)92:0.0260526852,Xiphinema_pyrenaicum:0.0248686211)91:0.0118645050)68:0.0113798052,Xiphinema_aceri:0.0203625065)63:0.0038110659,Xiphinema_sphaerocephalum:0.0316054583)82:0.0101354876,(Longidorus_cretensis:0.1177561667,Xiphinema_zagrosense:0.0256787798)76:0.0000022251)91:0.0088728852)95:0.0116079519,Xiphinema_vuittenezi:0.0399149857)76:0.0028852438,(Xiphinema_nuragicum:0.0295001928,(Xiphinema_herakliense:0.0529847213,Xiphinema_israeliae:0.0815990289)73:0.0045692731)73:0.0119172204)91:0.0144593514,(Xiphinema_conurum:0.0689612890,Xiphinema_robbinsi:0.0601107562)95:0.0167802278)97:0.0523926145,(((Xiphinema_ifacolum:0.0660078284,Xiphinema_paritaliae:0.0784395054)99:0.0342234555,(Xiphinema_oleae:0.0780509658,Xiphinema_turcicum:0.0478155159)100:0.0148601995)95:0.0204831856,(Xiphinema_lupini:0.0550680593,Xiphinema_lapidosum:0.0359962206)100:0.0317772993)95:0.0082106269)94:0.0123874979,Xiphinema_hunaniense:0.1325257379)89:0.0051541809)86:0.0057289153,((Xiphinema_chambersi:0.0197569878,Xiphinema_naturale:0.0045940036)100:0.0357873930,(((Xiphinema_elongatum:0.0041288033,Xiphinema_savanicola:0.0756892685)100:0.0436551785,Xiphinema_insigne:0.0631822523)100:0.0562406092,Xiphinema_setariae:0.1531158139)95:0.0137569442)96:0.0117325701)71:0.0000026682,Xiphinema_radicicola:0.3166268118)99:0.0294528554,(Xiphinema_brasiliense:0.0278839048,Xiphinema_ensiculiferum:0.0180019021)100:0.0722283503)98:0.0205335025,((Xiphinema_krugi:0.1951188685,Xiphinema_costaricense:0.0964412353)98:0.0250487982,(Xiphinema_longicaudatum:0.0729886596,Xiphinema_variegatum:0.1104004524)98:0.0349150605)97:0.0131906834)98:0.0266514119,Xiphinema_surinamense:0.0826831078)100:0.0344182253)99:0.0202058594,(((Xiphidorus_balcarceanus:0.2438165593,Xiphidorus_yepesara:0.1659313801)100:0.0424899898,Xiphidorus_minor:0.0719360603)100:0.2926593609,(((((((((((Xiphinema_americanum:0.0064631545,(((Xiphinema_brevicolle:0.0235332497,(Xiphinema_brevicollum:0.0027413759,Xiphinema_parataylori:0.0080954791)100:0.0207385426)100:0.0079684334,(Xiphinema_inaequale:0.0195525740,Xiphinema_lambertii:0.0215526997)100:0.0124484803)99:0.0051418364,Xiphinema_primum:0.0474492384)90:0.0106707581)74:0.0016576307,((Xiphinema_oxycaudatum:0.0971764534,Xiphinema_peruvianum:0.0027463057)95:0.0147133965,(Xiphinema_citricolum:0.0051039144,((Xiphinema_floridae:0.0168465958,Xiphinema_luci:0.0241396830)62:0.0060636509,Xiphinema_georgianum:0.0197932737)89:0.0091528382)58:0.0018672356)66:0.0014413680)83:0.0098109430,((Xiphinema_santos:0.0263002553,Xiphinema_laevistriatum:0.0060496584)87:0.0036001508,(Xiphinema_californicum:0.0092966659,Xiphinema_pacificum:0.0000024639)85:0.0067914710)62:0.0056294680)70:0.0124257699,Xiphinema_tarjanense:0.0075469433)72:0.0032538112,Xiphinema_thornei:0.0081758269)49:0.0012312065,Xiphinema_utahense:0.0000024639)70:0.0038113732,Xiphinema_rivesi:0.0073849351)100:0.0854147945,Xiphinema_simile:0.1276073741)96:0.0198799099,(((((((Xiphinema_pachtaicum:0.0204825000,Xiphinema_incertum:0.0163731552)100:0.0327471440,Xiphinema_astaregiense:0.0750455127)99:0.0083656109,Xiphinema_parapachydermum:0.0421234606)100:0.0138294033,Xiphinema_plesiopachtaicum:0.0181181201)100:0.0634639418,Xiphinema_pachydermum:0.1318051061)100:0.0318571591,Xiphinema_vallense:0.1378168619)94:0.0174529853,(Xiphinema_brevisicum:0.0905553068,(Xiphinema_duriense:0.0556962877,Xiphinema_opisthohysterum:0.0478345439)100:0.0569037198)84:0.0085350363)92:0.0047454710)84:0.0032496099,Xiphinema_parasimile:0.2568456216)87:0.0032052925,(Xiphinema_madeirense:0.0377410426,Xiphinema_paratenuicutis:0.0696198413)100:0.0939059258)100:0.0237558573)95:0.0057383752)99:0.1864424126,Mesodorylaimus_subtilis:0.3692953120)98:0.1507323503,Aetholaimus_rotundicauda:0.8938666714)99:0.1262497646,Tylencholaimus_ibericus:0.7581926538)100:0.6444086660,(Romanomermis_wuchangensis:1.9157388794,Mylonchulus_hawaiiensis:1.0560615193)100:0.7062193958,Trichuris_ovis:3.1728975461);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Wed Dec 30 23:25:52 2026
+Total CPU time used: 1769.653382 seconds (0h:29m:29s)
+Total wall-clock time used: 1793.207302 seconds (0h:29m:53s)
+

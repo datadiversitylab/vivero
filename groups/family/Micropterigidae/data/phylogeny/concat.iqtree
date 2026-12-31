@@ -1,0 +1,418 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 67 taxa with 3 partitions and 2348 total sites (46.6075% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	26	1076	313	126	739	739	18S.fasta
+   2	DNA	67	623	332	239	339	339	COI.fasta
+   3	DNA	22	649	279	160	427	427	EF1A.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TN+G4:18S.fasta,TVM+F+I+R3:COI.fasta,TN+F+G4:EF1A.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TN+G4             -3801.914    7611.828 + 3.01e-314    7611.865 + 3.23e-314    7631.752 + 1.48e-323
+   2  TVM+F+I+R3        -7240.294   14506.589 + 3.01e-314   14507.186 + 3.23e-314   14564.238 + 1.48e-323
+   3  TN+F+G4           -3235.971    6485.941 + 3.01e-314    6486.116 + 3.23e-314    6517.269 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TN+F+G4        0.4454  TN{1.21268,2.33402}+F{0.261583,0.213663,0.274049,0.250706}+G4{0.669176}
+   2  TVM+F+I+R3     1.7942  TVM{1.61069,19.586,8.23408,3.56942}+F{0.311757,0.133102,0.139094,0.416047}+I{0.501623}+R3{0.336784,0.596176,0.107194,3.10556,0.0543989,8.5722}
+   3  TN+F+G4        1.1570  TN{2.11488,6.06329}+F{0.239596,0.271335,0.260081,0.228988}+G4{0.216531}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -14265.8115 (s.e. 436.9983)
+Unconstrained log-likelihood (without tree): -11474.3762
+Number of free parameters (#branches + #model parameters): 157
+Akaike information criterion (AIC) score: 28845.6230
+Corrected Akaike information criterion (AICc) score: 28868.2769
+Bayesian information criterion (BIC) score: 29750.1501
+
+Marginal log-likelihood of the tree: -15596.8205
+Marginal Akaike information criterion (mAIC) score: 31507.6410
+
+Total tree length (sum of branch lengths): 2.6422
+Sum of internal branch lengths: 0.7037 (26.6317% of tree length)
+
+WARNING: 5 near-zero internal branches (<0.0004) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Anopheles_annulipes' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                         +--Epimartyria_auricrinella
+                                      +--| (100)
+                                      |  +--Epimartyria_bimaculella
+                                   +--| (99)
+                                   |  +---Epimartyria_pardella
+                                +--| (94)
+                                |  |  +--Paramartyria_immaculatella
+                                |  +--| (99)
+                                |     +---Paramartyria_semifasciella
+                        +-------| (98)
+                        |       |              +--Issikiomartyria_akemiae
+                        |       |           +--| (99)
+                        |       |           |  +--Issikiomartyria_nudata
+                        |       |        +--| (99)
+                        |       |        |  +--Issikiomartyria_plicata
+                        |       |     +--| (94)
+                        |       |     |  |  +--Issikiomartyria_bisegmentata
+                        |       |     |  +--| (100)
+                        |       |     |     +--Issikiomartyria_distincta
+                        |       |  +--| (91)
+                        |       |  |  +--Kurokopteryx_dolichocerata
+                        |       +--| (99)
+                        |          |  +--Neomicropteryx_bifurca
+                        |          +--| (100)
+                        |             |        +--Neomicropteryx_cornuta
+                        |             |     +--| (95)
+                        |             |     |  |  +--Neomicropteryx_kazusana
+                        |             |     |  +--| (96)
+                        |             |     |     +--Neomicropteryx_matsumurana
+                        |             |  +--| (78)
+                        |             |  |  |     +--Neomicropteryx_kiwana
+                        |             |  |  |  +--| (99)
+                        |             |  |  |  |  +--Neomicropteryx_nipponensis
+                        |             |  |  +--| (95)
+                        |             |  |     +--Neomicropteryx_redacta
+                        |             +--| (97)
+                        |                +--Neomicropteryx_elongata
+                     +--| (94)
+                     |  |                       +--Micropterix_aureatella
+                     |  |                    +**| (60)
+                     |  |                    |  |     +--Micropterix_allionella
+                     |  |                    |  |  +--| (100)
+                     |  |                    |  |  |  |  +--Micropterix_rothenbachii
+                     |  |                    |  |  |  +**| (66)
+                     |  |                    |  |  |     +--Micropterix_zangheriella
+                     |  |                    |  +--| (68)
+                     |  |                    |     +--Micropterix_hartigi
+                     |  |                 +--| (49)
+                     |  |                 |  +--Micropterix_rablensis
+                     |  |              +--| (35)
+                     |  |              |  |  +--Micropterix_schaefferi
+                     |  |              |  +--| (79)
+                     |  |              |     +--Micropterix_vulturensis
+                     |  |           +**| (33)
+                     |  |           |  +--Micropterix_aureoviridella
+                     |  |        +--| (37)
+                     |  |        |  |           +--Micropterix_calthella
+                     |  |        |  |        +--| (81)
+                     |  |        |  |        |  +--Micropterix_sicanella
+                     |  |        |  |     +--| (74)
+                     |  |        |  |     |  +--Micropterix_islamella
+                     |  |        |  |  +**| (39)
+                     |  |        |  |  |  +--Micropterix_tunbergella
+                     |  |        |  +--| (55)
+                     |  |        |     +--Micropterix_myrtetella
+                     |  |     +--| (91)
+                     |  |     |  |        +--Micropterix_aruncella
+                     |  |     |  |     +--| (91)
+                     |  |     |  |     |  +--Micropterix_klimeschi
+                     |  |     |  |  +--| (95)
+                     |  |     |  |  |  |  +--Micropterix_berytella
+                     |  |     |  |  |  +--| (95)
+                     |  |     |  |  |     +--Micropterix_elegans
+                     |  |     |  +--| (39)
+                     |  |     |     +--Micropterix_erctella
+                     |  |  +--| (97)
+                     |  |  |  +--Micropterix_osthelderi
+                     |  +--| (100)
+                     |     +--Micropterix_wockei
+        +------------| (100)
+        |            |                 +--Sabatinca_chalcophanes
+        |            |              +--| (99)
+        |            |              |  +--Sabatinca_caustica
+        |            |           +--| (96)
+        |            |           |  +---Sabatinca_quadrijuga
+        |            |        +--| (68)
+        |            |        |  |              +--Sabatinca_aemula
+        |            |        |  |           +--| (100)
+        |            |        |  |           |  +--Sabatinca_chrysargyra
+        |            |        |  |        +--| (89)
+        |            |        |  |        |  +--Sabatinca_ianthina
+        |            |        |  |     +--| (56)
+        |            |        |  |     |  +---Sabatinca_aenea
+        |            |        |  |  +--| (57)
+        |            |        |  |  |  |  +--Sabatinca_aurella
+        |            |        |  |  |  +--| (99)
+        |            |        |  |  |     +--Sabatinca_doroxena
+        |            |        |  +**| (58)
+        |            |        |     |  +---Sabatinca_delobeli
+        |            |        |     +--| (73)
+        |            |        |        |  +----Sabatinca_demissa
+        |            |        |        +--| (100)
+        |            |        |           +------Sabatinca_incongruella
+        |            |     +--| (88)
+        |            |     |  |     +----Sabatinca_calliarcha
+        |            |     |  |  +--| (99)
+        |            |     |  |  |  +---Sabatinca_lucilia
+        |            |     |  +--| (100)
+        |            |     |     +----Sabatinca_heighwayi
+        |            |  +--| (58)
+        |            |  |  +-------------Austromartyria_porphyrodes
+        |            +--| (95)
+        |               |      +-------Zealandopterix_zonodoxa
+        |               |   +--| (98)
+        |               |   |  |  +-----------Aureopterix_micans
+        |               |   |  +--| (100)
+        |               |   |     +-------Aureopterix_sterops
+        |               +---| (99)
+        |                   |    +------Tasmantrix_fragilis
+        |                   +----| (100)
+        |                        +---Tasmantrix_thula
++-------| (88)
+|       |    +-----------Agathiphaga_queenslandensis
+|       +----| (99)
+|            |   +-----Danaus_genutia
+|            +---| (100)
+|                +------Papilio_troilus
+|
+|   +---------------------------Arctopsyche_grandis
++---| (93)
+|   +-------------Hydroptila_simulans
+|
++-----------------------------------------------------------Anopheles_annulipes
+
+Tree in newick format:
+
+((((((((Epimartyria_auricrinella:0.0186361181,Epimartyria_bimaculella:0.0049138855)100:0.0064758876,Epimartyria_pardella:0.0296520299)99:0.0227119551,(Paramartyria_immaculatella:0.0138392008,Paramartyria_semifasciella:0.0273610873)99:0.0138143572)94:0.0073258506,(((((Issikiomartyria_akemiae:0.0014771508,Issikiomartyria_nudata:0.0087711731)99:0.0011983917,Issikiomartyria_plicata:0.0058679906)99:0.0025215451,(Issikiomartyria_bisegmentata:0.0017901191,Issikiomartyria_distincta:0.0043905359)100:0.0084938571)94:0.0026825652,Kurokopteryx_dolichocerata:0.0183070102)91:0.0012049050,(Neomicropteryx_bifurca:0.0101208726,(((Neomicropteryx_cornuta:0.0084057147,(Neomicropteryx_kazusana:0.0051836375,Neomicropteryx_matsumurana:0.0010438447)96:0.0007934459)95:0.0026072074,((Neomicropteryx_kiwana:0.0026249060,Neomicropteryx_nipponensis:0.0064542883)99:0.0009331646,Neomicropteryx_redacta:0.0075986993)95:0.0008755030)78:0.0007619650,Neomicropteryx_elongata:0.0006164552)97:0.0027144583)100:0.0080205734)99:0.0133165369)98:0.0534417264,((((((((Micropterix_aureatella:0.0202145619,((Micropterix_allionella:0.0157249673,(Micropterix_rothenbachii:0.0031769578,Micropterix_zangheriella:0.0064275657)66:0.0000026018)100:0.0081623904,Micropterix_hartigi:0.0170330033)68:0.0030472821)60:0.0000010000,Micropterix_rablensis:0.0119120881)49:0.0049307038,(Micropterix_schaefferi:0.0025110089,Micropterix_vulturensis:0.0088035553)79:0.0015743976)35:0.0030327099,Micropterix_aureoviridella:0.0159004126)33:0.0000021367,((((Micropterix_calthella:0.0121621652,Micropterix_sicanella:0.0153373569)81:0.0025222464,Micropterix_islamella:0.0133574953)74:0.0046042018,Micropterix_tunbergella:0.0194225522)39:0.0000026149,Micropterix_myrtetella:0.0120928632)55:0.0037527552)37:0.0014214190,(((Micropterix_aruncella:0.0188814504,Micropterix_klimeschi:0.0167705219)91:0.0022998394,(Micropterix_berytella:0.0139254169,Micropterix_elegans:0.0046108876)95:0.0069875396)95:0.0036021660,Micropterix_erctella:0.0179288606)39:0.0040542599)91:0.0013997308,Micropterix_osthelderi:0.0128127166)97:0.0073699490,Micropterix_wockei:0.0106078853)100:0.0213221164)94:0.0094631968,((((((Sabatinca_chalcophanes:0.0130866219,Sabatinca_caustica:0.0158691443)99:0.0089939457,Sabatinca_quadrijuga:0.0297287810)96:0.0044212266,(((((Sabatinca_aemula:0.0123486278,Sabatinca_chrysargyra:0.0041874892)100:0.0151038324,Sabatinca_ianthina:0.0184189198)89:0.0087137073,Sabatinca_aenea:0.0286561013)56:0.0023405790,(Sabatinca_aurella:0.0196320137,Sabatinca_doroxena:0.0166423571)99:0.0055844138)57:0.0061983320,(Sabatinca_delobeli:0.0305435191,(Sabatinca_demissa:0.0350122820,Sabatinca_incongruella:0.0437548785)100:0.0227219218)73:0.0172700913)58:0.0000023606)68:0.0068137945,((Sabatinca_calliarcha:0.0354691078,Sabatinca_lucilia:0.0246209329)99:0.0060499765,Sabatinca_heighwayi:0.0320860550)100:0.0233668919)88:0.0114273876,Austromartyria_porphyrodes:0.0909423985)58:0.0083089045,((Zealandopterix_zonodoxa:0.0538132509,(Aureopterix_micans:0.0761107648,Aureopterix_sterops:0.0497591229)100:0.0150582382)98:0.0103695347,(Tasmantrix_fragilis:0.0467392845,Tasmantrix_thula:0.0247905140)100:0.0335437261)99:0.0247515816)95:0.0139802614)100:0.0827010118,(Agathiphaga_queenslandensis:0.0791525855,(Danaus_genutia:0.0369929189,Papilio_troilus:0.0430780648)100:0.0256602184)99:0.0358467050)88:0.0498757853,(Arctopsyche_grandis:0.1739215651,Hydroptila_simulans:0.0888270979)93:0.0251153041,Anopheles_annulipes:0.3677010903);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -14266.587650
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                         +--Epimartyria_auricrinella
+                                      +--| (100)
+                                      |  +--Epimartyria_bimaculella
+                                   +--| (99)
+                                   |  +---Epimartyria_pardella
+                                +--| (94)
+                                |  |  +--Paramartyria_immaculatella
+                                |  +--| (99)
+                                |     +---Paramartyria_semifasciella
+                        +-------| (98)
+                        |       |              +--Issikiomartyria_akemiae
+                        |       |           +--| (99)
+                        |       |           |  +--Issikiomartyria_nudata
+                        |       |        +--| (99)
+                        |       |        |  +--Issikiomartyria_plicata
+                        |       |     +--| (94)
+                        |       |     |  |  +--Issikiomartyria_bisegmentata
+                        |       |     |  +--| (100)
+                        |       |     |     +--Issikiomartyria_distincta
+                        |       |  +--| (91)
+                        |       |  |  +--Kurokopteryx_dolichocerata
+                        |       +--| (99)
+                        |          |  +--Neomicropteryx_bifurca
+                        |          +--| (100)
+                        |             |        +--Neomicropteryx_cornuta
+                        |             |     +--| (95)
+                        |             |     |  |  +--Neomicropteryx_kazusana
+                        |             |     |  +--| (96)
+                        |             |     |     +--Neomicropteryx_matsumurana
+                        |             |  +--| (78)
+                        |             |  |  |     +--Neomicropteryx_kiwana
+                        |             |  |  |  +--| (99)
+                        |             |  |  |  |  +--Neomicropteryx_nipponensis
+                        |             |  |  +--| (95)
+                        |             |  |     +--Neomicropteryx_redacta
+                        |             +--| (97)
+                        |                +--Neomicropteryx_elongata
+                     +--| (94)
+                     |  |                       +--Micropterix_aureatella
+                     |  |                    +--| (60)
+                     |  |                    |  |     +--Micropterix_allionella
+                     |  |                    |  |  +--| (100)
+                     |  |                    |  |  |  |  +--Micropterix_rothenbachii
+                     |  |                    |  |  |  +--| (66)
+                     |  |                    |  |  |     +--Micropterix_zangheriella
+                     |  |                    |  +--| (68)
+                     |  |                    |     +--Micropterix_hartigi
+                     |  |                 +--| (49)
+                     |  |                 |  +--Micropterix_rablensis
+                     |  |              +--| (39)
+                     |  |              |  +--Micropterix_aureoviridella
+                     |  |           +--| (33)
+                     |  |           |  |  +--Micropterix_schaefferi
+                     |  |           |  +--| (79)
+                     |  |           |     +--Micropterix_vulturensis
+                     |  |        +--| (37)
+                     |  |        |  |           +--Micropterix_calthella
+                     |  |        |  |        +--| (81)
+                     |  |        |  |        |  +--Micropterix_sicanella
+                     |  |        |  |     +--| (74)
+                     |  |        |  |     |  +--Micropterix_islamella
+                     |  |        |  |  +--| (39)
+                     |  |        |  |  |  +--Micropterix_tunbergella
+                     |  |        |  +--| (55)
+                     |  |        |     +--Micropterix_myrtetella
+                     |  |     +--| (91)
+                     |  |     |  |        +--Micropterix_aruncella
+                     |  |     |  |     +--| (91)
+                     |  |     |  |     |  +--Micropterix_klimeschi
+                     |  |     |  |  +--| (95)
+                     |  |     |  |  |  |  +--Micropterix_berytella
+                     |  |     |  |  |  +--| (95)
+                     |  |     |  |  |     +--Micropterix_elegans
+                     |  |     |  +--| (39)
+                     |  |     |     +--Micropterix_erctella
+                     |  |  +--| (97)
+                     |  |  |  +--Micropterix_osthelderi
+                     |  +--| (100)
+                     |     +--Micropterix_wockei
+        +------------| (100)
+        |            |                 +--Sabatinca_chalcophanes
+        |            |              +--| (99)
+        |            |              |  +--Sabatinca_caustica
+        |            |           +--| (96)
+        |            |           |  +---Sabatinca_quadrijuga
+        |            |        +--| (68)
+        |            |        |  |              +--Sabatinca_aemula
+        |            |        |  |           +--| (100)
+        |            |        |  |           |  +--Sabatinca_chrysargyra
+        |            |        |  |        +--| (89)
+        |            |        |  |        |  +--Sabatinca_ianthina
+        |            |        |  |     +--| (56)
+        |            |        |  |     |  +---Sabatinca_aenea
+        |            |        |  |  +--| (57)
+        |            |        |  |  |  |  +--Sabatinca_aurella
+        |            |        |  |  |  +--| (99)
+        |            |        |  |  |     +--Sabatinca_doroxena
+        |            |        |  +--| (58)
+        |            |        |     |  +---Sabatinca_delobeli
+        |            |        |     +--| (73)
+        |            |        |        |  +----Sabatinca_demissa
+        |            |        |        +--| (100)
+        |            |        |           +------Sabatinca_incongruella
+        |            |     +--| (88)
+        |            |     |  |     +----Sabatinca_calliarcha
+        |            |     |  |  +--| (99)
+        |            |     |  |  |  +---Sabatinca_lucilia
+        |            |     |  +--| (100)
+        |            |     |     +----Sabatinca_heighwayi
+        |            |  +--| (58)
+        |            |  |  +-------------Austromartyria_porphyrodes
+        |            +--| (95)
+        |               |      +-------Zealandopterix_zonodoxa
+        |               |   +--| (98)
+        |               |   |  |  +-----------Aureopterix_micans
+        |               |   |  +--| (100)
+        |               |   |     +-------Aureopterix_sterops
+        |               +---| (99)
+        |                   |    +------Tasmantrix_fragilis
+        |                   +----| (100)
+        |                        +---Tasmantrix_thula
++-------| (88)
+|       |    +-----------Agathiphaga_queenslandensis
+|       +----| (99)
+|            |   +-----Danaus_genutia
+|            +---| (100)
+|                +------Papilio_troilus
+|
+|   +---------------------------Arctopsyche_grandis
++---| (93)
+|   +-------------Hydroptila_simulans
+|
++-----------------------------------------------------------Anopheles_annulipes
+
+
+Consensus tree in newick format: 
+
+((((((((Epimartyria_auricrinella:0.0186299287,Epimartyria_bimaculella:0.0049075274)100:0.0064855851,Epimartyria_pardella:0.0296064786)99:0.0226432930,(Paramartyria_immaculatella:0.0138232842,Paramartyria_semifasciella:0.0273402730)99:0.0138269063)94:0.0073212691,(((((Issikiomartyria_akemiae:0.0014763832,Issikiomartyria_nudata:0.0087628409)99:0.0011978918,Issikiomartyria_plicata:0.0058618169)99:0.0025197029,(Issikiomartyria_bisegmentata:0.0017887823,Issikiomartyria_distincta:0.0043877220)100:0.0084858262)94:0.0026784069,Kurokopteryx_dolichocerata:0.0182940202)91:0.0012074276,(Neomicropteryx_bifurca:0.0101099228,(((Neomicropteryx_cornuta:0.0083977158,(Neomicropteryx_kazusana:0.0051789482,Neomicropteryx_matsumurana:0.0010426236)96:0.0007932976)95:0.0026039830,((Neomicropteryx_kiwana:0.0026226788,Neomicropteryx_nipponensis:0.0064483728)99:0.0009316513,Neomicropteryx_redacta:0.0075914645)95:0.0008752362)78:0.0007613244,Neomicropteryx_elongata:0.0006174914)97:0.0027144894)100:0.0080070792)99:0.0132861599)98:0.0533357683,((((((((Micropterix_aureatella:0.0191232453,((Micropterix_allionella:0.0157540682,(Micropterix_rothenbachii:0.0031852738,Micropterix_zangheriella:0.0064062531)66:0.0000025819)100:0.0094827194,Micropterix_hartigi:0.0153859195)68:0.0030797953)60:0.0024424900,Micropterix_rablensis:0.0130839522)49:0.0000022988,Micropterix_aureoviridella:0.0149681530)39:0.0036511492,(Micropterix_schaefferi:0.0025269339,Micropterix_vulturensis:0.0087938526)79:0.0024207581)33:0.0017461363,((((Micropterix_calthella:0.0123066393,Micropterix_sicanella:0.0153094747)81:0.0025908037,Micropterix_islamella:0.0132352173)74:0.0044739917,Micropterix_tunbergella:0.0196299161)39:0.0000027130,Micropterix_myrtetella:0.0121184322)55:0.0037327478)37:0.0015734284,(((Micropterix_aruncella:0.0188812485,Micropterix_klimeschi:0.0167136359)91:0.0022920023,(Micropterix_berytella:0.0139547740,Micropterix_elegans:0.0045362353)95:0.0070713747)95:0.0036255308,Micropterix_erctella:0.0180269846)39:0.0041113457)91:0.0014192372,Micropterix_osthelderi:0.0125991312)97:0.0074276470,Micropterix_wockei:0.0107491426)100:0.0212751282)94:0.0094457810,((((((Sabatinca_chalcophanes:0.0130854317,Sabatinca_caustica:0.0158267173)99:0.0089791947,Sabatinca_quadrijuga:0.0297044186)96:0.0044135765,(((((Sabatinca_aemula:0.0123286984,Sabatinca_chrysargyra:0.0041829797)100:0.0150778785,Sabatinca_ianthina:0.0183937818)89:0.0086999822,Sabatinca_aenea:0.0286153911)56:0.0023374739,(Sabatinca_aurella:0.0195992543,Sabatinca_doroxena:0.0166167717)99:0.0055734039)57:0.0062065680,(Sabatinca_delobeli:0.0305222980,(Sabatinca_demissa:0.0349849908,Sabatinca_incongruella:0.0436660817)100:0.0226849069)73:0.0172346598)58:0.0000020944)68:0.0068226143,((Sabatinca_calliarcha:0.0354276353,Sabatinca_lucilia:0.0245984522)99:0.0060545178,Sabatinca_heighwayi:0.0320148717)100:0.0233168770)88:0.0114318924,Austromartyria_porphyrodes:0.0907939874)58:0.0082983931,((Zealandopterix_zonodoxa:0.0537515992,(Aureopterix_micans:0.0759674611,Aureopterix_sterops:0.0497440311)100:0.0150529264)98:0.0103542137,(Tasmantrix_fragilis:0.0466937092,Tasmantrix_thula:0.0247652626)100:0.0335354700)99:0.0247203408)95:0.0139901067)100:0.0827086019,(Agathiphaga_queenslandensis:0.0791167690,(Danaus_genutia:0.0369639619,Papilio_troilus:0.0430566115)100:0.0256538346)99:0.0358407314)88:0.0498475848,(Arctopsyche_grandis:0.1738056079,Hydroptila_simulans:0.0888047035)93:0.0251304721,Anopheles_annulipes:0.3675293967);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Wed Dec 30 23:12:15 2026
+Total CPU time used: 46.090856 seconds (0h:0m:46s)
+Total wall-clock time used: 46.67470217 seconds (0h:0m:46s)
+

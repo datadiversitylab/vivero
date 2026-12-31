@@ -1,0 +1,192 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 12 taxa with 2 partitions and 775 total sites (9.54839% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	12	553	168	109	396	396	COI.fasta
+   2	DNA	8	222	24	2	203	203	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: GTR+F+I:COI.fasta,HKY:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  GTR+F+I           -2233.371    4486.741 + 3.03e-314    4487.147 + 3.23e-314    4529.895 + 1.48e-323
+   2  HKY                -424.684     853.367 + 3.03e-314     853.422 + 3.23e-314     860.173 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  GTR+F+I        1.3363  GTR{1.67751,32.9076,25.8992,1.50173,100}+F{0.306421,0.184838,0.210108,0.298633}+I{0.671888}
+   2  HKY+F          0.1622  HKY{5.70695}+F{0.229941,0.275465,0.280017,0.214577}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -2656.4159 (s.e. 100.4333)
+Unconstrained log-likelihood (without tree): -2453.9831
+Number of free parameters (#branches + #model parameters): 35
+Akaike information criterion (AIC) score: 5382.8318
+Corrected Akaike information criterion (AICc) score: 5386.2418
+Bayesian information criterion (BIC) score: 5545.6820
+
+Marginal log-likelihood of the tree: -2864.6446
+Marginal Akaike information criterion (mAIC) score: 5799.2892
+
+Total tree length (sum of branch lengths): 0.6527
+Sum of internal branch lengths: 0.1412 (21.6308% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Orthetrum_cancellatum' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                       +----------------------Idionyx_carinatus
+              +--------| (95)
+              |        +--------Idionyx_optatus
++-------------| (94)
+|             |           +----------------Idionyx_gomantakensis
+|             |       +---| (48)
+|             |       |   |            +---Idionyx_montanus
+|             |       |   |        +---| (89)
+|             |       |   |        |   +------Idionyx_murcia
+|             |       |   |   +----| (48)
+|             |       |   |   |    +--------------Idionyx_selysi
+|             |       |   +---| (40)
+|             |       |       +--Idionyx_thailandicus
+|             |  +----| (79)
+|             |  |    +--------------Idionyx_yolanda
+|             +--| (66)
+|                |           +-----------------------------Idionyx_saffronatus
+|                +-----------| (95)
+|                            +--------------Idionyx_travancorensis
+|
++----------------------------------------------Oxygastra_curtisii
+|
++------------------------------------Orthetrum_cancellatum
+
+Tree in newick format:
+
+(((Idionyx_carinatus:0.0537762005,Idionyx_optatus:0.0213082463)95:0.0213235794,(((Idionyx_gomantakensis:0.0385599946,(((Idionyx_montanus:0.0107741589,Idionyx_murcia:0.0161902368)89:0.0107195540,Idionyx_selysi:0.0340838498)48:0.0122769097,Idionyx_thailandicus:0.0069642624)40:0.0090466832)48:0.0102321979,Idionyx_yolanda:0.0354443007)79:0.0118553773,(Idionyx_saffronatus:0.0692985707,Idionyx_travancorensis:0.0344853433)95:0.0280498742)66:0.0041380884)94:0.0335430893,Oxygastra_curtisii:0.1072910093,Orthetrum_cancellatum:0.0833431961);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -2656.415909
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                       +----------------------Idionyx_carinatus
+              +--------| (95)
+              |        +--------Idionyx_optatus
++-------------| (94)
+|             |           +----------------Idionyx_gomantakensis
+|             |       +---| (48)
+|             |       |   |            +---Idionyx_montanus
+|             |       |   |        +---| (89)
+|             |       |   |        |   +------Idionyx_murcia
+|             |       |   |   +----| (48)
+|             |       |   |   |    +--------------Idionyx_selysi
+|             |       |   +---| (40)
+|             |       |       +--Idionyx_thailandicus
+|             |  +----| (79)
+|             |  |    +--------------Idionyx_yolanda
+|             +--| (66)
+|                |           +-----------------------------Idionyx_saffronatus
+|                +-----------| (95)
+|                            +--------------Idionyx_travancorensis
+|
++----------------------------------------------Oxygastra_curtisii
+|
++------------------------------------Orthetrum_cancellatum
+
+
+Consensus tree in newick format: 
+
+(((Idionyx_carinatus:0.0537811669,Idionyx_optatus:0.0213074122)95:0.0213217240,(((Idionyx_gomantakensis:0.0385600551,(((Idionyx_montanus:0.0107659663,Idionyx_murcia:0.0161916401)89:0.0107309856,Idionyx_selysi:0.0340993626)48:0.0122785941,Idionyx_thailandicus:0.0069577887)40:0.0090514808)48:0.0102516635,Idionyx_yolanda:0.0354486170)79:0.0118405112,(Idionyx_saffronatus:0.0693156018,Idionyx_travancorensis:0.0344834940)95:0.0280492351)66:0.0041384187)94:0.0335264758,Oxygastra_curtisii:0.1073086285,Orthetrum_cancellatum:0.0833511913);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Wed Dec 30 22:42:35 2026
+Total CPU time used: 1.299471 seconds (0h:0m:1s)
+Total wall-clock time used: 1.352262974 seconds (0h:0m:1s)
+

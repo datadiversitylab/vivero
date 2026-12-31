@@ -1,0 +1,318 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 42 taxa with 3 partitions and 4937 total sites (18.6068% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	38	432	270	145	204	204	16S.fasta
+   2	DNA	32	1773	542	377	1022	1022	18S.fasta
+   3	DNA	35	2732	587	239	1045	1045	28S.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2+F+I+R3:16S.fasta,TN+I+R2:18S.fasta,TN+F+R2:28S.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2+F+I+R3       -2800.056    5624.112 + 3.02e-314    5624.857 + 3.23e-314    5672.933 + 1.48e-323
+   2  TN+I+R2           -7739.596   15491.193 + 3.02e-314   15491.240 + 3.23e-314   15524.075 + 1.48e-323
+   3  TN+F+R2          -10852.269   21720.538 + 3.02e-314   21720.591 + 3.23e-314   21767.840 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F+I+R3    2.9132  TIM2{3.41156,11.06,22.4495}+F{0.334224,0.162146,0.198324,0.305305}+I{0.313624}+R3{0.403972,0.145805,0.222326,0.969997,0.0600784,12.075}
+   2  TN+F+I+R2      0.7457  TN{2.14406,5.12966}+F{0.268955,0.198785,0.264781,0.267478}+I{0.387097}+R2{0.576392,0.543014,0.0365113,18.8164}
+   3  TN+F+R2        0.8625  TN{1.50009,2.65596}+F{0.275158,0.208242,0.275329,0.24127}+R2{0.981301,0.629502,0.0186985,20.4438}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -21362.4320 (s.e. 267.1369)
+Unconstrained log-likelihood (without tree): -23803.9805
+Number of free parameters (#branches + #model parameters): 109
+Akaike information criterion (AIC) score: 42942.8641
+Corrected Akaike information criterion (AICc) score: 42947.8320
+Bayesian information criterion (BIC) score: 43651.8560
+
+Marginal log-likelihood of the tree: -23566.0032
+Marginal Akaike information criterion (mAIC) score: 47350.0064
+
+Total tree length (sum of branch lengths): 3.2652
+Sum of internal branch lengths: 1.2519 (38.3395% of tree length)
+
+WARNING: 6 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Trichoplax_adhaerens' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                             +**Bouillonactinia_multigranosi
+                                          +--| (98)
+                                          |  +**Bouillonactinia_misakiensis
+                                       +--| (82)
+                                       |  +--Bouillonactinia_carcinicola
+                                    +--| (56)
+                                    |  +--Podocoryna_hayamaensis
+                                 +**| (41)
+                                 |  +--Podocoryna_pruvoti
+                              +--| (45)
+                              |  +--Podocoryna_exigua
+                           +--| (43)
+                           |  |  +**Podocoryna_americana
+                           |  +**| (89)
+                           |     +--Podocoryna_carnea
+                        +--| (47)
+                        |  |     +--Podocoryna_areolata
+                        |  |  +**| (75)
+                        |  |  |  +--Podocoryna_australis
+                        |  +**| (23)
+                        |     |  +--Podocoryna_bella
+                        |     +--| (28)
+                        |        |  +**Podocoryna_borealis
+                        |        +--| (30)
+                        |           +--Podocoryna_martinicana
+                     +--| (78)
+                     |  |     +--Clava_multicornis
+                     |  |  +**| (48)
+                     |  |  |  +--Stylactis_fucicola
+                     |  +--| (87)
+                     |     +--Stylactis_inermis
+                  +--| (84)
+                  |  |  +--Schuchertinia_allmanii
+                  |  +--| (79)
+                  |     |  +--Schuchertinia_antonii
+                  |     +--| (70)
+                  |        +--Schuchertinia_conchicola
+               +--| (38)
+               |  |     +--Hydractinia_yerii
+               |  |  +--| (75)
+               |  |  |  +--Schuchertinia_milleri
+               |  +--| (71)
+               |     +**Schuchertinia_uchidai
+            +**| (20)
+            |  |        +--Clavactinia_gallensis
+            |  |     +--| (48)
+            |  |     |  |  +--Clavactinia_serrata
+            |  |     |  +--| (35)
+            |  |     |     +--Hydractinia_proboscidea
+            |  |  +--| (76)
+            |  |  |  +**Hydractinia_aculeata
+            |  +--| (78)
+            |     |           +**Hydractinia_echinata
+            |     |        +--| (99)
+            |     |        |  +**Hydractinia_polyclina
+            |     |     +--| (97)
+            |     |     |  +--Hydractinia_symbiolongicarpus
+            |     |  +--| (100)
+            |     |  |  +--Janaria_mirabilis
+            |     +--| (92)
+            |        +--Hydrissa_sodalis
+         +--| (42)
+         |  |  +--Schuchertinia_epiconcha
+         |  +--| (74)
+         |     +--Schuchertinia_reticulata
+      +--| (58)
+      |  |  +--Clavactinia_rubricata
+      |  +--| (81)
+      |     +--Hydractinia_laevispina
+   +--| (88)
+   |  +**Hydractinia_pacifica
++--| (100)
+|  +--Hydra_vulgaris
+|
+|       +----------------------------Acropora_humilis
+|  +----| (89)
+|  |    |                              +-----Gallus_gallus
+|  |    +------------------------------| (100)
+|  |                                   +-------------------Homo_sapiens
++--| (90)
+|  +--Edwardsia_elegans
+|
++---Trichoplax_adhaerens
+
+Tree in newick format:
+
+((((((((((((((((Bouillonactinia_multigranosi:0.0000020289,Bouillonactinia_misakiensis:0.0000010205)98:0.0025513295,Bouillonactinia_carcinicola:0.0009107320)82:0.0031021416,Podocoryna_hayamaensis:0.0023315040)56:0.0005926235,Podocoryna_pruvoti:0.0018765555)41:0.0000021524,Podocoryna_exigua:0.0025136327)45:0.0002102501,(Podocoryna_americana:0.0000010205,Podocoryna_carnea:0.0003783485)89:0.0000023006)43:0.0002054729,((Podocoryna_areolata:0.0018228120,Podocoryna_australis:0.0030073279)75:0.0000025583,(Podocoryna_bella:0.0007182035,(Podocoryna_borealis:0.0000024126,Podocoryna_martinicana:0.0277626354)30:0.0003397644)28:0.0007203669)23:0.0000020323)47:0.0004529291,((Clava_multicornis:0.0014214098,Stylactis_fucicola:0.0007656747)48:0.0000023846,Stylactis_inermis:0.0021668889)87:0.0014531898)78:0.0008688876,(Schuchertinia_allmanii:0.0039763352,(Schuchertinia_antonii:0.0036287250,Schuchertinia_conchicola:0.0011951518)70:0.0002646814)79:0.0006904156)84:0.0005198167,((Hydractinia_yerii:0.0139917168,Schuchertinia_milleri:0.0053564868)75:0.0016388320,Schuchertinia_uchidai:0.0000010205)71:0.0009564741)38:0.0003096073,(((Clavactinia_gallensis:0.0222962165,(Clavactinia_serrata:0.0084725504,Hydractinia_proboscidea:0.0020141630)35:0.0003599005)48:0.0003666567,Hydractinia_aculeata:0.0000023155)76:0.0013457191,((((Hydractinia_echinata:0.0000023490,Hydractinia_polyclina:0.0000010205)99:0.0009655740,Hydractinia_symbiolongicarpus:0.0017850888)97:0.0013030282,Janaria_mirabilis:0.0047421017)100:0.0061382540,Hydrissa_sodalis:0.0056953774)92:0.0017382629)78:0.0013136076)20:0.0000020673,(Schuchertinia_epiconcha:0.0065904712,Schuchertinia_reticulata:0.0030597626)74:0.0009165511)42:0.0016941845,(Clavactinia_rubricata:0.0164294903,Hydractinia_laevispina:0.0047294212)81:0.0109889905)58:0.0011932370,Hydractinia_pacifica:0.0000024306)88:0.0060275369,Hydra_vulgaris:0.0469207685)100:0.0583619975,((Acropora_humilis:0.8511973575,(Gallus_gallus:0.1958620528,Homo_sapiens:0.5831441759)100:0.9084254985)89:0.1646741455,Edwardsia_elegans:0.0575764554)90:0.0746712707,Trichoplax_adhaerens:0.1254629913);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -21363.027848
+Robinson-Foulds distance between ML tree and consensus tree: 8
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                                +--Bouillonactinia_multigranosi
+                                             +--| (98)
+                                             |  +--Bouillonactinia_misakiensis
+                                          +--| (82)
+                                          |  +--Bouillonactinia_carcinicola
+                                       +--| (56)
+                                       |  +--Podocoryna_hayamaensis
+                                    +--| (41)
+                                    |  +--Podocoryna_pruvoti
+                                 +--| (45)
+                                 |  +--Podocoryna_exigua
+                              +--| (43)
+                              |  |  +--Podocoryna_americana
+                              |  +--| (89)
+                              |     +--Podocoryna_carnea
+                           +--| (29)
+                           |  |     +--Podocoryna_areolata
+                           |  |  +--| (75)
+                           |  |  |  +--Podocoryna_australis
+                           |  +--| (56)
+                           |     |  +--Podocoryna_bella
+                           |     +--| (67)
+                           |        +--Podocoryna_borealis
+                        +--| (47)
+                        |  +--Podocoryna_martinicana
+                     +--| (78)
+                     |  |     +--Clava_multicornis
+                     |  |  +--| (48)
+                     |  |  |  +--Stylactis_fucicola
+                     |  +--| (87)
+                     |     +--Stylactis_inermis
+                  +--| (84)
+                  |  |  +--Schuchertinia_allmanii
+                  |  +--| (79)
+                  |     |  +--Schuchertinia_antonii
+                  |     +--| (70)
+                  |        +--Schuchertinia_conchicola
+               +--| (38)
+               |  |     +--Hydractinia_yerii
+               |  |  +--| (75)
+               |  |  |  +--Schuchertinia_milleri
+               |  +--| (71)
+               |     +--Schuchertinia_uchidai
+            +--| (20)
+            |  |           +--Clavactinia_gallensis
+            |  |        +--| (52)
+            |  |        |  +--Clavactinia_serrata
+            |  |     +--| (48)
+            |  |     |  +--Hydractinia_proboscidea
+            |  |  +--| (76)
+            |  |  |  +--Hydractinia_aculeata
+            |  +--| (78)
+            |     |           +--Hydractinia_echinata
+            |     |        +--| (99)
+            |     |        |  +--Hydractinia_polyclina
+            |     |     +--| (97)
+            |     |     |  +--Hydractinia_symbiolongicarpus
+            |     |  +--| (100)
+            |     |  |  +--Janaria_mirabilis
+            |     +--| (92)
+            |        +--Hydrissa_sodalis
+         +--| (42)
+         |  |  +--Schuchertinia_epiconcha
+         |  +--| (74)
+         |     +--Schuchertinia_reticulata
+      +--| (58)
+      |  |  +--Clavactinia_rubricata
+      |  +--| (81)
+      |     +--Hydractinia_laevispina
+   +--| (88)
+   |  +--Hydractinia_pacifica
++--| (100)
+|  +--Hydra_vulgaris
+|
+|       +----------------------------Acropora_humilis
+|  +----| (89)
+|  |    |                              +-----Gallus_gallus
+|  |    +------------------------------| (100)
+|  |                                   +-------------------Homo_sapiens
++--| (90)
+|  +--Edwardsia_elegans
+|
++---Trichoplax_adhaerens
+
+
+Consensus tree in newick format: 
+
+(((((((((((((((((Bouillonactinia_multigranosi:0.0000020057,Bouillonactinia_misakiensis:0.0000027314)98:0.0025571068,Bouillonactinia_carcinicola:0.0009100681)82:0.0031063857,Podocoryna_hayamaensis:0.0023343130)56:0.0005935152,Podocoryna_pruvoti:0.0018795384)41:0.0000023998,Podocoryna_exigua:0.0025166952)45:0.0002098514,(Podocoryna_americana:0.0000021866,Podocoryna_carnea:0.0003783453)89:0.0000021866)43:0.0002045554,((Podocoryna_areolata:0.0018284653,Podocoryna_australis:0.0030125243)75:0.0000020624,(Podocoryna_bella:0.0007188360,Podocoryna_borealis:0.0003419337)67:0.0007216457)56:0.0000021866)29:0.0004564890,Podocoryna_martinicana:0.0298051318)47:0.0000024994,((Clava_multicornis:0.0014256483,Stylactis_fucicola:0.0007673710)48:0.0000023038,Stylactis_inermis:0.0021728731)87:0.0014449889)78:0.0008651236,(Schuchertinia_allmanii:0.0039833755,(Schuchertinia_antonii:0.0036393731,Schuchertinia_conchicola:0.0011960083)70:0.0002651941)79:0.0006904429)84:0.0005158369,((Hydractinia_yerii:0.0140695974,Schuchertinia_milleri:0.0053528389)75:0.0016502110,Schuchertinia_uchidai:0.0000027314)71:0.0009550258)38:0.0003000998,((((Clavactinia_gallensis:0.0223518482,Clavactinia_serrata:0.0087913080)52:0.0000675919,Hydractinia_proboscidea:0.0022084204)48:0.0006526662,Hydractinia_aculeata:0.0000021373)76:0.0010279505,((((Hydractinia_echinata:0.0000021869,Hydractinia_polyclina:0.0000022349)99:0.0009677530,Hydractinia_symbiolongicarpus:0.0017874822)97:0.0013017727,Janaria_mirabilis:0.0047486614)100:0.0061482505,Hydrissa_sodalis:0.0057051311)92:0.0017493839)78:0.0013324495)20:0.0000024495,(Schuchertinia_epiconcha:0.0066268823,Schuchertinia_reticulata:0.0030577081)74:0.0009207289)42:0.0017213683,(Clavactinia_rubricata:0.0164315559,Hydractinia_laevispina:0.0047542274)81:0.0110279922)58:0.0012011092,Hydractinia_pacifica:0.0000020227)88:0.0060245860,Hydra_vulgaris:0.0469572647)100:0.0584053773,((Acropora_humilis:0.8512551294,(Gallus_gallus:0.1960540054,Homo_sapiens:0.5830998012)100:0.9085183067)89:0.1648326595,Edwardsia_elegans:0.0575949734)90:0.0747430811,Trichoplax_adhaerens:0.1254919267);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Wed Dec 30 22:40:20 2026
+Total CPU time used: 90.425567 seconds (0h:1m:30s)
+Total wall-clock time used: 91.82022595 seconds (0h:1m:31s)
+

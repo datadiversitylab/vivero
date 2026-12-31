@@ -1,0 +1,413 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 65 taxa with 5 partitions and 4874 total sites (22.1597% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	44	248	91	55	146	146	12S.fasta
+   2	DNA	46	376	153	84	204	204	16S.fasta
+   3	DNA	47	1761	64	25	1631	1631	18S.fasta
+   4	DNA	47	1453	82	46	1354	1354	28S.fasta
+   5	DNA	65	1036	501	352	574	574	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2+F+I+R2:12S.fasta,TPM2u+F+I+R2:16S.fasta,TN+I:18S.fasta,TN+I+G4:28S.fasta,GTR+F+I+R4:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2+F+I+R2       -1559.756    3139.512 + 3.01e-314    3140.440 + 3.23e-314    3174.646 + 1.48e-323
+   2  TPM2u+F+I+R2      -2464.684    4947.368 + 3.01e-314    4947.859 + 3.23e-314    4982.734 + 1.48e-323
+   3  TN+I              -3367.142    6742.285 + 3.01e-314    6742.307 + 3.23e-314    6764.179 + 1.48e-323
+   4  TN+I+G4           -3064.894    6139.788 + 3.01e-314    6139.830 + 3.23e-314    6166.195 + 1.48e-323
+   5  GTR+F+I+R4       -13919.057   27870.114 + 3.01e-314   27870.647 + 3.23e-314   27949.204 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F+I+R2    0.9506  TIM2{2.91135,14.1892,23.8441}+F{0.379387,0.102916,0.163895,0.353803}+I{0.442812}+R2{0.463029,0.907797,0.094159,6.15623}
+   2  TPM2u+F+I+R2   0.8468  TPM2u{6.57659,48.2684}+F{0.3355,0.130793,0.185581,0.348125}+I{0.463503}+R2{0.452785,0.732231,0.0837115,7.98524}
+   3  TN+F+I         0.0227  TN{2.15796,5.88802}+F{0.253843,0.234868,0.275986,0.235303}+I{0.8832}
+   4  TN+F+I+G4      0.0551  TN{1.51065,5.15149}+F{0.229624,0.260857,0.304273,0.205245}+I{0.863163}+G4{0.418206}
+   5  GTR+F+I+R4     4.0539  GTR{0.475771,45.9058,3.362,0.273798,5.00878}+F{0.212739,0.136941,0.222476,0.427844}+I{0.47763}+R4{0.173255,0.0695071,0.083045,0.549003,0.203108,2.26811,0.0629626,7.65049}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -24383.4857 (s.e. 696.6039)
+Unconstrained log-likelihood (without tree): -14470.5367
+Number of free parameters (#branches + #model parameters): 176
+Akaike information criterion (AIC) score: 49118.9715
+Corrected Akaike information criterion (AICc) score: 49132.2361
+Bayesian information criterion (BIC) score: 50261.5054
+
+Marginal log-likelihood of the tree: -26291.1230
+Marginal Akaike information criterion (mAIC) score: 52934.2460
+
+Total tree length (sum of branch lengths): 7.3659
+Sum of internal branch lengths: 0.7525 (10.2160% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Aphonopelma_seemanni' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                        +--Bothriurus_flavidus
+                     +--| (99)
+                     |  +--Bothriurus_bonariensis
+                  +--| (85)
+                  |  +--Mauryius_cuyanus
+               +--| (46)
+               |  |     +--Cercophonius_sulcatus
+               |  |  +--| (97)
+               |  |  |  |     +--Urophonius_brachycentrus
+               |  |  |  |  +--| (63)
+               |  |  |  |  |  |  +--Urophonius_transandinus
+               |  |  |  |  |  +--| (63)
+               |  |  |  |  |     +--Urophonius_tumbensis
+               |  |  |  +--| (80)
+               |  |  |     |  +--Urophonius_achalensis
+               |  |  |     +--| (37)
+               |  |  |        |     +--Urophonius_eugenicus
+               |  |  |        |  +--| (95)
+               |  |  |        |  |  |  +--Urophonius_exochus
+               |  |  |        |  |  +--| (100)
+               |  |  |        |  |     +--Urophonius_mahuidensis
+               |  |  |        +--| (100)
+               |  |  |           +--Urophonius_martinezi
+               |  +--| (80)
+               |     |  +--Urophonius_mondacai
+               |     +--| (100)
+               |        +--Urophonius_tregualemuensis
+            +--| (40)
+            |  |              +--Bothriurus_asper
+            |  |           +--| (99)
+            |  |           |  +--Bothriurus_rochai
+            |  |        +--| (96)
+            |  |        |  +--Bothriurus_jesuita
+            |  |     +--| (98)
+            |  |     |  +--Vachonia_martinezi
+            |  |  +--| (61)
+            |  |  |  +--Timogenes_elegans
+            |  +--| (46)
+            |     +--Rumikiru_atacama
+         +--| (67)
+         |  |                          +--Brachistosternus_aconcagua
+         |  |                       +--| (100)
+         |  |                       |  +--Brachistosternus_chilensis
+         |  |                    +--| (94)
+         |  |                    |  +--Brachistosternus_chango
+         |  |                 +--| (99)
+         |  |                 |  +--Brachistosternus_negrei
+         |  |              +--| (93)
+         |  |              |  +--Brachistosternus_cepedai
+         |  |           +--| (28)
+         |  |           |  |     +--Brachistosternus_artigasi
+         |  |           |  |  +--| (99)
+         |  |           |  |  |  +--Brachistosternus_cekalovici
+         |  |           |  +--| (100)
+         |  |           |     +--Brachistosternus_coquimbo
+         |  |        +--| (66)
+         |  |        |  |              +--Brachistosternus_alienus
+         |  |        |  |           +--| (95)
+         |  |        |  |           |  |  +--Brachistosternus_multidentatus
+         |  |        |  |           |  +--| (98)
+         |  |        |  |           |     +--Brachistosternus_telteca
+         |  |        |  |        +--| (100)
+         |  |        |  |        |  +--Brachistosternus_angustimanus
+         |  |        |  |     +--| (86)
+         |  |        |  |     |  +--Brachistosternus_pentheri
+         |  |        |  |  +--| (83)
+         |  |        |  |  |  +--Brachistosternus_paulae
+         |  |        |  +--| (38)
+         |  |        |     |                 +--Brachistosternus_barrigai
+         |  |        |     |              +--| (92)
+         |  |        |     |              |  +--Brachistosternus_prendinii
+         |  |        |     |           +--| (100)
+         |  |        |     |           |  |  +--Brachistosternus_donosoi
+         |  |        |     |           |  +--| (93)
+         |  |        |     |           |     +--Brachistosternus_quiscapata
+         |  |        |     |        +--| (96)
+         |  |        |     |        |  +--Brachistosternus_kamanchaca
+         |  |        |     |     +--| (100)
+         |  |        |     |     |  +--Brachistosternus_perettii
+         |  |        |     |  +--| (99)
+         |  |        |     |  |  |  +--Brachistosternus_galianoae
+         |  |        |     |  |  +--| (100)
+         |  |        |     |  |     +--Brachistosternus_ninapo
+         |  |        |     +--| (96)
+         |  |        |        |        +--Brachistosternus_intermedius
+         |  |        |        |     +--| (89)
+         |  |        |        |     |  +--Brachistosternus_zambrunoi
+         |  |        |        |  +--| (92)
+         |  |        |        |  |  |  +--Brachistosternus_kovariki
+         |  |        |        |  |  +--| (78)
+         |  |        |        |  |     |  +--Brachistosternus_piacentinii
+         |  |        |        |  |     +--| (99)
+         |  |        |        |  |        +--Brachistosternus_titicaca
+         |  |        |        +--| (100)
+         |  |        |           +--Brachistosternus_montanus
+         |  |     +--| (100)
+         |  |     |  |  +--Brachistosternus_ochoai
+         |  |     |  +--| (100)
+         |  |     |     |  +--Brachistosternus_sciosciae
+         |  |     |     +--| (67)
+         |  |     |        +--Brachistosternus_turpuq
+         |  |  +--| (99)
+         |  |  |  |     +--Brachistosternus_ehrenbergii
+         |  |  |  |  +--| (100)
+         |  |  |  |  |  +--Brachistosternus_pegnai
+         |  |  |  +--| (98)
+         |  |  |     |  +--Brachistosternus_paposo
+         |  |  |     +--| (100)
+         |  |  |        +--Brachistosternus_roigalsinai
+         |  +--| (95)
+         |     |     +--Brachistosternus_andinus
+         |     |  +--| (100)
+         |     |  |  +--Brachistosternus_peruvianus
+         |     +--| (100)
+         |        |  +--Brachistosternus_ferrugineus
+         |        +--| (100)
+         |           +--Brachistosternus_simoneae
+      +--| (77)
+      |  |  +--Thestylus_aurantiurus
+      |  +--| (100)
+      |     +--Thestylus_glasioui
+   +--| (98)
+   |  +--Orobothriurus_alticola
++--| (97)
+|  +--Liocheles_australasiae
+|
++--Heterometrus_laoticus
+|
++----------------------------------------------------------Aphonopelma_seemanni
+
+Tree in newick format:
+
+(((((((((Bothriurus_flavidus:0.0275181181,Bothriurus_bonariensis:0.0201682741)99:0.0225261228,Mauryius_cuyanus:0.0355457021)85:0.0063673998,((Cercophonius_sulcatus:0.0820770258,((Urophonius_brachycentrus:0.0312262199,(Urophonius_transandinus:0.0110860810,Urophonius_tumbensis:0.0328124565)63:0.0038552631)63:0.0046902195,(Urophonius_achalensis:0.0290343969,((Urophonius_eugenicus:0.0006906032,(Urophonius_exochus:0.0013371150,Urophonius_mahuidensis:0.0048865615)100:0.0114458803)95:0.0028163438,Urophonius_martinezi:0.0028924691)100:0.0177493172)37:0.0010962985)80:0.0051321862)97:0.0125353494,(Urophonius_mondacai:0.0266589040,Urophonius_tregualemuensis:0.0168731798)100:0.0275445327)80:0.0070058198)46:0.0118240420,(((((Bothriurus_asper:0.0354971437,Bothriurus_rochai:0.0369654523)99:0.0070912789,Bothriurus_jesuita:0.0368971137)96:0.0032707974,Vachonia_martinezi:0.0552548856)98:0.0173599666,Timogenes_elegans:0.0613166192)61:0.0033554438,Rumikiru_atacama:0.0619926461)46:0.0021392747)40:0.0056977567,(((((((((Brachistosternus_aconcagua:0.0102627210,Brachistosternus_chilensis:0.0115758873)100:0.0029256399,Brachistosternus_chango:0.0127462538)94:0.0037608586,Brachistosternus_negrei:0.0148102805)99:0.0035068813,Brachistosternus_cepedai:0.0157687689)93:0.0044809275,((Brachistosternus_artigasi:0.0152361040,Brachistosternus_cekalovici:0.0114178077)99:0.0055357698,Brachistosternus_coquimbo:0.0139548767)100:0.0089850901)28:0.0022143334,(((((Brachistosternus_alienus:0.0113239374,(Brachistosternus_multidentatus:0.0097700778,Brachistosternus_telteca:0.0204511513)98:0.0016185391)95:0.0027258608,Brachistosternus_angustimanus:0.0125134769)100:0.0093719924,Brachistosternus_pentheri:0.0392823738)86:0.0006035776,Brachistosternus_paulae:0.0188899831)83:0.0028384587,((((((Brachistosternus_barrigai:0.0101436628,Brachistosternus_prendinii:0.0057725495)92:0.0019337858,(Brachistosternus_donosoi:0.0113339753,Brachistosternus_quiscapata:0.0064461907)93:0.0011512606)100:0.0020323194,Brachistosternus_kamanchaca:0.0125097513)96:0.0017664691,Brachistosternus_perettii:0.0126759994)100:0.0069308915,(Brachistosternus_galianoae:0.0151449204,Brachistosternus_ninapo:0.0159015455)100:0.0085929780)99:0.0011729687,(((Brachistosternus_intermedius:0.0068388435,Brachistosternus_zambrunoi:0.0079779131)89:0.0020500636,(Brachistosternus_kovariki:0.0132975506,(Brachistosternus_piacentinii:0.0081921527,Brachistosternus_titicaca:0.0098599567)99:0.0022480324)78:0.0007714070)92:0.0050069298,Brachistosternus_montanus:0.0111807976)100:0.0126521212)96:0.0063524111)38:0.0015302589)66:0.0038408206,(Brachistosternus_ochoai:0.0069780426,(Brachistosternus_sciosciae:0.0232861326,Brachistosternus_turpuq:0.0080695486)67:0.0011177831)100:0.0177876480)100:0.0126108243,((Brachistosternus_ehrenbergii:0.0275565032,Brachistosternus_pegnai:0.0136425684)100:0.0206169881,(Brachistosternus_paposo:0.0074435618,Brachistosternus_roigalsinai:0.0226285784)100:0.0282348817)98:0.0051917653)99:0.0144172782,((Brachistosternus_andinus:0.0230756918,Brachistosternus_peruvianus:0.0112332718)100:0.0251741393,(Brachistosternus_ferrugineus:0.0091951600,Brachistosternus_simoneae:0.0103816283)100:0.0138928618)100:0.0248616424)95:0.0155457449)67:0.0166050014,(Thestylus_aurantiurus:0.0263467239,Thestylus_glasioui:0.0592997183)100:0.0557952462)77:0.0452626298,Orobothriurus_alticola:0.0278096848)98:0.1062640454,Liocheles_australasiae:0.1246804484)97:0.0690209165,Heterometrus_laoticus:0.0985864692,Aphonopelma_seemanni:5.1371902543);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -24383.822053
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                        +--Bothriurus_flavidus
+                     +--| (99)
+                     |  +--Bothriurus_bonariensis
+                  +--| (85)
+                  |  +--Mauryius_cuyanus
+               +--| (46)
+               |  |     +--Cercophonius_sulcatus
+               |  |  +--| (97)
+               |  |  |  |     +--Urophonius_brachycentrus
+               |  |  |  |  +--| (63)
+               |  |  |  |  |  |  +--Urophonius_transandinus
+               |  |  |  |  |  +--| (63)
+               |  |  |  |  |     +--Urophonius_tumbensis
+               |  |  |  +--| (80)
+               |  |  |     |  +--Urophonius_achalensis
+               |  |  |     +--| (37)
+               |  |  |        |     +--Urophonius_eugenicus
+               |  |  |        |  +--| (95)
+               |  |  |        |  |  |  +--Urophonius_exochus
+               |  |  |        |  |  +--| (100)
+               |  |  |        |  |     +--Urophonius_mahuidensis
+               |  |  |        +--| (100)
+               |  |  |           +--Urophonius_martinezi
+               |  +--| (80)
+               |     |  +--Urophonius_mondacai
+               |     +--| (100)
+               |        +--Urophonius_tregualemuensis
+            +--| (40)
+            |  |              +--Bothriurus_asper
+            |  |           +--| (99)
+            |  |           |  +--Bothriurus_rochai
+            |  |        +--| (96)
+            |  |        |  +--Bothriurus_jesuita
+            |  |     +--| (98)
+            |  |     |  +--Vachonia_martinezi
+            |  |  +--| (61)
+            |  |  |  +--Timogenes_elegans
+            |  +--| (46)
+            |     +--Rumikiru_atacama
+         +--| (67)
+         |  |                          +--Brachistosternus_aconcagua
+         |  |                       +--| (100)
+         |  |                       |  +--Brachistosternus_chilensis
+         |  |                    +--| (94)
+         |  |                    |  +--Brachistosternus_chango
+         |  |                 +--| (99)
+         |  |                 |  +--Brachistosternus_negrei
+         |  |              +--| (93)
+         |  |              |  +--Brachistosternus_cepedai
+         |  |           +--| (40)
+         |  |           |  |        +--Brachistosternus_artigasi
+         |  |           |  |     +--| (99)
+         |  |           |  |     |  +--Brachistosternus_cekalovici
+         |  |           |  |  +--| (100)
+         |  |           |  |  |  +--Brachistosternus_coquimbo
+         |  |           |  +--| (47)
+         |  |           |     |                 +--Brachistosternus_barrigai
+         |  |           |     |              +--| (92)
+         |  |           |     |              |  +--Brachistosternus_prendinii
+         |  |           |     |           +--| (100)
+         |  |           |     |           |  |  +--Brachistosternus_donosoi
+         |  |           |     |           |  +--| (93)
+         |  |           |     |           |     +--Brachistosternus_quiscapata
+         |  |           |     |        +--| (96)
+         |  |           |     |        |  +--Brachistosternus_kamanchaca
+         |  |           |     |     +--| (100)
+         |  |           |     |     |  +--Brachistosternus_perettii
+         |  |           |     |  +--| (99)
+         |  |           |     |  |  |  +--Brachistosternus_galianoae
+         |  |           |     |  |  +--| (100)
+         |  |           |     |  |     +--Brachistosternus_ninapo
+         |  |           |     +--| (96)
+         |  |           |        |        +--Brachistosternus_intermedius
+         |  |           |        |     +--| (89)
+         |  |           |        |     |  +--Brachistosternus_zambrunoi
+         |  |           |        |  +--| (92)
+         |  |           |        |  |  |  +--Brachistosternus_kovariki
+         |  |           |        |  |  +--| (78)
+         |  |           |        |  |     |  +--Brachistosternus_piacentinii
+         |  |           |        |  |     +--| (99)
+         |  |           |        |  |        +--Brachistosternus_titicaca
+         |  |           |        +--| (100)
+         |  |           |           +--Brachistosternus_montanus
+         |  |        +--| (66)
+         |  |        |  |           +--Brachistosternus_alienus
+         |  |        |  |        +--| (95)
+         |  |        |  |        |  |  +--Brachistosternus_multidentatus
+         |  |        |  |        |  +--| (98)
+         |  |        |  |        |     +--Brachistosternus_telteca
+         |  |        |  |     +--| (100)
+         |  |        |  |     |  +--Brachistosternus_angustimanus
+         |  |        |  |  +--| (86)
+         |  |        |  |  |  +--Brachistosternus_pentheri
+         |  |        |  +--| (83)
+         |  |        |     +--Brachistosternus_paulae
+         |  |     +--| (100)
+         |  |     |  |  +--Brachistosternus_ochoai
+         |  |     |  +--| (100)
+         |  |     |     |  +--Brachistosternus_sciosciae
+         |  |     |     +--| (67)
+         |  |     |        +--Brachistosternus_turpuq
+         |  |  +--| (99)
+         |  |  |  |     +--Brachistosternus_ehrenbergii
+         |  |  |  |  +--| (100)
+         |  |  |  |  |  +--Brachistosternus_pegnai
+         |  |  |  +--| (98)
+         |  |  |     |  +--Brachistosternus_paposo
+         |  |  |     +--| (100)
+         |  |  |        +--Brachistosternus_roigalsinai
+         |  +--| (95)
+         |     |     +--Brachistosternus_andinus
+         |     |  +--| (100)
+         |     |  |  +--Brachistosternus_peruvianus
+         |     +--| (100)
+         |        |  +--Brachistosternus_ferrugineus
+         |        +--| (100)
+         |           +--Brachistosternus_simoneae
+      +--| (77)
+      |  |  +--Thestylus_aurantiurus
+      |  +--| (100)
+      |     +--Thestylus_glasioui
+   +--| (98)
+   |  +--Orobothriurus_alticola
++--| (97)
+|  +--Liocheles_australasiae
+|
++--Heterometrus_laoticus
+|
++-----------------------------------------------------------Aphonopelma_seemanni
+
+
+Consensus tree in newick format: 
+
+(((((((((Bothriurus_flavidus:0.0273882277,Bothriurus_bonariensis:0.0202176061)99:0.0225690755,Mauryius_cuyanus:0.0353120047)85:0.0064100736,((Cercophonius_sulcatus:0.0821293081,((Urophonius_brachycentrus:0.0311937290,(Urophonius_transandinus:0.0110623778,Urophonius_tumbensis:0.0326973862)63:0.0038475268)63:0.0046853140,(Urophonius_achalensis:0.0289712540,((Urophonius_eugenicus:0.0004818354,(Urophonius_exochus:0.0013206855,Urophonius_mahuidensis:0.0048744001)100:0.0115806021)95:0.0029392099,Urophonius_martinezi:0.0029341908)100:0.0177452752)37:0.0011064460)80:0.0051343264)97:0.0124635360,(Urophonius_mondacai:0.0265012774,Urophonius_tregualemuensis:0.0168769232)100:0.0275213894)80:0.0070254636)46:0.0115959066,(((((Bothriurus_asper:0.0354903777,Bothriurus_rochai:0.0368304514)99:0.0070794205,Bothriurus_jesuita:0.0368085136)96:0.0032642371,Vachonia_martinezi:0.0550754711)98:0.0174308190,Timogenes_elegans:0.0612079279)61:0.0034113492,Rumikiru_atacama:0.0617082288)46:0.0021362546)40:0.0060357449,(((((((((Brachistosternus_aconcagua:0.0102772677,Brachistosternus_chilensis:0.0116149440)100:0.0029473522,Brachistosternus_chango:0.0127686395)94:0.0030772898,Brachistosternus_negrei:0.0155158572)99:0.0035684191,Brachistosternus_cepedai:0.0162431954)93:0.0043694158,(((Brachistosternus_artigasi:0.0152200206,Brachistosternus_cekalovici:0.0112161187)99:0.0055127559,Brachistosternus_coquimbo:0.0147586373)100:0.0090874278,((((((Brachistosternus_barrigai:0.0101585005,Brachistosternus_prendinii:0.0057375456)92:0.0019592170,(Brachistosternus_donosoi:0.0113546240,Brachistosternus_quiscapata:0.0064329482)93:0.0011318225)100:0.0023106010,Brachistosternus_kamanchaca:0.0122713841)96:0.0017131674,Brachistosternus_perettii:0.0124586461)100:0.0065083958,(Brachistosternus_galianoae:0.0151340988,Brachistosternus_ninapo:0.0160113441)100:0.0090236590)99:0.0027127457,(((Brachistosternus_intermedius:0.0068024884,Brachistosternus_zambrunoi:0.0079716724)89:0.0020039023,(Brachistosternus_kovariki:0.0133187672,(Brachistosternus_piacentinii:0.0081890595,Brachistosternus_titicaca:0.0098542109)99:0.0022267591)78:0.0008142757)92:0.0042363824,Brachistosternus_montanus:0.0120465334)100:0.0118652668)96:0.0054893682)47:0.0008586626)40:0.0024408256,((((Brachistosternus_alienus:0.0113963669,(Brachistosternus_multidentatus:0.0096980695,Brachistosternus_telteca:0.0205241014)98:0.0015922740)95:0.0027924678,Brachistosternus_angustimanus:0.0124381572)100:0.0092040244,Brachistosternus_pentheri:0.0394905732)86:0.0012148899,Brachistosternus_paulae:0.0188993318)83:0.0026469319)66:0.0043356462,(Brachistosternus_ochoai:0.0069962743,(Brachistosternus_sciosciae:0.0233540555,Brachistosternus_turpuq:0.0080144407)67:0.0011224143)100:0.0175170598)100:0.0129906753,((Brachistosternus_ehrenbergii:0.0271221879,Brachistosternus_pegnai:0.0139932254)100:0.0205192186,(Brachistosternus_paposo:0.0073793452,Brachistosternus_roigalsinai:0.0227035172)100:0.0280733239)98:0.0051663117)99:0.0148090579,((Brachistosternus_andinus:0.0231326534,Brachistosternus_peruvianus:0.0111887032)100:0.0251772699,(Brachistosternus_ferrugineus:0.0091801623,Brachistosternus_simoneae:0.0103890336)100:0.0138851315)100:0.0249129811)95:0.0155471437)67:0.0165731485,(Thestylus_aurantiurus:0.0262380687,Thestylus_glasioui:0.0593004171)100:0.0557041674)77:0.0457138790,Orobothriurus_alticola:0.0277746397)98:0.1054034323,Liocheles_australasiae:0.1247543697)97:0.0691479292,Heterometrus_laoticus:0.0987415516,Aphonopelma_seemanni:5.1403396678);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Wed Dec 30 21:47:48 2026
+Total CPU time used: 115.071434 seconds (0h:1m:55s)
+Total wall-clock time used: 117.8342018 seconds (0h:1m:57s)
+
