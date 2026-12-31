@@ -131,9 +131,10 @@ evaluate.group <- function(x, accessions, taxonomy) {
   targets <- genes[grepl(x$kingdom, genes$kingdom), ]
   x$status <- "waiting"
   if (is.null(accessions)) {
-    x$reason <- "No sequences in GenBank"
+    x$reason <- "No sequences of our genes"
     return(list(row = x))
   }
+  accessions$name[!accessions$id %in% taxonomy$species$id] <- NA
   accessions <- check.accessions(accessions, targets, x$rank, x$group)
   used <- accessions$reason == ""
   sequenced <- unique(accessions[used, c("gene", "name", "genus")])

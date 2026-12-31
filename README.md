@@ -50,9 +50,9 @@ Everything else is created by the code: `sources`, `work`, `register`, `groups` 
 ## Release a version
 
 1. Look at `register/decisions.csv` and at the new trees in `docs`.
-2. Groups with the status `review` are not released. Their files are in the `work` folder until the next run.
-3. Commit and push.
-4. Create a release in GitHub. The tag must be the version in `register/runs.csv`, such as `2027.1`, because the links in the website use it.
+2. Commit and push. GitHub creates the release with the version in `register/runs.csv`, and the links in the website use it.
+
+Only push `register/runs.csv` when the trees are ready. A release that already exists is not changed.
 
 To repeat a released tree from its saved sequences, use `rebuild.R`.
 

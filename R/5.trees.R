@@ -23,12 +23,18 @@ date.group <- function(trees, settings, clock.sd) {
 }
 
 # Remove sequences that are too short after the alignment
+# The mask can remove too much of a variable gene. When it leaves fewer species,
+# the columns that at least half of them have are used
 drop.short <- function(alignment, shortest) {
-  type <- if (is.null(alignment$Aln.Masked)) "Aln.Original" else "Aln.Masked"
-  x <- as.matrix(alignment[[type]])
-  x <- x[rowSums(as.character(x) != "-") >= shortest, ]
+  long <- function(x) x[rowSums(as.character(x) != "-") >= shortest, ]
+  x <- as.matrix(alignment$Aln.Original)
+  x <- long(x[, colMeans(as.character(x) != "-") >= 0.5])
+  if (!is.null(alignment$Aln.Masked)) {
+    masked <- long(as.matrix(alignment$Aln.Masked))
+    if (nrow(masked) >= nrow(x)) x <- masked
+  }
   if (nrow(x) < 4) return(NULL)
-  alignment[[type]] <- x
+  alignment$Aln.Masked <- x
   alignment
 }
 

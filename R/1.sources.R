@@ -55,6 +55,15 @@ read.taxonomy <- function() {
   species <- species[c("id", "name", "genus", "family", "superfamily", "order",
                        "class", "phylum", "kingdom")]
 
+  # Extinct species do not count for the percent of species with sequences
+  profile <- read.delim(unz(file, "SpeciesProfile.tsv"), quote = "", comment.char = "",
+                        colClasses = "character")
+  names(profile) <- sub(".*[.]", "", names(profile))
+  if (!all(c("taxonID", "isExtinct") %in% names(profile)))
+    stop("Extinct species not found in the Catalogue of Life")
+  extinct <- profile$taxonID[tolower(profile$isExtinct) == "true"]
+  species <- species[!species$id %in% extinct, ]
+
   # Synonyms with more than one accepted name are not used
   synonyms <- x[grepl("synonym", x$status) & x$accepted %in% species$id, ]
   synonyms <- unique(data.frame(name = synonyms$name, id = synonyms$accepted))

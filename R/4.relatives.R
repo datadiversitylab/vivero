@@ -3,7 +3,7 @@
 # Published trees of one kingdom, with the family or genus of each tip
 make.view <- function(rank, kingdom, taxonomy, published) {
   species <- taxonomy$species[taxonomy$species$kingdom == kingdom, ]
-  places <- unique(species[c("genus", "family", "superfamily", "order", "class")])
+  places <- unique(species[c("genus", "family", "superfamily", "order", "class", "phylum")])
   places <- places[places$genus != "" & places$family != "", ]
   places <- places[!places$genus %in% places$genus[duplicated(places$genus)], ]
   keep <- which(published$info$kingdom == kingdom)
@@ -33,11 +33,15 @@ parent <- function(tree, node) tree$edge[match(node, tree$edge[, 2]), 1]
 
 # Up to four steps from the group to the root. Each one has the families (or
 # genera) that join the group in the dated tree with most of its genera. The
-# classification completes the steps that are missing
+# classification completes the steps that are missing. Relatives are from the same
+# class, and the phylum is only used when there are not enough of them
 find.steps <- function(group, view) {
   steps <- list()
   seen <- group
   best <- NULL
+  own <- view$places[view$places[[view$rank]] == group, ]
+  level <- if (any(own$class != "")) "class" else "phylum"
+  close <- view$places[[view$rank]][view$places[[level]] %in% own[[level]]]
   for (i in seq_along(view$trees)) {
     own <- which(view$units[[i]] == group)
     if (length(own) == 0) next
@@ -61,7 +65,7 @@ find.steps <- function(group, view) {
       node <- parent(best$tree, node)
       if (is.na(node)) break
       now <- tips.below(best$tree, node)
-      new <- setdiff(best$units[setdiff(now, inside)], c(seen, NA))
+      new <- setdiff(intersect(best$units[setdiff(now, inside)], close), c(seen, NA, ""))
       inside <- now
       if (length(new) > 0) steps[[length(steps) + 1]] <- new
       seen <- c(seen, new)
@@ -69,7 +73,8 @@ find.steps <- function(group, view) {
   }
 
   own <- view$places[view$places[[view$rank]] == group, ]
-  for (level in c("family", "superfamily", "order", "class")) {
+  for (level in c("family", "superfamily", "order", "class", "phylum")) {
+    if (level == "phylum" && length(steps) > 1) break
     place <- setdiff(own[[level]], "")
     new <- setdiff(view$places[[view$rank]][view$places[[level]] %in% place], c(seen, ""))
     if (length(steps) == 4 || length(new) == 0) next
@@ -89,7 +94,7 @@ find.relatives <- function(x, taxonomy, view, targets, usual) {
   steps <- find.steps(x$group, view)
   chosen <- NULL
   for (i in seq_along(steps)) {
-    wanted <- if (i == length(steps)) 1 else 2
+    wanted <- if (i == length(steps) && i > 1) 1 else 2
     n <- 0
     for (unit in head(steps[[i]], 8)) {
       genera <- view$places$genus[view$places[[view$rank]] == unit]

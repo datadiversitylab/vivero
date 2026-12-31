@@ -78,6 +78,9 @@ make.group.page <- function(x, all, trees) {
   place <- paste("https://github.com/datadiversitylab/vivero", c("raw", "tree"), release,
                  folder, sep = "/")
   dated <- x$ages_from != "none"
+  mixed <- if (x$monophyletic) "" else
+    paste0("<p><span class=\"label\">Not monophyletic</span> Species of other groups are inside ",
+           x$group, " in our tree. We only show the species of ", x$group, ".</p>")
   species <- read.csv(file.path(folder, "species.csv"))
   missing <- species[species$genes %in% c(NA, ""), ]
   absent <- if (nrow(missing) == 0) "All the species are in the tree." else
@@ -103,8 +106,8 @@ make.group.page <- function(x, all, trees) {
   content <- fill("group.html", list(
     group = x$group, place = paste0("A ", x$rank, " in ", x$order, " (", x$class,
                                     "). Built in version ", x$version, "."),
-    label = age.label(x$studies, x$ages_from), sampled = x$sampled, species = x$species,
-    one.gene = x$one_gene,
+    label = age.label(x$studies, x$ages_from), mixed = mixed, sampled = x$sampled,
+    species = x$species, one.gene = x$one_gene,
     n.genes = length(strsplit(x$genes, ";")[[1]]), supported = x$supported,
     crown = if (dated) paste0("<div><dt>Age of the group</dt><dd>", x$crown,
                               " Ma</dd></div>") else "",
@@ -145,7 +148,7 @@ make.site <- function(decisions) {
     trees = trees, table = table, citation = make.citation())))
   
   few <- sum(decisions$status == "waiting")
-  waiting <- decisions[decisions$status %in% c("enough data", "review", "error"), ]
+  waiting <- decisions[decisions$status %in% c("enough data", "error"), ]
   waiting$reason[waiting$status == "enough data"] <- "It has enough sequences, and the tree is next"
   waiting$reason[waiting$status == "error"] <- "The pipeline stopped"
   table <- "<p>There are no groups waiting.</p>"

@@ -148,14 +148,20 @@ for (j in seq_along(ready)) {
     next
   }
   groups$studies[i] <- built[[j]]$studies
+  # Some genes and species are lost in the alignments
+  used <- strsplit(built[[j]]$genes, ";")[[1]]
+  groups$genes[i] <- length(used)
+  groups$nuclear_genes[i] <- sum(genes$genome[genes$gene %in% used] == "nuclear")
+  groups$sequenced_percent[i] <- percent(built[[j]]$sampled, built[[j]]$species)
   if (!passed[i]) next
-  if (!built[[j]]$monophyletic) {
-    groups$status[i] <- "review"
-    groups$reason[i] <- "The group is not monophyletic"
-  } else {
-    release.group(file.path("work", groups$rank[i], groups$group[i]))
-    groups$status[i] <- "released"
+  if (failed.rule(groups[i, ]) != "") {
+    groups$status[i] <- "waiting"
+    groups$reason[i] <- failed.rule(groups[i, ])
+    next
   }
+  release.group(file.path("work", groups$rank[i], groups$group[i]))
+  groups$status[i] <- "released"
+  if (!built[[j]]$monophyletic) groups$reason[i] <- "Not monophyletic in our tree"
 }
 
 tested <- chosen & !passed & groups$status != "error"
