@@ -48,7 +48,7 @@ age.label <- function(studies, ages.from) {
 plot.group <- function(folder, file) {
   tree <- ladderize(read.tree(file.path(folder, "tree.tre")))
   dated <- file.exists(file.path(folder, "ages.csv"))
-  svg(file, width = 9, height = max(4, 0.17 * Ntip(tree) + 1))
+  png(file, width = 9, height = max(4, 0.17 * Ntip(tree) + 1), units = "in", res = 150)
   on.exit(dev.off())
   par(mar = c(3, 0.5, 0.5, 0.5))
   plot(tree, cex = 0.7, edge.color = "#5d6b63",
@@ -74,7 +74,7 @@ plot.group <- function(folder, file) {
 make.group.page <- function(x, all, trees) {
   folder <- file.path("groups", x$rank, x$group)
   dir.create(file.path("docs", x$rank), showWarnings = FALSE)
-  plot.group(folder, file.path("docs", x$rank, paste0(x$group, ".svg")))
+  plot.group(folder, file.path("docs", x$rank, paste0(x$group, ".png")))
   place <- paste("https://github.com/datadiversitylab/vivero", c("raw", "tree"), release,
                  folder, sep = "/")
   dated <- x$ages_from != "none"
@@ -84,7 +84,7 @@ make.group.page <- function(x, all, trees) {
     paste0("<details><summary>", nrow(missing), " species are missing because they do not have ",
            "sequences that pass our rules</summary><p><em>",
            paste(missing$name, collapse = ", "), "</em></p></details>")
-
+  
   # Trees of the genera of a family, or of the family of a genus
   others <- all[all$group != x$group & (all$group == x$family | all$family == x$group), ]
   related <- if (nrow(others) == 0) "" else
@@ -99,7 +99,7 @@ make.group.page <- function(x, all, trees) {
            "<ul>",
            paste0("<li>", safe(unique(used$reference)), "</li>", collapse = "\n"), "</ul>")
   }
-
+  
   content <- fill("group.html", list(
     group = x$group, place = paste0("A ", x$rank, " in ", x$order, " (", x$class,
                                     "). Built in version ", x$version, "."),
@@ -111,7 +111,7 @@ make.group.page <- function(x, all, trees) {
     caption = if (dated)
       paste("Summary tree, in millions of years. The bars are the 95% intervals of the ages and",
             "the points are the nodes with at least 95% support.") else
-      "Best tree without ages. The points are the nodes with at least 95% support.",
+              "Best tree without ages. The points are the nodes with at least 95% support.",
     trees = trees, differ = if (dated) "relationships and ages" else "relationships",
     ages = if (dated) paste0("The <a href=\"", place[1], "/ages.csv\">table of ages</a> has the ",
                              "interval of each node. ") else "",
@@ -129,7 +129,7 @@ make.site <- function(decisions) {
   files <- list.files("groups", "^group.csv$", recursive = TRUE, full.names = TRUE)
   groups <- do.call(rbind, lapply(files, read.group))
   trees <- rule("trees")
-
+  
   table <- "<p>The first trees are growing.</p>"
   if (!is.null(groups)) {
     groups <- groups[order(groups$class, groups$order, groups$group), ]
@@ -143,7 +143,7 @@ make.site <- function(decisions) {
   }
   write.page("index.html", "Vivero", fill("home.html", list(
     trees = trees, table = table, citation = make.citation())))
-
+  
   few <- sum(decisions$status == "waiting")
   waiting <- decisions[decisions$status %in% c("enough data", "review", "error"), ]
   waiting$reason[waiting$status == "enough data"] <- "It has enough sequences, and the tree is next"
@@ -154,7 +154,7 @@ make.site <- function(decisions) {
                                    Reason = safe(waiting$reason)))
   write.page("waiting.html", "Not yet - Vivero", fill("waiting.html", list(
     table = table, few = few)))
-
+  
   write.page("methods.html", "Methods - Vivero", fill("methods.html", list(
     trees = trees,
     rules = make.table(data.frame(Rule = safe(rules$rule), Value = safe(rules$value),
