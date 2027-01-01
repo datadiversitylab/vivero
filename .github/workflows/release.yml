@@ -1,0 +1,21 @@
+# Create the release of a new version, because the website links to its tag
+name: Release
+
+on:
+  push:
+    branches: main
+    paths: register/runs.csv
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          version=$(tail -n 1 register/runs.csv | cut -d '"' -f 2)
+          gh release view "$version" || gh release create "$version" --target "$GITHUB_SHA" --title "Vivero $version" --notes "Trees and data of version $version"
