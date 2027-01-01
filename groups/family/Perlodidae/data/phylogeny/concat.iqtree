@@ -1,0 +1,732 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 144 taxa with 5 partitions and 4759 total sites (62.8998% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	36	315	118	60	209	209	12S.fasta
+   2	DNA	43	480	159	61	374	374	16S.fasta
+   3	DNA	43	1698	386	117	1402	1402	18S.fasta
+   4	DNA	42	1590	717	328	962	962	28S.fasta
+   5	DNA	122	676	360	264	372	372	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM3+F+R3:12S.fasta,TIM3+F+R3:16S.fasta,TN+R3:18S.fasta,GTR+F+R3:28S.fasta,GTR+F+R5:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM3+F+R3         -2016.569    4055.138 + 3.01e-314    4056.009 + 3.23e-314    4096.416 + 1.48e-323
+   2  TIM3+F+R3         -2370.460    4762.920 + 3.01e-314    4763.484 + 3.23e-314    4808.832 + 1.48e-323
+   3  TN+R3             -5952.089   11918.178 + 3.01e-314   11918.245 + 3.23e-314   11956.239 + 1.48e-323
+   4  GTR+F+R3         -10337.104   20700.208 + 3.01e-314   20700.439 + 3.23e-314   20770.037 + 1.48e-323
+   5  GTR+F+R5         -21074.791   42183.581 + 3.01e-314   42184.511 + 3.23e-314   42260.356 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM3+F+R3      0.9245  TIM3{0.0858794,5.01574,2.33446}+F{0.279019,0.178016,0.21429,0.328675}+R3{0.761213,0.102135,0.16843,1.76212,0.0703568,8.88982}
+   2  TIM3+F+R3      0.5045  TIM3{0.0865944,6.21974,2.62314}+F{0.291515,0.145629,0.231269,0.331587}+R3{0.818652,0.0741895,0.132167,2.33361,0.0491812,12.8268}
+   3  TN+F+R3        0.2169  TN{1.14276,2.79793}+F{0.244012,0.238837,0.271655,0.245496}+R3{0.842811,0.116888,0.141449,4.32333,0.0157398,18.4217}
+   4  GTR+F+R3       0.7288  GTR{1.0492,1.4655,1.52536,0.695047,2.96954}+F{0.233678,0.257143,0.304417,0.204761}+R3{0.734933,0.170916,0.223099,2.34554,0.0419678,8.36594}
+   5  GTR+F+R5       3.9920  GTR{1.75672,11.0218,4.27839,0.284435,22.5402}+F{0.249103,0.217841,0.18778,0.345276}+R5{0.613141,0.0077805,0.0668158,0.454977,0.139077,1.45332,0.136349,3.2515,0.0446165,7.15801}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -41584.9199 (s.e. 1313.0881)
+Unconstrained log-likelihood (without tree): -22572.1537
+Number of free parameters (#branches + #model parameters): 346
+Akaike information criterion (AIC) score: 83861.8398
+Corrected Akaike information criterion (AICc) score: 83916.2650
+Bayesian information criterion (BIC) score: 86099.6962
+
+Marginal log-likelihood of the tree: -45248.5817
+Marginal Akaike information criterion (mAIC) score: 91189.1634
+
+Total tree length (sum of branch lengths): 4.5329
+Sum of internal branch lengths: 1.1914 (26.2838% of tree length)
+
+WARNING: 2 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Peltoperla_arcuata' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                                   +----Calliperla_luctuosa
+                                                +--| (67)
+                                                |  |     +---Cascadoperla_trictura
+                                                |  |  +--| (95)
+                                                |  |  |  +-----------Isoperla_motonis
+                                                |  +--| (84)
+                                                |     +--Cosumnoperla_hypocrena
+                                             +--| (55)
+                                             |  |  +---Isoperla_fulva
+                                             |  +--| (68)
+                                             |     +----Isoperla_asiatica
+                                          +--| (45)
+                                          |  |     +--Isoperla_altaica
+                                          |  |  +--| (100)
+                                          |  |  |  +--Isoperla_eximia
+                                          |  +--| (99)
+                                          |     +---Isoperla_petersoni
+                                       +--| (32)
+                                       |  |        +--------Cultus_verticalis
+                                       |  |     +--| (72)
+                                       |  |     |  +------Isoperla_riverae
+                                       |  |  +--| (66)
+                                       |  |  |  +-----Isoperla_qinlinga
+                                       |  +--| (60)
+                                       |     +------Isoperla_sobria
+                                    +--| (72)
+                                    |  |                         +--Isoperla_davisi
+                                    |  |                    +----| (100)
+                                    |  |                    |    +--Isoperla_dicala
+                                    |  |                 +--| (66)
+                                    |  |                 |  +---Isoperla_phalerata
+                                    |  |              +--| (56)
+                                    |  |              |  |  +----Isoperla_pallida
+                                    |  |              |  +--| (83)
+                                    |  |              |     +-------Isoperla_vevcianensis
+                                    |  |           +--| (47)
+                                    |  |           |  +----Isoperla_lunigera
+                                    |  |        +--| (30)
+                                    |  |        |  |                  +-----------------Isoperla_obscura
+                                    |  |        |  |              +---| (56)
+                                    |  |        |  |              |   +----Isoperla_holochlora
+                                    |  |        |  |           +--| (34)
+                                    |  |        |  |           |  +----Isoperla_maculata
+                                    |  |        |  |        +--| (28)
+                                    |  |        |  |        |  |     +--Isoperla_difformis
+                                    |  |        |  |        |  |  +--| (100)
+                                    |  |        |  |        |  |  |  +--Isoperla_inermis
+                                    |  |        |  |        |  +--| (66)
+                                    |  |        |  |        |     +------Isoperla_transmarina
+                                    |  |        |  |     +--| (27)
+                                    |  |        |  |     |  |     +-----Isoperla_borisi
+                                    |  |        |  |     |  |  +--| (90)
+                                    |  |        |  |     |  |  |  |     +--Isoperla_decepta
+                                    |  |        |  |     |  |  |  |  +--| (96)
+                                    |  |        |  |     |  |  |  |  |  +----Isoperla_irregularis
+                                    |  |        |  |     |  |  |  +--| (92)
+                                    |  |        |  |     |  |  |     |  +---Isoperla_evanescens
+                                    |  |        |  |     |  |  |     +--| (91)
+                                    |  |        |  |     |  |  |        +---Isoperla_nana
+                                    |  |        |  |     |  +--| (48)
+                                    |  |        |  |     |     |     +--Isoperla_frisoni
+                                    |  |        |  |     |     |  +--| (100)
+                                    |  |        |  |     |     |  |  +--Isoperla_namata
+                                    |  |        |  |     |     +--| (92)
+                                    |  |        |  |     |        |   +--Isoperla_marlynia
+                                    |  |        |  |     |        +---| (100)
+                                    |  |        |  |     |            +**Isoperla_signata
+                                    |  |        |  |  +--| (50)
+                                    |  |        |  |  |  |        +--Isoperla_bilineata
+                                    |  |        |  |  |  |     +--| (100)
+                                    |  |        |  |  |  |     |  +--Isoperla_lenati
+                                    |  |        |  |  |  |  +--| (99)
+                                    |  |        |  |  |  |  |  +---Isoperla_zuelligi
+                                    |  |        |  |  |  +--| (68)
+                                    |  |        |  |  |     |  +-----Isoperla_burksi
+                                    |  |        |  |  |     +--| (100)
+                                    |  |        |  |  |        +---Isoperla_cotta
+                                    |  |        |  +--| (42)
+                                    |  |        |     |  +----Isoperla_kozlovi
+                                    |  |        |     +--| (65)
+                                    |  |        |        +---Kaszabia_nigricauda
+                                    |  |     +--| (66)
+                                    |  |     |  |                    +--Isoperla_oxylepis
+                                    |  |     |  |                 +--| (100)
+                                    |  |     |  |                 |  +--Isoperla_bosnica
+                                    |  |     |  |              +--| (100)
+                                    |  |     |  |              |  |  +--Isoperla_felderorum
+                                    |  |     |  |              |  +--| (100)
+                                    |  |     |  |              |     |  +--Isoperla_grammatica
+                                    |  |     |  |              |     +--| (100)
+                                    |  |     |  |              |        +--Isoperla_luzoni
+                                    |  |     |  |           +--| (48)
+                                    |  |     |  |           |  |  +--Isoperla_albanica
+                                    |  |     |  |           |  +--| (97)
+                                    |  |     |  |           |     |  +--Isoperla_illyrica
+                                    |  |     |  |           |     +--| (100)
+                                    |  |     |  |           |        +--Isoperla_tripartita
+                                    |  |     |  |        +--| (100)
+                                    |  |     |  |        |  +--Isoperla_goertzi
+                                    |  |     |  |     +--| (98)
+                                    |  |     |  |     |  +--Isoperla_acicularis
+                                    |  |     |  |  +--| (88)
+                                    |  |     |  |  |  |      +--Isoperla_rivulorum
+                                    |  |     |  |  |  |   +--| (100)
+                                    |  |     |  |  |  |   |  +--Perlodes_intricatus
+                                    |  |     |  |  |  +---| (100)
+                                    |  |     |  |  |      |     +--Isoperla_ambigua
+                                    |  |     |  |  |      |  +--| (99)
+                                    |  |     |  |  |      |  |  +--Isoperla_orobica
+                                    |  |     |  |  |      +--| (38)
+                                    |  |     |  |  |         +--Isoperla_lugens
+                                    |  |     |  +--| (100)
+                                    |  |     |     |  +-----Isoperla_bipartita
+                                    |  |     |     +--| (100)
+                                    |  |     |        |  +--Isoperla_moselyi
+                                    |  |     |        +--| (99)
+                                    |  |     |           +--Isoperla_viridinervis
+                                    |  |  +--| (48)
+                                    |  |  |  |     +--Isoperla_chereshnevi
+                                    |  |  |  |  +--| (95)
+                                    |  |  |  |  |  +--Isoperla_mongolica
+                                    |  |  |  +--| (66)
+                                    |  |  |     +----Isoperla_flavescens
+                                    |  +--| (92)
+                                    |     |  +-----Isoperla_lata
+                                    |     +--| (95)
+                                    |        +---Isoperla_poffi
+                                 +--| (87)
+                                 |  |        +----Isoperla_nipponica
+                                 |  |     +--| (100)
+                                 |  |     |  +---Isoperla_ornata
+                                 |  |  +--| (99)
+                                 |  |  |  +---Isoperla_pseudornata
+                                 |  +--| (94)
+                                 |     +---------Setvena_bradleyi
+                              +--| (66)
+                              |  +----Frisonia_picticeps
+                           +--| (52)
+                           |  |                 +------------Chernokrilus_misnomus
+                           |  |              +--| (91)
+                           |  |              |  |            +--Cultus_pilatus
+                           |  |              |  |        +---| (99)
+                           |  |              |  |        |   +--------Cultus_decisus
+                           |  |              |  |     +--| (98)
+                           |  |              |  |     |  |        +--Remenus_bilobatus
+                           |  |              |  |     |  |     +--| (99)
+                           |  |              |  |     |  |     |  |  +--Remenus_daniellae
+                           |  |              |  |     |  |     |  +--| (89)
+                           |  |              |  |     |  |     |     +--Remenus_kirchneri
+                           |  |              |  |     |  |  +--| (67)
+                           |  |              |  |     |  |  |  +--------------Diploperla_morgani
+                           |  |              |  |     |  +--| (82)
+                           |  |              |  |     |     +----Remenus_duffieldi
+                           |  |              |  |  +--| (86)
+                           |  |              |  |  |  +---------Kogotus_modestus
+                           |  |              |  +--| (85)
+                           |  |              |     +-------Rickera_sorpta
+                           |  |           +--| (86)
+                           |  |           |  |  +-----Pictetiella_expansa
+                           |  |           |  +--| (94)
+                           |  |           |     |       +--Stavsolus_spatulatus
+                           |  |           |     +-------| (100)
+                           |  |           |             +--Stavsolus_japonicus
+                           |  |        +--| (82)
+                           |  |        |  |        +----Diura_knowltoni
+                           |  |        |  |     +--| (87)
+                           |  |        |  |     |  |           +--Perlodes_dispar
+                           |  |        |  |     |  |        +--| (99)
+                           |  |        |  |     |  |        |  +--Perlodes_mortoni
+                           |  |        |  |     |  |     +--| (100)
+                           |  |        |  |     |  |     |  |  +-----Perlodes_jurassicus
+                           |  |        |  |     |  |     |  +--| (99)
+                           |  |        |  |     |  |     |     +--Perlodes_microcephalus
+                           |  |        |  |     |  |  +--| (98)
+                           |  |        |  |     |  |  |  +----Filchneria_songi
+                           |  |        |  |     |  +--| (82)
+                           |  |        |  |     |     |     +--Perlodinella_epiproctalis
+                           |  |        |  |     |     |  +--| (100)
+                           |  |        |  |     |     |  |  +--Perlodinella_microlobata
+                           |  |        |  |     |     +--| (92)
+                           |  |        |  |     |        |  +--Perlodinella_kozlovi
+                           |  |        |  |     |        +--| (95)
+                           |  |        |  |     |           +--Perlodinella_mazehaoi
+                           |  |        |  |  +--| (99)
+                           |  |        |  |  |  |  +--Filchneria_tianshana
+                           |  |        |  |  |  +--| (100)
+                           |  |        |  |  |     +---Filchneria_urumqiensis
+                           |  |        |  +--| (80)
+                           |  |        |     |                    +------Helopicus_bogaloosa
+                           |  |        |     |                 +--| (91)
+                           |  |        |     |                 |  |              +--Isogenoides_colubrinus
+                           |  |        |     |                 |  |           +--| (95)
+                           |  |        |     |                 |  |           |  +--Isogenoides_frontalis
+                           |  |        |     |                 |  |        +--| (93)
+                           |  |        |     |                 |  |        |  |  +--Isogenoides_elongatus
+                           |  |        |     |                 |  |        |  +--| (100)
+                           |  |        |     |                 |  |        |     +--Isogenoides_zionensis
+                           |  |        |     |                 |  |     +**| (82)
+                           |  |        |     |                 |  |     |  +--Isogenoides_hansoni
+                           |  |        |     |                 |  |  +--| (100)
+                           |  |        |     |                 |  |  |  |     +--Isogenoides_doratus
+                           |  |        |     |                 |  |  |  |  +--| (98)
+                           |  |        |     |                 |  |  |  |  |  +--Isogenoides_olivaceus
+                           |  |        |     |                 |  |  |  +--| (78)
+                           |  |        |     |                 |  |  |     +--Isogenoides_varians
+                           |  |        |     |                 |  +--| (87)
+                           |  |        |     |                 |     +---Malirekus_iroquois
+                           |  |        |     |              +--| (37)
+                           |  |        |     |              |  +----------Isogenus_nubecula
+                           |  |        |     |           +--| (40)
+                           |  |        |     |           |  |         +**Yugus_bulbosus
+                           |  |        |     |           |  +---------| (100)
+                           |  |        |     |           |            +**Yugus_arinus
+                           |  |        |     |        +--| (79)
+                           |  |        |     |        |  |      +----Hydroperla_crosbyi
+                           |  |        |     |        |  |  +---| (100)
+                           |  |        |     |        |  |  |   +------Hydroperla_fugitans
+                           |  |        |     |        |  +--| (52)
+                           |  |        |     |        |     +----------Malirekus_hastatus
+                           |  |        |     |     +**| (21)
+                           |  |        |     |     |  +-----------Hemimelaena_flaviventris
+                           |  |        |     |  +--| (56)
+                           |  |        |     |  |  |  +----Oconoperla_innubila
+                           |  |        |     |  |  +--| (61)
+                           |  |        |     |  |     +---Osobenus_yakimae
+                           |  |        |     +--| (60)
+                           |  |        |        |         +--Diura_bicaudata
+                           |  |        |        +---------| (100)
+                           |  |        |                  +--Diura_nanseni
+                           |  |     +--| (84)
+                           |  |     |  +-----------Guadalgenus_franzi
+                           |  |  +--| (86)
+                           |  |  |  |          +--Besdolus_bicolor
+                           |  |  |  |      +---| (100)
+                           |  |  |  |      |   +--Besdolus_ventralis
+                           |  |  |  |   +--| (97)
+                           |  |  |  |   |  |  +---Besdolus_illyricus
+                           |  |  |  |   |  +--| (99)
+                           |  |  |  |   |     +----Besdolus_imhoffi
+                           |  |  |  +---| (100)
+                           |  |  |      |  +--Besdolus_ravizzarum
+                           |  |  |      +--| (68)
+                           |  |  |         |           +--Dictyogenus_fontium
+                           |  |  |         |        +--| (67)
+                           |  |  |         |        |  +--Dictyogenus_jurassicum
+                           |  |  |         +--------| (100)
+                           |  |  |                  +--Dictyogenus_muranyii
+                           |  +--| (34)
+                           |     |     +---Clioperla_clio
+                           |     |  +--| (98)
+                           |     |  |  +------Kogotus_nonus
+                           |     +--| (95)
+                           |        |     +--Isoperla_pseudosimilis
+                           |        |  +--| (99)
+                           |        |  |  +--Isoperla_similis
+                           |        +--| (98)
+                           |           +---Isoperla_slossonae
+                        +--| (85)
+                        |  +-----Setvena_wahkeena
+                     +--| (91)
+                     |  |             +---Megarcys_signata
+                     |  |          +--| (66)
+                     |  |          |  +--Megarcys_subtruncata
+                     |  |  +-------| (100)
+                     |  |  |       +--Megarcys_watertoni
+                     |  +--| (98)
+                     |     |        +-------Pseudomegarcys_japonica
+                     |     |  +-----| (100)
+                     |     |  |     |     +-------------Skwala_americana
+                     |     |  |     +-----| (99)
+                     |     |  |           |  +--Arcynopteryx_dichroa
+                     |     |  |           +--| (99)
+                     |     |  |              +--Arcynopteryx_polaris
+                     |     +--| (92)
+                     |        +------Skwala_compacta
+                  +--| (94)
+                  |  +--------------------Alloperla_severa
+           +------| (98)
+           |      |        +-------Salmoperla_sylvanica
+           |      +--------| (100)
+           |               +----------------Eccoptura_xanthenes
++----------| (98)
+|          +--------------Pictetiella_asiatica
+|
++----------------------Pteronarcella_badia
+|
++--------------------------------------------------Peltoperla_arcuata
+
+Tree in newick format:
+
+((((((((((((((Calliperla_luctuosa:0.0262280345,((Cascadoperla_trictura:0.0193434193,Isoperla_motonis:0.0559026035)95:0.0071212983,Cosumnoperla_hypocrena:0.0179702276)84:0.0056294044)67:0.0041547261,(Isoperla_fulva:0.0190564008,Isoperla_asiatica:0.0270949375)68:0.0010901909)55:0.0056513744,((Isoperla_altaica:0.0122003742,Isoperla_eximia:0.0084020751)100:0.0065841269,Isoperla_petersoni:0.0224808317)99:0.0181551628)45:0.0003371495,(((Cultus_verticalis:0.0446614881,Isoperla_riverae:0.0353622482)72:0.0081503129,Isoperla_qinlinga:0.0314944024)66:0.0063133463,Isoperla_sobria:0.0349175071)60:0.0052269475)32:0.0027241714,((((((((Isoperla_davisi:0.0002146101,Isoperla_dicala:0.0014202266)100:0.0237407905,Isoperla_phalerata:0.0206577235)66:0.0006760882,(Isoperla_pallida:0.0258322140,Isoperla_vevcianensis:0.0394937211)83:0.0075729322)56:0.0017586308,Isoperla_lunigera:0.0251225831)47:0.0015744889,((((((Isoperla_obscura:0.0871755190,Isoperla_holochlora:0.0274478331)56:0.0200331064,Isoperla_maculata:0.0269285600)34:0.0154417634,((Isoperla_difformis:0.0028967702,Isoperla_inermis:0.0039805825)100:0.0138900016,Isoperla_transmarina:0.0350215256)66:0.0041223846)28:0.0017611138,((Isoperla_borisi:0.0278037779,((Isoperla_decepta:0.0135736919,Isoperla_irregularis:0.0251845555)96:0.0049982310,(Isoperla_evanescens:0.0187409252,Isoperla_nana:0.0201271948)91:0.0028671845)92:0.0015295930)90:0.0095539524,((Isoperla_frisoni:0.0018835978,Isoperla_namata:0.0007871568)100:0.0127533670,(Isoperla_marlynia:0.0019881595,Isoperla_signata:0.0000026433)100:0.0210986109)92:0.0052446459)48:0.0041922154)27:0.0019191772,(((Isoperla_bilineata:0.0115536796,Isoperla_lenati:0.0094394742)100:0.0046691847,Isoperla_zuelligi:0.0197998550)99:0.0077115352,(Isoperla_burksi:0.0303705764,Isoperla_cotta:0.0206354240)100:0.0111767237)68:0.0023054981)50:0.0071817685,(Isoperla_kozlovi:0.0241562562,Kaszabia_nigricauda:0.0230471364)65:0.0047896877)42:0.0031645508)30:0.0003576543,(((((((Isoperla_oxylepis:0.0036175872,Isoperla_bosnica:0.0032157567)100:0.0007018144,(Isoperla_felderorum:0.0056607176,(Isoperla_grammatica:0.0016988013,Isoperla_luzoni:0.0007417547)100:0.0022315599)100:0.0009482773)100:0.0049892346,(Isoperla_albanica:0.0099303167,(Isoperla_illyrica:0.0082450104,Isoperla_tripartita:0.0098449751)100:0.0053122685)97:0.0011444826)48:0.0008038694,Isoperla_goertzi:0.0143724490)100:0.0034120536,Isoperla_acicularis:0.0124201880)98:0.0007821378,((Isoperla_rivulorum:0.0004027096,Perlodes_intricatus:0.0003913853)100:0.0005228703,((Isoperla_ambigua:0.0021390234,Isoperla_orobica:0.0161631932)99:0.0011246767,Isoperla_lugens:0.0103376269)38:0.0022191481)100:0.0212458430)88:0.0035774245,(Isoperla_bipartita:0.0291421206,(Isoperla_moselyi:0.0063382014,Isoperla_viridinervis:0.0145869265)99:0.0087950658)100:0.0079290829)100:0.0087497770)66:0.0024659175,((Isoperla_chereshnevi:0.0091766819,Isoperla_mongolica:0.0106626358)95:0.0136153190,Isoperla_flavescens:0.0248089339)66:0.0045808519)48:0.0009417151,(Isoperla_lata:0.0291560731,Isoperla_poffi:0.0221582902)95:0.0084357582)92:0.0057395920)72:0.0035812050,(((Isoperla_nipponica:0.0231391119,Isoperla_ornata:0.0213715000)100:0.0138718285,Isoperla_pseudornata:0.0210161423)99:0.0051648993,Setvena_bradleyi:0.0472910636)94:0.0048513417)87:0.0048611376,Frisonia_picticeps:0.0264346051)66:0.0022988258,((((((Chernokrilus_misnomus:0.0602882129,((((Cultus_pilatus:0.0018487418,Cultus_decisus:0.0424670546)99:0.0188203340,(((Remenus_bilobatus:0.0052229723,(Remenus_daniellae:0.0135247208,Remenus_kirchneri:0.0096267571)89:0.0041317784)99:0.0112328120,Diploperla_morgani:0.0725038396)67:0.0078263855,Remenus_duffieldi:0.0235351486)82:0.0111029075)98:0.0076362736,Kogotus_modestus:0.0466121769)86:0.0013318676,Rickera_sorpta:0.0395946656)85:0.0054203085)91:0.0061740013,(Pictetiella_expansa:0.0309843631,(Stavsolus_spatulatus:0.0102058450,Stavsolus_japonicus:0.0158696197)100:0.0386258359)94:0.0050575490)86:0.0053414358,(((Diura_knowltoni:0.0252972058,((((Perlodes_dispar:0.0073492935,Perlodes_mortoni:0.0046999936)99:0.0055493089,(Perlodes_jurassicus:0.0290045443,Perlodes_microcephalus:0.0182893489)99:0.0047077959)100:0.0081444391,Filchneria_songi:0.0244715376)98:0.0042398288,((Perlodinella_epiproctalis:0.0130359217,Perlodinella_microlobata:0.0080590659)100:0.0032073190,(Perlodinella_kozlovi:0.0014962942,Perlodinella_mazehaoi:0.0004105432)95:0.0045768262)92:0.0117532238)82:0.0017654714)87:0.0029491391,(Filchneria_tianshana:0.0176762791,Filchneria_urumqiensis:0.0204705533)100:0.0105147368)99:0.0089488602,(((((((Helopicus_bogaloosa:0.0343095155,(((((Isogenoides_colubrinus:0.0073846154,Isogenoides_frontalis:0.0106718897)95:0.0031434785,(Isogenoides_elongatus:0.0022637391,Isogenoides_zionensis:0.0041466659)100:0.0073041786)93:0.0037722807,Isogenoides_hansoni:0.0139254781)82:0.0000024226,((Isogenoides_doratus:0.0069705732,Isogenoides_olivaceus:0.0124369443)98:0.0020144363,Isogenoides_varians:0.0040494093)78:0.0004832871)100:0.0173971240,Malirekus_iroquois:0.0205861462)87:0.0036972780)91:0.0042491578,Isogenus_nubecula:0.0518554776)37:0.0027980683,(Yugus_bulbosus:0.0000023483,Yugus_arinus:0.0000010075)100:0.0486887387)40:0.0027255100,((Hydroperla_crosbyi:0.0239699115,Hydroperla_fugitans:0.0367207627)100:0.0195494447,Malirekus_hastatus:0.0538535740)52:0.0050733863)79:0.0040913631,Hemimelaena_flaviventris:0.0588232639)21:0.0000267281,(Oconoperla_innubila:0.0238702895,Osobenus_yakimae:0.0223592344)61:0.0030144985)56:0.0023856836,(Diura_bicaudata:0.0023027551,Diura_nanseni:0.0043503780)100:0.0484563593)60:0.0026380258)80:0.0060583697)82:0.0012757905,Guadalgenus_franzi:0.0591741546)84:0.0026520907,(((Besdolus_bicolor:0.0016918965,Besdolus_ventralis:0.0009268356)100:0.0189860707,(Besdolus_illyricus:0.0209177460,Besdolus_imhoffi:0.0251183814)99:0.0036426579)97:0.0067433719,(Besdolus_ravizzarum:0.0156679595,((Dictyogenus_fontium:0.0027984733,Dictyogenus_jurassicum:0.0020163545)67:0.0033846550,Dictyogenus_muranyii:0.0012504073)100:0.0422458208)68:0.0072961297)100:0.0221440063)86:0.0030855638,((Clioperla_clio:0.0189640208,Kogotus_nonus:0.0323792423)98:0.0099461459,((Isoperla_pseudosimilis:0.0096287528,Isoperla_similis:0.0122751762)99:0.0128632758,Isoperla_slossonae:0.0219040958)98:0.0146338511)95:0.0108346695)34:0.0049267743)52:0.0038651212,Setvena_wahkeena:0.0316911508)85:0.0026308555,(((Megarcys_signata:0.0229766304,Megarcys_subtruncata:0.0055717271)66:0.0032000012,Megarcys_watertoni:0.0014207188)100:0.0371091786,((Pseudomegarcys_japonica:0.0382911234,(Skwala_americana:0.0686695730,(Arcynopteryx_dichroa:0.0026066465,Arcynopteryx_polaris:0.0034514021)99:0.0034943241)99:0.0277120929)100:0.0297140955,Skwala_compacta:0.0362216743)92:0.0059529569)98:0.0151997475)91:0.0115112659,Alloperla_severa:0.0986184253)94:0.0111563968,(Salmoperla_sylvanica:0.0393009094,Eccoptura_xanthenes:0.0819725101)100:0.0444805358)98:0.0358796111,Pictetiella_asiatica:0.0718540395)98:0.0547898888,Pteronarcella_badia:0.1074392471,Peltoperla_arcuata:0.2357271396);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -41584.907881
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                                   +----Calliperla_luctuosa
+                                                +--| (67)
+                                                |  |     +---Cascadoperla_trictura
+                                                |  |  +--| (95)
+                                                |  |  |  +-----------Isoperla_motonis
+                                                |  +--| (84)
+                                                |     +--Cosumnoperla_hypocrena
+                                             +--| (55)
+                                             |  |  +---Isoperla_fulva
+                                             |  +--| (68)
+                                             |     +----Isoperla_asiatica
+                                          +--| (45)
+                                          |  |     +--Isoperla_altaica
+                                          |  |  +--| (100)
+                                          |  |  |  +--Isoperla_eximia
+                                          |  +--| (99)
+                                          |     +---Isoperla_petersoni
+                                       +--| (32)
+                                       |  |        +--------Cultus_verticalis
+                                       |  |     +--| (72)
+                                       |  |     |  +------Isoperla_riverae
+                                       |  |  +--| (66)
+                                       |  |  |  +-----Isoperla_qinlinga
+                                       |  +--| (60)
+                                       |     +------Isoperla_sobria
+                                    +--| (72)
+                                    |  |                         +--Isoperla_davisi
+                                    |  |                    +----| (100)
+                                    |  |                    |    +--Isoperla_dicala
+                                    |  |                 +--| (66)
+                                    |  |                 |  +---Isoperla_phalerata
+                                    |  |              +--| (56)
+                                    |  |              |  |  +----Isoperla_pallida
+                                    |  |              |  +--| (83)
+                                    |  |              |     +-------Isoperla_vevcianensis
+                                    |  |           +--| (47)
+                                    |  |           |  +----Isoperla_lunigera
+                                    |  |        +--| (30)
+                                    |  |        |  |                  +-----------------Isoperla_obscura
+                                    |  |        |  |              +---| (56)
+                                    |  |        |  |              |   +----Isoperla_holochlora
+                                    |  |        |  |           +--| (34)
+                                    |  |        |  |           |  +----Isoperla_maculata
+                                    |  |        |  |        +--| (28)
+                                    |  |        |  |        |  |     +--Isoperla_difformis
+                                    |  |        |  |        |  |  +--| (100)
+                                    |  |        |  |        |  |  |  +--Isoperla_inermis
+                                    |  |        |  |        |  +--| (66)
+                                    |  |        |  |        |     +------Isoperla_transmarina
+                                    |  |        |  |     +--| (27)
+                                    |  |        |  |     |  |     +-----Isoperla_borisi
+                                    |  |        |  |     |  |  +--| (90)
+                                    |  |        |  |     |  |  |  |     +--Isoperla_decepta
+                                    |  |        |  |     |  |  |  |  +--| (96)
+                                    |  |        |  |     |  |  |  |  |  +----Isoperla_irregularis
+                                    |  |        |  |     |  |  |  +--| (92)
+                                    |  |        |  |     |  |  |     |  +---Isoperla_evanescens
+                                    |  |        |  |     |  |  |     +--| (91)
+                                    |  |        |  |     |  |  |        +---Isoperla_nana
+                                    |  |        |  |     |  +--| (48)
+                                    |  |        |  |     |     |     +--Isoperla_frisoni
+                                    |  |        |  |     |     |  +--| (100)
+                                    |  |        |  |     |     |  |  +--Isoperla_namata
+                                    |  |        |  |     |     +--| (92)
+                                    |  |        |  |     |        |   +--Isoperla_marlynia
+                                    |  |        |  |     |        +---| (100)
+                                    |  |        |  |     |            +--Isoperla_signata
+                                    |  |        |  |  +--| (50)
+                                    |  |        |  |  |  |        +--Isoperla_bilineata
+                                    |  |        |  |  |  |     +--| (100)
+                                    |  |        |  |  |  |     |  +--Isoperla_lenati
+                                    |  |        |  |  |  |  +--| (99)
+                                    |  |        |  |  |  |  |  +---Isoperla_zuelligi
+                                    |  |        |  |  |  +--| (68)
+                                    |  |        |  |  |     |  +-----Isoperla_burksi
+                                    |  |        |  |  |     +--| (100)
+                                    |  |        |  |  |        +---Isoperla_cotta
+                                    |  |        |  +--| (42)
+                                    |  |        |     |  +----Isoperla_kozlovi
+                                    |  |        |     +--| (65)
+                                    |  |        |        +----Kaszabia_nigricauda
+                                    |  |     +--| (66)
+                                    |  |     |  |                    +--Isoperla_oxylepis
+                                    |  |     |  |                 +--| (100)
+                                    |  |     |  |                 |  +--Isoperla_bosnica
+                                    |  |     |  |              +--| (100)
+                                    |  |     |  |              |  |  +--Isoperla_felderorum
+                                    |  |     |  |              |  +--| (100)
+                                    |  |     |  |              |     |  +--Isoperla_grammatica
+                                    |  |     |  |              |     +--| (100)
+                                    |  |     |  |              |        +--Isoperla_luzoni
+                                    |  |     |  |           +--| (48)
+                                    |  |     |  |           |  +--Isoperla_goertzi
+                                    |  |     |  |        +--| (100)
+                                    |  |     |  |        |  |  +--Isoperla_albanica
+                                    |  |     |  |        |  +--| (97)
+                                    |  |     |  |        |     |  +--Isoperla_illyrica
+                                    |  |     |  |        |     +--| (100)
+                                    |  |     |  |        |        +--Isoperla_tripartita
+                                    |  |     |  |     +--| (98)
+                                    |  |     |  |     |  +--Isoperla_acicularis
+                                    |  |     |  |  +--| (88)
+                                    |  |     |  |  |  |         +--Isoperla_rivulorum
+                                    |  |     |  |  |  |      +--| (100)
+                                    |  |     |  |  |  |      |  +--Perlodes_intricatus
+                                    |  |     |  |  |  |   +--| (62)
+                                    |  |     |  |  |  |   |  |  +--Isoperla_ambigua
+                                    |  |     |  |  |  |   |  +--| (99)
+                                    |  |     |  |  |  |   |     +--Isoperla_orobica
+                                    |  |     |  |  |  +---| (100)
+                                    |  |     |  |  |      +--Isoperla_lugens
+                                    |  |     |  +--| (100)
+                                    |  |     |     |  +-----Isoperla_bipartita
+                                    |  |     |     +--| (100)
+                                    |  |     |        |  +--Isoperla_moselyi
+                                    |  |     |        +--| (99)
+                                    |  |     |           +--Isoperla_viridinervis
+                                    |  |  +--| (48)
+                                    |  |  |  |     +--Isoperla_chereshnevi
+                                    |  |  |  |  +--| (95)
+                                    |  |  |  |  |  +--Isoperla_mongolica
+                                    |  |  |  +--| (66)
+                                    |  |  |     +----Isoperla_flavescens
+                                    |  +--| (92)
+                                    |     |  +-----Isoperla_lata
+                                    |     +--| (95)
+                                    |        +---Isoperla_poffi
+                                 +--| (87)
+                                 |  |        +----Isoperla_nipponica
+                                 |  |     +--| (100)
+                                 |  |     |  +---Isoperla_ornata
+                                 |  |  +--| (99)
+                                 |  |  |  +---Isoperla_pseudornata
+                                 |  +--| (94)
+                                 |     +---------Setvena_bradleyi
+                              +--| (66)
+                              |  +----Frisonia_picticeps
+                           +--| (52)
+                           |  |                 +------------Chernokrilus_misnomus
+                           |  |              +--| (91)
+                           |  |              |  |            +--Cultus_pilatus
+                           |  |              |  |        +---| (99)
+                           |  |              |  |        |   +--------Cultus_decisus
+                           |  |              |  |     +--| (98)
+                           |  |              |  |     |  |        +--Remenus_bilobatus
+                           |  |              |  |     |  |     +--| (99)
+                           |  |              |  |     |  |     |  |  +--Remenus_daniellae
+                           |  |              |  |     |  |     |  +--| (89)
+                           |  |              |  |     |  |     |     +--Remenus_kirchneri
+                           |  |              |  |     |  |  +--| (67)
+                           |  |              |  |     |  |  |  +--------------Diploperla_morgani
+                           |  |              |  |     |  +--| (82)
+                           |  |              |  |     |     +----Remenus_duffieldi
+                           |  |              |  |  +--| (86)
+                           |  |              |  |  |  +---------Kogotus_modestus
+                           |  |              |  +--| (85)
+                           |  |              |     +-------Rickera_sorpta
+                           |  |           +--| (86)
+                           |  |           |  |  +-----Pictetiella_expansa
+                           |  |           |  +--| (94)
+                           |  |           |     |       +--Stavsolus_spatulatus
+                           |  |           |     +-------| (100)
+                           |  |           |             +--Stavsolus_japonicus
+                           |  |        +--| (82)
+                           |  |        |  |        +----Diura_knowltoni
+                           |  |        |  |     +--| (87)
+                           |  |        |  |     |  |           +--Perlodes_dispar
+                           |  |        |  |     |  |        +--| (99)
+                           |  |        |  |     |  |        |  +--Perlodes_mortoni
+                           |  |        |  |     |  |     +--| (100)
+                           |  |        |  |     |  |     |  |  +-----Perlodes_jurassicus
+                           |  |        |  |     |  |     |  +--| (99)
+                           |  |        |  |     |  |     |     +--Perlodes_microcephalus
+                           |  |        |  |     |  |  +--| (98)
+                           |  |        |  |     |  |  |  +----Filchneria_songi
+                           |  |        |  |     |  +--| (82)
+                           |  |        |  |     |     |     +--Perlodinella_epiproctalis
+                           |  |        |  |     |     |  +--| (100)
+                           |  |        |  |     |     |  |  +--Perlodinella_microlobata
+                           |  |        |  |     |     +--| (92)
+                           |  |        |  |     |        |  +--Perlodinella_kozlovi
+                           |  |        |  |     |        +--| (95)
+                           |  |        |  |     |           +--Perlodinella_mazehaoi
+                           |  |        |  |  +--| (99)
+                           |  |        |  |  |  |  +--Filchneria_tianshana
+                           |  |        |  |  |  +--| (100)
+                           |  |        |  |  |     +---Filchneria_urumqiensis
+                           |  |        |  +--| (80)
+                           |  |        |     |                    +------Helopicus_bogaloosa
+                           |  |        |     |                 +--| (91)
+                           |  |        |     |                 |  |              +--Isogenoides_colubrinus
+                           |  |        |     |                 |  |           +--| (95)
+                           |  |        |     |                 |  |           |  +--Isogenoides_frontalis
+                           |  |        |     |                 |  |        +--| (93)
+                           |  |        |     |                 |  |        |  |  +--Isogenoides_elongatus
+                           |  |        |     |                 |  |        |  +--| (100)
+                           |  |        |     |                 |  |        |     +--Isogenoides_zionensis
+                           |  |        |     |                 |  |     +--| (82)
+                           |  |        |     |                 |  |     |  +--Isogenoides_hansoni
+                           |  |        |     |                 |  |  +--| (100)
+                           |  |        |     |                 |  |  |  |     +--Isogenoides_doratus
+                           |  |        |     |                 |  |  |  |  +--| (98)
+                           |  |        |     |                 |  |  |  |  |  +--Isogenoides_olivaceus
+                           |  |        |     |                 |  |  |  +--| (78)
+                           |  |        |     |                 |  |  |     +--Isogenoides_varians
+                           |  |        |     |                 |  +--| (87)
+                           |  |        |     |                 |     +---Malirekus_iroquois
+                           |  |        |     |              +--| (37)
+                           |  |        |     |              |  +----------Isogenus_nubecula
+                           |  |        |     |           +--| (40)
+                           |  |        |     |           |  |         +--Yugus_bulbosus
+                           |  |        |     |           |  +---------| (100)
+                           |  |        |     |           |            +--Yugus_arinus
+                           |  |        |     |        +--| (79)
+                           |  |        |     |        |  |      +----Hydroperla_crosbyi
+                           |  |        |     |        |  |  +---| (100)
+                           |  |        |     |        |  |  |   +------Hydroperla_fugitans
+                           |  |        |     |        |  +--| (52)
+                           |  |        |     |        |     +----------Malirekus_hastatus
+                           |  |        |     |     +--| (55)
+                           |  |        |     |     |  |  +----Oconoperla_innubila
+                           |  |        |     |     |  +--| (61)
+                           |  |        |     |     |     +---Osobenus_yakimae
+                           |  |        |     |  +--| (56)
+                           |  |        |     |  |  +-----------Hemimelaena_flaviventris
+                           |  |        |     +--| (60)
+                           |  |        |        |         +--Diura_bicaudata
+                           |  |        |        +---------| (100)
+                           |  |        |                  +--Diura_nanseni
+                           |  |     +--| (84)
+                           |  |     |  +-----------Guadalgenus_franzi
+                           |  |  +--| (86)
+                           |  |  |  |          +--Besdolus_bicolor
+                           |  |  |  |      +---| (100)
+                           |  |  |  |      |   +--Besdolus_ventralis
+                           |  |  |  |   +--| (97)
+                           |  |  |  |   |  |  +---Besdolus_illyricus
+                           |  |  |  |   |  +--| (99)
+                           |  |  |  |   |     +----Besdolus_imhoffi
+                           |  |  |  +---| (100)
+                           |  |  |      |  +--Besdolus_ravizzarum
+                           |  |  |      +--| (68)
+                           |  |  |         |           +--Dictyogenus_fontium
+                           |  |  |         |        +--| (67)
+                           |  |  |         |        |  +--Dictyogenus_jurassicum
+                           |  |  |         +--------| (100)
+                           |  |  |                  +--Dictyogenus_muranyii
+                           |  +--| (34)
+                           |     |     +---Clioperla_clio
+                           |     |  +--| (98)
+                           |     |  |  +------Kogotus_nonus
+                           |     +--| (95)
+                           |        |     +--Isoperla_pseudosimilis
+                           |        |  +--| (99)
+                           |        |  |  +--Isoperla_similis
+                           |        +--| (98)
+                           |           +---Isoperla_slossonae
+                        +--| (85)
+                        |  +-----Setvena_wahkeena
+                     +--| (91)
+                     |  |             +---Megarcys_signata
+                     |  |          +--| (66)
+                     |  |          |  +--Megarcys_subtruncata
+                     |  |  +-------| (100)
+                     |  |  |       +--Megarcys_watertoni
+                     |  +--| (98)
+                     |     |        +-------Pseudomegarcys_japonica
+                     |     |  +-----| (100)
+                     |     |  |     |     +-------------Skwala_americana
+                     |     |  |     +-----| (99)
+                     |     |  |           |  +--Arcynopteryx_dichroa
+                     |     |  |           +--| (99)
+                     |     |  |              +--Arcynopteryx_polaris
+                     |     +--| (92)
+                     |        +------Skwala_compacta
+                  +--| (94)
+                  |  +--------------------Alloperla_severa
+          +-------| (98)
+          |       |        +-------Salmoperla_sylvanica
+          |       +--------| (100)
+          |                +----------------Eccoptura_xanthenes
++---------| (98)
+|         +--------------Pictetiella_asiatica
+|
++----------------------Pteronarcella_badia
+|
++--------------------------------------------------Peltoperla_arcuata
+
+
+Consensus tree in newick format: 
+
+((((((((((((((Calliperla_luctuosa:0.0262602594,((Cascadoperla_trictura:0.0192887256,Isoperla_motonis:0.0560031990)95:0.0072168886,Cosumnoperla_hypocrena:0.0179911662)84:0.0056357620)67:0.0041545489,(Isoperla_fulva:0.0190658254,Isoperla_asiatica:0.0272998372)68:0.0011191823)55:0.0056452694,((Isoperla_altaica:0.0122625746,Isoperla_eximia:0.0084246377)100:0.0065863063,Isoperla_petersoni:0.0225600190)99:0.0181176136)45:0.0003633771,(((Cultus_verticalis:0.0448924901,Isoperla_riverae:0.0355605228)72:0.0081626486,Isoperla_qinlinga:0.0316333282)66:0.0064061117,Isoperla_sobria:0.0349691115)60:0.0052595301)32:0.0027154700,((((((((Isoperla_davisi:0.0002270157,Isoperla_dicala:0.0014134495)100:0.0238111257,Isoperla_phalerata:0.0206733350)66:0.0006909272,(Isoperla_pallida:0.0258625958,Isoperla_vevcianensis:0.0396442844)83:0.0075777238)56:0.0017523667,Isoperla_lunigera:0.0250191546)47:0.0015852336,((((((Isoperla_obscura:0.0873373244,Isoperla_holochlora:0.0275073365)56:0.0202149436,Isoperla_maculata:0.0270137452)34:0.0155018122,((Isoperla_difformis:0.0029067132,Isoperla_inermis:0.0039970009)100:0.0139422867,Isoperla_transmarina:0.0351316441)66:0.0041342036)28:0.0017712664,((Isoperla_borisi:0.0278880930,((Isoperla_decepta:0.0136200901,Isoperla_irregularis:0.0253025917)96:0.0049939369,(Isoperla_evanescens:0.0188044512,Isoperla_nana:0.0202411541)91:0.0028667661)92:0.0015340267)90:0.0096124358,((Isoperla_frisoni:0.0018882061,Isoperla_namata:0.0007920866)100:0.0127841444,(Isoperla_marlynia:0.0019958075,Isoperla_signata:0.0000024500)100:0.0211819317)92:0.0052650963)48:0.0041968226)27:0.0019075741,(((Isoperla_bilineata:0.0115886602,Isoperla_lenati:0.0094730017)100:0.0046883023,Isoperla_zuelligi:0.0199050143)99:0.0077217439,(Isoperla_burksi:0.0304586081,Isoperla_cotta:0.0207105723)100:0.0111710504)68:0.0023192293)50:0.0073035480,(Isoperla_kozlovi:0.0240894850,Kaszabia_nigricauda:0.0232264113)65:0.0047155092)42:0.0030636187)30:0.0003396098,(((((((Isoperla_oxylepis:0.0036252291,Isoperla_bosnica:0.0032348121)100:0.0007010940,(Isoperla_felderorum:0.0056697099,(Isoperla_grammatica:0.0017014291,Isoperla_luzoni:0.0007460946)100:0.0022511266)100:0.0009723851)100:0.0046762442,Isoperla_goertzi:0.0148831778)48:0.0005466685,(Isoperla_albanica:0.0100485097,(Isoperla_illyrica:0.0082954462,Isoperla_tripartita:0.0098834501)100:0.0053269499)97:0.0011281394)100:0.0038849282,Isoperla_acicularis:0.0126798006)98:0.0006822844,(((Isoperla_rivulorum:0.0004540578,Perlodes_intricatus:0.0003927875)100:0.0020213997,(Isoperla_ambigua:0.0024770650,Isoperla_orobica:0.0159169773)99:0.0014076129)62:0.0028128170,Isoperla_lugens:0.0081738939)100:0.0191906485)88:0.0037218128,(Isoperla_bipartita:0.0295015130,(Isoperla_moselyi:0.0063375048,Isoperla_viridinervis:0.0146618447)99:0.0087113521)100:0.0079099401)100:0.0088183198)66:0.0025164415,((Isoperla_chereshnevi:0.0092904920,Isoperla_mongolica:0.0106146550)95:0.0135388662,Isoperla_flavescens:0.0250084253)66:0.0046198312)48:0.0009353036,(Isoperla_lata:0.0291956138,Isoperla_poffi:0.0224163152)95:0.0084401487)92:0.0057609222)72:0.0035808439,(((Isoperla_nipponica:0.0232603008,Isoperla_ornata:0.0214301688)100:0.0139251382,Isoperla_pseudornata:0.0210784223)99:0.0052372416,Setvena_bradleyi:0.0473928975)94:0.0048853941)87:0.0048612430,Frisonia_picticeps:0.0264686106)66:0.0023001876,((((((Chernokrilus_misnomus:0.0603664420,((((Cultus_pilatus:0.0018356505,Cultus_decisus:0.0427017226)99:0.0188473352,(((Remenus_bilobatus:0.0052361152,(Remenus_daniellae:0.0135720854,Remenus_kirchneri:0.0096711786)89:0.0041427460)99:0.0112169731,Diploperla_morgani:0.0729156744)67:0.0078449957,Remenus_duffieldi:0.0236787539)82:0.0111638184)98:0.0076417758,Kogotus_modestus:0.0468203440)86:0.0013469669,Rickera_sorpta:0.0396437793)85:0.0054305797)91:0.0061888755,(Pictetiella_expansa:0.0310483381,(Stavsolus_spatulatus:0.0102310431,Stavsolus_japonicus:0.0159495634)100:0.0387509826)94:0.0050612636)86:0.0053542927,(((Diura_knowltoni:0.0253310853,((((Perlodes_dispar:0.0074072273,Perlodes_mortoni:0.0046995623)99:0.0054354640,(Perlodes_jurassicus:0.0291001776,Perlodes_microcephalus:0.0183718732)99:0.0047671899)100:0.0081528430,Filchneria_songi:0.0245711092)98:0.0042408200,((Perlodinella_epiproctalis:0.0130946314,Perlodinella_microlobata:0.0080962203)100:0.0032080972,(Perlodinella_kozlovi:0.0014945860,Perlodinella_mazehaoi:0.0004185605)95:0.0045931600)92:0.0117904991)82:0.0019882012)87:0.0026898593,(Filchneria_tianshana:0.0177327573,Filchneria_urumqiensis:0.0205463343)100:0.0106040697)99:0.0091528721,(((((((Helopicus_bogaloosa:0.0343497168,(((((Isogenoides_colubrinus:0.0073990330,Isogenoides_frontalis:0.0107025586)95:0.0031446909,(Isogenoides_elongatus:0.0022671538,Isogenoides_zionensis:0.0041578235)100:0.0073294416)93:0.0037981607,Isogenoides_hansoni:0.0139418156)82:0.0000021271,((Isogenoides_doratus:0.0069807658,Isogenoides_olivaceus:0.0124525070)98:0.0020182128,Isogenoides_varians:0.0040547191)78:0.0004831581)100:0.0175063820,Malirekus_iroquois:0.0206041316)87:0.0037391566)91:0.0038292122,Isogenus_nubecula:0.0519918901)37:0.0031414903,(Yugus_bulbosus:0.0000027151,Yugus_arinus:0.0000024466)100:0.0488024707)40:0.0027010818,((Hydroperla_crosbyi:0.0240373088,Hydroperla_fugitans:0.0367965783)100:0.0196088619,Malirekus_hastatus:0.0540001127)52:0.0050787761)79:0.0041118536,(Oconoperla_innubila:0.0239010142,Osobenus_yakimae:0.0223843599)61:0.0030198658)55:0.0000023068,Hemimelaena_flaviventris:0.0590102424)56:0.0024416438,(Diura_bicaudata:0.0023483423,Diura_nanseni:0.0043263009)100:0.0486623606)60:0.0025993126)80:0.0060637752)82:0.0012862594,Guadalgenus_franzi:0.0593740299)84:0.0026491873,(((Besdolus_bicolor:0.0016974781,Besdolus_ventralis:0.0009305535)100:0.0189896692,(Besdolus_illyricus:0.0209965449,Besdolus_imhoffi:0.0252040380)99:0.0037677138)97:0.0067629307,(Besdolus_ravizzarum:0.0157070349,((Dictyogenus_fontium:0.0028071063,Dictyogenus_jurassicum:0.0020234484)67:0.0034035929,Dictyogenus_muranyii:0.0012478388)100:0.0423978631)68:0.0073486058)100:0.0222259606)86:0.0030974608,((Clioperla_clio:0.0190022394,Kogotus_nonus:0.0324216265)98:0.0099934814,((Isoperla_pseudosimilis:0.0097117451,Isoperla_similis:0.0123030406)99:0.0129283972,Isoperla_slossonae:0.0220107796)98:0.0147284206)95:0.0108317305)34:0.0049253735)52:0.0038728202,Setvena_wahkeena:0.0317323321)85:0.0026354593,(((Megarcys_signata:0.0230365461,Megarcys_subtruncata:0.0055980943)66:0.0032006306,Megarcys_watertoni:0.0014282341)100:0.0372375185,((Pseudomegarcys_japonica:0.0384430488,(Skwala_americana:0.0689813602,(Arcynopteryx_dichroa:0.0026158621,Arcynopteryx_polaris:0.0034645912)99:0.0035202351)99:0.0277447523)100:0.0296980012,Skwala_compacta:0.0363824799)92:0.0059372234)98:0.0151944289)91:0.0115094342,Alloperla_severa:0.0988114357)94:0.0110715973,(Salmoperla_sylvanica:0.0393372397,Eccoptura_xanthenes:0.0821995112)100:0.0446606095)98:0.0407230178,Pictetiella_asiatica:0.0718761404)98:0.0501143989,Pteronarcella_badia:0.1075593478,Peltoperla_arcuata:0.2359249562);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 23:24:14 2026
+Total CPU time used: 1008.620605 seconds (0h:16m:48s)
+Total wall-clock time used: 1028.404758 seconds (0h:17m:8s)
+

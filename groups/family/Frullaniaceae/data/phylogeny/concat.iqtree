@@ -1,0 +1,786 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 159 taxa with 3 partitions and 2661 total sites (15.212% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	147	689	534	340	241	241	ITS.fasta
+   2	DNA	124	1410	521	291	959	959	RBCL.fasta
+   3	DNA	147	562	398	232	234	234	TRNLF.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM3+F+R4:ITS.fasta,TIM3+F+I+R3:RBCL.fasta,K3Pu+F+R4:TRNLF.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM3+F+R4        -10161.906   20349.812 + 3.04e-314   20350.351 + 3.23e-314   20408.770 + 1.48e-323
+   2  TIM3+F+I+R3       -9187.935   18399.869 + 3.04e-314   18400.092 + 3.23e-314   18462.885 + 1.48e-323
+   3  K3Pu+F+R4         -7196.733   14417.465 + 3.04e-314   14418.034 + 3.23e-314   14469.443 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM3+F+R4      2.1445  TIM3{0.783326,1.6751,4.18982}+F{0.239345,0.263678,0.293411,0.203566}+R4{0.363942,0.0286843,0.354929,0.558309,0.215312,2.00254,0.0658179,5.47313}
+   2  TIM3+F+I+R3    0.4342  TIM3{1.79354,4.80656,8.63915}+F{0.285638,0.16336,0.224668,0.326334}+I{0.587422}+R3{0.30911,1.05088,0.0903392,4.65756,0.0131289,19.3773}
+   3  K3Pu+F+R4      1.0165  K3Pu{1.66198,0.633543}+F{0.37006,0.143353,0.180919,0.305668}+R4{0.493446,0.065828,0.400282,1.14039,0.0947649,3.60393,0.011507,14.7315}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -26495.8944 (s.e. 712.1971)
+Unconstrained log-likelihood (without tree): -14128.4975
+Number of free parameters (#branches + #model parameters): 351
+Akaike information criterion (AIC) score: 53693.7888
+Corrected Akaike information criterion (AICc) score: 53800.8066
+Bayesian information criterion (BIC) score: 55759.9353
+
+Marginal log-likelihood of the tree: -29051.2183
+Marginal Akaike information criterion (mAIC) score: 58804.4365
+
+Total tree length (sum of branch lengths): 3.3293
+Sum of internal branch lengths: 0.9793 (29.4160% of tree length)
+
+WARNING: 13 near-zero internal branches (<0.0004) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Aneura_pinguis' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                                       +--Frullania_aberrans
+                                                    +--| (88)
+                                                    |  +--Frullania_muscicola
+                                                 +**| (74)
+                                                 |  |        +--Frullania_brittoniae
+                                                 |  |     +--| (78)
+                                                 |  |     |  |  +--Frullania_taradakensis
+                                                 |  |     |  +--| (100)
+                                                 |  |     |     +--Frullania_usamiensis
+                                                 |  |  +--| (38)
+                                                 |  |  |  |        +--Frullania_davurica
+                                                 |  |  |  |     +--| (100)
+                                                 |  |  |  |     |  +--Frullania_jackii
+                                                 |  |  |  |  +--| (100)
+                                                 |  |  |  |  |  +--Frullania_fengyangshanensis
+                                                 |  |  |  +--| (40)
+                                                 |  |  |     +--Frullania_ignatovii
+                                                 |  +--| (85)
+                                                 |     +--Frullania_subcaduca
+                                              +--| (79)
+                                              |  |        +--Frullania_amplicrania
+                                              |  |     +--| (100)
+                                              |  |     |  +**Frullania_pedicellata
+                                              |  |  +--| (78)
+                                              |  |  |  |  +--Frullania_fuscovirens
+                                              |  |  |  +--| (90)
+                                              |  |  |     +--Frullania_riparia
+                                              |  +--| (57)
+                                              |     +--Frullania_fukuzawana
+                                           +--| (77)
+                                           |  |                    +**Frullania_allanii
+                                           |  |                 +--| (100)
+                                           |  |                 |  +--Frullania_plicata
+                                           |  |              +--| (91)
+                                           |  |              |  +--Frullania_diptera
+                                           |  |           +--| (94)
+                                           |  |           |  +--Frullania_monocera
+                                           |  |        +**| (59)
+                                           |  |        |  |     +**Frullania_deplanata
+                                           |  |        |  |  +--| (100)
+                                           |  |        |  |  |  +--Frullania_scandens
+                                           |  |        |  +--| (99)
+                                           |  |        |     +--Frullania_patula
+                                           |  |     +**| (83)
+                                           |  |     |  +--Frullania_reflexistipula
+                                           |  |  +--| (97)
+                                           |  |  |  |           +--Frullania_ampullifera
+                                           |  |  |  |        +--| (96)
+                                           |  |  |  |        |  +--Frullania_eymae
+                                           |  |  |  |     +--| (100)
+                                           |  |  |  |     |  |  +--Frullania_echinantha
+                                           |  |  |  |     |  +**| (80)
+                                           |  |  |  |     |     +--Frullania_subnigricaulis
+                                           |  |  |  |  +--| (66)
+                                           |  |  |  |  |  |  +--Frullania_anderssonii
+                                           |  |  |  |  |  +**| (64)
+                                           |  |  |  |  |     +--Frullania_spinifera
+                                           |  |  |  +--| (92)
+                                           |  |  |     |     +--Frullania_ericoides
+                                           |  |  |     |  +--| (85)
+                                           |  |  |     |  |  |  +--Frullania_howeana
+                                           |  |  |     |  |  +--| (98)
+                                           |  |  |     |  |     +--Frullania_pycnantha
+                                           |  |  |     +--| (69)
+                                           |  |  |        |  +--Frullania_falciloba
+                                           |  |  |        +--| (99)
+                                           |  |  |           |     +**Frullania_nicholsonii
+                                           |  |  |           |  +--| (100)
+                                           |  |  |           |  |  +**Frullania_squarrosula
+                                           |  |  |           +**| (91)
+                                           |  |  |              +--Frullania_vittiana
+                                           |  +--| (96)
+                                           |     |  +--Frullania_ferdinandi-muelleri
+                                           |     +--| (99)
+                                           |        +--Frullania_orientalis
+                                        +--| (100)
+                                        |  |  +--Frullania_diversitexta
+                                        |  +--| (74)
+                                        |     +--Frullania_nepalensis
+                                     +--| (99)
+                                     |  |           +--Frullania_anomala
+                                     |  |        +--| (100)
+                                     |  |        |  +--Frullania_glomerata
+                                     |  |     +--| (95)
+                                     |  |     |  |        +--Frullania_baladina
+                                     |  |     |  |     +--| (100)
+                                     |  |     |  |     |  +--Frullania_fulfordiae
+                                     |  |     |  |  +**| (81)
+                                     |  |     |  |  |  +--Frullania_subincumbens
+                                     |  |     |  +--| (97)
+                                     |  |     |     |  +--Frullania_obscurifolia
+                                     |  |     |     +--| (79)
+                                     |  |     |        +--Frullania_probosciphora
+                                     |  |  +--| (99)
+                                     |  |  |  |  +--Frullania_fugax
+                                     |  |  |  +--| (80)
+                                     |  |  |     +--Frullania_incumbens
+                                     |  +--| (100)
+                                     |     +--Frullania_solanderiana
+                                  +--| (100)
+                                  |  |        +--Frullania_appalachiana
+                                  |  |     +--| (96)
+                                  |  |     |  +--Frullania_virginica
+                                  |  |  +--| (85)
+                                  |  |  |  +--Frullania_eboracensis
+                                  |  +--| (100)
+                                  |     |        +--Frullania_azorica
+                                  |     |     +--| (99)
+                                  |     |     |  |  +--Frullania_conistipula
+                                  |     |     |  +**| (81)
+                                  |     |     |     +--Frullania_dilatata
+                                  |     |  +**| (65)
+                                  |     |  |  |  +**Frullania_caucasica
+                                  |     |  |  +--| (94)
+                                  |     |  |     +**Frullania_parvistipula
+                                  |     +--| (75)
+                                  |        +--Frullania_koponenii
+                               +--| (100)
+                               |  +--Frullania_plana
+                  +------------| (100)
+                  |            |                             +--Frullania_aculeata
+                  |            |                          +--| (100)
+                  |            |                          |  +--Frullania_atrata
+                  |            |                       +--| (83)
+                  |            |                       |  +--Frullania_peruviana
+                  |            |                    +--| (90)
+                  |            |                    |  |     +--Frullania_brasiliensis
+                  |            |                    |  |  +--| (98)
+                  |            |                    |  |  |  |  +--Frullania_intumescens
+                  |            |                    |  |  |  +--| (94)
+                  |            |                    |  |  |     +--Frullania_pittieri
+                  |            |                    |  +--| (93)
+                  |            |                    |     +--Frullania_moritziana
+                  |            |                 +--| (100)
+                  |            |                 |  |     +--Frullania_angulata
+                  |            |                 |  |  +--| (99)
+                  |            |                 |  |  |  +--Frullania_longistipula
+                  |            |                 |  +--| (99)
+                  |            |                 |     |     +--Frullania_apicalis
+                  |            |                 |     |  +--| (100)
+                  |            |                 |     |  |  |  +--Frullania_meyeniana
+                  |            |                 |     |  |  +--| (100)
+                  |            |                 |     |  |     +--Frullania_onraedtii
+                  |            |                 |     +--| (98)
+                  |            |                 |        +--Frullania_kunzei
+                  |            |              +--| (99)
+                  |            |              |  +--Frullania_mirabilis
+                  |            |           +--| (63)
+                  |            |           |  |           +--Frullania_apiculata
+                  |            |           |  |        +--| (100)
+                  |            |           |  |        |  |  +--Frullania_serrata
+                  |            |           |  |        |  +--| (100)
+                  |            |           |  |        |     +--Frullania_subdentata
+                  |            |           |  |     +--| (94)
+                  |            |           |  |     |  +--Frullania_vitalii
+                  |            |           |  |  +--| (55)
+                  |            |           |  |  |  |     +--Frullania_gracilis
+                  |            |           |  |  |  |  +--| (100)
+                  |            |           |  |  |  |  |  +--Frullania_sheana
+                  |            |           |  |  |  +--| (99)
+                  |            |           |  |  |     |     +--Frullania_multilacera
+                  |            |           |  |  |     |  +--| (100)
+                  |            |           |  |  |     |  |  +--Frullania_purpurea
+                  |            |           |  |  |     +--| (98)
+                  |            |           |  |  |        +--Frullania_armitiana
+                  |            |           |  +--| (99)
+                  |            |           |     |  +--Frullania_aterrima
+                  |            |           |     +--| (100)
+                  |            |           |        +--Frullania_hattorii
+                  |            |        +--| (62)
+                  |            |        |  |           +--Frullania_congesta
+                  |            |        |  |        +--| (100)
+                  |            |        |  |        |  +--Frullania_ptychantha
+                  |            |        |  |     +--| (100)
+                  |            |        |  |     |  |  +--Frullania_iriomotensis
+                  |            |        |  |     |  +--| (100)
+                  |            |        |  |     |     +--Frullania_repandistipula
+                  |            |        |  |  +**| (68)
+                  |            |        |  |  |  |              +--Frullania_cuencensis
+                  |            |        |  |  |  |           +--| (100)
+                  |            |        |  |  |  |           |  +--Frullania_depressa
+                  |            |        |  |  |  |        +--| (100)
+                  |            |        |  |  |  |        |  |                 +**Frullania_ecklonii
+                  |            |        |  |  |  |        |  |              +--| (100)
+                  |            |        |  |  |  |        |  |              |  +--Frullania_ringens
+                  |            |        |  |  |  |        |  |           +--| (100)
+                  |            |        |  |  |  |        |  |           |  +--Frullania_sphaerocephala
+                  |            |        |  |  |  |        |  |        +**| (88)
+                  |            |        |  |  |  |        |  |        |  +--Frullania_riojaneirensis
+                  |            |        |  |  |  |        |  |     +--| (100)
+                  |            |        |  |  |  |        |  |     |  |  +--Frullania_holostipula
+                  |            |        |  |  |  |        |  |     |  +--| (88)
+                  |            |        |  |  |  |        |  |     |     +--Frullania_obscura
+                  |            |        |  |  |  |        |  |  +--| (47)
+                  |            |        |  |  |  |        |  |  |  +--Frullania_neurota
+                  |            |        |  |  |  |        |  +--| (49)
+                  |            |        |  |  |  |        |     |        +--Frullania_mexicana
+                  |            |        |  |  |  |        |     |     +**| (100)
+                  |            |        |  |  |  |        |     |     |  +--Frullania_tetraptera
+                  |            |        |  |  |  |        |     |  +--| (100)
+                  |            |        |  |  |  |        |     |  |  +--Frullania_pluricarinata
+                  |            |        |  |  |  |        |     +--| (97)
+                  |            |        |  |  |  |        |        +--Frullania_subpyricalycina
+                  |            |        |  |  |  |     +--| (100)
+                  |            |        |  |  |  |     |  +--Frullania_gibbosa
+                  |            |        |  |  |  |  +--| (98)
+                  |            |        |  |  |  |  |  |     +--Frullania_hypoleuca
+                  |            |        |  |  |  |  |  |  +--| (100)
+                  |            |        |  |  |  |  |  |  |  +**Frullania_obcordata
+                  |            |        |  |  |  |  |  +--| (100)
+                  |            |        |  |  |  |  |     +**Frullania_lindenbergii
+                  |            |        |  |  |  +--| (80)
+                  |            |        |  |  |     |        +--Frullania_hamata
+                  |            |        |  |  |     |     +--| (100)
+                  |            |        |  |  |     |     |  +--Frullania_nodulosa
+                  |            |        |  |  |     +-----| (100)
+                  |            |        |  |  |           |     +--Frullania_intermedia
+                  |            |        |  |  |           |  +--| (99)
+                  |            |        |  |  |           |  |  +--Frullania_regularis
+                  |            |        |  |  |           +--| (100)
+                  |            |        |  |  |              +--Frullania_novoguineensis
+                  |            |        |  +--| (86)
+                  |            |        |     |     +--Frullania_grossiclava
+                  |            |        |     |  +--| (100)
+                  |            |        |     |  |  +--Frullania_usambarana
+                  |            |        |     +--| (86)
+                  |            |        |        +--Frullania_trinervis
+                  |            |     +--| (65)
+                  |            |     |  +-----Frullania_gaudichaudii
+                  |            |  +--| (57)
+                  |            |  |  |           +--Frullania_austinii
+                  |            |  |  |        +--| (96)
+                  |            |  |  |        |  +--Frullania_bolanderi
+                  |            |  |  |     +--| (98)
+                  |            |  |  |     |  |     +--Frullania_catalinae
+                  |            |  |  |     |  |  +--| (100)
+                  |            |  |  |     |  |  |  +--Frullania_sabaliana
+                  |            |  |  |     |  +--| (100)
+                  |            |  |  |     |     +--Frullania_stylifera
+                  |            |  |  |  +--| (91)
+                  |            |  |  |  |  |     +--Frullania_cleistostoma
+                  |            |  |  |  |  |  +--| (92)
+                  |            |  |  |  |  |  |  +--Frullania_inflata
+                  |            |  |  |  |  +--| (92)
+                  |            |  |  |  |     +--Frullania_wrightii
+                  |            |  |  +--| (81)
+                  |            |  |     |  +--Frullania_oakesiana
+                  |            |  |     +--| (100)
+                  |            |  |        +--Frullania_takayuensis
+                  |            +--| (79)
+                  |               |              +--Frullania_appendiculata
+                  |               |           +--| (77)
+                  |               |           |  |        +--Frullania_asagrayana
+                  |               |           |  |     +--| (96)
+                  |               |           |  |     |  +--Frullania_nisquallensis
+                  |               |           |  |  +--| (97)
+                  |               |           |  |  |  +--Frullania_tamarisci
+                  |               |           |  +--| (69)
+                  |               |           |     |     +--Frullania_californica
+                  |               |           |     |  +--| (99)
+                  |               |           |     |  |  +--Frullania_chilcootiensis
+                  |               |           |     +--| (68)
+                  |               |           |        +--Frullania_moniliata
+                  |               |        +--| (100)
+                  |               |        |  |           +--Frullania_calcarifera
+                  |               |        |  |        +--| (93)
+                  |               |        |  |        |  +--Frullania_franciscana
+                  |               |        |  |     +**| (64)
+                  |               |        |  |     |  +--Frullania_polysticta
+                  |               |        |  |  +--| (65)
+                  |               |        |  |  |  +--Frullania_caulisequa
+                  |               |        |  +--| (75)
+                  |               |        |     +--Frullania_teneriffae
+                  |               |     +--| (100)
+                  |               |     |  +--Frullania_fragilifolia
+                  |               |  +--| (100)
+                  |               |  |  +--Frullania_microphylla
+                  |               +--| (69)
+                  |                  |                    +--Frullania_chevalieri
+                  |                  |                 +--| (94)
+                  |                  |                 |  |  +**Frullania_rostrata
+                  |                  |                 |  +--| (93)
+                  |                  |                 |     +-------Frullania_scalaris
+                  |                  |              +--| (94)
+                  |                  |              |  |  +--Frullania_junghuhniana
+                  |                  |              |  +--| (94)
+                  |                  |              |     +--Frullania_toropuku
+                  |                  |           +--| (97)
+                  |                  |           |  |     +**Frullania_microscopica
+                  |                  |           |  |  +--| (99)
+                  |                  |           |  |  |  +--Frullania_parhamii
+                  |                  |           |  +--| (99)
+                  |                  |           |     +--Frullania_pseudomeyeniana
+                  |                  |        +--| (99)
+                  |                  |        |  +--Frullania_knightbridgei
+                  |                  |     +--| (66)
+                  |                  |     |  +--Frullania_truncatistyla
+                  |                  |  +--| (67)
+                  |                  |  |  |  +--Frullania_fertilis
+                  |                  |  |  +--| (100)
+                  |                  |  |     +--Frullania_magellanica
+                  |                  +--| (69)
+                  |                     |  +--Frullania_lobulata
+                  |                     +--| (100)
+                  |                        +--Frullania_microcaulis
+       +----------| (100)
+       |          |     +---------------------------------Lejeunea_japonica
+       |          +-----| (100)
+       |                +------------------------Jubula_hutchinsiae
++------| (100)
+|      +-------------Porella_navicularis
+|
+|                   +---------------------------Lepidozia_setigera
++-------------------| (100)
+|                   +-----------------Barbilophozia_lycopodioides
+|
++----------------------------------------------------Aneura_pinguis
+
+Tree in newick format:
+
+((((((((((((Frullania_aberrans:0.0177989429,Frullania_muscicola:0.0112462276)88:0.0024804851,(((Frullania_brittoniae:0.0040083726,(Frullania_taradakensis:0.0085414327,Frullania_usamiensis:0.0049153932)100:0.0011156786)78:0.0005703141,(((Frullania_davurica:0.0027519771,Frullania_jackii:0.0010454810)100:0.0029168713,Frullania_fengyangshanensis:0.0060948813)100:0.0020052438,Frullania_ignatovii:0.0062185611)40:0.0013093332)38:0.0004754580,Frullania_subcaduca:0.0060681959)85:0.0009816789)74:0.0000026945,(((Frullania_amplicrania:0.0036827407,Frullania_pedicellata:0.0000010148)100:0.0049018523,(Frullania_fuscovirens:0.0086967357,Frullania_riparia:0.0110031467)90:0.0005198171)78:0.0034574988,Frullania_fukuzawana:0.0153612376)57:0.0012471741)79:0.0050209178,(((((((Frullania_allanii:0.0000023654,Frullania_plicata:0.0005621690)100:0.0028344266,Frullania_diptera:0.0051536347)91:0.0005618372,Frullania_monocera:0.0043935495)94:0.0007562113,((Frullania_deplanata:0.0000010148,Frullania_scandens:0.0006092335)100:0.0062677468,Frullania_patula:0.0034264955)99:0.0022798199)59:0.0000024929,Frullania_reflexistipula:0.0051331153)83:0.0000027113,((((Frullania_ampullifera:0.0058589901,Frullania_eymae:0.0172454733)96:0.0007443522,(Frullania_echinantha:0.0052954551,Frullania_subnigricaulis:0.0090780721)80:0.0000022507)100:0.0065633594,(Frullania_anderssonii:0.0163323818,Frullania_spinifera:0.0080394272)64:0.0002371175)66:0.0010052648,((Frullania_ericoides:0.0040029672,(Frullania_howeana:0.0068185171,Frullania_pycnantha:0.0067458267)98:0.0018563948)85:0.0011192999,(Frullania_falciloba:0.0022523652,((Frullania_nicholsonii:0.0000010148,Frullania_squarrosula:0.0000010148)100:0.0033927839,Frullania_vittiana:0.0016958440)91:0.0000020860)99:0.0028045817)69:0.0005823821)92:0.0011252997)97:0.0008906578,(Frullania_ferdinandi-muelleri:0.0072818785,Frullania_orientalis:0.0066428750)99:0.0018233295)96:0.0023894423)77:0.0016866201,(Frullania_diversitexta:0.0246272920,Frullania_nepalensis:0.0203767600)74:0.0008900538)100:0.0007973462,((((Frullania_anomala:0.0111463720,Frullania_glomerata:0.0187442319)100:0.0033758863,(((Frullania_baladina:0.0005490870,Frullania_fulfordiae:0.0036588609)100:0.0011093177,Frullania_subincumbens:0.0068309389)81:0.0000020170,(Frullania_obscurifolia:0.0033969690,Frullania_probosciphora:0.0045431216)79:0.0005262590)97:0.0011792730)95:0.0008414266,(Frullania_fugax:0.0053529042,Frullania_incumbens:0.0045264056)80:0.0023395413)99:0.0016290586,Frullania_solanderiana:0.0091809551)100:0.0047000596)99:0.0018326492,(((Frullania_appalachiana:0.0044797954,Frullania_virginica:0.0058055537)96:0.0037317648,Frullania_eboracensis:0.0085933884)85:0.0009711985,(((Frullania_azorica:0.0101955537,(Frullania_conistipula:0.0017486697,Frullania_dilatata:0.0035288003)81:0.0000022219)99:0.0030543267,(Frullania_caucasica:0.0000022296,Frullania_parvistipula:0.0000026964)94:0.0016844015)65:0.0000022558,Frullania_koponenii:0.0034281646)75:0.0010929891)100:0.0095888229)100:0.0009957184,Frullania_plana:0.0131074798)100:0.0103448881,((((((((((Frullania_aculeata:0.0057289150,Frullania_atrata:0.0012790351)100:0.0032657212,Frullania_peruviana:0.0179891353)83:0.0005993778,((Frullania_brasiliensis:0.0114810656,(Frullania_intumescens:0.0042707723,Frullania_pittieri:0.0102047350)94:0.0010324886)98:0.0015014750,Frullania_moritziana:0.0062163130)93:0.0012018428)90:0.0021743325,((Frullania_angulata:0.0041408856,Frullania_longistipula:0.0051575543)99:0.0066000519,((Frullania_apicalis:0.0079169004,(Frullania_meyeniana:0.0042074551,Frullania_onraedtii:0.0013478191)100:0.0031742333)100:0.0083228360,Frullania_kunzei:0.0157084901)98:0.0031063296)99:0.0027060642)100:0.0165837933,Frullania_mirabilis:0.0130740962)99:0.0108392419,((((Frullania_apiculata:0.0065512257,(Frullania_serrata:0.0021699041,Frullania_subdentata:0.0009971102)100:0.0024710903)100:0.0049615861,Frullania_vitalii:0.0143555033)94:0.0019476552,((Frullania_gracilis:0.0015820322,Frullania_sheana:0.0052975094)100:0.0101871264,((Frullania_multilacera:0.0106167143,Frullania_purpurea:0.0159303710)100:0.0034696192,Frullania_armitiana:0.0155584202)98:0.0008336070)99:0.0110972538)55:0.0005613221,(Frullania_aterrima:0.0163421666,Frullania_hattorii:0.0075629877)100:0.0046514116)99:0.0204633655)63:0.0041131263,((((Frullania_congesta:0.0076395494,Frullania_ptychantha:0.0170496437)100:0.0052777926,(Frullania_iriomotensis:0.0082620185,Frullania_repandistipula:0.0047157846)100:0.0120262340)100:0.0078840980,(((((Frullania_cuencensis:0.0037784178,Frullania_depressa:0.0040032265)100:0.0020819108,((((((Frullania_ecklonii:0.0000010148,Frullania_ringens:0.0006169803)100:0.0005697292,Frullania_sphaerocephala:0.0006227687)100:0.0058676293,Frullania_riojaneirensis:0.0122658028)88:0.0003366787,(Frullania_holostipula:0.0050486732,Frullania_obscura:0.0047394656)88:0.0021073793)100:0.0084948026,Frullania_neurota:0.0112314984)47:0.0015594137,(((Frullania_mexicana:0.0011989272,Frullania_tetraptera:0.0026151784)100:0.0002986082,Frullania_pluricarinata:0.0077855588)100:0.0044161046,Frullania_subpyricalycina:0.0138153197)97:0.0009469569)49:0.0018145662)100:0.0101806071,Frullania_gibbosa:0.0147567460)100:0.0072433694,((Frullania_hypoleuca:0.0027000747,Frullania_obcordata:0.0000010148)100:0.0022850578,Frullania_lindenbergii:0.0000020534)100:0.0239015197)98:0.0035011770,((Frullania_hamata:0.0112054509,Frullania_nodulosa:0.0165127964)100:0.0077097833,((Frullania_intermedia:0.0095633991,Frullania_regularis:0.0162384164)99:0.0026489874,Frullania_novoguineensis:0.0084607108)100:0.0110769272)100:0.0440950997)80:0.0015781183)68:0.0000024367,((Frullania_grossiclava:0.0102531712,Frullania_usambarana:0.0085079559)100:0.0171296497,Frullania_trinervis:0.0185426953)86:0.0019688805)86:0.0033207405)62:0.0008742670,Frullania_gaudichaudii:0.0415300921)65:0.0010729774,((((Frullania_austinii:0.0087676570,Frullania_bolanderi:0.0041905179)96:0.0011260040,((Frullania_catalinae:0.0020950018,Frullania_sabaliana:0.0092813634)100:0.0018437138,Frullania_stylifera:0.0055958494)100:0.0043026457)98:0.0019956197,((Frullania_cleistostoma:0.0075533645,Frullania_inflata:0.0205230416)92:0.0046000594,Frullania_wrightii:0.0047751124)92:0.0013976687)91:0.0056542947,(Frullania_oakesiana:0.0060085596,Frullania_takayuensis:0.0019078009)100:0.0124417215)81:0.0027052503)57:0.0118708274,(((((Frullania_appendiculata:0.0012780237,(((Frullania_asagrayana:0.0061457633,Frullania_nisquallensis:0.0028212035)96:0.0018367997,Frullania_tamarisci:0.0040183769)97:0.0018071997,((Frullania_californica:0.0052752884,Frullania_chilcootiensis:0.0007913939)99:0.0013643907,Frullania_moniliata:0.0090877944)68:0.0004386710)69:0.0012681058)77:0.0026915818,((((Frullania_calcarifera:0.0053292573,Frullania_franciscana:0.0052976255)93:0.0018883546,Frullania_polysticta:0.0033708041)64:0.0000025287,Frullania_caulisequa:0.0097609327)65:0.0004183068,Frullania_teneriffae:0.0080057762)75:0.0003829888)100:0.0066666366,Frullania_fragilifolia:0.0114957166)100:0.0036908167,Frullania_microphylla:0.0113773316)100:0.0145033470,(((((((Frullania_chevalieri:0.0024832739,(Frullania_rostrata:0.0000024673,Frullania_scalaris:0.0559829128)93:0.0045724282)94:0.0020534924,(Frullania_junghuhniana:0.0117783906,Frullania_toropuku:0.0086843439)94:0.0033471087)94:0.0015204778,((Frullania_microscopica:0.0000020446,Frullania_parhamii:0.0020370992)99:0.0063190553,Frullania_pseudomeyeniana:0.0032080959)99:0.0049175148)97:0.0052552554,Frullania_knightbridgei:0.0073157345)99:0.0030856751,Frullania_truncatistyla:0.0200719061)66:0.0057701849,(Frullania_fertilis:0.0057532309,Frullania_magellanica:0.0063107646)100:0.0091729372)67:0.0025336769,(Frullania_lobulata:0.0174693039,Frullania_microcaulis:0.0155502651)100:0.0085276931)69:0.0047474119)69:0.0008663125)79:0.0025255578)100:0.0884833955,(Lejeunea_japonica:0.2331944432,Jubula_hutchinsiae:0.1707611418)100:0.0413588241)100:0.0783931248,Porella_navicularis:0.0956862133)100:0.0523792791,(Lepidozia_setigera:0.1902220573,Barbilophozia_lycopodioides:0.1244021434)100:0.1389322417,Aneura_pinguis:0.3620141474);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -26496.860593
+Robinson-Foulds distance between ML tree and consensus tree: 8
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                                       +--Frullania_aberrans
+                                                    +--| (88)
+                                                    |  +--Frullania_muscicola
+                                                 +--| (74)
+                                                 |  |     +--Frullania_brittoniae
+                                                 |  |  +--| (78)
+                                                 |  |  |  |  +--Frullania_taradakensis
+                                                 |  |  |  +--| (100)
+                                                 |  |  |     +--Frullania_usamiensis
+                                                 |  +--| (85)
+                                                 |     |           +--Frullania_davurica
+                                                 |     |        +--| (100)
+                                                 |     |        |  +--Frullania_jackii
+                                                 |     |     +--| (100)
+                                                 |     |     |  +--Frullania_fengyangshanensis
+                                                 |     |  +--| (52)
+                                                 |     |  |  +--Frullania_subcaduca
+                                                 |     +--| (38)
+                                                 |        +--Frullania_ignatovii
+                                              +--| (79)
+                                              |  |        +--Frullania_amplicrania
+                                              |  |     +--| (100)
+                                              |  |     |  +--Frullania_pedicellata
+                                              |  |  +--| (78)
+                                              |  |  |  |  +--Frullania_fuscovirens
+                                              |  |  |  +--| (90)
+                                              |  |  |     +--Frullania_riparia
+                                              |  +--| (57)
+                                              |     +--Frullania_fukuzawana
+                                           +--| (77)
+                                           |  |                    +--Frullania_allanii
+                                           |  |                 +--| (100)
+                                           |  |                 |  +--Frullania_plicata
+                                           |  |              +--| (91)
+                                           |  |              |  +--Frullania_diptera
+                                           |  |           +--| (94)
+                                           |  |           |  +--Frullania_monocera
+                                           |  |        +--| (59)
+                                           |  |        |  |     +--Frullania_deplanata
+                                           |  |        |  |  +--| (100)
+                                           |  |        |  |  |  +--Frullania_scandens
+                                           |  |        |  +--| (99)
+                                           |  |        |     +--Frullania_patula
+                                           |  |     +--| (83)
+                                           |  |     |  +--Frullania_reflexistipula
+                                           |  |  +--| (97)
+                                           |  |  |  |           +--Frullania_ampullifera
+                                           |  |  |  |        +--| (96)
+                                           |  |  |  |        |  +--Frullania_eymae
+                                           |  |  |  |     +--| (100)
+                                           |  |  |  |     |  |  +--Frullania_echinantha
+                                           |  |  |  |     |  +--| (80)
+                                           |  |  |  |     |     +--Frullania_subnigricaulis
+                                           |  |  |  |  +--| (66)
+                                           |  |  |  |  |  |  +--Frullania_anderssonii
+                                           |  |  |  |  |  +--| (64)
+                                           |  |  |  |  |     +--Frullania_spinifera
+                                           |  |  |  +--| (92)
+                                           |  |  |     |     +--Frullania_ericoides
+                                           |  |  |     |  +--| (85)
+                                           |  |  |     |  |  |  +--Frullania_howeana
+                                           |  |  |     |  |  +--| (98)
+                                           |  |  |     |  |     +--Frullania_pycnantha
+                                           |  |  |     +--| (69)
+                                           |  |  |        |  +--Frullania_falciloba
+                                           |  |  |        +--| (99)
+                                           |  |  |           |     +--Frullania_nicholsonii
+                                           |  |  |           |  +--| (100)
+                                           |  |  |           |  |  +--Frullania_squarrosula
+                                           |  |  |           +--| (91)
+                                           |  |  |              +--Frullania_vittiana
+                                           |  +--| (96)
+                                           |     |  +--Frullania_ferdinandi-muelleri
+                                           |     +--| (99)
+                                           |        +--Frullania_orientalis
+                                        +--| (100)
+                                        |  |  +--Frullania_diversitexta
+                                        |  +--| (74)
+                                        |     +--Frullania_nepalensis
+                                     +--| (99)
+                                     |  |           +--Frullania_anomala
+                                     |  |        +--| (100)
+                                     |  |        |  +--Frullania_glomerata
+                                     |  |     +--| (95)
+                                     |  |     |  |        +--Frullania_baladina
+                                     |  |     |  |     +--| (100)
+                                     |  |     |  |     |  +--Frullania_fulfordiae
+                                     |  |     |  |  +--| (81)
+                                     |  |     |  |  |  +--Frullania_subincumbens
+                                     |  |     |  +--| (97)
+                                     |  |     |     |  +--Frullania_obscurifolia
+                                     |  |     |     +--| (79)
+                                     |  |     |        +--Frullania_probosciphora
+                                     |  |  +--| (99)
+                                     |  |  |  |  +--Frullania_fugax
+                                     |  |  |  +--| (80)
+                                     |  |  |     +--Frullania_incumbens
+                                     |  +--| (100)
+                                     |     +--Frullania_solanderiana
+                                  +--| (100)
+                                  |  |        +--Frullania_appalachiana
+                                  |  |     +--| (96)
+                                  |  |     |  +--Frullania_virginica
+                                  |  |  +--| (85)
+                                  |  |  |  +--Frullania_eboracensis
+                                  |  +--| (100)
+                                  |     |        +--Frullania_azorica
+                                  |     |     +--| (99)
+                                  |     |     |  |  +--Frullania_conistipula
+                                  |     |     |  +--| (81)
+                                  |     |     |     +--Frullania_dilatata
+                                  |     |  +--| (65)
+                                  |     |  |  |  +--Frullania_caucasica
+                                  |     |  |  +--| (94)
+                                  |     |  |     +--Frullania_parvistipula
+                                  |     +--| (75)
+                                  |        +--Frullania_koponenii
+                               +--| (100)
+                               |  +--Frullania_plana
+                  +------------| (100)
+                  |            |                             +--Frullania_aculeata
+                  |            |                          +--| (100)
+                  |            |                          |  +--Frullania_atrata
+                  |            |                       +--| (83)
+                  |            |                       |  +--Frullania_peruviana
+                  |            |                    +--| (90)
+                  |            |                    |  |     +--Frullania_brasiliensis
+                  |            |                    |  |  +--| (98)
+                  |            |                    |  |  |  |  +--Frullania_intumescens
+                  |            |                    |  |  |  +--| (94)
+                  |            |                    |  |  |     +--Frullania_pittieri
+                  |            |                    |  +--| (93)
+                  |            |                    |     +--Frullania_moritziana
+                  |            |                 +--| (100)
+                  |            |                 |  |     +--Frullania_angulata
+                  |            |                 |  |  +--| (99)
+                  |            |                 |  |  |  +--Frullania_longistipula
+                  |            |                 |  +--| (99)
+                  |            |                 |     |     +--Frullania_apicalis
+                  |            |                 |     |  +--| (100)
+                  |            |                 |     |  |  |  +--Frullania_meyeniana
+                  |            |                 |     |  |  +--| (100)
+                  |            |                 |     |  |     +--Frullania_onraedtii
+                  |            |                 |     +--| (98)
+                  |            |                 |        +--Frullania_kunzei
+                  |            |              +--| (99)
+                  |            |              |  +--Frullania_mirabilis
+                  |            |           +--| (63)
+                  |            |           |  |           +--Frullania_apiculata
+                  |            |           |  |        +--| (100)
+                  |            |           |  |        |  |  +--Frullania_serrata
+                  |            |           |  |        |  +--| (100)
+                  |            |           |  |        |     +--Frullania_subdentata
+                  |            |           |  |     +--| (94)
+                  |            |           |  |     |  +--Frullania_vitalii
+                  |            |           |  |  +--| (55)
+                  |            |           |  |  |  |     +--Frullania_gracilis
+                  |            |           |  |  |  |  +--| (100)
+                  |            |           |  |  |  |  |  +--Frullania_sheana
+                  |            |           |  |  |  +--| (99)
+                  |            |           |  |  |     |     +--Frullania_multilacera
+                  |            |           |  |  |     |  +--| (100)
+                  |            |           |  |  |     |  |  +--Frullania_purpurea
+                  |            |           |  |  |     +--| (98)
+                  |            |           |  |  |        +--Frullania_armitiana
+                  |            |           |  +--| (99)
+                  |            |           |     |  +--Frullania_aterrima
+                  |            |           |     +--| (100)
+                  |            |           |        +--Frullania_hattorii
+                  |            |        +--| (62)
+                  |            |        |  |           +--Frullania_congesta
+                  |            |        |  |        +--| (100)
+                  |            |        |  |        |  +--Frullania_ptychantha
+                  |            |        |  |     +--| (100)
+                  |            |        |  |     |  |  +--Frullania_iriomotensis
+                  |            |        |  |     |  +--| (100)
+                  |            |        |  |     |     +--Frullania_repandistipula
+                  |            |        |  |  +--| (68)
+                  |            |        |  |  |  |                 +--Frullania_cuencensis
+                  |            |        |  |  |  |              +--| (100)
+                  |            |        |  |  |  |              |  +--Frullania_depressa
+                  |            |        |  |  |  |           +--| (50)
+                  |            |        |  |  |  |           |  |           +--Frullania_mexicana
+                  |            |        |  |  |  |           |  |        +--| (100)
+                  |            |        |  |  |  |           |  |        |  +--Frullania_tetraptera
+                  |            |        |  |  |  |           |  |     +--| (100)
+                  |            |        |  |  |  |           |  |     |  +--Frullania_pluricarinata
+                  |            |        |  |  |  |           |  |  +--| (97)
+                  |            |        |  |  |  |           |  |  |  +--Frullania_subpyricalycina
+                  |            |        |  |  |  |           |  +--| (51)
+                  |            |        |  |  |  |           |     +--Frullania_neurota
+                  |            |        |  |  |  |        +--| (100)
+                  |            |        |  |  |  |        |  |           +--Frullania_ecklonii
+                  |            |        |  |  |  |        |  |        +--| (100)
+                  |            |        |  |  |  |        |  |        |  +--Frullania_ringens
+                  |            |        |  |  |  |        |  |     +--| (100)
+                  |            |        |  |  |  |        |  |     |  +--Frullania_sphaerocephala
+                  |            |        |  |  |  |        |  |  +--| (88)
+                  |            |        |  |  |  |        |  |  |  +--Frullania_riojaneirensis
+                  |            |        |  |  |  |        |  +--| (100)
+                  |            |        |  |  |  |        |     |  +--Frullania_holostipula
+                  |            |        |  |  |  |        |     +--| (88)
+                  |            |        |  |  |  |        |        +--Frullania_obscura
+                  |            |        |  |  |  |     +--| (100)
+                  |            |        |  |  |  |     |  +--Frullania_gibbosa
+                  |            |        |  |  |  |  +--| (98)
+                  |            |        |  |  |  |  |  |     +--Frullania_hypoleuca
+                  |            |        |  |  |  |  |  |  +--| (100)
+                  |            |        |  |  |  |  |  |  |  +--Frullania_obcordata
+                  |            |        |  |  |  |  |  +--| (100)
+                  |            |        |  |  |  |  |     +--Frullania_lindenbergii
+                  |            |        |  |  |  +--| (80)
+                  |            |        |  |  |     |        +--Frullania_hamata
+                  |            |        |  |  |     |     +--| (100)
+                  |            |        |  |  |     |     |  +--Frullania_nodulosa
+                  |            |        |  |  |     +-----| (100)
+                  |            |        |  |  |           |     +--Frullania_intermedia
+                  |            |        |  |  |           |  +--| (99)
+                  |            |        |  |  |           |  |  +--Frullania_regularis
+                  |            |        |  |  |           +--| (100)
+                  |            |        |  |  |              +--Frullania_novoguineensis
+                  |            |        |  +--| (86)
+                  |            |        |     |     +--Frullania_grossiclava
+                  |            |        |     |  +--| (100)
+                  |            |        |     |  |  +--Frullania_usambarana
+                  |            |        |     +--| (86)
+                  |            |        |        +--Frullania_trinervis
+                  |            |     +--| (65)
+                  |            |     |  +-----Frullania_gaudichaudii
+                  |            |  +--| (57)
+                  |            |  |  |           +--Frullania_austinii
+                  |            |  |  |        +--| (96)
+                  |            |  |  |        |  +--Frullania_bolanderi
+                  |            |  |  |     +--| (98)
+                  |            |  |  |     |  |     +--Frullania_catalinae
+                  |            |  |  |     |  |  +--| (100)
+                  |            |  |  |     |  |  |  +--Frullania_sabaliana
+                  |            |  |  |     |  +--| (100)
+                  |            |  |  |     |     +--Frullania_stylifera
+                  |            |  |  |  +--| (91)
+                  |            |  |  |  |  |     +--Frullania_cleistostoma
+                  |            |  |  |  |  |  +--| (92)
+                  |            |  |  |  |  |  |  +--Frullania_inflata
+                  |            |  |  |  |  +--| (92)
+                  |            |  |  |  |     +--Frullania_wrightii
+                  |            |  |  +--| (81)
+                  |            |  |     |  +--Frullania_oakesiana
+                  |            |  |     +--| (100)
+                  |            |  |        +--Frullania_takayuensis
+                  |            +--| (79)
+                  |               |              +--Frullania_appendiculata
+                  |               |           +--| (77)
+                  |               |           |  |        +--Frullania_asagrayana
+                  |               |           |  |     +--| (96)
+                  |               |           |  |     |  +--Frullania_nisquallensis
+                  |               |           |  |  +--| (97)
+                  |               |           |  |  |  +--Frullania_tamarisci
+                  |               |           |  +--| (69)
+                  |               |           |     |     +--Frullania_californica
+                  |               |           |     |  +--| (99)
+                  |               |           |     |  |  +--Frullania_chilcootiensis
+                  |               |           |     +--| (68)
+                  |               |           |        +--Frullania_moniliata
+                  |               |        +--| (100)
+                  |               |        |  |           +--Frullania_calcarifera
+                  |               |        |  |        +--| (93)
+                  |               |        |  |        |  +--Frullania_franciscana
+                  |               |        |  |     +--| (64)
+                  |               |        |  |     |  +--Frullania_polysticta
+                  |               |        |  |  +--| (65)
+                  |               |        |  |  |  +--Frullania_caulisequa
+                  |               |        |  +--| (75)
+                  |               |        |     +--Frullania_teneriffae
+                  |               |     +--| (100)
+                  |               |     |  +--Frullania_fragilifolia
+                  |               |  +--| (100)
+                  |               |  |  +--Frullania_microphylla
+                  |               +--| (69)
+                  |                  |                    +--Frullania_chevalieri
+                  |                  |                 +--| (94)
+                  |                  |                 |  |  +--Frullania_rostrata
+                  |                  |                 |  +--| (93)
+                  |                  |                 |     +-------Frullania_scalaris
+                  |                  |              +--| (94)
+                  |                  |              |  |  +--Frullania_junghuhniana
+                  |                  |              |  +--| (94)
+                  |                  |              |     +--Frullania_toropuku
+                  |                  |           +--| (97)
+                  |                  |           |  |     +--Frullania_microscopica
+                  |                  |           |  |  +--| (99)
+                  |                  |           |  |  |  +--Frullania_parhamii
+                  |                  |           |  +--| (99)
+                  |                  |           |     +--Frullania_pseudomeyeniana
+                  |                  |        +--| (99)
+                  |                  |        |  +--Frullania_knightbridgei
+                  |                  |     +--| (66)
+                  |                  |     |  +--Frullania_truncatistyla
+                  |                  |  +--| (67)
+                  |                  |  |  |  +--Frullania_fertilis
+                  |                  |  |  +--| (100)
+                  |                  |  |     +--Frullania_magellanica
+                  |                  +--| (69)
+                  |                     |  +--Frullania_lobulata
+                  |                     +--| (100)
+                  |                        +--Frullania_microcaulis
+       +----------| (100)
+       |          |     +---------------------------------Lejeunea_japonica
+       |          +-----| (100)
+       |                +------------------------Jubula_hutchinsiae
++------| (100)
+|      +-------------Porella_navicularis
+|
+|                   +---------------------------Lepidozia_setigera
++-------------------| (100)
+|                   +-----------------Barbilophozia_lycopodioides
+|
++----------------------------------------------------Aneura_pinguis
+
+
+Consensus tree in newick format: 
+
+((((((((((((Frullania_aberrans:0.0178410255,Frullania_muscicola:0.0112461187)88:0.0025266013,((Frullania_brittoniae:0.0040621275,(Frullania_taradakensis:0.0085450220,Frullania_usamiensis:0.0049149310)100:0.0010516771)78:0.0007049772,((((Frullania_davurica:0.0027516423,Frullania_jackii:0.0010551780)100:0.0026914138,Frullania_fengyangshanensis:0.0060739989)100:0.0020367649,Frullania_subcaduca:0.0057732395)52:0.0003213538,Frullania_ignatovii:0.0062244809)38:0.0013437622)85:0.0013132232)74:0.0000241845,(((Frullania_amplicrania:0.0037068286,Frullania_pedicellata:0.0000027410)100:0.0048039145,(Frullania_fuscovirens:0.0087030553,Frullania_riparia:0.0110052591)90:0.0005974249)78:0.0034478971,Frullania_fukuzawana:0.0152793749)57:0.0012526797)79:0.0049654786,(((((((Frullania_allanii:0.0000021020,Frullania_plicata:0.0005627828)100:0.0028365721,Frullania_diptera:0.0051552841)91:0.0005622330,Frullania_monocera:0.0043952158)94:0.0007564513,((Frullania_deplanata:0.0000021020,Frullania_scandens:0.0006104034)100:0.0062709761,Frullania_patula:0.0034288366)99:0.0022809836)59:0.0000021020,Frullania_reflexistipula:0.0051347244)83:0.0000029677,((((Frullania_ampullifera:0.0058605955,Frullania_eymae:0.0172514683)96:0.0007434519,(Frullania_echinantha:0.0052968335,Frullania_subnigricaulis:0.0090740996)80:0.0000027157)100:0.0065669412,(Frullania_anderssonii:0.0162911115,Frullania_spinifera:0.0079977854)64:0.0002835183)66:0.0010033964,((Frullania_ericoides:0.0040051397,(Frullania_howeana:0.0068181826,Frullania_pycnantha:0.0067427392)98:0.0018648198)85:0.0011194581,(Frullania_falciloba:0.0022533382,((Frullania_nicholsonii:0.0000021020,Frullania_squarrosula:0.0000021020)100:0.0033943513,Frullania_vittiana:0.0016971050)91:0.0000021020)99:0.0028068457)69:0.0005829649)92:0.0011257669)97:0.0008941081,(Frullania_ferdinandi-muelleri:0.0072848526,Frullania_orientalis:0.0066477145)99:0.0018230582)96:0.0023912696)77:0.0016882348,(Frullania_diversitexta:0.0246561104,Frullania_nepalensis:0.0203846219)74:0.0008875160)100:0.0007977865,((((Frullania_anomala:0.0111520115,Frullania_glomerata:0.0187540744)100:0.0033780028,(((Frullania_baladina:0.0005496402,Frullania_fulfordiae:0.0036586504)100:0.0011093060,Frullania_subincumbens:0.0068349157)81:0.0000021020,(Frullania_obscurifolia:0.0033987944,Frullania_probosciphora:0.0045458799)79:0.0005267090)97:0.0011801782)95:0.0008423148,(Frullania_fugax:0.0053558053,Frullania_incumbens:0.0045291789)80:0.0023410215)99:0.0016292919,Frullania_solanderiana:0.0091866636)100:0.0047042588)99:0.0018343491,(((Frullania_appalachiana:0.0044831599,Frullania_virginica:0.0058117951)96:0.0037343286,Frullania_eboracensis:0.0085985438)85:0.0009727555,(((Frullania_azorica:0.0102009644,(Frullania_conistipula:0.0017512619,Frullania_dilatata:0.0035313570)81:0.0000023860)99:0.0030572718,(Frullania_caucasica:0.0000021725,Frullania_parvistipula:0.0000024224)94:0.0016860525)65:0.0000024894,Frullania_koponenii:0.0034322825)75:0.0010929975)100:0.0096013371)100:0.0009959328,Frullania_plana:0.0131018940)100:0.0103459318,((((((((((Frullania_aculeata:0.0057336239,Frullania_atrata:0.0012801691)100:0.0032670637,Frullania_peruviana:0.0180033407)83:0.0006001765,((Frullania_brasiliensis:0.0114932230,(Frullania_intumescens:0.0042733958,Frullania_pittieri:0.0102133773)94:0.0010326429)98:0.0015024501,Frullania_moritziana:0.0062221278)93:0.0012041081)90:0.0021743536,((Frullania_angulata:0.0041422721,Frullania_longistipula:0.0051543462)99:0.0066014320,((Frullania_apicalis:0.0079064542,(Frullania_meyeniana:0.0042110666,Frullania_onraedtii:0.0013489363)100:0.0032008455)100:0.0083110973,Frullania_kunzei:0.0157234853)98:0.0031016325)99:0.0027165295)100:0.0165942613,Frullania_mirabilis:0.0130836526)99:0.0108181294,((((Frullania_apiculata:0.0065574272,(Frullania_serrata:0.0021714998,Frullania_subdentata:0.0009972079)100:0.0024730643)100:0.0049663491,Frullania_vitalii:0.0143659371)94:0.0019490373,((Frullania_gracilis:0.0015838757,Frullania_sheana:0.0053021828)100:0.0101950777,((Frullania_multilacera:0.0106267891,Frullania_purpurea:0.0159419458)100:0.0034730672,Frullania_armitiana:0.0155567570)98:0.0008339691)99:0.0111051255)55:0.0005626677,(Frullania_aterrima:0.0163535721,Frullania_hattorii:0.0075700963)100:0.0046543333)99:0.0204538702)63:0.0041404821,((((Frullania_congesta:0.0076644815,Frullania_ptychantha:0.0170374395)100:0.0052801597,(Frullania_iriomotensis:0.0082434196,Frullania_repandistipula:0.0047346807)100:0.0120302334)100:0.0078875389,((((((Frullania_cuencensis:0.0036661265,Frullania_depressa:0.0040865357)100:0.0023218421,((((Frullania_mexicana:0.0011994480,Frullania_tetraptera:0.0026118699)100:0.0002800306,Frullania_pluricarinata:0.0078109762)100:0.0045667414,Frullania_subpyricalycina:0.0138183840)97:0.0007417552,Frullania_neurota:0.0125192843)51:0.0016763488)50:0.0012026933,((((Frullania_ecklonii:0.0000021020,Frullania_ringens:0.0006174018)100:0.0005704342,Frullania_sphaerocephala:0.0006229938)100:0.0053767322,Frullania_riojaneirensis:0.0129040003)88:0.0003807282,(Frullania_holostipula:0.0056652759,Frullania_obscura:0.0040031735)88:0.0020708623)100:0.0086828841)100:0.0093946118,Frullania_gibbosa:0.0140389716)100:0.0075730004,((Frullania_hypoleuca:0.0027046924,Frullania_obcordata:0.0000029823)100:0.0022894239,Frullania_lindenbergii:0.0000029823)100:0.0239298873)98:0.0034166885,((Frullania_hamata:0.0112353876,Frullania_nodulosa:0.0165023655)100:0.0077130327,((Frullania_intermedia:0.0095717965,Frullania_regularis:0.0162397526)99:0.0026486002,Frullania_novoguineensis:0.0084609514)100:0.0110762500)100:0.0440162438)80:0.0016933412)68:0.0000025996,((Frullania_grossiclava:0.0102608086,Frullania_usambarana:0.0085111608)100:0.0171093452,Frullania_trinervis:0.0185781894)86:0.0019707340)86:0.0033193274)62:0.0008691944,Frullania_gaudichaudii:0.0415331760)65:0.0010663462,((((Frullania_austinii:0.0087747358,Frullania_bolanderi:0.0041935270)96:0.0011252872,((Frullania_catalinae:0.0020976425,Frullania_sabaliana:0.0092921262)100:0.0018463097,Frullania_stylifera:0.0056024944)100:0.0043103606)98:0.0019973715,((Frullania_cleistostoma:0.0075572345,Frullania_inflata:0.0205451005)92:0.0046027202,Frullania_wrightii:0.0047846414)92:0.0013992713)91:0.0056660964,(Frullania_oakesiana:0.0060131947,Frullania_takayuensis:0.0019172095)100:0.0124382398)81:0.0027054076)57:0.0118447729,(((((Frullania_appendiculata:0.0012794678,(((Frullania_asagrayana:0.0061490950,Frullania_nisquallensis:0.0028219889)96:0.0018373881,Frullania_tamarisci:0.0040182366)97:0.0018078194,((Frullania_californica:0.0052764771,Frullania_chilcootiensis:0.0007916407)99:0.0013649485,Frullania_moniliata:0.0090915317)68:0.0004395714)69:0.0012693602)77:0.0026933966,((((Frullania_calcarifera:0.0053348908,Frullania_franciscana:0.0052993459)93:0.0018893531,Frullania_polysticta:0.0033732767)64:0.0000352163,Frullania_caulisequa:0.0097563061)65:0.0003776492,Frullania_teneriffae:0.0080075985)75:0.0003827576)100:0.0066683483,Frullania_fragilifolia:0.0114979858)100:0.0036954282,Frullania_microphylla:0.0113782412)100:0.0145084413,(((((((Frullania_chevalieri:0.0024871587,(Frullania_rostrata:0.0000020507,Frullania_scalaris:0.0559968938)93:0.0045779441)94:0.0020566163,(Frullania_junghuhniana:0.0118164364,Frullania_toropuku:0.0087135012)94:0.0033600529)94:0.0015214186,((Frullania_microscopica:0.0000024191,Frullania_parhamii:0.0020403871)99:0.0063268826,Frullania_pseudomeyeniana:0.0032197917)99:0.0049252548)97:0.0052598390,Frullania_knightbridgei:0.0073289392)99:0.0030884701,Frullania_truncatistyla:0.0200742653)66:0.0057821251,(Frullania_fertilis:0.0057629321,Frullania_magellanica:0.0063203917)100:0.0091831512)67:0.0025311828,(Frullania_lobulata:0.0174900171,Frullania_microcaulis:0.0155674918)100:0.0085382563)69:0.0047524074)69:0.0008654663)79:0.0025274753)100:0.0885508353,(Lejeunea_japonica:0.2330814126,Jubula_hutchinsiae:0.1706665508)100:0.0413078572)100:0.0784224634,Porella_navicularis:0.0954721758)100:0.0523043771,(Lepidozia_setigera:0.1899437043,Barbilophozia_lycopodioides:0.1241344368)100:0.1387032209,Aneura_pinguis:0.3615888222);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 18:55:02 2026
+Total CPU time used: 571.752686 seconds (0h:9m:31s)
+Total wall-clock time used: 582.914315 seconds (0h:9m:42s)
+

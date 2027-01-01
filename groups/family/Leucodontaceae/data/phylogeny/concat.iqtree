@@ -1,0 +1,234 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 21 taxa with 3 partitions and 2276 total sites (50.3536% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	19	576	230	64	386	386	ITS.fasta
+   2	DNA	6	1183	50	9	1126	1126	RBCL.fasta
+   3	DNA	11	517	47	7	466	466	RPS4.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: HKY+F+G4:ITS.fasta,TN+F:RBCL.fasta,TPM2u+F+G4:RPS4.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  HKY+F+G4          -2247.383    4506.767 + 3.04e-314    4506.915 + 3.23e-314    4532.904 + 1.48e-323
+   2  TN+F              -2023.318    4058.636 + 3.04e-314    4058.707 + 3.23e-314    4089.090 + 1.48e-323
+   3  TPM2u+F+G4        -1024.581    2063.162 + 3.04e-314    2063.382 + 3.23e-314    2092.898 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  HKY+F+G4       2.8023  HKY{2.17513}+F{0.202609,0.289781,0.297546,0.210063}+G4{0.446506}
+   2  TN+F           0.3122  TN{2.0406,7.37428}+F{0.264119,0.194315,0.243617,0.297949}
+   3  TPM2u+F+G4     0.5657  TPM2u{0.144487,6.50398}+F{0.337296,0.155232,0.15701,0.350462}+G4{0.238524}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -5294.1832 (s.e. 115.4341)
+Unconstrained log-likelihood (without tree): -5831.5060
+Number of free parameters (#branches + #model parameters): 57
+Akaike information criterion (AIC) score: 10702.3665
+Corrected Akaike information criterion (AICc) score: 10705.3475
+Bayesian information criterion (BIC) score: 11028.9864
+
+Marginal log-likelihood of the tree: -6983.5365
+Marginal Akaike information criterion (mAIC) score: 14081.0730
+
+Total tree length (sum of branch lengths): 0.2816
+Sum of internal branch lengths: 0.0400 (14.2211% of tree length)
+
+WARNING: 4 near-zero internal branches (<0.0004) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Brachythecium_rutabulum' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+      +-------------------------------Dozya_japonica
+   +--| (37)
+   |  |      +-----------------------------------------------Leucodon_sinensis
+   |  |  +---| (34)
+   |  |  |   +-----------------------------------Phyllogonium_fulgens
+   |  +--| (34)
+   |     +-------Pterigynandrum_filiforme
++--| (47)
+|  |          +-------------------------------------Orthostichopsis_tetragona
+|  +----------| (76)
+|             +-------------------------------Cryphaea_patens
+|
+|               +--Leucodon_brachypus
+|            +--| (83)
+|            |  |  +**Leucodon_julaceus
+|            |  +--| (52)
+|            |     +**Pterogoniadelphus_assimilis
+|      +-----| (99)
+|      |     +--Leucodon_curvirostris
+|  +---| (99)
+|  |   +--Leucodon_treleasei
++--| (76)
+|  |     +----Leucodon_canariensis
+|  |  +--| (64)
+|  |  |  +------Leucodon_pendulus
+|  +--| (63)
+|     |        +--Leucodon_coreensis
+|     |     +--| (96)
+|     |     |  +--Leucodon_secundus
+|     |  +**| (34)
+|     |  |  |     +**Leucodon_dracaenae
+|     |  |  |  +**| (66)
+|     |  |  |  |  +--Leucodon_sapporensis
+|     |  |  +**| (23)
+|     |  |     |  +**Leucodon_flagellaris
+|     |  |     +**| (36)
+|     |  |        +**Leucodon_sciuroides
+|     +--| (75)
+|        +--Leucodon_immersus
+|
++--------------------------------------------------Brachythecium_rutabulum
+
+Tree in newick format:
+
+(((Dozya_japonica:0.0289151983,((Leucodon_sinensis:0.0431166944,Phyllogonium_fulgens:0.0319054867)34:0.0042059831,Pterigynandrum_filiforme:0.0071636117)34:0.0027768643)37:0.0006107280,(Orthostichopsis_tetragona:0.0343436580,Cryphaea_patens:0.0287551015)76:0.0102530142)47:0.0021868261,((((Leucodon_brachypus:0.0008801738,(Leucodon_julaceus:0.0000018893,Pterogoniadelphus_assimilis:0.0000010000)52:0.0009789547)83:0.0012179513,Leucodon_curvirostris:0.0013368994)99:0.0055582083,Leucodon_treleasei:0.0015135312)99:0.0043250133,((Leucodon_canariensis:0.0047696925,Leucodon_pendulus:0.0065087576)64:0.0004667045,(((Leucodon_coreensis:0.0013135542,Leucodon_secundus:0.0012981007)96:0.0026212046,((Leucodon_dracaenae:0.0000010000,Leucodon_sapporensis:0.0026098163)66:0.0000027530,(Leucodon_flagellaris:0.0000010000,Leucodon_sciuroides:0.0000021144)36:0.0000013200)23:0.0000021239)34:0.0000020909,Leucodon_immersus:0.0006780878)75:0.0017666943)63:0.0011238993)76:0.0029201857,Brachythecium_rutabulum:0.0454189697);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -5294.189363
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+      +-------------------------------Dozya_japonica
+   +--| (37)
+   |  |      +-----------------------------------------------Leucodon_sinensis
+   |  |  +---| (34)
+   |  |  |   +-----------------------------------Phyllogonium_fulgens
+   |  +--| (34)
+   |     +-------Pterigynandrum_filiforme
++--| (47)
+|  |          +-------------------------------------Orthostichopsis_tetragona
+|  +----------| (76)
+|             +-------------------------------Cryphaea_patens
+|
+|               +--Leucodon_brachypus
+|            +--| (83)
+|            |  |  +--Leucodon_julaceus
+|            |  +--| (52)
+|            |     +--Pterogoniadelphus_assimilis
+|      +-----| (99)
+|      |     +--Leucodon_curvirostris
+|  +---| (99)
+|  |   +--Leucodon_treleasei
++--| (76)
+|  |     +----Leucodon_canariensis
+|  |  +--| (64)
+|  |  |  +------Leucodon_pendulus
+|  +--| (63)
+|     |        +--Leucodon_coreensis
+|     |     +--| (96)
+|     |     |  +--Leucodon_secundus
+|     |  +--| (34)
+|     |  |  |     +--Leucodon_dracaenae
+|     |  |  |  +--| (66)
+|     |  |  |  |  +--Leucodon_sapporensis
+|     |  |  +--| (23)
+|     |  |     |  +--Leucodon_flagellaris
+|     |  |     +--| (36)
+|     |  |        +--Leucodon_sciuroides
+|     +--| (75)
+|        +--Leucodon_immersus
+|
++--------------------------------------------------Brachythecium_rutabulum
+
+
+Consensus tree in newick format: 
+
+(((Dozya_japonica:0.0289170668,((Leucodon_sinensis:0.0431481592,Phyllogonium_fulgens:0.0319742198)34:0.0041318186,Pterigynandrum_filiforme:0.0071652536)34:0.0027784445)37:0.0006094290,(Orthostichopsis_tetragona:0.0343086113,Cryphaea_patens:0.0287541856)76:0.0102980167)47:0.0021845657,((((Leucodon_brachypus:0.0008799826,(Leucodon_julaceus:0.0009782549,Pterogoniadelphus_assimilis:0.0000029013)52:0.0000022636)83:0.0012174168,Leucodon_curvirostris:0.0013374893)99:0.0055589848,Leucodon_treleasei:0.0015143228)99:0.0043254693,((Leucodon_canariensis:0.0047699609,Leucodon_pendulus:0.0065093149)64:0.0004666695,(((Leucodon_coreensis:0.0013133569,Leucodon_secundus:0.0012978987)96:0.0026213417,((Leucodon_dracaenae:0.0000027009,Leucodon_sapporensis:0.0026100105)66:0.0000027212,(Leucodon_flagellaris:0.0000027009,Leucodon_sciuroides:0.0000025285)36:0.0000025285)23:0.0000025285)34:0.0000026730,Leucodon_immersus:0.0006782948)75:0.0017637573)63:0.0011243219)76:0.0029232411,Brachythecium_rutabulum:0.0454202195);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 20:15:17 2026
+Total CPU time used: 9.568189 seconds (0h:0m:9s)
+Total wall-clock time used: 9.730591774 seconds (0h:0m:9s)
+

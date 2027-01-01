@@ -1,0 +1,621 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 117 taxa with 4 partitions and 5154 total sites (64.519% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	95	474	288	137	217	217	16S.fasta
+   2	DNA	19	1764	240	80	1493	1493	18S.fasta
+   3	DNA	26	2231	282	92	1915	1915	28S.fasta
+   4	DNA	113	685	373	256	362	362	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: GTR+F+I+R4:16S.fasta,TIM3+G4:18S.fasta,TN+F+R3:28S.fasta,GTR+F+R4:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  GTR+F+I+R4        -5126.360   10284.721 + 3.05e-314   10285.911 + 3.23e-314   10351.300 + 1.48e-323
+   2  TIM3+G4           -4436.480    8882.959 + 3.05e-314    8882.993 + 3.23e-314    8910.336 + 1.48e-323
+   3  TN+F+R3           -5387.517   10795.033 + 3.05e-314   10795.133 + 3.23e-314   10852.136 + 1.48e-323
+   4  GTR+F+R4         -15853.494   31736.987 + 3.05e-314   31737.705 + 3.23e-314   31804.929 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  GTR+F+I+R4     1.5021  GTR{5.1858,27.3184,6.75109,5.26806,52.4752}+F{0.320471,0.185763,0.205568,0.288199}+I{0.273181}+R4{0.531013,0.251941,0.101749,1.92308,0.0745224,5.12569,0.019535,14.7717}
+   2  TIM3+F+G4      0.1943  TIM3{1.90081,2.32885,5.50753}+F{0.250566,0.233929,0.265758,0.249747}+G4{0.151651}
+   3  TN+F+R3        0.1768  TN{1.55896,5.72625}+F{0.243112,0.254367,0.286942,0.215579}+R3{0.699035,1.52499e-15,0.290498,2.17561,0.010467,35.157}
+   4  GTR+F+R4       5.4084  GTR{0.419943,28.2645,1.81787,0.624265,14.6184}+F{0.205918,0.166054,0.228284,0.399745}+R4{0.628958,0.0138506,0.112694,0.956737,0.162177,2.60295,0.0961713,4.79697}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -30745.5804 (s.e. 998.3009)
+Unconstrained log-likelihood (without tree): -22830.8959
+Number of free parameters (#branches + #model parameters): 279
+Akaike information criterion (AIC) score: 62049.1608
+Corrected Akaike information criterion (AICc) score: 62081.2166
+Bayesian information criterion (BIC) score: 63875.9212
+
+Marginal log-likelihood of the tree: -34996.3346
+Marginal Akaike information criterion (mAIC) score: 70550.6692
+
+Total tree length (sum of branch lengths): 3.5445
+Sum of internal branch lengths: 0.7564 (21.3416% of tree length)
+
+WARNING: 6 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Aplysia_californica' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                               +--Clithon_chlorostoma
+                            +--| (81)
+                            |  |  +--Clithon_corona
+                            |  +--| (94)
+                            |     +--Clithon_lentiginosum
+                         +--| (75)
+                         |  +--Clithon_diadema
+                      +--| (70)
+                      |  |  +--Clithon_mertonianum
+                      |  +--| (100)
+                      |     +--Clithon_sowerbianum
+                   +--| (97)
+                   |  +--Clithon_spinosum
+                +--| (94)
+                |  +--Clithon_oualaniense
+             +--| (89)
+             |  |        +--Clypeolum_owenianum
+             |  |     +--| (97)
+             |  |     |  +--Smaragdia_viridis
+             |  |  +--| (97)
+             |  |  |  |        +--Vittina_gagates
+             |  |  |  |     +--| (99)
+             |  |  |  |     |  +--Vittina_variegata
+             |  |  |  |  +--| (100)
+             |  |  |  |  |  +--Vittina_natalensis
+             |  |  |  +--| (98)
+             |  |  |     |     +--Vittina_turrita
+             |  |  |     |  +--| (100)
+             |  |  |     |  |  +**Vittina_coromandeliana
+             |  |  |     +--| (98)
+             |  |  |        +--Vittina_waigiensis
+             |  +--| (93)
+             |     |        +--Nereina_punctulata
+             |     |     +--| (100)
+             |     |     |  |     +--Vitta_meleagris
+             |     |     |  |  +--| (100)
+             |     |     |  |  |  +--Vitta_virginea
+             |     |     |  +--| (91)
+             |     |     |     +--Vitta_rubricata
+             |     |  +--| (98)
+             |     |  |  +--Puperita_pupa
+             |     +--| (98)
+             |        |  +--Vitta_piratica
+             |        +--| (100)
+             |           +**Vitta_usnea
+          +**| (69)
+          |  |  +**Clithon_faba
+          |  +--| (96)
+          |     +--Clithon_retropictum
+       +--| (55)
+       |  |              +--Neripteron_auriculatum
+       |  |           +--| (67)
+       |  |           |  +--Neripteron_cariosum
+       |  |        +**| (27)
+       |  |        |  |  +--Neripteron_cornucopia
+       |  |        |  +--| (69)
+       |  |        |     +--Neripteron_schlaeflii
+       |  |     +--| (70)
+       |  |     |  |        +--Septaria_porcellana
+       |  |     |  |     +--| (100)
+       |  |     |  |     |  +--Septaria_tahitiana
+       |  |     |  |  +--| (100)
+       |  |     |  |  |  +--Septaria_sanguisuga
+       |  |     |  +--| (85)
+       |  |     |     +--Neripteron_dilatatum
+       |  |  +--| (56)
+       |  |  |  |              +--Neritina_canalis
+       |  |  |  |           +--| (77)
+       |  |  |  |           |  +--Neritina_pulligera
+       |  |  |  |        +--| (89)
+       |  |  |  |        |  |  +--Neritina_knorri
+       |  |  |  |        |  +--| (100)
+       |  |  |  |        |     +--Neritina_squamaepicta
+       |  |  |  |     +--| (88)
+       |  |  |  |     |  +--Neritina_iris
+       |  |  |  |  +--| (98)
+       |  |  |  |  |  |  +--Neritina_petitii
+       |  |  |  |  |  +--| (90)
+       |  |  |  |  |     +--Neritina_powisiana
+       |  |  |  +--| (94)
+       |  |  |     +--Neritina_asperulata
+       |  +--| (46)
+       |     +--Neritina_stumpffi
++------| (98)
+|      |                    +--Nerita_adenensis
+|      |                 +--| (83)
+|      |                 |  |  +--Nerita_planospira
+|      |                 |  +--| (82)
+|      |                 |     +--Neritodryas_dubia
+|      |              +--| (69)
+|      |              |  |  +--Nerita_atramentosa
+|      |              |  +--| (99)
+|      |              |     |  +--Nerita_melanotragus
+|      |              |     +--| (100)
+|      |              |        +--Nerita_morio
+|      |           +--| (70)
+|      |           |  +--Nerita_lirellata
+|      |        +--| (85)
+|      |        |  |                          +--Nerita_albicilla
+|      |        |  |                       +--| (100)
+|      |        |  |                       |  +--Nerita_sanguinolenta
+|      |        |  |                    +--| (98)
+|      |        |  |                    |  |  +--Nerita_exuvia
+|      |        |  |                    |  +--| (100)
+|      |        |  |                    |     +--Nerita_textilis
+|      |        |  |                 +--| (82)
+|      |        |  |                 |  |     +--Nerita_maxima
+|      |        |  |                 |  |  +--| (100)
+|      |        |  |                 |  |  |  +--Nerita_undata
+|      |        |  |                 |  +--| (97)
+|      |        |  |                 |     +--Nerita_undulata
+|      |        |  |              +--| (65)
+|      |        |  |              |  |  +--Nerita_quadricolor
+|      |        |  |              |  +--| (99)
+|      |        |  |              |     +--Nerita_trifasciata
+|      |        |  |           +--| (95)
+|      |        |  |           |  |        +--Nerita_filosa
+|      |        |  |           |  |     +--| (100)
+|      |        |  |           |  |     |  +--Nerita_guamensis
+|      |        |  |           |  |  +--| (100)
+|      |        |  |           |  |  |  +--Nerita_helicinoides
+|      |        |  |           |  +--| (100)
+|      |        |  |           |     +--Nerita_grossa
+|      |        |  |        +--| (50)
+|      |        |  |        |  |           +--Nerita_fulgurans
+|      |        |  |        |  |        +--| (89)
+|      |        |  |        |  |        |  +--Nerita_tessellata
+|      |        |  |        |  |     +--| (74)
+|      |        |  |        |  |     |  +--Nerita_senegalensis
+|      |        |  |        |  |  +--| (89)
+|      |        |  |        |  |  |  +--Nerita_funiculata
+|      |        |  |        |  +--| (92)
+|      |        |  |        |     |  +--Nerita_japonica
+|      |        |  |        |     +--| (100)
+|      |        |  |        |        +--Nerita_yoldii
+|      |        |  |     +--| (40)
+|      |        |  |     |  |     +--Nerita_peloronta
+|      |        |  |     |  |  +--| (100)
+|      |        |  |     |  |  |  +--Nerita_versicolor
+|      |        |  |     |  +--| (97)
+|      |        |  |     |     +--Nerita_scabricosta
+|      |        |  |  +**| (16)
+|      |        |  |  |  |  +--Nerita_costata
+|      |        |  |  |  +--| (52)
+|      |        |  |  |     |  +--Nerita_longii
+|      |        |  |  |     +--| (69)
+|      |        |  |  |        |  +--Nerita_picea
+|      |        |  |  |        +--| (100)
+|      |        |  |  |           +--Nerita_plicata
+|      |        |  +--| (93)
+|      |        |     |              +--Nerita_antiquata
+|      |        |     |           +**| (31)
+|      |        |     |           |  |        +--Nerita_erythrostoma
+|      |        |     |           |  |     +--| (98)
+|      |        |     |           |  |     |  +--Nerita_vitiensis
+|      |        |     |           |  |  +--| (99)
+|      |        |     |           |  |  |  +--Nerita_litterata
+|      |        |     |           |  +--| (35)
+|      |        |     |           |     +--Nerita_polita
+|      |        |     |        +--| (100)
+|      |        |     |        |  +--Nerita_orbignyana
+|      |        |     |     +--| (41)
+|      |        |     |     |  |     +--Nerita_incerta
+|      |        |     |     |  |  +--| (100)
+|      |        |     |     |  |  |  |  +--Nerita_insculpta
+|      |        |     |     |  |  |  +--| (100)
+|      |        |     |     |  |  |     +--Nerita_umlaasiana
+|      |        |     |     |  +--| (55)
+|      |        |     |     |     +--Nerita_magdalenae
+|      |        |     |  +--| (44)
+|      |        |     |  |  |           +--Nerita_argus
+|      |        |     |  |  |        +--| (100)
+|      |        |     |  |  |        |  +--Nerita_ocellata
+|      |        |     |  |  |     +**| (61)
+|      |        |     |  |  |     |  |  +--Nerita_aterrima
+|      |        |     |  |  |     |  +--| (98)
+|      |        |     |  |  |     |     |  +--Nerita_chamaeleon
+|      |        |     |  |  |     |     +--| (99)
+|      |        |     |  |  |     |        +--Nerita_histrio
+|      |        |     |  |  |  +--| (79)
+|      |        |     |  |  |  |  +--Nerita_olivaria
+|      |        |     |  |  +--| (81)
+|      |        |     |  |     +--Nerita_patula
+|      |        |     +--| (30)
+|      |        |        +--Nerita_balteata
+|      |     +--| (72)
+|      |     |  |     +--Theodoxus_altenai
+|      |     |  |  +--| (98)
+|      |     |  |  |  |        +--Theodoxus_anatolicus
+|      |     |  |  |  |     +--| (100)
+|      |     |  |  |  |     |  +--Theodoxus_jordani
+|      |     |  |  |  |  +--| (50)
+|      |     |  |  |  |  |  |     +--Theodoxus_meridionalis
+|      |     |  |  |  |  |  |  +--| (100)
+|      |     |  |  |  |  |  |  |  +--Theodoxus_valentinus
+|      |     |  |  |  |  |  +**| (42)
+|      |     |  |  |  |  |     +--Theodoxus_gurur
+|      |     |  |  |  +--| (74)
+|      |     |  |  |     |              +**Theodoxus_danubialis
+|      |     |  |  |     |           +--| (76)
+|      |     |  |  |     |           |  +--Theodoxus_syriacus
+|      |     |  |  |     |        +--| (87)
+|      |     |  |  |     |        |  +--Theodoxus_prevostianus
+|      |     |  |  |     |     +--| (86)
+|      |     |  |  |     |     |  +--Theodoxus_numidicus
+|      |     |  |  |     |  +--| (92)
+|      |     |  |  |     |  |  |     +--Theodoxus_fluviatilis
+|      |     |  |  |     |  |  |  +--| (96)
+|      |     |  |  |     |  |  |  |  +--Theodoxus_velox
+|      |     |  |  |     |  |  +--| (94)
+|      |     |  |  |     |  |     |  +--Theodoxus_wesselinghi
+|      |     |  |  |     |  |     +--| (99)
+|      |     |  |  |     |  |        +--Theodoxus_wilkei
+|      |     |  |  |     +--| (84)
+|      |     |  |  |        |  +--Theodoxus_major
+|      |     |  |  |        +--| (99)
+|      |     |  |  |           +--Theodoxus_pallidus
+|      |     |  +--| (98)
+|      |     |     |  +--Theodoxus_subterrelictus
+|      |     |     +--| (99)
+|      |     |        +--Theodoxus_transversalis
+|      |  +--| (81)
+|      |  |  +--Neritona_juttingae
+|      +--| (65)
+|         |     +-----------------Shinkailepas_tollmanni
+|         |  +--| (82)
+|         |  |  +---Neritilia_rubida
+|         +--| (75)
+|            +--Neritona_granosa
+|
++----------------------Georissa_similis
+|
++-----------------------------------------------------------Aplysia_californica
+
+Tree in newick format:
+
+((((((((((Clithon_chlorostoma:0.0152874389,(Clithon_corona:0.0108317547,Clithon_lentiginosum:0.0061843968)94:0.0018515180)81:0.0021414294,Clithon_diadema:0.0099997973)75:0.0010096300,(Clithon_mertonianum:0.0011283560,Clithon_sowerbianum:0.0006733454)100:0.0117722209)70:0.0022789103,Clithon_spinosum:0.0089176138)97:0.0101697470,Clithon_oualaniense:0.0218837983)94:0.0072614689,(((Clypeolum_owenianum:0.0086566294,Smaragdia_viridis:0.0261760760)97:0.0119998932,(((Vittina_gagates:0.0091988307,Vittina_variegata:0.0089544112)99:0.0029054301,Vittina_natalensis:0.0113139802)100:0.0055907715,((Vittina_turrita:0.0003391007,Vittina_coromandeliana:0.0000025881)100:0.0082273437,Vittina_waigiensis:0.0051969003)98:0.0022324784)98:0.0031866443)97:0.0030425550,(((Nereina_punctulata:0.0076862225,((Vitta_meleagris:0.0012673015,Vitta_virginea:0.0024368763)100:0.0075334467,Vitta_rubricata:0.0096078656)91:0.0016453437)100:0.0022619041,Puperita_pupa:0.0128227406)98:0.0007498446,(Vitta_piratica:0.0007310619,Vitta_usnea:0.0000022829)100:0.0061055420)98:0.0037868111)93:0.0010377385)89:0.0050010566,(Clithon_faba:0.0000029311,Clithon_retropictum:0.0085121791)96:0.0105851576)69:0.0000655546,(((((Neripteron_auriculatum:0.0108221679,Neripteron_cariosum:0.0249544806)67:0.0028401329,(Neripteron_cornucopia:0.0079814521,Neripteron_schlaeflii:0.0104143034)69:0.0028137524)27:0.0000026205,(((Septaria_porcellana:0.0038731561,Septaria_tahitiana:0.0059488848)100:0.0076059025,Septaria_sanguisuga:0.0089355321)100:0.0108773424,Neripteron_dilatatum:0.0190888490)85:0.0015545746)70:0.0037001004,(((((Neritina_canalis:0.0036764896,Neritina_pulligera:0.0063435468)77:0.0013494015,(Neritina_knorri:0.0023755880,Neritina_squamaepicta:0.0041787228)100:0.0029090018)89:0.0011672868,Neritina_iris:0.0045377592)88:0.0015745548,(Neritina_petitii:0.0092752295,Neritina_powisiana:0.0120326255)90:0.0010106700)98:0.0073081527,Neritina_asperulata:0.0159362213)94:0.0046522078)56:0.0017590677,Neritina_stumpffi:0.0151613577)46:0.0007115321)55:0.0048308185,(((((((Nerita_adenensis:0.0201606845,(Nerita_planospira:0.0080958202,Neritodryas_dubia:0.0571706375)82:0.0172396871)83:0.0157788596,(Nerita_atramentosa:0.0221252293,(Nerita_melanotragus:0.0026619140,Nerita_morio:0.0010574499)100:0.0129297524)99:0.0049940804)69:0.0022809874,Nerita_lirellata:0.0274194924)70:0.0042813090,(((((((((Nerita_albicilla:0.0103986154,Nerita_sanguinolenta:0.0067925840)100:0.0166227115,(Nerita_exuvia:0.0189054373,Nerita_textilis:0.0182153493)100:0.0074452855)98:0.0092673960,((Nerita_maxima:0.0111326197,Nerita_undata:0.0102168379)100:0.0103859299,Nerita_undulata:0.0134176451)97:0.0026485870)82:0.0043800692,(Nerita_quadricolor:0.0046175742,Nerita_trifasciata:0.0041543314)99:0.0038627473)65:0.0032156438,(((Nerita_filosa:0.0033173146,Nerita_guamensis:0.0077938240)100:0.0014294100,Nerita_helicinoides:0.0076880334)100:0.0021886787,Nerita_grossa:0.0054715235)100:0.0043639917)95:0.0080372360,((((Nerita_fulgurans:0.0037594009,Nerita_tessellata:0.0066481600)89:0.0014635942,Nerita_senegalensis:0.0116569174)74:0.0030362754,Nerita_funiculata:0.0201574819)89:0.0097408624,(Nerita_japonica:0.0082451710,Nerita_yoldii:0.0032249292)100:0.0156161710)92:0.0088866127)50:0.0027541463,((Nerita_peloronta:0.0192361316,Nerita_versicolor:0.0154847857)100:0.0088593148,Nerita_scabricosta:0.0077226965)97:0.0085406041)40:0.0029366331,(Nerita_costata:0.0157149385,(Nerita_longii:0.0362256025,(Nerita_picea:0.0098959716,Nerita_plicata:0.0097870053)100:0.0061203773)69:0.0043044307)52:0.0037760851)16:0.0000024373,(((((Nerita_antiquata:0.0150008703,(((Nerita_erythrostoma:0.0057607968,Nerita_vitiensis:0.0049868464)98:0.0008536131,Nerita_litterata:0.0038728060)99:0.0063359918,Nerita_polita:0.0118680610)35:0.0012573059)31:0.0000020836,Nerita_orbignyana:0.0163777233)100:0.0201022264,((Nerita_incerta:0.0117522525,(Nerita_insculpta:0.0060411671,Nerita_umlaasiana:0.0085970480)100:0.0017682625)100:0.0072771190,Nerita_magdalenae:0.0285965284)55:0.0008681106)41:0.0017479573,((((Nerita_argus:0.0077939299,Nerita_ocellata:0.0084876638)100:0.0103387411,(Nerita_aterrima:0.0283909911,(Nerita_chamaeleon:0.0087064208,Nerita_histrio:0.0183388881)99:0.0041934240)98:0.0029365696)61:0.0000020361,Nerita_olivaria:0.0138477197)79:0.0010030903,Nerita_patula:0.0184118760)81:0.0017692019)44:0.0012190334,Nerita_balteata:0.0192414861)30:0.0014137957)93:0.0080888111)85:0.0460869687,((Theodoxus_altenai:0.0063005170,(((Theodoxus_anatolicus:0.0009350623,Theodoxus_jordani:0.0027919956)100:0.0083030785,((Theodoxus_meridionalis:0.0007894304,Theodoxus_valentinus:0.0016657277)100:0.0088979932,Theodoxus_gurur:0.0078141609)42:0.0000029961)50:0.0007934870,(((((Theodoxus_danubialis:0.0000021036,Theodoxus_syriacus:0.0050532128)76:0.0006905804,Theodoxus_prevostianus:0.0050315062)87:0.0052815885,Theodoxus_numidicus:0.0096221929)86:0.0008776354,((Theodoxus_fluviatilis:0.0037973786,Theodoxus_velox:0.0021256998)96:0.0025544911,(Theodoxus_wesselinghi:0.0086646414,Theodoxus_wilkei:0.0099288541)99:0.0046022414)94:0.0014119528)92:0.0006571444,(Theodoxus_major:0.0009049048,Theodoxus_pallidus:0.0089491338)99:0.0067111390)84:0.0014361071)74:0.0018651179)98:0.0046274939,(Theodoxus_subterrelictus:0.0117515007,Theodoxus_transversalis:0.0161003172)99:0.0068495981)98:0.0066222660)72:0.0074501895,Neritona_juttingae:0.0160354213)81:0.0081615766,((Shinkailepas_tollmanni:0.2799051853,Neritilia_rubida:0.0672008426)82:0.0445139645,Neritona_granosa:0.0257623483)75:0.0173346054)65:0.0022721408)98:0.1207630921,Georissa_similis:0.3638992356,Aplysia_californica:0.9149949881);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -30745.699630
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                               +--Clithon_chlorostoma
+                            +--| (81)
+                            |  |  +--Clithon_corona
+                            |  +--| (94)
+                            |     +--Clithon_lentiginosum
+                         +--| (75)
+                         |  +--Clithon_diadema
+                      +--| (70)
+                      |  |  +--Clithon_mertonianum
+                      |  +--| (100)
+                      |     +--Clithon_sowerbianum
+                   +--| (97)
+                   |  +--Clithon_spinosum
+                +--| (94)
+                |  +--Clithon_oualaniense
+             +--| (89)
+             |  |        +--Clypeolum_owenianum
+             |  |     +--| (97)
+             |  |     |  +--Smaragdia_viridis
+             |  |  +--| (97)
+             |  |  |  |        +--Vittina_gagates
+             |  |  |  |     +--| (99)
+             |  |  |  |     |  +--Vittina_variegata
+             |  |  |  |  +--| (100)
+             |  |  |  |  |  +--Vittina_natalensis
+             |  |  |  +--| (98)
+             |  |  |     |     +--Vittina_turrita
+             |  |  |     |  +--| (100)
+             |  |  |     |  |  +--Vittina_coromandeliana
+             |  |  |     +--| (98)
+             |  |  |        +--Vittina_waigiensis
+             |  +--| (93)
+             |     |        +--Nereina_punctulata
+             |     |     +--| (100)
+             |     |     |  |     +--Vitta_meleagris
+             |     |     |  |  +--| (100)
+             |     |     |  |  |  +--Vitta_virginea
+             |     |     |  +--| (91)
+             |     |     |     +--Vitta_rubricata
+             |     |  +--| (98)
+             |     |  |  +--Puperita_pupa
+             |     +--| (98)
+             |        |  +--Vitta_piratica
+             |        +--| (100)
+             |           +--Vitta_usnea
+          +--| (69)
+          |  |  +--Clithon_faba
+          |  +--| (96)
+          |     +--Clithon_retropictum
+       +--| (55)
+       |  |           +--Neripteron_auriculatum
+       |  |        +--| (67)
+       |  |        |  +--Neripteron_cariosum
+       |  |     +--| (70)
+       |  |     |  |           +--Septaria_porcellana
+       |  |     |  |        +--| (100)
+       |  |     |  |        |  +--Septaria_tahitiana
+       |  |     |  |     +--| (100)
+       |  |     |  |     |  +--Septaria_sanguisuga
+       |  |     |  |  +--| (85)
+       |  |     |  |  |  +--Neripteron_dilatatum
+       |  |     |  +--| (40)
+       |  |     |     |  +--Neripteron_cornucopia
+       |  |     |     +--| (69)
+       |  |     |        +--Neripteron_schlaeflii
+       |  |  +--| (56)
+       |  |  |  |              +--Neritina_canalis
+       |  |  |  |           +--| (77)
+       |  |  |  |           |  +--Neritina_pulligera
+       |  |  |  |        +--| (89)
+       |  |  |  |        |  |  +--Neritina_knorri
+       |  |  |  |        |  +--| (100)
+       |  |  |  |        |     +--Neritina_squamaepicta
+       |  |  |  |     +--| (88)
+       |  |  |  |     |  +--Neritina_iris
+       |  |  |  |  +--| (98)
+       |  |  |  |  |  |  +--Neritina_petitii
+       |  |  |  |  |  +--| (90)
+       |  |  |  |  |     +--Neritina_powisiana
+       |  |  |  +--| (94)
+       |  |  |     +--Neritina_asperulata
+       |  +--| (46)
+       |     +--Neritina_stumpffi
++------| (98)
+|      |                    +--Nerita_adenensis
+|      |                 +--| (83)
+|      |                 |  |  +--Nerita_planospira
+|      |                 |  +--| (82)
+|      |                 |     +--Neritodryas_dubia
+|      |              +--| (69)
+|      |              |  |  +--Nerita_atramentosa
+|      |              |  +--| (99)
+|      |              |     |  +--Nerita_melanotragus
+|      |              |     +--| (100)
+|      |              |        +--Nerita_morio
+|      |           +--| (70)
+|      |           |  +--Nerita_lirellata
+|      |        +--| (85)
+|      |        |  |                          +--Nerita_albicilla
+|      |        |  |                       +--| (100)
+|      |        |  |                       |  +--Nerita_sanguinolenta
+|      |        |  |                    +--| (98)
+|      |        |  |                    |  |  +--Nerita_exuvia
+|      |        |  |                    |  +--| (100)
+|      |        |  |                    |     +--Nerita_textilis
+|      |        |  |                 +--| (82)
+|      |        |  |                 |  |     +--Nerita_maxima
+|      |        |  |                 |  |  +--| (100)
+|      |        |  |                 |  |  |  +--Nerita_undata
+|      |        |  |                 |  +--| (97)
+|      |        |  |                 |     +--Nerita_undulata
+|      |        |  |              +--| (65)
+|      |        |  |              |  |  +--Nerita_quadricolor
+|      |        |  |              |  +--| (99)
+|      |        |  |              |     +--Nerita_trifasciata
+|      |        |  |           +--| (95)
+|      |        |  |           |  |        +--Nerita_filosa
+|      |        |  |           |  |     +--| (100)
+|      |        |  |           |  |     |  +--Nerita_guamensis
+|      |        |  |           |  |  +--| (100)
+|      |        |  |           |  |  |  +--Nerita_helicinoides
+|      |        |  |           |  +--| (100)
+|      |        |  |           |     +--Nerita_grossa
+|      |        |  |        +--| (50)
+|      |        |  |        |  |           +--Nerita_fulgurans
+|      |        |  |        |  |        +--| (89)
+|      |        |  |        |  |        |  +--Nerita_tessellata
+|      |        |  |        |  |     +--| (74)
+|      |        |  |        |  |     |  +--Nerita_senegalensis
+|      |        |  |        |  |  +--| (89)
+|      |        |  |        |  |  |  +--Nerita_funiculata
+|      |        |  |        |  +--| (92)
+|      |        |  |        |     |  +--Nerita_japonica
+|      |        |  |        |     +--| (100)
+|      |        |  |        |        +--Nerita_yoldii
+|      |        |  |     +--| (40)
+|      |        |  |     |  |     +--Nerita_peloronta
+|      |        |  |     |  |  +--| (100)
+|      |        |  |     |  |  |  +--Nerita_versicolor
+|      |        |  |     |  +--| (97)
+|      |        |  |     |     +--Nerita_scabricosta
+|      |        |  |  +--| (16)
+|      |        |  |  |  |  +--Nerita_costata
+|      |        |  |  |  +--| (52)
+|      |        |  |  |     |  +--Nerita_longii
+|      |        |  |  |     +--| (69)
+|      |        |  |  |        |  +--Nerita_picea
+|      |        |  |  |        +--| (100)
+|      |        |  |  |           +--Nerita_plicata
+|      |        |  +--| (93)
+|      |        |     |              +--Nerita_antiquata
+|      |        |     |           +--| (56)
+|      |        |     |           |  |     +--Nerita_erythrostoma
+|      |        |     |           |  |  +--| (98)
+|      |        |     |           |  |  |  +--Nerita_vitiensis
+|      |        |     |           |  +--| (99)
+|      |        |     |           |     +--Nerita_litterata
+|      |        |     |        +--| (100)
+|      |        |     |        |  |  +--Nerita_orbignyana
+|      |        |     |        |  +--| (55)
+|      |        |     |        |     +--Nerita_polita
+|      |        |     |     +--| (41)
+|      |        |     |     |  |     +--Nerita_incerta
+|      |        |     |     |  |  +--| (100)
+|      |        |     |     |  |  |  |  +--Nerita_insculpta
+|      |        |     |     |  |  |  +--| (100)
+|      |        |     |     |  |  |     +--Nerita_umlaasiana
+|      |        |     |     |  +--| (55)
+|      |        |     |     |     +--Nerita_magdalenae
+|      |        |     |  +--| (44)
+|      |        |     |  |  |           +--Nerita_argus
+|      |        |     |  |  |        +--| (100)
+|      |        |     |  |  |        |  +--Nerita_ocellata
+|      |        |     |  |  |     +--| (61)
+|      |        |     |  |  |     |  |  +--Nerita_aterrima
+|      |        |     |  |  |     |  +--| (98)
+|      |        |     |  |  |     |     |  +--Nerita_chamaeleon
+|      |        |     |  |  |     |     +--| (99)
+|      |        |     |  |  |     |        +--Nerita_histrio
+|      |        |     |  |  |  +--| (79)
+|      |        |     |  |  |  |  +--Nerita_olivaria
+|      |        |     |  |  +--| (81)
+|      |        |     |  |     +--Nerita_patula
+|      |        |     +--| (30)
+|      |        |        +--Nerita_balteata
+|      |     +--| (72)
+|      |     |  |     +--Theodoxus_altenai
+|      |     |  |  +--| (98)
+|      |     |  |  |  |        +--Theodoxus_anatolicus
+|      |     |  |  |  |     +--| (100)
+|      |     |  |  |  |     |  +--Theodoxus_jordani
+|      |     |  |  |  |  +--| (50)
+|      |     |  |  |  |  |  |     +--Theodoxus_meridionalis
+|      |     |  |  |  |  |  |  +--| (100)
+|      |     |  |  |  |  |  |  |  +--Theodoxus_valentinus
+|      |     |  |  |  |  |  +--| (42)
+|      |     |  |  |  |  |     +--Theodoxus_gurur
+|      |     |  |  |  +--| (74)
+|      |     |  |  |     |              +--Theodoxus_danubialis
+|      |     |  |  |     |           +--| (76)
+|      |     |  |  |     |           |  +--Theodoxus_syriacus
+|      |     |  |  |     |        +--| (87)
+|      |     |  |  |     |        |  +--Theodoxus_prevostianus
+|      |     |  |  |     |     +--| (86)
+|      |     |  |  |     |     |  +--Theodoxus_numidicus
+|      |     |  |  |     |  +--| (92)
+|      |     |  |  |     |  |  |     +--Theodoxus_fluviatilis
+|      |     |  |  |     |  |  |  +--| (96)
+|      |     |  |  |     |  |  |  |  +--Theodoxus_velox
+|      |     |  |  |     |  |  +--| (94)
+|      |     |  |  |     |  |     |  +--Theodoxus_wesselinghi
+|      |     |  |  |     |  |     +--| (99)
+|      |     |  |  |     |  |        +--Theodoxus_wilkei
+|      |     |  |  |     +--| (84)
+|      |     |  |  |        |  +--Theodoxus_major
+|      |     |  |  |        +--| (99)
+|      |     |  |  |           +--Theodoxus_pallidus
+|      |     |  +--| (98)
+|      |     |     |  +--Theodoxus_subterrelictus
+|      |     |     +--| (99)
+|      |     |        +--Theodoxus_transversalis
+|      |  +--| (81)
+|      |  |  +--Neritona_juttingae
+|      +--| (65)
+|         |     +-----------------Shinkailepas_tollmanni
+|         |  +--| (82)
+|         |  |  +---Neritilia_rubida
+|         +--| (75)
+|            +--Neritona_granosa
+|
++----------------------Georissa_similis
+|
++-----------------------------------------------------------Aplysia_californica
+
+
+Consensus tree in newick format: 
+
+((((((((((Clithon_chlorostoma:0.0152853624,(Clithon_corona:0.0108292085,Clithon_lentiginosum:0.0061890728)94:0.0018500917)81:0.0021393908,Clithon_diadema:0.0100032315)75:0.0010081712,(Clithon_mertonianum:0.0011296350,Clithon_sowerbianum:0.0006735262)100:0.0117742405)70:0.0022752989,Clithon_spinosum:0.0089237507)97:0.0101627956,Clithon_oualaniense:0.0218832672)94:0.0072611371,(((Clypeolum_owenianum:0.0086338880,Smaragdia_viridis:0.0261641498)97:0.0120287631,(((Vittina_gagates:0.0091979851,Vittina_variegata:0.0089551314)99:0.0029031198,Vittina_natalensis:0.0113156388)100:0.0055906594,((Vittina_turrita:0.0003400832,Vittina_coromandeliana:0.0000024276)100:0.0082273275,Vittina_waigiensis:0.0051971943)98:0.0022341650)98:0.0031815248)97:0.0030441495,(((Nereina_punctulata:0.0076860626,((Vitta_meleagris:0.0012670048,Vitta_virginea:0.0024357933)100:0.0075341771,Vitta_rubricata:0.0096067713)91:0.0016441118)100:0.0022620955,Puperita_pupa:0.0128213413)98:0.0007488863,(Vitta_piratica:0.0007316784,Vitta_usnea:0.0000026728)100:0.0061070577)98:0.0037829001)93:0.0010419503)89:0.0048076438,(Clithon_faba:0.0000027480,Clithon_retropictum:0.0085086101)96:0.0105054166)69:0.0002717329,((((Neripteron_auriculatum:0.0108194106,Neripteron_cariosum:0.0249659381)67:0.0028388022,((((Septaria_porcellana:0.0038712516,Septaria_tahitiana:0.0059497324)100:0.0076046050,Septaria_sanguisuga:0.0089374053)100:0.0108727917,Neripteron_dilatatum:0.0190869447)85:0.0015559447,(Neripteron_cornucopia:0.0079790165,Neripteron_schlaeflii:0.0104162534)69:0.0028159816)40:0.0000025634)70:0.0036907248,(((((Neritina_canalis:0.0036750521,Neritina_pulligera:0.0063432277)77:0.0013499714,(Neritina_knorri:0.0023749834,Neritina_squamaepicta:0.0041785861)100:0.0029086808)89:0.0011675924,Neritina_iris:0.0045371510)88:0.0015751191,(Neritina_petitii:0.0092750371,Neritina_powisiana:0.0120333455)90:0.0010108624)98:0.0073075706,Neritina_asperulata:0.0159393778)94:0.0046547837)56:0.0017550547,Neritina_stumpffi:0.0151568824)46:0.0007072766)55:0.0048527475,(((((((Nerita_adenensis:0.0201571968,(Nerita_planospira:0.0080992936,Neritodryas_dubia:0.0572625315)82:0.0172429829)83:0.0158002796,(Nerita_atramentosa:0.0221181840,(Nerita_melanotragus:0.0026701026,Nerita_morio:0.0010537294)100:0.0129223792)99:0.0049969706)69:0.0022806662,Nerita_lirellata:0.0274354685)70:0.0042918632,(((((((((Nerita_albicilla:0.0103844348,Nerita_sanguinolenta:0.0068006116)100:0.0166227659,(Nerita_exuvia:0.0188848583,Nerita_textilis:0.0182338137)100:0.0074445310)98:0.0092740163,((Nerita_maxima:0.0111255175,Nerita_undata:0.0102187531)100:0.0103806071,Nerita_undulata:0.0134320230)97:0.0026703586)82:0.0043692934,(Nerita_quadricolor:0.0046176831,Nerita_trifasciata:0.0041537726)99:0.0038654277)65:0.0032054882,(((Nerita_filosa:0.0033171694,Nerita_guamensis:0.0077960858)100:0.0014293162,Nerita_helicinoides:0.0076886365)100:0.0021875196,Nerita_grossa:0.0054722598)100:0.0043710342)95:0.0080305058,((((Nerita_fulgurans:0.0037645320,Nerita_tessellata:0.0066447042)89:0.0014641102,Nerita_senegalensis:0.0116517494)74:0.0030398312,Nerita_funiculata:0.0201490862)89:0.0097199938,(Nerita_japonica:0.0082453337,Nerita_yoldii:0.0032245774)100:0.0156243035)92:0.0088861475)50:0.0027487075,((Nerita_peloronta:0.0192325200,Nerita_versicolor:0.0154792976)100:0.0088483919,Nerita_scabricosta:0.0077432255)97:0.0085440807)40:0.0029365830,(Nerita_costata:0.0156998232,(Nerita_longii:0.0362369229,(Nerita_picea:0.0099076927,Nerita_plicata:0.0097758473)100:0.0061196289)69:0.0043102956)52:0.0037494041)16:0.0000024280,(((((Nerita_antiquata:0.0151311294,((Nerita_erythrostoma:0.0058228599,Nerita_vitiensis:0.0049170896)98:0.0006616805,Nerita_litterata:0.0041119242)99:0.0062500203)56:0.0009112680,(Nerita_orbignyana:0.0163274906,Nerita_polita:0.0115091613)55:0.0006525355)100:0.0203316015,((Nerita_incerta:0.0117691304,(Nerita_insculpta:0.0060362148,Nerita_umlaasiana:0.0086012271)100:0.0017528381)100:0.0073002225,Nerita_magdalenae:0.0285823336)55:0.0008779397)41:0.0017742249,((((Nerita_argus:0.0077860332,Nerita_ocellata:0.0084907474)100:0.0102989378,(Nerita_aterrima:0.0283697086,(Nerita_chamaeleon:0.0087297686,Nerita_histrio:0.0183172148)99:0.0042061887)98:0.0029428405)61:0.0000020935,Nerita_olivaria:0.0138796561)79:0.0010012588,Nerita_patula:0.0183786438)81:0.0017710030)44:0.0012174642,Nerita_balteata:0.0192687417)30:0.0014054228)93:0.0080850349)85:0.0460674054,((Theodoxus_altenai:0.0063059978,(((Theodoxus_anatolicus:0.0009341266,Theodoxus_jordani:0.0027920402)100:0.0083018198,((Theodoxus_meridionalis:0.0007893576,Theodoxus_valentinus:0.0016646188)100:0.0088971089,Theodoxus_gurur:0.0078160638)42:0.0000022268)50:0.0007903280,(((((Theodoxus_danubialis:0.0000863744,Theodoxus_syriacus:0.0050519684)76:0.0005842433,Theodoxus_prevostianus:0.0050403500)87:0.0052938937,Theodoxus_numidicus:0.0096218099)86:0.0008778355,((Theodoxus_fluviatilis:0.0037967319,Theodoxus_velox:0.0021253444)96:0.0025545858,(Theodoxus_wesselinghi:0.0086648590,Theodoxus_wilkei:0.0099319005)99:0.0046027743)94:0.0014096011)92:0.0006568010,(Theodoxus_major:0.0009082074,Theodoxus_pallidus:0.0089473537)99:0.0067113911)84:0.0014390918)74:0.0018624433)98:0.0046292301,(Theodoxus_subterrelictus:0.0117548836,Theodoxus_transversalis:0.0161001176)99:0.0068475292)98:0.0066302930)72:0.0074354661,Neritona_juttingae:0.0160429805)81:0.0081750613,((Shinkailepas_tollmanni:0.2798780403,Neritilia_rubida:0.0671957447)82:0.0445273148,Neritona_granosa:0.0257747204)75:0.0173236046)65:0.0022353224)98:0.1207369998,Georissa_similis:0.3638380167,Aplysia_californica:0.9149160910);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 22:02:18 2026
+Total CPU time used: 491.688544 seconds (0h:8m:11s)
+Total wall-clock time used: 505.8797441 seconds (0h:8m:25s)
+

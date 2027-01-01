@@ -1,0 +1,384 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 57 taxa with 5 partitions and 3361 total sites (44.0241% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	29	1072	252	67	736	736	28S.fasta
+   2	DNA	27	579	219	70	409	409	ITS.fasta
+   3	DNA	23	618	253	355	189	189	RBCL.fasta
+   4	DNA	40	655	142	79	524	524	RPS4.fasta
+   5	DNA	46	437	167	53	333	333	TRNLF.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2+F+R2:28S.fasta,TIM3+F+I+R2:ITS.fasta,TN+F:RBCL.fasta,TVM+F+R2:RPS4.fasta,K3Pu+F+R2:TRNLF.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2+F+R2         -3393.655    6805.311 + 3.01e-314    6805.480 + 3.23e-314    6850.106 + 1.48e-323
+   2  TIM3+F+I+R2       -2798.486    5616.973 + 3.01e-314    5617.360 + 3.23e-314    5660.586 + 1.48e-323
+   3  TN+F              -3100.103    6212.206 + 3.01e-314    6212.344 + 3.23e-314    6238.765 + 1.48e-323
+   4  TVM+F+R2          -2663.694    5347.389 + 3.01e-314    5347.730 + 3.23e-314    5392.235 + 1.48e-323
+   5  K3Pu+F+R2         -2143.723    4303.445 + 3.01e-314    4303.782 + 3.23e-314    4336.085 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F+R2      0.4560  TIM2{0.642105,1.09586,2.13025}+F{0.237572,0.248944,0.321925,0.191559}+R2{0.98048,0.75653,0.01952,13.2294}
+   2  TIM3+F+I+R2    1.3338  TIM3{0.570383,1.1608,2.83869}+F{0.205375,0.297597,0.304821,0.192207}+I{0.447581}+R2{0.46394,0.850011,0.0884792,6.84506}
+   3  TN+F           2.3104  TN{1.76916,2.66267}+F{0.380553,0.119239,0.141206,0.359002}
+   4  TVM+F+R2       0.5863  TVM{0.58563,8.16828,0.0770622,0.769654}+F{0.320368,0.145523,0.135399,0.39871}+R2{0.838517,0.0472677,0.161483,5.94718}
+   5  K3Pu+F+R2      0.6592  K3Pu{1.95219,0.554927}+F{0.36786,0.143409,0.180465,0.308266}+R2{0.876014,0.0984397,0.123986,7.3699}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -14085.6525 (s.e. 299.3351)
+Unconstrained log-likelihood (without tree): -13653.3326
+Number of free parameters (#branches + #model parameters): 153
+Akaike information criterion (AIC) score: 28477.3049
+Corrected Akaike information criterion (AICc) score: 28491.9990
+Bayesian information criterion (BIC) score: 29413.6640
+
+Marginal log-likelihood of the tree: -18497.7433
+Marginal Akaike information criterion (mAIC) score: 37301.4866
+
+Total tree length (sum of branch lengths): 2.5451
+Sum of internal branch lengths: 0.3180 (12.4959% of tree length)
+
+WARNING: 10 near-zero internal branches (<0.0003) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Hypnum_cupressiforme' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                  +--Abietinella_abietina
+               +**| (80)
+               |  |     +--Rauiella_lagoensis
+               |  |  +--| (100)
+               |  |  |  +--Rauiella_praelonga
+               |  +--| (100)
+               |     +--Haplocladium_angustifolium
+            +--| (79)
+            |  +--Echinophyllum_sachalinense
+         +--| (99)
+         |  |                                                  +**Pelekium_gratum
+         |  |                                               +--| (100)
+         |  |                                               |  +**Pelekium_bifarium
+         |  |                                            +--| (56)
+         |  |                                            |  |  +--Pelekium_velatum
+         |  |                                            |  +--| (82)
+         |  |                                            |     |     +--Pelekium_fuscatum
+         |  |                                            |     |  +--| (80)
+         |  |                                            |     |  |  +--Pelekium_intricatum
+         |  |                                            |     +--| (62)
+         |  |                                            |        +--Pelekium_ramusculosum
+         |  |                                         +**| (42)
+         |  |                                         |  |  +--Pelekium_investe
+         |  |                                         |  +--| (96)
+         |  |                                         |     +--Pelekium_synoicum
+         |  |                                      +--| (69)
+         |  |                                      |  +--Pelekium_bonianum
+         |  |                                   +--| (44)
+         |  |                                   |  |     +--Pelekium_scabrosulum
+         |  |                                   |  |  +--| (73)
+         |  |                                   |  |  |  |  +--Pelekium_schistocalyx
+         |  |                                   |  |  |  +--| (77)
+         |  |                                   |  |  |     +--Pelekium_pseudoinvolvens
+         |  |                                   |  +**| (21)
+         |  |                                   |     |  +--Pelekium_siphotheca
+         |  |                                   |     +**| (11)
+         |  |                                   |        |  +**Pelekium_chenagonii
+         |  |                                   |        +--| (98)
+         |  |                                   |           +**Pelekium_varians
+         |  |                                +--| (44)
+         |  |                                |  +--Pelekium_involvens
+         |  |                             +--| (86)
+         |  |                             |  +--Pelekium_pygmaeum
+         |  |                          +--| (59)
+         |  |                          |  |     +--Thuidiopsis_furfurosa
+         |  |                          |  |  +**| (44)
+         |  |                          |  |  |  +--Thuidiopsis_sparsa
+         |  |                          |  +--| (61)
+         |  |                          |     +--Pelekium_thomeanum
+         |  |                       +--| (98)
+         |  |                       |  |              +--Pelekium_versicolor
+         |  |                       |  |           +**| (74)
+         |  |                       |  |           |  +--Pelekium_muricatulum
+         |  |                       |  |        +--| (81)
+         |  |                       |  |        |  +--Pelekium_contortulum
+         |  |                       |  |     +**| (45)
+         |  |                       |  |     |  |  +**Pelekium_erosifolium
+         |  |                       |  |     |  +--| (98)
+         |  |                       |  |     |     +**Pelekium_microphyllum
+         |  |                       |  |  +**| (57)
+         |  |                       |  |  |  +--Pelekium_atlanticum
+         |  |                       |  +--| (64)
+         |  |                       |     |  +--Pelekium_minutulum
+         |  |                       |     +--| (48)
+         |  |                       |        +--Pelekium_leptocladum
+         |  |                    +--| (59)
+         |  |                    |  +--Bryonoguchia_molkenboeri
+         |  |                 +--| (91)
+         |  |                 |  |  +--Rauiella_fujisana
+         |  |                 |  +--| (90)
+         |  |                 |     +--Rauiella_thuidioides
+         |  |              +--| (77)
+         |  |              |  |     +**Thuidium_bifidum
+         |  |              |  |  +**| (72)
+         |  |              |  |  |  +--Thuidium_tomentosum
+         |  |              |  +--| (94)
+         |  |              |     +**Thuidium_mattogrossense
+         |  |           +--| (40)
+         |  |           |  |           +**Thuidium_assimile
+         |  |           |  |        +--| (48)
+         |  |           |  |        |  +**Thuidium_peruvianum
+         |  |           |  |     +--| (38)
+         |  |           |  |     |  +--Thuidium_delicatulum
+         |  |           |  |  +--| (27)
+         |  |           |  |  |  +--Thuidium_subglaucinum
+         |  |           |  +--| (22)
+         |  |           |     |     +--Thuidium_kanedae
+         |  |           |     |  +--| (99)
+         |  |           |     |  |  +--Thuidium_submicropteris
+         |  |           |     +--| (78)
+         |  |           |        +--Thuidium_thermophilum
+         |  |        +--| (90)
+         |  |        |  +--Thuidium_cymbifolium
+         |  |     +**| (67)
+         |  |     |  +--Thuidium_pristocalyx
+         |  |  +--| (90)
+         |  |  |  +--Thuidium_tamariscinum
+         |  +--| (90)
+         |     +--Thuidium_recognitum
+      +--| (100)
+      |  +--Boulaya_mittenii
+   +--| (72)
+   |  +--Mesonodon_flavescens
++--| (85)
+|  |  +--Calliergonella_cuspidata
+|  +--| (78)
+|     +--Pseudoleskeella_tectorum
+|
+|  +---------------------------------------------------------Fauriella_tenerrima
++--| (100)
+|  +--Fauriella_tenuis
+|
++--Hypnum_cupressiforme
+
+Tree in newick format:
+
+(((((((Abietinella_abietina:0.0058851851,((Rauiella_lagoensis:0.0065150910,Rauiella_praelonga:0.0050359319)100:0.0079245480,Haplocladium_angustifolium:0.0067747758)100:0.0044676049)80:0.0002499366,Echinophyllum_sachalinense:0.0123488362)79:0.0009041429,(((((((((((((((((Pelekium_gratum:0.0000025214,Pelekium_bifarium:0.0000010033)100:0.0196878493,(Pelekium_velatum:0.0115940321,((Pelekium_fuscatum:0.0044612471,Pelekium_intricatum:0.0186246166)80:0.0045808018,Pelekium_ramusculosum:0.0124038115)62:0.0009302383)82:0.0036154093)56:0.0011084006,(Pelekium_investe:0.0112538704,Pelekium_synoicum:0.0036479716)96:0.0034903989)42:0.0000023130,Pelekium_bonianum:0.0157396907)69:0.0025405609,((Pelekium_scabrosulum:0.0079376414,(Pelekium_schistocalyx:0.0041743206,Pelekium_pseudoinvolvens:0.0110836057)77:0.0030859264)73:0.0039598865,(Pelekium_siphotheca:0.0297712842,(Pelekium_chenagonii:0.0000010033,Pelekium_varians:0.0000010033)98:0.0146756925)11:0.0000727348)21:0.0000020612)44:0.0015383805,Pelekium_involvens:0.0086822844)44:0.0007717855,Pelekium_pygmaeum:0.0193957802)86:0.0061063154,((Thuidiopsis_furfurosa:0.0098334417,Thuidiopsis_sparsa:0.0072717671)44:0.0001452717,Pelekium_thomeanum:0.0247375533)61:0.0090114035)59:0.0016779752,(((((Pelekium_versicolor:0.0020468104,Pelekium_muricatulum:0.0109977418)74:0.0000028560,Pelekium_contortulum:0.0071755327)81:0.0042764666,(Pelekium_erosifolium:0.0000023325,Pelekium_microphyllum:0.0000023326)98:0.0109438968)45:0.0000021472,Pelekium_atlanticum:0.0110328479)57:0.0000029870,(Pelekium_minutulum:0.0067531334,Pelekium_leptocladum:0.0035740216)48:0.0052817197)64:0.0098528623)98:0.0072019938,Bryonoguchia_molkenboeri:0.0083269757)59:0.0007660314,(Rauiella_fujisana:0.0039199629,Rauiella_thuidioides:0.0072501841)90:0.0040214482)91:0.0096881653,((Thuidium_bifidum:0.0000010033,Thuidium_tomentosum:0.0061783643)72:0.0000023276,Thuidium_mattogrossense:0.0000010033)94:0.0027808000)77:0.0036195264,((((Thuidium_assimile:0.0000027633,Thuidium_peruvianum:0.0000029584)48:0.0038109009,Thuidium_delicatulum:0.0053149239)38:0.0020060590,Thuidium_subglaucinum:0.0100962881)27:0.0004663809,((Thuidium_kanedae:0.0006957703,Thuidium_submicropteris:0.0037449390)99:0.0023294783,Thuidium_thermophilum:0.0135531079)78:0.0004707105)22:0.0018522898)40:0.0605865211,Thuidium_cymbifolium:0.0401061529)90:0.0888162869,Thuidium_pristocalyx:0.0067012083)67:0.0000025645,Thuidium_tamariscinum:0.0029216286)90:0.0049163391,Thuidium_recognitum:0.0030080913)90:0.0048614193)99:0.0023248621,Boulaya_mittenii:0.0065686594)100:0.0035041573,Mesonodon_flavescens:0.0281254964)72:0.0011910347,(Calliergonella_cuspidata:0.0248911997,Pseudoleskeella_tectorum:0.0191445403)78:0.0021480145)85:0.0079772547,(Fauriella_tenerrima:1.6914010466,Fauriella_tenuis:0.0034549052)100:0.0308993782,Hypnum_cupressiforme:0.0138096666);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -14086.149603
+Robinson-Foulds distance between ML tree and consensus tree: 18
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                  +--Abietinella_abietina
+               +--| (80)
+               |  |     +--Rauiella_lagoensis
+               |  |  +--| (100)
+               |  |  |  +--Rauiella_praelonga
+               |  +--| (100)
+               |     +--Haplocladium_angustifolium
+            +--| (79)
+            |  +--Echinophyllum_sachalinense
+         +--| (99)
+         |  |                                               +--Pelekium_gratum
+         |  |                                            +--| (100)
+         |  |                                            |  +--Pelekium_bifarium
+         |  |                                         +--| (56)
+         |  |                                         |  |  +--Pelekium_velatum
+         |  |                                         |  +--| (82)
+         |  |                                         |     |     +--Pelekium_fuscatum
+         |  |                                         |     |  +--| (80)
+         |  |                                         |     |  |  +--Pelekium_intricatum
+         |  |                                         |     +--| (62)
+         |  |                                         |        +--Pelekium_ramusculosum
+         |  |                                      +--| (42)
+         |  |                                      |  |  +--Pelekium_investe
+         |  |                                      |  +--| (96)
+         |  |                                      |     +--Pelekium_synoicum
+         |  |                                   +--| (69)
+         |  |                                   |  +--Pelekium_bonianum
+         |  |                                +--| (47)
+         |  |                                |  |        +--Pelekium_involvens
+         |  |                                |  |     +--| (44)
+         |  |                                |  |     |  +--Pelekium_pygmaeum
+         |  |                                |  |  +--| (37)
+         |  |                                |  |  |  |  +--Pelekium_scabrosulum
+         |  |                                |  |  |  +--| (73)
+         |  |                                |  |  |     |  +--Pelekium_schistocalyx
+         |  |                                |  |  |     +--| (77)
+         |  |                                |  |  |        +--Pelekium_pseudoinvolvens
+         |  |                                |  +--| (24)
+         |  |                                |     +--Pelekium_siphotheca
+         |  |                             +--| (86)
+         |  |                             |  |  +--Pelekium_chenagonii
+         |  |                             |  +--| (98)
+         |  |                             |     +--Pelekium_varians
+         |  |                          +--| (59)
+         |  |                          |  |     +--Thuidiopsis_furfurosa
+         |  |                          |  |  +--| (44)
+         |  |                          |  |  |  +--Thuidiopsis_sparsa
+         |  |                          |  +--| (61)
+         |  |                          |     +--Pelekium_thomeanum
+         |  |                       +--| (98)
+         |  |                       |  |              +--Pelekium_versicolor
+         |  |                       |  |           +--| (74)
+         |  |                       |  |           |  +--Pelekium_muricatulum
+         |  |                       |  |        +--| (81)
+         |  |                       |  |        |  +--Pelekium_contortulum
+         |  |                       |  |     +--| (45)
+         |  |                       |  |     |  |  +--Pelekium_erosifolium
+         |  |                       |  |     |  +--| (98)
+         |  |                       |  |     |     +--Pelekium_microphyllum
+         |  |                       |  |  +--| (57)
+         |  |                       |  |  |  +--Pelekium_atlanticum
+         |  |                       |  +--| (64)
+         |  |                       |     |  +--Pelekium_minutulum
+         |  |                       |     +--| (48)
+         |  |                       |        +--Pelekium_leptocladum
+         |  |                    +--| (59)
+         |  |                    |  +--Bryonoguchia_molkenboeri
+         |  |                 +--| (91)
+         |  |                 |  |  +--Rauiella_fujisana
+         |  |                 |  +--| (90)
+         |  |                 |     +--Rauiella_thuidioides
+         |  |              +--| (77)
+         |  |              |  |     +--Thuidium_bifidum
+         |  |              |  |  +--| (72)
+         |  |              |  |  |  +--Thuidium_tomentosum
+         |  |              |  +--| (94)
+         |  |              |     +--Thuidium_mattogrossense
+         |  |           +--| (50)
+         |  |           |  |        +--Thuidium_assimile
+         |  |           |  |     +--| (49)
+         |  |           |  |     |  +--Thuidium_delicatulum
+         |  |           |  |  +--| (34)
+         |  |           |  |  |  +--Thuidium_subglaucinum
+         |  |           |  +--| (32)
+         |  |           |     |     +--Thuidium_kanedae
+         |  |           |     |  +--| (99)
+         |  |           |     |  |  +--Thuidium_submicropteris
+         |  |           |     +--| (78)
+         |  |           |        +--Thuidium_thermophilum
+         |  |        +--| (90)
+         |  |        |  |  +--Thuidium_cymbifolium
+         |  |        |  +--| (52)
+         |  |        |     +--Thuidium_peruvianum
+         |  |     +--| (67)
+         |  |     |  +--Thuidium_pristocalyx
+         |  |  +--| (90)
+         |  |  |  +--Thuidium_tamariscinum
+         |  +--| (90)
+         |     +--Thuidium_recognitum
+      +--| (100)
+      |  +--Boulaya_mittenii
+   +--| (72)
+   |  +--Mesonodon_flavescens
++--| (85)
+|  |  +--Calliergonella_cuspidata
+|  +--| (78)
+|     +--Pseudoleskeella_tectorum
+|
+|  +---------------------------------------------------------Fauriella_tenerrima
++--| (100)
+|  +--Fauriella_tenuis
+|
++--Hypnum_cupressiforme
+
+
+Consensus tree in newick format: 
+
+(((((((Abietinella_abietina:0.0058799549,((Rauiella_lagoensis:0.0064889036,Rauiella_praelonga:0.0050144679)100:0.0078923057,Haplocladium_angustifolium:0.0067690830)100:0.0044637855)80:0.0002517843,Echinophyllum_sachalinense:0.0123580799)79:0.0009017101,((((((((((((((((Pelekium_gratum:0.0000024342,Pelekium_bifarium:0.0000021204)100:0.0200392152,(Pelekium_velatum:0.0118156108,((Pelekium_fuscatum:0.0044759382,Pelekium_intricatum:0.0185534565)80:0.0044470412,Pelekium_ramusculosum:0.0123777947)62:0.0010642255)82:0.0032747034)56:0.0010824451,(Pelekium_investe:0.0112193738,Pelekium_synoicum:0.0036366053)96:0.0034803865)42:0.0000020577,Pelekium_bonianum:0.0157494980)69:0.0028449397,(((Pelekium_involvens:0.0087048601,Pelekium_pygmaeum:0.0168125891)44:0.0040911928,(Pelekium_scabrosulum:0.0079434670,(Pelekium_schistocalyx:0.0041773386,Pelekium_pseudoinvolvens:0.0110803425)77:0.0031046170)73:0.0034007141)37:0.0009267456,Pelekium_siphotheca:0.0315425092)24:0.0003118374)47:0.0034777166,(Pelekium_chenagonii:0.0000021204,Pelekium_varians:0.0000021204)98:0.0109055791)86:0.0036748910,((Thuidiopsis_furfurosa:0.0096075742,Thuidiopsis_sparsa:0.0072512623)44:0.0016872989,Pelekium_thomeanum:0.0217875716)61:0.0074902518)59:0.0021212754,(((((Pelekium_versicolor:0.0020501647,Pelekium_muricatulum:0.0109928887)74:0.0000020705,Pelekium_contortulum:0.0071756274)81:0.0025870854,(Pelekium_erosifolium:0.0000021204,Pelekium_microphyllum:0.0000021204)98:0.0109051563)45:0.0017589254,Pelekium_atlanticum:0.0109918081)57:0.0000026996,(Pelekium_minutulum:0.0066794677,Pelekium_leptocladum:0.0035543235)48:0.0052211213)64:0.0098146461)98:0.0073472151,Bryonoguchia_molkenboeri:0.0084163116)59:0.0007494279,(Rauiella_fujisana:0.0039583865,Rauiella_thuidioides:0.0072644694)90:0.0040255297)91:0.0095789929,((Thuidium_bifidum:0.0000021319,Thuidium_tomentosum:0.0061946506)72:0.0000022037,Thuidium_mattogrossense:0.0000021319)94:0.0026445571)77:0.0037007517,(((Thuidium_assimile:0.0038111519,Thuidium_delicatulum:0.0053105675)49:0.0020076217,Thuidium_subglaucinum:0.0100974401)34:0.0004679343,((Thuidium_kanedae:0.0006964751,Thuidium_submicropteris:0.0037467579)99:0.0023279888,Thuidium_thermophilum:0.0135679813)78:0.0004709757)32:0.0018578775)50:0.0605215721,(Thuidium_cymbifolium:0.0000022355,Thuidium_peruvianum:0.0000024932)52:0.0400452203)90:0.0887075980,Thuidium_pristocalyx:0.0066937324)67:0.0000026794,Thuidium_tamariscinum:0.0029183924)90:0.0049128565,Thuidium_recognitum:0.0030030167)90:0.0048585558)99:0.0023232966,Boulaya_mittenii:0.0065649282)100:0.0035012009,Mesonodon_flavescens:0.0280910983)72:0.0011894485,(Calliergonella_cuspidata:0.0248640555,Pseudoleskeella_tectorum:0.0191100899)78:0.0021498702)85:0.0079711030,(Fauriella_tenerrima:1.6895394452,Fauriella_tenuis:0.0034423013)100:0.0308534302,Hypnum_cupressiforme:0.0137955147);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 01:32:21 2027
+Total CPU time used: 62.735102 seconds (0h:1m:2s)
+Total wall-clock time used: 64.20983911 seconds (0h:1m:4s)
+

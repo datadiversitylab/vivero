@@ -1,0 +1,496 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 85 taxa with 5 partitions and 4755 total sites (31.8998% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	26	340	138	72	183	183	12S.fasta
+   2	DNA	68	437	209	133	220	220	16S.fasta
+   3	DNA	37	1860	160	33	1616	1616	18S.fasta
+   4	DNA	78	1452	298	148	1070	1070	28S.fasta
+   5	DNA	82	666	317	260	353	353	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM2u+F+G4:12S.fasta,TPM2u+F+I+R3:16S.fasta,HKY+I:18S.fasta,TN+F+R3:28S.fasta,GTR+F+I+R4:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM2u+F+G4        -1932.595    3879.190 + 3.03e-314    3879.527 + 3.23e-314    3905.993 + 1.48e-323
+   2  TPM2u+F+I+R3      -4183.563    8389.125 + 3.03e-314    8389.747 + 3.23e-314    8434.005 + 1.48e-323
+   3  HKY+I             -3917.526    7841.051 + 3.03e-314    7841.064 + 3.23e-314    7857.636 + 1.48e-323
+   4  TN+F+R3           -5855.245   11730.490 + 3.03e-314   11730.643 + 3.23e-314   11783.297 + 1.48e-323
+   5  GTR+F+I+R4       -14019.495   28070.991 + 3.03e-314   28071.829 + 3.23e-314   28143.011 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM2u+F+G4     1.1124  TPM2u{2.48657,13.2339}+F{0.293861,0.184364,0.23917,0.282605}+G4{0.232025}
+   2  TPM2u+F+I+R3   1.2314  TPM2u{10.7927,90.8591}+F{0.296013,0.170452,0.233302,0.300233}+I{0.406411}+R3{0.392975,0.312191,0.146801,3.01752,0.0538129,8.07136}
+   3  HKY+F+I        0.0309  HKY{2.02483}+F{0.252542,0.224017,0.275603,0.247837}+I{0.692383}
+   4  TN+F+R3        0.1368  TN{1.59892,8.33592}+F{0.228429,0.244418,0.318139,0.209014}+R3{0.808236,0.0745989,0.173498,2.73948,0.0182655,25.4256}
+   5  GTR+F+I+R4     5.3792  GTR{0.0001,32.5523,2.01987,1.24092,16.5087}+F{0.235444,0.169662,0.204346,0.390547}+I{0.493552}+R4{0.137362,0.0385909,0.137133,1.06403,0.213362,2.95832,0.0185919,11.7036}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -29880.7453 (s.e. 884.0838)
+Unconstrained log-likelihood (without tree): -18660.4992
+Number of free parameters (#branches + #model parameters): 216
+Akaike information criterion (AIC) score: 60193.4907
+Corrected Akaike information criterion (AICc) score: 60214.1483
+Bayesian information criterion (BIC) score: 61590.3523
+
+Marginal log-likelihood of the tree: -34485.0159
+Marginal Akaike information criterion (mAIC) score: 69402.0317
+
+Total tree length (sum of branch lengths): 12.6993
+Sum of internal branch lengths: 0.5635 (4.4369% of tree length)
+
+WARNING: 2 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Aplysia_californica' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--Astralium_calcar
+|
+|     +--Astralium_pileolum
+|  +--| (99)
+|  |  +--Astralium_heimburgi
++**| (25)
+|  |           +--Astralium_wallisi
+|  |        +--| (100)
+|  |        |  +--Astralium_milloni
+|  |     +--| (79)
+|  |     |  |  +--Astralium_haematragum
+|  |     |  +--| (100)
+|  |     |     |  +--Astralium_rhodostomum
+|  |     |     +--| (100)
+|  |     |        |  +--Astralium_stellare
+|  |     |        +--| (100)
+|  |     |           +--Astralium_tentorium
+|  |  +--| (83)
+|  |  |  +--Astralium_provisorium
+|  +--| (60)
+|     |                             +--Bellastraea_aurea
+|     |                          +--| (84)
+|     |                          |  +--Bellastraea_squamifera
+|     |                       +--| (100)
+|     |                       |  +--Bellastraea_rutidoloma
+|     |                    +--| (49)
+|     |                    |  +--Bolma_henica
+|     |                 +**| (27)
+|     |                 |  |           +--Guildfordia_aculeata
+|     |                 |  |        +--| (95)
+|     |                 |  |        |  +--Guildfordia_yoka
+|     |                 |  |     +--| (33)
+|     |                 |  |     |  +--Guildfordia_superba
+|     |                 |  |  +--| (100)
+|     |                 |  |  |  +--Guildfordia_triumphans
+|     |                 |  +--| (47)
+|     |                 |     |  +--Bolma_castelinae
+|     |                 |     +--| (96)
+|     |                 |        +--Bolma_recens
+|     |              +--| (71)
+|     |              |  |                 +**Astraea_heliotropium
+|     |              |  |              +--| (70)
+|     |              |  |              |  +-----------------Argalista_amakusaensis
+|     |              |  |           +--| (63)
+|     |              |  |           |  +--Bolma_minutiradiosa
+|     |              |  |        +--| (65)
+|     |              |  |        |  +--Bolma_opaoana
+|     |              |  |     +--| (44)
+|     |              |  |     |  |  +--Bolma_persica
+|     |              |  |     |  +--| (55)
+|     |              |  |     |     |     +--Bolma_rugosa
+|     |              |  |     |     |  +--| (100)
+|     |              |  |     |     |  |  +--Bolma_jacquelineae
+|     |              |  |     |     +--| (89)
+|     |              |  |     |        +--Bolma_andersoni
+|     |              |  |  +--| (59)
+|     |              |  |  |  |     +--Bolma_mainbaza
+|     |              |  |  |  |  +--| (98)
+|     |              |  |  |  |  |  +--Bolma_millegranosa
+|     |              |  |  |  +--| (93)
+|     |              |  |  |     +--Bolma_pseudobathyraphis
+|     |              |  +--| (37)
+|     |              |     |  +--Bolma_girgyllus
+|     |              |     +--| (48)
+|     |              |        +--Bolma_fuscolineata
+|     |           +--| (16)
+|     |           |  +--Modelia_granosa
+|     |        +--| (17)
+|     |        |  |  +--Bolma_guttata
+|     |        |  +--| (93)
+|     |        |     +--Bolma_modesta
+|     |     +--| (51)
+|     |     |  +--Cookia_sulcata
+|     |  +--| (61)
+|     |  |  |              +--Lithopoma_caelatum
+|     |  |  |           +--| (100)
+|     |  |  |           |  +--Lithopoma_americanum
+|     |  |  |        +--| (100)
+|     |  |  |        |  +--Lithopoma_tuber
+|     |  |  |     +--| (100)
+|     |  |  |     |  +--Lithopoma_phoebium
+|     |  |  |  +--| (95)
+|     |  |  |  |  |     +--Megastraea_undosa
+|     |  |  |  |  |  +--| (94)
+|     |  |  |  |  |  |  +--Pomaulax_gibberosus
+|     |  |  |  |  +--| (95)
+|     |  |  |  |     +--Pomaulax_japonicus
+|     |  |  +--| (60)
+|     |  |     |              +--Lunella_coronata
+|     |  |     |           +--| (98)
+|     |  |     |           |  |  +--Lunella_correensis
+|     |  |     |           |  +--| (87)
+|     |  |     |           |     |  +--Lunella_granulata
+|     |  |     |           |     +--| (100)
+|     |  |     |           |        +--Lunella_ogasawarana
+|     |  |     |        +--| (98)
+|     |  |     |        |  +--Lunella_cinerea
+|     |  |     |     +--| (98)
+|     |  |     |     |  +--Lunella_smaragdus
+|     |  |     |  +--| (80)
+|     |  |     |  |  |  +--Lunella_jungi
+|     |  |     |  |  +--| (100)
+|     |  |     |  |     |  +--Lunella_torquata
+|     |  |     |  |     +--| (99)
+|     |  |     |  |        +--Lunella_undulata
+|     |  |     +--| (71)
+|     |  |        |                                         +--Turbo_argyrostomus
+|     |  |        |                                      +--| (100)
+|     |  |        |                                      |  +--Turbo_sandwicensis
+|     |  |        |                                   +--| (94)
+|     |  |        |                                   |  +--Turbo_setosus
+|     |  |        |                                +--| (81)
+|     |  |        |                                |  +--Turbo_chrysostomus
+|     |  |        |                             +--| (47)
+|     |  |        |                             |  +--Turbo_markusrufi
+|     |  |        |                          +--| (52)
+|     |  |        |                          |  |     +--Turbo_kenwilliamsi
+|     |  |        |                          |  |  +--| (81)
+|     |  |        |                          |  |  |  +--Turbo_tuberculosus
+|     |  |        |                          |  +--| (97)
+|     |  |        |                          |     +--Turbo_sparverius
+|     |  |        |                       +--| (56)
+|     |  |        |                       |  +--Turbo_bruneus
+|     |  |        |                    +--| (100)
+|     |  |        |                    |  +--Turbo_stenogyrus
+|     |  |        |                 +--| (97)
+|     |  |        |                 |  |  +--Turbo_jonathani
+|     |  |        |                 |  +--| (97)
+|     |  |        |                 |     +--Turbo_radiatus
+|     |  |        |              +--| (77)
+|     |  |        |              |  |  +--Turbo_cornutus
+|     |  |        |              |  +--| (100)
+|     |  |        |              |     +--Turbo_sazae
+|     |  |        |           +--| (93)
+|     |  |        |           |  |  +--Turbo_marmoratus
+|     |  |        |           |  +--| (97)
+|     |  |        |           |     +--Turbo_militaris
+|     |  |        |        +--| (76)
+|     |  |        |        |  |     +--Turbo_petholatus
+|     |  |        |        |  |  +--| (99)
+|     |  |        |        |  |  |  |  +--Turbo_jourdani
+|     |  |        |        |  |  |  +--| (100)
+|     |  |        |        |  |  |     +--Turbo_reevii
+|     |  |        |        |  +--| (85)
+|     |  |        |        |     |     +--Turbo_haynesi
+|     |  |        |        |     |  +--| (100)
+|     |  |        |        |     |  |  +--Turbo_heterocheilus
+|     |  |        |        |     +--| (100)
+|     |  |        |        |        +--Turbo_laetus
+|     |  |        |     +--| (95)
+|     |  |        |     |  |  +--Turbo_canaliculatus
+|     |  |        |     |  +--| (100)
+|     |  |        |     |     |  +--Turbo_castanea
+|     |  |        |     |     +--| (97)
+|     |  |        |     |        +--Turbo_squamiger
+|     |  |        |  +--| (98)
+|     |  |        |  |  |  +--Turbo_fluctuosus
+|     |  |        |  |  +--| (100)
+|     |  |        |  |     +--Turbo_saxosus
+|     |  |        +--| (97)
+|     |  |           |  +--Turbo_cidaris
+|     |  |           +--| (100)
+|     |  |              +--Turbo_sarmaticus
+|     +--| (63)
+|        |  +--Prisogaster_niger
+|        +--| (70)
+|           +--Clanculus_cruciatus
+|
++-----------------------------------------------------------Aplysia_californica
+
+Tree in newick format:
+
+(Astralium_calcar:0.0145004292,((Astralium_pileolum:0.0083668225,Astralium_heimburgi:0.0096923611)99:0.0107857504,((((Astralium_wallisi:0.0060571507,Astralium_milloni:0.0148919526)100:0.0179384251,(Astralium_haematragum:0.0149066222,(Astralium_rhodostomum:0.0176405530,(Astralium_stellare:0.0029086910,Astralium_tentorium:0.0030294971)100:0.0107468750)100:0.0037676022)100:0.0180064865)79:0.0035904446,Astralium_provisorium:0.0322284779)83:0.0054535091,((((((((((Bellastraea_aurea:0.0134332454,Bellastraea_squamifera:0.0094661783)84:0.0021814284,Bellastraea_rutidoloma:0.0076714049)100:0.0151116298,Bolma_henica:0.0283495247)49:0.0042988276,((((Guildfordia_aculeata:0.0116161419,Guildfordia_yoka:0.0057744987)95:0.0029797853,Guildfordia_superba:0.0031797394)33:0.0012657935,Guildfordia_triumphans:0.0029289069)100:0.0143433631,(Bolma_castelinae:0.0093302230,Bolma_recens:0.0067393785)96:0.0062538949)47:0.0027492222)27:0.0000020579,((((((Astraea_heliotropium:0.0000028703,Argalista_amakusaensis:2.4397508753)70:0.0166386077,Bolma_minutiradiosa:0.0258749376)63:0.0013062220,Bolma_opaoana:0.0176643693)65:0.0045299827,(Bolma_persica:0.0270995048,((Bolma_rugosa:0.0121997567,Bolma_jacquelineae:0.0220295456)100:0.0093220665,Bolma_andersoni:0.0212018975)89:0.0013690357)55:0.0012785410)44:0.0017681160,((Bolma_mainbaza:0.0097870964,Bolma_millegranosa:0.0097947959)98:0.0055939470,Bolma_pseudobathyraphis:0.0129263354)93:0.0026696797)59:0.0019294667,(Bolma_girgyllus:0.0261274942,Bolma_fuscolineata:0.0130133540)48:0.0019592444)37:0.0007258576)71:0.0047883815,Modelia_granosa:0.0199709521)16:0.0007196688,(Bolma_guttata:0.0023046216,Bolma_modesta:0.0083483895)93:0.0026748885)17:0.0010497356,Cookia_sulcata:0.0320343894)51:0.0018132070,(((((Lithopoma_caelatum:0.0152211934,Lithopoma_americanum:0.0157259968)100:0.0023768896,Lithopoma_tuber:0.0190169481)100:0.0110406646,Lithopoma_phoebium:0.0284607874)100:0.0090357126,((Megastraea_undosa:0.0033095947,Pomaulax_gibberosus:0.5087584610)94:0.0054867852,Pomaulax_japonicus:0.0152628953)95:0.0043408687)95:0.0092404414,(((((Lunella_coronata:0.0076651699,(Lunella_correensis:0.0022871744,(Lunella_granulata:0.0053858662,Lunella_ogasawarana:0.0066068190)100:0.0136320519)87:0.0021409641)98:0.0192320286,Lunella_cinerea:0.0542789723)98:0.0070616886,Lunella_smaragdus:0.0265885799)98:0.0094471424,(Lunella_jungi:0.0281400462,(Lunella_torquata:0.0113528212,Lunella_undulata:0.0194269641)99:0.0105587456)100:0.0311432824)80:0.0039120783,((((((((((((((Turbo_argyrostomus:0.0043224983,Turbo_sandwicensis:0.0119548920)100:0.0084769391,Turbo_setosus:0.0188769073)94:0.0017421942,Turbo_chrysostomus:0.0207502702)81:0.0026139120,Turbo_markusrufi:0.0134804122)47:0.0002834394,((Turbo_kenwilliamsi:0.0048858225,Turbo_tuberculosus:0.0106504129)81:0.0004263944,Turbo_sparverius:0.0128265578)97:0.0027524474)52:0.0007963415,Turbo_bruneus:0.0117059344)56:0.0005997228,Turbo_stenogyrus:0.0088716741)100:0.0087937082,(Turbo_jonathani:0.0148408030,Turbo_radiatus:0.0182445698)97:0.0031146006)97:0.0018376695,(Turbo_cornutus:0.0006278132,Turbo_sazae:0.0013441065)100:0.0120311213)77:0.0023404332,(Turbo_marmoratus:0.0134597337,Turbo_militaris:0.0172070535)97:0.0057317449)93:0.0017635805,((Turbo_petholatus:0.0309712839,(Turbo_jourdani:0.0177620006,Turbo_reevii:0.0112533336)100:0.0079585796)99:0.0080489000,((Turbo_haynesi:0.0124791650,Turbo_heterocheilus:0.0148811720)100:0.0102359609,Turbo_laetus:0.0141777839)100:0.0088648047)85:0.0047724041)76:0.0007898848,(Turbo_canaliculatus:0.0175346161,(Turbo_castanea:0.0169644413,Turbo_squamiger:0.0246754704)97:0.0031587304)100:0.0127151918)95:0.0030964176,(Turbo_fluctuosus:0.0089383089,Turbo_saxosus:0.0074947907)100:0.0169685953)98:0.0040780732,(Turbo_cidaris:0.0108553677,Turbo_sarmaticus:0.0163187193)100:0.0195305346)97:0.0038612947)71:0.0027369229)60:0.0016574378)61:0.0144604350,(Prisogaster_niger:0.0933794391,Clanculus_cruciatus:0.1777353034)70:0.0305695295)63:0.0168854886)60:0.0214954128)25:0.0000023116,Aplysia_californica:7.7860274850);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -29880.994172
+Robinson-Foulds distance between ML tree and consensus tree: 8
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+   +--Astralium_calcar
++--| (53)
+|  |  +--Astralium_pileolum
+|  +--| (99)
+|     +--Astralium_heimburgi
+|
+|           +--Astralium_wallisi
+|        +--| (100)
+|        |  +--Astralium_milloni
+|     +--| (79)
+|     |  |  +--Astralium_haematragum
+|     |  +--| (100)
+|     |     |  +--Astralium_rhodostomum
+|     |     +--| (100)
+|     |        |  +--Astralium_stellare
+|     |        +--| (100)
+|     |           +--Astralium_tentorium
+|  +--| (83)
+|  |  +--Astralium_provisorium
++--| (60)
+|  |                          +--Bellastraea_aurea
+|  |                       +--| (84)
+|  |                       |  +--Bellastraea_squamifera
+|  |                    +--| (100)
+|  |                    |  +--Bellastraea_rutidoloma
+|  |                 +--| (49)
+|  |                 |  +--Bolma_henica
+|  |              +--| (27)
+|  |              |  |           +--Guildfordia_aculeata
+|  |              |  |        +--| (95)
+|  |              |  |        |  +--Guildfordia_yoka
+|  |              |  |     +--| (63)
+|  |              |  |     |  +--Guildfordia_triumphans
+|  |              |  |  +--| (100)
+|  |              |  |  |  +--Guildfordia_superba
+|  |              |  +--| (47)
+|  |              |     |  +--Bolma_castelinae
+|  |              |     +--| (96)
+|  |              |        +--Bolma_recens
+|  |           +--| (71)
+|  |           |  |                 +--Astraea_heliotropium
+|  |           |  |              +--| (70)
+|  |           |  |              |  +-----------------Argalista_amakusaensis
+|  |           |  |           +--| (63)
+|  |           |  |           |  +--Bolma_minutiradiosa
+|  |           |  |        +--| (65)
+|  |           |  |        |  +--Bolma_opaoana
+|  |           |  |     +--| (44)
+|  |           |  |     |  |  +--Bolma_persica
+|  |           |  |     |  +--| (55)
+|  |           |  |     |     |     +--Bolma_rugosa
+|  |           |  |     |     |  +--| (100)
+|  |           |  |     |     |  |  +--Bolma_jacquelineae
+|  |           |  |     |     +--| (89)
+|  |           |  |     |        +--Bolma_andersoni
+|  |           |  |  +--| (59)
+|  |           |  |  |  |     +--Bolma_mainbaza
+|  |           |  |  |  |  +--| (98)
+|  |           |  |  |  |  |  +--Bolma_millegranosa
+|  |           |  |  |  +--| (93)
+|  |           |  |  |     +--Bolma_pseudobathyraphis
+|  |           |  +--| (37)
+|  |           |     |  +--Bolma_girgyllus
+|  |           |     +--| (48)
+|  |           |        +--Bolma_fuscolineata
+|  |        +--| (49)
+|  |        |  |  +--Bolma_guttata
+|  |        |  +--| (93)
+|  |        |     +--Bolma_modesta
+|  |     +--| (51)
+|  |     |  |  +--Cookia_sulcata
+|  |     |  +--| (27)
+|  |     |     +--Modelia_granosa
+|  |  +--| (61)
+|  |  |  |              +--Lithopoma_caelatum
+|  |  |  |           +--| (100)
+|  |  |  |           |  +--Lithopoma_americanum
+|  |  |  |        +--| (100)
+|  |  |  |        |  +--Lithopoma_tuber
+|  |  |  |     +--| (100)
+|  |  |  |     |  +--Lithopoma_phoebium
+|  |  |  |  +--| (95)
+|  |  |  |  |  |     +--Megastraea_undosa
+|  |  |  |  |  |  +--| (94)
+|  |  |  |  |  |  |  +--Pomaulax_gibberosus
+|  |  |  |  |  +--| (95)
+|  |  |  |  |     +--Pomaulax_japonicus
+|  |  |  +--| (60)
+|  |  |     |              +--Lunella_coronata
+|  |  |     |           +--| (98)
+|  |  |     |           |  |  +--Lunella_correensis
+|  |  |     |           |  +--| (87)
+|  |  |     |           |     |  +--Lunella_granulata
+|  |  |     |           |     +--| (100)
+|  |  |     |           |        +--Lunella_ogasawarana
+|  |  |     |        +--| (98)
+|  |  |     |        |  +--Lunella_cinerea
+|  |  |     |     +--| (98)
+|  |  |     |     |  +--Lunella_smaragdus
+|  |  |     |  +--| (80)
+|  |  |     |  |  |  +--Lunella_jungi
+|  |  |     |  |  +--| (100)
+|  |  |     |  |     |  +--Lunella_torquata
+|  |  |     |  |     +--| (99)
+|  |  |     |  |        +--Lunella_undulata
+|  |  |     +--| (71)
+|  |  |        |                                         +--Turbo_argyrostomus
+|  |  |        |                                      +--| (100)
+|  |  |        |                                      |  +--Turbo_sandwicensis
+|  |  |        |                                   +--| (94)
+|  |  |        |                                   |  +--Turbo_setosus
+|  |  |        |                                +--| (81)
+|  |  |        |                                |  +--Turbo_chrysostomus
+|  |  |        |                             +--| (47)
+|  |  |        |                             |  +--Turbo_markusrufi
+|  |  |        |                          +--| (52)
+|  |  |        |                          |  |     +--Turbo_kenwilliamsi
+|  |  |        |                          |  |  +--| (81)
+|  |  |        |                          |  |  |  +--Turbo_tuberculosus
+|  |  |        |                          |  +--| (97)
+|  |  |        |                          |     +--Turbo_sparverius
+|  |  |        |                       +--| (56)
+|  |  |        |                       |  +--Turbo_bruneus
+|  |  |        |                    +--| (100)
+|  |  |        |                    |  +--Turbo_stenogyrus
+|  |  |        |                 +--| (97)
+|  |  |        |                 |  |  +--Turbo_jonathani
+|  |  |        |                 |  +--| (97)
+|  |  |        |                 |     +--Turbo_radiatus
+|  |  |        |              +--| (77)
+|  |  |        |              |  |  +--Turbo_cornutus
+|  |  |        |              |  +--| (100)
+|  |  |        |              |     +--Turbo_sazae
+|  |  |        |           +--| (93)
+|  |  |        |           |  |  +--Turbo_marmoratus
+|  |  |        |           |  +--| (97)
+|  |  |        |           |     +--Turbo_militaris
+|  |  |        |        +--| (76)
+|  |  |        |        |  |     +--Turbo_petholatus
+|  |  |        |        |  |  +--| (99)
+|  |  |        |        |  |  |  |  +--Turbo_jourdani
+|  |  |        |        |  |  |  +--| (100)
+|  |  |        |        |  |  |     +--Turbo_reevii
+|  |  |        |        |  +--| (85)
+|  |  |        |        |     |     +--Turbo_haynesi
+|  |  |        |        |     |  +--| (100)
+|  |  |        |        |     |  |  +--Turbo_heterocheilus
+|  |  |        |        |     +--| (100)
+|  |  |        |        |        +--Turbo_laetus
+|  |  |        |     +--| (95)
+|  |  |        |     |  |  +--Turbo_canaliculatus
+|  |  |        |     |  +--| (100)
+|  |  |        |     |     |  +--Turbo_castanea
+|  |  |        |     |     +--| (97)
+|  |  |        |     |        +--Turbo_squamiger
+|  |  |        |  +--| (98)
+|  |  |        |  |  |  +--Turbo_fluctuosus
+|  |  |        |  |  +--| (100)
+|  |  |        |  |     +--Turbo_saxosus
+|  |  |        +--| (97)
+|  |  |           |  +--Turbo_cidaris
+|  |  |           +--| (100)
+|  |  |              +--Turbo_sarmaticus
+|  +--| (63)
+|     |  +--Prisogaster_niger
+|     +--| (70)
+|        +--Clanculus_cruciatus
+|
++-----------------------------------------------------------Aplysia_californica
+
+
+Consensus tree in newick format: 
+
+((Astralium_calcar:0.0142645775,(Astralium_pileolum:0.0082968297,Astralium_heimburgi:0.0097288929)99:0.0111069806)53:0.0000026209,((((Astralium_wallisi:0.0059492019,Astralium_milloni:0.0150127830)100:0.0181358708,(Astralium_haematragum:0.0149141299,(Astralium_rhodostomum:0.0176534580,(Astralium_stellare:0.0029043247,Astralium_tentorium:0.0030306378)100:0.0107490972)100:0.0037756810)100:0.0178000010)79:0.0035759394,Astralium_provisorium:0.0324914146)83:0.0054253337,(((((((((Bellastraea_aurea:0.0134698743,Bellastraea_squamifera:0.0094572778)84:0.0022022290,Bellastraea_rutidoloma:0.0076401786)100:0.0151505144,Bolma_henica:0.0283685274)49:0.0043236972,((((Guildfordia_aculeata:0.0120265660,Guildfordia_yoka:0.0047947337)95:0.0040556160,Guildfordia_triumphans:0.0038077096)63:0.0009984922,Guildfordia_superba:0.0026114794)100:0.0143342435,(Bolma_castelinae:0.0092268669,Bolma_recens:0.0068577652)96:0.0062149794)47:0.0028891862)27:0.0000020365,((((((Astraea_heliotropium:0.0000079156,Argalista_amakusaensis:2.4398851416)70:0.0165641435,Bolma_minutiradiosa:0.0259106017)63:0.0013285016,Bolma_opaoana:0.0176955458)65:0.0045440186,(Bolma_persica:0.0270155539,((Bolma_rugosa:0.0121968753,Bolma_jacquelineae:0.0220865304)100:0.0093315897,Bolma_andersoni:0.0212517967)89:0.0013711257)55:0.0012991239)44:0.0018131988,((Bolma_mainbaza:0.0098102371,Bolma_millegranosa:0.0097449350)98:0.0055281010,Bolma_pseudobathyraphis:0.0129110965)93:0.0026086977)59:0.0019443696,(Bolma_girgyllus:0.0261158564,Bolma_fuscolineata:0.0129516632)48:0.0019430139)37:0.0007060235)71:0.0042656449,(Bolma_guttata:0.0022901434,Bolma_modesta:0.0083612792)93:0.0026823347)49:0.0017874897,(Cookia_sulcata:0.0316247036,Modelia_granosa:0.0189504505)27:0.0014980265)51:0.0020652075,(((((Lithopoma_caelatum:0.0152351645,Lithopoma_americanum:0.0156878847)100:0.0026870582,Lithopoma_tuber:0.0186443537)100:0.0109340545,Lithopoma_phoebium:0.0283039348)100:0.0089898103,((Megastraea_undosa:0.0033272752,Pomaulax_gibberosus:0.5100288797)94:0.0054234159,Pomaulax_japonicus:0.0152657841)95:0.0045601462)95:0.0092683476,(((((Lunella_coronata:0.0076575816,(Lunella_correensis:0.0022846635,(Lunella_granulata:0.0053753036,Lunella_ogasawarana:0.0066135800)100:0.0136234021)87:0.0021458262)98:0.0193459405,Lunella_cinerea:0.0543036297)98:0.0068275541,Lunella_smaragdus:0.0266696166)98:0.0095260419,(Lunella_jungi:0.0280328586,(Lunella_torquata:0.0113375593,Lunella_undulata:0.0194429359)99:0.0107258756)100:0.0311068544)80:0.0041485362,((((((((((((((Turbo_argyrostomus:0.0042853737,Turbo_sandwicensis:0.0119781612)100:0.0084899841,Turbo_setosus:0.0188997754)94:0.0017586187,Turbo_chrysostomus:0.0207847982)81:0.0025992820,Turbo_markusrufi:0.0134875879)47:0.0002909537,((Turbo_kenwilliamsi:0.0048831588,Turbo_tuberculosus:0.0106466801)81:0.0004303053,Turbo_sparverius:0.0128153331)97:0.0027363537)52:0.0008033184,Turbo_bruneus:0.0117024506)56:0.0005993975,Turbo_stenogyrus:0.0088787782)100:0.0088112585,(Turbo_jonathani:0.0148205260,Turbo_radiatus:0.0182665794)97:0.0031042920)97:0.0018531575,(Turbo_cornutus:0.0006279857,Turbo_sazae:0.0013413570)100:0.0119961494)77:0.0023454172,(Turbo_marmoratus:0.0134434990,Turbo_militaris:0.0172334830)97:0.0057148684)93:0.0017713562,((Turbo_petholatus:0.0310008761,(Turbo_jourdani:0.0177061820,Turbo_reevii:0.0112638298)100:0.0079605642)99:0.0080282220,((Turbo_haynesi:0.0124822174,Turbo_heterocheilus:0.0148804435)100:0.0102535718,Turbo_laetus:0.0141820733)100:0.0088963234)85:0.0047778954)76:0.0007949449,(Turbo_canaliculatus:0.0175633697,(Turbo_castanea:0.0169797814,Turbo_squamiger:0.0246879254)97:0.0031554178)100:0.0127399426)95:0.0031355395,(Turbo_fluctuosus:0.0089791382,Turbo_saxosus:0.0074416139)100:0.0169204164)98:0.0041565477,(Turbo_cidaris:0.0108798027,Turbo_sarmaticus:0.0163122682)100:0.0195216321)97:0.0035850344)71:0.0027761326)60:0.0015330169)61:0.0144893727,(Prisogaster_niger:0.0929721140,Clanculus_cruciatus:0.1782498554)70:0.0304708875)63:0.0172749376)60:0.0216360679,Aplysia_californica:7.7887636924);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 01:39:56 2027
+Total CPU time used: 247.65733 seconds (0h:4m:7s)
+Total wall-clock time used: 253.315439 seconds (0h:4m:13s)
+

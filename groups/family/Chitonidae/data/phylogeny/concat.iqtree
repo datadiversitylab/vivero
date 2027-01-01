@@ -1,0 +1,384 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 57 taxa with 5 partitions and 4677 total sites (60.869% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	18	269	109	42	139	139	16S.fasta
+   2	DNA	20	1743	259	157	1418	1418	18S.fasta
+   3	DNA	16	1302	138	58	1159	1159	28S.fasta
+   4	DNA	53	669	330	246	403	403	COI.fasta
+   5	DNA	12	694	542	360	165	165	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM2u+R2:16S.fasta,TN+R2:18S.fasta,TN+F+I+G4:28S.fasta,TIM+F+I+R4:COI.fasta,HKY+G4:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM2u+R2          -1467.860    2945.720 + 3.03e-314    2945.948 + 3.23e-314    2963.694 + 1.48e-323
+   2  TN+R2             -5509.356   11028.713 + 3.03e-314   11028.747 + 3.23e-314   11056.029 + 1.48e-323
+   3  TN+F+I+G4         -3142.339    6300.678 + 3.03e-314    6300.789 + 3.23e-314    6342.051 + 1.48e-323
+   4  TIM+F+I+R4       -11036.329   22100.658 + 3.03e-314   22101.300 + 3.23e-314   22163.739 + 1.48e-323
+   5  HKY+G4            -5262.331   10530.662 + 3.03e-314   10530.697 + 3.23e-314   10544.289 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM2u+F+R2     0.3004  TPM2u{3.03683,6.76428}+F{0.253639,0.208579,0.269988,0.267795}+R2{0.874128,0.522859,0.125872,4.31354}
+   2  TN+F+R2        0.0902  TN{1.48482,3.71307}+F{0.248143,0.228512,0.271835,0.251509}+R2{0.89206,0.197807,0.10794,7.62967}
+   3  TN+F+I+G4      0.0795  TN{3.70525,8.47592}+F{0.245817,0.250553,0.303065,0.200565}+I{0.596375}+G4{0.326451}
+   4  TIM+F+I+R4     2.9771  TIM{23.4616,7.57888,98.9402}+F{0.270366,0.174913,0.206668,0.348054}+I{0.574542}+R4{0.0549203,0.072133,0.197118,0.793709,0.108174,2.81155,0.0652455,8.20666}
+   5  HKY+F+G4       3.3773  HKY{1.37085}+F{0.221881,0.253073,0.254116,0.27093}+G4{0.939749}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -26331.0208 (s.e. 662.4015)
+Unconstrained log-likelihood (without tree): -17773.8832
+Number of free parameters (#branches + #model parameters): 154
+Akaike information criterion (AIC) score: 52970.0416
+Corrected Akaike information criterion (AICc) score: 52980.5989
+Bayesian information criterion (BIC) score: 53963.4051
+
+Marginal log-likelihood of the tree: -29955.5343
+Marginal Akaike information criterion (mAIC) score: 60219.0686
+
+Total tree length (sum of branch lengths): 14.6382
+Sum of internal branch lengths: 1.7216 (11.7613% of tree length)
+
+WARNING: 2 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Leptochiton_asellus' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                 +--Acanthopleura_gemmata
+                              +**| (37)
+                              |  +--Onithochiton_erythraeus
+                           +--| (50)
+                           |  +--Liolophura_gaimardi
+                        +--| (72)
+                        |  |  +--Acanthopleura_vaillantii
+                        |  +--| (80)
+                        |     +---------------------------------------------------------Lucilina_sueziensis
+                     +--| (81)
+                     |  +--Acanthopleura_granulata
+                  +--| (96)
+                  |  +--Acanthopleura_planispina
+               +--| (98)
+               |  +--Acanthopleura_testudo
+            +--| (97)
+            |  +--Acanthopleura_spinosa
+         +--| (87)
+         |  |     +--Acanthopleura_loochooana
+         |  |  +--| (100)
+         |  |  |  +--Squamopleura_miles
+         |  +--| (97)
+         |     |  +--Liolophura_japonica
+         |     +--| (100)
+         |        +--Acanthopleura_tenuispinosa
+      +--| (56)
+      |  |     +--Tonicia_forbesii
+      |  |  +--| (98)
+      |  |  |  +--Tonicia_schrammi
+      |  +--| (91)
+      |     |     +--Tonicia_calbucensis
+      |     |  +--| (98)
+      |     |  |  |  +--Tonicia_chilensis
+      |     |  |  +--| (100)
+      |     |  |     +--Tonicia_lebruni
+      |     +--| (100)
+      |        +--Tonicia_swainsoni
+   +--| (38)
+   |  |           +--Lucilina_amanda
+   |  |        +--| (100)
+   |  |        |  +--Lucilina_lamellosa
+   |  |     +--| (43)
+   |  |     |  +--Onithochiton_neglectus
+   |  |  +--| (90)
+   |  |  |  |  +--Onithochiton_hirasei
+   |  |  |  +--| (100)
+   |  |  |     +--Onithochiton_gotoi
+   |  +--| (75)
+   |     |  +--Enoplochiton_niger
+   |     +--| (95)
+   |        +--Mesotomura_echinata
++--| (81)
+|  +--Tegulaplax_hululensis
+|
+|                          +--Rhyssoplax_komaiana
+|                       +--| (100)
+|                       |  +--Rhyssoplax_burmana
+|                    +--| (74)
+|                    |  +--Rhyssoplax_linsleyi
+|                 +--| (100)
+|                 |  |  +--Rhyssoplax_kurodai
+|                 |  +--| (78)
+|                 |     |        +--Rhyssoplax_olivacea
+|                 |     |     +--| (98)
+|                 |     |     |  +--Rhyssoplax_affinis
+|                 |     |  +--| (100)
+|                 |     |  |  +--Rhyssoplax_canariensis
+|                 |     +--| (100)
+|                 |        +--Rhyssoplax_corallina
+|              +**| (28)
+|              |  |           +--Sypharochiton_pelliserpentis
+|              |  |        +--| (75)
+|              |  |        |  |  +--Sypharochiton_sinclairi
+|              |  |        |  +--| (73)
+|              |  |        |     +--Sypharochiton_torri
+|              |  |     +--| (89)
+|              |  |     |  +--Sypharochiton_aorangi
+|              |  |  +--| (71)
+|              |  |  |  +--Chiton_glaucus
+|              |  +--| (55)
+|              |     |  +--Chiton_barnesii
+|              |     +--| (93)
+|              |        +--Chiton_granosus
+|           +--| (51)
+|           |  |  +--Chiton_cumingsii
+|           |  +--| (99)
+|           |     +--Chiton_magnificus
+|        +--| (50)
+|        |  |     +--Chiton_albolineatus
+|        |  |  +--| (99)
+|        |  |  |  +--Chiton_virgulatus
+|        |  +--| (100)
+|        |     +--Chiton_stokesii
+|     +--| (79)
+|     |  |  +--Chiton_articulatus
+|     |  +--| (99)
+|     |     +--Chiton_tuberculatus
+|  +--| (76)
+|  |  |     +**Ischnochiton_comptus
+|  |  |  +--| (100)
+|  |  |  |  |  +**Chiton_granoradiatus
+|  |  |  |  +--| (100)
+|  |  |  |     +**Rhyssoplax_peregrina
+|  |  +--| (59)
+|  |     |  +--Callistochiton_antiquus
+|  |     +--| (60)
+|  |        +--Lucilina_pacifica
++--| (36)
+|  |  +--Lepidochitona_cinerea
+|  +--| (84)
+|     +--Mopalia_muscosa
+|
++--Leptochiton_asellus
+
+Tree in newick format:
+
+((((((((((((Acanthopleura_gemmata:0.0180363862,Onithochiton_erythraeus:0.4121610020)37:0.0000606947,Liolophura_gaimardi:0.0288258707)50:0.0205900808,(Acanthopleura_vaillantii:0.0173984501,Lucilina_sueziensis:8.1925839258)80:0.1022922014)72:0.0098547046,Acanthopleura_granulata:0.0840581190)81:0.0094004823,Acanthopleura_planispina:0.0893809221)96:0.0095604842,Acanthopleura_testudo:0.0654692036)98:0.0164251217,Acanthopleura_spinosa:0.0607144898)97:0.0147528744,((Acanthopleura_loochooana:0.1921621565,Squamopleura_miles:0.0624407339)100:0.0124918435,(Liolophura_japonica:0.0027559737,Acanthopleura_tenuispinosa:0.0106832837)100:0.0579198445)97:0.0124254675)87:0.0235061304,((Tonicia_forbesii:0.0743856172,Tonicia_schrammi:0.0933417289)98:0.0124277581,((Tonicia_calbucensis:0.0595981109,(Tonicia_chilensis:0.0018406964,Tonicia_lebruni:0.0008351784)100:0.0186588927)98:0.0090486727,Tonicia_swainsoni:0.0807972520)100:0.0547156678)91:0.0351491678)56:0.0230269985,((((Lucilina_amanda:0.1552493973,Lucilina_lamellosa:0.0712419278)100:0.0624364453,Onithochiton_neglectus:0.0827364713)43:0.0137613861,(Onithochiton_hirasei:0.0099738408,Onithochiton_gotoi:0.0118602266)100:0.0662012148)90:0.0179818809,(Enoplochiton_niger:0.1018148473,Mesotomura_echinata:0.1103146092)95:0.0463378443)75:0.0230201068)38:0.0035509562,Tegulaplax_hululensis:0.1278872369)81:0.0225520491,(((((((((Rhyssoplax_komaiana:0.0022948552,Rhyssoplax_burmana:0.0074436111)100:0.1005342562,Rhyssoplax_linsleyi:0.0984394424)74:0.0071549346,(Rhyssoplax_kurodai:0.0730611130,(((Rhyssoplax_olivacea:0.0238570911,Rhyssoplax_affinis:0.2450310082)98:0.0329094526,Rhyssoplax_canariensis:0.0313215979)100:0.0489204311,Rhyssoplax_corallina:0.0510133110)100:0.0560037493)78:0.0206168151)100:0.0805923354,((((Sypharochiton_pelliserpentis:0.0542955378,(Sypharochiton_sinclairi:0.0481290749,Sypharochiton_torri:0.0682982725)73:0.0032511299)75:0.0147173720,Sypharochiton_aorangi:0.0407037838)89:0.0172080337,Chiton_glaucus:0.1482927959)71:0.0194826230,(Chiton_barnesii:0.0921998834,Chiton_granosus:0.0790282648)93:0.0198063691)55:0.0129126303)28:0.0000024411,(Chiton_cumingsii:0.0409523515,Chiton_magnificus:0.0460576611)99:0.0341513240)51:0.0299316525,((Chiton_albolineatus:0.0188089202,Chiton_virgulatus:0.0398573297)99:0.0097902586,Chiton_stokesii:0.0334419742)100:0.0794918696)50:0.0104973818,(Chiton_articulatus:0.1455749162,Chiton_tuberculatus:0.0318779934)99:0.0565419509)79:0.0336870768,((Ischnochiton_comptus:0.0000022128,(Chiton_granoradiatus:0.0000010002,Rhyssoplax_peregrina:0.0000010002)100:0.0011265206)100:0.1945656924,(Callistochiton_antiquus:0.2361135153,Lucilina_pacifica:0.1286724979)60:0.0119811234)59:0.0306668573)76:0.0424515154,(Lepidochitona_cinerea:0.3078743345,Mopalia_muscosa:0.3129928540)84:0.0503014229)36:0.0053264318,Leptochiton_asellus:0.2912874405);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -26331.259286
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                    +--Acanthopleura_gemmata
+                                 +--| (40)
+                                 |  +--Liolophura_gaimardi
+                              +--| (50)
+                              |  +--Onithochiton_erythraeus
+                           +--| (72)
+                           |  |  +--Acanthopleura_vaillantii
+                           |  +--| (80)
+                           |     +---------------------------------------------------------Lucilina_sueziensis
+                        +--| (81)
+                        |  +--Acanthopleura_granulata
+                     +--| (96)
+                     |  +--Acanthopleura_planispina
+                  +--| (98)
+                  |  +--Acanthopleura_testudo
+               +--| (97)
+               |  +--Acanthopleura_spinosa
+            +--| (87)
+            |  |     +--Acanthopleura_loochooana
+            |  |  +--| (100)
+            |  |  |  +--Squamopleura_miles
+            |  +--| (97)
+            |     |  +--Liolophura_japonica
+            |     +--| (100)
+            |        +--Acanthopleura_tenuispinosa
+         +--| (56)
+         |  |     +--Tonicia_forbesii
+         |  |  +--| (98)
+         |  |  |  +--Tonicia_schrammi
+         |  +--| (91)
+         |     |     +--Tonicia_calbucensis
+         |     |  +--| (98)
+         |     |  |  |  +--Tonicia_chilensis
+         |     |  |  +--| (100)
+         |     |  |     +--Tonicia_lebruni
+         |     +--| (100)
+         |        +--Tonicia_swainsoni
+      +--| (38)
+      |  |        +--Lucilina_amanda
+      |  |     +--| (100)
+      |  |     |  +--Lucilina_lamellosa
+      |  |  +--| (90)
+      |  |  |  |     +--Onithochiton_hirasei
+      |  |  |  |  +--| (100)
+      |  |  |  |  |  +--Onithochiton_gotoi
+      |  |  |  +--| (56)
+      |  |  |     +--Onithochiton_neglectus
+      |  +--| (75)
+      |     |  +--Enoplochiton_niger
+      |     +--| (95)
+      |        +--Mesotomura_echinata
+   +--| (81)
+   |  +--Tegulaplax_hululensis
++--| (43)
+|  |                       +--Rhyssoplax_komaiana
+|  |                    +--| (100)
+|  |                    |  +--Rhyssoplax_burmana
+|  |                 +--| (74)
+|  |                 |  +--Rhyssoplax_linsleyi
+|  |              +--| (100)
+|  |              |  |  +--Rhyssoplax_kurodai
+|  |              |  +--| (78)
+|  |              |     |        +--Rhyssoplax_olivacea
+|  |              |     |     +--| (98)
+|  |              |     |     |  +--Rhyssoplax_affinis
+|  |              |     |  +--| (100)
+|  |              |     |  |  +--Rhyssoplax_canariensis
+|  |              |     +--| (100)
+|  |              |        +--Rhyssoplax_corallina
+|  |           +--| (28)
+|  |           |  |           +--Sypharochiton_pelliserpentis
+|  |           |  |        +--| (75)
+|  |           |  |        |  |  +--Sypharochiton_sinclairi
+|  |           |  |        |  +--| (73)
+|  |           |  |        |     +--Sypharochiton_torri
+|  |           |  |     +--| (89)
+|  |           |  |     |  +--Sypharochiton_aorangi
+|  |           |  |  +--| (71)
+|  |           |  |  |  +--Chiton_glaucus
+|  |           |  +--| (55)
+|  |           |     |  +--Chiton_barnesii
+|  |           |     +--| (93)
+|  |           |        +--Chiton_granosus
+|  |        +--| (51)
+|  |        |  |  +--Chiton_cumingsii
+|  |        |  +--| (99)
+|  |        |     +--Chiton_magnificus
+|  |     +--| (50)
+|  |     |  |     +--Chiton_albolineatus
+|  |     |  |  +--| (99)
+|  |     |  |  |  +--Chiton_virgulatus
+|  |     |  +--| (100)
+|  |     |     +--Chiton_stokesii
+|  |  +--| (79)
+|  |  |  |  +--Chiton_articulatus
+|  |  |  +--| (99)
+|  |  |     +--Chiton_tuberculatus
+|  +--| (76)
+|     |     +--Ischnochiton_comptus
+|     |  +--| (100)
+|     |  |  |  +--Chiton_granoradiatus
+|     |  |  +--| (100)
+|     |  |     +--Rhyssoplax_peregrina
+|     +--| (59)
+|        |  +--Callistochiton_antiquus
+|        +--| (60)
+|           +--Lucilina_pacifica
+|
+|  +--Lepidochitona_cinerea
++--| (84)
+|  +--Mopalia_muscosa
+|
++--Leptochiton_asellus
+
+
+Consensus tree in newick format: 
+
+(((((((((((((Acanthopleura_gemmata:0.0180800578,Liolophura_gaimardi:0.0288480978)40:0.0094632351,Onithochiton_erythraeus:0.4111854251)50:0.0104869362,(Acanthopleura_vaillantii:0.0172440267,Lucilina_sueziensis:8.1865721572)80:0.1025941048)72:0.0102488879,Acanthopleura_granulata:0.0841142880)81:0.0095368606,Acanthopleura_planispina:0.0893914696)96:0.0095409398,Acanthopleura_testudo:0.0656184275)98:0.0164644367,Acanthopleura_spinosa:0.0606909317)97:0.0146421649,((Acanthopleura_loochooana:0.1920672023,Squamopleura_miles:0.0623818911)100:0.0125590877,(Liolophura_japonica:0.0027624886,Acanthopleura_tenuispinosa:0.0106743100)100:0.0579118965)97:0.0124774677)87:0.0236714011,((Tonicia_forbesii:0.0745144289,Tonicia_schrammi:0.0933286939)98:0.0124107358,((Tonicia_calbucensis:0.0597649622,(Tonicia_chilensis:0.0018402741,Tonicia_lebruni:0.0008378011)100:0.0186442611)98:0.0091707933,Tonicia_swainsoni:0.0809346513)100:0.0547447079)91:0.0351644214)56:0.0221656651,(((Lucilina_amanda:0.1532292443,Lucilina_lamellosa:0.0722916023)100:0.0728166185,((Onithochiton_hirasei:0.0099728741,Onithochiton_gotoi:0.0118162553)100:0.0643028687,Onithochiton_neglectus:0.0931350566)56:0.0064960078)90:0.0168968556,(Enoplochiton_niger:0.1021482335,Mesotomura_echinata:0.1105900105)95:0.0470296261)75:0.0215569251)38:0.0035189373,Tegulaplax_hululensis:0.1286611971)81:0.0240449722,((((((((Rhyssoplax_komaiana:0.0022643595,Rhyssoplax_burmana:0.0074895005)100:0.1007693136,Rhyssoplax_linsleyi:0.0986723736)74:0.0069825882,(Rhyssoplax_kurodai:0.0730979749,(((Rhyssoplax_olivacea:0.0246477918,Rhyssoplax_affinis:0.2436640485)98:0.0320895372,Rhyssoplax_canariensis:0.0314488400)100:0.0489503643,Rhyssoplax_corallina:0.0511989403)100:0.0560902718)78:0.0206413118)100:0.0805369000,((((Sypharochiton_pelliserpentis:0.0543888821,(Sypharochiton_sinclairi:0.0482734347,Sypharochiton_torri:0.0683442530)73:0.0032373598)75:0.0147406150,Sypharochiton_aorangi:0.0408278346)89:0.0169995315,Chiton_glaucus:0.1487989017)71:0.0195905090,(Chiton_barnesii:0.0925070451,Chiton_granosus:0.0789533577)93:0.0199751538)55:0.0128709883)28:0.0000027766,(Chiton_cumingsii:0.0410489518,Chiton_magnificus:0.0462302229)99:0.0342242897)51:0.0300384036,((Chiton_albolineatus:0.0188632296,Chiton_virgulatus:0.0398756970)99:0.0097881149,Chiton_stokesii:0.0335315562)100:0.0797936416)50:0.0106409558,(Chiton_articulatus:0.1457128400,Chiton_tuberculatus:0.0319884458)99:0.0568325777)79:0.0326487943,((Ischnochiton_comptus:0.0000022398,(Chiton_granoradiatus:0.0000024617,Rhyssoplax_peregrina:0.0000024617)100:0.0011287239)100:0.1941347674,(Callistochiton_antiquus:0.2371897178,Lucilina_pacifica:0.1287381160)60:0.0118782124)59:0.0319097658)76:0.0433408736)43:0.0151136270,(Lepidochitona_cinerea:0.3028363216,Mopalia_muscosa:0.3086350719)84:0.0465737937,Leptochiton_asellus:0.2782444824);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 17:57:46 2026
+Total CPU time used: 81.815093 seconds (0h:1m:21s)
+Total wall-clock time used: 83.26584601 seconds (0h:1m:23s)
+

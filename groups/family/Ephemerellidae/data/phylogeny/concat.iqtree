@@ -1,0 +1,537 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 95 taxa with 6 partitions and 4518 total sites (58.1273% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	27	238	177	119	65	65	12S.fasta
+   2	DNA	28	300	138	64	184	184	16S.fasta
+   3	DNA	36	1724	412	176	1388	1388	18S.fasta
+   4	DNA	27	1244	362	114	933	933	28S.fasta
+   5	DNA	87	636	348	260	174	174	COI.fasta
+   6	DNA	37	376	178	96	263	263	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2+F+R3:12S.fasta,TPM2u+F+R2:16S.fasta,TN+I+R2:18S.fasta,TN+F+R2:28S.fasta,GTR+F+I+G4:COI.fasta,GTR+F+I+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2+F+R3         -3487.377    6996.754 + 3.05e-314    6997.922 + 3.23e-314    7034.949 + 1.48e-323
+   2  TPM2u+F+R2        -1847.388    3710.777 + 3.05e-314    3711.271 + 3.23e-314    3740.407 + 1.48e-323
+   3  TN+I+R2           -6264.244   12540.487 + 3.05e-314   12540.536 + 3.23e-314   12573.202 + 1.48e-323
+   4  TN+F+R2           -4711.158    9438.316 + 3.05e-314    9438.433 + 3.23e-314    9479.325 + 1.48e-323
+   5  GTR+F+I+G4       -20775.220   41572.440 + 3.05e-314   41572.863 + 3.23e-314   41621.447 + 1.48e-323
+   6  GTR+F+I+G4        -3197.596    6417.191 + 3.05e-314    6417.916 + 3.23e-314    6460.417 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F+R3      2.6457  TIM2{1.84424,4.44216,8.96808}+F{0.324234,0.150141,0.219684,0.305941}+R3{0.537174,0.0831532,0.276715,0.925428,0.186111,3.75718}
+   2  TPM2u+F+R2     0.5173  TPM2u{3.0311,12.0349}+F{0.278705,0.168002,0.262706,0.290587}+R2{0.835427,0.22887,0.164573,4.91451}
+   3  TN+F+I+R2      0.1700  TN{1.91455,4.21526}+F{0.238123,0.239902,0.280832,0.241143}+I{0.607435}+R2{0.324404,1.19983,0.0681617,8.9606}
+   4  TN+F+R2        0.2371  TN{1.80564,3.20657}+F{0.243629,0.251195,0.305277,0.1999}+R2{0.864367,0.32153,0.135633,5.32376}
+   5  GTR+F+I+G4     4.3209  GTR{1.05002,5.90255,2.02113,0.533962,13.4338}+F{0.244206,0.210506,0.201751,0.343537}+I{0.197532}+G4{0.406664}
+   6  GTR+F+I+G4     1.0560  GTR{0.807276,3.59458,6.10483,1.07528,15.0705}+F{0.225254,0.317138,0.273492,0.184116}+I{0.652511}+G4{0.894699}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -40104.9188 (s.e. 1247.4906)
+Unconstrained log-likelihood (without tree): -21252.9851
+Number of free parameters (#branches + #model parameters): 244
+Akaike information criterion (AIC) score: 80697.8375
+Corrected Akaike information criterion (AICc) score: 80725.8179
+Bayesian information criterion (BIC) score: 82263.2988
+
+Marginal log-likelihood of the tree: -44644.5525
+Marginal Akaike information criterion (mAIC) score: 89777.1049
+
+Total tree length (sum of branch lengths): 16.8097
+Sum of internal branch lengths: 1.6826 (10.0096% of tree length)
+
+WARNING: 1 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon 'Paraleptophlebia_vaciva' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                        +--Attenella_margarita
+                     +--| (78)
+                     |  +--Attenella_attenuata
+                  +--| (46)
+                  |  +--Teloganopsis_deficiens
+               +--| (86)
+               |  |  +--Caudatella_hystrix
+               |  +--| (45)
+               |     |              +--Serratella_serrata
+               |     |           +--| (100)
+               |     |           |  +--Serratella_serratoides
+               |     |        +--| (100)
+               |     |        |  +--Serratella_frisoni
+               |     |     +--| (99)
+               |     |     |  +--Serratella_micheneri
+               |     |  +--| (97)
+               |     |  |  +--Serratella_setigera
+               |     +--| (44)
+               |        |              +**Teloganopsis_media
+               |        |           +--| (89)
+               |        |           |  +--------------------------------------------------------Cincticostella_levanidovae
+               |        |        +--| (94)
+               |        |        |  +--Teloganopsis_brocha
+               |        |     +--| (97)
+               |        |     |  +--Teloganopsis_punctisetae
+               |        |  +--| (67)
+               |        |  |  |        +--Torleya_major
+               |        |  |  |     +--| (99)
+               |        |  |  |     |  +--Torleya_japonica
+               |        |  |  |  +--| (76)
+               |        |  |  |  |  |  +--Torleya_coheri
+               |        |  |  |  |  +--| (81)
+               |        |  |  |  |     +--Torleya_naga
+               |        |  |  +--| (75)
+               |        |  |     |  +--Quatica_ikonomovi
+               |        |  |     +--| (89)
+               |        |  |        +--Serratella_elissa
+               |        +--| (55)
+               |           |  +--Serratella_ignita
+               |           +--| (98)
+               |              +--Serratella_zapekinae
+            +--| (73)
+            |  |                       +--Caurinella_idahoensis
+            |  |                    +--| (77)
+            |  |                    |  |        +--Cincticostella_elongatula
+            |  |                    |  |     +--| (99)
+            |  |                    |  |     |  +--Cincticostella_nigra
+            |  |                    |  |  +--| (99)
+            |  |                    |  |  |  |  +--Ephacerella_longicaudata
+            |  |                    |  |  |  +--| (99)
+            |  |                    |  |  |     +--Cincticostella_fusca
+            |  |                    |  +--| (78)
+            |  |                    |     |  +--Ephemerella_maculata
+            |  |                    |     +--| (72)
+            |  |                    |        |        +--Cincticostella_braaschi
+            |  |                    |        |     +--| (93)
+            |  |                    |        |     |  +--Ephemerella_catawba
+            |  |                    |        |  +--| (98)
+            |  |                    |        |  |  |  +--Ephemerella_dorothea
+            |  |                    |        |  |  +--| (89)
+            |  |                    |        |  |     |  +--Ephemerella_invaria
+            |  |                    |        |  |     +--| (78)
+            |  |                    |        |  |        +--Ephemerella_subvaria
+            |  |                    |        +--| (97)
+            |  |                    |           +--Ephemerella_excrucians
+            |  |                 +--| (55)
+            |  |                 |  |  +--Cincticostella_insolta
+            |  |                 |  +--| (84)
+            |  |                 |     +--Spinorea_gilliesi
+            |  |              +--| (67)
+            |  |              |  |     +--Cincticostella_orientalis
+            |  |              |  |  +--| (64)
+            |  |              |  |  |  +--Cincticostella_gosei
+            |  |              |  +--| (53)
+            |  |              |     +--Cincticostella_femorata
+            |  |           +--| (58)
+            |  |           |  |     +--Drunella_coloradensis
+            |  |           |  |  +--| (83)
+            |  |           |  |  |  +--Drunella_flavilinea
+            |  |           |  +--| (98)
+            |  |           |     |  +--Drunella_pelosa
+            |  |           |     +--| (96)
+            |  |           |        +--Drunella_lepnevae
+            |  |        +--| (34)
+            |  |        |  |  +--Drunella_doddsi
+            |  |        |  +--| (35)
+            |  |        |     |  +--Drunella_spinifera
+            |  |        |     +--| (100)
+            |  |        |        +--Drunella_grandis
+            |  |     +--| (66)
+            |  |     |  |           +--Drunella_ishiyamana
+            |  |     |  |        +--| (77)
+            |  |     |  |        |  +--Drunella_cryptomeria
+            |  |     |  |     +--| (75)
+            |  |     |  |     |  +--Drunella_submontana
+            |  |     |  |  +--| (60)
+            |  |     |  |  |  |     +--Drunella_trispina
+            |  |     |  |  |  |  +--| (98)
+            |  |     |  |  |  |  |  +--Drunella_aculea
+            |  |     |  |  |  +--| (77)
+            |  |     |  |  |     |  +--Drunella_sachalinensis
+            |  |     |  |  |     +--| (89)
+            |  |     |  |  |        +--Drunella_kohnoi
+            |  |     |  +--| (49)
+            |  |     |     |        +--Drunella_tuberculata
+            |  |     |     |     +--| (100)
+            |  |     |     |     |  +--Drunella_walkeri
+            |  |     |     |  +--| (43)
+            |  |     |     |  |  |  +--Drunella_cornuta
+            |  |     |     |  |  +--| (100)
+            |  |     |     |  |     +--Drunella_triacantha
+            |  |     |     +--| (46)
+            |  |     |        |  +--Drunella_cornutella
+            |  |     |        +--| (94)
+            |  |     |           +--Drunella_lata
+            |  |  +--| (76)
+            |  |  |  |           +--Ephemerella_atagosana
+            |  |  |  |        +--| (99)
+            |  |  |  |        |  +--Ephemerella_kozhovi
+            |  |  |  |     +--| (94)
+            |  |  |  |     |  +--Ephemerella_needhami
+            |  |  |  |  +--| (61)
+            |  |  |  |  |  +--Ephemerella_notata
+            |  |  |  +--| (97)
+            |  |  |     |  +--Ephemerella_aurivillii
+            |  |  |     +--| (95)
+            |  |  |        |  +--Ephemerella_mucronata
+            |  |  |        +--| (57)
+            |  |  |           +--Penelomax_septentrionalis
+            |  +--| (97)
+            |     |  +--Drunella_basalis
+            |     +--| (96)
+            |        +--Torleya_padunica
+         +--| (77)
+         |  |  +--Hyrtanella_pascalae
+         |  +--| (80)
+         |     +--Timpanoga_hecuba
+      +--| (77)
+      |  |        +--Dannella_provonshai
+      |  |     +--| (100)
+      |  |     |  +--Dannella_lita
+      |  |  +--| (100)
+      |  |  |  +--Dannella_simplex
+      |  +--| (93)
+      |     |        +--Dentatella_coxalis
+      |     |     +--| (100)
+      |     |     |  +--Eurylophella_lutulenta
+      |     |  +--| (52)
+      |     |  |  |        +--Eurylophella_doris
+      |     |  |  |     +--| (92)
+      |     |  |  |     |  +--Eurylophella_poconoensis
+      |     |  |  |  +--| (100)
+      |     |  |  |  |  +--Eurylophella_temporalis
+      |     |  |  +--| (36)
+      |     |  |     +--Eurylophella_enoensis
+      |     +--| (98)
+      |        |              +--Eurylophella_aestiva
+      |        |           +--| (47)
+      |        |           |  |  +--Eurylophella_funeralis
+      |        |           |  +--| (49)
+      |        |           |     +--Eurylophella_karelica
+      |        |        +--| (46)
+      |        |        |  +--Eurylophella_bicoloroides
+      |        |     +--| (41)
+      |        |     |  |  +--Eurylophella_bicolor
+      |        |     |  +--| (99)
+      |        |     |     +--Eurylophella_minimella
+      |        |  +--| (45)
+      |        |  |  |     +--Eurylophella_macdunnoughi
+      |        |  |  |  +--| (98)
+      |        |  |  |  |  +--Eurylophella_verisimilis
+      |        |  |  +--| (74)
+      |        |  |     +--Eurylophella_prudentalis
+      |        +--| (98)
+      |           +--Eurylophella_oviruptis
+   +--| (88)
+   |  +--Ephemerella_tibialis
++--| (77)
+|  |     +--Leptohyphes_zalope
+|  |  +--| (84)
+|  |  |  +--Torleya_nepalica
+|  +--| (65)
+|     |  +--Ephemera_simulans
+|     +--| (100)
+|        +--Euthyplocia_hecuba
+|
++--Paraleptophlebia_vaciva
+|
++--Caenis_luctuosa
+
+Tree in newick format:
+
+(((((((((Attenella_margarita:0.0729999995,Attenella_attenuata:0.0515160849)78:0.0174290583,Teloganopsis_deficiens:0.0839668146)46:0.0047039270,(Caudatella_hystrix:0.0843324332,(((((Serratella_serrata:0.0133756173,Serratella_serratoides:0.0093581950)100:0.0210202780,Serratella_frisoni:0.0614595208)100:0.0114932930,Serratella_micheneri:0.0617935763)99:0.0194252849,Serratella_setigera:0.0641509733)97:0.0190079537,(((((Teloganopsis_media:0.0000022427,Cincticostella_levanidovae:10.0037283446)89:0.1281786007,Teloganopsis_brocha:0.0518221293)94:0.0443690420,Teloganopsis_punctisetae:0.0191992386)97:0.0967838676,(((Torleya_major:0.0841599212,Torleya_japonica:0.1810168759)99:0.0413847788,(Torleya_coheri:0.0597072271,Torleya_naga:0.0697938219)81:0.0137814614)76:0.0187887094,(Quatica_ikonomovi:0.0598331244,Serratella_elissa:0.0675829790)89:0.0142916465)75:0.0166933337)67:0.0070879574,(Serratella_ignita:0.0434564371,Serratella_zapekinae:0.0431413402)98:0.0156827891)55:0.0191654596)44:0.0094367755)45:0.0078065277)86:0.0134932457,((((((((Caurinella_idahoensis:0.0473584269,(((Cincticostella_elongatula:0.0213006424,Cincticostella_nigra:0.0308845700)99:0.0156139514,(Ephacerella_longicaudata:0.0441840696,Cincticostella_fusca:0.0650822412)99:0.0123448489)99:0.0102689307,(Ephemerella_maculata:0.0932672751,(((Cincticostella_braaschi:0.0308877785,Ephemerella_catawba:0.0248777284)93:0.0046087624,(Ephemerella_dorothea:0.0350191091,(Ephemerella_invaria:0.0193364739,Ephemerella_subvaria:0.0366672390)78:0.0038787201)89:0.0041468133)98:0.0273776338,Ephemerella_excrucians:0.0586478081)97:0.0163103970)72:0.0095928356)78:0.0134307489)77:0.0084738661,(Cincticostella_insolta:0.0373191867,Spinorea_gilliesi:0.0671490759)84:0.0098331797)55:0.0042330482,((Cincticostella_orientalis:0.0546839666,Cincticostella_gosei:0.0842221054)64:0.0058402386,Cincticostella_femorata:0.0823201673)53:0.0061973729)67:0.0062199546,((Drunella_coloradensis:0.0301898309,Drunella_flavilinea:0.0443394854)83:0.0070435229,(Drunella_pelosa:0.0241569566,Drunella_lepnevae:0.0664536792)96:0.0107884319)98:0.0155561102)58:0.0074407231,(Drunella_doddsi:0.0685879506,(Drunella_spinifera:0.0294000915,Drunella_grandis:0.0258818796)100:0.0328561160)35:0.0029211696)34:0.0053156855,((((Drunella_ishiyamana:0.0362887010,Drunella_cryptomeria:0.0710890451)77:0.0120431848,Drunella_submontana:0.0475108593)75:0.0068068946,((Drunella_trispina:0.0256331020,Drunella_aculea:0.0652425265)98:0.0126730349,(Drunella_sachalinensis:0.0228759075,Drunella_kohnoi:0.0077714746)89:0.0355600488)77:0.0059070621)60:0.0032531497,(((Drunella_tuberculata:0.0223267214,Drunella_walkeri:0.0223006384)100:0.0260020600,(Drunella_cornuta:0.0442822698,Drunella_triacantha:0.0254315212)100:0.0195857765)43:0.0053373328,(Drunella_cornutella:0.0438637980,Drunella_lata:0.0431252328)94:0.0219411512)46:0.0034589886)49:0.0072549378)66:0.0067012028,((((Ephemerella_atagosana:0.0313816861,Ephemerella_kozhovi:0.0608260857)99:0.0134253294,Ephemerella_needhami:0.0424564340)94:0.0119418218,Ephemerella_notata:0.0550326601)61:0.0007753082,(Ephemerella_aurivillii:0.0643539472,(Ephemerella_mucronata:0.0384216971,Penelomax_septentrionalis:0.0411603939)57:0.0047583671)95:0.0081951439)97:0.0145250328)76:0.0063311363,(Drunella_basalis:0.0554463543,Torleya_padunica:0.0984163504)96:0.0307212818)97:0.0190833904)73:0.0145606712,(Hyrtanella_pascalae:0.1155853649,Timpanoga_hecuba:0.0150161061)80:0.0303223070)77:0.0056208259,(((Dannella_provonshai:0.0035486268,Dannella_lita:0.0109484758)100:0.0256999028,Dannella_simplex:0.0239821903)100:0.0476674775,(((Dentatella_coxalis:0.0455179515,Eurylophella_lutulenta:0.0193364411)100:0.0329226623,(((Eurylophella_doris:0.0063594756,Eurylophella_poconoensis:0.0095860921)92:0.0056994836,Eurylophella_temporalis:0.0144097299)100:0.0437329412,Eurylophella_enoensis:0.0505001234)36:0.0103378628)52:0.0158283563,(((((Eurylophella_aestiva:0.0788115709,(Eurylophella_funeralis:0.0336930932,Eurylophella_karelica:0.1099380601)49:0.0024875427)47:0.0060344265,Eurylophella_bicoloroides:0.0438053221)46:0.0117253154,(Eurylophella_bicolor:0.0384305204,Eurylophella_minimella:0.0296515998)99:0.0294990126)41:0.0081465730,((Eurylophella_macdunnoughi:0.0368288435,Eurylophella_verisimilis:0.0444693507)98:0.0185400391,Eurylophella_prudentalis:0.0398515154)74:0.0051940434)45:0.0134249030,Eurylophella_oviruptis:0.0843697437)98:0.0169509775)98:0.0272031194)93:0.0265754310)77:0.0168162198,Ephemerella_tibialis:0.0608195718)88:0.0327115671,((Leptohyphes_zalope:0.2344278733,Torleya_nepalica:0.1521424293)84:0.0535082555,(Ephemera_simulans:0.1101420156,Euthyplocia_hecuba:0.1948456490)100:0.0835192202)65:0.0156473636)77:0.0256158946,Paraleptophlebia_vaciva:0.1182336780,Caenis_luctuosa:0.1280005102);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -40104.947310
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                        +--Attenella_margarita
+                     +--| (78)
+                     |  +--Attenella_attenuata
+                  +--| (46)
+                  |  +--Teloganopsis_deficiens
+               +--| (86)
+               |  |  +--Caudatella_hystrix
+               |  +--| (45)
+               |     |              +--Serratella_serrata
+               |     |           +--| (100)
+               |     |           |  +--Serratella_serratoides
+               |     |        +--| (100)
+               |     |        |  +--Serratella_frisoni
+               |     |     +--| (99)
+               |     |     |  +--Serratella_micheneri
+               |     |  +--| (97)
+               |     |  |  +--Serratella_setigera
+               |     +--| (44)
+               |        |              +--Teloganopsis_media
+               |        |           +--| (89)
+               |        |           |  +--------------------------------------------------------Cincticostella_levanidovae
+               |        |        +--| (94)
+               |        |        |  +--Teloganopsis_brocha
+               |        |     +--| (97)
+               |        |     |  +--Teloganopsis_punctisetae
+               |        |  +--| (67)
+               |        |  |  |        +--Torleya_major
+               |        |  |  |     +--| (99)
+               |        |  |  |     |  +--Torleya_japonica
+               |        |  |  |  +--| (76)
+               |        |  |  |  |  |  +--Torleya_coheri
+               |        |  |  |  |  +--| (81)
+               |        |  |  |  |     +--Torleya_naga
+               |        |  |  +--| (75)
+               |        |  |     |  +--Quatica_ikonomovi
+               |        |  |     +--| (89)
+               |        |  |        +--Serratella_elissa
+               |        +--| (55)
+               |           |  +--Serratella_ignita
+               |           +--| (98)
+               |              +--Serratella_zapekinae
+            +--| (73)
+            |  |                       +--Caurinella_idahoensis
+            |  |                    +--| (77)
+            |  |                    |  |        +--Cincticostella_elongatula
+            |  |                    |  |     +--| (99)
+            |  |                    |  |     |  +--Cincticostella_nigra
+            |  |                    |  |  +--| (99)
+            |  |                    |  |  |  |  +--Ephacerella_longicaudata
+            |  |                    |  |  |  +--| (99)
+            |  |                    |  |  |     +--Cincticostella_fusca
+            |  |                    |  +--| (78)
+            |  |                    |     |  +--Ephemerella_maculata
+            |  |                    |     +--| (72)
+            |  |                    |        |        +--Cincticostella_braaschi
+            |  |                    |        |     +--| (93)
+            |  |                    |        |     |  +--Ephemerella_catawba
+            |  |                    |        |  +--| (98)
+            |  |                    |        |  |  |  +--Ephemerella_dorothea
+            |  |                    |        |  |  +--| (89)
+            |  |                    |        |  |     |  +--Ephemerella_invaria
+            |  |                    |        |  |     +--| (78)
+            |  |                    |        |  |        +--Ephemerella_subvaria
+            |  |                    |        +--| (97)
+            |  |                    |           +--Ephemerella_excrucians
+            |  |                 +--| (55)
+            |  |                 |  |  +--Cincticostella_insolta
+            |  |                 |  +--| (84)
+            |  |                 |     +--Spinorea_gilliesi
+            |  |              +--| (67)
+            |  |              |  |     +--Cincticostella_orientalis
+            |  |              |  |  +--| (64)
+            |  |              |  |  |  +--Cincticostella_gosei
+            |  |              |  +--| (53)
+            |  |              |     +--Cincticostella_femorata
+            |  |           +--| (58)
+            |  |           |  |     +--Drunella_coloradensis
+            |  |           |  |  +--| (83)
+            |  |           |  |  |  +--Drunella_flavilinea
+            |  |           |  +--| (98)
+            |  |           |     |  +--Drunella_pelosa
+            |  |           |     +--| (96)
+            |  |           |        +--Drunella_lepnevae
+            |  |        +--| (34)
+            |  |        |  |  +--Drunella_doddsi
+            |  |        |  +--| (35)
+            |  |        |     |  +--Drunella_spinifera
+            |  |        |     +--| (100)
+            |  |        |        +--Drunella_grandis
+            |  |     +--| (66)
+            |  |     |  |           +--Drunella_ishiyamana
+            |  |     |  |        +--| (77)
+            |  |     |  |        |  +--Drunella_cryptomeria
+            |  |     |  |     +--| (75)
+            |  |     |  |     |  +--Drunella_submontana
+            |  |     |  |  +--| (60)
+            |  |     |  |  |  |     +--Drunella_trispina
+            |  |     |  |  |  |  +--| (98)
+            |  |     |  |  |  |  |  +--Drunella_aculea
+            |  |     |  |  |  +--| (77)
+            |  |     |  |  |     |  +--Drunella_sachalinensis
+            |  |     |  |  |     +--| (89)
+            |  |     |  |  |        +--Drunella_kohnoi
+            |  |     |  +--| (49)
+            |  |     |     |        +--Drunella_tuberculata
+            |  |     |     |     +--| (100)
+            |  |     |     |     |  +--Drunella_walkeri
+            |  |     |     |  +--| (43)
+            |  |     |     |  |  |  +--Drunella_cornuta
+            |  |     |     |  |  +--| (100)
+            |  |     |     |  |     +--Drunella_triacantha
+            |  |     |     +--| (46)
+            |  |     |        |  +--Drunella_cornutella
+            |  |     |        +--| (94)
+            |  |     |           +--Drunella_lata
+            |  |  +--| (76)
+            |  |  |  |           +--Ephemerella_atagosana
+            |  |  |  |        +--| (99)
+            |  |  |  |        |  +--Ephemerella_kozhovi
+            |  |  |  |     +--| (94)
+            |  |  |  |     |  +--Ephemerella_needhami
+            |  |  |  |  +--| (61)
+            |  |  |  |  |  +--Ephemerella_notata
+            |  |  |  +--| (97)
+            |  |  |     |  +--Ephemerella_aurivillii
+            |  |  |     +--| (95)
+            |  |  |        |  +--Ephemerella_mucronata
+            |  |  |        +--| (57)
+            |  |  |           +--Penelomax_septentrionalis
+            |  +--| (97)
+            |     |  +--Drunella_basalis
+            |     +--| (96)
+            |        +--Torleya_padunica
+         +--| (77)
+         |  |  +--Hyrtanella_pascalae
+         |  +--| (80)
+         |     +--Timpanoga_hecuba
+      +--| (77)
+      |  |        +--Dannella_provonshai
+      |  |     +--| (100)
+      |  |     |  +--Dannella_lita
+      |  |  +--| (100)
+      |  |  |  +--Dannella_simplex
+      |  +--| (93)
+      |     |        +--Dentatella_coxalis
+      |     |     +--| (100)
+      |     |     |  +--Eurylophella_lutulenta
+      |     |  +--| (52)
+      |     |  |  |        +--Eurylophella_doris
+      |     |  |  |     +--| (92)
+      |     |  |  |     |  +--Eurylophella_poconoensis
+      |     |  |  |  +--| (100)
+      |     |  |  |  |  +--Eurylophella_temporalis
+      |     |  |  +--| (36)
+      |     |  |     +--Eurylophella_enoensis
+      |     +--| (98)
+      |        |              +--Eurylophella_aestiva
+      |        |           +--| (47)
+      |        |           |  |  +--Eurylophella_funeralis
+      |        |           |  +--| (49)
+      |        |           |     +--Eurylophella_karelica
+      |        |        +--| (46)
+      |        |        |  +--Eurylophella_bicoloroides
+      |        |     +--| (41)
+      |        |     |  |  +--Eurylophella_bicolor
+      |        |     |  +--| (99)
+      |        |     |     +--Eurylophella_minimella
+      |        |  +--| (45)
+      |        |  |  |     +--Eurylophella_macdunnoughi
+      |        |  |  |  +--| (98)
+      |        |  |  |  |  +--Eurylophella_verisimilis
+      |        |  |  +--| (74)
+      |        |  |     +--Eurylophella_prudentalis
+      |        +--| (98)
+      |           +--Eurylophella_oviruptis
+   +--| (88)
+   |  +--Ephemerella_tibialis
++--| (77)
+|  |     +--Leptohyphes_zalope
+|  |  +--| (84)
+|  |  |  +--Torleya_nepalica
+|  +--| (65)
+|     |  +--Ephemera_simulans
+|     +--| (100)
+|        +--Euthyplocia_hecuba
+|
++--Paraleptophlebia_vaciva
+|
++--Caenis_luctuosa
+
+
+Consensus tree in newick format: 
+
+(((((((((Attenella_margarita:0.0728642411,Attenella_attenuata:0.0515087452)78:0.0174684600,Teloganopsis_deficiens:0.0839944253)46:0.0047394866,(Caudatella_hystrix:0.0842367384,(((((Serratella_serrata:0.0133596844,Serratella_serratoides:0.0093634592)100:0.0210028238,Serratella_frisoni:0.0614637166)100:0.0115007030,Serratella_micheneri:0.0617858966)99:0.0193500818,Serratella_setigera:0.0641851000)97:0.0190238396,(((((Teloganopsis_media:0.0000022496,Cincticostella_levanidovae:9.9999989946)89:0.1280584248,Teloganopsis_brocha:0.0517619330)94:0.0444701535,Teloganopsis_punctisetae:0.0191629116)97:0.0965866677,(((Torleya_major:0.0837475044,Torleya_japonica:0.1809605105)99:0.0429149526,(Torleya_coheri:0.0596462813,Torleya_naga:0.0699045299)81:0.0140909204)76:0.0174901764,(Quatica_ikonomovi:0.0598599155,Serratella_elissa:0.0675795068)89:0.0146755973)75:0.0166437504)67:0.0071860252,(Serratella_ignita:0.0433930803,Serratella_zapekinae:0.0431812519)98:0.0156719684)55:0.0190434233)44:0.0094695827)45:0.0078183513)86:0.0134789899,((((((((Caurinella_idahoensis:0.0473128219,(((Cincticostella_elongatula:0.0212801283,Cincticostella_nigra:0.0308840243)99:0.0156145732,(Ephacerella_longicaudata:0.0441781148,Cincticostella_fusca:0.0651201669)99:0.0123398021)99:0.0102761788,(Ephemerella_maculata:0.0932754323,(((Cincticostella_braaschi:0.0308964168,Ephemerella_catawba:0.0248658933)93:0.0046097785,(Ephemerella_dorothea:0.0350391181,(Ephemerella_invaria:0.0193351483,Ephemerella_subvaria:0.0366615467)78:0.0038731315)89:0.0041437227)98:0.0273771163,Ephemerella_excrucians:0.0586363227)97:0.0163977906)72:0.0095276212)78:0.0134246759)77:0.0084620701,(Cincticostella_insolta:0.0372820142,Spinorea_gilliesi:0.0671687372)84:0.0098432342)55:0.0042282812,((Cincticostella_orientalis:0.0546703367,Cincticostella_gosei:0.0842377951)64:0.0058492877,Cincticostella_femorata:0.0823510647)53:0.0061979503)67:0.0062169491,((Drunella_coloradensis:0.0301596426,Drunella_flavilinea:0.0443497638)83:0.0070587232,(Drunella_pelosa:0.0239794930,Drunella_lepnevae:0.0662851052)96:0.0109809984)98:0.0155351716)58:0.0074348300,(Drunella_doddsi:0.0685490452,(Drunella_spinifera:0.0293964814,Drunella_grandis:0.0258809318)100:0.0328272491)35:0.0029328140)34:0.0053139512,((((Drunella_ishiyamana:0.0362744615,Drunella_cryptomeria:0.0710745900)77:0.0120471917,Drunella_submontana:0.0475063269)75:0.0068000637,((Drunella_trispina:0.0255829402,Drunella_aculea:0.0652808024)98:0.0126898926,(Drunella_sachalinensis:0.0228670373,Drunella_kohnoi:0.0077709652)89:0.0355616169)77:0.0059103613)60:0.0032472466,(((Drunella_tuberculata:0.0223175798,Drunella_walkeri:0.0222888253)100:0.0259814795,(Drunella_cornuta:0.0442975973,Drunella_triacantha:0.0254063501)100:0.0195825523)43:0.0053282501,(Drunella_cornutella:0.0438610344,Drunella_lata:0.0431139250)94:0.0219481907)46:0.0034678221)49:0.0072476298)66:0.0066843711,((((Ephemerella_atagosana:0.0313644363,Ephemerella_kozhovi:0.0608036981)99:0.0134208552,Ephemerella_needhami:0.0424329376)94:0.0119225777,Ephemerella_notata:0.0550293287)61:0.0007881882,(Ephemerella_aurivillii:0.0643506167,(Ephemerella_mucronata:0.0384486493,Penelomax_septentrionalis:0.0411196901)57:0.0047589734)95:0.0081949776)97:0.0145210895)76:0.0063336197,(Drunella_basalis:0.0554076292,Torleya_padunica:0.0984163037)96:0.0307154257)97:0.0190706655)73:0.0145487550,(Hyrtanella_pascalae:0.1154217211,Timpanoga_hecuba:0.0150469936)80:0.0302432085)77:0.0056171172,(((Dannella_provonshai:0.0035486474,Dannella_lita:0.0109439984)100:0.0256804425,Dannella_simplex:0.0239818942)100:0.0476552425,(((Dentatella_coxalis:0.0455225088,Eurylophella_lutulenta:0.0193304383)100:0.0328850243,(((Eurylophella_doris:0.0063571590,Eurylophella_poconoensis:0.0095844575)92:0.0057017663,Eurylophella_temporalis:0.0144006346)100:0.0437366082,Eurylophella_enoensis:0.0504938302)36:0.0103445170)52:0.0158484998,(((((Eurylophella_aestiva:0.0788525495,(Eurylophella_funeralis:0.0336824814,Eurylophella_karelica:0.1099980414)49:0.0025042284)47:0.0060402597,Eurylophella_bicoloroides:0.0437941686)46:0.0117312691,(Eurylophella_bicolor:0.0384615719,Eurylophella_minimella:0.0296525661)99:0.0295118040)41:0.0081413899,((Eurylophella_macdunnoughi:0.0368341704,Eurylophella_verisimilis:0.0444896945)98:0.0185398921,Eurylophella_prudentalis:0.0398595680)74:0.0051802710)45:0.0134300535,Eurylophella_oviruptis:0.0843873248)98:0.0169545227)98:0.0271637715)93:0.0265573279)77:0.0168379315,Ephemerella_tibialis:0.0608140893)88:0.0326667742,((Leptohyphes_zalope:0.2341033751,Torleya_nepalica:0.1521110044)84:0.0536574888,(Ephemera_simulans:0.1100592680,Euthyplocia_hecuba:0.1947212015)100:0.0834686515)65:0.0156385818)77:0.0256126207,Paraleptophlebia_vaciva:0.1181725974,Caenis_luctuosa:0.1279789057);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 18:40:14 2026
+Total CPU time used: 640.038856 seconds (0h:10m:40s)
+Total wall-clock time used: 650.6141191 seconds (0h:10m:50s)
+

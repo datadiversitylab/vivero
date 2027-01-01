@@ -1,0 +1,211 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 16 taxa with 3 partitions and 1829 total sites (43.4459% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	7	1194	81	13	1102	1102	18S.fasta
+   2	DNA	16	389	168	104	230	230	COI.fasta
+   3	DNA	8	246	49	22	200	200	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: K2P+I:18S.fasta,TIM2+F+I+G4:COI.fasta,TN+F+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  K2P+I             -2250.361    4506.723 + 3.01e-314    4506.743 + 3.23e-314    4521.978 + 1.48e-323
+   2  TIM2+F+I+G4       -2528.484    5074.968 + 3.01e-314    5075.443 + 3.23e-314    5110.640 + 1.48e-323
+   3  TN+F+G4            -694.302    1402.604 + 3.01e-314    1403.074 + 3.23e-314    1427.141 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  K2P+I          0.1295  K2P{2.93283}+FQ+I{0.806988}
+   2  TIM2+F+I+G4    3.8308  TIM2{3.78632,2.34152,16.4217}+F{0.286096,0.221257,0.227941,0.264706}+I{0.414009}+G4{0.481747}
+   3  TN+F+G4        0.7490  TN{1.3082,11.9913}+F{0.225353,0.295715,0.286063,0.19287}+G4{0.0832398}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -5471.9660 (s.e. 168.0830)
+Unconstrained log-likelihood (without tree): -5204.9142
+Number of free parameters (#branches + #model parameters): 47
+Akaike information criterion (AIC) score: 11037.9320
+Corrected Akaike information criterion (AICc) score: 11040.4654
+Bayesian information criterion (BIC) score: 11296.9737
+
+Marginal log-likelihood of the tree: -6489.9161
+Marginal Akaike information criterion (mAIC) score: 13073.8322
+
+Total tree length (sum of branch lengths): 1.0383
+Sum of internal branch lengths: 0.1485 (14.2978% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Tubifex_tubifex' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+      +---Isolda_pulchella
+   +--| (44)
+   |  |     +---Melinna_albicincta
+   |  |  +--| (49)
+   |  |  |  |  +--Melinna_cristata
+   |  |  |  +--| (98)
+   |  |  |     +--Melinna_heterodonta
+   |  +--| (43)
+   |     |        +--Melinna_palmata
+   |     |     +--| (98)
+   |     |     |  +--Melinna_monoceroides
+   |     |  +--| (28)
+   |     |  |  +---Isolda_bipinnata
+   |     +--| (14)
+   |        |  +--Melinna_elisabethae
+   |        +--| (93)
+   |           +--Melinna_oculata
++--| (66)
+|  |        +---------------------------------------------------Capitella_teleta
+|  |     +--| (41)
+|  |     |  +-----Melinnopsis_arctica
+|  |  +--| (36)
+|  |  |  +--Melinnopsis_chadwicki
+|  +--| (36)
+|     |  +--Melinnopsis_gardelli
+|     +--| (83)
+|        +--Melinnopsis_nathanieli
+|
++--------------Alvinella_caudata
+|
++--------------------Tubifex_tubifex
+
+Tree in newick format:
+
+(((Isolda_pulchella:0.0303918039,((Melinna_albicincta:0.0301769661,(Melinna_cristata:0.0083963263,Melinna_heterodonta:0.0056782494)98:0.0162717325)49:0.0066897383,(((Melinna_palmata:0.0118373875,Melinna_monoceroides:0.0117892911)98:0.0245950833,Isolda_bipinnata:0.0342597952)28:0.0093800015,(Melinna_elisabethae:0.0107787536,Melinna_oculata:0.0138492194)93:0.0161574563)14:0.0031059938)43:0.0047814701)44:0.0061682503,(((Capitella_teleta:0.3888259019,Melinnopsis_arctica:0.0451012621)41:0.0107699891,Melinnopsis_chadwicki:0.0186822428)36:0.0077594052,(Melinnopsis_gardelli:0.0038875371,Melinnopsis_nathanieli:0.0084030898)83:0.0097531651)36:0.0123897401)66:0.0206395400,Alvinella_caudata:0.1102123552,Tubifex_tubifex:0.1576172843);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -5472.200666
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+      +--Isolda_pulchella
+   +--| (44)
+   |  |        +---Melinna_albicincta
+   |  |     +--| (49)
+   |  |     |  |  +--Melinna_cristata
+   |  |     |  +--| (98)
+   |  |     |     +--Melinna_heterodonta
+   |  |  +--| (25)
+   |  |  |  |  +----Isolda_bipinnata
+   |  |  |  +--| (40)
+   |  |  |     |  +--Melinna_elisabethae
+   |  |  |     +--| (93)
+   |  |  |        +--Melinna_oculata
+   |  +--| (43)
+   |     |  +--Melinna_palmata
+   |     +--| (98)
+   |        +--Melinna_monoceroides
++--| (66)
+|  |        +----------------------------------------------------Capitella_teleta
+|  |     +--| (41)
+|  |     |  +-----Melinnopsis_arctica
+|  |  +--| (36)
+|  |  |  +--Melinnopsis_chadwicki
+|  +--| (36)
+|     |  +--Melinnopsis_gardelli
+|     +--| (83)
+|        +--Melinnopsis_nathanieli
+|
++--------------Alvinella_caudata
+|
++--------------------Tubifex_tubifex
+
+
+Consensus tree in newick format: 
+
+(((Isolda_pulchella:0.0286927183,(((Melinna_albicincta:0.0308576068,(Melinna_cristata:0.0085125932,Melinna_heterodonta:0.0057812850)98:0.0161591523)49:0.0049287261,(Isolda_bipinnata:0.0400253538,(Melinna_elisabethae:0.0097979326,Melinna_oculata:0.0149923451)93:0.0125809451)40:0.0084718865)25:0.0045065613,(Melinna_palmata:0.0096735297,Melinna_monoceroides:0.0148430282)98:0.0289527075)43:0.0046933917)44:0.0057975855,(((Capitella_teleta:0.3910796564,Melinnopsis_arctica:0.0507934990)41:0.0056982872,Melinnopsis_chadwicki:0.0188324259)36:0.0078906846,(Melinnopsis_gardelli:0.0038828442,Melinnopsis_nathanieli:0.0086187552)83:0.0102121245)36:0.0151940941)66:0.0196478941,Alvinella_caudata:0.1099362756,Tubifex_tubifex:0.1573221404);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 20:53:56 2026
+Total CPU time used: 4.127114 seconds (0h:0m:4s)
+Total wall-clock time used: 4.484040022 seconds (0h:0m:4s)
+

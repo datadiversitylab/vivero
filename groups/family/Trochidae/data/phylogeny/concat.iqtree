@@ -1,0 +1,848 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 173 taxa with 5 partitions and 3502 total sites (22.5404% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	121	370	239	170	150	150	12S.fasta
+   2	DNA	134	436	329	159	172	172	16S.fasta
+   3	DNA	139	1452	516	231	1035	1035	28S.fasta
+   4	DNA	166	892	475	345	469	469	COI.fasta
+   5	DNA	46	352	142	68	249	249	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TVM+F+I+R3:12S.fasta,TVM+F+I+R4:16S.fasta,TIM3+F+I+R3:28S.fasta,GTR+F+I+R5:COI.fasta,TIM2+I+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TVM+F+I+R3        -6835.851   13697.702 + 3.01e-314   13698.725 + 3.23e-314   13748.578 + 1.48e-323
+   2  TVM+F+I+R4        -7068.758   14167.515 + 3.01e-314   14168.658 + 3.23e-314   14228.680 + 1.48e-323
+   3  TIM3+F+I+R3       -9136.563   18297.126 + 3.01e-314   18297.343 + 3.23e-314   18360.494 + 1.48e-323
+   4  GTR+F+I+R5       -34444.801   68925.602 + 3.01e-314   68926.385 + 3.23e-314   69011.884 + 1.48e-323
+   5  TIM2+I+G4         -2158.309    4328.619 + 3.01e-314    4328.862 + 3.23e-314    4351.801 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TVM+F+I+R3     0.7289  TVM{0.203674,7.57496,1.7227,0.0461809}+F{0.302501,0.158087,0.240782,0.298631}+I{0.306337}+R3{0.392434,0.242208,0.181444,1.67153,0.119785,5.02282}
+   2  TVM+F+I+R4     0.5113  TVM{0.615518,7.32421,1.88956,0.615357}+F{0.294633,0.166613,0.252184,0.286571}+I{0.302184}+R4{0.473464,0.291225,0.13263,1.73894,0.0693701,5.27267,0.0223521,11.8877}
+   3  TIM3+F+I+R3    0.0992  TIM3{0.608989,1.68304,7.3392}+F{0.227598,0.242769,0.320984,0.208649}+I{0.574579}+R3{0.320791,0.637541,0.0767701,4.56701,0.0278594,15.9685}
+   4  GTR+F+I+R5     3.0576  GTR{1.34632,16.2841,4.86164,0.921735,27.5142}+F{0.246304,0.223222,0.190175,0.340299}+I{0.476561}+R5{0.161474,0.1017,0.0321786,0.488407,0.0760517,1.04865,0.145679,2.20977,0.108055,5.23984}
+   5  TIM2+F+I+G4    0.3919  TIM2{2.71395,3.95218,9.32978}+F{0.223266,0.30741,0.260141,0.209183}+I{0.461996}+G4{0.276746}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -59582.0647 (s.e. 2058.4862)
+Unconstrained log-likelihood (without tree): -17589.3557
+Number of free parameters (#branches + #model parameters): 409
+Akaike information criterion (AIC) score: 119982.1294
+Corrected Akaike information criterion (AICc) score: 120090.5964
+Bayesian information criterion (BIC) score: 122502.0150
+
+Marginal log-likelihood of the tree: -63995.7500
+Marginal Akaike information criterion (mAIC) score: 128809.5000
+
+Total tree length (sum of branch lengths): 17.8047
+Sum of internal branch lengths: 3.4152 (19.1813% of tree length)
+
+WARNING: 2 near-zero internal branches (<0.0003) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Aplysia_californica' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                             +--Agagus_agagus
+                                          +--| (100)
+                                          |  +--Jujubinus_suarezensis
+                                       +--| (99)
+                                       |  +--Kanekotrochus_infuscatus
+                                    +--| (67)
+                                    |  +--Trochus_kotschyi
+                                 +--| (44)
+                                 |  |                             +--Callumbonella_suturalis
+                                 |  |                          +--| (100)
+                                 |  |                          |  +--Clelandella_miliaris
+                                 |  |                       +--| (99)
+                                 |  |                       |  +--Steromphala_tumida
+                                 |  |                    +--| (99)
+                                 |  |                    |  +--Jujubinus_montagui
+                                 |  |                 +--| (93)
+                                 |  |                 |  |                 +--Jujubinus_exasperatus
+                                 |  |                 |  |              +--| (98)
+                                 |  |                 |  |              |  |  +--Jujubinus_pseudogravinae
+                                 |  |                 |  |              |  +--| (93)
+                                 |  |                 |  |              |     |  +--Jujubinus_vexationis
+                                 |  |                 |  |              |     +--| (100)
+                                 |  |                 |  |              |        +--Jujubinus_mabelae
+                                 |  |                 |  |           +--| (55)
+                                 |  |                 |  |           |  |  +--Jujubinus_striatus
+                                 |  |                 |  |           |  +--| (100)
+                                 |  |                 |  |           |     |  +--Jujubinus_fraterculus
+                                 |  |                 |  |           |     +--| (100)
+                                 |  |                 |  |           |        +--Jujubinus_sartorii
+                                 |  |                 |  |        +**| (47)
+                                 |  |                 |  |        |  +--Jujubinus_baudoni
+                                 |  |                 |  |     +--| (58)
+                                 |  |                 |  |     |  |  +--Jujubinus_ruscurianus
+                                 |  |                 |  |     |  +--| (65)
+                                 |  |                 |  |     |     +--Jujubinus_tingitanus
+                                 |  |                 |  |  +--| (58)
+                                 |  |                 |  |  |  |  +--Gibbula_delgadensis
+                                 |  |                 |  |  |  +--| (54)
+                                 |  |                 |  |  |     +--Jujubinus_dispar
+                                 |  |                 |  +--| (100)
+                                 |  |                 |     +--Jujubinus_gravinae
+                                 |  |              +--| (75)
+                                 |  |              |  |              +--Gibbula_ardens
+                                 |  |              |  |           +--| (100)
+                                 |  |              |  |           |  +--Gibbula_guttadauri
+                                 |  |              |  |        +--| (100)
+                                 |  |              |  |        |  +--Gibbula_magus
+                                 |  |              |  |     +--| (100)
+                                 |  |              |  |     |  +--Gibbula_fanulum
+                                 |  |              |  |  +--| (94)
+                                 |  |              |  |  |  +--Gibbula_philberti
+                                 |  |              |  +--| (78)
+                                 |  |              |     |  +--Gibbula_turbinoides
+                                 |  |              |     +--| (85)
+                                 |  |              |        +--Clanculus_corallinus
+                                 |  |           +**| (57)
+                                 |  |           |  |                 +--Phorcus_articulatus
+                                 |  |           |  |              +--| (100)
+                                 |  |           |  |              |  +--Phorcus_richardi
+                                 |  |           |  |           +--| (100)
+                                 |  |           |  |           |  +--Phorcus_mutabilis
+                                 |  |           |  |        +--| (100)
+                                 |  |           |  |        |  +--Phorcus_atratus
+                                 |  |           |  |     +--| (100)
+                                 |  |           |  |     |  |  +--Phorcus_lineatus
+                                 |  |           |  |     |  +--| (100)
+                                 |  |           |  |     |     +--Phorcus_punctulatus
+                                 |  |           |  |  +--| (100)
+                                 |  |           |  |  |  |  +--Phorcus_sauciatus
+                                 |  |           |  |  |  +--| (100)
+                                 |  |           |  |  |     +--Phorcus_turbinatus
+                                 |  |           |  +--| (95)
+                                 |  |           |     |              +--Steromphala_adriatica
+                                 |  |           |     |           +--| (100)
+                                 |  |           |     |           |  +--Steromphala_albida
+                                 |  |           |     |        +--| (100)
+                                 |  |           |     |        |  +--Steromphala_adansonii
+                                 |  |           |     |     +--| (100)
+                                 |  |           |     |     |  +--Steromphala_varia
+                                 |  |           |     |  +--| (98)
+                                 |  |           |     |  |  |        +--Steromphala_cineraria
+                                 |  |           |     |  |  |     +--| (95)
+                                 |  |           |     |  |  |     |  +--Steromphala_pennanti
+                                 |  |           |     |  |  |  +--| (93)
+                                 |  |           |     |  |  |  |  |  +--Steromphala_racketti
+                                 |  |           |     |  |  |  |  +--| (94)
+                                 |  |           |     |  |  |  |     +--Steromphala_umbilicaris
+                                 |  |           |     |  |  +--| (99)
+                                 |  |           |     |  |     |  +--Gibbula_drepanensis
+                                 |  |           |     |  |     +--| (96)
+                                 |  |           |     |  |        |  +--Steromphala_nivosa
+                                 |  |           |     |  |        +--| (96)
+                                 |  |           |     |  |           +--Steromphala_spratti
+                                 |  |           |     +--| (100)
+                                 |  |           |        |     +--Steromphala_divaricata
+                                 |  |           |        |  +--| (100)
+                                 |  |           |        |  |  +--Steromphala_rarilineata
+                                 |  |           |        +--| (100)
+                                 |  |           |           +--Steromphala_umbilicalis
+                                 |  |        +--| (88)
+                                 |  |        |  +--Gibbula_zonata
+                                 |  |     +--| (79)
+                                 |  |     |  |                 +--Cantharidus_antipodum
+                                 |  |     |  |              +--| (100)
+                                 |  |     |  |              |  +--Cantharidus_opalus
+                                 |  |     |  |           +--| (100)
+                                 |  |     |  |           |  +--Cantharidus_capillaceus
+                                 |  |     |  |        +--| (100)
+                                 |  |     |  |        |  +--Cantharidus_fulminatus
+                                 |  |     |  |     +--| (99)
+                                 |  |     |  |     |  +--Cantharidus_dilatatus
+                                 |  |     |  |  +--| (98)
+                                 |  |     |  |  |  |        +--Micrelenchus_burchorum
+                                 |  |     |  |  |  |     +--| (100)
+                                 |  |     |  |  |  |     |  +--Micrelenchus_purpureus
+                                 |  |     |  |  |  |  +--| (98)
+                                 |  |     |  |  |  |  |  |     +--Micrelenchus_huttonii
+                                 |  |     |  |  |  |  |  |  +--| (91)
+                                 |  |     |  |  |  |  |  |  |  +--Micrelenchus_tenebrosus
+                                 |  |     |  |  |  |  |  +--| (90)
+                                 |  |     |  |  |  |  |     +--Micrelenchus_tessellatus
+                                 |  |     |  |  |  +--| (99)
+                                 |  |     |  |  |     +--Micrelenchus_sanguineus
+                                 |  |     |  +--| (95)
+                                 |  |     |     |  +**Prothalotia_lehmanni
+                                 |  |     |     +--| (100)
+                                 |  |     |        |  +--Prothalotia_pulcherrima
+                                 |  |     |        +--| (100)
+                                 |  |     |           +--Prothalotia_ramburi
+                                 |  |  +--| (42)
+                                 |  |  |  |              +--Cantharidus_callichrous
+                                 |  |  |  |           +--| (96)
+                                 |  |  |  |           |  +--Cantharidus_japonicus
+                                 |  |  |  |        +--| (100)
+                                 |  |  |  |        |  |  +**Cantharidus_jessoensis
+                                 |  |  |  |        |  +--| (100)
+                                 |  |  |  |        |     +--Cantharidus_bisbalteatus
+                                 |  |  |  |     +--| (100)
+                                 |  |  |  |     |  +--Jujubinus_gilberti
+                                 |  |  |  |  +--| (64)
+                                 |  |  |  |  |  |  +--Cantharidus_sendersi
+                                 |  |  |  |  |  +--| (89)
+                                 |  |  |  |  |     |  +--Pictodiloma_suavis
+                                 |  |  |  |  |     +--| (95)
+                                 |  |  |  |  |        +--Tosatrochus_attenuatus
+                                 |  |  |  +--| (88)
+                                 |  |  |     |  +--Jujubinus_geographicus
+                                 |  |  |     +--| (64)
+                                 |  |  |        |  +--Priotrochus_obscurus
+                                 |  |  |        +--| (70)
+                                 |  |  |           |  +--Thalotia_conica
+                                 |  |  |           +--| (73)
+                                 |  |  |              +--Phasianotrochus_irisodontes
+                                 |  +--| (56)
+                                 |     |        +--Oxystele_antoni
+                                 |     |     +--| (100)
+                                 |     |     |  +--Oxystele_impervia
+                                 |     |  +--| (100)
+                                 |     |  |  +--Oxystele_tabularis
+                                 |     +--| (100)
+                                 |        |  +--Oxystele_sinensis
+                                 |        +--| (96)
+                                 |           +--Oxystele_tigrina
+                              +--| (97)
+                              |  |  +--Calthalotia_arruensis
+                              |  +--| (100)
+                              |     +--Prothalotia_suturalis
+                           +--| (96)
+                           |  |        +--Calliotrochus_marmoreus
+                           |  |     +--| (99)
+                           |  |     |  |  +--Stomatolina_angulata
+                           |  |     |  +--| (100)
+                           |  |     |     +--Stomatolina_rubra
+                           |  |  +--| (96)
+                           |  |  |  +--Pseudostomatella_decolorata
+                           |  +--| (100)
+                           |     |     +--Microtis_tuberculata
+                           |     |  +--| (100)
+                           |     |  |  +--Stomatia_phymotis
+                           |     +--| (96)
+                           |        |     +--Stomatella_impertusa
+                           |        |  +--| (100)
+                           |        |  |  +--Stomatella_strigosa
+                           |        +--| (100)
+                           |           +--Stomatella_planulata
+                        +--| (98)
+                        |  |                          +--Conotalopia_mustelina
+                        |  |                       +--| (97)
+                        |  |                       |  |  +--Lirularia_iridescens
+                        |  |                       |  +--| (100)
+                        |  |                       |     +--Lirularia_pygmaea
+                        |  |                    +--| (100)
+                        |  |                    |  +--Lirularia_succincta
+                        |  |                 +--| (98)
+                        |  |                 |  |  +--Ethminolia_sculpta
+                        |  |                 |  +--| (100)
+                        |  |                 |     +--Pseudominolia_articulata
+                        |  |              +--| (74)
+                        |  |              |  |        +--Conotalopia_ornata
+                        |  |              |  |     +--| (88)
+                        |  |              |  |     |  +--Vanitrochus_semiustus
+                        |  |              |  |  +--| (75)
+                        |  |              |  |  |  +--Ethminolia_durbanensis
+                        |  |              |  +--| (74)
+                        |  |              |     |     +--Monilea_lentiginosa
+                        |  |              |     |  +--| (100)
+                        |  |              |     |  |  +--Monilea_smithi
+                        |  |              |     +--| (100)
+                        |  |              |        +--Rossiteria_nucleus
+                        |  |           +--| (70)
+                        |  |           |  |              +--Umbonium_costatum
+                        |  |           |  |           +--| (100)
+                        |  |           |  |           |  +--Umbonium_giganteum
+                        |  |           |  |        +--| (100)
+                        |  |           |  |        |  +--Umbonium_moniliferum
+                        |  |           |  |     +--| (100)
+                        |  |           |  |     |  +--Umbonium_thomasi
+                        |  |           |  |  +--| (100)
+                        |  |           |  |  |  +--Umbonium_vestiarium
+                        |  |           |  +--| (59)
+                        |  |           |     +--Vanitrochus_tragema
+                        |  |        +--| (82)
+                        |  |        |  +--Zethalia_zelandica
+                        |  |     +--| (46)
+                        |  |     |  +--Isanda_coronata
+                        |  |  +--| (95)
+                        |  |  |  |           +--Ethaliella_floccata
+                        |  |  |  |        +--| (60)
+                        |  |  |  |        |  |  +--Ethminolia_vitiliginea
+                        |  |  |  |        |  +--| (77)
+                        |  |  |  |        |     +--Sericominolia_stearnsii
+                        |  |  |  |     +--| (98)
+                        |  |  |  |     |  +--Kanakina_glaphyrella
+                        |  |  |  |  +--| (85)
+                        |  |  |  |  |  +--Ethalia_guamensis
+                        |  |  |  +--| (60)
+                        |  |  |     +--Ethalia_gilchristae
+                        |  +--| (95)
+                        |     +--Gibbula_vanwalleghemi
+                     +--| (98)
+                     |  |        +--Chlorodiloma_adelaidae
+                     |  |     +--| (100)
+                     |  |     |  +--Chlorodiloma_odontis
+                     |  |  +--| (100)
+                     |  |  |  +--Chlorodiloma_crinita
+                     |  +--| (100)
+                     |     +--Chrysostoma_paradoxum
+                  +--| (82)
+                  |  |        +--Akoyazara_eximia
+                  |  |     +--| (100)
+                  |  |     |  +--Broderipia_iridescens
+                  |  |  +--| (100)
+                  |  |  |  +--Synaptocochlea_pulchella
+                  |  +--| (100)
+                  |     |  +--Fossarina_petterdi
+                  |     +--| (98)
+                  |        |  +--Fossarina_rimata
+                  |        +--| (100)
+                  |           |  +--Synaptocochlea_asperulata
+                  |           +--| (100)
+                  |              +--Synaptocochlea_concinna
+               +--| (90)
+               |  |           +--Austrocochlea_brevis
+               |  |        +--| (100)
+               |  |        |  |     +--Austrocochlea_constricta
+               |  |        |  |  +--| (100)
+               |  |        |  |  |  +--Austrocochlea_rudis
+               |  |        |  +--| (100)
+               |  |        |     +--Austrocochlea_porcata
+               |  |     +--| (100)
+               |  |     |  +--Austrocochlea_diminuta
+               |  |  +--| (83)
+               |  |  |  |  +--Monodonta_canalifera
+               |  |  |  +--| (99)
+               |  |  |     |  +--Monodonta_labio
+               |  |  |     +--| (97)
+               |  |  |        |     +--Monodonta_perplexa
+               |  |  |        |  +--| (77)
+               |  |  |        |  |  +--Monodonta_confusa
+               |  |  |        +--| (72)
+               |  |  |           +--Monodonta_australis
+               |  +--| (96)
+               |     |        +--Diloma_aethiops
+               |     |     +--| (100)
+               |     |     |  +--Diloma_aridum
+               |     |  +--| (99)
+               |     |  |  +--Diloma_durvillaea
+               |     +--| (100)
+               |        |  +--Diloma_radula
+               |        +--| (82)
+               |           +--Diloma_concameratum
+            +--| (66)
+            |  |           +--Cantharidella_picturata
+            |  |        +--| (100)
+            |  |        |  +--Notogibbula_preissiana
+            |  |     +--| (55)
+            |  |     |  |  +--Clanculus_bronni
+            |  |     |  +--| (49)
+            |  |     |     |  +--Eurytrochus_affinis
+            |  |     |     +--| (99)
+            |  |     |        +--Eurytrochus_danieli
+            |  |  +--| (98)
+            |  |  |  |        +--Clanculus_cruciatus
+            |  |  |  |     +--| (100)
+            |  |  |  |     |  +--Clanculus_jussieui
+            |  |  |  |  +--| (100)
+            |  |  |  |  |  |     +--Clanculus_denticulatus
+            |  |  |  |  |  |  +--| (94)
+            |  |  |  |  |  |  |  +--Clanculus_microdon
+            |  |  |  |  |  +--| (100)
+            |  |  |  |  |     +--Clanculus_samoensis
+            |  |  |  +--| (100)
+            |  |  |     +--Clanculus_margaritarius
+            |  +--| (84)
+            |     |        +--Coelotrochus_chathamensis
+            |     |     +--| (100)
+            |     |     |  +--Coelotrochus_tiaratus
+            |     |  +--| (95)
+            |     |  |  +--Coelotrochus_oppressus
+            |     +--| (85)
+            |        |        +--Trochus_histrio
+            |        |     +--| (100)
+            |        |     |  +--Trochus_intextus
+            |        |  +--| (100)
+            |        |  |  |  +--Trochus_stellatus
+            |        |  |  +--| (100)
+            |        |  |     +--Trochus_rota
+            |        +--| (100)
+            |           +--Trochus_maculatus
+         +--| (56)
+         |  +--Alcyna_ocellata
+      +--| (59)
+      |  |  +--Kaiparathina_boucheti
+      |  +--| (100)
+      |     +--Kaiparathina_coriolis
+   +--| (84)
+   |  +--Calliostoma_antonii
++--| (85)
+|  |  +--------------Pseudostomatella_erythrocoma
+|  +--| (99)
+|     +----Argalista_amakusaensis
+|
++-----------------------------------------------------------Aplysia_californica
+|
++--Clelandella_myriamae
+
+Tree in newick format:
+
+((((((((((((((((Agagus_agagus:0.0735492517,Jujubinus_suarezensis:0.0630242557)100:0.0244553862,Kanekotrochus_infuscatus:0.0805355382)99:0.0129990853,Trochus_kotschyi:0.0789605903)67:0.0056032103,((((((((((Callumbonella_suturalis:0.0143027624,Clelandella_miliaris:0.0302717895)100:0.0066669220,Steromphala_tumida:0.0338251045)99:0.0147572766,Jujubinus_montagui:0.0415731404)99:0.0070962657,((((((Jujubinus_exasperatus:0.0115844610,(Jujubinus_pseudogravinae:0.0124918021,(Jujubinus_vexationis:0.0045307384,Jujubinus_mabelae:0.0070767152)100:0.0069220466)93:0.0041325590)98:0.0068209125,(Jujubinus_striatus:0.0102348401,(Jujubinus_fraterculus:0.0086431138,Jujubinus_sartorii:0.0079395801)100:0.0061109933)100:0.0163631989)55:0.0017819101,Jujubinus_baudoni:0.0403963924)47:0.0000642442,(Jujubinus_ruscurianus:0.0252078933,Jujubinus_tingitanus:0.0245763239)65:0.0030153095)58:0.0020784679,(Gibbula_delgadensis:0.0369181159,Jujubinus_dispar:0.0264286367)54:0.0053337216)58:0.0043623103,Jujubinus_gravinae:0.0292105170)100:0.0147749017)93:0.0146753359,(((((Gibbula_ardens:0.0245561786,Gibbula_guttadauri:0.0300417846)100:0.0044868241,Gibbula_magus:0.0059744246)100:0.0080052630,Gibbula_fanulum:0.0192942824)100:0.0321786367,Gibbula_philberti:0.0515274301)94:0.0068350318,(Gibbula_turbinoides:0.0317542451,Clanculus_corallinus:0.0329121732)85:0.0127789941)78:0.0038643356)75:0.0061524914,((((((Phorcus_articulatus:0.0030894232,Phorcus_richardi:0.0072244377)100:0.0176630500,Phorcus_mutabilis:0.0111967894)100:0.0071203979,Phorcus_atratus:0.0181410425)100:0.0041954804,(Phorcus_lineatus:0.0050007126,Phorcus_punctulatus:0.0036126974)100:0.0070436432)100:0.0085606140,(Phorcus_sauciatus:0.0196065077,Phorcus_turbinatus:0.0206614784)100:0.0088473198)100:0.0268963401,(((((Steromphala_adriatica:0.0022109568,Steromphala_albida:0.0004292792)100:0.0125263749,Steromphala_adansonii:0.0077548181)100:0.0130189140,Steromphala_varia:0.0138184766)100:0.0122167663,(((Steromphala_cineraria:0.0176022566,Steromphala_pennanti:0.0081386942)95:0.0027096231,(Steromphala_racketti:0.0349879379,Steromphala_umbilicaris:0.0270556391)94:0.0027882248)93:0.0018649256,(Gibbula_drepanensis:0.0291805759,(Steromphala_nivosa:0.0374145304,Steromphala_spratti:0.0156358967)96:0.0069779741)96:0.0077727870)99:0.0085983396)98:0.0060702368,((Steromphala_divaricata:0.0187317966,Steromphala_rarilineata:0.0164668759)100:0.0069801949,Steromphala_umbilicalis:0.0147324438)100:0.0111797044)100:0.0238673280)95:0.0052112695)57:0.0000022600,Gibbula_zonata:0.0377205130)88:0.0077213395,((((((Cantharidus_antipodum:0.0032088412,Cantharidus_opalus:0.0017793374)100:0.0079837327,Cantharidus_capillaceus:0.0116553069)100:0.0099404698,Cantharidus_fulminatus:0.0144075233)100:0.0031791755,Cantharidus_dilatatus:0.0256644379)99:0.0058835842,(((Micrelenchus_burchorum:0.0003611538,Micrelenchus_purpureus:0.0008680822)100:0.0418871023,((Micrelenchus_huttonii:0.0036105092,Micrelenchus_tenebrosus:0.0034417611)91:0.0014330924,Micrelenchus_tessellatus:0.0019790143)90:0.0219483769)98:0.0025572089,Micrelenchus_sanguineus:0.0151015035)99:0.0119968653)98:0.0242905380,(Prothalotia_lehmanni:0.0000024821,(Prothalotia_pulcherrima:0.0003922260,Prothalotia_ramburi:0.0019955124)100:0.0003973924)100:0.0625711007)95:0.0088135110)79:0.0069824766,(((((Cantharidus_callichrous:0.0230400807,Cantharidus_japonicus:0.0240609588)96:0.0051767087,(Cantharidus_jessoensis:0.0000023734,Cantharidus_bisbalteatus:0.0016510535)100:0.0232656669)100:0.0291752003,Jujubinus_gilberti:0.0496956309)100:0.0254133114,(Cantharidus_sendersi:0.0511098717,(Pictodiloma_suavis:0.0951310543,Tosatrochus_attenuatus:0.0546119710)95:0.0052752265)89:0.0090147342)64:0.0080343562,(Jujubinus_geographicus:0.0652046586,(Priotrochus_obscurus:0.1114482870,(Thalotia_conica:0.0655403428,Phasianotrochus_irisodontes:0.0719975773)73:0.0112776723)70:0.0062579228)64:0.0083911149)88:0.0082915919)42:0.0037375244,(((Oxystele_antoni:0.0020897056,Oxystele_impervia:0.0203969531)100:0.0193079854,Oxystele_tabularis:0.0213837686)100:0.0118306341,(Oxystele_sinensis:0.0171302072,Oxystele_tigrina:0.0260973167)96:0.0102323777)100:0.0466846809)56:0.0082046365)44:0.0023601958,(Calthalotia_arruensis:0.0144839605,Prothalotia_suturalis:0.0401534452)100:0.0668293172)97:0.0053776964,(((Calliotrochus_marmoreus:0.1101265585,(Stomatolina_angulata:0.0480995691,Stomatolina_rubra:0.0485865509)100:0.0210215392)99:0.0102146581,Pseudostomatella_decolorata:0.0693317450)96:0.0118238204,((Microtis_tuberculata:0.0621279978,Stomatia_phymotis:0.0467067095)100:0.0232500789,((Stomatella_impertusa:0.0483783481,Stomatella_strigosa:0.0593446187)100:0.0176283498,Stomatella_planulata:0.0415514599)100:0.0364774634)96:0.0074082498)100:0.0296550798)96:0.0051843600,(((((((((Conotalopia_mustelina:0.0284992207,(Lirularia_iridescens:0.0050564770,Lirularia_pygmaea:0.0118751374)100:0.0250275289)97:0.0117267965,Lirularia_succincta:0.0389428725)100:0.0168192601,(Ethminolia_sculpta:0.0468661525,Pseudominolia_articulata:0.0445699465)100:0.0307435317)98:0.0138146261,(((Conotalopia_ornata:0.0536925125,Vanitrochus_semiustus:0.0599836104)88:0.0212418099,Ethminolia_durbanensis:0.0720886504)75:0.0087218839,((Monilea_lentiginosa:0.0125272360,Monilea_smithi:0.0110863996)100:0.0271228823,Rossiteria_nucleus:0.0427943073)100:0.0399545631)74:0.0136592975)74:0.0060525190,(((((Umbonium_costatum:0.0099032638,Umbonium_giganteum:0.0089133779)100:0.0160066516,Umbonium_moniliferum:0.0376597712)100:0.0207424892,Umbonium_thomasi:0.0391200781)100:0.0099587291,Umbonium_vestiarium:0.0703581776)100:0.0237388738,Vanitrochus_tragema:0.0699493148)59:0.0009091652)70:0.0089932191,Zethalia_zelandica:0.0709638232)82:0.0077153474,Isanda_coronata:0.0896882397)46:0.0032025238,((((Ethaliella_floccata:0.0807338337,(Ethminolia_vitiliginea:0.0328412909,Sericominolia_stearnsii:0.0278069151)77:0.0225567004)60:0.0097468232,Kanakina_glaphyrella:0.1241862571)98:0.0136083907,Ethalia_guamensis:0.0570632875)85:0.0071281365,Ethalia_gilchristae:0.0759792460)60:0.0046698267)95:0.0320158652,Gibbula_vanwalleghemi:0.1155328677)95:0.0140348850)98:0.0075977360,(((Chlorodiloma_adelaidae:0.0180281051,Chlorodiloma_odontis:0.0260714766)100:0.0079755324,Chlorodiloma_crinita:0.0132893035)100:0.0365749211,Chrysostoma_paradoxum:0.1125957421)100:0.0327956689)98:0.0107899573,(((Akoyazara_eximia:0.1247231015,Broderipia_iridescens:0.0733029595)100:0.0339654689,Synaptocochlea_pulchella:0.1336891029)100:0.0200692317,(Fossarina_petterdi:0.0980501677,(Fossarina_rimata:0.0500671049,(Synaptocochlea_asperulata:0.0458877578,Synaptocochlea_concinna:0.0420580054)100:0.0186021559)100:0.0295254385)98:0.0136525509)100:0.0464910103)82:0.0068826617,((((Austrocochlea_brevis:0.0220655410,((Austrocochlea_constricta:0.0005713223,Austrocochlea_rudis:0.0010129099)100:0.0052724703,Austrocochlea_porcata:0.0043398683)100:0.0069277271)100:0.0274841063,Austrocochlea_diminuta:0.1043278760)100:0.0499859795,(Monodonta_canalifera:0.0675924608,(Monodonta_labio:0.0241972613,((Monodonta_perplexa:0.0468292619,Monodonta_confusa:0.0252316838)77:0.0147295291,Monodonta_australis:0.0126393515)72:0.0007785828)97:0.0227328138)99:0.0512208998)83:0.0139039785,(((Diloma_aethiops:0.0483946904,Diloma_aridum:0.0073958414)100:0.0207733462,Diloma_durvillaea:0.0298518328)99:0.0132200273,(Diloma_radula:0.0420357050,Diloma_concameratum:0.0250856609)82:0.0069246233)100:0.0445496645)96:0.0165362267)90:0.0047183456,((((Cantharidella_picturata:0.0343971913,Notogibbula_preissiana:0.0278393489)100:0.0268671084,(Clanculus_bronni:0.0648506352,(Eurytrochus_affinis:0.0507949098,Eurytrochus_danieli:0.0590187816)99:0.0135403207)49:0.0053312619)55:0.0087105660,(((Clanculus_cruciatus:0.0171192196,Clanculus_jussieui:0.0249185509)100:0.0408949876,((Clanculus_denticulatus:0.0184835071,Clanculus_microdon:0.0504865002)94:0.0101254330,Clanculus_samoensis:0.0208251958)100:0.0317865570)100:0.0102131045,Clanculus_margaritarius:0.0448107613)100:0.0135566209)98:0.0128989835,(((Coelotrochus_chathamensis:0.0182232442,Coelotrochus_tiaratus:0.0187697071)100:0.0162776646,Coelotrochus_oppressus:0.0503328235)95:0.0208980869,(((Trochus_histrio:0.0041327713,Trochus_intextus:0.0089288021)100:0.0244308480,(Trochus_stellatus:0.0320783603,Trochus_rota:0.0289137811)100:0.0111140619)100:0.0365993257,Trochus_maculatus:0.0561773951)100:0.0194712024)85:0.0100380813)84:0.0130774966)66:0.0082338582,Alcyna_ocellata:0.2387626566)56:0.0089124656,(Kaiparathina_boucheti:0.0434743623,Kaiparathina_coriolis:0.0199389482)100:0.1221667420)59:0.0329473046,Calliostoma_antonii:0.1744214987)84:0.2054718138,(Pseudostomatella_erythrocoma:1.5145706530,Argalista_amakusaensis:0.5591396974)99:0.2936356727)85:0.3145578078,Aplysia_californica:5.8617844921,Clelandella_myriamae:0.2066150628);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -59582.064266
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                             +--Agagus_agagus
+                                          +--| (100)
+                                          |  +--Jujubinus_suarezensis
+                                       +--| (99)
+                                       |  +--Kanekotrochus_infuscatus
+                                    +--| (67)
+                                    |  +--Trochus_kotschyi
+                                 +--| (44)
+                                 |  |                             +--Callumbonella_suturalis
+                                 |  |                          +--| (100)
+                                 |  |                          |  +--Clelandella_miliaris
+                                 |  |                       +--| (99)
+                                 |  |                       |  +--Steromphala_tumida
+                                 |  |                    +--| (99)
+                                 |  |                    |  +--Jujubinus_montagui
+                                 |  |                 +--| (93)
+                                 |  |                 |  |                 +--Jujubinus_exasperatus
+                                 |  |                 |  |              +--| (98)
+                                 |  |                 |  |              |  |  +--Jujubinus_pseudogravinae
+                                 |  |                 |  |              |  +--| (93)
+                                 |  |                 |  |              |     |  +--Jujubinus_vexationis
+                                 |  |                 |  |              |     +--| (100)
+                                 |  |                 |  |              |        +--Jujubinus_mabelae
+                                 |  |                 |  |           +--| (55)
+                                 |  |                 |  |           |  |  +--Jujubinus_striatus
+                                 |  |                 |  |           |  +--| (100)
+                                 |  |                 |  |           |     |  +--Jujubinus_fraterculus
+                                 |  |                 |  |           |     +--| (100)
+                                 |  |                 |  |           |        +--Jujubinus_sartorii
+                                 |  |                 |  |        +--| (47)
+                                 |  |                 |  |        |  +--Jujubinus_baudoni
+                                 |  |                 |  |     +--| (58)
+                                 |  |                 |  |     |  |  +--Jujubinus_ruscurianus
+                                 |  |                 |  |     |  +--| (65)
+                                 |  |                 |  |     |     +--Jujubinus_tingitanus
+                                 |  |                 |  |  +--| (58)
+                                 |  |                 |  |  |  |  +--Gibbula_delgadensis
+                                 |  |                 |  |  |  +--| (54)
+                                 |  |                 |  |  |     +--Jujubinus_dispar
+                                 |  |                 |  +--| (100)
+                                 |  |                 |     +--Jujubinus_gravinae
+                                 |  |              +--| (75)
+                                 |  |              |  |              +--Gibbula_ardens
+                                 |  |              |  |           +--| (100)
+                                 |  |              |  |           |  +--Gibbula_guttadauri
+                                 |  |              |  |        +--| (100)
+                                 |  |              |  |        |  +--Gibbula_magus
+                                 |  |              |  |     +--| (100)
+                                 |  |              |  |     |  +--Gibbula_fanulum
+                                 |  |              |  |  +--| (94)
+                                 |  |              |  |  |  +--Gibbula_philberti
+                                 |  |              |  +--| (78)
+                                 |  |              |     |  +--Gibbula_turbinoides
+                                 |  |              |     +--| (85)
+                                 |  |              |        +--Clanculus_corallinus
+                                 |  |           +--| (57)
+                                 |  |           |  |                 +--Phorcus_articulatus
+                                 |  |           |  |              +--| (100)
+                                 |  |           |  |              |  +--Phorcus_richardi
+                                 |  |           |  |           +--| (100)
+                                 |  |           |  |           |  +--Phorcus_mutabilis
+                                 |  |           |  |        +--| (100)
+                                 |  |           |  |        |  +--Phorcus_atratus
+                                 |  |           |  |     +--| (100)
+                                 |  |           |  |     |  |  +--Phorcus_lineatus
+                                 |  |           |  |     |  +--| (100)
+                                 |  |           |  |     |     +--Phorcus_punctulatus
+                                 |  |           |  |  +--| (100)
+                                 |  |           |  |  |  |  +--Phorcus_sauciatus
+                                 |  |           |  |  |  +--| (100)
+                                 |  |           |  |  |     +--Phorcus_turbinatus
+                                 |  |           |  +--| (95)
+                                 |  |           |     |              +--Steromphala_adriatica
+                                 |  |           |     |           +--| (100)
+                                 |  |           |     |           |  +--Steromphala_albida
+                                 |  |           |     |        +--| (100)
+                                 |  |           |     |        |  +--Steromphala_adansonii
+                                 |  |           |     |     +--| (100)
+                                 |  |           |     |     |  +--Steromphala_varia
+                                 |  |           |     |  +--| (98)
+                                 |  |           |     |  |  |        +--Steromphala_cineraria
+                                 |  |           |     |  |  |     +--| (95)
+                                 |  |           |     |  |  |     |  +--Steromphala_pennanti
+                                 |  |           |     |  |  |  +--| (93)
+                                 |  |           |     |  |  |  |  |  +--Steromphala_racketti
+                                 |  |           |     |  |  |  |  +--| (94)
+                                 |  |           |     |  |  |  |     +--Steromphala_umbilicaris
+                                 |  |           |     |  |  +--| (99)
+                                 |  |           |     |  |     |  +--Gibbula_drepanensis
+                                 |  |           |     |  |     +--| (96)
+                                 |  |           |     |  |        |  +--Steromphala_nivosa
+                                 |  |           |     |  |        +--| (96)
+                                 |  |           |     |  |           +--Steromphala_spratti
+                                 |  |           |     +--| (100)
+                                 |  |           |        |     +--Steromphala_divaricata
+                                 |  |           |        |  +--| (100)
+                                 |  |           |        |  |  +--Steromphala_rarilineata
+                                 |  |           |        +--| (100)
+                                 |  |           |           +--Steromphala_umbilicalis
+                                 |  |        +--| (88)
+                                 |  |        |  +--Gibbula_zonata
+                                 |  |     +--| (79)
+                                 |  |     |  |                 +--Cantharidus_antipodum
+                                 |  |     |  |              +--| (100)
+                                 |  |     |  |              |  +--Cantharidus_opalus
+                                 |  |     |  |           +--| (100)
+                                 |  |     |  |           |  +--Cantharidus_capillaceus
+                                 |  |     |  |        +--| (100)
+                                 |  |     |  |        |  +--Cantharidus_fulminatus
+                                 |  |     |  |     +--| (99)
+                                 |  |     |  |     |  +--Cantharidus_dilatatus
+                                 |  |     |  |  +--| (98)
+                                 |  |     |  |  |  |        +--Micrelenchus_burchorum
+                                 |  |     |  |  |  |     +--| (100)
+                                 |  |     |  |  |  |     |  +--Micrelenchus_purpureus
+                                 |  |     |  |  |  |  +--| (98)
+                                 |  |     |  |  |  |  |  |     +--Micrelenchus_huttonii
+                                 |  |     |  |  |  |  |  |  +--| (91)
+                                 |  |     |  |  |  |  |  |  |  +--Micrelenchus_tenebrosus
+                                 |  |     |  |  |  |  |  +--| (90)
+                                 |  |     |  |  |  |  |     +--Micrelenchus_tessellatus
+                                 |  |     |  |  |  +--| (99)
+                                 |  |     |  |  |     +--Micrelenchus_sanguineus
+                                 |  |     |  +--| (95)
+                                 |  |     |     |  +--Prothalotia_lehmanni
+                                 |  |     |     +--| (100)
+                                 |  |     |        |  +--Prothalotia_pulcherrima
+                                 |  |     |        +--| (100)
+                                 |  |     |           +--Prothalotia_ramburi
+                                 |  |  +--| (42)
+                                 |  |  |  |              +--Cantharidus_callichrous
+                                 |  |  |  |           +--| (96)
+                                 |  |  |  |           |  +--Cantharidus_japonicus
+                                 |  |  |  |        +--| (100)
+                                 |  |  |  |        |  |  +--Cantharidus_jessoensis
+                                 |  |  |  |        |  +--| (100)
+                                 |  |  |  |        |     +--Cantharidus_bisbalteatus
+                                 |  |  |  |     +--| (100)
+                                 |  |  |  |     |  +--Jujubinus_gilberti
+                                 |  |  |  |  +--| (64)
+                                 |  |  |  |  |  |  +--Cantharidus_sendersi
+                                 |  |  |  |  |  +--| (89)
+                                 |  |  |  |  |     |  +--Pictodiloma_suavis
+                                 |  |  |  |  |     +--| (95)
+                                 |  |  |  |  |        +--Tosatrochus_attenuatus
+                                 |  |  |  +--| (88)
+                                 |  |  |     |  +--Jujubinus_geographicus
+                                 |  |  |     +--| (64)
+                                 |  |  |        |  +--Priotrochus_obscurus
+                                 |  |  |        +--| (70)
+                                 |  |  |           |  +--Thalotia_conica
+                                 |  |  |           +--| (73)
+                                 |  |  |              +--Phasianotrochus_irisodontes
+                                 |  +--| (56)
+                                 |     |        +--Oxystele_antoni
+                                 |     |     +--| (100)
+                                 |     |     |  +--Oxystele_impervia
+                                 |     |  +--| (100)
+                                 |     |  |  +--Oxystele_tabularis
+                                 |     +--| (100)
+                                 |        |  +--Oxystele_sinensis
+                                 |        +--| (96)
+                                 |           +--Oxystele_tigrina
+                              +--| (97)
+                              |  |  +--Calthalotia_arruensis
+                              |  +--| (100)
+                              |     +--Prothalotia_suturalis
+                           +--| (96)
+                           |  |        +--Calliotrochus_marmoreus
+                           |  |     +--| (99)
+                           |  |     |  |  +--Stomatolina_angulata
+                           |  |     |  +--| (100)
+                           |  |     |     +--Stomatolina_rubra
+                           |  |  +--| (96)
+                           |  |  |  +--Pseudostomatella_decolorata
+                           |  +--| (100)
+                           |     |     +--Microtis_tuberculata
+                           |     |  +--| (100)
+                           |     |  |  +--Stomatia_phymotis
+                           |     +--| (96)
+                           |        |     +--Stomatella_impertusa
+                           |        |  +--| (100)
+                           |        |  |  +--Stomatella_strigosa
+                           |        +--| (100)
+                           |           +--Stomatella_planulata
+                        +--| (98)
+                        |  |                          +--Conotalopia_mustelina
+                        |  |                       +--| (97)
+                        |  |                       |  |  +--Lirularia_iridescens
+                        |  |                       |  +--| (100)
+                        |  |                       |     +--Lirularia_pygmaea
+                        |  |                    +--| (100)
+                        |  |                    |  +--Lirularia_succincta
+                        |  |                 +--| (98)
+                        |  |                 |  |  +--Ethminolia_sculpta
+                        |  |                 |  +--| (100)
+                        |  |                 |     +--Pseudominolia_articulata
+                        |  |              +--| (74)
+                        |  |              |  |        +--Conotalopia_ornata
+                        |  |              |  |     +--| (88)
+                        |  |              |  |     |  +--Vanitrochus_semiustus
+                        |  |              |  |  +--| (75)
+                        |  |              |  |  |  +--Ethminolia_durbanensis
+                        |  |              |  +--| (74)
+                        |  |              |     |     +--Monilea_lentiginosa
+                        |  |              |     |  +--| (100)
+                        |  |              |     |  |  +--Monilea_smithi
+                        |  |              |     +--| (100)
+                        |  |              |        +--Rossiteria_nucleus
+                        |  |           +--| (70)
+                        |  |           |  |              +--Umbonium_costatum
+                        |  |           |  |           +--| (100)
+                        |  |           |  |           |  +--Umbonium_giganteum
+                        |  |           |  |        +--| (100)
+                        |  |           |  |        |  +--Umbonium_moniliferum
+                        |  |           |  |     +--| (100)
+                        |  |           |  |     |  +--Umbonium_thomasi
+                        |  |           |  |  +--| (100)
+                        |  |           |  |  |  +--Umbonium_vestiarium
+                        |  |           |  +--| (59)
+                        |  |           |     +--Vanitrochus_tragema
+                        |  |        +--| (82)
+                        |  |        |  +--Zethalia_zelandica
+                        |  |     +--| (46)
+                        |  |     |  +--Isanda_coronata
+                        |  |  +--| (95)
+                        |  |  |  |           +--Ethaliella_floccata
+                        |  |  |  |        +--| (60)
+                        |  |  |  |        |  |  +--Ethminolia_vitiliginea
+                        |  |  |  |        |  +--| (77)
+                        |  |  |  |        |     +--Sericominolia_stearnsii
+                        |  |  |  |     +--| (98)
+                        |  |  |  |     |  +--Kanakina_glaphyrella
+                        |  |  |  |  +--| (85)
+                        |  |  |  |  |  +--Ethalia_guamensis
+                        |  |  |  +--| (60)
+                        |  |  |     +--Ethalia_gilchristae
+                        |  +--| (95)
+                        |     +--Gibbula_vanwalleghemi
+                     +--| (98)
+                     |  |        +--Chlorodiloma_adelaidae
+                     |  |     +--| (100)
+                     |  |     |  +--Chlorodiloma_odontis
+                     |  |  +--| (100)
+                     |  |  |  +--Chlorodiloma_crinita
+                     |  +--| (100)
+                     |     +--Chrysostoma_paradoxum
+                  +--| (82)
+                  |  |        +--Akoyazara_eximia
+                  |  |     +--| (100)
+                  |  |     |  +--Broderipia_iridescens
+                  |  |  +--| (100)
+                  |  |  |  +--Synaptocochlea_pulchella
+                  |  +--| (100)
+                  |     |  +--Fossarina_petterdi
+                  |     +--| (98)
+                  |        |  +--Fossarina_rimata
+                  |        +--| (100)
+                  |           |  +--Synaptocochlea_asperulata
+                  |           +--| (100)
+                  |              +--Synaptocochlea_concinna
+               +--| (90)
+               |  |           +--Austrocochlea_brevis
+               |  |        +--| (100)
+               |  |        |  |     +--Austrocochlea_constricta
+               |  |        |  |  +--| (100)
+               |  |        |  |  |  +--Austrocochlea_rudis
+               |  |        |  +--| (100)
+               |  |        |     +--Austrocochlea_porcata
+               |  |     +--| (100)
+               |  |     |  +--Austrocochlea_diminuta
+               |  |  +--| (83)
+               |  |  |  |  +--Monodonta_canalifera
+               |  |  |  +--| (99)
+               |  |  |     |  +--Monodonta_labio
+               |  |  |     +--| (97)
+               |  |  |        |     +--Monodonta_perplexa
+               |  |  |        |  +--| (77)
+               |  |  |        |  |  +--Monodonta_confusa
+               |  |  |        +--| (72)
+               |  |  |           +--Monodonta_australis
+               |  +--| (96)
+               |     |        +--Diloma_aethiops
+               |     |     +--| (100)
+               |     |     |  +--Diloma_aridum
+               |     |  +--| (99)
+               |     |  |  +--Diloma_durvillaea
+               |     +--| (100)
+               |        |  +--Diloma_radula
+               |        +--| (82)
+               |           +--Diloma_concameratum
+            +--| (66)
+            |  |           +--Cantharidella_picturata
+            |  |        +--| (100)
+            |  |        |  +--Notogibbula_preissiana
+            |  |     +--| (55)
+            |  |     |  |  +--Clanculus_bronni
+            |  |     |  +--| (49)
+            |  |     |     |  +--Eurytrochus_affinis
+            |  |     |     +--| (99)
+            |  |     |        +--Eurytrochus_danieli
+            |  |  +--| (98)
+            |  |  |  |        +--Clanculus_cruciatus
+            |  |  |  |     +--| (100)
+            |  |  |  |     |  +--Clanculus_jussieui
+            |  |  |  |  +--| (100)
+            |  |  |  |  |  |     +--Clanculus_denticulatus
+            |  |  |  |  |  |  +--| (94)
+            |  |  |  |  |  |  |  +--Clanculus_microdon
+            |  |  |  |  |  +--| (100)
+            |  |  |  |  |     +--Clanculus_samoensis
+            |  |  |  +--| (100)
+            |  |  |     +--Clanculus_margaritarius
+            |  +--| (84)
+            |     |        +--Coelotrochus_chathamensis
+            |     |     +--| (100)
+            |     |     |  +--Coelotrochus_tiaratus
+            |     |  +--| (95)
+            |     |  |  +--Coelotrochus_oppressus
+            |     +--| (85)
+            |        |        +--Trochus_histrio
+            |        |     +--| (100)
+            |        |     |  +--Trochus_intextus
+            |        |  +--| (100)
+            |        |  |  |  +--Trochus_stellatus
+            |        |  |  +--| (100)
+            |        |  |     +--Trochus_rota
+            |        +--| (100)
+            |           +--Trochus_maculatus
+         +--| (56)
+         |  +--Alcyna_ocellata
+      +--| (59)
+      |  |  +--Kaiparathina_boucheti
+      |  +--| (100)
+      |     +--Kaiparathina_coriolis
+   +--| (84)
+   |  +--Calliostoma_antonii
++--| (85)
+|  |  +--------------Pseudostomatella_erythrocoma
+|  +--| (99)
+|     +----Argalista_amakusaensis
+|
++-----------------------------------------------------------Aplysia_californica
+|
++--Clelandella_myriamae
+
+
+Consensus tree in newick format: 
+
+((((((((((((((((Agagus_agagus:0.0735610286,Jujubinus_suarezensis:0.0630250973)100:0.0244611856,Kanekotrochus_infuscatus:0.0805397918)99:0.0129986896,Trochus_kotschyi:0.0789823851)67:0.0056046089,((((((((((Callumbonella_suturalis:0.0143065003,Clelandella_miliaris:0.0302639515)100:0.0066992396,Steromphala_tumida:0.0338300334)99:0.0147172347,Jujubinus_montagui:0.0415883893)99:0.0071088732,((((((Jujubinus_exasperatus:0.0115841176,(Jujubinus_pseudogravinae:0.0124912362,(Jujubinus_vexationis:0.0045289416,Jujubinus_mabelae:0.0070782409)100:0.0069250307)93:0.0041329248)98:0.0068247370,(Jujubinus_striatus:0.0102367476,(Jujubinus_fraterculus:0.0086443420,Jujubinus_sartorii:0.0079387267)100:0.0061108615)100:0.0163641888)55:0.0017770060,Jujubinus_baudoni:0.0403934096)47:0.0000683911,(Jujubinus_ruscurianus:0.0252082443,Jujubinus_tingitanus:0.0245779456)65:0.0030136065)58:0.0020807687,(Gibbula_delgadensis:0.0369209724,Jujubinus_dispar:0.0264315590)54:0.0053303615)58:0.0043604810,Jujubinus_gravinae:0.0292158818)100:0.0147810464)93:0.0146682387,(((((Gibbula_ardens:0.0245588771,Gibbula_guttadauri:0.0300454055)100:0.0044861125,Gibbula_magus:0.0059755181)100:0.0080077829,Gibbula_fanulum:0.0192944334)100:0.0321806603,Gibbula_philberti:0.0515310971)94:0.0068351912,(Gibbula_turbinoides:0.0317571848,Clanculus_corallinus:0.0329166788)85:0.0127787298)78:0.0038671494)75:0.0061578787,((((((Phorcus_articulatus:0.0030906299,Phorcus_richardi:0.0072241788)100:0.0176658988,Phorcus_mutabilis:0.0111962403)100:0.0071215566,Phorcus_atratus:0.0181438688)100:0.0041962802,(Phorcus_lineatus:0.0050024508,Phorcus_punctulatus:0.0036120098)100:0.0070423370)100:0.0085609310,(Phorcus_sauciatus:0.0196100982,Phorcus_turbinatus:0.0206618083)100:0.0088485403)100:0.0268972385,(((((Steromphala_adriatica:0.0022109884,Steromphala_albida:0.0004301970)100:0.0125270038,Steromphala_adansonii:0.0077565629)100:0.0130196986,Steromphala_varia:0.0138197750)100:0.0122239530,(((Steromphala_cineraria:0.0176041209,Steromphala_pennanti:0.0081378229)95:0.0027093568,(Steromphala_racketti:0.0349911030,Steromphala_umbilicaris:0.0270587845)94:0.0027886314)93:0.0018675113,(Gibbula_drepanensis:0.0291836682,(Steromphala_nivosa:0.0374183678,Steromphala_spratti:0.0156370539)96:0.0069781783)96:0.0077739273)99:0.0085945647)98:0.0060702413,((Steromphala_divaricata:0.0187364324,Steromphala_rarilineata:0.0164665567)100:0.0069804956,Steromphala_umbilicalis:0.0147368278)100:0.0111794374)100:0.0238688668)95:0.0052060329)57:0.0000027162,Gibbula_zonata:0.0377254631)88:0.0077222300,((((((Cantharidus_antipodum:0.0032074997,Cantharidus_opalus:0.0017801170)100:0.0079837439,Cantharidus_capillaceus:0.0116559338)100:0.0099398998,Cantharidus_fulminatus:0.0144093739)100:0.0031798618,Cantharidus_dilatatus:0.0256667066)99:0.0058825656,(((Micrelenchus_burchorum:0.0003635109,Micrelenchus_purpureus:0.0008660356)100:0.0418882798,((Micrelenchus_huttonii:0.0036101172,Micrelenchus_tenebrosus:0.0034409373)91:0.0014341555,Micrelenchus_tessellatus:0.0019785289)90:0.0219501545)98:0.0025583496,Micrelenchus_sanguineus:0.0151021034)99:0.0119980945)98:0.0242980792,(Prothalotia_lehmanni:0.0000025534,(Prothalotia_pulcherrima:0.0003912973,Prothalotia_ramburi:0.0019940452)100:0.0003964106)100:0.0625758389)95:0.0088189476)79:0.0069825568,(((((Cantharidus_callichrous:0.0230436204,Cantharidus_japonicus:0.0240618188)96:0.0051771055,(Cantharidus_jessoensis:0.0000023379,Cantharidus_bisbalteatus:0.0016502784)100:0.0232679936)100:0.0291722488,Jujubinus_gilberti:0.0497049796)100:0.0254168671,(Cantharidus_sendersi:0.0511238013,(Pictodiloma_suavis:0.0951409268,Tosatrochus_attenuatus:0.0546240933)95:0.0052635343)89:0.0090266877)64:0.0080313559,(Jujubinus_geographicus:0.0652071827,(Priotrochus_obscurus:0.1114533625,(Thalotia_conica:0.0655506806,Phasianotrochus_irisodontes:0.0719994896)73:0.0112730844)70:0.0062678782)64:0.0083852406)88:0.0082944399)42:0.0037364358,(((Oxystele_antoni:0.0020911197,Oxystele_impervia:0.0203968050)100:0.0193076497,Oxystele_tabularis:0.0213881597)100:0.0118394463,(Oxystele_sinensis:0.0171302935,Oxystele_tigrina:0.0261009773)96:0.0102236768)100:0.0466902410)56:0.0082008074)44:0.0023660684,(Calthalotia_arruensis:0.0144770104,Prothalotia_suturalis:0.0401635706)100:0.0668312657)97:0.0053750204,(((Calliotrochus_marmoreus:0.1101384441,(Stomatolina_angulata:0.0481046339,Stomatolina_rubra:0.0485888122)100:0.0210195646)99:0.0102186203,Pseudostomatella_decolorata:0.0693333648)96:0.0118237210,((Microtis_tuberculata:0.0621389055,Stomatia_phymotis:0.0467079234)100:0.0232562768,((Stomatella_impertusa:0.0483741791,Stomatella_strigosa:0.0593538811)100:0.0176414957,Stomatella_planulata:0.0415460782)100:0.0364802191)96:0.0074068200)100:0.0296613057)96:0.0051827816,(((((((((Conotalopia_mustelina:0.0285013705,(Lirularia_iridescens:0.0050581153,Lirularia_pygmaea:0.0118742955)100:0.0250292029)97:0.0117230803,Lirularia_succincta:0.0389490435)100:0.0168164092,(Ethminolia_sculpta:0.0468828463,Pseudominolia_articulata:0.0445616286)100:0.0307473007)98:0.0138332546,(((Conotalopia_ornata:0.0536982597,Vanitrochus_semiustus:0.0599895634)88:0.0212419032,Ethminolia_durbanensis:0.0720958088)75:0.0087169727,((Monilea_lentiginosa:0.0125287897,Monilea_smithi:0.0110873732)100:0.0271317038,Rossiteria_nucleus:0.0427895776)100:0.0399569977)74:0.0136577491)74:0.0060563288,(((((Umbonium_costatum:0.0099045982,Umbonium_giganteum:0.0089129518)100:0.0160083727,Umbonium_moniliferum:0.0376608731)100:0.0207446571,Umbonium_thomasi:0.0391254214)100:0.0099539569,Umbonium_vestiarium:0.0703681142)100:0.0237531786,Vanitrochus_tragema:0.0699456085)59:0.0008951108)70:0.0089934964,Zethalia_zelandica:0.0709817222)82:0.0077153627,Isanda_coronata:0.0896883434)46:0.0032046522,((((Ethaliella_floccata:0.0807346844,(Ethminolia_vitiliginea:0.0328429342,Sericominolia_stearnsii:0.0278099970)77:0.0225648848)60:0.0097791196,Kanakina_glaphyrella:0.1241570096)98:0.0135463286,Ethalia_guamensis:0.0570774215)85:0.0071546633,Ethalia_gilchristae:0.0759487191)60:0.0046641399)95:0.0317057504,Gibbula_vanwalleghemi:0.1154301562)95:0.0144197353)98:0.0075994813,(((Chlorodiloma_adelaidae:0.0180362674,Chlorodiloma_odontis:0.0260695584)100:0.0079771718,Chlorodiloma_crinita:0.0132879166)100:0.0365680409,Chrysostoma_paradoxum:0.1126132265)100:0.0328057035)98:0.0107874724,(((Akoyazara_eximia:0.1247370246,Broderipia_iridescens:0.0733092170)100:0.0339689615,Synaptocochlea_pulchella:0.1336985793)100:0.0200703105,(Fossarina_petterdi:0.0980590944,(Fossarina_rimata:0.0500456804,(Synaptocochlea_asperulata:0.0459108357,Synaptocochlea_concinna:0.0419017715)100:0.0188001041)100:0.0295336081)98:0.0136484179)100:0.0464902779)82:0.0068833445,((((Austrocochlea_brevis:0.0220695377,((Austrocochlea_constricta:0.0005707454,Austrocochlea_rudis:0.0010125956)100:0.0052705027,Austrocochlea_porcata:0.0043414344)100:0.0069282380)100:0.0274778747,Austrocochlea_diminuta:0.1043487628)100:0.0500044043,(Monodonta_canalifera:0.0676074245,(Monodonta_labio:0.0241975265,((Monodonta_perplexa:0.0468335680,Monodonta_confusa:0.0252325742)77:0.0147313193,Monodonta_australis:0.0126399646)72:0.0007783665)97:0.0227277337)99:0.0512269749)83:0.0139070419,(((Diloma_aethiops:0.0482548871,Diloma_aridum:0.0075298126)100:0.0205562142,Diloma_durvillaea:0.0298808568)99:0.0133040784,(Diloma_radula:0.0420626184,Diloma_concameratum:0.0250629589)82:0.0068977655)100:0.0445365554)96:0.0165351228)90:0.0047183629,((((Cantharidella_picturata:0.0343961176,Notogibbula_preissiana:0.0278434645)100:0.0268639278,(Clanculus_bronni:0.0648557594,(Eurytrochus_affinis:0.0507952081,Eurytrochus_danieli:0.0590254885)99:0.0135388832)49:0.0053336589)55:0.0087121376,(((Clanculus_cruciatus:0.0171250921,Clanculus_jussieui:0.0249182115)100:0.0408954614,((Clanculus_denticulatus:0.0184866291,Clanculus_microdon:0.0504887459)94:0.0101177452,Clanculus_samoensis:0.0208424056)100:0.0317928502)100:0.0102096846,Clanculus_margaritarius:0.0448154927)100:0.0135538777)98:0.0128918261,(((Coelotrochus_chathamensis:0.0182272021,Coelotrochus_tiaratus:0.0187690050)100:0.0162713252,Coelotrochus_oppressus:0.0503424677)95:0.0209006583,(((Trochus_histrio:0.0041282011,Trochus_intextus:0.0089322691)100:0.0244388418,(Trochus_stellatus:0.0320794103,Trochus_rota:0.0289164527)100:0.0111137247)100:0.0366008445,Trochus_maculatus:0.0561819898)100:0.0194738144)85:0.0100449223)84:0.0130734460)66:0.0082287381,Alcyna_ocellata:0.2387816909)56:0.0089093227,(Kaiparathina_boucheti:0.0434725783,Kaiparathina_coriolis:0.0199428657)100:0.1221721709)59:0.0329354146,Calliostoma_antonii:0.1744503865)84:0.2056310639,(Pseudostomatella_erythrocoma:1.5147169278,Argalista_amakusaensis:0.5591761745)99:0.2935310232)85:0.3146351196,Aplysia_californica:5.8619564328,Clelandella_myriamae:0.2066459005);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 01:46:12 2027
+Total CPU time used: 706.730853 seconds (0h:11m:46s)
+Total wall-clock time used: 719.277317 seconds (0h:11m:59s)
+

@@ -1,0 +1,332 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 47 taxa with 2 partitions and 1448 total sites (44.6985% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	11	845	345	234	513	513	CAD.fasta
+   2	DNA	47	603	261	217	348	348	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2+F+G4:CAD.fasta,TIM+F+I+G4:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2+F+G4         -4382.188    8780.377 + 3.03e-314    8780.549 + 3.23e-314    8818.291 + 1.48e-323
+   2  TIM+F+I+G4        -7423.332   14864.664 + 3.03e-314   14864.967 + 3.23e-314   14904.281 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F+G4      0.7540  TIM2{1.93943,4.78781,9.33621}+F{0.300813,0.182783,0.230162,0.286242}+G4{0.24235}
+   2  TIM+F+I+G4     1.3447  TIM{9.70317,6.18998,36.7592}+F{0.306386,0.168998,0.153953,0.370664}+I{0.468151}+G4{0.472178}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -11800.9115 (s.e. 425.5181)
+Unconstrained log-likelihood (without tree): -6541.4233
+Number of free parameters (#branches + #model parameters): 107
+Akaike information criterion (AIC) score: 23815.8230
+Corrected Akaike information criterion (AICc) score: 23833.0707
+Bayesian information criterion (BIC) score: 24380.5624
+
+Marginal log-likelihood of the tree: -12315.6922
+Marginal Akaike information criterion (mAIC) score: 24845.3844
+
+Total tree length (sum of branch lengths): 4.8730
+Sum of internal branch lengths: 1.0900 (22.3685% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Lepidostoma_hirtum' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                   +----Farula_praelonga
+                                +--| (99)
+                                |  |  +----Farula_malkini
+                                |  +--| (99)
+                                |     +--Farula_petersoni
+                          +-----| (98)
+                          |     |     +--Neothremma_alicia
+                          |     |  +--| (92)
+                          |     |  |  +-------Neothremma_prolata
+                          |     +--| (99)
+                          |        +-------Neothremma_didactyla
+                    +-----| (100)
+                    |     +------------Sericostriata_surdickae
+                 +--| (93)
+                 |  |     +----------Uenoa_hiberna
+                 |  |  +--| (69)
+                 |  |  |  +-------------------Uenoa_tokunagai
+                 |  +--| (99)
+                 |     +-----------Uenoa_lobata
+           +-----| (100)
+           |     |                      +--Oligophlebodes_minutus
+           |     |                +-----| (100)
+           |     |                |     +--Oligophlebodes_ardis
+           |     |             +--| (65)
+           |     |             |  |        +--Oligophlebodes_mostbento
+           |     |             |  +--------| (100)
+           |     |             |           +--Oligophlebodes_ruthae
+           |     |          +--| (73)
+           |     |          |  +--------Oligophlebodes_sierra
+           |     |  +-------| (100)
+           |     |  |       +----Oligophlebodes_sigma
+           |     +--| (96)
+           |        |                                     +-------Neophylax_acutus
+           |        |                                  +--| (50)
+           |        |                                  |  |  +---------Neophylax_ayanus
+           |        |                                  |  +--| (73)
+           |        |                                  |     +------Neophylax_ottawa
+           |        |                             +----| (100)
+           |        |                             |    +-----Neophylax_stolus
+           |        |                          +--| (81)
+           |        |                          |  +--------Neophylax_fuscus
+           |        |                       +--| (71)
+           |        |                       |  +-------Neophylax_mitchelli
+           |        |                    +--| (55)
+           |        |                    |  |  +------------------Neophylax_aniqua
+           |        |                    |  +--| (68)
+           |        |                    |     |  +-----Neophylax_atlanta
+           |        |                    |     +--| (98)
+           |        |                    |        +--Neophylax_concinnus
+           |        |                 +--| (54)
+           |        |                 |  +-------Neophylax_securis
+           |        |              +--| (35)
+           |        |              |  +-------Neophylax_ornatus
+           |        |           +--| (42)
+           |        |           |  +-------Neophylax_consimilis
+           |        |        +--| (38)
+           |        |        |  +-------Neophylax_oligius
+           |        |     +--| (47)
+           |        |     |  |  +----------Neophylax_etnieri
+           |        |     |  +--| (73)
+           |        |     |     +------Neophylax_toshioi
+           |        |  +--| (61)
+           |        |  |  +------------Neophylax_wigginsi
+           |        +--| (94)
+           |           |                 +--Neophylax_occidentis
+           |           |     +-----------| (100)
+           |           |     |           +--Neophylax_smithi
+           |           |  +--| (45)
+           |           |  |  +---------Neophylax_ussuriensis
+           |           +--| (61)
+           |              |     +--Neophylax_rickeri
+           |              +-----| (99)
+           |                    +--Neophylax_splendens
+       +---| (94)
+       |   |             +-------------Thremma_sardoum
+       |   |          +--| (97)
+       |   |          |  |  +--------Thremma_gallicum
+       |   |          |  +--| (97)
+       |   |          |     +-----------Thremma_tellae
+       |   |  +-------| (100)
+       |   |  |       +-------Thremma_anomalum
+       |   +--| (94)
+       |      |   +---------------------Limnephilus_centralis
+       |      +---| (93)
+       |          +---------------Apatania_zonella
+   +---| (34)
+   |   +---------------------------------------------------Kokiria_miharo
++--| (26)
+|  +---------------------Agrypnia_deflata
+|
++--------------------------------------------------Phylloicus_lituratus
+|
++-------------------------------Lepidostoma_hirtum
+
+Tree in newick format:
+
+(((((((((Farula_praelonga:0.0429773560,(Farula_malkini:0.0382091152,Farula_petersoni:0.0244334422)99:0.0242990953)99:0.0287706069,((Neothremma_alicia:0.0137245984,Neothremma_prolata:0.0629216055)92:0.0116917039,Neothremma_didactyla:0.0582021480)99:0.0266694248)98:0.0474601995,Sericostriata_surdickae:0.0969359050)100:0.0463246568,((Uenoa_hiberna:0.0808687952,Uenoa_tokunagai:0.1520412872)69:0.0127842304,Uenoa_lobata:0.0890407808)99:0.0288565597)93:0.0210024359,(((((Oligophlebodes_minutus:0.0271129232,Oligophlebodes_ardis:0.0224051923)100:0.0467873875,(Oligophlebodes_mostbento:0.0228192685,Oligophlebodes_ruthae:0.0017877739)100:0.0725070309)65:0.0074319088,Oligophlebodes_sierra:0.0698404379)73:0.0101430486,Oligophlebodes_sigma:0.0399236137)100:0.0586789547,((((((((((((Neophylax_acutus:0.0644142731,(Neophylax_ayanus:0.0742245946,Neophylax_ottawa:0.0508526814)73:0.0184608922)50:0.0009307902,Neophylax_stolus:0.0435445483)100:0.0390292829,Neophylax_fuscus:0.0702071121)81:0.0030377712,Neophylax_mitchelli:0.0624492507)71:0.0140106429,(Neophylax_aniqua:0.1427771989,(Neophylax_atlanta:0.0441244547,Neophylax_concinnus:0.0276495078)98:0.0190814409)68:0.0058777394)55:0.0051520687,Neophylax_securis:0.0599376175)54:0.0060615716,Neophylax_ornatus:0.0639632331)35:0.0017253829,Neophylax_consimilis:0.0588589427)42:0.0082307552,Neophylax_oligius:0.0592663562)38:0.0042175905,(Neophylax_etnieri:0.0844563291,Neophylax_toshioi:0.0553256238)73:0.0165725878)47:0.0117177820,Neophylax_wigginsi:0.0962173718)61:0.0164264966,(((Neophylax_occidentis:0.0130332737,Neophylax_smithi:0.0110949097)100:0.0930598038,Neophylax_ussuriensis:0.0762635890)45:0.0146562627,(Neophylax_rickeri:0.0120481979,Neophylax_splendens:0.0015663489)99:0.0496578295)61:0.0123670412)94:0.0232236268)96:0.0135835349)100:0.0462765624,(((Thremma_sardoum:0.1037580981,(Thremma_gallicum:0.0681779559,Thremma_tellae:0.0941790180)97:0.0105811085)97:0.0139244963,Thremma_anomalum:0.0582837498)100:0.0603133370,(Limnephilus_centralis:0.1646005885,Apatania_zonella:0.1186685552)93:0.0319633472)94:0.0225581130)94:0.0322448053,Kokiria_miharo:0.3833937053)34:0.0333401206,Agrypnia_deflata:0.1661550097)26:0.0183242505,Phylloicus_lituratus:0.3742766766,Lepidostoma_hirtum:0.2359504698);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -11801.524129
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                               +-----Farula_praelonga
+                           +---| (99)
+                           |   |  +----Farula_malkini
+                           |   +--| (99)
+                           |      +--Farula_petersoni
+                     +-----| (98)
+                     |     |     +--Neothremma_alicia
+                     |     |  +--| (92)
+                     |     |  |  +-------Neothremma_prolata
+                     |     +--| (99)
+                     |        +-------Neothremma_didactyla
+               +-----| (100)
+               |     +------------Sericostriata_surdickae
+            +--| (93)
+            |  |      +----------Uenoa_hiberna
+            |  |   +--| (69)
+            |  |   |  +--------------------Uenoa_tokunagai
+            |  +---| (99)
+            |      +-----------Uenoa_lobata
+      +-----| (100)
+      |     |                      +--Oligophlebodes_minutus
+      |     |                +-----| (100)
+      |     |                |     +--Oligophlebodes_ardis
+      |     |             +--| (65)
+      |     |             |  |         +--Oligophlebodes_mostbento
+      |     |             |  +---------| (100)
+      |     |             |            +--Oligophlebodes_ruthae
+      |     |          +--| (73)
+      |     |          |  +--------Oligophlebodes_sierra
+      |     |  +-------| (100)
+      |     |  |       +----Oligophlebodes_sigma
+      |     +--| (96)
+      |        |                                     +--------Neophylax_acutus
+      |        |                                  +--| (50)
+      |        |                                  |  |  +---------Neophylax_ayanus
+      |        |                                  |  +--| (73)
+      |        |                                  |     +------Neophylax_ottawa
+      |        |                             +----| (100)
+      |        |                             |    +-----Neophylax_stolus
+      |        |                          +--| (81)
+      |        |                          |  +--------Neophylax_fuscus
+      |        |                       +--| (71)
+      |        |                       |  +-------Neophylax_mitchelli
+      |        |                    +--| (55)
+      |        |                    |  |  +-------------------Neophylax_aniqua
+      |        |                    |  +--| (68)
+      |        |                    |     |  +-----Neophylax_atlanta
+      |        |                    |     +--| (98)
+      |        |                    |        +--Neophylax_concinnus
+      |        |                 +--| (54)
+      |        |                 |  +-------Neophylax_securis
+      |        |              +--| (35)
+      |        |              |  +--------Neophylax_ornatus
+      |        |           +--| (42)
+      |        |           |  +-------Neophylax_consimilis
+      |        |        +--| (38)
+      |        |        |  +-------Neophylax_oligius
+      |        |     +--| (47)
+      |        |     |  |  +----------Neophylax_etnieri
+      |        |     |  +--| (73)
+      |        |     |     +------Neophylax_toshioi
+      |        |  +--| (61)
+      |        |  |  +------------Neophylax_wigginsi
+      |        +--| (94)
+      |           |                +--Neophylax_occidentis
+      |           |  +-------------| (100)
+      |           |  |             +--Neophylax_smithi
+      |           +--| (61)
+      |              |        +--Neophylax_rickeri
+      |              |  +-----| (99)
+      |              |  |     +--Neophylax_splendens
+      |              +--| (49)
+      |                 +----------Neophylax_ussuriensis
++-----| (94)
+|     |             +-------------Thremma_sardoum
+|     |          +--| (97)
+|     |          |  |  +--------Thremma_gallicum
+|     |          |  +--| (97)
+|     |          |     +------------Thremma_tellae
+|     |  +-------| (100)
+|     |  |       +-------Thremma_anomalum
+|     +--| (94)
+|        |   +----------------------Limnephilus_centralis
+|        +---| (93)
+|            +---------------Apatania_zonella
+|
+|   +---------------------Agrypnia_deflata
++---| (55)
+|   |    +------------------------------------------------Phylloicus_lituratus
+|   +----| (56)
+|        +----------------------------------------------Kokiria_miharo
+|
++-----------------------------------Lepidostoma_hirtum
+
+
+Consensus tree in newick format: 
+
+(((((((Farula_praelonga:0.0430635329,(Farula_malkini:0.0381155714,Farula_petersoni:0.0240039656)99:0.0241806114)99:0.0288117970,((Neothremma_alicia:0.0137955158,Neothremma_prolata:0.0621212513)92:0.0116062627,Neothremma_didactyla:0.0577794894)99:0.0264164925)98:0.0481621392,Sericostriata_surdickae:0.0959080361)100:0.0460558575,((Uenoa_hiberna:0.0808693115,Uenoa_tokunagai:0.1513088727)69:0.0130801158,Uenoa_lobata:0.0877877318)99:0.0292380385)93:0.0222271390,(((((Oligophlebodes_minutus:0.0270958019,Oligophlebodes_ardis:0.0222681723)100:0.0468336503,(Oligophlebodes_mostbento:0.0228323006,Oligophlebodes_ruthae:0.0017138371)100:0.0724133517)65:0.0075409445,Oligophlebodes_sierra:0.0693595798)73:0.0100963706,Oligophlebodes_sigma:0.0397778071)100:0.0582457351,((((((((((((Neophylax_acutus:0.0640274038,(Neophylax_ayanus:0.0737490523,Neophylax_ottawa:0.0509527425)73:0.0182419247)50:0.0009616053,Neophylax_stolus:0.0431215666)100:0.0389482948,Neophylax_fuscus:0.0697349008)81:0.0031368172,Neophylax_mitchelli:0.0620431859)71:0.0138040661,(Neophylax_aniqua:0.1418088693,(Neophylax_atlanta:0.0438575222,Neophylax_concinnus:0.0276389592)98:0.0189706001)68:0.0059289145)55:0.0051084332,Neophylax_securis:0.0598985023)54:0.0060569951,Neophylax_ornatus:0.0639935416)35:0.0018025060,Neophylax_consimilis:0.0583760100)42:0.0079780252,Neophylax_oligius:0.0591531532)38:0.0042169267,(Neophylax_etnieri:0.0834787736,Neophylax_toshioi:0.0555679865)73:0.0166254816)47:0.0120813602,Neophylax_wigginsi:0.0956133477)61:0.0162520504,((Neophylax_occidentis:0.0129166126,Neophylax_smithi:0.0111391942)100:0.1025004096,((Neophylax_rickeri:0.0116173139,Neophylax_splendens:0.0019390276)99:0.0441682260,Neophylax_ussuriensis:0.0808097868)49:0.0122945523)61:0.0077998483)94:0.0233885417)96:0.0124684811)100:0.0465944303,(((Thremma_sardoum:0.1044191963,(Thremma_gallicum:0.0678470923,Thremma_tellae:0.0935741370)97:0.0105245766)97:0.0145815769,Thremma_anomalum:0.0573533499)100:0.0616306425,(Limnephilus_centralis:0.1664515527,Apatania_zonella:0.1175288415)93:0.0318971417)94:0.0206782647)94:0.0465966926,(Agrypnia_deflata:0.1560973936,(Phylloicus_lituratus:0.3514851972,Kokiria_miharo:0.3363691760)56:0.0387641577)55:0.0340629115,Lepidostoma_hirtum:0.2572996185);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 01:38:48 2027
+Total CPU time used: 25.794109 seconds (0h:0m:25s)
+Total wall-clock time used: 26.353405 seconds (0h:0m:26s)
+

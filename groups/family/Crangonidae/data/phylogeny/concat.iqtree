@@ -1,0 +1,371 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 55 taxa with 3 partitions and 2631 total sites (56.1446% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	17	290	104	47	209	209	16S.fasta
+   2	DNA	17	1790	237	110	1571	1571	18S.fasta
+   3	DNA	51	551	304	310	217	217	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: HKY+F+R2:16S.fasta,TN+I:18S.fasta,TIM2+F+I+R3:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  HKY+F+R2          -1177.936    2369.872 + 3.01e-314    2370.269 + 3.23e-314    2395.561 + 1.48e-323
+   2  TN+I              -4489.364    8986.728 + 3.01e-314    8986.751 + 3.23e-314    9008.688 + 1.48e-323
+   3  TIM2+F+I+R3       -9433.803   18891.607 + 3.01e-314   18892.186 + 3.23e-314   18943.347 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  HKY+F+R2       0.6352  HKY{5.17913}+F{0.289029,0.16595,0.251561,0.29346}+R2{0.886007,0.343448,0.113993,6.10304}
+   2  TN+F+I         0.2435  TN{1.2915,2.54116}+F{0.249893,0.235579,0.274155,0.240374}+I{0.808883}
+   3  TIM2+F+I+R3    3.6495  TIM2{2.31029,6.62936,17.8805}+F{0.268666,0.183096,0.205322,0.342916}+I{0.128458}+R3{0.489438,0.0380443,0.214726,1.18764,0.167378,4.33966}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -15040.8920 (s.e. 558.1855)
+Unconstrained log-likelihood (without tree): -10329.3123
+Number of free parameters (#branches + #model parameters): 132
+Akaike information criterion (AIC) score: 30345.7840
+Corrected Akaike information criterion (AICc) score: 30359.8400
+Bayesian information criterion (BIC) score: 31121.2997
+
+Marginal log-likelihood of the tree: -17103.0848
+Marginal Akaike information criterion (mAIC) score: 34470.1695
+
+Total tree length (sum of branch lengths): 12.3362
+Sum of internal branch lengths: 10.7518 (87.1568% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0004) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+WARNING: 1 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon 'Palaemon_pugio' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                          +--Crangon_crangon
+                                       +--| (98)
+                                       |  +--Crangon_septemspinosa
+                                    +--| (73)
+                                    |  +--Crangon_franciscorum
+                                 +--| (71)
+                                 |  +--Crangon_hakodatei
+                              +--| (100)
+                              |  +--Crangon_nigromaculata
+                           +--| (97)
+                           |  |  +--Crangon_alaskensis
+                           |  +--| (100)
+                           |     +--Crangon_allmanni
+                        +--| (29)
+                        |  |           +--Argis_lar
+                        |  |        +--| (91)
+                        |  |        |  |     +--Metacrangon_kaiko
+                        |  |        |  |  +--| (100)
+                        |  |        |  |  |  +--Metacrangon_ryukyu
+                        |  |        |  +--| (93)
+                        |  |        |     +--Metacrangon_similis
+                        |  |     +--| (100)
+                        |  |     |  +--Metacrangon_proxima
+                        |  |  +--| (93)
+                        |  |  |  +--Neocrangon_abyssorum
+                        |  +--| (45)
+                        |     |  +--Neocrangon_communis
+                        |     +--| (67)
+                        |        +--Neocrangon_resima
+                     +--| (31)
+                     |  |  +--Neocrangon_sagamiensis
+                     |  +--| (87)
+                     |     |  +--Sclerocrangon_zenkevitchi
+                     |     +**| (79)
+                     |        +--Sclerocrangon_boreas
+                  +--| (39)
+                  |  |     +--Argis_alaskensis
+                  |  |  +--| (69)
+                  |  |  |  |     +--Argis_dentata
+                  |  |  |  |  +--| (100)
+                  |  |  |  |  |  +--Argis_toyamaensis
+                  |  |  |  +--| (76)
+                  |  |  |     +--Argis_hozawai
+                  |  +--| (100)
+                  |     |  +--Argis_crassa
+                  |     +--| (99)
+                  |        +--Argis_levior
+               +--| (95)
+               |  |  +--Notocrangon_antarcticus
+               |  +--| (80)
+               |     |  +--Paracrangon_areolata
+               |     +--| (100)
+               |        +--Paracrangon_echinata
+            +--| (93)
+            |  |     +--Parapontophilus_gracilis
+            |  |  +--| (100)
+            |  |  |  |  +--Parapontophilus_junceus
+            |  |  |  +--| (98)
+            |  |  |     |  +--Parapontophilus_occidentalis
+            |  |  |     +--| (100)
+            |  |  |        +--Parapontophilus_longirostris
+            |  +--| (88)
+            |     |  +--Pontophilus_norvegicus
+            |     +--| (98)
+            |        +--Pontophilus_spinosus
+         +--| (48)
+         |  |        +--Lissosabinea_unispinosa
+         |  |     +--| (99)
+         |  |     |  |  +--Philocheras_bispinosus
+         |  |     |  +--| (82)
+         |  |     |     |  +--Aegaeon_lacazei
+         |  |     |     +--| (82)
+         |  |     |        +--Philocheras_trispinosus
+         |  |  +--| (36)
+         |  |  |  |     +**Sabinea_hystrix
+         |  |  |  |  +--| (68)
+         |  |  |  |  |  |                                                          +--Crangon_amurensis
+         |  |  |  |  |  +----------------------------------------------------------| (100)
+         |  |  |  |  |                                                             +--Crangon_cassiope
+         |  |  |  +--| (73)
+         |  |  |     |  +--Sabinea_sarsii
+         |  |  |     +--| (94)
+         |  |  |        +--Sabinea_septemcarinata
+         |  +--| (26)
+         |     +--Philocheras_monacanthus
+      +--| (78)
+      |  |        +--Parapontocaris_aspera
+      |  |     +--| (93)
+      |  |     |  +**Parapontocaris_levigata
+      |  |  +--| (99)
+      |  |  |  +--Parapontocaris_bengalensis
+      |  +--| (83)
+      |     |     +**Pontocaris_affinis
+      |     |  +--| (100)
+      |     |  |  +--Pontocaris_propensalata
+      |     +--| (64)
+      |        +--Aegaeon_cataphractus
+   +--| (49)
+   |  |  +--Processa_bermudensis
+   |  +--| (45)
+   |     +--Chlorotocella_gracilis
++--| (92)
+|  |  +--Heterocarpus_ensifer
+|  +--| (57)
+|     +--Philocheras_sculptus
+|
++--Glyphocrangon_regalis
+|
++--Palaemon_pugio
+
+Tree in newick format:
+
+(((((((((((((((Crangon_crangon:0.0041312782,Crangon_septemspinosa:0.0229810417)98:0.0014897943,Crangon_franciscorum:0.0069277313)73:0.0005598596,Crangon_hakodatei:0.0122528023)71:0.0031077679,Crangon_nigromaculata:0.0181719306)100:0.0105886366,(Crangon_alaskensis:0.0077132231,Crangon_allmanni:0.0044856747)100:0.0174263936)97:0.0077217952,((((Argis_lar:0.0179435596,((Metacrangon_kaiko:0.0044030529,Metacrangon_ryukyu:0.0048525931)100:0.0091096885,Metacrangon_similis:0.0132274098)93:0.0042001178)91:0.0048620121,Metacrangon_proxima:0.0049629783)100:0.0396846676,Neocrangon_abyssorum:0.0395573816)93:0.0123265495,(Neocrangon_communis:0.0342338988,Neocrangon_resima:0.0304694535)67:0.0100208571)45:0.0043544178)29:0.0042180866,(Neocrangon_sagamiensis:0.0059025031,(Sclerocrangon_zenkevitchi:0.0224904773,Sclerocrangon_boreas:0.0236827983)79:0.0001530582)87:0.0148740765)31:0.0023957180,((Argis_alaskensis:0.0094001815,((Argis_dentata:0.0114448902,Argis_toyamaensis:0.0057002392)100:0.0127348478,Argis_hozawai:0.0217264570)76:0.0049309198)69:0.0061966449,(Argis_crassa:0.0247657290,Argis_levior:0.0254476703)99:0.0140665569)100:0.0257848856)39:0.0091492376,(Notocrangon_antarcticus:0.0463738975,(Paracrangon_areolata:0.0258522278,Paracrangon_echinata:0.0182992895)100:0.0289706444)80:0.0104125869)95:0.0292918780,((Parapontophilus_gracilis:0.0157059703,(Parapontophilus_junceus:0.0257812316,(Parapontophilus_occidentalis:0.0087163658,Parapontophilus_longirostris:0.0094387264)100:0.0252334326)98:0.0054424447)100:0.0215017381,(Pontophilus_norvegicus:0.0393361648,Pontophilus_spinosus:0.0645745150)98:0.0108957725)88:0.0086001683)93:0.0192477400,(((Lissosabinea_unispinosa:0.0588657564,(Philocheras_bispinosus:0.0180283512,(Aegaeon_lacazei:0.0606340876,Philocheras_trispinosus:0.0511117609)82:0.0054439319)82:0.0110287177)99:0.0375399343,((Sabinea_hystrix:0.0000028929,(Crangon_amurensis:0.0298177181,Crangon_cassiope:0.0098170467)100:10.0174691300)68:0.0503019870,(Sabinea_sarsii:0.0061461544,Sabinea_septemcarinata:0.0143704086)94:0.0268848867)73:0.0168386295)36:0.0097006331,Philocheras_monacanthus:0.1083199967)26:0.0027705490)48:0.0079359917,(((Parapontocaris_aspera:0.0241172175,Parapontocaris_levigata:0.0000029862)93:0.0116410467,Parapontocaris_bengalensis:0.0101608930)99:0.0233069142,((Pontocaris_affinis:0.0000023124,Pontocaris_propensalata:0.0148697282)100:0.0589857173,Aegaeon_cataphractus:0.0659408716)64:0.0251461462)83:0.0062122134)78:0.0157265275,(Processa_bermudensis:0.1129873269,Chlorotocella_gracilis:0.0480149722)45:0.0076860599)49:0.0093239114,(Heterocarpus_ensifer:0.0415673594,Philocheras_sculptus:0.0621107871)57:0.0065716042)92:0.0217553486,Glyphocrangon_regalis:0.1183462462,Palaemon_pugio:0.0981735942);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -15043.403498
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                          +--Crangon_crangon
+                                       +--| (98)
+                                       |  +--Crangon_septemspinosa
+                                    +--| (73)
+                                    |  +--Crangon_franciscorum
+                                 +--| (71)
+                                 |  +--Crangon_hakodatei
+                              +--| (100)
+                              |  +--Crangon_nigromaculata
+                           +--| (97)
+                           |  |  +--Crangon_alaskensis
+                           |  +--| (100)
+                           |     +--Crangon_allmanni
+                        +--| (30)
+                        |  |  +--Neocrangon_sagamiensis
+                        |  +--| (87)
+                        |     |  +--Sclerocrangon_zenkevitchi
+                        |     +--| (79)
+                        |        +--Sclerocrangon_boreas
+                     +--| (31)
+                     |  |           +--Argis_lar
+                     |  |        +--| (91)
+                     |  |        |  |     +--Metacrangon_kaiko
+                     |  |        |  |  +--| (100)
+                     |  |        |  |  |  +--Metacrangon_ryukyu
+                     |  |        |  +--| (93)
+                     |  |        |     +--Metacrangon_similis
+                     |  |     +--| (100)
+                     |  |     |  +--Metacrangon_proxima
+                     |  |  +--| (93)
+                     |  |  |  +--Neocrangon_abyssorum
+                     |  +--| (45)
+                     |     |  +--Neocrangon_communis
+                     |     +--| (67)
+                     |        +--Neocrangon_resima
+                  +--| (39)
+                  |  |     +--Argis_alaskensis
+                  |  |  +--| (69)
+                  |  |  |  |     +--Argis_dentata
+                  |  |  |  |  +--| (100)
+                  |  |  |  |  |  +--Argis_toyamaensis
+                  |  |  |  +--| (76)
+                  |  |  |     +--Argis_hozawai
+                  |  +--| (100)
+                  |     |  +--Argis_crassa
+                  |     +--| (99)
+                  |        +--Argis_levior
+               +--| (95)
+               |  |  +--Notocrangon_antarcticus
+               |  +--| (80)
+               |     |  +--Paracrangon_areolata
+               |     +--| (100)
+               |        +--Paracrangon_echinata
+            +--| (93)
+            |  |     +--Parapontophilus_gracilis
+            |  |  +--| (100)
+            |  |  |  |  +--Parapontophilus_junceus
+            |  |  |  +--| (98)
+            |  |  |     |  +--Parapontophilus_occidentalis
+            |  |  |     +--| (100)
+            |  |  |        +--Parapontophilus_longirostris
+            |  +--| (88)
+            |     |  +--Pontophilus_norvegicus
+            |     +--| (98)
+            |        +--Pontophilus_spinosus
+         +--| (48)
+         |  |     +--Lissosabinea_unispinosa
+         |  |  +--| (99)
+         |  |  |  |  +--Philocheras_bispinosus
+         |  |  |  +--| (82)
+         |  |  |     |  +--Aegaeon_lacazei
+         |  |  |     +--| (82)
+         |  |  |        +--Philocheras_trispinosus
+         |  +--| (26)
+         |     |        +--Sabinea_hystrix
+         |     |     +--| (68)
+         |     |     |  |                                                         +--Crangon_amurensis
+         |     |     |  +---------------------------------------------------------| (100)
+         |     |     |                                                            +--Crangon_cassiope
+         |     |  +--| (73)
+         |     |  |  |  +--Sabinea_sarsii
+         |     |  |  +--| (94)
+         |     |  |     +--Sabinea_septemcarinata
+         |     +--| (39)
+         |        +--Philocheras_monacanthus
+      +--| (78)
+      |  |        +--Parapontocaris_aspera
+      |  |     +--| (93)
+      |  |     |  +--Parapontocaris_levigata
+      |  |  +--| (99)
+      |  |  |  +--Parapontocaris_bengalensis
+      |  +--| (83)
+      |     |     +--Pontocaris_affinis
+      |     |  +--| (100)
+      |     |  |  +--Pontocaris_propensalata
+      |     +--| (64)
+      |        +--Aegaeon_cataphractus
+   +--| (49)
+   |  |  +--Processa_bermudensis
+   |  +--| (45)
+   |     +--Chlorotocella_gracilis
++--| (92)
+|  |  +--Heterocarpus_ensifer
+|  +--| (57)
+|     +--Philocheras_sculptus
+|
++--Glyphocrangon_regalis
+|
++--Palaemon_pugio
+
+
+Consensus tree in newick format: 
+
+(((((((((((((((Crangon_crangon:0.0041113784,Crangon_septemspinosa:0.0229079111)98:0.0014878181,Crangon_franciscorum:0.0069232433)73:0.0005768794,Crangon_hakodatei:0.0121981797)71:0.0035240413,Crangon_nigromaculata:0.0175836502)100:0.0105508434,(Crangon_alaskensis:0.0077738998,Crangon_allmanni:0.0043899913)100:0.0171668924)97:0.0093340153,(Neocrangon_sagamiensis:0.0057750472,(Sclerocrangon_zenkevitchi:0.0217217221,Sclerocrangon_boreas:0.0242808827)79:0.0014789862)87:0.0154025387)30:0.0046086792,((((Argis_lar:0.0178436565,((Metacrangon_kaiko:0.0043926771,Metacrangon_ryukyu:0.0048271490)100:0.0090410678,Metacrangon_similis:0.0132117101)93:0.0041668780)91:0.0048641704,Metacrangon_proxima:0.0049377979)100:0.0402079322,Neocrangon_abyssorum:0.0389714160)93:0.0140043399,(Neocrangon_communis:0.0326616745,Neocrangon_resima:0.0315971297)67:0.0108504072)45:0.0023323561)31:0.0039823504,((Argis_alaskensis:0.0093941136,((Argis_dentata:0.0113877726,Argis_toyamaensis:0.0057548420)100:0.0126549651,Argis_hozawai:0.0217710421)76:0.0049237154)69:0.0059961681,(Argis_crassa:0.0244941031,Argis_levior:0.0255872561)99:0.0142697147)100:0.0254704600)39:0.0077606396,(Notocrangon_antarcticus:0.0457414685,(Paracrangon_areolata:0.0256332650,Paracrangon_echinata:0.0184259457)100:0.0283984362)80:0.0153250671)95:0.0252686794,((Parapontophilus_gracilis:0.0156684693,(Parapontophilus_junceus:0.0259382515,(Parapontophilus_occidentalis:0.0086369505,Parapontophilus_longirostris:0.0095060993)100:0.0247794461)98:0.0054175533)100:0.0216044131,(Pontophilus_norvegicus:0.0389359962,Pontophilus_spinosus:0.0651511957)98:0.0113957172)88:0.0075520329)93:0.0191102658,((Lissosabinea_unispinosa:0.0588427834,(Philocheras_bispinosus:0.0183181851,(Aegaeon_lacazei:0.0603780333,Philocheras_trispinosus:0.0509327404)82:0.0051323765)82:0.0107351657)99:0.0419256590,(((Sabinea_hystrix:0.0000021662,(Crangon_amurensis:0.0398212727,Crangon_cassiope:0.0000021951)100:9.9999988483)68:0.0507364323,(Sabinea_sarsii:0.0060855049,Sabinea_septemcarinata:0.0144139016)94:0.0260758951)73:0.0113016559,Philocheras_monacanthus:0.1053801773)39:0.0086528923)26:0.0060362949)48:0.0093640377,(((Parapontocaris_aspera:0.0240798730,Parapontocaris_levigata:0.0000021152)93:0.0113432428,Parapontocaris_bengalensis:0.0103075803)99:0.0224843156,((Pontocaris_affinis:0.0000021839,Pontocaris_propensalata:0.0146832920)100:0.0587342644,Aegaeon_cataphractus:0.0659068538)64:0.0248674138)83:0.0079892736)78:0.0148386687,(Processa_bermudensis:0.1129499512,Chlorotocella_gracilis:0.0475883900)45:0.0077000089)49:0.0094267685,(Heterocarpus_ensifer:0.0413138525,Philocheras_sculptus:0.0618780347)57:0.0064865382)92:0.0217294898,Glyphocrangon_regalis:0.1181710087,Palaemon_pugio:0.0983504338);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 18:08:09 2026
+Total CPU time used: 33.964533 seconds (0h:0m:33s)
+Total wall-clock time used: 35.31832719 seconds (0h:0m:35s)
+

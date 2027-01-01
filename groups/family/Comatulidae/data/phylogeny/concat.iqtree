@@ -1,0 +1,374 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 53 taxa with 7 partitions and 5867 total sites (31.4384% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	44	475	176	98	337	337	16S.fasta
+   2	DNA	20	1693	89	8	1619	1619	18S.fasta
+   3	DNA	48	817	228	111	602	602	28S.fasta
+   4	DNA	52	1077	491	293	696	696	COI.fasta
+   5	DNA	36	422	168	138	250	250	COII.fasta
+   6	DNA	32	630	275	188	376	376	CYTB.fasta
+   7	DNA	37	753	361	276	414	414	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: GTR+F+R3:16S.fasta,HKY+I:18S.fasta,TIM3+F+I+R2:28S.fasta,GTR+F+I+G4:COI.fasta,GTR+F+I+R3:COII.fasta,GTR+F+I+G4:CYTB.fasta,TIM+I+G4:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  GTR+F+R3          -2528.177    5082.353 + 3.05e-314    5083.143 + 3.23e-314    5136.476 + 1.48e-323
+   2  HKY+I             -3034.743    6075.485 + 3.05e-314    6075.500 + 3.23e-314    6091.788 + 1.48e-323
+   3  TIM3+F+I+R2       -3466.302    6952.605 + 3.05e-314    6952.878 + 3.23e-314    6999.661 + 1.48e-323
+   4  GTR+F+I+G4       -10033.901   20089.802 + 3.05e-314   20090.050 + 3.23e-314   20144.603 + 1.48e-323
+   5  GTR+F+I+R3        -3560.954    7149.909 + 3.05e-314    7150.941 + 3.23e-314    7206.539 + 1.48e-323
+   6  GTR+F+I+G4        -5231.151   10484.303 + 3.05e-314   10484.730 + 3.23e-314   10533.206 + 1.48e-323
+   7  TIM+I+G4          -6305.792   12623.585 + 3.05e-314   12623.697 + 3.23e-314   12651.329 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  GTR+F+R3       0.6873  GTR{5.17078,27.9561,22.0632,0.966335,77.7881}+F{0.329451,0.191886,0.228362,0.250302}+R3{0.800364,0.149394,0.176698,2.86606,0.0229375,16.3053}
+   2  HKY+F+I        0.0433  HKY{2.17087}+F{0.242335,0.23021,0.279696,0.247759}+I{0.860051}
+   3  TIM3+F+I+R2    0.2849  TIM3{0.455108,1.90979,3.84712}+F{0.190906,0.287503,0.335971,0.185621}+I{0.505031}+R2{0.430427,1.26518,0.0645417,7.05639}
+   4  GTR+F+I+G4     1.5924  GTR{0.189903,21.3465,5.46259,0.0223345,2.99133}+F{0.210222,0.144062,0.206371,0.439344}+I{0.559159}+G4{0.810318}
+   5  GTR+F+I+R3     2.4709  GTR{0.641499,100,15.0171,1.96367,11.1415}+F{0.255238,0.132912,0.181578,0.430272}+I{0.516105}+R3{0.276784,0.637666,0.190238,2.85015,0.0168729,16.6716}
+   6  GTR+F+I+G4     2.3151  GTR{0.723835,34.8279,5.82062,0.805803,5.63899}+F{0.253677,0.147134,0.189022,0.410167}+I{0.522287}+G4{1.04132}
+   7  TIM+F+I+G4     1.3521  TIM{2.08189,1.28179,3.05946}+F{0.197866,0.281002,0.313575,0.207557}+I{0.323423}+G4{0.641107}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -34171.8809 (s.e. 670.2452)
+Unconstrained log-likelihood (without tree): -22382.6613
+Number of free parameters (#branches + #model parameters): 176
+Akaike information criterion (AIC) score: 68695.7617
+Corrected Akaike information criterion (AICc) score: 68706.7115
+Bayesian information criterion (BIC) score: 69870.9311
+
+Marginal log-likelihood of the tree: -40124.5984
+Marginal Akaike information criterion (mAIC) score: 80601.1969
+
+Total tree length (sum of branch lengths): 2.1558
+Sum of internal branch lengths: 0.6713 (31.1386% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Ptilocrinus_australis' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                         +--Alloeocomatella_pectinifera
+                   +---------------------| (100)
+                   |                     +--Alloeocomatella_polycladia
+              +----| (100)
+              |    |                +---Comatella_nigra
+              |    |     +----------| (100)
+              |    |     |          +--Comatella_stelligera
+              |    |  +--| (95)
+              |    |  |  +-----------------------------------Nemaster_grandis
+              |    +--| (92)
+              |       |         +---Davidaster_discoideus
+              |       +---------| (100)
+              |                 +--Davidaster_rubiginosus
++-------------| (100)
+|             |             +------Anneissia_bennetti
+|             |          +--| (100)
+|             |          |  |     +--Anneissia_japonica
+|             |          |  |  +--| (89)
+|             |          |  |  |  +--Anneissia_solaster
+|             |          |  +--| (100)
+|             |          |     +--Anneissia_pinguis
+|             |       +--| (100)
+|             |       |  |        +----Cenolia_glebosus
+|             |       |  |     +--| (99)
+|             |       |  |     |  |  +--Cenolia_tasmaniae
+|             |       |  |     |  +--| (93)
+|             |       |  |     |     |     +--Cenolia_trichoptera
+|             |       |  |     |     |  +--| (35)
+|             |       |  |     |     |  |  |  +--Anneissia_benhami
+|             |       |  |     |     |  |  +**| (6)
+|             |       |  |     |     |  |     +--Cenolia_amezianeae
+|             |       |  |     |     +--| (68)
+|             |       |  |     |        +--Cenolia_spanoschistum
+|             |       |  |  +--| (89)
+|             |       |  |  |  |                 +--Clarkcomanthus_albinotus
+|             |       |  |  |  |              +--| (99)
+|             |       |  |  |  |              |  |  +--Clarkcomanthus_littoralis
+|             |       |  |  |  |              |  +--| (80)
+|             |       |  |  |  |              |     +--Clarkcomanthus_luteofuscum
+|             |       |  |  |  |           +--| (89)
+|             |       |  |  |  |           |  +---Clarkcomanthus_comanthipinna
+|             |       |  |  |  |        +--| (87)
+|             |       |  |  |  |        |  +---Clarkcomanthus_mirus
+|             |       |  |  |  |     +--| (97)
+|             |       |  |  |  |     |  |  +--Clarkcomanthus_alternans
+|             |       |  |  |  |     |  +--| (99)
+|             |       |  |  |  |     |     +---Clarkcomanthus_mirabilis
+|             |       |  |  |  |  +--| (98)
+|             |       |  |  |  |  |  +----Anneissia_intermedia
+|             |       |  |  |  +--| (99)
+|             |       |  |  |     |        +---Comanthus_briareus
+|             |       |  |  |     |     +--| (96)
+|             |       |  |  |     |     |  +---Comanthus_gisleni
+|             |       |  |  |     |  +--| (64)
+|             |       |  |  |     |  |  |   +--Comanthus_parvicirrus
+|             |       |  |  |     |  |  +---| (100)
+|             |       |  |  |     |  |      +--Comanthus_suavia
+|             |       |  |  |     +--| (97)
+|             |       |  |  |        +------Comanthus_wahlbergii
+|             |       |  +--| (100)
+|             |       |     |     +--Comaster_audax
+|             |       |     |  +--| (100)
+|             |       |     |  |  +--Comaster_schlegelii
+|             |       |     +--| (96)
+|             |       |        +-------Comaster_multifidus
+|             |    +--| (68)
+|             |    |  |                +-----Capillaster_multiradiatus
+|             |    |  |             +--| (91)
+|             |    |  |             |  +--Capillaster_squarrosus
+|             |    |  |     +-------| (100)
+|             |    |  |     |       +---Capillaster_sentosus
+|             |    |  |  +--| (56)
+|             |    |  |  |  |        +---Comactinia_echinoptera
+|             |    |  |  |  |     +--| (100)
+|             |    |  |  |  |     |  +--Comactinia_meridionalis
+|             |    |  |  |  |  +--| (100)
+|             |    |  |  |  |  |  +---Comactinia_titan
+|             |    |  |  |  +--| (100)
+|             |    |  |  |     |         +------Comatula_pectinata
+|             |    |  |  |     |      +--| (97)
+|             |    |  |  |     |      |  +----Comatula_rotalaria
+|             |    |  |  |     +------| (100)
+|             |    |  |  |            +---Comatula_solaris
+|             |    |  +--| (34)
+|             |    |     |  +------Comatulella_brachiolata
+|             |    |     +--| (100)
+|             |    |        +----Neocomatella_pulchella
+|             +----| (99)
+|                  |     +----------Aphanocomaster_pulcher
+|                  |  +--| (53)
+|                  |  |  |     +--Phanogenia_gracilis
+|                  |  |  |  +--| (100)
+|                  |  |  |  |  +---Phanogenia_typica
+|                  |  |  +--| (99)
+|                  |  |     +----Phanogenia_multibrachiata
+|                  +--| (56)
+|                     |  +------Comissia_norfolkensis
+|                     +--| (63)
+|                        +----Palaeocomatella_hiwia
+|
+|     +---------------------------Antedon_mediterranea
++-----| (100)
+|     +-------------------Colobometra_perspinosa
+|
++-----------------------------------------------------------Ptilocrinus_australis
+
+Tree in newick format:
+
+((((Alloeocomatella_pectinifera:0.0161867814,Alloeocomatella_polycladia:0.0145695696)100:0.0913759099,(((Comatella_nigra:0.0186444668,Comatella_stelligera:0.0153336239)100:0.0487839617,Nemaster_grandis:0.1510880876)95:0.0067498790,(Davidaster_discoideus:0.0182166177,Davidaster_rubiginosus:0.0146810671)100:0.0416188656)92:0.0063428016)100:0.0221006256,((((Anneissia_bennetti:0.0319784991,((Anneissia_japonica:0.0131032997,Anneissia_solaster:0.0093992549)89:0.0004723110,Anneissia_pinguis:0.0120605121)100:0.0147192312)100:0.0085210805,(((Cenolia_glebosus:0.0212338467,(Cenolia_tasmaniae:0.0145469444,((Cenolia_trichoptera:0.0021746757,(Anneissia_benhami:0.0014200717,Cenolia_amezianeae:0.0133939979)6:0.0000014079)35:0.0105405024,Cenolia_spanoschistum:0.0065591960)68:0.0030658727)93:0.0096100258)99:0.0104822824,((((((Clarkcomanthus_albinotus:0.0068435708,(Clarkcomanthus_littoralis:0.0105885452,Clarkcomanthus_luteofuscum:0.0087986221)80:0.0006150234)99:0.0050449159,Clarkcomanthus_comanthipinna:0.0171775423)89:0.0026466599,Clarkcomanthus_mirus:0.0184994935)87:0.0011847388,(Clarkcomanthus_alternans:0.0093826434,Clarkcomanthus_mirabilis:0.0164648665)99:0.0052600256)97:0.0053179649,Anneissia_intermedia:0.0212607522)98:0.0077579992,(((Comanthus_briareus:0.0179371872,Comanthus_gisleni:0.0201660154)96:0.0035399028,(Comanthus_parvicirrus:0.0112549184,Comanthus_suavia:0.0145938153)100:0.0181003591)64:0.0020641512,Comanthus_wahlbergii:0.0305649701)97:0.0039037631)99:0.0092410369)89:0.0031976662,((Comaster_audax:0.0139659608,Comaster_schlegelii:0.0106517334)100:0.0083254791,Comaster_multifidus:0.0343064715)96:0.0057822522)100:0.0141775944)100:0.0077963610,((((Capillaster_multiradiatus:0.0273182669,Capillaster_squarrosus:0.0155185017)91:0.0077899453,Capillaster_sentosus:0.0173521508)100:0.0341210767,(((Comactinia_echinoptera:0.0180654296,Comactinia_meridionalis:0.0160383750)100:0.0057771071,Comactinia_titan:0.0177145870)100:0.0097735934,((Comatula_pectinata:0.0319310813,Comatula_rotalaria:0.0233687339)97:0.0061977078,Comatula_solaris:0.0184712955)100:0.0327421648)100:0.0083991308)56:0.0045272472,(Comatulella_brachiolata:0.0291687532,Neocomatella_pulchella:0.0234225607)100:0.0111477776)34:0.0015873809)68:0.0052269129,((Aphanocomaster_pulcher:0.0486988612,((Phanogenia_gracilis:0.0139304838,Phanogenia_typica:0.0165798028)100:0.0112065918,Phanogenia_multibrachiata:0.0240271302)99:0.0158074201)53:0.0103777258,(Comissia_norfolkensis:0.0324653561,Palaeocomatella_hiwia:0.0245826798)63:0.0155864721)56:0.0047969217)99:0.0216429703)100:0.0587986185,(Antedon_mediterranea:0.1182930145,Colobometra_perspinosa:0.0845759094)100:0.0274504346,Ptilocrinus_australis:0.2459700336);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -34171.880999
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                         +--Alloeocomatella_pectinifera
+                   +---------------------| (100)
+                   |                     +--Alloeocomatella_polycladia
+              +----| (100)
+              |    |                +---Comatella_nigra
+              |    |     +----------| (100)
+              |    |     |          +--Comatella_stelligera
+              |    |  +--| (95)
+              |    |  |  +-----------------------------------Nemaster_grandis
+              |    +--| (92)
+              |       |         +---Davidaster_discoideus
+              |       +---------| (100)
+              |                 +--Davidaster_rubiginosus
++-------------| (100)
+|             |             +------Anneissia_bennetti
+|             |          +--| (100)
+|             |          |  |     +--Anneissia_japonica
+|             |          |  |  +--| (89)
+|             |          |  |  |  +--Anneissia_solaster
+|             |          |  +--| (100)
+|             |          |     +--Anneissia_pinguis
+|             |       +--| (100)
+|             |       |  |        +----Cenolia_glebosus
+|             |       |  |     +--| (99)
+|             |       |  |     |  |  +--Cenolia_tasmaniae
+|             |       |  |     |  +--| (93)
+|             |       |  |     |     |        +--Cenolia_trichoptera
+|             |       |  |     |     |     +--| (88)
+|             |       |  |     |     |     |  +--Anneissia_benhami
+|             |       |  |     |     |  +--| (48)
+|             |       |  |     |     |  |  +--Cenolia_spanoschistum
+|             |       |  |     |     +--| (68)
+|             |       |  |     |        +--Cenolia_amezianeae
+|             |       |  |  +--| (89)
+|             |       |  |  |  |                 +--Clarkcomanthus_albinotus
+|             |       |  |  |  |              +--| (99)
+|             |       |  |  |  |              |  |  +--Clarkcomanthus_littoralis
+|             |       |  |  |  |              |  +--| (80)
+|             |       |  |  |  |              |     +--Clarkcomanthus_luteofuscum
+|             |       |  |  |  |           +--| (89)
+|             |       |  |  |  |           |  +---Clarkcomanthus_comanthipinna
+|             |       |  |  |  |        +--| (87)
+|             |       |  |  |  |        |  +---Clarkcomanthus_mirus
+|             |       |  |  |  |     +--| (97)
+|             |       |  |  |  |     |  |  +--Clarkcomanthus_alternans
+|             |       |  |  |  |     |  +--| (99)
+|             |       |  |  |  |     |     +---Clarkcomanthus_mirabilis
+|             |       |  |  |  |  +--| (98)
+|             |       |  |  |  |  |  +----Anneissia_intermedia
+|             |       |  |  |  +--| (99)
+|             |       |  |  |     |        +---Comanthus_briareus
+|             |       |  |  |     |     +--| (96)
+|             |       |  |  |     |     |  +---Comanthus_gisleni
+|             |       |  |  |     |  +--| (64)
+|             |       |  |  |     |  |  |   +--Comanthus_parvicirrus
+|             |       |  |  |     |  |  +---| (100)
+|             |       |  |  |     |  |      +--Comanthus_suavia
+|             |       |  |  |     +--| (97)
+|             |       |  |  |        +------Comanthus_wahlbergii
+|             |       |  +--| (100)
+|             |       |     |     +--Comaster_audax
+|             |       |     |  +--| (100)
+|             |       |     |  |  +--Comaster_schlegelii
+|             |       |     +--| (96)
+|             |       |        +-------Comaster_multifidus
+|             |    +--| (68)
+|             |    |  |                +-----Capillaster_multiradiatus
+|             |    |  |             +--| (91)
+|             |    |  |             |  +--Capillaster_squarrosus
+|             |    |  |     +-------| (100)
+|             |    |  |     |       +---Capillaster_sentosus
+|             |    |  |  +--| (56)
+|             |    |  |  |  |        +---Comactinia_echinoptera
+|             |    |  |  |  |     +--| (100)
+|             |    |  |  |  |     |  +--Comactinia_meridionalis
+|             |    |  |  |  |  +--| (100)
+|             |    |  |  |  |  |  +---Comactinia_titan
+|             |    |  |  |  +--| (100)
+|             |    |  |  |     |         +------Comatula_pectinata
+|             |    |  |  |     |      +--| (97)
+|             |    |  |  |     |      |  +----Comatula_rotalaria
+|             |    |  |  |     +------| (100)
+|             |    |  |  |            +---Comatula_solaris
+|             |    |  +--| (34)
+|             |    |     |  +------Comatulella_brachiolata
+|             |    |     +--| (100)
+|             |    |        +----Neocomatella_pulchella
+|             +----| (99)
+|                  |     +----------Aphanocomaster_pulcher
+|                  |  +--| (53)
+|                  |  |  |     +--Phanogenia_gracilis
+|                  |  |  |  +--| (100)
+|                  |  |  |  |  +---Phanogenia_typica
+|                  |  |  +--| (99)
+|                  |  |     +----Phanogenia_multibrachiata
+|                  +--| (56)
+|                     |  +------Comissia_norfolkensis
+|                     +--| (63)
+|                        +-----Palaeocomatella_hiwia
+|
+|     +---------------------------Antedon_mediterranea
++-----| (100)
+|     +-------------------Colobometra_perspinosa
+|
++-----------------------------------------------------------Ptilocrinus_australis
+
+
+Consensus tree in newick format: 
+
+((((Alloeocomatella_pectinifera:0.0161862184,Alloeocomatella_polycladia:0.0145698021)100:0.0913790964,(((Comatella_nigra:0.0186432839,Comatella_stelligera:0.0153341023)100:0.0487834294,Nemaster_grandis:0.1510915651)95:0.0067532495,(Davidaster_discoideus:0.0182157495,Davidaster_rubiginosus:0.0146810387)100:0.0416187704)92:0.0063425028)100:0.0221041630,((((Anneissia_bennetti:0.0319825504,((Anneissia_japonica:0.0131165425,Anneissia_solaster:0.0093981893)89:0.0004683595,Anneissia_pinguis:0.0120654548)100:0.0147043408)100:0.0085226728,(((Cenolia_glebosus:0.0212343765,(Cenolia_tasmaniae:0.0145450129,(((Cenolia_trichoptera:0.0021727335,Anneissia_benhami:0.0014221431)88:0.0105410117,Cenolia_spanoschistum:0.0065592319)48:0.0008638904,Cenolia_amezianeae:0.0133926312)68:0.0022099656)93:0.0096090805)99:0.0104825602,((((((Clarkcomanthus_albinotus:0.0068443581,(Clarkcomanthus_littoralis:0.0105887447,Clarkcomanthus_luteofuscum:0.0087989655)80:0.0006158325)99:0.0050466996,Clarkcomanthus_comanthipinna:0.0171778000)89:0.0026465050,Clarkcomanthus_mirus:0.0185009601)87:0.0011840164,(Clarkcomanthus_alternans:0.0093831004,Clarkcomanthus_mirabilis:0.0164655122)99:0.0052610885)97:0.0053223143,Anneissia_intermedia:0.0212611455)98:0.0077568377,(((Comanthus_briareus:0.0179370933,Comanthus_gisleni:0.0201668824)96:0.0035397272,(Comanthus_parvicirrus:0.0112546679,Comanthus_suavia:0.0145947004)100:0.0181016625)64:0.0020655363,Comanthus_wahlbergii:0.0305666763)97:0.0039033901)99:0.0092405053)89:0.0031985834,((Comaster_audax:0.0139663896,Comaster_schlegelii:0.0106522843)100:0.0083254976,Comaster_multifidus:0.0343079437)96:0.0057831466)100:0.0141781865)100:0.0077959215,((((Capillaster_multiradiatus:0.0273188920,Capillaster_squarrosus:0.0155189908)91:0.0077918127,Capillaster_sentosus:0.0173518503)100:0.0341238078,(((Comactinia_echinoptera:0.0180656593,Comactinia_meridionalis:0.0160394396)100:0.0057763315,Comactinia_titan:0.0177154663)100:0.0097739795,((Comatula_pectinata:0.0319320967,Comatula_rotalaria:0.0233699756)97:0.0061976205,Comatula_solaris:0.0184713565)100:0.0327430591)100:0.0083988903)56:0.0045283714,(Comatulella_brachiolata:0.0291694737,Neocomatella_pulchella:0.0234252498)100:0.0111476530)34:0.0015889615)68:0.0052321344,((Aphanocomaster_pulcher:0.0487039736,((Phanogenia_gracilis:0.0139303180,Phanogenia_typica:0.0165798811)100:0.0112058666,Phanogenia_multibrachiata:0.0240298425)99:0.0158159921)53:0.0103969193,(Comissia_norfolkensis:0.0324593652,Palaeocomatella_hiwia:0.0245977024)63:0.0155946819)56:0.0047599260)99:0.0216406355)100:0.0587999239,(Antedon_mediterranea:0.1182971004,Colobometra_perspinosa:0.0845807061)100:0.0274525858,Ptilocrinus_australis:0.2459750313);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 18:06:30 2026
+Total CPU time used: 97.488457 seconds (0h:1m:37s)
+Total wall-clock time used: 100.1131451 seconds (0h:1m:40s)
+

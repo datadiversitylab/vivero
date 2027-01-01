@@ -1,0 +1,238 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 22 taxa with 3 partitions and 2337 total sites (19.2885% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	20	1096	126	46	987	987	18S.fasta
+   2	DNA	19	574	314	197	212	212	28S.fasta
+   3	DNA	13	667	396	323	284	284	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: K3Pu+I:18S.fasta,TIM3+F+G4:28S.fasta,TIM+F+I+G4:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  K3Pu+I            -2490.301    4988.603 + 3.03e-314    4988.639 + 3.23e-314    5008.600 + 1.48e-323
+   2  TIM3+F+G4         -4185.761    8387.522 + 3.03e-314    8387.776 + 3.23e-314    8422.343 + 1.48e-323
+   3  TIM+F+I+G4        -5578.094   11174.189 + 3.03e-314   11174.463 + 3.23e-314   11214.714 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  K3Pu+F+I       0.0497  K3Pu{2.95065,0.374113}+F{0.252554,0.230314,0.269732,0.247401}+I{0.832259}
+   2  TIM3+F+G4      0.7794  TIM3{0.53221,1.01849,2.84871}+F{0.190962,0.252644,0.331474,0.22492}+G4{0.700638}
+   3  TIM+F+I+G4     2.7514  TIM{12.8935,6.10409,25.4325}+F{0.248212,0.190346,0.186982,0.37446}+I{0.290407}+G4{0.482368}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -12248.4754 (s.e. 260.4889)
+Unconstrained log-likelihood (without tree): -9689.6618
+Number of free parameters (#branches + #model parameters): 64
+Akaike information criterion (AIC) score: 24624.9509
+Corrected Akaike information criterion (AICc) score: 24628.6129
+Bayesian information criterion (BIC) score: 24993.3748
+
+Marginal log-likelihood of the tree: -13938.5741
+Marginal Akaike information criterion (mAIC) score: 28005.1482
+
+Total tree length (sum of branch lengths): 4.4110
+Sum of internal branch lengths: 0.9926 (22.5031% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0004) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Apis_mellifera' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                    +----Dioithona_oculata
+                 +--| (99)
+                 |  +--Dioithona_rigida
+              +--| (67)
+              |  |              +--Oithona_aruensis
+              |  |           +--| (100)
+              |  |           |  +--Oithona_davisae
+              |  |        +**| (43)
+              |  |        |  +--Oithona_similis
+              |  |     +--| (89)
+              |  |     |  +------------------Oithona_brevicornis
+              |  |  +--| (91)
+              |  |  |  +--Oithona_setigera
+              |  +--| (95)
+              |     |     +--Oithona_atlantica
+              |     |  +--| (96)
+              |     |  |  +**Oithona_longispina
+              |     +--| (55)
+              |        |     +--Oithona_decipiens
+              |        |  +--| (55)
+              |        |  |  +--Oithona_frigida
+              |        +--| (64)
+              |           |  +--Oithona_plumifera
+              |           +--| (65)
+              |              +--Oithona_tenuis
+           +--| (39)
+           |  |      +--Oithona_attenuata
+           |  +------| (100)
+           |         +---Oithona_nana
+        +--| (34)
+        |  |      +-----Oithona_pulla
+        |  |  +---| (99)
+        |  |  |   +--Oithona_simplex
+        |  +--| (63)
+        |     |     +--------------------------------------Eurytemora_affinis
+        |     +-----| (92)
+        |           +--------Paralaophonte_congenera
++-------| (72)
+|       +-------Oithona_hebes
+|
++---------------------------------------------------------Apis_mellifera
+|
++---------Oithona_dissimilis
+
+Tree in newick format:
+
+((((((Dioithona_oculata:0.0982890214,Dioithona_rigida:0.0695896384)99:0.0609049758,(((((Oithona_aruensis:0.0573327579,Oithona_davisae:0.0170810850)100:0.0547771144,Oithona_similis:0.0067451677)43:0.0000020548,Oithona_brevicornis:0.3611647725)89:0.0429302806,Oithona_setigera:0.0348477175)91:0.0223645096,((Oithona_atlantica:0.0129145890,Oithona_longispina:0.0000010053)96:0.0097675898,((Oithona_decipiens:0.0537852784,Oithona_frigida:0.0269890223)55:0.0127485698,(Oithona_plumifera:0.0561704535,Oithona_tenuis:0.0203058939)65:0.0119832504)64:0.0080933727)55:0.0072814364)95:0.0716416538)67:0.0504242620,(Oithona_attenuata:0.0490113769,Oithona_nana:0.0734570805)100:0.1396108379)39:0.0286522818,((Oithona_pulla:0.1186878917,Oithona_simplex:0.0594351875)99:0.0909071462,(Eurytemora_affinis:0.7157656450,Paralaophonte_congenera:0.1656407738)92:0.1107914148)63:0.0494960270)34:0.0641367867,Oithona_hebes:0.1560962093)72:0.1560937623,Apis_mellifera:1.0741589762,Oithona_dissimilis:0.1909000231);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -12248.475633
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                    +----Dioithona_oculata
+                 +--| (99)
+                 |  +--Dioithona_rigida
+              +--| (67)
+              |  |              +--Oithona_aruensis
+              |  |           +--| (100)
+              |  |           |  +--Oithona_davisae
+              |  |        +--| (43)
+              |  |        |  +--Oithona_similis
+              |  |     +--| (89)
+              |  |     |  +------------------Oithona_brevicornis
+              |  |  +--| (91)
+              |  |  |  +--Oithona_setigera
+              |  +--| (95)
+              |     |     +--Oithona_atlantica
+              |     |  +--| (96)
+              |     |  |  +--Oithona_longispina
+              |     +--| (55)
+              |        |     +--Oithona_decipiens
+              |        |  +--| (55)
+              |        |  |  +--Oithona_frigida
+              |        +--| (64)
+              |           |  +--Oithona_plumifera
+              |           +--| (65)
+              |              +--Oithona_tenuis
+           +--| (39)
+           |  |      +--Oithona_attenuata
+           |  +------| (100)
+           |         +---Oithona_nana
+        +--| (34)
+        |  |      +-----Oithona_pulla
+        |  |  +---| (99)
+        |  |  |   +--Oithona_simplex
+        |  +--| (63)
+        |     |     +--------------------------------------Eurytemora_affinis
+        |     +-----| (92)
+        |           +--------Paralaophonte_congenera
++-------| (72)
+|       +-------Oithona_hebes
+|
++---------------------------------------------------------Apis_mellifera
+|
++---------Oithona_dissimilis
+
+
+Consensus tree in newick format: 
+
+((((((Dioithona_oculata:0.0982848026,Dioithona_rigida:0.0695078916)99:0.0608868336,(((((Oithona_aruensis:0.0572865418,Oithona_davisae:0.0170578217)100:0.0547107854,Oithona_similis:0.0067367670)43:0.0000029356,Oithona_brevicornis:0.3610621191)89:0.0430716119,Oithona_setigera:0.0348267266)91:0.0222413093,((Oithona_atlantica:0.0129050984,Oithona_longispina:0.0000021706)96:0.0097644925,((Oithona_decipiens:0.0537400482,Oithona_frigida:0.0269681017)55:0.0127601394,(Oithona_plumifera:0.0560864100,Oithona_tenuis:0.0202923688)65:0.0119973971)64:0.0080784183)55:0.0073080648)95:0.0716196198)67:0.0504294225,(Oithona_attenuata:0.0491002248,Oithona_nana:0.0733581985)100:0.1395344893)39:0.0286924338,((Oithona_pulla:0.1187054422,Oithona_simplex:0.0593975144)99:0.0909337824,(Eurytemora_affinis:0.7156116831,Paralaophonte_congenera:0.1655453281)92:0.1108576004)63:0.0494969275)34:0.0644319183,Oithona_hebes:0.1559766694)72:0.1556499991,Apis_mellifera:1.0741421097,Oithona_dissimilis:0.1909293989);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 22:19:17 2026
+Total CPU time used: 20.368508 seconds (0h:0m:20s)
+Total wall-clock time used: 20.73157096 seconds (0h:0m:20s)
+

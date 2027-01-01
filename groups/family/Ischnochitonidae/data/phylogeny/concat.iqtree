@@ -1,0 +1,341 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 47 taxa with 5 partitions and 4300 total sites (50.906% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	19	293	102	48	171	171	16S.fasta
+   2	DNA	20	1753	251	128	1503	1503	18S.fasta
+   3	DNA	19	1292	181	101	1114	1114	28S.fasta
+   4	DNA	46	643	321	241	378	378	COI.fasta
+   5	DNA	14	319	109	75	199	199	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM2u+R2:16S.fasta,TIM3+I+G4:18S.fasta,TN+F+I+G4:28S.fasta,TIM+F+I+G4:COI.fasta,HKY+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM2u+R2          -1593.510    3197.021 + 3.03e-314    3197.230 + 3.23e-314    3215.422 + 1.48e-323
+   2  TIM3+I+G4         -5287.816   10587.632 + 3.03e-314   10587.681 + 3.23e-314   10620.447 + 1.48e-323
+   3  TN+F+I+G4         -3499.317    7014.634 + 3.03e-314    7014.746 + 3.23e-314    7055.945 + 1.48e-323
+   4  TIM+F+I+G4        -9509.708   19037.415 + 3.03e-314   19037.700 + 3.23e-314   19077.611 + 1.48e-323
+   5  HKY+G4            -1817.127    3640.254 + 3.03e-314    3640.330 + 3.23e-314    3651.550 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM2u+F+R2     0.8207  TPM2u{2.48041,7.60186}+F{0.260906,0.195735,0.256811,0.286547}+R2{0.864415,0.376002,0.135585,4.97825}
+   2  TIM3+F+I+G4    0.2566  TIM3{1.74921,2.40471,5.74683}+F{0.247927,0.227002,0.272404,0.252667}+I{0.72174}+G4{0.640603}
+   3  TN+F+I+G4      0.2647  TN{3.44224,7.79078}+F{0.247932,0.249379,0.303346,0.199343}+I{0.600537}+G4{0.524021}
+   4  TIM+F+I+G4     4.5943  TIM{23.0819,6.48846,51.3593}+F{0.258838,0.165241,0.210689,0.365233}+I{0.550534}+G4{0.599875}
+   5  HKY+F+G4       0.9830  HKY{2.70703}+F{0.260247,0.288348,0.252852,0.198552}+G4{0.252673}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -21643.4300 (s.e. 585.1199)
+Unconstrained log-likelihood (without tree): -14446.6944
+Number of free parameters (#branches + #model parameters): 130
+Akaike information criterion (AIC) score: 43546.8600
+Corrected Akaike information criterion (AICc) score: 43555.0298
+Bayesian information criterion (BIC) score: 44374.4882
+
+Marginal log-likelihood of the tree: -23499.1141
+Marginal Akaike information criterion (mAIC) score: 47258.2281
+
+Total tree length (sum of branch lengths): 2.8817
+Sum of internal branch lengths: 0.5832 (20.2374% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Leptochiton_asellus' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                  +--Ischnochiton_australis
+               +--| (80)
+               |  +-----Ischnochiton_smaragdinus
+            +--| (69)
+            |  |     +--Ischnochiton_elongatus
+            |  |  +--| (94)
+            |  |  |  +--Ischnochiton_versicolor
+            |  +--| (97)
+            |     +---------Ischnochiton_fruticosus
+         +--| (68)
+         |  |              +--Ischnochiton_boninensis
+         |  |           +--| (83)
+         |  |           |  +--Ischnochiton_manazuruensis
+         |  |        +--| (61)
+         |  |        |  |     +--Ischnochiton_hayamii
+         |  |        |  |  +--| (86)
+         |  |        |  |  |  +--Ischnochiton_paululus
+         |  |        |  +--| (65)
+         |  |        |     +--Ischnochiton_poppei
+         |  |     +--| (69)
+         |  |     |  +--------Ischnochiton_bigranosus
+         |  |  +--| (41)
+         |  |  |  +--------------Tonicina_zschaui
+         |  +--| (39)
+         |     |          +**Ischnochiton_comptus
+         |     |     +----| (100)
+         |     |     |    +**Ischnochiton_winckworthi
+         |     |  +--| (88)
+         |     |  |  |   +--Ischnochiton_punctulatissimus
+         |     |  |  +---| (100)
+         |     |  |      +--Ischnochiton_pusio
+         |     +--| (74)
+         |        +-------Ischnochiton_lentiginosus
+      +--| (72)
+      |  +-------Ischnochiton_stramineus
+   +--| (77)
+   |  +------------Rhyssoplax_olivacea
++--| (84)
+|  |                  +**Ischnochiton_hakodadensis
+|  |              +---| (97)
+|  |              |   +------------------------------------------Ischnochiton_yerburyi
+|  |           +--| (71)
+|  |           |  |  +--Lepidozona_interstincta
+|  |           |  +--| (100)
+|  |           |     +--Lepidozona_radians
+|  |        +--| (61)
+|  |        |  |              +--Lepidozona_mertensii
+|  |        |  |           +--| (97)
+|  |        |  |           |  +--Lepidozona_pectinulata
+|  |        |  |        +--| (99)
+|  |        |  |        |  +--Lepidozona_cooperi
+|  |        |  |     +--| (40)
+|  |        |  |     |  +-------Lepidozona_serrata
+|  |        |  |  +--| (40)
+|  |        |  |  |  +--Tripoplax_balaenophila
+|  |        |  +--| (38)
+|  |        |     +--Tripoplax_albrechtii
+|  |     +--| (48)
+|  |     |  |     +**Stenoplax_conspicua
+|  |     |  +-----| (100)
+|  |     |        +--Stenoplax_sonorana
+|  |  +--| (66)
+|  |  |  +------Lepidozona_coreanica
+|  +--| (86)
+|     |           +-------Ischnochiton_rissoi
+|     |        +--| (88)
+|     |        |  +--------Ischnochiton_tridentatus
+|     |     +--| (47)
+|     |     |  |  +-------Ischnochiton_dispar
+|     |     |  +--| (92)
+|     |     |     |  +---Stenoplax_mariposa
+|     |     |     +--| (98)
+|     |     |        +--Stenoplax_petaloides
+|     |  +--| (53)
+|     |  |  +------Stenoplax_rugulata
+|     +--| (31)
+|        |     +--------Stenoplax_alata
+|        |  +--| (66)
+|        |  |  |  +-------Lepidozona_clathrata
+|        |  |  +--| (69)
+|        |  |     |  +------Stenoplax_floridana
+|        |  |     +--| (93)
+|        |  |        |  +---Stenoplax_limaciformis
+|        |  |        +--| (100)
+|        |  |           +--Stenoplax_purpurascens
+|        +--| (66)
+|           +-------Callistochiton_antiquus
+|
+|  +----------------Lepidochitona_cinerea
++--| (84)
+|  +------------Mopalia_muscosa
+|
++------------Leptochiton_asellus
+
+Tree in newick format:
+
+(((((((Ischnochiton_australis:0.0202250912,Ischnochiton_smaragdinus:0.0478251127)80:0.0193876662,((Ischnochiton_elongatus:0.0301097838,Ischnochiton_versicolor:0.0225957906)94:0.0103354731,Ischnochiton_fruticosus:0.0760946373)97:0.0147457404)69:0.0164132248,(((((Ischnochiton_boninensis:0.0109766275,Ischnochiton_manazuruensis:0.0195107706)83:0.0058101999,((Ischnochiton_hayamii:0.0165368328,Ischnochiton_paululus:0.0234400460)86:0.0053954962,Ischnochiton_poppei:0.0160555057)65:0.0023011426)61:0.0038303000,Ischnochiton_bigranosus:0.0685960930)69:0.0040335789,Tonicina_zschaui:0.1172106312)41:0.0029238972,(((Ischnochiton_comptus:0.0000022369,Ischnochiton_winckworthi:0.0000010270)100:0.0447912912,(Ischnochiton_punctulatissimus:0.0106144395,Ischnochiton_pusio:0.0151295698)100:0.0337298060)88:0.0070588737,Ischnochiton_lentiginosus:0.0657575334)74:0.0168362965)39:0.0171994083)68:0.0179982586,Ischnochiton_stramineus:0.0664365727)72:0.0072566275,Rhyssoplax_olivacea:0.1037056657)77:0.0105565536,((((((Ischnochiton_hakodadensis:0.0000028898,Ischnochiton_yerburyi:0.3277489673)97:0.0371752288,(Lepidozona_interstincta:0.0079887791,Lepidozona_radians:0.0068931634)100:0.0260066741)71:0.0080905270,(((((Lepidozona_mertensii:0.0248634417,Lepidozona_pectinulata:0.0220125891)97:0.0107804306,Lepidozona_cooperi:0.0145538970)99:0.0181744642,Lepidozona_serrata:0.0657838520)40:0.0050646893,Tripoplax_balaenophila:0.0205994902)40:0.0061549749,Tripoplax_albrechtii:0.0205238199)38:0.0122249251)61:0.0145877050,(Stenoplax_conspicua:0.0000025449,Stenoplax_sonorana:0.0049839432)100:0.0472198816)48:0.0045860136,Lepidozona_coreanica:0.0571296180)66:0.0192386276,((((Ischnochiton_rissoi:0.0612162092,Ischnochiton_tridentatus:0.0707420638)88:0.0253645814,(Ischnochiton_dispar:0.0627848746,(Stenoplax_mariposa:0.0348129454,Stenoplax_petaloides:0.0297483418)98:0.0092805392)92:0.0147399127)47:0.0021375506,Stenoplax_rugulata:0.0531965524)53:0.0092258795,((Stenoplax_alata:0.0681317705,(Lepidozona_clathrata:0.0632677068,(Stenoplax_floridana:0.0558335990,(Stenoplax_limaciformis:0.0308487127,Stenoplax_purpurascens:0.0172576130)100:0.0109338985)93:0.0131784516)69:0.0041505668)66:0.0081099340,Callistochiton_antiquus:0.0643250033)66:0.0076093495)31:0.0068332967)86:0.0159870539)84:0.0259580298,(Lepidochitona_cinerea:0.1324838163,Mopalia_muscosa:0.0997541357)84:0.0245465936,Leptochiton_asellus:0.1053732494);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -21645.937434
+Robinson-Foulds distance between ML tree and consensus tree: 8
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                  +--Ischnochiton_australis
+               +--| (80)
+               |  +-----Ischnochiton_smaragdinus
+            +--| (69)
+            |  |     +--Ischnochiton_elongatus
+            |  |  +--| (94)
+            |  |  |  +--Ischnochiton_versicolor
+            |  +--| (97)
+            |     +--------Ischnochiton_fruticosus
+         +--| (68)
+         |  |              +--Ischnochiton_boninensis
+         |  |           +--| (83)
+         |  |           |  +--Ischnochiton_manazuruensis
+         |  |        +--| (61)
+         |  |        |  |     +--Ischnochiton_hayamii
+         |  |        |  |  +--| (86)
+         |  |        |  |  |  +--Ischnochiton_paululus
+         |  |        |  +--| (65)
+         |  |        |     +--Ischnochiton_poppei
+         |  |     +--| (69)
+         |  |     |  +-------Ischnochiton_bigranosus
+         |  |  +--| (41)
+         |  |  |  +--------------Tonicina_zschaui
+         |  +--| (39)
+         |     |          +--Ischnochiton_comptus
+         |     |     +----| (100)
+         |     |     |    +--Ischnochiton_winckworthi
+         |     |  +--| (88)
+         |     |  |  |   +--Ischnochiton_punctulatissimus
+         |     |  |  +---| (100)
+         |     |  |      +--Ischnochiton_pusio
+         |     +--| (74)
+         |        +-------Ischnochiton_lentiginosus
+      +--| (72)
+      |  +-------Ischnochiton_stramineus
+   +--| (77)
+   |  +------------Rhyssoplax_olivacea
++--| (84)
+|  |                        +--Ischnochiton_hakodadensis
+|  |                    +---| (97)
+|  |                    |   +----------------------------------------Ischnochiton_yerburyi
+|  |                 +--| (71)
+|  |                 |  |  +--Lepidozona_interstincta
+|  |                 |  +--| (100)
+|  |                 |     +--Lepidozona_radians
+|  |              +--| (33)
+|  |              |  +--Tripoplax_albrechtii
+|  |           +--| (52)
+|  |           |  |        +--Lepidozona_mertensii
+|  |           |  |     +--| (97)
+|  |           |  |     |  +--Lepidozona_pectinulata
+|  |           |  |  +--| (99)
+|  |           |  |  |  +--Lepidozona_cooperi
+|  |           |  +--| (30)
+|  |           |     +--Tripoplax_balaenophila
+|  |        +--| (61)
+|  |        |  +------Lepidozona_serrata
+|  |     +--| (48)
+|  |     |  |     +--Stenoplax_conspicua
+|  |     |  +-----| (100)
+|  |     |        +--Stenoplax_sonorana
+|  |  +--| (66)
+|  |  |  +-----Lepidozona_coreanica
+|  +--| (86)
+|     |        +------Ischnochiton_rissoi
+|     |     +--| (88)
+|     |     |  +--------Ischnochiton_tridentatus
+|     |  +--| (53)
+|     |  |  |     +-------Ischnochiton_dispar
+|     |  |  |  +--| (92)
+|     |  |  |  |  |  +---Stenoplax_mariposa
+|     |  |  |  |  +--| (98)
+|     |  |  |  |     +--Stenoplax_petaloides
+|     |  |  +--| (48)
+|     |  |     +-----Stenoplax_rugulata
+|     +--| (31)
+|        |     +-------Stenoplax_alata
+|        |  +--| (66)
+|        |  |  |  +-------Lepidozona_clathrata
+|        |  |  +--| (69)
+|        |  |     |  +------Stenoplax_floridana
+|        |  |     +--| (93)
+|        |  |        |  +--Stenoplax_limaciformis
+|        |  |        +--| (100)
+|        |  |           +--Stenoplax_purpurascens
+|        +--| (66)
+|           +-------Callistochiton_antiquus
+|
+|  +---------------Lepidochitona_cinerea
++--| (84)
+|  +-----------Mopalia_muscosa
+|
++------------Leptochiton_asellus
+
+
+Consensus tree in newick format: 
+
+(((((((Ischnochiton_australis:0.0198442230,Ischnochiton_smaragdinus:0.0478782371)80:0.0193439666,((Ischnochiton_elongatus:0.0296662762,Ischnochiton_versicolor:0.0228413612)94:0.0102379781,Ischnochiton_fruticosus:0.0755656150)97:0.0151491407)69:0.0163907111,(((((Ischnochiton_boninensis:0.0109639704,Ischnochiton_manazuruensis:0.0194233598)83:0.0057046414,((Ischnochiton_hayamii:0.0165438807,Ischnochiton_paululus:0.0232950748)86:0.0053601958,Ischnochiton_poppei:0.0160467584)65:0.0023292450)61:0.0038161679,Ischnochiton_bigranosus:0.0680104368)69:0.0039408609,Tonicina_zschaui:0.1164911388)41:0.0030131868,(((Ischnochiton_comptus:0.0000025537,Ischnochiton_winckworthi:0.0000025221)100:0.0445434373,(Ischnochiton_punctulatissimus:0.0107095991,Ischnochiton_pusio:0.0150600137)100:0.0336088296)88:0.0071966768,Ischnochiton_lentiginosus:0.0658217823)74:0.0166838220)39:0.0173294330)68:0.0173415180,Ischnochiton_stramineus:0.0662504847)72:0.0070770669,Rhyssoplax_olivacea:0.1034512550)77:0.0098940385,((((((((Ischnochiton_hakodadensis:0.0000020424,Ischnochiton_yerburyi:0.3199470969)97:0.0344376939,(Lepidozona_interstincta:0.0082495343,Lepidozona_radians:0.0066606224)100:0.0291941215)71:0.0141170115,Tripoplax_albrechtii:0.0219955516)33:0.0101647702,(((Lepidozona_mertensii:0.0246638009,Lepidozona_pectinulata:0.0224881556)97:0.0118077434,Lepidozona_cooperi:0.0132211224)99:0.0243720632,Tripoplax_balaenophila:0.0203144969)30:0.0017891582)52:0.0095132939,Lepidozona_serrata:0.0606452046)61:0.0092595602,(Stenoplax_conspicua:0.0000025909,Stenoplax_sonorana:0.0049650276)100:0.0477689742)48:0.0011820224,Lepidozona_coreanica:0.0534132044)66:0.0221824393,(((Ischnochiton_rissoi:0.0617133700,Ischnochiton_tridentatus:0.0709288008)88:0.0268206787,((Ischnochiton_dispar:0.0646935092,(Stenoplax_mariposa:0.0337160368,Stenoplax_petaloides:0.0301741590)98:0.0062216966)92:0.0133320257,Stenoplax_rugulata:0.0479836743)48:0.0125868027)53:0.0058032948,((Stenoplax_alata:0.0684232921,(Lepidozona_clathrata:0.0623862273,(Stenoplax_floridana:0.0545351414,(Stenoplax_limaciformis:0.0307548647,Stenoplax_purpurascens:0.0172351002)100:0.0117400954)93:0.0133248040)69:0.0039127910)66:0.0083205341,Callistochiton_antiquus:0.0630152285)66:0.0077376482)31:0.0060906380)86:0.0170806221)84:0.0268085565,(Lepidochitona_cinerea:0.1314609668,Mopalia_muscosa:0.0997093484)84:0.0240915985,Leptochiton_asellus:0.1051822414);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 19:46:07 2026
+Total CPU time used: 75.768797 seconds (0h:1m:15s)
+Total wall-clock time used: 77.51264 seconds (0h:1m:17s)
+

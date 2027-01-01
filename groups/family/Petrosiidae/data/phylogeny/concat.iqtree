@@ -1,0 +1,294 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 36 taxa with 3 partitions and 3621 total sites (44.884% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	16	1603	215	120	1344	1344	18S.fasta
+   2	DNA	19	1145	561	414	576	576	28S.fasta
+   3	DNA	28	873	327	220	589	589	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: HKY+I+G4:18S.fasta,TIM3+F+I+G4:28S.fasta,TPM2u+F+I+G4:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  HKY+I+G4          -4487.125    8982.251 + 3.03e-314    8982.276 + 3.23e-314    9003.769 + 1.48e-323
+   2  TIM3+F+I+G4       -7384.101   14786.201 + 3.03e-314   14786.360 + 3.23e-314   14831.590 + 1.48e-323
+   3  TPM2u+F+I+G4      -5050.176   10116.351 + 3.03e-314   10116.518 + 3.23e-314   10154.527 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  HKY+F+I+G4     0.2257  HKY{3.94226}+F{0.248879,0.218312,0.288148,0.244661}+I{0.496934}+G4{0.528388}
+   2  TIM3+F+I+G4    1.9949  TIM3{0.524177,1.02492,2.99326}+F{0.216565,0.237254,0.347567,0.198615}+I{0.339092}+G4{0.865432}
+   3  TPM2u+F+I+G4   1.1169  TPM2u{1.33043,4.25688}+F{0.259087,0.154902,0.222306,0.363705}+I{0.569074}+G4{1.10117}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -16915.1354 (s.e. 311.4396)
+Unconstrained log-likelihood (without tree): -15465.5194
+Number of free parameters (#branches + #model parameters): 92
+Akaike information criterion (AIC) score: 34014.2709
+Corrected Akaike information criterion (AICc) score: 34019.1212
+Bayesian information criterion (BIC) score: 34584.1654
+
+Marginal log-likelihood of the tree: -20211.8342
+Marginal Akaike information criterion (mAIC) score: 40607.6684
+
+Total tree length (sum of branch lengths): 1.8021
+Sum of internal branch lengths: 0.7909 (43.8894% of tree length)
+
+WARNING: 2 near-zero internal branches (<0.0003) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Suberites_ficus' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                          +--Acanthostrongylophora_ingens
+                                       +--| (71)
+                                       |  +**Neopetrosia_eurystomata
+                                    +--| (92)
+                                    |  |    +---Neopetrosia_cristata
+                                    |  +----| (100)
+                                    |       +--Neopetrosia_dendrocrevacea
+                                 +--| (98)
+                                 |  +--Acanthostrongylophora_ashmorica
+                              +--| (92)
+                              |  +--Petrosia_hoeksemai
+                           +--| (80)
+                           |  +--Petrosia_lignosa
+                        +--| (88)
+                        |  +--Petrosia_plana
+                     +--| (91)
+                     |  +--Neopetrosia_tuberosa
+        +------------| (100)
+        |            +------Amphimedon_nodosa
++-------| (82)
+|       |                                     +**Neopetrosia_carbonaria
+|       |                                  +--| (91)
+|       |                                  |  +**Xestospongia_viridenigra
+|       |                             +----| (98)
+|       |                             |    +--Xestospongia_vansoesti
+|       |                          +--| (64)
+|       |                          |  +------Neopetrosia_sigmafera
+|       |                       +--| (60)
+|       |                       |  +----------------Xestospongia_caminata
+|       |                 +-----| (97)
+|       |                 |     +---------Xestospongia_bocatorensis
+|       |             +---| (97)
+|       |             |   |                   +--Neopetrosia_rosariensis
+|       |             |   |                +--| (100)
+|       |             |   |                |  +--Neopetrosia_ovata
+|       |             |   |             +--| (52)
+|       |             |   |             |  +--Neopetrosia_subtriangularis
+|       |             |   |          +--| (95)
+|       |             |   |          |  +--------------------Callyspongia_aculeata
+|       |             |   |     +----| (99)
+|       |             |   |     |    |  +--Petrosia_strongylata
+|       |             |   |     |    +--| (100)
+|       |             |   |     |       +--Petrosia_weinbergi
+|       |             |   |  +--| (98)
+|       |             |   |  |  |             +--Petrosia_ficiformis
+|       |             |   |  |  |          +**| (44)
+|       |             |   |  |  |          |  +--Petrosia_durissima
+|       |             |   |  |  |     +----| (94)
+|       |             |   |  |  |     |    +--Petrosia_pellasarca
+|       |             |   |  |  |  +--| (75)
+|       |             |   |  |  |  |  |   +--Neopetrosia_seriata
+|       |             |   |  |  |  |  +---| (100)
+|       |             |   |  |  |  |      +**Petrosia_corticata
+|       |             |   |  |  +--| (79)
+|       |             |   |  |     +--Petrosia_raphida
+|       |             |   +--| (96)
+|       |             |      |     +-------Xestospongia_deweerdtae
+|       |             |      +-----| (100)
+|       |             |            +---Petrosia_elephantotus
+|       |     +-------| (19)
+|       |     |       |  +--Xestospongia_muta
+|       |     |       +--| (24)
+|       |     |          +--Xestospongia_testudinaria
+|       |  +**| (94)
+|       |  |  +**Xestospongia_bergquistia
+|       +--| (81)
+|          +**Neopetrosia_proxima
+|
++----Neopetrosia_chaliniformis
+|
++----------------------------Suberites_ficus
+
+Tree in newick format:
+
+((((((((((Acanthostrongylophora_ingens:0.0011468199,Neopetrosia_eurystomata:0.0000021116)71:0.0009062761,(Neopetrosia_cristata:0.0297854465,Neopetrosia_dendrocrevacea:0.0058617560)100:0.0413360230)92:0.0062704671,Acanthostrongylophora_ashmorica:0.0023638997)98:0.0135140499,Petrosia_hoeksemai:0.0036075170)92:0.0176553878,Petrosia_lignosa:0.0120385930)80:0.0067124056,Petrosia_plana:0.0222138413)88:0.0045538636,Neopetrosia_tuberosa:0.0166078926)91:0.0080147903,Amphimedon_nodosa:0.0563213460)100:0.0948634362,(((((((((Neopetrosia_carbonaria:0.0000027582,Xestospongia_viridenigra:0.0000010000)91:0.0031368746,Xestospongia_vansoesti:0.0040566128)98:0.0429558012,Neopetrosia_sigmafera:0.0536362605)64:0.0069823661,Xestospongia_caminata:0.1240410548)60:0.0081866915,Xestospongia_bocatorensis:0.0741163901)97:0.0454754523,((((((Neopetrosia_rosariensis:0.0087768906,Neopetrosia_ovata:0.0127062547)100:0.0129817672,Neopetrosia_subtriangularis:0.0234425712)52:0.0117232603,Callyspongia_aculeata:0.1532563916)95:0.0115883436,(Petrosia_strongylata:0.0078384428,Petrosia_weinbergi:0.0079866727)100:0.0244925890)99:0.0388240062,((((Petrosia_ficiformis:0.0062643399,Petrosia_durissima:0.0013071094)44:0.0000021068,Petrosia_pellasarca:0.0071373892)94:0.0389631760,(Neopetrosia_seriata:0.0023213247,Petrosia_corticata:0.0000010000)100:0.0334334951)75:0.0123273706,Petrosia_raphida:0.0153236731)79:0.0163874253)98:0.0280603219,(Xestospongia_deweerdtae:0.0586891250,Petrosia_elephantotus:0.0295477521)100:0.0460264853)96:0.0236229397)97:0.0293931966,(Xestospongia_muta:0.0032941303,Xestospongia_testudinaria:0.0070503597)24:0.0128410229)19:0.0650770013,Xestospongia_bergquistia:0.0000010000)94:0.0000020504,Neopetrosia_proxima:0.0000025173)81:0.0229310451)82:0.0648179434,Neopetrosia_chaliniformis:0.0396634329,Suberites_ficus:0.2176068705);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -16915.145553
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                          +--Acanthostrongylophora_ingens
+                                       +--| (71)
+                                       |  +--Neopetrosia_eurystomata
+                                    +--| (92)
+                                    |  |    +---Neopetrosia_cristata
+                                    |  +----| (100)
+                                    |       +--Neopetrosia_dendrocrevacea
+                                 +--| (98)
+                                 |  +--Acanthostrongylophora_ashmorica
+                              +--| (92)
+                              |  +--Petrosia_hoeksemai
+                           +--| (80)
+                           |  +--Petrosia_lignosa
+                        +--| (88)
+                        |  +--Petrosia_plana
+                     +--| (91)
+                     |  +--Neopetrosia_tuberosa
+        +------------| (100)
+        |            +------Amphimedon_nodosa
++-------| (82)
+|       |                                  +--Neopetrosia_carbonaria
+|       |                               +--| (91)
+|       |                               |  +--Xestospongia_viridenigra
+|       |                          +----| (98)
+|       |                          |    +--Xestospongia_vansoesti
+|       |                       +--| (64)
+|       |                       |  +------Neopetrosia_sigmafera
+|       |                    +--| (60)
+|       |                    |  +---------------Xestospongia_caminata
+|       |              +-----| (97)
+|       |              |     +---------Xestospongia_bocatorensis
+|       |          +---| (97)
+|       |          |   |                   +--Neopetrosia_rosariensis
+|       |          |   |                +--| (100)
+|       |          |   |                |  +--Neopetrosia_ovata
+|       |          |   |             +--| (52)
+|       |          |   |             |  +--Neopetrosia_subtriangularis
+|       |          |   |          +--| (95)
+|       |          |   |          |  +--------------------Callyspongia_aculeata
+|       |          |   |     +----| (99)
+|       |          |   |     |    |  +--Petrosia_strongylata
+|       |          |   |     |    +--| (100)
+|       |          |   |     |       +--Petrosia_weinbergi
+|       |          |   |  +--| (98)
+|       |          |   |  |  |             +--Petrosia_ficiformis
+|       |          |   |  |  |          +--| (44)
+|       |          |   |  |  |          |  +--Petrosia_durissima
+|       |          |   |  |  |     +----| (94)
+|       |          |   |  |  |     |    +--Petrosia_pellasarca
+|       |          |   |  |  |  +--| (75)
+|       |          |   |  |  |  |  |   +--Neopetrosia_seriata
+|       |          |   |  |  |  |  +---| (100)
+|       |          |   |  |  |  |      +--Petrosia_corticata
+|       |          |   |  |  +--| (79)
+|       |          |   |  |     +--Petrosia_raphida
+|       |          |   +--| (96)
+|       |          |      |     +-------Xestospongia_deweerdtae
+|       |          |      +-----| (100)
+|       |          |            +---Petrosia_elephantotus
+|       |  +-------| (94)
+|       |  |       |     +--Xestospongia_muta
+|       |  |       |  +--| (52)
+|       |  |       |  |  +--Xestospongia_bergquistia
+|       |  |       +--| (81)
+|       |  |          +--Xestospongia_testudinaria
+|       +--| (81)
+|          +--Neopetrosia_proxima
+|
++----Neopetrosia_chaliniformis
+|
++----------------------------Suberites_ficus
+
+
+Consensus tree in newick format: 
+
+((((((((((Acanthostrongylophora_ingens:0.0011519293,Neopetrosia_eurystomata:0.0000021193)71:0.0009661496,(Neopetrosia_cristata:0.0297769669,Neopetrosia_dendrocrevacea:0.0058666708)100:0.0412449083)92:0.0061749990,Acanthostrongylophora_ashmorica:0.0023669844)98:0.0135155656,Petrosia_hoeksemai:0.0036065374)92:0.0176597742,Petrosia_lignosa:0.0120279821)80:0.0067283528,Petrosia_plana:0.0222133007)88:0.0045515684,Neopetrosia_tuberosa:0.0166072052)91:0.0080162465,Amphimedon_nodosa:0.0563058216)100:0.0948533286,((((((((Neopetrosia_carbonaria:0.0000029448,Xestospongia_viridenigra:0.0000021193)91:0.0031336111,Xestospongia_vansoesti:0.0040589252)98:0.0429445662,Neopetrosia_sigmafera:0.0536345742)64:0.0075473661,Xestospongia_caminata:0.1237544025)60:0.0073406429,Xestospongia_bocatorensis:0.0741267200)97:0.0457654086,((((((Neopetrosia_rosariensis:0.0087751796,Neopetrosia_ovata:0.0127049086)100:0.0129807714,Neopetrosia_subtriangularis:0.0234405561)52:0.0117185305,Callyspongia_aculeata:0.1532295260)95:0.0115905488,(Petrosia_strongylata:0.0078388673,Petrosia_weinbergi:0.0079835490)100:0.0244913461)99:0.0388364733,((((Petrosia_ficiformis:0.0062633126,Petrosia_durissima:0.0013065571)44:0.0000022077,Petrosia_pellasarca:0.0071369505)94:0.0389560789,(Neopetrosia_seriata:0.0023216691,Petrosia_corticata:0.0000021193)100:0.0334315151)75:0.0123220752,Petrosia_raphida:0.0153231651)79:0.0163839465)98:0.0280464133,(Xestospongia_deweerdtae:0.0586915587,Petrosia_elephantotus:0.0295429038)100:0.0460254131)96:0.0236309830)97:0.0293899330,((Xestospongia_muta:0.0012744606,Xestospongia_bergquistia:0.0000021193)52:0.0020031019,Xestospongia_testudinaria:0.0070478270)81:0.0128414421)94:0.0650708208,Neopetrosia_proxima:0.0000021710)81:0.0229278782)82:0.0648304995,Neopetrosia_chaliniformis:0.0396510590,Suberites_ficus:0.2175774435);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 23:11:18 2026
+Total CPU time used: 44.409255 seconds (0h:0m:44s)
+Total wall-clock time used: 44.99908519 seconds (0h:0m:44s)
+

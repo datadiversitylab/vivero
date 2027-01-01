@@ -1,0 +1,1080 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 231 taxa with 5 partitions and 4185 total sites (61.0281% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	207	483	278	183	241	241	16S.fasta
+   2	DNA	36	1876	293	64	1484	1484	18S.fasta
+   3	DNA	39	811	233	70	592	592	28S.fasta
+   4	DNA	213	688	408	269	364	364	COI.fasta
+   5	DNA	95	327	102	81	224	224	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: GTR+F+I+R5:16S.fasta,TIM2+I+R2:18S.fasta,TN+F+R2:28S.fasta,GTR+F+R7:COI.fasta,TIM2+F+I+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  GTR+F+I+R5       -10863.756   21763.513 + 3.04e-314   21764.987 + 3.23e-314   21838.753 + 1.48e-323
+   2  TIM2+I+R2         -5888.199   11790.398 + 3.04e-314   11790.458 + 3.23e-314   11829.157 + 1.48e-323
+   3  TN+F+R2           -3126.593    6269.185 + 3.04e-314    6269.365 + 3.23e-314    6306.772 + 1.48e-323
+   4  GTR+F+R7         -34501.220   69044.440 + 3.04e-314   69045.828 + 3.23e-314   69139.650 + 1.48e-323
+   5  TIM2+F+I+G4       -2279.316    4576.631 + 3.04e-314    4577.199 + 3.23e-314    4610.741 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  GTR+F+I+R5     1.2806  GTR{0.792074,6.37997,2.58106,0.361279,9.10686}+F{0.296486,0.169381,0.232862,0.301271}+I{0.281702}+R5{0.280395,0.109678,0.199077,0.764032,0.155029,1.97982,0.0499511,4.58341,0.0338466,8.31013}
+   2  TIM2+F+I+R2    0.1293  TIM2{0.677527,1.92902,2.83118}+F{0.224754,0.263513,0.288233,0.2235}+I{0.478714}+R2{0.507113,1.41023,0.0141724,20.0992}
+   3  TN+F+R2        0.2655  TN{1.62704,4.96464}+F{0.210519,0.293396,0.327046,0.16904}+R2{0.912684,0.43482,0.0873164,6.90761}
+   4  GTR+F+R7       4.3421  GTR{0.273182,17.2952,3.03337,1.46195,18.6527}+F{0.241794,0.160553,0.200227,0.397425}+R7{0.605864,0.0110452,0.0203154,0.130531,0.0402249,0.677475,0.0994218,1.51812,0.139461,2.68699,0.0726431,3.93072,0.0220691,6.89653}
+   5  TIM2+F+I+G4    0.3709  TIM2{2.09456,4.32702,10.3534}+F{0.250617,0.3029,0.253522,0.192961}+I{0.587746}+G4{1.12907}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -56511.5294 (s.e. 2199.4255)
+Unconstrained log-likelihood (without tree): -16745.7898
+Number of free parameters (#branches + #model parameters): 524
+Akaike information criterion (AIC) score: 114071.0588
+Corrected Akaike information criterion (AICc) score: 114221.3867
+Bayesian information criterion (BIC) score: 117392.8321
+
+Marginal log-likelihood of the tree: -61164.8330
+Marginal Akaike information criterion (mAIC) score: 123377.6660
+
+Total tree length (sum of branch lengths): 7.1170
+Sum of internal branch lengths: 2.1003 (29.5104% of tree length)
+
+WARNING: 3 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Aplysia_parvula' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                 +--Ardeadoris_angustolutea
+                              +--| (91)
+                              |  |  +**Ardeadoris_averni
+                              |  +--| (91)
+                              |     +--Ardeadoris_undaurum
+                           +--| (92)
+                           |  |  +--Ardeadoris_egretta
+                           |  +--| (97)
+                           |     +--Ardeadoris_scottjohnsoni
+                        +--| (91)
+                        |  +--Ardeadoris_pullata
+                     +--| (99)
+                     |  |           +--Ardeadoris_cruenta
+                     |  |        +--| (100)
+                     |  |        |  +--Ardeadoris_rubroannulata
+                     |  |     +--| (87)
+                     |  |     |  +----Ardeadoris_tomsmithi
+                     |  |  +--| (86)
+                     |  |  |  +--Ardeadoris_symmetrica
+                     |  +--| (93)
+                     |     +--Ardeadoris_poliahu
+                  +--| (68)
+                  |  |                                      +--Chromodoris_africana
+                  |  |                                   +--| (100)
+                  |  |                                   |  +--Chromodoris_hamiltoni
+                  |  |                                +--| (60)
+                  |  |                                |  |  +--Chromodoris_joshi
+                  |  |                                |  +--| (100)
+                  |  |                                |     +--Chromodoris_magnifica
+                  |  |                             +--| (99)
+                  |  |                             |  +--Chromodoris_helium
+                  |  |                          +--| (99)
+                  |  |                          |  |        +--Chromodoris_alcalai
+                  |  |                          |  |     +--| (100)
+                  |  |                          |  |     |  +--Chromodoris_dianae
+                  |  |                          |  |  +--| (96)
+                  |  |                          |  |  |  +--Chromodoris_willani
+                  |  |                          |  +--| (100)
+                  |  |                          |     |  +--Chromodoris_kuiteri
+                  |  |                          |     +--| (100)
+                  |  |                          |        +--Chromodoris_westraliensis
+                  |  |                       +--| (28)
+                  |  |                       |  |        +--Chromodoris_annae
+                  |  |                       |  |     +--| (100)
+                  |  |                       |  |     |  +--Chromodoris_colemani
+                  |  |                       |  |  +--| (99)
+                  |  |                       |  |  |  |  +--Chromodoris_burni
+                  |  |                       |  |  |  +--| (100)
+                  |  |                       |  |  |     +--Chromodoris_celinae
+                  |  |                       |  +--| (19)
+                  |  |                       |     |     +--Chromodoris_elisabethina
+                  |  |                       |     |  +--| (100)
+                  |  |                       |     |  |  +--Chromodoris_michaeli
+                  |  |                       |     +--| (100)
+                  |  |                       |        +--Chromodoris_quadricolor
+                  |  |                    +--| (81)
+                  |  |                    |  |  +--Chromodoris_lochi
+                  |  |                    |  +--| (21)
+                  |  |                    |     +--Chromodoris_strigata
+                  |  |                 +--| (77)
+                  |  |                 |  |     +--Chromodoris_lineolata
+                  |  |                 |  |  +--| (100)
+                  |  |                 |  |  |  +--Chromodoris_striatella
+                  |  |                 |  +--| (94)
+                  |  |                 |     +--Chromodoris_orientalis
+                  |  |              +--| (77)
+                  |  |              |  |  +--Chromodoris_mandapamensis
+                  |  |              |  +**| (68)
+                  |  |              |     +--Chromodoris_kalawakan
+                  |  |           +--| (100)
+                  |  |           |  +--Chromodoris_aspersa
+                  |  |        +--| (71)
+                  |  |        |  |     +--Rudmania_krohni
+                  |  |        |  |  +--| (100)
+                  |  |        |  |  |  +--Rudmania_grahami
+                  |  |        |  +--| (100)
+                  |  |        |     |  +--Rudmania_purpurea
+                  |  |        |     +--| (57)
+                  |  |        |        +--Rudmania_atlantica
+                  |  |     +--| (77)
+                  |  |     |  +---Felimida_baumanni
+                  |  |  +--| (73)
+                  |  |  |  |        +--Felimida_elegantula
+                  |  |  |  |     +--| (73)
+                  |  |  |  |     |  +--Felimida_luteorosea
+                  |  |  |  |  +--| (95)
+                  |  |  |  |  |  +--Felimida_luteopunctata
+                  |  |  |  +--| (100)
+                  |  |  |     +--Felimida_rolani
+                  |  +--| (74)
+                  |     |           +--Chromolaichma_dalli
+                  |     |        +--| (100)
+                  |     |        |  +--Felimida_punctilucens
+                  |     |     +--| (100)
+                  |     |     |  +--Chromolaichma_edmundsi
+                  |     |  +--| (99)
+                  |     |  |  +--Chromolaichma_sedna
+                  |     +--| (91)
+                  |        |        +--Felimida_binza
+                  |        |     +--| (100)
+                  |        |     |  +--Felimida_clenchi
+                  |        |  +--| (97)
+                  |        |  |  +--Felimida_sphoni
+                  |        +--| (100)
+                  |           |  +--Felimida_macfarlandi
+                  |           +--| (95)
+                  |              +--Felimida_norrisi
+               +--| (45)
+               |  |              +**Doriprismatica_atromarginata
+               |  |           +--| (100)
+               |  |           |  +**Doriprismatica_tibboeli
+               |  |        +--| (93)
+               |  |        |  |        +--Doriprismatica_marinae
+               |  |        |  |     +--| (100)
+               |  |        |  |     |  +--Doriprismatica_rossi
+               |  |        |  |  +--| (99)
+               |  |        |  |  |  +--Doriprismatica_sibogae
+               |  |        |  +--| (99)
+               |  |        |     +--Doriprismatica_paladentata
+               |  |     +--| (99)
+               |  |     |  +--Doriprismatica_stellata
+               |  |  +--| (100)
+               |  |  |  +--Doriprismatica_balut
+               |  +--| (59)
+               |     |     +--Goniobranchus_albonares
+               |     |  +--| (19)
+               |     |  |  |        +--Goniobranchus_collingwoodi
+               |     |  |  |     +--| (85)
+               |     |  |  |     |  |  +--Goniobranchus_decorus
+               |     |  |  |     |  +--| (100)
+               |     |  |  |     |     +--Goniobranchus_setoensis
+               |     |  |  |  +--| (29)
+               |     |  |  |  |  |  +--Goniobranchus_geminus
+               |     |  |  |  |  +--| (100)
+               |     |  |  |  |     +--Goniobranchus_kuniei
+               |     |  |  +--| (38)
+               |     |  |     +--Goniobranchus_fidelis
+               |     +--| (97)
+               |        |              +--Goniobranchus_albopustulosus
+               |        |           +--| (100)
+               |        |           |  +--Goniobranchus_rufomaculatus
+               |        |        +--| (99)
+               |        |        |  |        +**Goniobranchus_alderi
+               |        |        |  |     +--| (100)
+               |        |        |  |     |  +--Goniobranchus_reticulatus
+               |        |        |  |  +--| (100)
+               |        |        |  |  |  +--Goniobranchus_tinctorius
+               |        |        |  +--| (100)
+               |        |        |     +--Goniobranchus_splendidus
+               |        |     +--| (67)
+               |        |     |  |  +--Goniobranchus_tasmaniensis
+               |        |     |  +--| (100)
+               |        |     |     +--Goniobranchus_epicurius
+               |        |  +--| (72)
+               |        |  |  |           +--Goniobranchus_daphne
+               |        |  |  |        +--| (100)
+               |        |  |  |        |  +--Goniobranchus_fabulus
+               |        |  |  |     +--| (99)
+               |        |  |  |     |  |  +--Goniobranchus_preciosus
+               |        |  |  |     |  +--| (100)
+               |        |  |  |     |     +--Goniobranchus_sinensis
+               |        |  |  |  +--| (100)
+               |        |  |  |  |  |  +--Goniobranchus_verrieri
+               |        |  |  |  |  +--| (76)
+               |        |  |  |  |     +--Goniobranchus_rubrocornutus
+               |        |  |  +--| (90)
+               |        |  |     |  +**Goniobranchus_hunterae
+               |        |  |     +--| (100)
+               |        |  |        +--Goniobranchus_woodwardae
+               |        +--| (19)
+               |           |  +--Goniobranchus_heatherae
+               |           +--| (18)
+               |              +--Goniobranchus_cavae
+            +--| (66)
+            |  |                 +--Ceratosoma_amoenum
+            |  |              +--| (99)
+            |  |              |  +--Ceratosoma_brevicaudatum
+            |  |           +--| (94)
+            |  |           |  |        +--Ceratosoma_gracillimum
+            |  |           |  |     +--| (99)
+            |  |           |  |     |  +--Ceratosoma_trilobatum
+            |  |           |  |  +--| (95)
+            |  |           |  |  |  +--Ceratosoma_tenue
+            |  |           |  +--| (94)
+            |  |           |     +--Ceratosoma_ingozi
+            |  |        +--| (93)
+            |  |        |  |                                +**Felimare_acriba
+            |  |        |  |                             +--| (98)
+            |  |        |  |                             |  |  +--Felimare_bayeri
+            |  |        |  |                             |  +**| (67)
+            |  |        |  |                             |     +--Felimare_marci
+            |  |        |  |                          +--| (76)
+            |  |        |  |                          |  |  +--Felimare_picta
+            |  |        |  |                          |  +--| (99)
+            |  |        |  |                          |     +--Felimare_tema
+            |  |        |  |                       +--| (79)
+            |  |        |  |                       |  +--Felimare_juliae
+            |  |        |  |                    +--| (95)
+            |  |        |  |                    |  |  +--Felimare_lajensis
+            |  |        |  |                    |  +--| (96)
+            |  |        |  |                    |     +--Felimare_zebra
+            |  |        |  |                 +--| (46)
+            |  |        |  |                 |  +------Neptunazurea_francoisae
+            |  |        |  |              +--| (67)
+            |  |        |  |              |  |  +--Felimare_agassizii
+            |  |        |  |              |  +--| (74)
+            |  |        |  |              |     |  +--Felimare_californiensis
+            |  |        |  |              |     +--| (90)
+            |  |        |  |              |        +--Felimare_sechurana
+            |  |        |  |           +--| (47)
+            |  |        |  |           |  |     +--Felimare_bilineata
+            |  |        |  |           |  |  +--| (100)
+            |  |        |  |           |  |  |  +--Felimare_aurantimaculata
+            |  |        |  |           |  +--| (99)
+            |  |        |  |           |     +--Felimare_pinna
+            |  |        |  |        +--| (63)
+            |  |        |  |        |  |        +--Felimare_cantabrica
+            |  |        |  |        |  |     +--| (99)
+            |  |        |  |        |  |     |  +--Felimare_villafranca
+            |  |        |  |        |  |  +--| (99)
+            |  |        |  |        |  |  |  +--Felimare_tricolor
+            |  |        |  |        |  +--| (87)
+            |  |        |  |        |     +--Felimare_fontandraui
+            |  |        |  |     +--| (71)
+            |  |        |  |     |  +--Felimare_ruthae
+            |  |        |  |  +--| (77)
+            |  |        |  |  |  |  +--Neptunazurea_kempfi
+            |  |        |  |  |  +--| (87)
+            |  |        |  |  |     +--Neptunazurea_porterae
+            |  |        |  +--| (93)
+            |  |        |     |                          +--Hypselodoris_alburtuqali
+            |  |        |     |                       +--| (99)
+            |  |        |     |                       |  |     +--Hypselodoris_decorata
+            |  |        |     |                       |  |  +--| (98)
+            |  |        |     |                       |  |  |  +**Hypselodoris_juniperae
+            |  |        |     |                       |  +--| (99)
+            |  |        |     |                       |     +--Hypselodoris_maculosa
+            |  |        |     |                    +--| (80)
+            |  |        |     |                    |  |  +--Hypselodoris_emma
+            |  |        |     |                    |  +--| (100)
+            |  |        |     |                    |     |  +--Hypselodoris_maridadilus
+            |  |        |     |                    |     +--| (100)
+            |  |        |     |                    |        +--Hypselodoris_whitei
+            |  |        |     |                 +--| (100)
+            |  |        |     |                 |  +--Hypselodoris_purpureomaculosa
+            |  |        |     |              +--| (100)
+            |  |        |     |              |  |        +--Hypselodoris_godeffroyana
+            |  |        |     |              |  |     +--| (100)
+            |  |        |     |              |  |     |  +--Hypselodoris_imperialis
+            |  |        |     |              |  |  +--| (100)
+            |  |        |     |              |  |  |  |  +--Hypselodoris_pulchella
+            |  |        |     |              |  |  |  +--| (100)
+            |  |        |     |              |  |  |     +--Hypselodoris_tryoni
+            |  |        |     |              |  +**| (72)
+            |  |        |     |              |     +--Hypselodoris_yarae
+            |  |        |     |           +--| (95)
+            |  |        |     |           |  |           +--Hypselodoris_bennetti
+            |  |        |     |           |  |        +--| (100)
+            |  |        |     |           |  |        |  |     +--Hypselodoris_katherinae
+            |  |        |     |           |  |        |  |  +--| (100)
+            |  |        |     |           |  |        |  |  |  +--Hypselodoris_paradisa
+            |  |        |     |           |  |        |  +--| (100)
+            |  |        |     |           |  |        |     +--Hypselodoris_skyleri
+            |  |        |     |           |  |     +--| (95)
+            |  |        |     |           |  |     |  |     +--Hypselodoris_bertschi
+            |  |        |     |           |  |     |  |  +--| (97)
+            |  |        |     |           |  |     |  |  |  +--Hypselodoris_rudmani
+            |  |        |     |           |  |     |  +--| (100)
+            |  |        |     |           |  |     |     +--Hypselodoris_maritima
+            |  |        |     |           |  |  +--| (93)
+            |  |        |     |           |  |  |  |           +--Hypselodoris_bollandi
+            |  |        |     |           |  |  |  |        +--| (100)
+            |  |        |     |           |  |  |  |        |  +--Hypselodoris_ghardaqana
+            |  |        |     |           |  |  |  |     +--| (100)
+            |  |        |     |           |  |  |  |     |  +--Hypselodoris_nigrolineata
+            |  |        |     |           |  |  |  |  +--| (100)
+            |  |        |     |           |  |  |  |  |  |  +--Hypselodoris_capensis
+            |  |        |     |           |  |  |  |  |  +--| (100)
+            |  |        |     |           |  |  |  |  |     +--Hypselodoris_carnea
+            |  |        |     |           |  |  |  +--| (98)
+            |  |        |     |           |  |  |     |        +--Hypselodoris_infucata
+            |  |        |     |           |  |  |     |     +--| (100)
+            |  |        |     |           |  |  |     |     |  +--Hypselodoris_saintvincentius
+            |  |        |     |           |  |  |     |  +--| (100)
+            |  |        |     |           |  |  |     |  |  +--Hypselodoris_festiva
+            |  |        |     |           |  |  |     +--| (100)
+            |  |        |     |           |  |  |        +--Hypselodoris_obscura
+            |  |        |     |           |  +--| (100)
+            |  |        |     |           |     |     +--Hypselodoris_kaname
+            |  |        |     |           |     |  +--| (100)
+            |  |        |     |           |     |  |  +--Hypselodoris_paulinae
+            |  |        |     |           |     +--| (99)
+            |  |        |     |           |        +--Hypselodoris_perii
+            |  |        |     |        +--| (94)
+            |  |        |     |        |  |              +--Hypselodoris_apolegma
+            |  |        |     |        |  |           +--| (100)
+            |  |        |     |        |  |           |  +--Hypselodoris_brycei
+            |  |        |     |        |  |        +--| (100)
+            |  |        |     |        |  |        |  |  +--Hypselodoris_bullockii
+            |  |        |     |        |  |        |  +--| (100)
+            |  |        |     |        |  |        |     +--Hypselodoris_melanesica
+            |  |        |     |        |  |     +--| (100)
+            |  |        |     |        |  |     |  +--Hypselodoris_variobranchia
+            |  |        |     |        |  |  +--| (100)
+            |  |        |     |        |  |  |  +--Hypselodoris_violacea
+            |  |        |     |        |  +--| (100)
+            |  |        |     |        |     +--Hypselodoris_rositoi
+            |  |        |     |     +--| (100)
+            |  |        |     |     |  |        +--Hypselodoris_confetti
+            |  |        |     |     |  |     +--| (100)
+            |  |        |     |     |  |     |  +--Hypselodoris_nigrostriata
+            |  |        |     |     |  |  +--| (100)
+            |  |        |     |     |  |  |  |  +--Hypselodoris_roo
+            |  |        |     |     |  |  |  +--| (100)
+            |  |        |     |     |  |  |     +--Hypselodoris_zephyra
+            |  |        |     |     |  +--| (99)
+            |  |        |     |     |     |           +--Hypselodoris_iba
+            |  |        |     |     |     |        +--| (100)
+            |  |        |     |     |     |        |  +--Hypselodoris_reidi
+            |  |        |     |     |     |     +--| (100)
+            |  |        |     |     |     |     |  +--Hypselodoris_jacksoni
+            |  |        |     |     |     |  +--| (100)
+            |  |        |     |     |     |  |  |  +--Hypselodoris_krakatoa
+            |  |        |     |     |     |  |  +--| (100)
+            |  |        |     |     |     |  |     |  +--Hypselodoris_regina
+            |  |        |     |     |     |  |     +--| (100)
+            |  |        |     |     |     |  |        +--Hypselodoris_cerisae
+            |  |        |     |     |     +--| (92)
+            |  |        |     |     |        +--Hypselodoris_lacuna
+            |  |        |     |  +--| (98)
+            |  |        |     |  |  |        +--Thorunna_australis
+            |  |        |     |  |  |     +--| (100)
+            |  |        |     |  |  |     |  +--Thorunna_kahuna
+            |  |        |     |  |  |  +--| (97)
+            |  |        |     |  |  |  |  +--Thorunna_perplexa
+            |  |        |     |  |  +--| (100)
+            |  |        |     |  |     |  +--Thorunna_daniellae
+            |  |        |     |  |     +--| (100)
+            |  |        |     |  |        |     +--Thorunna_florens
+            |  |        |     |  |        |  +--| (97)
+            |  |        |     |  |        |  |  +--Thorunna_furtiva
+            |  |        |     |  |        +--| (92)
+            |  |        |     |  |           |     +--Thorunna_halourga
+            |  |        |     |  |           |  +--| (98)
+            |  |        |     |  |           |  |  |  +--Thorunna_montrouzieri
+            |  |        |     |  |           |  |  +--| (100)
+            |  |        |     |  |           |  |     +**Thorunna_purpuropedis
+            |  |        |     |  |           +--| (88)
+            |  |        |     |  |              +--Thorunna_punicea
+            |  |        |     +--| (100)
+            |  |        |        |     +--Mexichromis_antonii
+            |  |        |        |  +--| (100)
+            |  |        |        |  |  |     +--Mexichromis_aurora
+            |  |        |        |  |  |  +--| (100)
+            |  |        |        |  |  |  |  +--Mexichromis_trilineata
+            |  |        |        |  |  +--| (100)
+            |  |        |        |  |     |     +--Mexichromis_festiva
+            |  |        |        |  |     |  +--| (70)
+            |  |        |        |  |     |  |  +--Mexichromis_macropus
+            |  |        |        |  |     +--| (100)
+            |  |        |        |  |        |  +--Mexichromis_mariei
+            |  |        |        |  |        +--| (100)
+            |  |        |        |  |           +--Mexichromis_multituberculata
+            |  |        |        +--| (99)
+            |  |        |           |        +--Mexichromis_lemniscata
+            |  |        |           |     +--| (100)
+            |  |        |           |     |  +--Mexichromis_pusilla
+            |  |        |           |  +--| (100)
+            |  |        |           |  |  +--Mexichromis_similaris
+            |  |        |           +--| (99)
+            |  |        |              |  +--Verconia_alboannulata
+            |  |        |              +--| (100)
+            |  |        |                 |  +**Verconia_purpurea
+            |  |        |                 +--| (100)
+            |  |        |                    +---Verconia_varians
+            |  |     +--| (93)
+            |  |     |  |  +--Miamira_alleni
+            |  |     |  +--| (100)
+            |  |     |     |     +--Miamira_magnifica
+            |  |     |     |  +--| (99)
+            |  |     |     |  |  +--Miamira_sinuata
+            |  |     |     +--| (85)
+            |  |     |        |  +--Miamira_miamirana
+            |  |     |        +--| (100)
+            |  |     |           +--Miamira_striata
+            |  |  +--| (78)
+            |  |  |  |  +---Goniobranchus_aureopurpureus
+            |  |  |  +--| (94)
+            |  |  |     |           +--Goniobranchus_geometricus
+            |  |  |     |        +--| (100)
+            |  |  |     |        |  |     +**Goniobranchus_vibratus
+            |  |  |     |        |  |  +--| (100)
+            |  |  |     |        |  |  |  +--Goniobranchus_conchyliatus
+            |  |  |     |        |  +--| (100)
+            |  |  |     |        |     +--Goniobranchus_annulatus
+            |  |  |     |     +--| (98)
+            |  |  |     |     |  |  +--Goniobranchus_hintuanensis
+            |  |  |     |     |  +--| (100)
+            |  |  |     |     |     +--Goniobranchus_leopardus
+            |  |  |     |  +--| (91)
+            |  |  |     |  |  +--Goniobranchus_roboi
+            |  |  |     +--| (99)
+            |  |  |        +--Goniobranchus_coi
+            |  +--| (60)
+            |     |     +---Chromodoris_alternata
+            |     |  +--| (99)
+            |     |  |  |  +--Goniobranchus_loringi
+            |     |  |  +--| (100)
+            |     |  |     +--Goniobranchus_thompsoni
+            |     +--| (79)
+            |        |        +--Tyrinna_delicata
+            |        |     +--| (99)
+            |        |     |  +--Tyrinna_evelinae
+            |        |  +--| (73)
+            |        |  |  +-------Cadlina_laevis
+            |        +--| (57)
+            |           |        +--Verconia_haliclona
+            |           |     +--| (100)
+            |           |     |  +--Verconia_verconis
+            |           |  +--| (100)
+            |           |  |  |  +--Verconia_laboutei
+            |           |  |  +--| (85)
+            |           |  |     |     +--Verconia_protea
+            |           |  |     |  +--| (99)
+            |           |  |     |  |  |  +--Verconia_simplex
+            |           |  |     |  |  +--| (99)
+            |           |  |     |  |     +--Verconia_nivalis
+            |           |  |     +--| (87)
+            |           |  |        +--Verconia_romeri
+            |           +--| (55)
+            |              |  +--Verconia_norba
+            |              +--| (90)
+            |                 +--------Actinocyclus_verrucosus
+         +--| (78)
+         |  |     +--Diversidoris_crocea
+         |  |  +--| (96)
+         |  |  |  +--Diversidoris_flava
+         |  +--| (49)
+         |     +--Doriprismatica_kulonba
+      +--| (78)
+      |  |              +--Glossodoris_acosti
+      |  |           +--| (100)
+      |  |           |  +--Glossodoris_cincta
+      |  |        +--| (100)
+      |  |        |  +--Glossodoris_vespa
+      |  |     +--| (100)
+      |  |     |  +--Glossodoris_andersonae
+      |  |  +--| (100)
+      |  |  |  +--Glossodoris_bonwanga
+      |  +--| (100)
+      |     +--Glossodoris_hikuerensis
+   +--| (77)
+   |  |  +--Glossodoris_buko
+   |  +--| (100)
+   |     +--Glossodoris_pallida
++--| (76)
+|  +--Glossodoris_angasi
+|
++**Glossodoris_rufomarginata
+|
++-----------------------------------------------------------Aplysia_parvula
+
+Tree in newick format:
+
+((((((((((((Ardeadoris_angustolutea:0.0087382898,(Ardeadoris_averni:0.0000024153,Ardeadoris_undaurum:0.0301100213)91:0.0127507352)91:0.0070946968,(Ardeadoris_egretta:0.0175860881,Ardeadoris_scottjohnsoni:0.0228620792)97:0.0037842178)92:0.0205382723,Ardeadoris_pullata:0.0378399549)91:0.0033753002,((((Ardeadoris_cruenta:0.0076828680,Ardeadoris_rubroannulata:0.0137421957)100:0.0157343180,Ardeadoris_tomsmithi:0.0798787765)87:0.0044385554,Ardeadoris_symmetrica:0.0170952251)86:0.0055762417,Ardeadoris_poliahu:0.0268309164)93:0.0070593214)99:0.0131440944,(((((((((((((Chromodoris_africana:0.0054616673,Chromodoris_hamiltoni:0.0054009317)100:0.0018840575,(Chromodoris_joshi:0.0021950973,Chromodoris_magnifica:0.0012609850)100:0.0030863969)60:0.0008004966,Chromodoris_helium:0.0060342882)99:0.0019294977,(((Chromodoris_alcalai:0.0080377902,Chromodoris_dianae:0.0097430844)100:0.0015335214,Chromodoris_willani:0.0117256893)96:0.0014449101,(Chromodoris_kuiteri:0.0063168587,Chromodoris_westraliensis:0.0028901720)100:0.0077456118)100:0.0027826606)99:0.0028998389,(((Chromodoris_annae:0.0032606971,Chromodoris_colemani:0.0011773762)100:0.0030959908,(Chromodoris_burni:0.0042950639,Chromodoris_celinae:0.0075483238)100:0.0024329794)99:0.0025796834,((Chromodoris_elisabethina:0.0097668193,Chromodoris_michaeli:0.0051241050)100:0.0040740017,Chromodoris_quadricolor:0.0167264644)100:0.0051853633)19:0.0010328046)28:0.0013539061,(Chromodoris_lochi:0.0082651558,Chromodoris_strigata:0.0104795884)21:0.0006065071)81:0.0019251049,((Chromodoris_lineolata:0.0045864144,Chromodoris_striatella:0.0012994991)100:0.0084645144,Chromodoris_orientalis:0.0111950010)94:0.0042932236)77:0.0009900807,(Chromodoris_mandapamensis:0.0097223702,Chromodoris_kalawakan:0.0211310224)68:0.0000022550)77:0.0068827587,Chromodoris_aspersa:0.0339687253)100:0.0353066125,((Rudmania_krohni:0.0167698937,Rudmania_grahami:0.0218439101)100:0.0047588927,(Rudmania_purpurea:0.0519732975,Rudmania_atlantica:0.0104944239)57:0.0035811710)100:0.0239751560)71:0.0051050927,Felimida_baumanni:0.0672334007)77:0.0038209539,(((Felimida_elegantula:0.0119277035,Felimida_luteorosea:0.0040488137)73:0.0007751124,Felimida_luteopunctata:0.0123294675)95:0.0092438597,Felimida_rolani:0.0141123309)100:0.0224497540)73:0.0023531165,((((Chromolaichma_dalli:0.0104529345,Felimida_punctilucens:0.0094450761)100:0.0034504243,Chromolaichma_edmundsi:0.0084922767)100:0.0303640166,Chromolaichma_sedna:0.0438139263)99:0.0096304597,(((Felimida_binza:0.0021859210,Felimida_clenchi:0.0016709764)100:0.0308779428,Felimida_sphoni:0.0232790470)97:0.0067139347,(Felimida_macfarlandi:0.0263001648,Felimida_norrisi:0.0282721646)95:0.0054664509)100:0.0134107039)91:0.0054758217)74:0.0038316439)68:0.0031007501,(((((Doriprismatica_atromarginata:0.0000026682,Doriprismatica_tibboeli:0.0000021110)100:0.0556387334,(((Doriprismatica_marinae:0.0048312950,Doriprismatica_rossi:0.0029505450)100:0.0050830452,Doriprismatica_sibogae:0.0079921180)99:0.0045612836,Doriprismatica_paladentata:0.0145992422)99:0.0028139109)93:0.0044685686,Doriprismatica_stellata:0.0100295055)99:0.0144412341,Doriprismatica_balut:0.0147157694)100:0.0246436203,((Goniobranchus_albonares:0.0391774117,(((Goniobranchus_collingwoodi:0.0216434695,(Goniobranchus_decorus:0.0116801654,Goniobranchus_setoensis:0.0070355404)100:0.0225969711)85:0.0053338657,(Goniobranchus_geminus:0.0055498233,Goniobranchus_kuniei:0.0098231883)100:0.0313891022)29:0.0046509368,Goniobranchus_fidelis:0.0333480393)38:0.0096017461)19:0.0046284543,(((((Goniobranchus_albopustulosus:0.0016902212,Goniobranchus_rufomaculatus:0.0017193943)100:0.0196269315,(((Goniobranchus_alderi:0.0000022127,Goniobranchus_reticulatus:0.0019224656)100:0.0006317641,Goniobranchus_tinctorius:0.0019684377)100:0.0077006275,Goniobranchus_splendidus:0.0107622847)100:0.0095767679)99:0.0052180937,(Goniobranchus_tasmaniensis:0.0101898256,Goniobranchus_epicurius:0.0089568217)100:0.0075251565)67:0.0011584059,((((Goniobranchus_daphne:0.0050276043,Goniobranchus_fabulus:0.0064988648)100:0.0045947004,(Goniobranchus_preciosus:0.0121481463,Goniobranchus_sinensis:0.0075573722)100:0.0044337905)99:0.0026342118,(Goniobranchus_verrieri:0.0217667325,Goniobranchus_rubrocornutus:0.0197986884)76:0.0014573188)100:0.0122472193,(Goniobranchus_hunterae:0.0000023130,Goniobranchus_woodwardae:0.0107029793)100:0.0244281872)90:0.0022253911)72:0.0035222351,(Goniobranchus_heatherae:0.0184830731,Goniobranchus_cavae:0.0328870943)18:0.0068348603)19:0.0051126969)97:0.0052578285)59:0.0052542000)45:0.0026905559,((((((Ceratosoma_amoenum:0.0394247229,Ceratosoma_brevicaudatum:0.0356431338)99:0.0102220838,(((Ceratosoma_gracillimum:0.0107578639,Ceratosoma_trilobatum:0.0130529814)99:0.0078707782,Ceratosoma_tenue:0.0480727607)95:0.0088613945,Ceratosoma_ingozi:0.0269633115)94:0.0072548090)94:0.0087054971,(((((((((((Felimare_acriba:0.0000010139,(Felimare_bayeri:0.0028363230,Felimare_marci:0.0049122232)67:0.0000021068)98:0.0054540463,(Felimare_picta:0.0056776908,Felimare_tema:0.0004127815)99:0.0122242709)76:0.0006169721,Felimare_juliae:0.0109790606)79:0.0022553631,(Felimare_lajensis:0.0053701333,Felimare_zebra:0.0022853029)96:0.0056558792)95:0.0065207218,Neptunazurea_francoisae:0.1169658719)46:0.0091307418,(Felimare_agassizii:0.0279334847,(Felimare_californiensis:0.0031957036,Felimare_sechurana:0.0074233464)90:0.0081285699)74:0.0025428577)67:0.0117205331,((Felimare_bilineata:0.0096544913,Felimare_aurantimaculata:0.0234965582)100:0.0053039525,Felimare_pinna:0.0379158981)99:0.0109801222)47:0.0069991366,(((Felimare_cantabrica:0.0355187774,Felimare_villafranca:0.0243133251)99:0.0138689517,Felimare_tricolor:0.0227214867)99:0.0045249410,Felimare_fontandraui:0.0414284488)87:0.0028318600)63:0.0040617861,Felimare_ruthae:0.0450918085)71:0.0104662653,(Neptunazurea_kempfi:0.0386684107,Neptunazurea_porterae:0.0380367756)87:0.0108507129)77:0.0091260315,(((((((((Hypselodoris_alburtuqali:0.0187365192,((Hypselodoris_decorata:0.0117096557,Hypselodoris_juniperae:0.0000010139)98:0.0027426431,Hypselodoris_maculosa:0.0193269979)99:0.0056216902)99:0.0041785614,(Hypselodoris_emma:0.0113355829,(Hypselodoris_maridadilus:0.0037920054,Hypselodoris_whitei:0.0040043326)100:0.0153141011)100:0.0098102415)80:0.0048498245,Hypselodoris_purpureomaculosa:0.0170509914)100:0.0124235648,(((Hypselodoris_godeffroyana:0.0058784447,Hypselodoris_imperialis:0.0026246513)100:0.0207691602,(Hypselodoris_pulchella:0.0019360355,Hypselodoris_tryoni:0.0037329876)100:0.0340852905)100:0.0239718960,Hypselodoris_yarae:0.0263337388)72:0.0000025613)100:0.0121428350,((((Hypselodoris_bennetti:0.0232541714,((Hypselodoris_katherinae:0.0156916168,Hypselodoris_paradisa:0.0214137616)100:0.0123155445,Hypselodoris_skyleri:0.0226960805)100:0.0094404670)100:0.0047764502,((Hypselodoris_bertschi:0.0190726452,Hypselodoris_rudmani:0.0248757785)97:0.0051265149,Hypselodoris_maritima:0.0152810257)100:0.0183106756)95:0.0061163606,((((Hypselodoris_bollandi:0.0083305287,Hypselodoris_ghardaqana:0.0081082297)100:0.0107539605,Hypselodoris_nigrolineata:0.0216250629)100:0.0057123345,(Hypselodoris_capensis:0.0022366930,Hypselodoris_carnea:0.0023890516)100:0.0107157724)100:0.0044223190,(((Hypselodoris_infucata:0.0027613447,Hypselodoris_saintvincentius:0.0043857003)100:0.0014346028,Hypselodoris_festiva:0.0097713455)100:0.0013515508,Hypselodoris_obscura:0.0025798890)100:0.0141059437)98:0.0031757017)93:0.0009037687,((Hypselodoris_kaname:0.0023305484,Hypselodoris_paulinae:0.0035591016)100:0.0317506096,Hypselodoris_perii:0.0190262342)99:0.0063112160)100:0.0044571350)95:0.0033775209,(((((Hypselodoris_apolegma:0.0081005154,Hypselodoris_brycei:0.0080949354)100:0.0018784202,(Hypselodoris_bullockii:0.0032599708,Hypselodoris_melanesica:0.0020929937)100:0.0024276083)100:0.0074929689,Hypselodoris_variobranchia:0.0100484744)100:0.0050276526,Hypselodoris_violacea:0.0130172966)100:0.0234826056,Hypselodoris_rositoi:0.0204158618)100:0.0181958745)94:0.0005239644,(((Hypselodoris_confetti:0.0020100723,Hypselodoris_nigrostriata:0.0067189116)100:0.0093514019,(Hypselodoris_roo:0.0103055974,Hypselodoris_zephyra:0.0046605775)100:0.0075403368)100:0.0210679420,((((Hypselodoris_iba:0.0123493198,Hypselodoris_reidi:0.0093237933)100:0.0041691672,Hypselodoris_jacksoni:0.0182423311)100:0.0065678968,(Hypselodoris_krakatoa:0.0026622786,(Hypselodoris_regina:0.0026613712,Hypselodoris_cerisae:0.0100338675)100:0.0029886768)100:0.0039280861)100:0.0227712762,Hypselodoris_lacuna:0.0494035888)92:0.0050436404)99:0.0091806770)100:0.0104524080,(((Thorunna_australis:0.0078131368,Thorunna_kahuna:0.0034523369)100:0.0453238261,Thorunna_perplexa:0.0465133302)97:0.0044776729,(Thorunna_daniellae:0.0495553999,((Thorunna_florens:0.0036048083,Thorunna_furtiva:0.0055308032)97:0.0134791195,((Thorunna_halourga:0.0116511951,(Thorunna_montrouzieri:0.0034758874,Thorunna_purpuropedis:0.0000010139)100:0.0121772946)98:0.0100147682,Thorunna_punicea:0.0490011260)88:0.0030623430)92:0.0026868030)100:0.0117702509)100:0.0137016316)98:0.0064074440,((Mexichromis_antonii:0.0545541654,((Mexichromis_aurora:0.0039309859,Mexichromis_trilineata:0.0051180573)100:0.0266535437,((Mexichromis_festiva:0.0167417198,Mexichromis_macropus:0.0220788343)70:0.0014663003,(Mexichromis_mariei:0.0221916753,Mexichromis_multituberculata:0.0312352897)100:0.0073867609)100:0.0325099882)100:0.0208420368)100:0.0049573921,(((Mexichromis_lemniscata:0.0201257330,Mexichromis_pusilla:0.0310940980)100:0.0358591099,Mexichromis_similaris:0.0098726509)100:0.0167491141,(Verconia_alboannulata:0.0157508905,(Verconia_purpurea:0.0000023187,Verconia_varians:0.0705772112)100:0.0098396312)100:0.0167460646)99:0.0173277967)99:0.0062481744)100:0.0032961898)93:0.0079122336)93:0.0041883177,(Miamira_alleni:0.0198321470,((Miamira_magnifica:0.0223789033,Miamira_sinuata:0.0316805088)99:0.0113182524,(Miamira_miamirana:0.0098631488,Miamira_striata:0.0017615245)100:0.0192700433)85:0.0009528599)100:0.0303245121)93:0.0069669012,(Goniobranchus_aureopurpureus:0.0611100491,((((Goniobranchus_geometricus:0.0265883375,((Goniobranchus_vibratus:0.0000026529,Goniobranchus_conchyliatus:0.0034139523)100:0.0102118722,Goniobranchus_annulatus:0.0037787140)100:0.0089320179)100:0.0051431521,(Goniobranchus_hintuanensis:0.0092540453,Goniobranchus_leopardus:0.0137870579)100:0.0094728567)98:0.0060134721,Goniobranchus_roboi:0.0577274529)91:0.0016025877,Goniobranchus_coi:0.0189702546)99:0.0115008452)94:0.0057833211)78:0.0060567527,((Chromodoris_alternata:0.0748243069,(Goniobranchus_loringi:0.0045339443,Goniobranchus_thompsoni:0.0019167278)100:0.0226169464)99:0.0289924848,(((Tyrinna_delicata:0.0508618014,Tyrinna_evelinae:0.0327597806)99:0.0169080426,Cadlina_laevis:0.1267688320)73:0.0100639376,(((Verconia_haliclona:0.0124088708,Verconia_verconis:0.0159208395)100:0.0058132901,(Verconia_laboutei:0.0219145394,((Verconia_protea:0.0261614331,(Verconia_simplex:0.0048037420,Verconia_nivalis:0.0075247275)99:0.0018079149)99:0.0118873371,Verconia_romeri:0.0105238662)87:0.0042586759)85:0.0056283631)100:0.0298170968,(Verconia_norba:0.0604341974,Actinocyclus_verrucosus:0.1436604729)90:0.0382191785)55:0.0087525004)57:0.0022307358)79:0.0024623611)60:0.0026254547)66:0.0058300401,((Diversidoris_crocea:0.0480057974,Diversidoris_flava:0.0503654058)96:0.0179040436,Doriprismatica_kulonba:0.0431281225)49:0.0061590395)78:0.0135741863,(((((Glossodoris_acosti:0.0034644825,Glossodoris_cincta:0.0029139020)100:0.0081174347,Glossodoris_vespa:0.0159336064)100:0.0075097426,Glossodoris_andersonae:0.0204022100)100:0.0078399282,Glossodoris_bonwanga:0.0131775265)100:0.0115560422,Glossodoris_hikuerensis:0.0239137248)100:0.0110894914)78:0.0072256175,(Glossodoris_buko:0.0136263788,Glossodoris_pallida:0.0166136828)100:0.0099207216)77:0.0047012472,Glossodoris_angasi:0.0185160138)76:0.0288138739,Glossodoris_rufomarginata:0.0000022232,Aplysia_parvula:0.9139147012);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -56514.084073
+Robinson-Foulds distance between ML tree and consensus tree: 14
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                 +--Ardeadoris_angustolutea
+                              +--| (91)
+                              |  |  +--Ardeadoris_averni
+                              |  +--| (91)
+                              |     +--Ardeadoris_undaurum
+                           +--| (92)
+                           |  |  +--Ardeadoris_egretta
+                           |  +--| (97)
+                           |     +--Ardeadoris_scottjohnsoni
+                        +--| (91)
+                        |  +--Ardeadoris_pullata
+                     +--| (99)
+                     |  |           +--Ardeadoris_cruenta
+                     |  |        +--| (100)
+                     |  |        |  +--Ardeadoris_rubroannulata
+                     |  |     +--| (87)
+                     |  |     |  +----Ardeadoris_tomsmithi
+                     |  |  +--| (86)
+                     |  |  |  +--Ardeadoris_symmetrica
+                     |  +--| (93)
+                     |     +--Ardeadoris_poliahu
+                  +--| (68)
+                  |  |                                         +--Chromodoris_africana
+                  |  |                                      +--| (100)
+                  |  |                                      |  +--Chromodoris_hamiltoni
+                  |  |                                   +--| (60)
+                  |  |                                   |  |  +--Chromodoris_joshi
+                  |  |                                   |  +--| (100)
+                  |  |                                   |     +--Chromodoris_magnifica
+                  |  |                                +--| (99)
+                  |  |                                |  +--Chromodoris_helium
+                  |  |                             +--| (99)
+                  |  |                             |  |        +--Chromodoris_alcalai
+                  |  |                             |  |     +--| (100)
+                  |  |                             |  |     |  +--Chromodoris_dianae
+                  |  |                             |  |  +--| (96)
+                  |  |                             |  |  |  +--Chromodoris_willani
+                  |  |                             |  +--| (100)
+                  |  |                             |     |  +--Chromodoris_kuiteri
+                  |  |                             |     +--| (100)
+                  |  |                             |        +--Chromodoris_westraliensis
+                  |  |                          +--| (65)
+                  |  |                          |  |     +--Chromodoris_annae
+                  |  |                          |  |  +--| (100)
+                  |  |                          |  |  |  +--Chromodoris_colemani
+                  |  |                          |  +--| (99)
+                  |  |                          |     |  +--Chromodoris_burni
+                  |  |                          |     +--| (100)
+                  |  |                          |        +--Chromodoris_celinae
+                  |  |                       +--| (54)
+                  |  |                       |  |        +--Chromodoris_elisabethina
+                  |  |                       |  |     +--| (100)
+                  |  |                       |  |     |  +--Chromodoris_michaeli
+                  |  |                       |  |  +--| (100)
+                  |  |                       |  |  |  +--Chromodoris_quadricolor
+                  |  |                       |  +--| (70)
+                  |  |                       |     +--Chromodoris_strigata
+                  |  |                    +--| (81)
+                  |  |                    |  +--Chromodoris_lochi
+                  |  |                 +--| (77)
+                  |  |                 |  |     +--Chromodoris_lineolata
+                  |  |                 |  |  +--| (100)
+                  |  |                 |  |  |  +--Chromodoris_striatella
+                  |  |                 |  +--| (94)
+                  |  |                 |     +--Chromodoris_orientalis
+                  |  |              +--| (77)
+                  |  |              |  |  +--Chromodoris_mandapamensis
+                  |  |              |  +--| (68)
+                  |  |              |     +--Chromodoris_kalawakan
+                  |  |           +--| (100)
+                  |  |           |  +--Chromodoris_aspersa
+                  |  |        +--| (71)
+                  |  |        |  |     +--Rudmania_krohni
+                  |  |        |  |  +--| (100)
+                  |  |        |  |  |  +--Rudmania_grahami
+                  |  |        |  +--| (100)
+                  |  |        |     |  +--Rudmania_purpurea
+                  |  |        |     +--| (57)
+                  |  |        |        +--Rudmania_atlantica
+                  |  |     +--| (77)
+                  |  |     |  +---Felimida_baumanni
+                  |  |  +--| (73)
+                  |  |  |  |        +--Felimida_elegantula
+                  |  |  |  |     +--| (73)
+                  |  |  |  |     |  +--Felimida_luteorosea
+                  |  |  |  |  +--| (95)
+                  |  |  |  |  |  +--Felimida_luteopunctata
+                  |  |  |  +--| (100)
+                  |  |  |     +--Felimida_rolani
+                  |  +--| (74)
+                  |     |           +--Chromolaichma_dalli
+                  |     |        +--| (100)
+                  |     |        |  +--Felimida_punctilucens
+                  |     |     +--| (100)
+                  |     |     |  +--Chromolaichma_edmundsi
+                  |     |  +--| (99)
+                  |     |  |  +--Chromolaichma_sedna
+                  |     +--| (91)
+                  |        |        +--Felimida_binza
+                  |        |     +--| (100)
+                  |        |     |  +--Felimida_clenchi
+                  |        |  +--| (97)
+                  |        |  |  +--Felimida_sphoni
+                  |        +--| (100)
+                  |           |  +--Felimida_macfarlandi
+                  |           +--| (95)
+                  |              +--Felimida_norrisi
+               +--| (45)
+               |  |              +--Doriprismatica_atromarginata
+               |  |           +--| (100)
+               |  |           |  +--Doriprismatica_tibboeli
+               |  |        +--| (93)
+               |  |        |  |        +--Doriprismatica_marinae
+               |  |        |  |     +--| (100)
+               |  |        |  |     |  +--Doriprismatica_rossi
+               |  |        |  |  +--| (99)
+               |  |        |  |  |  +--Doriprismatica_sibogae
+               |  |        |  +--| (99)
+               |  |        |     +--Doriprismatica_paladentata
+               |  |     +--| (99)
+               |  |     |  +--Doriprismatica_stellata
+               |  |  +--| (100)
+               |  |  |  +--Doriprismatica_balut
+               |  +--| (59)
+               |     |     +--Goniobranchus_albonares
+               |     |  +--| (50)
+               |     |  |  |           +--Goniobranchus_collingwoodi
+               |     |  |  |        +--| (85)
+               |     |  |  |        |  |  +--Goniobranchus_decorus
+               |     |  |  |        |  +--| (100)
+               |     |  |  |        |     +--Goniobranchus_setoensis
+               |     |  |  |     +--| (29)
+               |     |  |  |     |  +--Goniobranchus_fidelis
+               |     |  |  |  +--| (38)
+               |     |  |  |  |  |  +--Goniobranchus_geminus
+               |     |  |  |  |  +--| (100)
+               |     |  |  |  |     +--Goniobranchus_kuniei
+               |     |  |  +--| (80)
+               |     |  |     +--Goniobranchus_cavae
+               |     +--| (97)
+               |        |              +--Goniobranchus_albopustulosus
+               |        |           +--| (100)
+               |        |           |  +--Goniobranchus_rufomaculatus
+               |        |        +--| (99)
+               |        |        |  |        +--Goniobranchus_alderi
+               |        |        |  |     +--| (100)
+               |        |        |  |     |  +--Goniobranchus_reticulatus
+               |        |        |  |  +--| (100)
+               |        |        |  |  |  +--Goniobranchus_tinctorius
+               |        |        |  +--| (100)
+               |        |        |     +--Goniobranchus_splendidus
+               |        |     +--| (67)
+               |        |     |  |  +--Goniobranchus_tasmaniensis
+               |        |     |  +--| (100)
+               |        |     |     +--Goniobranchus_epicurius
+               |        |  +--| (72)
+               |        |  |  |           +--Goniobranchus_daphne
+               |        |  |  |        +--| (100)
+               |        |  |  |        |  +--Goniobranchus_fabulus
+               |        |  |  |     +--| (99)
+               |        |  |  |     |  |  +--Goniobranchus_preciosus
+               |        |  |  |     |  +--| (100)
+               |        |  |  |     |     +--Goniobranchus_sinensis
+               |        |  |  |  +--| (100)
+               |        |  |  |  |  |  +--Goniobranchus_verrieri
+               |        |  |  |  |  +--| (76)
+               |        |  |  |  |     +--Goniobranchus_rubrocornutus
+               |        |  |  +--| (90)
+               |        |  |     |  +--Goniobranchus_hunterae
+               |        |  |     +--| (100)
+               |        |  |        +--Goniobranchus_woodwardae
+               |        +--| (77)
+               |           +--Goniobranchus_heatherae
+            +--| (66)
+            |  |                 +--Ceratosoma_amoenum
+            |  |              +--| (99)
+            |  |              |  +--Ceratosoma_brevicaudatum
+            |  |           +--| (94)
+            |  |           |  |        +--Ceratosoma_gracillimum
+            |  |           |  |     +--| (99)
+            |  |           |  |     |  +--Ceratosoma_trilobatum
+            |  |           |  |  +--| (95)
+            |  |           |  |  |  +--Ceratosoma_tenue
+            |  |           |  +--| (94)
+            |  |           |     +--Ceratosoma_ingozi
+            |  |        +--| (93)
+            |  |        |  |                                +--Felimare_acriba
+            |  |        |  |                             +--| (98)
+            |  |        |  |                             |  |  +--Felimare_bayeri
+            |  |        |  |                             |  +--| (67)
+            |  |        |  |                             |     +--Felimare_marci
+            |  |        |  |                          +--| (76)
+            |  |        |  |                          |  |  +--Felimare_picta
+            |  |        |  |                          |  +--| (99)
+            |  |        |  |                          |     +--Felimare_tema
+            |  |        |  |                       +--| (79)
+            |  |        |  |                       |  +--Felimare_juliae
+            |  |        |  |                    +--| (95)
+            |  |        |  |                    |  |  +--Felimare_lajensis
+            |  |        |  |                    |  +--| (96)
+            |  |        |  |                    |     +--Felimare_zebra
+            |  |        |  |                 +--| (46)
+            |  |        |  |                 |  +------Neptunazurea_francoisae
+            |  |        |  |              +--| (67)
+            |  |        |  |              |  |  +--Felimare_agassizii
+            |  |        |  |              |  +--| (74)
+            |  |        |  |              |     |  +--Felimare_californiensis
+            |  |        |  |              |     +--| (90)
+            |  |        |  |              |        +--Felimare_sechurana
+            |  |        |  |           +--| (47)
+            |  |        |  |           |  |     +--Felimare_bilineata
+            |  |        |  |           |  |  +--| (100)
+            |  |        |  |           |  |  |  +--Felimare_aurantimaculata
+            |  |        |  |           |  +--| (99)
+            |  |        |  |           |     +--Felimare_pinna
+            |  |        |  |        +--| (63)
+            |  |        |  |        |  |        +--Felimare_cantabrica
+            |  |        |  |        |  |     +--| (99)
+            |  |        |  |        |  |     |  +--Felimare_villafranca
+            |  |        |  |        |  |  +--| (99)
+            |  |        |  |        |  |  |  +--Felimare_tricolor
+            |  |        |  |        |  +--| (87)
+            |  |        |  |        |     +--Felimare_fontandraui
+            |  |        |  |     +--| (71)
+            |  |        |  |     |  +--Felimare_ruthae
+            |  |        |  |  +--| (77)
+            |  |        |  |  |  |  +--Neptunazurea_kempfi
+            |  |        |  |  |  +--| (87)
+            |  |        |  |  |     +--Neptunazurea_porterae
+            |  |        |  +--| (93)
+            |  |        |     |                          +--Hypselodoris_alburtuqali
+            |  |        |     |                       +--| (99)
+            |  |        |     |                       |  |     +--Hypselodoris_decorata
+            |  |        |     |                       |  |  +--| (98)
+            |  |        |     |                       |  |  |  +--Hypselodoris_juniperae
+            |  |        |     |                       |  +--| (99)
+            |  |        |     |                       |     +--Hypselodoris_maculosa
+            |  |        |     |                    +--| (80)
+            |  |        |     |                    |  |  +--Hypselodoris_emma
+            |  |        |     |                    |  +--| (100)
+            |  |        |     |                    |     |  +--Hypselodoris_maridadilus
+            |  |        |     |                    |     +--| (100)
+            |  |        |     |                    |        +--Hypselodoris_whitei
+            |  |        |     |                 +--| (100)
+            |  |        |     |                 |  +--Hypselodoris_purpureomaculosa
+            |  |        |     |              +--| (100)
+            |  |        |     |              |  |        +--Hypselodoris_godeffroyana
+            |  |        |     |              |  |     +--| (100)
+            |  |        |     |              |  |     |  +--Hypselodoris_imperialis
+            |  |        |     |              |  |  +--| (100)
+            |  |        |     |              |  |  |  |  +--Hypselodoris_pulchella
+            |  |        |     |              |  |  |  +--| (100)
+            |  |        |     |              |  |  |     +--Hypselodoris_tryoni
+            |  |        |     |              |  +--| (72)
+            |  |        |     |              |     +--Hypselodoris_yarae
+            |  |        |     |           +--| (95)
+            |  |        |     |           |  |           +--Hypselodoris_bennetti
+            |  |        |     |           |  |        +--| (100)
+            |  |        |     |           |  |        |  |     +--Hypselodoris_katherinae
+            |  |        |     |           |  |        |  |  +--| (100)
+            |  |        |     |           |  |        |  |  |  +--Hypselodoris_paradisa
+            |  |        |     |           |  |        |  +--| (100)
+            |  |        |     |           |  |        |     +--Hypselodoris_skyleri
+            |  |        |     |           |  |     +--| (95)
+            |  |        |     |           |  |     |  |     +--Hypselodoris_bertschi
+            |  |        |     |           |  |     |  |  +--| (97)
+            |  |        |     |           |  |     |  |  |  +--Hypselodoris_rudmani
+            |  |        |     |           |  |     |  +--| (100)
+            |  |        |     |           |  |     |     +--Hypselodoris_maritima
+            |  |        |     |           |  |  +--| (93)
+            |  |        |     |           |  |  |  |           +--Hypselodoris_bollandi
+            |  |        |     |           |  |  |  |        +--| (100)
+            |  |        |     |           |  |  |  |        |  +--Hypselodoris_ghardaqana
+            |  |        |     |           |  |  |  |     +--| (100)
+            |  |        |     |           |  |  |  |     |  +--Hypselodoris_nigrolineata
+            |  |        |     |           |  |  |  |  +--| (100)
+            |  |        |     |           |  |  |  |  |  |  +--Hypselodoris_capensis
+            |  |        |     |           |  |  |  |  |  +--| (100)
+            |  |        |     |           |  |  |  |  |     +--Hypselodoris_carnea
+            |  |        |     |           |  |  |  +--| (98)
+            |  |        |     |           |  |  |     |        +--Hypselodoris_infucata
+            |  |        |     |           |  |  |     |     +--| (100)
+            |  |        |     |           |  |  |     |     |  +--Hypselodoris_saintvincentius
+            |  |        |     |           |  |  |     |  +--| (100)
+            |  |        |     |           |  |  |     |  |  +--Hypselodoris_festiva
+            |  |        |     |           |  |  |     +--| (100)
+            |  |        |     |           |  |  |        +--Hypselodoris_obscura
+            |  |        |     |           |  +--| (100)
+            |  |        |     |           |     |     +--Hypselodoris_kaname
+            |  |        |     |           |     |  +--| (100)
+            |  |        |     |           |     |  |  +--Hypselodoris_paulinae
+            |  |        |     |           |     +--| (99)
+            |  |        |     |           |        +--Hypselodoris_perii
+            |  |        |     |        +--| (94)
+            |  |        |     |        |  |              +--Hypselodoris_apolegma
+            |  |        |     |        |  |           +--| (100)
+            |  |        |     |        |  |           |  +--Hypselodoris_brycei
+            |  |        |     |        |  |        +--| (100)
+            |  |        |     |        |  |        |  |  +--Hypselodoris_bullockii
+            |  |        |     |        |  |        |  +--| (100)
+            |  |        |     |        |  |        |     +--Hypselodoris_melanesica
+            |  |        |     |        |  |     +--| (100)
+            |  |        |     |        |  |     |  +--Hypselodoris_variobranchia
+            |  |        |     |        |  |  +--| (100)
+            |  |        |     |        |  |  |  +--Hypselodoris_violacea
+            |  |        |     |        |  +--| (100)
+            |  |        |     |        |     +--Hypselodoris_rositoi
+            |  |        |     |     +--| (100)
+            |  |        |     |     |  |        +--Hypselodoris_confetti
+            |  |        |     |     |  |     +--| (100)
+            |  |        |     |     |  |     |  +--Hypselodoris_nigrostriata
+            |  |        |     |     |  |  +--| (100)
+            |  |        |     |     |  |  |  |  +--Hypselodoris_roo
+            |  |        |     |     |  |  |  +--| (100)
+            |  |        |     |     |  |  |     +--Hypselodoris_zephyra
+            |  |        |     |     |  +--| (99)
+            |  |        |     |     |     |           +--Hypselodoris_iba
+            |  |        |     |     |     |        +--| (100)
+            |  |        |     |     |     |        |  +--Hypselodoris_reidi
+            |  |        |     |     |     |     +--| (100)
+            |  |        |     |     |     |     |  +--Hypselodoris_jacksoni
+            |  |        |     |     |     |  +--| (100)
+            |  |        |     |     |     |  |  |  +--Hypselodoris_krakatoa
+            |  |        |     |     |     |  |  +--| (100)
+            |  |        |     |     |     |  |     |  +--Hypselodoris_regina
+            |  |        |     |     |     |  |     +--| (100)
+            |  |        |     |     |     |  |        +--Hypselodoris_cerisae
+            |  |        |     |     |     +--| (92)
+            |  |        |     |     |        +--Hypselodoris_lacuna
+            |  |        |     |  +--| (98)
+            |  |        |     |  |  |        +--Thorunna_australis
+            |  |        |     |  |  |     +--| (100)
+            |  |        |     |  |  |     |  +--Thorunna_kahuna
+            |  |        |     |  |  |  +--| (97)
+            |  |        |     |  |  |  |  +--Thorunna_perplexa
+            |  |        |     |  |  +--| (100)
+            |  |        |     |  |     |  +--Thorunna_daniellae
+            |  |        |     |  |     +--| (100)
+            |  |        |     |  |        |     +--Thorunna_florens
+            |  |        |     |  |        |  +--| (97)
+            |  |        |     |  |        |  |  +--Thorunna_furtiva
+            |  |        |     |  |        +--| (92)
+            |  |        |     |  |           |     +--Thorunna_halourga
+            |  |        |     |  |           |  +--| (98)
+            |  |        |     |  |           |  |  |  +--Thorunna_montrouzieri
+            |  |        |     |  |           |  |  +--| (100)
+            |  |        |     |  |           |  |     +--Thorunna_purpuropedis
+            |  |        |     |  |           +--| (88)
+            |  |        |     |  |              +--Thorunna_punicea
+            |  |        |     +--| (100)
+            |  |        |        |     +--Mexichromis_antonii
+            |  |        |        |  +--| (100)
+            |  |        |        |  |  |     +--Mexichromis_aurora
+            |  |        |        |  |  |  +--| (100)
+            |  |        |        |  |  |  |  +--Mexichromis_trilineata
+            |  |        |        |  |  +--| (100)
+            |  |        |        |  |     |     +--Mexichromis_festiva
+            |  |        |        |  |     |  +--| (70)
+            |  |        |        |  |     |  |  +--Mexichromis_macropus
+            |  |        |        |  |     +--| (100)
+            |  |        |        |  |        |  +--Mexichromis_mariei
+            |  |        |        |  |        +--| (100)
+            |  |        |        |  |           +--Mexichromis_multituberculata
+            |  |        |        +--| (99)
+            |  |        |           |        +--Mexichromis_lemniscata
+            |  |        |           |     +--| (100)
+            |  |        |           |     |  +--Mexichromis_pusilla
+            |  |        |           |  +--| (100)
+            |  |        |           |  |  +--Mexichromis_similaris
+            |  |        |           +--| (99)
+            |  |        |              |  +--Verconia_alboannulata
+            |  |        |              +--| (100)
+            |  |        |                 |  +--Verconia_purpurea
+            |  |        |                 +--| (100)
+            |  |        |                    +---Verconia_varians
+            |  |     +--| (93)
+            |  |     |  |  +--Miamira_alleni
+            |  |     |  +--| (100)
+            |  |     |     |     +--Miamira_magnifica
+            |  |     |     |  +--| (99)
+            |  |     |     |  |  +--Miamira_sinuata
+            |  |     |     +--| (85)
+            |  |     |        |  +--Miamira_miamirana
+            |  |     |        +--| (100)
+            |  |     |           +--Miamira_striata
+            |  |  +--| (78)
+            |  |  |  |  +---Goniobranchus_aureopurpureus
+            |  |  |  +--| (94)
+            |  |  |     |           +--Goniobranchus_geometricus
+            |  |  |     |        +--| (100)
+            |  |  |     |        |  |     +--Goniobranchus_vibratus
+            |  |  |     |        |  |  +--| (100)
+            |  |  |     |        |  |  |  +--Goniobranchus_conchyliatus
+            |  |  |     |        |  +--| (100)
+            |  |  |     |        |     +--Goniobranchus_annulatus
+            |  |  |     |     +--| (98)
+            |  |  |     |     |  |  +--Goniobranchus_hintuanensis
+            |  |  |     |     |  +--| (100)
+            |  |  |     |     |     +--Goniobranchus_leopardus
+            |  |  |     |  +--| (91)
+            |  |  |     |  |  +--Goniobranchus_roboi
+            |  |  |     +--| (99)
+            |  |  |        +--Goniobranchus_coi
+            |  +--| (60)
+            |     |     +---Chromodoris_alternata
+            |     |  +--| (99)
+            |     |  |  |  +--Goniobranchus_loringi
+            |     |  |  +--| (100)
+            |     |  |     +--Goniobranchus_thompsoni
+            |     +--| (79)
+            |        |        +--Tyrinna_delicata
+            |        |     +--| (99)
+            |        |     |  +--Tyrinna_evelinae
+            |        |  +--| (73)
+            |        |  |  +-------Cadlina_laevis
+            |        +--| (57)
+            |           |        +--Verconia_haliclona
+            |           |     +--| (100)
+            |           |     |  +--Verconia_verconis
+            |           |  +--| (100)
+            |           |  |  |  +--Verconia_laboutei
+            |           |  |  +--| (85)
+            |           |  |     |     +--Verconia_protea
+            |           |  |     |  +--| (99)
+            |           |  |     |  |  |  +--Verconia_simplex
+            |           |  |     |  |  +--| (99)
+            |           |  |     |  |     +--Verconia_nivalis
+            |           |  |     +--| (87)
+            |           |  |        +--Verconia_romeri
+            |           +--| (55)
+            |              |  +--Verconia_norba
+            |              +--| (90)
+            |                 +--------Actinocyclus_verrucosus
+         +--| (78)
+         |  |     +--Diversidoris_crocea
+         |  |  +--| (96)
+         |  |  |  +--Diversidoris_flava
+         |  +--| (49)
+         |     +--Doriprismatica_kulonba
+      +--| (78)
+      |  |              +--Glossodoris_acosti
+      |  |           +--| (100)
+      |  |           |  +--Glossodoris_cincta
+      |  |        +--| (100)
+      |  |        |  +--Glossodoris_vespa
+      |  |     +--| (100)
+      |  |     |  +--Glossodoris_andersonae
+      |  |  +--| (100)
+      |  |  |  +--Glossodoris_bonwanga
+      |  +--| (100)
+      |     +--Glossodoris_hikuerensis
+   +--| (77)
+   |  |  +--Glossodoris_buko
+   |  +--| (100)
+   |     +--Glossodoris_pallida
++--| (76)
+|  +--Glossodoris_angasi
+|
++--Glossodoris_rufomarginata
+|
++-----------------------------------------------------------Aplysia_parvula
+
+
+Consensus tree in newick format: 
+
+((((((((((((Ardeadoris_angustolutea:0.0087259046,(Ardeadoris_averni:0.0000024293,Ardeadoris_undaurum:0.0300876393)91:0.0127233473)91:0.0072242044,(Ardeadoris_egretta:0.0175466340,Ardeadoris_scottjohnsoni:0.0227872335)97:0.0036232799)92:0.0205340733,Ardeadoris_pullata:0.0378690790)91:0.0035946780,((((Ardeadoris_cruenta:0.0076938660,Ardeadoris_rubroannulata:0.0136859581)100:0.0156520895,Ardeadoris_tomsmithi:0.0798005754)87:0.0043454530,Ardeadoris_symmetrica:0.0171285594)86:0.0055992585,Ardeadoris_poliahu:0.0266907127)93:0.0068330308)99:0.0128822648,((((((((((((((Chromodoris_africana:0.0054548977,Chromodoris_hamiltoni:0.0053877475)100:0.0020480457,(Chromodoris_joshi:0.0021838281,Chromodoris_magnifica:0.0012705078)100:0.0028850284)60:0.0008033081,Chromodoris_helium:0.0061574841)99:0.0019885098,(((Chromodoris_alcalai:0.0080629044,Chromodoris_dianae:0.0096822762)100:0.0015467482,Chromodoris_willani:0.0116683660)96:0.0016147245,(Chromodoris_kuiteri:0.0062949967,Chromodoris_westraliensis:0.0029101450)100:0.0075652908)100:0.0027613127)99:0.0026999923,((Chromodoris_annae:0.0032522252,Chromodoris_colemani:0.0011723742)100:0.0034808049,(Chromodoris_burni:0.0044290191,Chromodoris_celinae:0.0074528245)100:0.0020260907)99:0.0030210597)65:0.0010958690,(((Chromodoris_elisabethina:0.0095839728,Chromodoris_michaeli:0.0053415626)100:0.0041703585,Chromodoris_quadricolor:0.0158302517)100:0.0041528852,Chromodoris_strigata:0.0093172198)70:0.0023878572)54:0.0010525909,Chromodoris_lochi:0.0086063788)81:0.0017450437,((Chromodoris_lineolata:0.0045697682,Chromodoris_striatella:0.0013015090)100:0.0081768043,Chromodoris_orientalis:0.0114487698)94:0.0043629045)77:0.0009723457,(Chromodoris_mandapamensis:0.0096115195,Chromodoris_kalawakan:0.0212195640)68:0.0001732570)77:0.0068398255,Chromodoris_aspersa:0.0337559763)100:0.0349124733,((Rudmania_krohni:0.0166824140,Rudmania_grahami:0.0218031390)100:0.0048364633,(Rudmania_purpurea:0.0519122831,Rudmania_atlantica:0.0103508552)57:0.0035911454)100:0.0238782424)71:0.0050812881,Felimida_baumanni:0.0671997251)77:0.0038168212,(((Felimida_elegantula:0.0119059732,Felimida_luteorosea:0.0040325624)73:0.0007973433,Felimida_luteopunctata:0.0122799771)95:0.0091925442,Felimida_rolani:0.0141094371)100:0.0223994279)73:0.0023810094,((((Chromolaichma_dalli:0.0104388531,Felimida_punctilucens:0.0094099627)100:0.0033744863,Chromolaichma_edmundsi:0.0085332901)100:0.0301540605,Chromolaichma_sedna:0.0437846982)99:0.0095896073,(((Felimida_binza:0.0021688293,Felimida_clenchi:0.0016798699)100:0.0307832343,Felimida_sphoni:0.0233313450)97:0.0066959394,(Felimida_macfarlandi:0.0262618731,Felimida_norrisi:0.0281679995)95:0.0054152364)100:0.0134224058)91:0.0054343361)74:0.0040085815)68:0.0032391327,(((((Doriprismatica_atromarginata:0.0000028559,Doriprismatica_tibboeli:0.0000020133)100:0.0555044804,(((Doriprismatica_marinae:0.0048220083,Doriprismatica_rossi:0.0029442355)100:0.0050689290,Doriprismatica_sibogae:0.0079784875)99:0.0046192401,Doriprismatica_paladentata:0.0144906016)99:0.0027270446)93:0.0044412739,Doriprismatica_stellata:0.0100407276)99:0.0143125734,Doriprismatica_balut:0.0147842326)100:0.0244661275,((Goniobranchus_albonares:0.0428305877,((((Goniobranchus_collingwoodi:0.0203895397,(Goniobranchus_decorus:0.0118012376,Goniobranchus_setoensis:0.0068343105)100:0.0235522524)85:0.0058271213,Goniobranchus_fidelis:0.0350557619)29:0.0055958432,(Goniobranchus_geminus:0.0061043766,Goniobranchus_kuniei:0.0092731539)100:0.0278041163)38:0.0039684255,Goniobranchus_cavae:0.0305480579)80:0.0096182931)50:0.0020497790,(((((Goniobranchus_albopustulosus:0.0016817796,Goniobranchus_rufomaculatus:0.0017168934)100:0.0195895852,(((Goniobranchus_alderi:0.0000026710,Goniobranchus_reticulatus:0.0019172589)100:0.0006294804,Goniobranchus_tinctorius:0.0019641332)100:0.0076812391,Goniobranchus_splendidus:0.0107543546)100:0.0097174898)99:0.0049860578,(Goniobranchus_tasmaniensis:0.0100781102,Goniobranchus_epicurius:0.0089357183)100:0.0076812990)67:0.0011620188,((((Goniobranchus_daphne:0.0050491552,Goniobranchus_fabulus:0.0064841463)100:0.0046298739,(Goniobranchus_preciosus:0.0121437845,Goniobranchus_sinensis:0.0075012105)100:0.0043771620)99:0.0026730444,(Goniobranchus_verrieri:0.0217649801,Goniobranchus_rubrocornutus:0.0197181907)76:0.0014100663)100:0.0121079293,(Goniobranchus_hunterae:0.0000025219,Goniobranchus_woodwardae:0.0106890885)100:0.0244832063)90:0.0022688848)72:0.0037702516,Goniobranchus_heatherae:0.0245432749)77:0.0044731424)97:0.0052612335)59:0.0054778544)45:0.0025652433,((((((Ceratosoma_amoenum:0.0394191184,Ceratosoma_brevicaudatum:0.0355016632)99:0.0101991929,(((Ceratosoma_gracillimum:0.0107134447,Ceratosoma_trilobatum:0.0130395904)99:0.0078612387,Ceratosoma_tenue:0.0479055664)95:0.0088590707,Ceratosoma_ingozi:0.0268925272)94:0.0071629796)94:0.0085465061,(((((((((((Felimare_acriba:0.0000020133,(Felimare_bayeri:0.0028281295,Felimare_marci:0.0049078810)67:0.0000022839)98:0.0054460444,(Felimare_picta:0.0056556604,Felimare_tema:0.0004142732)99:0.0120984812)76:0.0006314747,Felimare_juliae:0.0109590286)79:0.0022008781,(Felimare_lajensis:0.0053752258,Felimare_zebra:0.0022830190)96:0.0056454737)95:0.0091352936,Neptunazurea_francoisae:0.1167013508)46:0.0066501544,(Felimare_agassizii:0.0278492397,(Felimare_californiensis:0.0031889515,Felimare_sechurana:0.0074056286)90:0.0081065359)74:0.0024834496)67:0.0118436198,((Felimare_bilineata:0.0096799558,Felimare_aurantimaculata:0.0233718394)100:0.0053249115,Felimare_pinna:0.0377965788)99:0.0109270324)47:0.0069806895,(((Felimare_cantabrica:0.0353721262,Felimare_villafranca:0.0242601377)99:0.0138648581,Felimare_tricolor:0.0226305061)99:0.0045314132,Felimare_fontandraui:0.0413009751)87:0.0028165889)63:0.0040550758,Felimare_ruthae:0.0450174167)71:0.0104683978,(Neptunazurea_kempfi:0.0385457036,Neptunazurea_porterae:0.0379828355)87:0.0108130020)77:0.0091081737,(((((((((Hypselodoris_alburtuqali:0.0185947125,((Hypselodoris_decorata:0.0000025658,Hypselodoris_juniperae:0.0000024985)98:0.0146395596,Hypselodoris_maculosa:0.0191278530)99:0.0055338917)99:0.0043652608,(Hypselodoris_emma:0.0113125056,(Hypselodoris_maridadilus:0.0037972884,Hypselodoris_whitei:0.0039782409)100:0.0152921037)100:0.0097415646)80:0.0048268669,Hypselodoris_purpureomaculosa:0.0170185015)100:0.0123971916,(((Hypselodoris_godeffroyana:0.0058577948,Hypselodoris_imperialis:0.0026233169)100:0.0207536183,(Hypselodoris_pulchella:0.0019368753,Hypselodoris_tryoni:0.0037172266)100:0.0339815735)100:0.0239208591,Hypselodoris_yarae:0.0262884054)72:0.0000028892)100:0.0121315142,((((Hypselodoris_bennetti:0.0232074631,((Hypselodoris_katherinae:0.0156741377,Hypselodoris_paradisa:0.0213707365)100:0.0122721481,Hypselodoris_skyleri:0.0226412380)100:0.0094272030)100:0.0047593235,((Hypselodoris_bertschi:0.0190240999,Hypselodoris_rudmani:0.0248229564)97:0.0051096450,Hypselodoris_maritima:0.0152450002)100:0.0182760526)95:0.0060885002,((((Hypselodoris_bollandi:0.0083064257,Hypselodoris_ghardaqana:0.0080895100)100:0.0107135391,Hypselodoris_nigrolineata:0.0215698495)100:0.0057124167,(Hypselodoris_capensis:0.0022311061,Hypselodoris_carnea:0.0023834919)100:0.0106858350)100:0.0044010865,(((Hypselodoris_infucata:0.0027532934,Hypselodoris_saintvincentius:0.0043777825)100:0.0014302513,Hypselodoris_festiva:0.0097454388)100:0.0013483330,Hypselodoris_obscura:0.0025749521)100:0.0140751241)98:0.0031682122)93:0.0008983622,((Hypselodoris_kaname:0.0023284650,Hypselodoris_paulinae:0.0035482103)100:0.0316801133,Hypselodoris_perii:0.0190215576)99:0.0062881141)100:0.0044342008)95:0.0033655925,(((((Hypselodoris_apolegma:0.0080831177,Hypselodoris_brycei:0.0080766271)100:0.0018749132,(Hypselodoris_bullockii:0.0032555253,Hypselodoris_melanesica:0.0020844327)100:0.0024229183)100:0.0074793004,Hypselodoris_variobranchia:0.0100244735)100:0.0050144399,Hypselodoris_violacea:0.0129760663)100:0.0234381157,Hypselodoris_rositoi:0.0203702223)100:0.0181684050)94:0.0005363284,(((Hypselodoris_confetti:0.0019846203,Hypselodoris_nigrostriata:0.0067249007)100:0.0093371883,(Hypselodoris_roo:0.0102932405,Hypselodoris_zephyra:0.0046425496)100:0.0075260621)100:0.0210478933,((((Hypselodoris_iba:0.0123226908,Hypselodoris_reidi:0.0093029751)100:0.0041556587,Hypselodoris_jacksoni:0.0181922826)100:0.0065563443,(Hypselodoris_krakatoa:0.0026584069,(Hypselodoris_regina:0.0026496543,Hypselodoris_cerisae:0.0100081853)100:0.0029813274)100:0.0039131220)100:0.0227405972,Hypselodoris_lacuna:0.0492967290)92:0.0049786615)99:0.0091573021)100:0.0104539128,(((Thorunna_australis:0.0077769692,Thorunna_kahuna:0.0034604002)100:0.0452590737,Thorunna_perplexa:0.0463803686)97:0.0044250647,(Thorunna_daniellae:0.0493618091,((Thorunna_florens:0.0035971577,Thorunna_furtiva:0.0055176071)97:0.0134141539,((Thorunna_halourga:0.0116425771,(Thorunna_montrouzieri:0.0034730116,Thorunna_purpuropedis:0.0000020133)100:0.0121614172)98:0.0100062735,Thorunna_punicea:0.0489028982)88:0.0030711071)92:0.0026853115)100:0.0117513776)100:0.0136200901)98:0.0064797137,((Mexichromis_antonii:0.0544678745,((Mexichromis_aurora:0.0039304050,Mexichromis_trilineata:0.0051029667)100:0.0265602312,((Mexichromis_festiva:0.0167139671,Mexichromis_macropus:0.0220015180)70:0.0014601698,(Mexichromis_mariei:0.0221489639,Mexichromis_multituberculata:0.0311618377)100:0.0073823006)100:0.0324360448)100:0.0207989859)100:0.0049107209,(((Mexichromis_lemniscata:0.0201083051,Mexichromis_pusilla:0.0310158653)100:0.0357502696,Mexichromis_similaris:0.0098018887)100:0.0167278449,(Verconia_alboannulata:0.0157388108,(Verconia_purpurea:0.0000020739,Verconia_varians:0.0704173165)100:0.0098190930)100:0.0167091542)99:0.0172442163)99:0.0061679559)100:0.0032962555)93:0.0079251263)93:0.0042816086,(Miamira_alleni:0.0198294549,((Miamira_magnifica:0.0224693179,Miamira_sinuata:0.0315216790)99:0.0114145250,(Miamira_miamirana:0.0097785296,Miamira_striata:0.0018215516)100:0.0189737775)85:0.0009534611)100:0.0300654361)93:0.0069545049,(Goniobranchus_aureopurpureus:0.0611147326,((((Goniobranchus_geometricus:0.0264955313,((Goniobranchus_vibratus:0.0000026902,Goniobranchus_conchyliatus:0.0034073834)100:0.0101780172,Goniobranchus_annulatus:0.0037835788)100:0.0089319805)100:0.0050306546,(Goniobranchus_hintuanensis:0.0092403199,Goniobranchus_leopardus:0.0137443933)100:0.0095305943)98:0.0060230736,Goniobranchus_roboi:0.0576491944)91:0.0017631295,Goniobranchus_coi:0.0187853077)99:0.0114392887)94:0.0057370375)78:0.0061724001,((Chromodoris_alternata:0.0747627433,(Goniobranchus_loringi:0.0045057361,Goniobranchus_thompsoni:0.0019276388)100:0.0223454957)99:0.0289923177,(((Tyrinna_delicata:0.0504140748,Tyrinna_evelinae:0.0330647710)99:0.0168799981,Cadlina_laevis:0.1266047898)73:0.0101580115,(((Verconia_haliclona:0.0123814933,Verconia_verconis:0.0158835247)100:0.0058465795,(Verconia_laboutei:0.0218246734,((Verconia_protea:0.0261410688,(Verconia_simplex:0.0047976246,Verconia_nivalis:0.0075009343)99:0.0018092713)99:0.0118764520,Verconia_romeri:0.0104819791)87:0.0042683379)85:0.0055846675)100:0.0292458530,(Verconia_norba:0.0604318342,Actinocyclus_verrucosus:0.1435835111)90:0.0382401398)55:0.0085616226)57:0.0022139190)79:0.0024010108)60:0.0026602022)66:0.0057156682,((Diversidoris_crocea:0.0475565945,Diversidoris_flava:0.0504382119)96:0.0179669904,Doriprismatica_kulonba:0.0430181730)49:0.0061887116)78:0.0134719190,(((((Glossodoris_acosti:0.0034579540,Glossodoris_cincta:0.0029042620)100:0.0080775360,Glossodoris_vespa:0.0159158272)100:0.0074966120,Glossodoris_andersonae:0.0203530830)100:0.0078649432,Glossodoris_bonwanga:0.0131045766)100:0.0117511422,Glossodoris_hikuerensis:0.0236160987)100:0.0111505992)78:0.0070515780,(Glossodoris_buko:0.0135668077,Glossodoris_pallida:0.0166055769)100:0.0097969529)77:0.0047273710,Glossodoris_angasi:0.0183953614)76:0.0288001507,Glossodoris_rufomarginata:0.0000020783,Aplysia_parvula:0.9129296428);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 18:18:53 2026
+Total CPU time used: 1174.406317 seconds (0h:19m:34s)
+Total wall-clock time used: 1202.869296 seconds (0h:20m:2s)
+

@@ -1,0 +1,700 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 136 taxa with 5 partitions and 5007 total sites (33.845% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	83	470	392	347	74	74	16S.fasta
+   2	DNA	66	1716	640	456	1024	1024	18S.fasta
+   3	DNA	88	1320	446	284	894	894	28S.fasta
+   4	DNA	132	1159	682	509	577	577	COI.fasta
+   5	DNA	85	342	167	115	207	207	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2+F+R4:16S.fasta,TN+I+R2:18S.fasta,TIM3+F+R3:28S.fasta,GTR+F+I+R6:COI.fasta,TIM2+I+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2+F+R4        -12232.489   24490.978 + 3.03e-314   24491.776 + 3.23e-314   24544.963 + 1.48e-323
+   2  TN+I+R2          -11702.341   23416.681 + 3.03e-314   23416.731 + 3.23e-314   23449.368 + 1.48e-323
+   3  TIM3+F+R3         -7705.785   15433.570 + 3.03e-314   15433.772 + 3.23e-314   15490.609 + 1.48e-323
+   4  GTR+F+I+R6       -34853.221   69746.443 + 3.03e-314   69747.181 + 3.23e-314   69847.549 + 1.48e-323
+   5  TIM2+I+G4         -3492.985    6997.969 + 3.03e-314    6998.220 + 3.23e-314    7020.978 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F+R4      1.7335  TIM2{3.05268,4.10178,11.1139}+F{0.390474,0.14507,0.125429,0.339027}+R4{0.454821,0.108395,0.249529,0.63714,0.194331,1.87427,0.101319,4.21921}
+   2  TN+F+I+R2      0.2494  TN{2.21533,3.85984}+F{0.246,0.231834,0.280352,0.241814}+I{0.448273}+R2{0.446411,1.10719,0.105316,4.80211}
+   3  TIM3+F+R3      0.2363  TIM3{0.621251,1.79993,3.22357}+F{0.232376,0.267343,0.313662,0.186618}+R3{0.765608,0.26753,0.208492,2.82995,0.0259,7.92112}
+   4  GTR+F+I+R6     2.8645  GTR{0.194253,13.8308,1.41022,0.819188,6.98399}+F{0.22957,0.12968,0.226042,0.414708}+I{0.41804}+R6{0.173768,0.0435232,0.0816263,0.337877,0.116721,0.984115,0.103162,2.06114,0.0747239,3.96676,0.0319587,10.6684}
+   5  TIM2+F+I+G4    0.3871  TIM2{2.05314,5.51456,10.9419}+F{0.274217,0.259829,0.24179,0.224164}+I{0.545906}+G4{1.45927}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -69930.9962 (s.e. 1666.9627)
+Unconstrained log-likelihood (without tree): -25164.8719
+Number of free parameters (#branches + #model parameters): 330
+Akaike information criterion (AIC) score: 140521.9925
+Corrected Akaike information criterion (AICc) score: 140568.7119
+Bayesian information criterion (BIC) score: 142673.1279
+
+Marginal log-likelihood of the tree: -74095.0811
+Marginal Akaike information criterion (mAIC) score: 148850.1621
+
+Total tree length (sum of branch lengths): 8.0157
+Sum of internal branch lengths: 2.7004 (33.6884% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Leucauge_argyra' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                          +--Carpathonesticus_hungaricus
+                                       +--| (99)
+                                       |  +--Carpathonesticus_spelaeus
+                                    +--| (79)
+                                    |  |  +--Carpathonesticus_racovitzai
+                                    |  +**| (88)
+                                    |     +**Carpathonesticus_fodinarum
+                                 +--| (78)
+                                 |  +--Carpathonesticus_biroi
+                              +--| (75)
+                              |  |  +--Carpathonesticus_lotriensis
+                              |  +--| (100)
+                              |     +--Carpathonesticus_simoni
+                           +--| (100)
+                           |  +--Carpathonesticus_puteorum
+                        +--| (100)
+                        |  +--Nesticus_cellulanus
+                     +--| (100)
+                     |  |     +--Kryptonesticus_eremita
+                     |  |  +--| (100)
+                     |  |  |  +--Kryptonesticus_henderickxi
+                     |  +--| (100)
+                     |     +--Kryptonesticus_dimensis
+                  +--| (94)
+                  |  |        +--Domitius_baeticus
+                  |  |     +--| (92)
+                  |  |     |  |  +--Domitius_menozzii
+                  |  |     |  +--| (99)
+                  |  |     |     +--Domitius_luquei
+                  |  |  +--| (99)
+                  |  |  |  +--Domitius_lusitanicus
+                  |  +--| (100)
+                  |     +----Domitius_sbordonii
+               +--| (98)
+               |  |              +--Cyclocarcina_floronoides
+               |  |           +--| (99)
+               |  |           |  +--Nesticus_gondai
+               |  |        +--| (71)
+               |  |        |  |  +--Nesticus_longiscapus
+               |  |        |  +--| (77)
+               |  |        |     +--Nesticus_shinkaii
+               |  |     +--| (89)
+               |  |     |  |        +--Nesticus_anagamianus
+               |  |     |  |     +--| (100)
+               |  |     |  |     |  +--Nesticus_tosa
+               |  |     |  |  +--| (99)
+               |  |     |  |  |  |  +--Nesticus_rakanus
+               |  |     |  |  |  +--| (98)
+               |  |     |  |  |     +--Nesticus_zenjoensis
+               |  |     |  +--| (95)
+               |  |     |     +--Nesticus_sonei
+               |  |  +--| (96)
+               |  |  |  |        +--Nesticus_coreanus
+               |  |  |  |     +--| (100)
+               |  |  |  |     |  +--Nesticus_kyongkeomsanensis
+               |  |  |  |  +--| (93)
+               |  |  |  |  |  +--Nesticus_latiscapus
+               |  |  |  +--| (88)
+               |  |  |     +--Nesticus_kosodensis
+               |  +--| (97)
+               |     |                                                               +--Nesticus_carolinensis
+               |     |                                                            +--| (99)
+               |     |                                                            |  +--Nesticus_mimus
+               |     |                                                         +--| (50)
+               |     |                                                         |  +--Nesticus_barrowsi
+               |     |                                                      +--| (33)
+               |     |                                                      |  |  +--Nesticus_brimleyi
+               |     |                                                      |  +--| (100)
+               |     |                                                      |     |  +--Nesticus_crosbyi
+               |     |                                                      |     +--| (75)
+               |     |                                                      |        +--Nesticus_gertschi
+               |     |                                                   +--| (57)
+               |     |                                                   |  +--Nesticus_nasicus
+               |     |                                                +--| (59)
+               |     |                                                |  |     +--Nesticus_dilutus
+               |     |                                                |  |  +--| (100)
+               |     |                                                |  |  |  +--Nesticus_tennesseensis
+               |     |                                                |  +--| (97)
+               |     |                                                |     +--Nesticus_paynei
+               |     |                                             +--| (70)
+               |     |                                             |  |              +--Nesticus_archeri
+               |     |                                             |  |           +--| (100)
+               |     |                                             |  |           |  +--Nesticus_pecki
+               |     |                                             |  |        +--| (88)
+               |     |                                             |  |        |  |  +--Nesticus_stygius
+               |     |                                             |  |        |  +--| (88)
+               |     |                                             |  |        |     +--Nesticus_nahuanus
+               |     |                                             |  |     +--| (77)
+               |     |                                             |  |     |  +--Nesticus_furtivus
+               |     |                                             |  |  +--| (76)
+               |     |                                             |  |  |  |  +--Nesticus_barri
+               |     |                                             |  |  |  +--| (88)
+               |     |                                             |  |  |     +--Nesticus_georgia
+               |     |                                             |  +--| (49)
+               |     |                                             |     |                 +--Nesticus_bishopi
+               |     |                                             |     |              +--| (100)
+               |     |                                             |     |              |  +--Nesticus_stupkai
+               |     |                                             |     |           +--| (100)
+               |     |                                             |     |           |  +--Nesticus_sheari
+               |     |                                             |     |        +--| (96)
+               |     |                                             |     |        |  +------Nesticus_dellingeri
+               |     |                                             |     |     +--| (99)
+               |     |                                             |     |     |  +--Nesticus_reclusus
+               |     |                                             |     |  +--| (62)
+               |     |                                             |     |  |  +--Nesticus_carteri
+               |     |                                             |     +--| (81)
+               |     |                                             |        +--Nesticus_jonesi
+               |     |  +------------------------------------------| (94)
+               |     |  |                                          +--Nesticus_silvanus
+               |     +--| (76)
+               |        +--Nesticus_holsingeri
+            +--| (87)
+            |  +------Eidmannella_pallida
+         +--| (63)
+         |  |     +--Speleoticus_navicellatus
+         |  |  +--| (99)
+         |  |  |  +--Speleoticus_uenoi
+         |  +--| (95)
+         |     |        +--Pseudonesticus_dafangensis
+         |     |     +--| (100)
+         |     |     |  +--Pseudonesticus_wumengensis
+         |     |  +--| (100)
+         |     |  |  +--Pseudonesticus_spinosus
+         |     +--| (96)
+         |        |  +--Pseudonesticus_miao
+         |        +--| (99)
+         |           +--Pseudonesticus_ziyunensis
+      +--| (97)
+      |  |                        +--Howaia_apiculata
+      |  |                     +--| (100)
+      |  |                     |  |        +--Howaia_fuliangensis
+      |  |                     |  |     +--| (100)
+      |  |                     |  |     |  +--Howaia_huomachongensis
+      |  |                     |  |  +--| (94)
+      |  |                     |  |  |  +--Howaia_yanbeiensis
+      |  |                     |  +--| (99)
+      |  |                     |     +--Howaia_wanzaiensis
+      |  |              +------| (100)
+      |  |              |      +--Howaia_mogera
+      |  |           +--| (99)
+      |  |           |  |                    +--Nesticella_arcuata
+      |  |           |  |                 +--| (67)
+      |  |           |  |                 |  +--Nesticella_terrestris
+      |  |           |  |              +--| (51)
+      |  |           |  |              |  +--Nesticella_silvicola
+      |  |           |  |           +--| (89)
+      |  |           |  |           |  |                 +--Nesticella_baiseensis
+      |  |           |  |           |  |              +--| (100)
+      |  |           |  |           |  |              |  +--Nesticella_songi
+      |  |           |  |           |  |           +--| (100)
+      |  |           |  |           |  |           |  |  +--Nesticella_nandanensis
+      |  |           |  |           |  |           |  +--| (95)
+      |  |           |  |           |  |           |     |  +--Nesticella_verticalis
+      |  |           |  |           |  |           |     +--| (100)
+      |  |           |  |           |  |           |        +--Nesticella_yao
+      |  |           |  |           |  |        +--| (79)
+      |  |           |  |           |  |        |  +--Nesticella_robusta
+      |  |           |  |           |  |     +--| (81)
+      |  |           |  |           |  |     |  |     +--Nesticella_caeca
+      |  |           |  |           |  |     |  |  +--| (95)
+      |  |           |  |           |  |     |  |  |  |  +--Nesticella_gazuida
+      |  |           |  |           |  |     |  |  |  +--| (100)
+      |  |           |  |           |  |     |  |  |     +--Nesticella_semicircularis
+      |  |           |  |           |  |     |  +--| (100)
+      |  |           |  |           |  |     |     +--Nesticella_sanchaheensis
+      |  |           |  |           |  |  +--| (95)
+      |  |           |  |           |  |  |  |     +--Nesticella_chongqing
+      |  |           |  |           |  |  |  |  +--| (100)
+      |  |           |  |           |  |  |  |  |  +--Nesticella_odonta
+      |  |           |  |           |  |  |  +--| (100)
+      |  |           |  |           |  |  |     +--Nesticella_insulana
+      |  |           |  |           |  +--| (51)
+      |  |           |  |           |     |     +--Nesticella_falcata
+      |  |           |  |           |     |  +--| (100)
+      |  |           |  |           |     |  |  +--Nesticella_liuzhaiensis
+      |  |           |  |           |     +--| (100)
+      |  |           |  |           |        +--Nesticella_qiongensis
+      |  |           |  |        +--| (81)
+      |  |           |  |        |  +----Nesticella_hongheensis
+      |  |           |  |     +--| (83)
+      |  |           |  |     |  |  +--Nesticella_dazhuangensis
+      |  |           |  |     |  +--| (100)
+      |  |           |  |     |     +--Nesticella_jingpo
+      |  |           |  |  +--| (97)
+      |  |           |  |  |  |        +--Nesticella_gracilenta
+      |  |           |  |  |  |     +--| (100)
+      |  |           |  |  |  |     |  +--Nesticella_shanlinensis
+      |  |           |  |  |  |  +--| (100)
+      |  |           |  |  |  |  |  +--Nesticella_qiaoqiensis
+      |  |           |  |  |  +--| (100)
+      |  |           |  |  |     +--Nesticella_xixia
+      |  |           |  +--| (89)
+      |  |           |     |  +-----Nesticella_phami
+      |  |           |     +--| (97)
+      |  |           |        |  +--Nesticella_sumatrana
+      |  |           |        +--| (99)
+      |  |           |           +--Nesticella_okinawaensis
+      |  |        +--| (100)
+      |  |        |  |     +--Nesticella_brevipes
+      |  |        |  |  +--| (100)
+      |  |        |  |  |  +--Nesticella_quelpartensis
+      |  |        |  +--| (100)
+      |  |        |     |  +--Nesticella_kaohsiungensis
+      |  |        |     +--| (77)
+      |  |        |        +--Nesticella_occulta
+      |  |     +--| (100)
+      |  |     |  |                 +--Nesticella_aelleni
+      |  |     |  |              +--| (99)
+      |  |     |  |              |  |     +--Nesticella_baobab
+      |  |     |  |              |  |  +--| (100)
+      |  |     |  |              |  |  |  +--Nesticella_griswoldi
+      |  |     |  |              |  +--| (100)
+      |  |     |  |              |     +--Nesticella_vanlang
+      |  |     |  |           +--| (100)
+      |  |     |  |           |  +--Nesticella_beccus
+      |  |     |  |        +--| (76)
+      |  |     |  |        |  +--Nesticella_sulawesi
+      |  |     |  |     +--| (66)
+      |  |     |  |     |  |     +--Nesticella_connectens
+      |  |     |  |     |  |  +--| (100)
+      |  |     |  |     |  |  |  +--Nesticella_laotica
+      |  |     |  |     |  +--| (98)
+      |  |     |  |     |     |  +--Nesticella_nepalensis
+      |  |     |  |     |     +--| (99)
+      |  |     |  |     |        +--Nesticella_tibetana
+      |  |     |  |  +--| (100)
+      |  |     |  |  |  |  +--Nesticella_potala
+      |  |     |  |  |  +--| (80)
+      |  |     |  |  |     +--Nesticella_zhiyuani
+      |  |     |  +--| (98)
+      |  |     |     |  +--Nesticella_gongshanensis
+      |  |     |     +--| (100)
+      |  |     |        +--Nesticella_yui
+      |  |  +--| (100)
+      |  |  |  +-----Wraios_longiembolus
+      |  +--| (69)
+      |     |        +--Aituaria_borutzkyi
+      |     |     +--| (100)
+      |     |     |  +--Aituaria_eriashvilii
+      |     |  +--| (56)
+      |     |  |  +--Aituaria_pontica
+      |     +--| (100)
+      |        |  +--Daginesticus_dzhamirzoevi
+      |        +--| (100)
+      |           +--Daginesticus_mamajevae
+   +--| (100)
+   |  |     +--Typhlonesticus_absoloni
+   |  |  +--| (81)
+   |  |  |  |  +--Typhlonesticus_idriacus
+   |  |  |  +--| (73)
+   |  |  |     +--Typhlonesticus_santinellii
+   |  +--| (100)
+   |     |  +**Typhlonesticus_angelicus
+   |     +--| (99)
+   |        +**Typhlonesticus_morisii
++--| (72)
+|  +--------------Alaranea_merina
+|
+|           +------Chileotaxus_sans
+|        +--| (88)
+|        |  +---------Gaucelmus_augustinus
+|     +--| (88)
+|     |  +------Araneus_diadematus
+|  +--| (95)
+|  |  +---------------Epeirotypus_chavarria
++--| (97)
+|  |    +-----Lepthyphantes_minutus
+|  +----| (100)
+|       +----Canarionesticus_quadridentatus
+|
++-------Leucauge_argyra
+
+Tree in newick format:
+
+(((((((((((((((Carpathonesticus_hungaricus:0.0041601173,Carpathonesticus_spelaeus:0.0034184338)99:0.0044987764,(Carpathonesticus_racovitzai:0.0022209983,Carpathonesticus_fodinarum:0.0000010048)88:0.0000020303)79:0.0032481409,Carpathonesticus_biroi:0.0134624552)78:0.0033484236,(Carpathonesticus_lotriensis:0.0128212728,Carpathonesticus_simoni:0.0084917967)100:0.0107725429)75:0.0022670115,Carpathonesticus_puteorum:0.0238705753)100:0.0184791716,Nesticus_cellulanus:0.0297917375)100:0.0181427618,((Kryptonesticus_eremita:0.0153269689,Kryptonesticus_henderickxi:0.0495867068)100:0.0203480587,Kryptonesticus_dimensis:0.0256443919)100:0.0063146859)100:0.0355451657,(((Domitius_baeticus:0.0513659780,(Domitius_menozzii:0.0554075627,Domitius_luquei:0.0574290364)99:0.0132989669)92:0.0063887080,Domitius_lusitanicus:0.0542860732)99:0.0152518600,Domitius_sbordonii:0.0990000487)100:0.0195218449)94:0.0054915109,(((((Cyclocarcina_floronoides:0.0118410017,Nesticus_gondai:0.0096946629)99:0.0067973345,(Nesticus_longiscapus:0.0371069524,Nesticus_shinkaii:0.0151998919)77:0.0089436978)71:0.0027857849,(((Nesticus_anagamianus:0.0054042207,Nesticus_tosa:0.0079546252)100:0.0285345682,(Nesticus_rakanus:0.0297508909,Nesticus_zenjoensis:0.0216909202)98:0.0041183924)99:0.0039298418,Nesticus_sonei:0.0377088158)95:0.0100714306)89:0.0036237333,(((Nesticus_coreanus:0.0050216179,Nesticus_kyongkeomsanensis:0.0143056483)100:0.0372508583,Nesticus_latiscapus:0.0284534960)93:0.0018353117,Nesticus_kosodensis:0.0380417605)88:0.0068316614)96:0.0265612880,((((((((Nesticus_carolinensis:0.0170861616,Nesticus_mimus:0.0168128728)99:0.0067029147,Nesticus_barrowsi:0.0419591973)50:0.0024653921,(Nesticus_brimleyi:0.0159586341,(Nesticus_crosbyi:0.0098864296,Nesticus_gertschi:0.0088365832)75:0.0068095135)100:0.0157865176)33:0.0008519805,Nesticus_nasicus:0.0272070447)57:0.0021104692,((Nesticus_dilutus:0.0168252206,Nesticus_tennesseensis:0.0137712028)100:0.0235966495,Nesticus_paynei:0.0215060852)97:0.0091084648)59:0.0029746451,(((((Nesticus_archeri:0.0461553103,Nesticus_pecki:0.0262043674)100:0.0113968823,(Nesticus_stygius:0.0577723101,Nesticus_nahuanus:0.0641288357)88:0.0110042974)88:0.0255832597,Nesticus_furtivus:0.0156219606)77:0.0058262561,(Nesticus_barri:0.0207660439,Nesticus_georgia:0.0369287318)88:0.0025937813)76:0.0032920833,((((((Nesticus_bishopi:0.0180012533,Nesticus_stupkai:0.0159801657)100:0.0042748659,Nesticus_sheari:0.0230530403)100:0.0048781253,Nesticus_dellingeri:0.1415850210)96:0.0012346143,Nesticus_reclusus:0.0200837123)99:0.0055503692,Nesticus_carteri:0.0217871584)62:0.0046662324,Nesticus_jonesi:0.0242105152)81:0.0061038603)49:0.0025766568)70:0.0153864249,Nesticus_silvanus:0.0092512600)94:0.7896710399,Nesticus_holsingeri:0.0368630470)76:0.0043424982)97:0.0115678211)98:0.0110442341,Eidmannella_pallida:0.1296931830)87:0.0047824290,((Speleoticus_navicellatus:0.0577378241,Speleoticus_uenoi:0.0355622121)99:0.0137450920,(((Pseudonesticus_dafangensis:0.0052146530,Pseudonesticus_wumengensis:0.0019272604)100:0.0307559780,Pseudonesticus_spinosus:0.0043549653)100:0.0608696265,(Pseudonesticus_miao:0.0549836912,Pseudonesticus_ziyunensis:0.0533214045)99:0.0262175639)96:0.0165140755)95:0.0105195905)63:0.0045815464,(((((((Howaia_apiculata:0.0157479363,(((Howaia_fuliangensis:0.0093202738,Howaia_huomachongensis:0.0110596423)100:0.0059686042,Howaia_yanbeiensis:0.0132899880)94:0.0060757151,Howaia_wanzaiensis:0.0251060067)99:0.0058339506)100:0.0102169528,Howaia_mogera:0.0224761494)100:0.1346227461,(((((((Nesticella_arcuata:0.0522427540,Nesticella_terrestris:0.0251938881)67:0.0025856990,Nesticella_silvicola:0.0591490545)51:0.0061392107,((((((Nesticella_baiseensis:0.0124028682,Nesticella_songi:0.0120084960)100:0.0075819029,(Nesticella_nandanensis:0.0137709075,(Nesticella_verticalis:0.0122581814,Nesticella_yao:0.0151288666)100:0.0059068949)95:0.0052026212)100:0.0184204615,Nesticella_robusta:0.0503024819)79:0.0035957773,((Nesticella_caeca:0.0110790867,(Nesticella_gazuida:0.0159763390,Nesticella_semicircularis:0.0125498286)100:0.0049212011)95:0.0045001233,Nesticella_sanchaheensis:0.0173548204)100:0.0263789167)81:0.0035914025,((Nesticella_chongqing:0.0101032357,Nesticella_odonta:0.0092143098)100:0.0128248745,Nesticella_insulana:0.0373021003)100:0.0118384291)95:0.0157640305,((Nesticella_falcata:0.0267880392,Nesticella_liuzhaiensis:0.0302149875)100:0.0195984001,Nesticella_qiongensis:0.0495823337)100:0.0393403943)51:0.0054275756)89:0.0065072410,Nesticella_hongheensis:0.0913305501)81:0.0023242176,(Nesticella_dazhuangensis:0.0134536345,Nesticella_jingpo:0.0230666728)100:0.0624175315)83:0.0039090848,(((Nesticella_gracilenta:0.0128515955,Nesticella_shanlinensis:0.0097307347)100:0.0064564799,Nesticella_qiaoqiensis:0.0093521369)100:0.0158906321,Nesticella_xixia:0.0375125539)100:0.0330517551)97:0.0107543952,(Nesticella_phami:0.1163919553,(Nesticella_sumatrana:0.0674407142,Nesticella_okinawaensis:0.0475944551)99:0.0257459864)97:0.0185612232)89:0.0050779995)99:0.0063055781,((Nesticella_brevipes:0.0432744554,Nesticella_quelpartensis:0.0305634830)100:0.0318738062,(Nesticella_kaohsiungensis:0.0178879781,Nesticella_occulta:0.0464556068)77:0.0072318163)100:0.0337921303)100:0.0102456583,((((((Nesticella_aelleni:0.0300055339,((Nesticella_baobab:0.0199145060,Nesticella_griswoldi:0.0164255952)100:0.0104993680,Nesticella_vanlang:0.0242873107)100:0.0094580176)99:0.0087615511,Nesticella_beccus:0.0407840266)100:0.0135201523,Nesticella_sulawesi:0.0476293120)76:0.0060975158,((Nesticella_connectens:0.0189441069,Nesticella_laotica:0.0334784866)100:0.0211929854,(Nesticella_nepalensis:0.0328997916,Nesticella_tibetana:0.0355304184)99:0.0090408507)98:0.0063642677)66:0.0040478095,(Nesticella_potala:0.0353745509,Nesticella_zhiyuani:0.0450709150)80:0.0125104224)100:0.0142517959,(Nesticella_gongshanensis:0.0284348190,Nesticella_yui:0.0333023338)100:0.0323350559)98:0.0075398589)100:0.0339345187,Wraios_longiembolus:0.1214440034)100:0.0267342848,(((Aituaria_borutzkyi:0.0333075634,Aituaria_eriashvilii:0.0383300941)100:0.0157336635,Aituaria_pontica:0.0529377486)56:0.0014737519,(Daginesticus_dzhamirzoevi:0.0429791618,Daginesticus_mamajevae:0.0507678612)100:0.0226249444)100:0.0179718207)69:0.0104621043)97:0.0167696232,((Typhlonesticus_absoloni:0.0360267724,(Typhlonesticus_idriacus:0.0208396353,Typhlonesticus_santinellii:0.0414258240)73:0.0029363759)81:0.0063042156,(Typhlonesticus_angelicus:0.0000024325,Typhlonesticus_morisii:0.0000010048)99:0.0262982548)100:0.0603651300)100:0.0452255357,Alaranea_merina:0.2847566368)72:0.0130194878,((((Chileotaxus_sans:0.1337546260,Gaucelmus_augustinus:0.1882326803)88:0.0212402446,Araneus_diadematus:0.1288679852)88:0.0102798569,Epeirotypus_chavarria:0.2921153764)95:0.0167222941,(Lepthyphantes_minutus:0.1227726067,Canarionesticus_quadridentatus:0.0949289448)100:0.0914097997)97:0.0114713253,Leucauge_argyra:0.1474493009);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -69930.997546
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                          +--Carpathonesticus_hungaricus
+                                       +--| (99)
+                                       |  +--Carpathonesticus_spelaeus
+                                    +--| (79)
+                                    |  |  +--Carpathonesticus_racovitzai
+                                    |  +--| (88)
+                                    |     +--Carpathonesticus_fodinarum
+                                 +--| (78)
+                                 |  +--Carpathonesticus_biroi
+                              +--| (75)
+                              |  |  +--Carpathonesticus_lotriensis
+                              |  +--| (100)
+                              |     +--Carpathonesticus_simoni
+                           +--| (100)
+                           |  +--Carpathonesticus_puteorum
+                        +--| (100)
+                        |  +--Nesticus_cellulanus
+                     +--| (100)
+                     |  |     +--Kryptonesticus_eremita
+                     |  |  +--| (100)
+                     |  |  |  +--Kryptonesticus_henderickxi
+                     |  +--| (100)
+                     |     +--Kryptonesticus_dimensis
+                  +--| (94)
+                  |  |        +--Domitius_baeticus
+                  |  |     +--| (92)
+                  |  |     |  |  +--Domitius_menozzii
+                  |  |     |  +--| (99)
+                  |  |     |     +--Domitius_luquei
+                  |  |  +--| (99)
+                  |  |  |  +--Domitius_lusitanicus
+                  |  +--| (100)
+                  |     +----Domitius_sbordonii
+               +--| (98)
+               |  |              +--Cyclocarcina_floronoides
+               |  |           +--| (99)
+               |  |           |  +--Nesticus_gondai
+               |  |        +--| (71)
+               |  |        |  |  +--Nesticus_longiscapus
+               |  |        |  +--| (77)
+               |  |        |     +--Nesticus_shinkaii
+               |  |     +--| (89)
+               |  |     |  |        +--Nesticus_anagamianus
+               |  |     |  |     +--| (100)
+               |  |     |  |     |  +--Nesticus_tosa
+               |  |     |  |  +--| (99)
+               |  |     |  |  |  |  +--Nesticus_rakanus
+               |  |     |  |  |  +--| (98)
+               |  |     |  |  |     +--Nesticus_zenjoensis
+               |  |     |  +--| (95)
+               |  |     |     +--Nesticus_sonei
+               |  |  +--| (96)
+               |  |  |  |        +--Nesticus_coreanus
+               |  |  |  |     +--| (100)
+               |  |  |  |     |  +--Nesticus_kyongkeomsanensis
+               |  |  |  |  +--| (93)
+               |  |  |  |  |  +--Nesticus_latiscapus
+               |  |  |  +--| (88)
+               |  |  |     +--Nesticus_kosodensis
+               |  +--| (97)
+               |     |                                                               +--Nesticus_carolinensis
+               |     |                                                            +--| (99)
+               |     |                                                            |  +--Nesticus_mimus
+               |     |                                                         +--| (50)
+               |     |                                                         |  +--Nesticus_barrowsi
+               |     |                                                      +--| (33)
+               |     |                                                      |  |  +--Nesticus_brimleyi
+               |     |                                                      |  +--| (100)
+               |     |                                                      |     |  +--Nesticus_crosbyi
+               |     |                                                      |     +--| (75)
+               |     |                                                      |        +--Nesticus_gertschi
+               |     |                                                   +--| (57)
+               |     |                                                   |  +--Nesticus_nasicus
+               |     |                                                +--| (59)
+               |     |                                                |  |     +--Nesticus_dilutus
+               |     |                                                |  |  +--| (100)
+               |     |                                                |  |  |  +--Nesticus_tennesseensis
+               |     |                                                |  +--| (97)
+               |     |                                                |     +--Nesticus_paynei
+               |     |                                             +--| (70)
+               |     |                                             |  |              +--Nesticus_archeri
+               |     |                                             |  |           +--| (100)
+               |     |                                             |  |           |  +--Nesticus_pecki
+               |     |                                             |  |        +--| (88)
+               |     |                                             |  |        |  |  +--Nesticus_stygius
+               |     |                                             |  |        |  +--| (88)
+               |     |                                             |  |        |     +--Nesticus_nahuanus
+               |     |                                             |  |     +--| (77)
+               |     |                                             |  |     |  +--Nesticus_furtivus
+               |     |                                             |  |  +--| (76)
+               |     |                                             |  |  |  |  +--Nesticus_barri
+               |     |                                             |  |  |  +--| (88)
+               |     |                                             |  |  |     +--Nesticus_georgia
+               |     |                                             |  +--| (49)
+               |     |                                             |     |                 +--Nesticus_bishopi
+               |     |                                             |     |              +--| (100)
+               |     |                                             |     |              |  +--Nesticus_stupkai
+               |     |                                             |     |           +--| (100)
+               |     |                                             |     |           |  +--Nesticus_sheari
+               |     |                                             |     |        +--| (96)
+               |     |                                             |     |        |  +------Nesticus_dellingeri
+               |     |                                             |     |     +--| (99)
+               |     |                                             |     |     |  +--Nesticus_reclusus
+               |     |                                             |     |  +--| (62)
+               |     |                                             |     |  |  +--Nesticus_carteri
+               |     |                                             |     +--| (81)
+               |     |                                             |        +--Nesticus_jonesi
+               |     |  +------------------------------------------| (94)
+               |     |  |                                          +--Nesticus_silvanus
+               |     +--| (76)
+               |        +--Nesticus_holsingeri
+            +--| (87)
+            |  +------Eidmannella_pallida
+         +--| (63)
+         |  |     +--Speleoticus_navicellatus
+         |  |  +--| (99)
+         |  |  |  +--Speleoticus_uenoi
+         |  +--| (95)
+         |     |        +--Pseudonesticus_dafangensis
+         |     |     +--| (100)
+         |     |     |  +--Pseudonesticus_wumengensis
+         |     |  +--| (100)
+         |     |  |  +--Pseudonesticus_spinosus
+         |     +--| (96)
+         |        |  +--Pseudonesticus_miao
+         |        +--| (99)
+         |           +--Pseudonesticus_ziyunensis
+      +--| (97)
+      |  |                        +--Howaia_apiculata
+      |  |                     +--| (100)
+      |  |                     |  |        +--Howaia_fuliangensis
+      |  |                     |  |     +--| (100)
+      |  |                     |  |     |  +--Howaia_huomachongensis
+      |  |                     |  |  +--| (94)
+      |  |                     |  |  |  +--Howaia_yanbeiensis
+      |  |                     |  +--| (99)
+      |  |                     |     +--Howaia_wanzaiensis
+      |  |              +------| (100)
+      |  |              |      +--Howaia_mogera
+      |  |           +--| (99)
+      |  |           |  |                    +--Nesticella_arcuata
+      |  |           |  |                 +--| (67)
+      |  |           |  |                 |  +--Nesticella_terrestris
+      |  |           |  |              +--| (51)
+      |  |           |  |              |  +--Nesticella_silvicola
+      |  |           |  |           +--| (89)
+      |  |           |  |           |  |                 +--Nesticella_baiseensis
+      |  |           |  |           |  |              +--| (100)
+      |  |           |  |           |  |              |  +--Nesticella_songi
+      |  |           |  |           |  |           +--| (100)
+      |  |           |  |           |  |           |  |  +--Nesticella_nandanensis
+      |  |           |  |           |  |           |  +--| (95)
+      |  |           |  |           |  |           |     |  +--Nesticella_verticalis
+      |  |           |  |           |  |           |     +--| (100)
+      |  |           |  |           |  |           |        +--Nesticella_yao
+      |  |           |  |           |  |        +--| (79)
+      |  |           |  |           |  |        |  +--Nesticella_robusta
+      |  |           |  |           |  |     +--| (81)
+      |  |           |  |           |  |     |  |     +--Nesticella_caeca
+      |  |           |  |           |  |     |  |  +--| (95)
+      |  |           |  |           |  |     |  |  |  |  +--Nesticella_gazuida
+      |  |           |  |           |  |     |  |  |  +--| (100)
+      |  |           |  |           |  |     |  |  |     +--Nesticella_semicircularis
+      |  |           |  |           |  |     |  +--| (100)
+      |  |           |  |           |  |     |     +--Nesticella_sanchaheensis
+      |  |           |  |           |  |  +--| (95)
+      |  |           |  |           |  |  |  |     +--Nesticella_chongqing
+      |  |           |  |           |  |  |  |  +--| (100)
+      |  |           |  |           |  |  |  |  |  +--Nesticella_odonta
+      |  |           |  |           |  |  |  +--| (100)
+      |  |           |  |           |  |  |     +--Nesticella_insulana
+      |  |           |  |           |  +--| (51)
+      |  |           |  |           |     |     +--Nesticella_falcata
+      |  |           |  |           |     |  +--| (100)
+      |  |           |  |           |     |  |  +--Nesticella_liuzhaiensis
+      |  |           |  |           |     +--| (100)
+      |  |           |  |           |        +--Nesticella_qiongensis
+      |  |           |  |        +--| (81)
+      |  |           |  |        |  +----Nesticella_hongheensis
+      |  |           |  |     +--| (83)
+      |  |           |  |     |  |  +--Nesticella_dazhuangensis
+      |  |           |  |     |  +--| (100)
+      |  |           |  |     |     +--Nesticella_jingpo
+      |  |           |  |  +--| (97)
+      |  |           |  |  |  |        +--Nesticella_gracilenta
+      |  |           |  |  |  |     +--| (100)
+      |  |           |  |  |  |     |  +--Nesticella_shanlinensis
+      |  |           |  |  |  |  +--| (100)
+      |  |           |  |  |  |  |  +--Nesticella_qiaoqiensis
+      |  |           |  |  |  +--| (100)
+      |  |           |  |  |     +--Nesticella_xixia
+      |  |           |  +--| (89)
+      |  |           |     |  +-----Nesticella_phami
+      |  |           |     +--| (97)
+      |  |           |        |  +--Nesticella_sumatrana
+      |  |           |        +--| (99)
+      |  |           |           +--Nesticella_okinawaensis
+      |  |        +--| (100)
+      |  |        |  |     +--Nesticella_brevipes
+      |  |        |  |  +--| (100)
+      |  |        |  |  |  +--Nesticella_quelpartensis
+      |  |        |  +--| (100)
+      |  |        |     |  +--Nesticella_kaohsiungensis
+      |  |        |     +--| (77)
+      |  |        |        +--Nesticella_occulta
+      |  |     +--| (100)
+      |  |     |  |                 +--Nesticella_aelleni
+      |  |     |  |              +--| (99)
+      |  |     |  |              |  |     +--Nesticella_baobab
+      |  |     |  |              |  |  +--| (100)
+      |  |     |  |              |  |  |  +--Nesticella_griswoldi
+      |  |     |  |              |  +--| (100)
+      |  |     |  |              |     +--Nesticella_vanlang
+      |  |     |  |           +--| (100)
+      |  |     |  |           |  +--Nesticella_beccus
+      |  |     |  |        +--| (76)
+      |  |     |  |        |  +--Nesticella_sulawesi
+      |  |     |  |     +--| (66)
+      |  |     |  |     |  |     +--Nesticella_connectens
+      |  |     |  |     |  |  +--| (100)
+      |  |     |  |     |  |  |  +--Nesticella_laotica
+      |  |     |  |     |  +--| (98)
+      |  |     |  |     |     |  +--Nesticella_nepalensis
+      |  |     |  |     |     +--| (99)
+      |  |     |  |     |        +--Nesticella_tibetana
+      |  |     |  |  +--| (100)
+      |  |     |  |  |  |  +--Nesticella_potala
+      |  |     |  |  |  +--| (80)
+      |  |     |  |  |     +--Nesticella_zhiyuani
+      |  |     |  +--| (98)
+      |  |     |     |  +--Nesticella_gongshanensis
+      |  |     |     +--| (100)
+      |  |     |        +--Nesticella_yui
+      |  |  +--| (100)
+      |  |  |  +-----Wraios_longiembolus
+      |  +--| (69)
+      |     |        +--Aituaria_borutzkyi
+      |     |     +--| (100)
+      |     |     |  +--Aituaria_eriashvilii
+      |     |  +--| (56)
+      |     |  |  +--Aituaria_pontica
+      |     +--| (100)
+      |        |  +--Daginesticus_dzhamirzoevi
+      |        +--| (100)
+      |           +--Daginesticus_mamajevae
+   +--| (100)
+   |  |     +--Typhlonesticus_absoloni
+   |  |  +--| (81)
+   |  |  |  |  +--Typhlonesticus_idriacus
+   |  |  |  +--| (73)
+   |  |  |     +--Typhlonesticus_santinellii
+   |  +--| (100)
+   |     |  +--Typhlonesticus_angelicus
+   |     +--| (99)
+   |        +--Typhlonesticus_morisii
++--| (72)
+|  +--------------Alaranea_merina
+|
+|           +------Chileotaxus_sans
+|        +--| (88)
+|        |  +---------Gaucelmus_augustinus
+|     +--| (88)
+|     |  +------Araneus_diadematus
+|  +--| (95)
+|  |  +---------------Epeirotypus_chavarria
++--| (97)
+|  |    +-----Lepthyphantes_minutus
+|  +----| (100)
+|       +----Canarionesticus_quadridentatus
+|
++-------Leucauge_argyra
+
+
+Consensus tree in newick format: 
+
+(((((((((((((((Carpathonesticus_hungaricus:0.0041609049,Carpathonesticus_spelaeus:0.0034191104)99:0.0044990159,(Carpathonesticus_racovitzai:0.0022200028,Carpathonesticus_fodinarum:0.0000024320)88:0.0000028117)79:0.0032476418,Carpathonesticus_biroi:0.0134653184)78:0.0033493000,(Carpathonesticus_lotriensis:0.0128233620,Carpathonesticus_simoni:0.0084936611)100:0.0107743283)75:0.0022651312,Carpathonesticus_puteorum:0.0238756065)100:0.0184819492,Nesticus_cellulanus:0.0297962172)100:0.0181501510,((Kryptonesticus_eremita:0.0151974316,Kryptonesticus_henderickxi:0.0495695850)100:0.0205651005,Kryptonesticus_dimensis:0.0256568142)100:0.0062486374)100:0.0355470312,(((Domitius_baeticus:0.0513735615,(Domitius_menozzii:0.0554151560,Domitius_luquei:0.0574393648)99:0.0132997881)92:0.0063869224,Domitius_lusitanicus:0.0542961885)99:0.0152513671,Domitius_sbordonii:0.0990148443)100:0.0195165601)94:0.0054959732,(((((Cyclocarcina_floronoides:0.0118442250,Nesticus_gondai:0.0096959704)99:0.0067971051,(Nesticus_longiscapus:0.0371127340,Nesticus_shinkaii:0.0152037634)77:0.0089440576)71:0.0027867430,(((Nesticus_anagamianus:0.0054051164,Nesticus_tosa:0.0079552511)100:0.0285387826,(Nesticus_rakanus:0.0297536731,Nesticus_zenjoensis:0.0216939870)98:0.0041191899)99:0.0039290860,Nesticus_sonei:0.0377146261)95:0.0100716697)89:0.0036247828,(((Nesticus_coreanus:0.0050226688,Nesticus_kyongkeomsanensis:0.0143075459)100:0.0372579247,Nesticus_latiscapus:0.0284599513)93:0.0018345872,Nesticus_kosodensis:0.0380492800)88:0.0068284167)96:0.0265614111,((((((((Nesticus_carolinensis:0.0170863552,Nesticus_mimus:0.0168170411)99:0.0067015360,Nesticus_barrowsi:0.0419650591)50:0.0024664685,(Nesticus_brimleyi:0.0159599182,(Nesticus_crosbyi:0.0098876234,Nesticus_gertschi:0.0088384237)75:0.0068112297)100:0.0157906975)33:0.0008512288,Nesticus_nasicus:0.0272123846)57:0.0021114687,((Nesticus_dilutus:0.0168269938,Nesticus_tennesseensis:0.0137747542)100:0.0236006036,Nesticus_paynei:0.0215091933)97:0.0091088178)59:0.0029748956,(((((Nesticus_archeri:0.0461627022,Nesticus_pecki:0.0262085787)100:0.0113978507,(Nesticus_stygius:0.0577786108,Nesticus_nahuanus:0.0641363404)88:0.0110074935)88:0.0255869009,Nesticus_furtivus:0.0156241998)77:0.0058254164,(Nesticus_barri:0.0207684468,Nesticus_georgia:0.0369358107)88:0.0025957570)76:0.0032931860,((((((Nesticus_bishopi:0.0180045280,Nesticus_stupkai:0.0159815274)100:0.0042751163,Nesticus_sheari:0.0230564748)100:0.0048798734,Nesticus_dellingeri:0.1415840485)96:0.0012341289,Nesticus_reclusus:0.0200854991)99:0.0055503416,Nesticus_carteri:0.0217912483)62:0.0046674980,Nesticus_jonesi:0.0242146652)81:0.0061070529)49:0.0025739784)70:0.0156142819,Nesticus_silvanus:0.0090191821)94:0.7891978414,Nesticus_holsingeri:0.0360169616)76:0.0051845057)97:0.0115720430)98:0.0110425368,Eidmannella_pallida:0.1297033162)87:0.0047824409,((Speleoticus_navicellatus:0.0577451621,Speleoticus_uenoi:0.0355671173)99:0.0137523076,(((Pseudonesticus_dafangensis:0.0052163733,Pseudonesticus_wumengensis:0.0019263351)100:0.0307587975,Pseudonesticus_spinosus:0.0043590389)100:0.0608754078,(Pseudonesticus_miao:0.0549954685,Pseudonesticus_ziyunensis:0.0533302487)99:0.0262215018)96:0.0165173057)95:0.0105114229)63:0.0045869108,(((((((Howaia_apiculata:0.0157508168,(((Howaia_fuliangensis:0.0093219071,Howaia_huomachongensis:0.0110610276)100:0.0059689570,Howaia_yanbeiensis:0.0132923852)94:0.0060761024,Howaia_wanzaiensis:0.0251108806)99:0.0058347212)100:0.0102196042,Howaia_mogera:0.0224781906)100:0.1346378559,(((((((Nesticella_arcuata:0.0522514756,Nesticella_terrestris:0.0251978648)67:0.0025857931,Nesticella_silvicola:0.0591593094)51:0.0061383981,((((((Nesticella_baiseensis:0.0124042787,Nesticella_songi:0.0120107998)100:0.0075824007,(Nesticella_nandanensis:0.0137729276,(Nesticella_verticalis:0.0122606315,Nesticella_yao:0.0151321158)100:0.0059066354)95:0.0052048239)100:0.0184097127,Nesticella_robusta:0.0503096650)79:0.0036038045,((Nesticella_caeca:0.0110804217,(Nesticella_gazuida:0.0159788868,Nesticella_semicircularis:0.0125509441)100:0.0049224359)95:0.0045008037,Nesticella_sanchaheensis:0.0173572804)100:0.0263838698)81:0.0035919113,((Nesticella_chongqing:0.0101045179,Nesticella_odonta:0.0092162138)100:0.0128253390,Nesticella_insulana:0.0373091446)100:0.0118403471)95:0.0157651872,((Nesticella_falcata:0.0267909450,Nesticella_liuzhaiensis:0.0302196877)100:0.0196000255,Nesticella_qiongensis:0.0495890060)100:0.0393460518)51:0.0054291761)89:0.0065080039,Nesticella_hongheensis:0.0913430124)81:0.0023243349,(Nesticella_dazhuangensis:0.0134543611,Nesticella_jingpo:0.0230716866)100:0.0624247596)83:0.0039093497,(((Nesticella_gracilenta:0.0128538358,Nesticella_shanlinensis:0.0097323761)100:0.0064572448,Nesticella_qiaoqiensis:0.0093531629)100:0.0158936536,Nesticella_xixia:0.0375171567)100:0.0330562716)97:0.0107558234,(Nesticella_phami:0.1164082813,(Nesticella_sumatrana:0.0674509339,Nesticella_okinawaensis:0.0476034659)99:0.0257475841)97:0.0185624868)89:0.0050789412)99:0.0063073688,((Nesticella_brevipes:0.0432814196,Nesticella_quelpartensis:0.0305679673)100:0.0318762587,(Nesticella_kaohsiungensis:0.0178888029,Nesticella_occulta:0.0464651251)77:0.0072317251)100:0.0337976741)100:0.0102468460,((((((Nesticella_aelleni:0.0300093785,((Nesticella_baobab:0.0199178615,Nesticella_griswoldi:0.0164280926)100:0.0105005011,Nesticella_vanlang:0.0242903088)100:0.0094596885)99:0.0087618506,Nesticella_beccus:0.0407896141)100:0.0135222648,Nesticella_sulawesi:0.0476368378)76:0.0060971297,((Nesticella_connectens:0.0189470017,Nesticella_laotica:0.0334826559)100:0.0211956277,(Nesticella_nepalensis:0.0329046230,Nesticella_tibetana:0.0355356758)99:0.0090407707)98:0.0063646972)66:0.0040481999,(Nesticella_potala:0.0353799084,Nesticella_zhiyuani:0.0450762925)80:0.0125119080)100:0.0142547170,(Nesticella_gongshanensis:0.0284376661,Nesticella_yui:0.0333078481)100:0.0323390012)98:0.0075403029)100:0.0339363042,Wraios_longiembolus:0.1214591243)100:0.0267417078,(((Aituaria_borutzkyi:0.0333141963,Aituaria_eriashvilii:0.0383349087)100:0.0157342004,Aituaria_pontica:0.0529444700)56:0.0014756613,(Daginesticus_dzhamirzoevi:0.0429852808,Daginesticus_mamajevae:0.0507754314)100:0.0226267412)100:0.0179739513)69:0.0104597973)97:0.0167700472,((Typhlonesticus_absoloni:0.0360331452,(Typhlonesticus_idriacus:0.0208417969,Typhlonesticus_santinellii:0.0414331135)73:0.0029360617)81:0.0063066026,(Typhlonesticus_angelicus:0.0000025158,Typhlonesticus_morisii:0.0000024320)99:0.0262998105)100:0.0603716102)100:0.0452315539,Alaranea_merina:0.2847902838)72:0.0130200762,((((Chileotaxus_sans:0.1337681935,Gaucelmus_augustinus:0.1882541302)88:0.0212403771,Araneus_diadematus:0.1288812865)88:0.0102796329,Epeirotypus_chavarria:0.2921448221)95:0.0167250565,(Lepthyphantes_minutus:0.1227888045,Canarionesticus_quadridentatus:0.0949467526)100:0.0914151990)97:0.0114718814,Leucauge_argyra:0.1474660800);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 22:12:28 2026
+Total CPU time used: 966.267207 seconds (0h:16m:6s)
+Total wall-clock time used: 988.154309 seconds (0h:16m:28s)
+

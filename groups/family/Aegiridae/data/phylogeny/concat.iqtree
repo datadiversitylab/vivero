@@ -1,0 +1,195 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 12 taxa with 3 partitions and 1830 total sites (18.051% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	11	434	252	185	86	86	16S.fasta
+   2	DNA	9	738	275	185	321	321	28S.fasta
+   3	DNA	10	658	312	241	264	264	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM2u+F+R2:16S.fasta,TIM2+F+G4:28S.fasta,K3Pu+F+G4:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM2u+F+R2        -3138.350    6292.701 + 3.05e-314    6293.039 + 3.23e-314    6325.285 + 1.48e-323
+   2  TIM2+F+G4         -3443.764    6903.528 + 3.05e-314    6903.725 + 3.23e-314    6940.360 + 1.48e-323
+   3  K3Pu+F+G4         -3904.509    7823.018 + 3.05e-314    7823.191 + 3.23e-314    7854.443 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM2u+F+R2     1.1888  TPM2u{2.72737,4.05593}+F{0.30809,0.158516,0.225092,0.308302}+R2{0.660537,0.189445,0.339463,2.5772}
+   2  TIM2+F+G4      0.4275  TIM2{0.61641,0.590131,3.85758}+F{0.1728,0.308542,0.361925,0.156733}+G4{0.532706}
+   3  K3Pu+F+G4      1.5175  K3Pu{15.002,5.09918}+F{0.224158,0.166215,0.215373,0.394254}+G4{0.253461}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -10485.0994 (s.e. 148.6438)
+Unconstrained log-likelihood (without tree): -8719.2625
+Number of free parameters (#branches + #model parameters): 43
+Akaike information criterion (AIC) score: 21056.1989
+Corrected Akaike information criterion (AICc) score: 21058.3176
+Bayesian information criterion (BIC) score: 21293.2179
+
+Marginal log-likelihood of the tree: -11704.1314
+Marginal Akaike information criterion (mAIC) score: 23494.2628
+
+Total tree length (sum of branch lengths): 5.9879
+Sum of internal branch lengths: 0.7650 (12.7759% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Mytilus_galloprovincialis' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                +--Aegires_albopunctatus
+             +--| (83)
+             |  +--Aegires_punctilucens
+          +--| (54)
+          |  |        +**Aegires_citrinus
+          |  |     +--| (70)
+          |  |     |  +--Notodoris_citrina
+          |  |  +--| (95)
+          |  |  |  +--Notodoris_serenae
+          |  +--| (100)
+          |     +--Notodoris_minor
+       +--| (88)
+       |  |  +--Aegires_flores
+       |  +--| (100)
+       |     +--Aegires_villosus
+   +---| (95)
+   |   +--Notodoris_gardineri
++--| (72)
+|  +----------------------------------------------------Lottia_gigantea
+|
++---Aplysia_californica
+|
++----------------------------------------------------------Mytilus_galloprovincialis
+
+Tree in newick format:
+
+((((((Aegires_albopunctatus:0.1199963053,Aegires_punctilucens:0.0523375702)83:0.0574993340,(((Aegires_citrinus:0.0000023545,Notodoris_citrina:0.0010654393)70:0.0005922074,Notodoris_serenae:0.0006173169)95:0.0188517141,Notodoris_minor:0.0225473040)100:0.1314894597)54:0.0450891884,(Aegires_flores:0.0258159284,Aegires_villosus:0.0296246566)100:0.0927751266)88:0.0959343963,Notodoris_gardineri:0.1630963015)95:0.1743015226,Lottia_gigantea:2.1788469090)72:0.1484788073,Aplysia_californica:0.1702058639,Mytilus_galloprovincialis:2.4587735545);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -10485.099202
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                +--Aegires_albopunctatus
+             +--| (83)
+             |  +--Aegires_punctilucens
+          +--| (54)
+          |  |        +--Aegires_citrinus
+          |  |     +--| (70)
+          |  |     |  +--Notodoris_citrina
+          |  |  +--| (95)
+          |  |  |  +--Notodoris_serenae
+          |  +--| (100)
+          |     +--Notodoris_minor
+       +--| (88)
+       |  |  +--Aegires_flores
+       |  +--| (100)
+       |     +--Aegires_villosus
+   +---| (95)
+   |   +--Notodoris_gardineri
++--| (72)
+|  +----------------------------------------------------Lottia_gigantea
+|
++---Aplysia_californica
+|
++-----------------------------------------------------------Mytilus_galloprovincialis
+
+
+Consensus tree in newick format: 
+
+((((((Aegires_albopunctatus:0.1200260737,Aegires_punctilucens:0.0523307288)83:0.0576951828,(((Aegires_citrinus:0.0000021822,Notodoris_citrina:0.0010656207)70:0.0005940811,Notodoris_serenae:0.0006175213)95:0.0189706474,Notodoris_minor:0.0224603071)100:0.1315230812)54:0.0451932491,(Aegires_flores:0.0258890824,Aegires_villosus:0.0296104709)100:0.0928364465)88:0.0957467004,Notodoris_gardineri:0.1633855759)95:0.1760276798,Lottia_gigantea:2.1802679901)72:0.1479824763,Aplysia_californica:0.1699603448,Mytilus_galloprovincialis:2.4600457667);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 17:10:56 2026
+Total CPU time used: 5.810302 seconds (0h:0m:5s)
+Total wall-clock time used: 6.624129057 seconds (0h:0m:6s)
+

@@ -1,0 +1,223 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 15 taxa with 7 partitions and 6341 total sites (30.4% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	13	257	65	32	161	161	12S.fasta
+   2	DNA	14	594	128	20	477	477	16S.fasta
+   3	DNA	11	1684	79	12	1272	1272	18S.fasta
+   4	DNA	11	2245	92	47	1873	1873	28S.fasta
+   5	DNA	7	664	222	155	382	382	COI.fasta
+   6	DNA	12	386	208	136	121	121	CYTB.fasta
+   7	DNA	4	511	120	23	205	205	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: HKY+R2:12S.fasta,K3Pu+G4:16S.fasta,TN:18S.fasta,TIM2+G4:28S.fasta,TN+F+I+G4:COI.fasta,HKY+F+I+R2:CYTB.fasta,F81+F:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  HKY+R2             -924.754    1857.509 + 3.01e-314    1857.667 + 3.23e-314    1871.705 + 1.48e-323
+   2  K3Pu+G4           -1486.188    2980.376 + 3.01e-314    2980.444 + 3.23e-314    2997.923 + 1.48e-323
+   3  TN                -3944.982    7895.965 + 3.01e-314    7895.979 + 3.23e-314    7912.252 + 1.48e-323
+   4  TIM2+G4           -4985.435    9980.870 + 3.01e-314    9980.897 + 3.23e-314   10009.452 + 1.48e-323
+   5  TN+F+I+G4         -2901.605    5819.210 + 3.01e-314    5819.430 + 3.23e-314    5855.196 + 1.48e-323
+   6  HKY+F+I+R2        -2535.335    5086.670 + 3.01e-314    5087.052 + 3.23e-314    5118.316 + 1.48e-323
+   7  F81+F             -1741.498    3490.997 + 3.01e-314    3491.076 + 3.23e-314    3507.942 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  HKY+F+R2       0.1631  HKY{5.04264}+F{0.279958,0.239049,0.228091,0.252902}+R2{0.85751,0.139401,0.14249,6.1791}
+   2  K3Pu+F+G4      0.1108  K3Pu{52.3459,18.6101}+F{0.260316,0.225229,0.261148,0.253308}+G4{0.156387}
+   3  TN+F           0.0184  TN{1.10639,2.17134}+F{0.243738,0.229518,0.283454,0.24329}
+   4  TIM2+F+G4      0.0202  TIM2{0.588858,1.51772,4.31138}+F{0.23967,0.257567,0.300743,0.20202}+G4{0.171568}
+   5  TN+F+I+G4      6.1941  TN{8.57114,49.795}+F{0.23512,0.202585,0.190331,0.371963}+I{0.397346}+G4{0.209351}
+   6  HKY+F+I+R2     1.9093  HKY{7.62512}+F{0.245987,0.196999,0.183009,0.374005}+I{0.207558}+R2{0.505267,0.313851,0.287175,2.92999}
+   7  F81+F          2.5579  F81+F{0.193173,0.297677,0.303938,0.205212}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -18494.6308 (s.e. 197.2430)
+Unconstrained log-likelihood (without tree): -20554.5522
+Number of free parameters (#branches + #model parameters): 74
+Akaike information criterion (AIC) score: 37137.2616
+Corrected Akaike information criterion (AICc) score: 37139.0331
+Bayesian information criterion (BIC) score: 37637.1162
+
+Marginal log-likelihood of the tree: -23889.0070
+Marginal Akaike information criterion (mAIC) score: 47926.0139
+
+Total tree length (sum of branch lengths): 16.2810
+Sum of internal branch lengths: 0.6992 (4.2943% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+WARNING: 1 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon 'Callopora_lineata' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+            +--Hyalinella_punctata
+         +--| (48)
+         |  |           +--Plumatella_emarginata
+         |  |        +**| (7)
+         |  |        |  +--Plumatella_bushnelli
+         |  |     +--| (24)
+         |  |     |  +--Plumatella_reticulata
+         |  |  +--| (33)
+         |  |  |  +--Plumatella_mukaii
+         |  +--| (60)
+         |     +**Plumatella_geimermassardi
+      +--| (77)
+      |  +--Plumatella_casmiana
+   +--| (56)
+   |  +--Plumatella_fungosa
++--| (77)
+|  |     +--Plumatella_repens
+|  |  +--| (84)
+|  |  |  +--Plumatella_rugosa
+|  +--| (31)
+|     |  +--Plumatella_vaihiriae
+|     +--| (47)
+|        +--Rumarcanella_vorstmani
+|
+|  +---Cristatella_mucedo
++--| (97)
+|  +--Pectinatella_magnifica
+|
++-----------------------------------------------------------Callopora_lineata
+
+Tree in newick format:
+
+(((((Hyalinella_punctata:0.0528662828,((((Plumatella_emarginata:0.0030609616,Plumatella_bushnelli:0.0760304138)7:0.0000025313,Plumatella_reticulata:0.0150088570)24:0.0015392716,Plumatella_mukaii:0.0066443239)33:0.0014712008,Plumatella_geimermassardi:0.0000023605)60:0.0211081626)48:0.0241133548,Plumatella_casmiana:0.0425588070)77:0.1505275036,Plumatella_fungosa:0.0086296956)56:0.0304113731,((Plumatella_repens:0.0527751135,Plumatella_rugosa:0.0146201303)84:0.0118393294,(Plumatella_vaihiriae:0.0627612664,Rumarcanella_vorstmani:0.2706925379)47:0.0317764058)31:0.0080363352)77:0.1542794555,(Cristatella_mucedo:0.9832974605,Pectinatella_magnifica:0.2936121045)97:0.2640466838,Callopora_lineata:13.6993165850);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -18520.697985
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+            +--Hyalinella_punctata
+         +--| (48)
+         |  |           +--Plumatella_emarginata
+         |  |        +--| (73)
+         |  |        |  +--Plumatella_reticulata
+         |  |     +--| (53)
+         |  |     |  +--Plumatella_mukaii
+         |  |  +--| (45)
+         |  |  |  +--Plumatella_geimermassardi
+         |  +--| (60)
+         |     +--Plumatella_bushnelli
+      +--| (77)
+      |  +--Plumatella_casmiana
+   +--| (56)
+   |  +--Plumatella_fungosa
++--| (77)
+|  |     +--Plumatella_repens
+|  |  +--| (84)
+|  |  |  +--Plumatella_rugosa
+|  +--| (31)
+|     |  +--Plumatella_vaihiriae
+|     +--| (47)
+|        +--Rumarcanella_vorstmani
+|
+|  +----Cristatella_mucedo
++--| (97)
+|  +--Pectinatella_magnifica
+|
++-----------------------------------------------------------Callopora_lineata
+
+
+Consensus tree in newick format: 
+
+(((((Hyalinella_punctata:0.0509125115,((((Plumatella_emarginata:0.0028172214,Plumatella_reticulata:0.0146568877)73:0.0019088483,Plumatella_mukaii:0.0059493747)53:0.0010957555,Plumatella_geimermassardi:0.0000029869)45:0.0163134377,Plumatella_bushnelli:0.0701174918)60:0.0047708420)48:0.0254611727,Plumatella_casmiana:0.0408419845)77:0.1478075297,Plumatella_fungosa:0.0087810287)56:0.0300872300,((Plumatella_repens:0.0524709343,Plumatella_rugosa:0.0138254474)84:0.0121970534,(Plumatella_vaihiriae:0.0519429878,Rumarcanella_vorstmani:0.2454700832)47:0.0403610420)31:0.0075872972)77:0.1726705753,(Cristatella_mucedo:0.9373883810,Pectinatella_magnifica:0.2632719067)97:0.2241133374,Callopora_lineata:9.9999981078);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 23:48:55 2026
+Total CPU time used: 37.011556 seconds (0h:0m:37s)
+Total wall-clock time used: 37.56121302 seconds (0h:0m:37s)
+

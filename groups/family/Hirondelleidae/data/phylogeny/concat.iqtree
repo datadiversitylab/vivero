@@ -1,0 +1,191 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 11 taxa with 3 partitions and 1789 total sites (16.2559% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	10	379	204	123	157	157	16S.fasta
+   2	DNA	9	737	113	25	652	652	18S.fasta
+   3	DNA	9	673	291	220	369	369	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM3+F+G4:16S.fasta,HKY:18S.fasta,TIM2+F+I+G4:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM3+F+G4         -2127.021    4270.042 + 3.05e-314    4270.431 + 3.23e-314    4301.542 + 1.48e-323
+   2  HKY               -1564.411    3132.821 + 3.05e-314    3132.838 + 3.23e-314    3142.027 + 1.48e-323
+   3  TIM2+F+I+G4       -3628.897    7275.793 + 3.05e-314    7276.065 + 3.23e-314    7316.399 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM3+F+G4      0.6510  TIM3{0.298991,2.4602,1.17262}+F{0.329761,0.0895848,0.207401,0.373253}+G4{0.550878}
+   2  HKY+F          0.0355  HKY{3.22525}+F{0.283591,0.240132,0.266646,0.209631}
+   3  TIM2+F+I+G4    2.2528  TIM2{4.65915,12.4347,100}+F{0.25923,0.193067,0.186574,0.361129}+I{0.473648}+G4{0.666142}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -7290.2159 (s.e. 154.8049)
+Unconstrained log-likelihood (without tree): -7554.4010
+Number of free parameters (#branches + #model parameters): 40
+Akaike information criterion (AIC) score: 14660.4318
+Corrected Akaike information criterion (AICc) score: 14662.3082
+Bayesian information criterion (BIC) score: 14880.0083
+
+Marginal log-likelihood of the tree: -7852.2377
+Marginal Akaike information criterion (mAIC) score: 15784.4754
+
+Total tree length (sum of branch lengths): 4.7149
+Sum of internal branch lengths: 1.1815 (25.0595% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Leander_tenuicornis' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                     +----Hirondellea_brevicaudata
+                                  +--| (53)
+                                  |  +----------------Hirondellea_gigas
+                               +--| (79)
+                               |  |     +----Hirondellea_guyoti
+                               |  +-----| (99)
+                               |        +-----Hirondellea_namarensis
+                    +----------| (95)
+                    |          |  +----Hirondellea_dubia
+                    |          +--| (71)
+                    |             |         +--Hirondellea_sonne
+                    |             +---------| (98)
+                    |                       +--Hirondellea_thurstoni
+         +----------| (99)
+         |          +-----------------------Hirondellea_wagneri
++--------| (74)
+|        +--------------Morinoia_japonica
+|
++-----------------------------------------------------------Leander_tenuicornis
+|
++-------------------------------Hyalella_azteca
+
+Tree in newick format:
+
+((((((Hirondellea_brevicaudata:0.1106330949,Hirondellea_gigas:0.3482031612)53:0.0584726836,(Hirondellea_guyoti:0.1001335337,Hirondellea_namarensis:0.1296683587)99:0.1194183296)79:0.0741990921,(Hirondellea_dubia:0.1149447914,(Hirondellea_sonne:0.0194969772,Hirondellea_thurstoni:0.0638975995)98:0.2131807115)71:0.0713675565)95:0.2219542474,Hirondellea_wagneri:0.4791133024)99:0.2382079220,Morinoia_japonica:0.3178220314)74:0.1847241847,Leander_tenuicornis:1.1934306053,Hyalella_azteca:0.6560051156);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -7290.215824
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                     +----Hirondellea_brevicaudata
+                                  +--| (53)
+                                  |  +----------------Hirondellea_gigas
+                               +--| (79)
+                               |  |     +----Hirondellea_guyoti
+                               |  +-----| (99)
+                               |        +-----Hirondellea_namarensis
+                    +----------| (95)
+                    |          |  +----Hirondellea_dubia
+                    |          +--| (71)
+                    |             |         +--Hirondellea_sonne
+                    |             +---------| (98)
+                    |                       +--Hirondellea_thurstoni
+         +----------| (99)
+         |          +-----------------------Hirondellea_wagneri
++--------| (74)
+|        +--------------Morinoia_japonica
+|
++-----------------------------------------------------------Leander_tenuicornis
+|
++-------------------------------Hyalella_azteca
+
+
+Consensus tree in newick format: 
+
+((((((Hirondellea_brevicaudata:0.1105660175,Hirondellea_gigas:0.3486343517)53:0.0584381409,(Hirondellea_guyoti:0.1001616459,Hirondellea_namarensis:0.1297772954)99:0.1194287025)79:0.0743001670,(Hirondellea_dubia:0.1147986077,(Hirondellea_sonne:0.0194339223,Hirondellea_thurstoni:0.0639590067)98:0.2133583700)71:0.0712865828)95:0.2218103664,Hirondellea_wagneri:0.4794413968)99:0.2382101369,Morinoia_japonica:0.3179121376)74:0.1845830202,Leander_tenuicornis:1.1935336148,Hyalella_azteca:0.6561473494);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 19:25:37 2026
+Total CPU time used: 5.694686 seconds (0h:0m:5s)
+Total wall-clock time used: 5.774554014 seconds (0h:0m:5s)
+

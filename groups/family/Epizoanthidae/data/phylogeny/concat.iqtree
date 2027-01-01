@@ -1,0 +1,247 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 22 taxa with 6 partitions and 6294 total sites (49.5732% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	8	585	45	25	504	504	12S.fasta
+   2	DNA	14	774	157	87	615	615	16S.fasta
+   3	DNA	9	1735	58	28	1634	1634	18S.fasta
+   4	DNA	7	1834	74	14	1766	1766	28S.fasta
+   5	DNA	20	634	173	85	452	452	COI.fasta
+   6	DNA	18	732	347	210	401	401	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: K2P:12S.fasta,HKY+G4:16S.fasta,HKY+F+I:18S.fasta,HKY+I:28S.fasta,HKY+F+G4:COI.fasta,TN+I+R2:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  K2P               -1231.258    2466.516 + 3.01e-314    2466.536 + 3.23e-314    2475.259 + 1.48e-323
+   2  HKY+G4            -2002.023    4010.047 + 3.01e-314    4010.078 + 3.23e-314    4024.001 + 1.48e-323
+   3  HKY+F+I           -3108.809    6229.618 + 3.01e-314    6229.666 + 3.23e-314    6262.370 + 1.48e-323
+   4  HKY+I             -3021.811    6049.623 + 3.01e-314    6049.636 + 3.23e-314    6066.165 + 1.48e-323
+   5  HKY+F+G4          -2086.034    4184.068 + 3.01e-314    4184.202 + 3.23e-314    4210.780 + 1.48e-323
+   6  TN+I+R2           -4139.736    8291.473 + 3.01e-314    8291.588 + 3.23e-314    8319.047 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  K2P            0.2899  K2P{3.13273}+FQ
+   2  HKY+F+G4       0.7751  HKY{4.05595}+F{0.288321,0.202263,0.25733,0.252085}+G4{0.330649}
+   3  HKY+F+I        0.1555  HKY{4.24023}+F{0.271023,0.195557,0.254647,0.278773}+I{0.877705}
+   4  HKY+F+I        0.0883  HKY{4.5527}+F{0.276691,0.228018,0.256146,0.239145}+I{0.867859}
+   5  HKY+F+G4       1.0210  HKY{5.02332}+F{0.218105,0.21649,0.238292,0.327113}+G4{0.313921}
+   6  TN+F+I+R2      6.0730  TN{0.999348,1.75653}+F{0.232439,0.234279,0.266828,0.266454}+I{0.435473}+R2{0.406034,0.528037,0.158494,4.95666}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -15579.3888 (s.e. 218.2620)
+Unconstrained log-likelihood (without tree): -19574.6811
+Number of free parameters (#branches + #model parameters): 75
+Akaike information criterion (AIC) score: 31308.7776
+Corrected Akaike information criterion (AICc) score: 31310.6110
+Bayesian information criterion (BIC) score: 31814.8290
+
+Marginal log-likelihood of the tree: -21560.8904
+Marginal Akaike information criterion (mAIC) score: 43271.7809
+
+Total tree length (sum of branch lengths): 0.5911
+Sum of internal branch lengths: 0.1475 (24.9543% of tree length)
+
+WARNING: 2 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Edwardsia_timida' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+              +--Epizoanthus_illoricatus
+           +--| (99)
+           |  +--Epizoanthus_beriber
+        +--| (92)
+        |  |  +--Epizoanthus_fatuus
+        |  +--| (95)
+        |     +--Epizoanthus_stellaris
+     +--| (92)
+     |  +--Epizoanthus_inazuma
++----| (100)
+|    |           +--Epizoanthus_paguricola
+|    |        +--| (49)
+|    |        |  |  +**Epizoanthus_scotinus
+|    |        |  +--| (76)
+|    |        |     +**Epizoanthus_indicus
+|    |     +--| (82)
+|    |     |  +--Epizoanthus_papillosus
+|    |  +--| (61)
+|    |  |  |  +--Epizoanthus_australis
+|    |  |  +--| (100)
+|    |  |     +--Epizoanthus_gorgonus
+|    +--| (89)
+|       |           +**Epizoanthus_vagus
+|       |        +--| (82)
+|       |        |  |     +**Epizoanthus_arenaceus
+|       |        |  |  +**| (69)
+|       |        |  |  |  +**Epizoanthus_paxii
+|       |        |  +**| (55)
+|       |        |     +**Epizoanthus_couchii
+|       |     +--| (78)
+|       |     |  +--Epizoanthus_ramosus
+|       |  +--| (46)
+|       |  |  +--Epizoanthus_rinbou
+|       +--| (100)
+|          +--Epizoanthus_planus
+|
+|                +--Parazoanthus_axinellae
+|             +--| (92)
+|             |  +-----------Hydrozoanthus_tunicans
++-------------| (100)
+|             +--Thoracactis_topsenti
+|
++-----------------------------------------------------------Edwardsia_timida
+
+Tree in newick format:
+
+(((((Epizoanthus_illoricatus:0.0017522743,Epizoanthus_beriber:0.0036808200)99:0.0024395118,(Epizoanthus_fatuus:0.0017244695,Epizoanthus_stellaris:0.0018022327)95:0.0010713853)92:0.0011197097,Epizoanthus_inazuma:0.0042546585)92:0.0038667213,((((Epizoanthus_paguricola:0.0011021160,(Epizoanthus_scotinus:0.0000010000,Epizoanthus_indicus:0.0000010000)76:0.0027462374)49:0.0046257861,Epizoanthus_papillosus:0.0053025692)82:0.0070931705,(Epizoanthus_australis:0.0004649467,Epizoanthus_gorgonus:0.0005120751)100:0.0037187817)61:0.0015528424,((((Epizoanthus_vagus:0.0000024363,((Epizoanthus_arenaceus:0.0000023760,Epizoanthus_paxii:0.0000010000)69:0.0000023201,Epizoanthus_couchii:0.0000010000)55:0.0000024294)82:0.0024838149,Epizoanthus_ramosus:0.0023006042)78:0.0010561275,Epizoanthus_rinbou:0.0015569158)46:0.0004922231,Epizoanthus_planus:0.0025372149)100:0.0038678040)89:0.0052418494)100:0.0277882194,((Parazoanthus_axinellae:0.0188344892,Hydrozoanthus_tunicans:0.0651627384)92:0.0097260722,Thoracactis_topsenti:0.0185286380)100:0.0738553874,Edwardsia_timida:0.3088662699);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -15579.392561
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+              +--Epizoanthus_illoricatus
+           +--| (99)
+           |  +--Epizoanthus_beriber
+        +--| (92)
+        |  |  +--Epizoanthus_fatuus
+        |  +--| (95)
+        |     +--Epizoanthus_stellaris
+     +--| (92)
+     |  +--Epizoanthus_inazuma
++----| (100)
+|    |           +--Epizoanthus_paguricola
+|    |        +--| (49)
+|    |        |  |  +--Epizoanthus_scotinus
+|    |        |  +--| (76)
+|    |        |     +--Epizoanthus_indicus
+|    |     +--| (82)
+|    |     |  +--Epizoanthus_papillosus
+|    |  +--| (61)
+|    |  |  |  +--Epizoanthus_australis
+|    |  |  +--| (100)
+|    |  |     +--Epizoanthus_gorgonus
+|    +--| (89)
+|       |           +--Epizoanthus_vagus
+|       |        +--| (82)
+|       |        |  |     +--Epizoanthus_arenaceus
+|       |        |  |  +--| (69)
+|       |        |  |  |  +--Epizoanthus_paxii
+|       |        |  +--| (55)
+|       |        |     +--Epizoanthus_couchii
+|       |     +--| (78)
+|       |     |  +--Epizoanthus_ramosus
+|       |  +--| (46)
+|       |  |  +--Epizoanthus_rinbou
+|       +--| (100)
+|          +--Epizoanthus_planus
+|
+|                +--Parazoanthus_axinellae
+|             +--| (92)
+|             |  +-----------Hydrozoanthus_tunicans
++-------------| (100)
+|             +--Thoracactis_topsenti
+|
++-----------------------------------------------------------Edwardsia_timida
+
+
+Consensus tree in newick format: 
+
+(((((Epizoanthus_illoricatus:0.0017529010,Epizoanthus_beriber:0.0036819398)99:0.0024404577,(Epizoanthus_fatuus:0.0017247083,Epizoanthus_stellaris:0.0018022655)95:0.0010708674)92:0.0011202316,Epizoanthus_inazuma:0.0042553391)92:0.0038674265,((((Epizoanthus_paguricola:0.0011030170,(Epizoanthus_scotinus:0.0000029791,Epizoanthus_indicus:0.0000025462)76:0.0027441502)49:0.0046261705,Epizoanthus_papillosus:0.0053030168)82:0.0070938445,(Epizoanthus_australis:0.0004661132,Epizoanthus_gorgonus:0.0005116573)100:0.0037187206)61:0.0015523007,((((Epizoanthus_vagus:0.0000027280,((Epizoanthus_arenaceus:0.0000028567,Epizoanthus_paxii:0.0000025462)69:0.0000024326,Epizoanthus_couchii:0.0000025580)55:0.0000026435)82:0.0024831574,Epizoanthus_ramosus:0.0023018116)78:0.0010567003,Epizoanthus_rinbou:0.0015578867)46:0.0004919715,Epizoanthus_planus:0.0025375279)100:0.0038694434)89:0.0052411780)100:0.0278015091,((Parazoanthus_axinellae:0.0188364141,Hydrozoanthus_tunicans:0.0651649510)92:0.0097253862,Thoracactis_topsenti:0.0185286100)100:0.0738491392,Edwardsia_timida:0.3088653300);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 18:32:36 2026
+Total CPU time used: 12.478304 seconds (0h:0m:12s)
+Total wall-clock time used: 12.7436471 seconds (0h:0m:12s)
+

@@ -1,0 +1,217 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 16 taxa with 4 partitions and 2480 total sites (14.6144% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	7	326	47	12	269	269	12S.fasta
+   2	DNA	15	783	238	64	542	542	16S.fasta
+   3	DNA	15	660	167	56	479	479	COI.fasta
+   4	DNA	14	711	508	359	228	228	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: JC+G4:12S.fasta,TIM3+G4:16S.fasta,HKY+F+I:COI.fasta,TPM3u+I+G4:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  JC+G4              -823.072    1650.143 + 3.05e-314    1650.180 + 3.23e-314    1657.717 + 1.48e-323
+   2  TIM3+G4           -2717.225    5444.451 + 3.05e-314    5444.528 + 3.23e-314    5467.766 + 1.48e-323
+   3  HKY+F+I           -1978.829    3969.658 + 3.05e-314    3969.786 + 3.23e-314    3996.611 + 1.48e-323
+   4  TPM3u+I+G4        -5213.662   10437.324 + 3.05e-314   10437.409 + 3.23e-314   10460.157 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  JC+G4          0.1591  JC+G4{0.493151}
+   2  TIM3+F+G4      0.3082  TIM3{0.588287,1.49166,3.17496}+F{0.280244,0.222712,0.268016,0.229027}+G4{1.21991}
+   3  HKY+F+I        0.2450  HKY{5.27187}+F{0.211304,0.215943,0.25,0.322753}+I{0.462435}
+   4  TPM3u+F+I+G4   2.8483  TPM3u{1.484,2.03495}+F{0.220139,0.257636,0.282316,0.23991}+I{0.277987}+G4{2.16343}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -10722.9730 (s.e. 182.1481)
+Unconstrained log-likelihood (without tree): -11209.3091
+Number of free parameters (#branches + #model parameters): 52
+Akaike information criterion (AIC) score: 21549.9460
+Corrected Akaike information criterion (AICc) score: 21552.2171
+Bayesian information criterion (BIC) score: 21852.3787
+
+Marginal log-likelihood of the tree: -11992.0890
+Marginal Akaike information criterion (mAIC) score: 24088.1779
+
+Total tree length (sum of branch lengths): 1.8253
+Sum of internal branch lengths: 0.5318 (29.1346% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0004) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Edwardsia_timida' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                       +------------Isaurus_tuberculatus
+                +------| (100)
+                |      |                     +--Zoanthus_kuroshio
+                |      |                +----| (99)
+                |      |                |    +--Zoanthus_natalensis
+                |      |             +**| (58)
+                |      |             |  +**Zoanthus_vietnamensis
+                |      |         +---| (72)
+                |      |         |   +----------------Zoanthus_durbanensis
+                |      |      +--| (43)
+                |      |      |  +----Acrozoanthus_australiae
+                |      |   +--| (24)
+                |      |   |  |        +--Zoanthus_pulchellus
+                |      |   |  |     +--| (99)
+                |      |   |  |     |  +--Zoanthus_sansibaricus
+                |      |   |  |  +--| (97)
+                |      |   |  |  |  |  +**Zoanthus_coppingeri
+                |      |   |  |  |  +--| (68)
+                |      |   |  |  |     +--Zoanthus_sociatus
+                |      |   |  +--| (36)
+                |      |   |     +-------Zoanthus_praelongus
+                |      +---| (79)
+                |          |     +**Zoanthus_gigantus
+                |          +-----| (100)
+                |                +--Zoanthus_solanderi
++---------------| (100)
+|               +----Parazoanthus_swiftii
+|
++----------Epizoanthus_scotinus
+|
++-----------------------------------------------------------Edwardsia_timida
+
+Tree in newick format:
+
+(((Isaurus_tuberculatus:0.1324239012,((((((Zoanthus_kuroshio:0.0301127991,Zoanthus_natalensis:0.0033225947)99:0.0561318397,Zoanthus_vietnamensis:0.0000010001)58:0.0000027089,Zoanthus_durbanensis:0.1710630885)72:0.0406623693,Acrozoanthus_australiae:0.0536374215)43:0.0178491551,(((Zoanthus_pulchellus:0.0260909464,Zoanthus_sansibaricus:0.0177174493)99:0.0071424912,(Zoanthus_coppingeri:0.0000010001,Zoanthus_sociatus:0.0015059526)68:0.0092664058)97:0.0342133629,Zoanthus_praelongus:0.0835969789)36:0.0137975670)24:0.0044574648,(Zoanthus_gigantus:0.0000519149,Zoanthus_solanderi:0.0053312703)100:0.0601210580)79:0.0447787103)100:0.0791118867,Parazoanthus_swiftii:0.0574458417)100:0.1642657913,Epizoanthus_scotinus:0.1142505207,Edwardsia_timida:0.5969696832);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -10723.048151
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                       +------------Isaurus_tuberculatus
+                +------| (100)
+                |      |                     +--Zoanthus_kuroshio
+                |      |                +----| (99)
+                |      |                |    +--Zoanthus_natalensis
+                |      |             +--| (58)
+                |      |             |  +--Zoanthus_vietnamensis
+                |      |         +---| (72)
+                |      |         |   +----------------Zoanthus_durbanensis
+                |      |      +--| (43)
+                |      |      |  +----Acrozoanthus_australiae
+                |      |   +--| (24)
+                |      |   |  |        +--Zoanthus_pulchellus
+                |      |   |  |     +--| (99)
+                |      |   |  |     |  +--Zoanthus_sansibaricus
+                |      |   |  |  +--| (97)
+                |      |   |  |  |  |  +--Zoanthus_coppingeri
+                |      |   |  |  |  +--| (68)
+                |      |   |  |  |     +--Zoanthus_sociatus
+                |      |   |  +--| (36)
+                |      |   |     +-------Zoanthus_praelongus
+                |      +---| (79)
+                |          |     +--Zoanthus_gigantus
+                |          +-----| (100)
+                |                +--Zoanthus_solanderi
++---------------| (100)
+|               +----Parazoanthus_swiftii
+|
++----------Epizoanthus_scotinus
+|
++-----------------------------------------------------------Edwardsia_timida
+
+
+Consensus tree in newick format: 
+
+(((Isaurus_tuberculatus:0.1324435014,((((((Zoanthus_kuroshio:0.0301278899,Zoanthus_natalensis:0.0033164951)99:0.0561482889,Zoanthus_vietnamensis:0.0000023543)58:0.0000021400,Zoanthus_durbanensis:0.1710545709)72:0.0406710699,Acrozoanthus_australiae:0.0536051823)43:0.0178689709,(((Zoanthus_pulchellus:0.0260919773,Zoanthus_sansibaricus:0.0177156284)99:0.0071784010,(Zoanthus_coppingeri:0.0000022482,Zoanthus_sociatus:0.0074151147)68:0.0033570178)97:0.0341452419,Zoanthus_praelongus:0.0836256389)36:0.0138535074)24:0.0043063821,(Zoanthus_gigantus:0.0000511093,Zoanthus_solanderi:0.0053316924)100:0.0602336278)79:0.0448004750)100:0.0791020736,Parazoanthus_swiftii:0.0574326760)100:0.1642771901,Epizoanthus_scotinus:0.1142477237,Edwardsia_timida:0.5969851147);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 01:44:38 2027
+Total CPU time used: 13.673524 seconds (0h:0m:13s)
+Total wall-clock time used: 13.93093705 seconds (0h:0m:13s)
+

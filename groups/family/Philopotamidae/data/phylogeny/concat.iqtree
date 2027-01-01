@@ -1,0 +1,989 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 209 taxa with 4 partitions and 2175 total sites (59.1572% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	14	470	90	23	408	408	18S.fasta
+   2	DNA	15	299	78	29	228	228	28S.fasta
+   3	DNA	47	732	408	315	374	374	CAD.fasta
+   4	DNA	208	674	419	305	328	328	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM3u+I:18S.fasta,HKY+G4:28S.fasta,TPM2u+R4:CAD.fasta,TIM2+F+R8:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM3u+I           -1200.899    2409.798 + 3.05e-314    2409.884 + 3.23e-314    2426.409 + 1.48e-323
+   2  HKY+G4            -1058.342    2122.685 + 3.05e-314    2122.766 + 3.23e-314    2133.786 + 1.48e-323
+   3  TPM2u+R4         -11787.838   23593.675 + 3.05e-314   23593.924 + 3.23e-314   23635.037 + 1.48e-323
+   4  TIM2+F+R8        -37418.796   74879.593 + 3.05e-314   74881.010 + 3.23e-314   74974.371 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM3u+F+I      0.0435  TPM3u{0.192912,2.46378}+F{0.248323,0.229936,0.262806,0.258934}+I{0.793441}
+   2  HKY+F+G4       0.0782  HKY{2.49367}+F{0.236611,0.262985,0.282326,0.218078}+G4{0.250299}
+   3  TPM2u+F+R4     0.6592  TPM2u{1.67182,7.86356}+F{0.279317,0.209933,0.251714,0.259036}+R4{0.54883,0.0141211,0.104753,0.397031,0.251607,1.89063,0.0948101,5.00963}
+   4  TIM2+F+R8      2.4460  TIM2{5.49871,7.76558,100}+F{0.295822,0.186798,0.145909,0.371472}+R8{0.526127,0.00315582,0.0611215,0.0787958,0.12231,0.382841,0.115635,0.794379,0.0314457,1.67683,0.050995,3.40947,0.0283104,5.23911,0.0640547,7.4924}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -51104.2370 (s.e. 2220.9446)
+Unconstrained log-likelihood (without tree): -9495.8801
+Number of free parameters (#branches + #model parameters): 460
+Akaike information criterion (AIC) score: 103128.4741
+Corrected Akaike information criterion (AICc) score: 103375.9186
+Bayesian information criterion (BIC) score: 105743.4747
+
+Marginal log-likelihood of the tree: -52819.4567
+Marginal Akaike information criterion (mAIC) score: 106558.9134
+
+Total tree length (sum of branch lengths): 30.6805
+Sum of internal branch lengths: 7.5637 (24.6533% of tree length)
+
+WARNING: 5 near-zero internal branches (<0.0005) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Oxyethira_rossi' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                                     +------Chimarra_feria
+                                                 +---| (94)
+                                                 |   +------Chimarra_aterrima
+                                              +--| (14)
+                                              |  |           +---Chimarra_acuta
+                                              |  |        +--| (23)
+                                              |  |        |  |     +--Chimarra_beameri
+                                              |  |        |  |  +--| (73)
+                                              |  |        |  |  |  +--Chimarra_flinti
+                                              |  |        |  +--| (98)
+                                              |  |        |     +----Chimarra_munozi
+                                              |  |     +--| (22)
+                                              |  |     |  +------------Chimarra_ruficeps
+                                              |  |  +--| (23)
+                                              |  |  |  |           +--Chimarra_ortiziana
+                                              |  |  |  |        +--| (100)
+                                              |  |  |  |        |  +--Chimarra_paraortiziana
+                                              |  |  |  |     +--| (98)
+                                              |  |  |  |     |  |  +------Chimarra_colmillo
+                                              |  |  |  |     |  +--| (97)
+                                              |  |  |  |     |     |  +----Chimarra_platyrhina
+                                              |  |  |  |     |     +--| (100)
+                                              |  |  |  |     |        |  +**Chimarra_villalobosi
+                                              |  |  |  |     |        +--| (100)
+                                              |  |  |  |     |           +--Chimarra_wilcuma
+                                              |  |  |  |  +--| (98)
+                                              |  |  |  |  |  +-----Chimarra_virgencita
+                                              |  |  |  +--| (99)
+                                              |  |  |     |        +--Chimarra_bidens
+                                              |  |  |     |     +--| (100)
+                                              |  |  |     |     |  +---Chimarra_caribea
+                                              |  |  |     |  +--| (100)
+                                              |  |  |     |  |  +----Chimarra_duckworthi
+                                              |  |  |     +--| (52)
+                                              |  |  |        +---------Chimarra_dentosa
+                                              |  +--| (16)
+                                              |     |           +--Chimarra_poolei
+                                              |     |        +--| (100)
+                                              |     |        |  +-----Chimarra_spangleri
+                                              |     |     +--| (88)
+                                              |     |     |  +---Chimarra_rafita
+                                              |     |  +--| (98)
+                                              |     |  |  |  +---Chimarra_adamsae
+                                              |     |  |  +--| (94)
+                                              |     |  |     +--------Chimarra_adnama
+                                              |     +--| (21)
+                                              |        +--------Chimarra_sadayu
+                                           +--| (17)
+                                           |  |                 +-------Chimarra_dulitensis
+                                           |  |              +--| (98)
+                                           |  |              |  |  +---------Chimarra_ambulans
+                                           |  |              |  +--| (98)
+                                           |  |              |     +----Chimarra_primula
+                                           |  |           +--| (70)
+                                           |  |           |  |        +--Chimarra_khamuorum
+                                           |  |           |  |     +--| (100)
+                                           |  |           |  |     |  +--Chimarra_chiangmaiensis
+                                           |  |           |  |  +--| (100)
+                                           |  |           |  |  |  |  +--Chimarra_okuihorum
+                                           |  |           |  |  |  +--| (100)
+                                           |  |           |  |  |     +--Chimarra_wiharawela
+                                           |  |           |  +--| (98)
+                                           |  |           |     +-------Chimarra_zagroensis
+                                           |  |        +--| (54)
+                                           |  |        |  |  +---------Chimarra_augusta
+                                           |  |        |  +--| (82)
+                                           |  |        |     +-----Chimarra_fuscipes
+                                           |  |     +--| (89)
+                                           |  |     |  |  +-----Chimarra_monticola
+                                           |  |     |  +--| (93)
+                                           |  |     |     +--------Chimarra_ridleyi
+                                           |  |  +--| (64)
+                                           |  |  |  +------Chimarra_paracreagra
+                                           |  +--| (60)
+                                           |     |           +---Chimarra_obscura
+                                           |     |        +--| (97)
+                                           |     |        |  +-----Chimarra_socia
+                                           |     |     +--| (88)
+                                           |     |     |  |  +----Chimarra_falculata
+                                           |     |     |  +--| (99)
+                                           |     |     |     +---Chimarra_florida
+                                           |     |  +--| (78)
+                                           |     |  |  |            +--Chimarra_adella
+                                           |     |  |  |        +---| (100)
+                                           |     |  |  |        |   +--Chimarra_schiza
+                                           |     |  |  |     +--| (100)
+                                           |     |  |  |     |  +-----Chimarra_angustipennis
+                                           |     |  |  |  +--| (95)
+                                           |     |  |  |  |  +-----Chimarra_utahensis
+                                           |     |  |  +--| (99)
+                                           |     |  |     +--------Chimarra_uara
+                                           |     +--| (71)
+                                           |        |         +----Chimarra_creagra
+                                           |        |     +---| (100)
+                                           |        |     |   +--Chimarra_limon
+                                           |        |  +--| (100)
+                                           |        |  |  +----Chimarra_jemima
+                                           |        +--| (99)
+                                           |           |        +--Chimarra_emima
+                                           |           |     +--| (100)
+                                           |           |     |  +--Chimarra_picea
+                                           |           +-----| (100)
+                                           |                 +--Chimarra_tapanti
+                                        +--| (21)
+                                        |  |           +--Chimarra_ariadne
+                                        |  |        +--| (100)
+                                        |  |        |  +--Chimarra_monorum
+                                        |  |     +--| (97)
+                                        |  |     |  +--------Chimarra_akkaorum
+                                        |  |  +--| (71)
+                                        |  |  |  |      +**Chimarra_demeter
+                                        |  |  |  |   +--| (100)
+                                        |  |  |  |   |  +--Chimarra_argax
+                                        |  |  |  +---| (100)
+                                        |  |  |      +**Chimarra_shanorum
+                                        |  +--| (33)
+                                        |     |     +----Chimarra_australica
+                                        |     |  +--| (58)
+                                        |     |  |  |           +--------Chimarra_calundoensis
+                                        |     |  |  |        +--| (57)
+                                        |     |  |  |        |  +-----Chimarra_amarganth
+                                        |     |  |  |     +--| (58)
+                                        |     |  |  |     |  +-----Chimarra_uppita
+                                        |     |  |  |  +--| (58)
+                                        |     |  |  |  |  |     +--Chimarra_indigota
+                                        |     |  |  |  |  +-----| (100)
+                                        |     |  |  |  |        |  +--Chimarra_malaisei
+                                        |     |  |  |  |        +--| (100)
+                                        |     |  |  |  |           +-----Chimarra_elia
+                                        |     |  |  +--| (59)
+                                        |     |  |     +------Chimarra_uranka
+                                        |     +--| (32)
+                                        |        |  +-------Chimarra_protuberans
+                                        |        +--| (44)
+                                        |           +-----Chimarra_rhamphodes
+                                     +--| (31)
+                                     |  +-------Chimarra_bispinosa
+                                  +--| (90)
+                                  |  |           +------Chimarra_tsudai
+                                  |  |        +--| (82)
+                                  |  |        |  +-----Chimarra_htinorum
+                                  |  |     +--| (82)
+                                  |  |     |  |           +--Chimarra_argeia
+                                  |  |     |  |     +-----| (100)
+                                  |  |     |  |     |     +**Chimarra_atara
+                                  |  |     |  |  +--| (99)
+                                  |  |     |  |  |  +-------Chimarra_spinifera
+                                  |  |     |  +--| (87)
+                                  |  |     |     +-------Chimarra_batukaua
+                                  |  |  +--| (95)
+                                  |  |  |  |     +------Chimarra_auronitens
+                                  |  |  |  |  +--| (92)
+                                  |  |  |  |  |  +-----Chimarra_suadulla
+                                  |  |  |  +**| (48)
+                                  |  |  |     |  +------Chimarra_burmana
+                                  |  |  |     +--| (88)
+                                  |  |  |        |  +--Chimarra_haimuoi
+                                  |  |  |        +--| (95)
+                                  |  |  |           |  +------Chimarra_lannaensis
+                                  |  |  |           +--| (85)
+                                  |  |  |              +--Chimarra_suthepensis
+                                  |  +--| (95)
+                                  |     |   +--Chimarra_aberrans
+                                  |     +---| (94)
+                                  |         +----Chimarra_joliveti
+                               +--| (100)
+                               |  |         +--Chimarra_bimbltona
+                               |  |  +------| (100)
+                               |  |  |      +**Chimarra_pipake
+                               |  +--| (95)
+                               |     +---------Chimarra_biramosa
+                          +----| (100)
+                          |    |              +--Chimarra_rossi
+                          |    |           +--| (98)
+                          |    |           |  |    +--Doloclanes_carinata
+                          |    |           |  +----| (100)
+                          |    |           |       +---------Wormaldia_thyria
+                          |    |     +-----| (98)
+                          |    |     |     +---Chimarra_septifera
+                          |    |  +--| (72)
+                          |    |  |  |                       +-----------Chimarra_forcipata
+                          |    |  |  |                    +--| (93)
+                          |    |  |  |                    |  |  +----Chimarra_camella
+                          |    |  |  |                    |  +--| (100)
+                          |    |  |  |                    |     +---------Chimarra_camura
+                          |    |  |  |                 +--| (94)
+                          |    |  |  |                 |  +--------Chimarra_kontilos
+                          |    |  |  |              +--| (98)
+                          |    |  |  |              |  +------Chimarra_usitatissima
+                          |    |  |  |           +--| (88)
+                          |    |  |  |           |  +-------Chimarra_chrysosoma
+                          |    |  |  |        +**| (24)
+                          |    |  |  |        |  +----------Chimarra_puertoricensis
+                          |    |  |  |     +--| (47)
+                          |    |  |  |     |  |        +----Chimarra_albomaculata
+                          |    |  |  |     |  |     +--| (98)
+                          |    |  |  |     |  |     |  |  +---Chimarra_braconoides
+                          |    |  |  |     |  |     |  +--| (100)
+                          |    |  |  |     |  |     |     +--Chimarra_gilvimacula
+                          |    |  |  |     |  |  +--| (61)
+                          |    |  |  |     |  |  |  |  +---------Chimarra_distermina
+                          |    |  |  |     |  |  |  +--| (63)
+                          |    |  |  |     |  |  |     +------Chimarra_patosa
+                          |    |  |  |     |  +--| (83)
+                          |    |  |  |     |     |  +-------Chimarra_boraceia
+                          |    |  |  |     |     +--| (84)
+                          |    |  |  |     |        |  +------Chimarra_centrispina
+                          |    |  |  |     |        +--| (89)
+                          |    |  |  |     |           +------Chimarra_froehlichi
+                          |    |  |  |  +--| (43)
+                          |    |  |  |  |  |                  +--Chimarra_irwini
+                          |    |  |  |  |  |               +--| (100)
+                          |    |  |  |  |  |               |  +--Chimarra_straminea
+                          |    |  |  |  |  |            +--| (99)
+                          |    |  |  |  |  |            |  +--------Chimarra_banksi
+                          |    |  |  |  |  |         +--| (95)
+                          |    |  |  |  |  |         |  |  +---------Chimarra_donamariae
+                          |    |  |  |  |  |         |  +--| (98)
+                          |    |  |  |  |  |         |     +-----Chimarra_simpliciforma
+                          |    |  |  |  |  |     +---| (98)
+                          |    |  |  |  |  |     |   |        +**Chimarra_peytoni
+                          |    |  |  |  |  |     |   |     +--| (100)
+                          |    |  |  |  |  |     |   |     |  +**Chimarra_immaculata
+                          |    |  |  |  |  |     |   +-----| (100)
+                          |    |  |  |  |  |     |         +--Chimarra_persimilis
+                          |    |  |  |  |  |  +--| (55)
+                          |    |  |  |  |  |  |  |     +------Chimarra_aureopunctata
+                          |    |  |  |  |  |  |  |  +--| (84)
+                          |    |  |  |  |  |  |  |  |  +-----Chimarra_barrettae
+                          |    |  |  |  |  |  |  +--| (82)
+                          |    |  |  |  |  |  |     |     +----Chimarra_bisectilis
+                          |    |  |  |  |  |  |     |  +--| (96)
+                          |    |  |  |  |  |  |     |  |  +-------Chimarra_didyma
+                          |    |  |  |  |  |  |     +--| (93)
+                          |    |  |  |  |  |  |        +------Chimarra_pablito
+                          |    |  |  |  |  +--| (37)
+                          |    |  |  |  |     |              +--Chimarra_brasiliana
+                          |    |  |  |  |     |           +--| (100)
+                          |    |  |  |  |     |           |  +--Chimarra_parana
+                          |    |  |  |  |     |        +--| (100)
+                          |    |  |  |  |     |        |  +----Chimarra_cultellata
+                          |    |  |  |  |     |     +--| (9)
+                          |    |  |  |  |     |     |  +---------Chimarra_maldonadoi
+                          |    |  |  |  |     |  +--| (8)
+                          |    |  |  |  |     |  |  +-----Chimarra_centralis
+                          |    |  |  |  |     +--| (28)
+                          |    |  |  |  |        |     +--Chimarra_camposae
+                          |    |  |  |  |        |  +--| (85)
+                          |    |  |  |  |        |  |  +---Chimarra_teresae
+                          |    |  |  |  |        +--| (74)
+                          |    |  |  |  |           |        +---Chimarra_geranoides
+                          |    |  |  |  |           |     +--| (95)
+                          |    |  |  |  |           |     |  +---Chimarra_peruviana
+                          |    |  |  |  |           |  +--| (100)
+                          |    |  |  |  |           |  |  +----Chimarra_mycterophora
+                          |    |  |  |  |           +--| (87)
+                          |    |  |  |  |              +-----Chimarra_piliferosa
+                          |    |  |  +--| (65)
+                          |    |  |     |       +--Chimarra_laguna
+                          |    |  |     +-------| (100)
+                          |    |  |             +--Chimarra_texana
+                          |    +--| (100)
+                          |       |  +-------Chimarra_barinita
+                          |       +--| (75)
+                          |          +-------Chimarra_costaricensis
+                      +---| (92)
+                      |   |            +-------Chimarrhodella_ulmeri
+                      |   |     +------| (100)
+                      |   |     |      +----Chimarrhodella_peruviana
+                      |   |  +--| (100)
+                      |   |  |  +--Chimarrhodella_costaricensis
+                      |   +--| (100)
+                      |      |     +------Chimarrhodella_galeata
+                      |      |  +--| (98)
+                      |      |  |  +------Chimarrhodella_nigra
+                      |      +--| (94)
+                      |         |        +-------------Chimarrhodella_pilcopata
+                      |         |     +--| (98)
+                      |         |     |  +-----Chimarrhodella_tobagoensis
+                      |         |  +**| (68)
+                      |         |  |  +----------Chimarrhodella_tapanti
+                      |         +--| (97)
+                      |            +-----------------------------Gunungiella_fiarafiazga
+                   +--| (77)
+                   |  |        +--------Kisaura_consagia
+                   |  |     +--| (97)
+                   |  |     |  |  +--Kisaura_aurascens
+                   |  |     |  +--| (99)
+                   |  |     |     |        +--Kisaura_borealis
+                   |  |     |     |     +--| (100)
+                   |  |     |     |     |  +--Kisaura_nozakii
+                   |  |     |     |  +--| (100)
+                   |  |     |     |  |  +--Kisaura_tsudai
+                   |  |     |     +--| (98)
+                   |  |     |        +------Kisaura_obrussa
+                   |  |  +--| (83)
+                   |  |  |  |  +------Kisaura_hattorii
+                   |  |  |  +**| (71)
+                   |  |  |     |  +--Kisaura_schimplzichta
+                   |  |  |     +--| (100)
+                   |  |  |        +--Kisaura_sura
+                   |  +--| (84)
+                   |     |  +-------------Doloclanes_mohri
+                   |     +--| (76)
+                   |        +----Kisaura_cina
+                +--| (74)
+                |  |        +-----Dolophilodes_distinctus
+                |  |     +--| (93)
+                |  |     |  +------Dolophilodes_novusamericanus
+                |  |  +--| (100)
+                |  |  |  |     +--------Dolophilodes_aequalis
+                |  |  |  |  +--| (100)
+                |  |  |  |  |  +---Dolophilodes_torrentis
+                |  |  |  +--| (93)
+                |  |  |     +----Dolophilodes_pallidipes
+                |  +--| (99)
+                |     +------Dolophilodes_nomugiensis
+             +--| (82)
+             |  |           +-----Hydrobiosella_stenocerca
+             |  |        +--| (99)
+             |  |        |  +--Hydrobiosella_mixta
+             |  |     +--| (67)
+             |  |     |  |  +-----Hydrobiosella_uncinata
+             |  |     |  +--| (47)
+             |  |     |     +-----Dolophilodes_elongatus
+             |  |  +--| (42)
+             |  |  |  |     +-------Hydrobiosella_bispina
+             |  |  |  |  +--| (99)
+             |  |  |  |  |  +----Hydrobiosella_waddama
+             |  |  |  +--| (89)
+             |  |  |     +--------Xenobiosella_motueka
+             |  +--| (76)
+             |     |        +-----------------Dolophilodes_forcipatus
+             |     |     +--| (90)
+             |     |     |  +--Dolophilodes_spiniferus
+             |     |  +--| (74)
+             |     |  |  |     +----Cryptobiosella_hastata
+             |     |  |  |  +--| (93)
+             |     |  |  |  |  |  +-----Dolophilodes_chilensis
+             |     |  |  |  |  +--| (94)
+             |     |  |  |  |     +------Dolophilodes_dorcus
+             |     |  |  +--| (82)
+             |     |  |     |  +--Cryptobiosella_spinosa
+             |     |  |     +--| (97)
+             |     |  |        +---Cryptobiosella_tridens
+             |     +--| (75)
+             |        +--------Hydrobiosella_tonela
+          +--| (74)
+          |  |        +----------------Stenopsyche_marmorata
+          |  |  +-----| (96)
+          |  |  |     |               +---Polycentropus_interruptus
+          |  |  |     |       +-------| (100)
+          |  |  |     |       |       +-----------------------Chimarra_beckeri
+          |  |  |     +-------| (100)
+          |  |  |             +----------------Lype_diversa
+          |  +--| (71)
+          |     +----------Dolophilodes_major
+       +--| (85)
+       |  |             +----Wormaldia_gabriella
+       |  |          +--| (100)
+       |  |          |  +--------Wormaldia_niiensis
+       |  |       +--| (96)
+       |  |       |  +---Wormaldia_shawnee
+       |  |    +--| (63)
+       |  |    |  |  +-------Wormaldia_moesta
+       |  |    |  +--| (85)
+       |  |    |     |      +--Wormaldia_triangulifera
+       |  |    |     |  +---| (100)
+       |  |    |     |  |   |           +--Chimarra_marginata
+       |  |    |     |  |   |        +--| (100)
+       |  |    |     |  |   |        |  +--Wormaldia_subnigra
+       |  |    |     |  |   |     +--| (100)
+       |  |    |     |  |   |     |  +---Wormaldia_occipitalis
+       |  |    |     |  |   |  +--| (98)
+       |  |    |     |  |   |  |  +----Wormaldia_khourmai
+       |  |    |     |  |   +--| (93)
+       |  |    |     |  |      |     +--Wormaldia_lusitanica
+       |  |    |     |  |      |  +--| (99)
+       |  |    |     |  |      |  |  +---------Wormaldia_variegata
+       |  |    |     |  |      +--| (93)
+       |  |    |     |  |         +------Wormaldia_mediana
+       |  |    |     +--| (64)
+       |  |    |        |  +--------Wormaldia_kakopteros
+       |  |    |        +--| (59)
+       |  |    |           +-------Wormaldia_occidea
+       |  +----| (99)
+       |       |           +-----------Wormaldia_insignis
+       |       |        +--| (62)
+       |       |        |  +----Wormaldia_planae
+       |       |     +--| (91)
+       |       |     |  |     +----Wormaldia_arizonensis
+       |       |     |  |  +--| (100)
+       |       |     |  |  |  +-----Wormaldia_tarasca
+       |       |     |  +--| (100)
+       |       |     |     +------Wormaldia_palma
+       |       |  +--| (93)
+       |       |  |  |  +----Wormaldia_copiosa
+       |       |  |  +--| (50)
+       |       |  |     |   +------Wormaldia_corvina
+       |       |  |     +---| (100)
+       |       |  |         +----Wormaldia_pulla
+       |       +--| (61)
+       |          +----Wormaldia_anilla
+    +--| (90)
+    |  |            +-------Philopotamus_montanus
+    |  |        +---| (98)
+    |  |        |   +-----Philopotamus_ludificatus
+    |  |     +**| (57)
+    |  |     |  +---Philopotamus_variegatus
+    |  +-----| (100)
+    |        +-----Philopotamus_liguricus
++---| (96)
+|   +----------Gunungiella_segsafiazga
+|
++--------------Arctopsyche_grandis
+|
++---------------------------------------------Oxyethira_rossi
+
+Tree in newick format:
+
+(((((((((((((((((Chimarra_feria:0.1231034833,Chimarra_aterrima:0.1279867529)94:0.0707346954,((((Chimarra_acuta:0.0723715653,((Chimarra_beameri:0.0613532516,Chimarra_flinti:0.0414108012)73:0.0308657560,Chimarra_munozi:0.0895164585)98:0.0200138718)23:0.0309212712,Chimarra_ruficeps:0.2365858957)22:0.0150645787,((((Chimarra_ortiziana:0.0103618614,Chimarra_paraortiziana:0.0090038228)100:0.0493418261,(Chimarra_colmillo:0.1390056107,(Chimarra_platyrhina:0.0960474166,(Chimarra_villalobosi:0.0000021155,Chimarra_wilcuma:0.0044858729)100:0.0536531949)100:0.0219029545)97:0.0159184405)98:0.0242621762,Chimarra_virgencita:0.1164902060)98:0.0114614195,(((Chimarra_bidens:0.0570352450,Chimarra_caribea:0.0793422600)100:0.0207659736,Chimarra_duckworthi:0.1016927468)100:0.0563934005,Chimarra_dentosa:0.1828632141)52:0.0127479306)99:0.0178440852)23:0.0136512628,((((Chimarra_poolei:0.0547917220,Chimarra_spangleri:0.1125537042)100:0.0135951891,Chimarra_rafita:0.0806736900)88:0.0038364465,(Chimarra_adamsae:0.0783425880,Chimarra_adnama:0.1624916340)94:0.0067302130)98:0.0142219726,Chimarra_sadayu:0.1623183940)21:0.0179738346)16:0.0046573035)14:0.0147485928,((((((Chimarra_dulitensis:0.1536043386,(Chimarra_ambulans:0.1878590255,Chimarra_primula:0.0988151767)98:0.0138639053)98:0.0373822433,(((Chimarra_khamuorum:0.0016356018,Chimarra_chiangmaiensis:0.0057068339)100:0.0658434028,(Chimarra_okuihorum:0.0017579456,Chimarra_wiharawela:0.0052704992)100:0.0376867284)100:0.0625376880,Chimarra_zagroensis:0.1446076160)98:0.0502407094)70:0.0076922218,(Chimarra_augusta:0.1754632608,Chimarra_fuscipes:0.1192698247)82:0.0289051560)54:0.0109899068,(Chimarra_monticola:0.1199446319,Chimarra_ridleyi:0.1603035142)93:0.0308997831)89:0.0195951406,Chimarra_paracreagra:0.1283143983)64:0.0146289731,((((Chimarra_obscura:0.0863366584,Chimarra_socia:0.1121455365)97:0.0308620872,(Chimarra_falculata:0.1003624719,Chimarra_florida:0.0862012033)99:0.0656449214)88:0.0170069105,((((Chimarra_adella:0.0008960300,Chimarra_schiza:0.0009277442)100:0.0710532717,Chimarra_angustipennis:0.1145795703)100:0.0501391991,Chimarra_utahensis:0.1091261978)95:0.0201184591,Chimarra_uara:0.1659455511)99:0.0298315329)78:0.0094829652,(((Chimarra_creagra:0.0895299285,Chimarra_limon:0.0345744238)100:0.0742731858,Chimarra_jemima:0.0968500278)100:0.0572724129,((Chimarra_emima:0.0006620765,Chimarra_picea:0.0007224409)100:0.0014627072,Chimarra_tapanti:0.0006911427)100:0.1084799623)99:0.0415574641)71:0.0112037341)60:0.0190151159)17:0.0209592098,((((Chimarra_ariadne:0.0221260679,Chimarra_monorum:0.0578914517)100:0.0405469631,Chimarra_akkaorum:0.1640386231)97:0.0527568739,((Chimarra_demeter:0.0000021232,Chimarra_argax:0.0006985389)100:0.0020297687,Chimarra_shanorum:0.0000029581)100:0.0857354703)71:0.0359723090,((Chimarra_australica:0.0944652753,((((Chimarra_calundoensis:0.1742508707,Chimarra_amarganth:0.1147643865)57:0.0168536075,Chimarra_uppita:0.1136439997)58:0.0317841548,(Chimarra_indigota:0.0463449285,(Chimarra_malaisei:0.0454205523,Chimarra_elia:0.1119299777)100:0.0263196499)100:0.1069781279)58:0.0399567015,Chimarra_uranka:0.1339931761)59:0.0220977880)58:0.0230483969,(Chimarra_protuberans:0.1405842188,Chimarra_rhamphodes:0.1220617189)44:0.0381157043)32:0.0151834336)33:0.0133243936)21:0.0121341463,Chimarra_bispinosa:0.1421590681)31:0.0156113334,((((Chimarra_tsudai:0.1293345831,Chimarra_htinorum:0.1176145046)82:0.0423094105,(((Chimarra_argeia:0.0027347090,Chimarra_atara:0.0000024512)100:0.1157946853,Chimarra_spinifera:0.1460932857)99:0.0282060231,Chimarra_batukaua:0.1527103784)87:0.0027444649)82:0.0189505171,((Chimarra_auronitens:0.1349333858,Chimarra_suadulla:0.1119831575)92:0.0446060734,(Chimarra_burmana:0.1347159314,(Chimarra_haimuoi:0.0340241766,(Chimarra_lannaensis:0.1282655631,Chimarra_suthepensis:0.0331753950)85:0.0357680429)95:0.0317661469)88:0.0286459423)48:0.0000023113)95:0.0089416307,(Chimarra_aberrans:0.0693001653,Chimarra_joliveti:0.0892607520)94:0.0709215681)95:0.0315738203)90:0.0197920051,((Chimarra_bimbltona:0.0008483838,Chimarra_pipake:0.0000010239)100:0.1387351922,Chimarra_biramosa:0.1763436021)95:0.0440275904)100:0.0611033581,((((Chimarra_rossi:0.0448139993,(Doloclanes_carinata:0.0259601282,Wormaldia_thyria:0.1866565902)100:0.0965907390)98:0.0272226383,Chimarra_septifera:0.0860632160)98:0.1098347600,((((((((Chimarra_forcipata:0.2164299762,(Chimarra_camella:0.1037302438,Chimarra_camura:0.1812047262)100:0.0605126415)93:0.0208540873,Chimarra_kontilos:0.1745322177)94:0.0182263832,Chimarra_usitatissima:0.1285569396)98:0.0222587307,Chimarra_chrysosoma:0.1415774930)88:0.0230320515,Chimarra_puertoricensis:0.1957156289)24:0.0000028182,(((Chimarra_albomaculata:0.1000289835,(Chimarra_braconoides:0.0741980769,Chimarra_gilvimacula:0.0525062507)100:0.0646865897)98:0.0223958113,(Chimarra_distermina:0.1791733264,Chimarra_patosa:0.1301298877)63:0.0209767737)61:0.0156860468,(Chimarra_boraceia:0.1496267382,(Chimarra_centrispina:0.1298683168,Chimarra_froehlichi:0.1380728414)89:0.0336945439)84:0.0476991251)83:0.0167404647)47:0.0223273299,((((((Chimarra_irwini:0.0266527539,Chimarra_straminea:0.0249510927)100:0.0564186727,Chimarra_banksi:0.1651789371)99:0.0512823958,(Chimarra_donamariae:0.1810878776,Chimarra_simpliciforma:0.1150558773)98:0.0271024427)95:0.0119985265,((Chimarra_peytoni:0.0000029665,Chimarra_immaculata:0.0000029332)100:0.0038597125,Chimarra_persimilis:0.0010507391)100:0.1196900419)98:0.0722901534,((Chimarra_aureopunctata:0.1257757619,Chimarra_barrettae:0.1082989436)84:0.0234568335,((Chimarra_bisectilis:0.0909682466,Chimarra_didyma:0.1407418554)96:0.0243356478,Chimarra_pablito:0.1252647341)93:0.0308729428)82:0.0274142774)55:0.0189055973,(((((Chimarra_brasiliana:0.0445771769,Chimarra_parana:0.0131660596)100:0.0265701829,Chimarra_cultellata:0.1006594362)100:0.0235311237,Chimarra_maldonadoi:0.1776329235)9:0.0275493856,Chimarra_centralis:0.1183158118)8:0.0052739691,((Chimarra_camposae:0.0690539309,Chimarra_teresae:0.0876698794)85:0.0285604943,(((Chimarra_geranoides:0.0772617847,Chimarra_peruviana:0.0745025735)95:0.0455412322,Chimarra_mycterophora:0.1023590524)100:0.0537785132,Chimarra_piliferosa:0.1227683756)87:0.0159156369)74:0.0161432217)28:0.0258317175)37:0.0379396036)43:0.0079616033,(Chimarra_laguna:0.0135296846,Chimarra_texana:0.0112958432)100:0.1489267294)65:0.0190008130)72:0.0163842417,(Chimarra_barinita:0.1520254417,Chimarra_costaricensis:0.1447589812)75:0.0464049322)100:0.0450616080)100:0.0994396034,(((Chimarrhodella_ulmeri:0.1431769451,Chimarrhodella_peruviana:0.1008072894)100:0.1364103497,Chimarrhodella_costaricensis:0.0694454150)100:0.0557709762,((Chimarrhodella_galeata:0.1270093284,Chimarrhodella_nigra:0.1281849163)98:0.0114860498,(((Chimarrhodella_pilcopata:0.2487876907,Chimarrhodella_tobagoensis:0.1160691079)98:0.0295459285,Chimarrhodella_tapanti:0.2037502399)68:0.0000027424,Gunungiella_fiarafiazga:0.5380937400)97:0.0347549562)94:0.0344620370)100:0.0437601739)92:0.0794937212,(((Kisaura_consagia:0.1625986336,(Kisaura_aurascens:0.0554561715,(((Kisaura_borealis:0.0394537903,Kisaura_nozakii:0.0539477506)100:0.0118732252,Kisaura_tsudai:0.0532634960)100:0.0246515068,Kisaura_obrussa:0.1233855956)98:0.0152950720)99:0.0214046958)97:0.0325345061,(Kisaura_hattorii:0.1249736437,(Kisaura_schimplzichta:0.0430242077,Kisaura_sura:0.0215051919)100:0.0613244123)71:0.0000024440)83:0.0172905562,(Doloclanes_mohri:0.2585654870,Kisaura_cina:0.1036355308)76:0.0102845333)84:0.0297283031)77:0.0443264684,(((Dolophilodes_distinctus:0.1073352207,Dolophilodes_novusamericanus:0.1276339284)93:0.0479252997,((Dolophilodes_aequalis:0.1592411579,Dolophilodes_torrentis:0.0751435226)100:0.0302525711,Dolophilodes_pallidipes:0.0995288923)93:0.0149309226)100:0.0133875907,Dolophilodes_nomugiensis:0.1232251250)99:0.0332131748)74:0.0283495229,((((Hydrobiosella_stenocerca:0.1147947314,Hydrobiosella_mixta:0.0504626743)99:0.0399566935,(Hydrobiosella_uncinata:0.1126960633,Dolophilodes_elongatus:0.1112838117)47:0.0238744894)67:0.0461803376,((Hydrobiosella_bispina:0.1507387745,Hydrobiosella_waddama:0.0973058997)99:0.0244999054,Xenobiosella_motueka:0.1743388675)89:0.0310380401)42:0.0270006035,(((Dolophilodes_forcipatus:0.3276939917,Dolophilodes_spiniferus:0.0672759429)90:0.0547780066,((Cryptobiosella_hastata:0.0963487903,(Dolophilodes_chilensis:0.1084558090,Dolophilodes_dorcus:0.1347858312)94:0.0411482624)93:0.0317957703,(Cryptobiosella_spinosa:0.0552291855,Cryptobiosella_tridens:0.0788689165)97:0.0156678183)82:0.0227006067)74:0.0098293900,Hydrobiosella_tonela:0.1693556523)75:0.0219522327)76:0.0320524832)82:0.0175990988,((Stenopsyche_marmorata:0.2993283045,((Polycentropus_interruptus:0.0819831051,Chimarra_beckeri:0.4224240073)100:0.1470769594,Lype_diversa:0.3084277461)100:0.1455804624)96:0.1116809537,Dolophilodes_major:0.1985552750)71:0.0093372022)74:0.0142438984,((((Wormaldia_gabriella:0.1048887447,Wormaldia_niiensis:0.1660987990)100:0.0259819725,Wormaldia_shawnee:0.0845616745)96:0.0253798323,(Wormaldia_moesta:0.1456891213,((Wormaldia_triangulifera:0.0696345817,((((Chimarra_marginata:0.0054458635,Wormaldia_subnigra:0.0058229773)100:0.0589373689,Wormaldia_occipitalis:0.0784303780)100:0.0288203130,Wormaldia_khourmai:0.1048601956)98:0.0337693256,((Wormaldia_lusitanica:0.0281818842,Wormaldia_variegata:0.1786890634)99:0.0322988934,Wormaldia_mediana:0.1314591594)93:0.0123755897)93:0.0341071512)100:0.0844095608,(Wormaldia_kakopteros:0.1625962307,Wormaldia_occidea:0.1467356817)59:0.0026376635)64:0.0067930904)85:0.0110391657)63:0.0386209540,((((Wormaldia_insignis:0.2148917077,Wormaldia_planae:0.0971598039)62:0.0159083622,((Wormaldia_arizonensis:0.0934157664,Wormaldia_tarasca:0.1214543298)100:0.0665756152,Wormaldia_palma:0.1308974000)100:0.0655687580)91:0.0434189825,(Wormaldia_copiosa:0.0981309564,(Wormaldia_corvina:0.1365764298,Wormaldia_pulla:0.1020719348)100:0.0772011614)50:0.0180563364)93:0.0082034048,Wormaldia_anilla:0.1001434838)61:0.0056451535)99:0.1028081189)85:0.0587039671,(((Philopotamus_montanus:0.1415930256,Philopotamus_ludificatus:0.1151450994)98:0.0863617883,Philopotamus_variegatus:0.0847767507)57:0.0000021300,Philopotamus_liguricus:0.1206344728)100:0.1175727051)90:0.0671875942,Gunungiella_segsafiazga:0.1953383958)96:0.0763081464,Arctopsyche_grandis:0.2651901306,Oxyethira_rossi:0.8136859226);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -51106.493377
+Robinson-Foulds distance between ML tree and consensus tree: 28
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                                        +------Chimarra_feria
+                                                    +---| (94)
+                                                    |   +------Chimarra_aterrima
+                                                 +--| (6)
+                                                 |  |        +----Chimarra_acuta
+                                                 |  |     +--| (74)
+                                                 |  |     |  +-----------Chimarra_ruficeps
+                                                 |  |  +--| (69)
+                                                 |  |  |  |           +--Chimarra_ortiziana
+                                                 |  |  |  |        +--| (100)
+                                                 |  |  |  |        |  +--Chimarra_paraortiziana
+                                                 |  |  |  |     +--| (98)
+                                                 |  |  |  |     |  |  +------Chimarra_colmillo
+                                                 |  |  |  |     |  +--| (97)
+                                                 |  |  |  |     |     |  +----Chimarra_platyrhina
+                                                 |  |  |  |     |     +--| (100)
+                                                 |  |  |  |     |        |  +--Chimarra_villalobosi
+                                                 |  |  |  |     |        +--| (100)
+                                                 |  |  |  |     |           +--Chimarra_wilcuma
+                                                 |  |  |  |  +--| (98)
+                                                 |  |  |  |  |  +-----Chimarra_virgencita
+                                                 |  |  |  +--| (99)
+                                                 |  |  |     |        +--Chimarra_bidens
+                                                 |  |  |     |     +--| (100)
+                                                 |  |  |     |     |  +---Chimarra_caribea
+                                                 |  |  |     |  +--| (100)
+                                                 |  |  |     |  |  +----Chimarra_duckworthi
+                                                 |  |  |     +--| (52)
+                                                 |  |  |        +---------Chimarra_dentosa
+                                                 |  +--| (6)
+                                                 |     |        +--Chimarra_poolei
+                                                 |     |     +--| (100)
+                                                 |     |     |  +-----Chimarra_spangleri
+                                                 |     |  +--| (88)
+                                                 |     |  |  +---Chimarra_rafita
+                                                 |     +--| (98)
+                                                 |        |  +---Chimarra_adamsae
+                                                 |        +--| (94)
+                                                 |           +--------Chimarra_adnama
+                                              +--| (18)
+                                              |  |                 +-------Chimarra_dulitensis
+                                              |  |              +--| (98)
+                                              |  |              |  |  +---------Chimarra_ambulans
+                                              |  |              |  +--| (98)
+                                              |  |              |     +----Chimarra_primula
+                                              |  |           +--| (70)
+                                              |  |           |  |        +--Chimarra_khamuorum
+                                              |  |           |  |     +--| (100)
+                                              |  |           |  |     |  +--Chimarra_chiangmaiensis
+                                              |  |           |  |  +--| (100)
+                                              |  |           |  |  |  |  +--Chimarra_okuihorum
+                                              |  |           |  |  |  +--| (100)
+                                              |  |           |  |  |     +--Chimarra_wiharawela
+                                              |  |           |  +--| (98)
+                                              |  |           |     +-------Chimarra_zagroensis
+                                              |  |        +--| (54)
+                                              |  |        |  |  +--------Chimarra_augusta
+                                              |  |        |  +--| (82)
+                                              |  |        |     +-----Chimarra_fuscipes
+                                              |  |     +--| (89)
+                                              |  |     |  |  +-----Chimarra_monticola
+                                              |  |     |  +--| (93)
+                                              |  |     |     +--------Chimarra_ridleyi
+                                              |  |  +--| (64)
+                                              |  |  |  +------Chimarra_paracreagra
+                                              |  +--| (60)
+                                              |     |           +---Chimarra_obscura
+                                              |     |        +--| (97)
+                                              |     |        |  +-----Chimarra_socia
+                                              |     |     +--| (88)
+                                              |     |     |  |  +----Chimarra_falculata
+                                              |     |     |  +--| (99)
+                                              |     |     |     +---Chimarra_florida
+                                              |     |  +--| (78)
+                                              |     |  |  |            +--Chimarra_adella
+                                              |     |  |  |        +---| (100)
+                                              |     |  |  |        |   +--Chimarra_schiza
+                                              |     |  |  |     +--| (100)
+                                              |     |  |  |     |  +-----Chimarra_angustipennis
+                                              |     |  |  |  +--| (95)
+                                              |     |  |  |  |  +-----Chimarra_utahensis
+                                              |     |  |  +--| (99)
+                                              |     |  |     +--------Chimarra_uara
+                                              |     +--| (71)
+                                              |        |         +----Chimarra_creagra
+                                              |        |     +---| (100)
+                                              |        |     |   +--Chimarra_limon
+                                              |        |  +--| (100)
+                                              |        |  |  +----Chimarra_jemima
+                                              |        +--| (99)
+                                              |           |        +--Chimarra_emima
+                                              |           |     +--| (100)
+                                              |           |     |  +--Chimarra_picea
+                                              |           +-----| (100)
+                                              |                 +--Chimarra_tapanti
+                                           +--| (61)
+                                           |  |           +--Chimarra_ariadne
+                                           |  |        +--| (100)
+                                           |  |        |  +--Chimarra_monorum
+                                           |  |     +--| (97)
+                                           |  |     |  +--------Chimarra_akkaorum
+                                           |  |  +--| (71)
+                                           |  |  |  |      +--Chimarra_demeter
+                                           |  |  |  |   +--| (100)
+                                           |  |  |  |   |  +--Chimarra_argax
+                                           |  |  |  +---| (100)
+                                           |  |  |      +--Chimarra_shanorum
+                                           |  +--| (33)
+                                           |     |     +----Chimarra_australica
+                                           |     |  +--| (58)
+                                           |     |  |  |           +--------Chimarra_calundoensis
+                                           |     |  |  |        +--| (57)
+                                           |     |  |  |        |  +-----Chimarra_amarganth
+                                           |     |  |  |     +--| (58)
+                                           |     |  |  |     |  +-----Chimarra_uppita
+                                           |     |  |  |  +--| (58)
+                                           |     |  |  |  |  |     +--Chimarra_indigota
+                                           |     |  |  |  |  +-----| (100)
+                                           |     |  |  |  |        |  +--Chimarra_malaisei
+                                           |     |  |  |  |        +--| (100)
+                                           |     |  |  |  |           +-----Chimarra_elia
+                                           |     |  |  +--| (59)
+                                           |     |  |     +------Chimarra_uranka
+                                           |     +--| (32)
+                                           |        |  +-------Chimarra_protuberans
+                                           |        +--| (44)
+                                           |           +-----Chimarra_rhamphodes
+                                        +--| (63)
+                                        |  +-------Chimarra_bispinosa
+                                     +--| (42)
+                                     |  |           +------Chimarra_tsudai
+                                     |  |        +--| (82)
+                                     |  |        |  +-----Chimarra_htinorum
+                                     |  |     +--| (82)
+                                     |  |     |  |           +--Chimarra_argeia
+                                     |  |     |  |     +-----| (100)
+                                     |  |     |  |     |     +--Chimarra_atara
+                                     |  |     |  |  +--| (99)
+                                     |  |     |  |  |  +-------Chimarra_spinifera
+                                     |  |     |  +--| (87)
+                                     |  |     |     +-------Chimarra_batukaua
+                                     |  |  +--| (95)
+                                     |  |  |  |     +------Chimarra_auronitens
+                                     |  |  |  |  +--| (92)
+                                     |  |  |  |  |  +-----Chimarra_suadulla
+                                     |  |  |  +--| (48)
+                                     |  |  |     |  +------Chimarra_burmana
+                                     |  |  |     +--| (88)
+                                     |  |  |        |  +--Chimarra_haimuoi
+                                     |  |  |        +--| (95)
+                                     |  |  |           |  +------Chimarra_lannaensis
+                                     |  |  |           +--| (85)
+                                     |  |  |              +--Chimarra_suthepensis
+                                     |  +--| (95)
+                                     |     |   +--Chimarra_aberrans
+                                     |     +---| (94)
+                                     |         +----Chimarra_joliveti
+                                  +--| (90)
+                                  |  |        +--Chimarra_beameri
+                                  |  |     +--| (73)
+                                  |  |     |  +--Chimarra_flinti
+                                  |  |  +--| (98)
+                                  |  |  |  +-----Chimarra_munozi
+                                  |  +--| (72)
+                                  |     +-------Chimarra_sadayu
+                               +--| (100)
+                               |  |         +--Chimarra_bimbltona
+                               |  |  +------| (100)
+                               |  |  |      +--Chimarra_pipake
+                               |  +--| (95)
+                               |     +---------Chimarra_biramosa
+                          +----| (100)
+                          |    |              +--Chimarra_rossi
+                          |    |           +--| (98)
+                          |    |           |  |    +--Doloclanes_carinata
+                          |    |           |  +----| (100)
+                          |    |           |       +---------Wormaldia_thyria
+                          |    |     +-----| (98)
+                          |    |     |     +---Chimarra_septifera
+                          |    |  +--| (72)
+                          |    |  |  |                    +-----------Chimarra_forcipata
+                          |    |  |  |                 +--| (93)
+                          |    |  |  |                 |  |  +----Chimarra_camella
+                          |    |  |  |                 |  +--| (100)
+                          |    |  |  |                 |     +---------Chimarra_camura
+                          |    |  |  |              +--| (94)
+                          |    |  |  |              |  +--------Chimarra_kontilos
+                          |    |  |  |           +--| (98)
+                          |    |  |  |           |  +------Chimarra_usitatissima
+                          |    |  |  |        +--| (88)
+                          |    |  |  |        |  +-------Chimarra_chrysosoma
+                          |    |  |  |     +--| (47)
+                          |    |  |  |     |  |           +----Chimarra_albomaculata
+                          |    |  |  |     |  |        +--| (98)
+                          |    |  |  |     |  |        |  |  +---Chimarra_braconoides
+                          |    |  |  |     |  |        |  +--| (100)
+                          |    |  |  |     |  |        |     +--Chimarra_gilvimacula
+                          |    |  |  |     |  |     +--| (61)
+                          |    |  |  |     |  |     |  |  +---------Chimarra_distermina
+                          |    |  |  |     |  |     |  +--| (63)
+                          |    |  |  |     |  |     |     +------Chimarra_patosa
+                          |    |  |  |     |  |  +--| (83)
+                          |    |  |  |     |  |  |  |  +-------Chimarra_boraceia
+                          |    |  |  |     |  |  |  +--| (84)
+                          |    |  |  |     |  |  |     |  +------Chimarra_centrispina
+                          |    |  |  |     |  |  |     +--| (89)
+                          |    |  |  |     |  |  |        +-------Chimarra_froehlichi
+                          |    |  |  |     |  +--| (41)
+                          |    |  |  |     |     +----------Chimarra_puertoricensis
+                          |    |  |  |  +--| (43)
+                          |    |  |  |  |  |                     +--Chimarra_irwini
+                          |    |  |  |  |  |                  +--| (100)
+                          |    |  |  |  |  |                  |  +--Chimarra_straminea
+                          |    |  |  |  |  |               +--| (99)
+                          |    |  |  |  |  |               |  +--------Chimarra_banksi
+                          |    |  |  |  |  |            +--| (95)
+                          |    |  |  |  |  |            |  |  +---------Chimarra_donamariae
+                          |    |  |  |  |  |            |  +--| (98)
+                          |    |  |  |  |  |            |     +-----Chimarra_simpliciforma
+                          |    |  |  |  |  |        +---| (98)
+                          |    |  |  |  |  |        |   |        +--Chimarra_peytoni
+                          |    |  |  |  |  |        |   |     +--| (100)
+                          |    |  |  |  |  |        |   |     |  +--Chimarra_immaculata
+                          |    |  |  |  |  |        |   +-----| (100)
+                          |    |  |  |  |  |        |         +--Chimarra_persimilis
+                          |    |  |  |  |  |     +--| (55)
+                          |    |  |  |  |  |     |  |     +------Chimarra_aureopunctata
+                          |    |  |  |  |  |     |  |  +--| (84)
+                          |    |  |  |  |  |     |  |  |  +----Chimarra_barrettae
+                          |    |  |  |  |  |     |  +--| (82)
+                          |    |  |  |  |  |     |     |     +----Chimarra_bisectilis
+                          |    |  |  |  |  |     |     |  +--| (96)
+                          |    |  |  |  |  |     |     |  |  +-------Chimarra_didyma
+                          |    |  |  |  |  |     |     +--| (93)
+                          |    |  |  |  |  |     |        +------Chimarra_pablito
+                          |    |  |  |  |  |  +--| (38)
+                          |    |  |  |  |  |  |  |           +--Chimarra_brasiliana
+                          |    |  |  |  |  |  |  |        +--| (100)
+                          |    |  |  |  |  |  |  |        |  +--Chimarra_parana
+                          |    |  |  |  |  |  |  |     +--| (100)
+                          |    |  |  |  |  |  |  |     |  +----Chimarra_cultellata
+                          |    |  |  |  |  |  |  |  +--| (42)
+                          |    |  |  |  |  |  |  |  |  +-----Chimarra_centralis
+                          |    |  |  |  |  |  |  +--| (79)
+                          |    |  |  |  |  |  |     |     +--Chimarra_camposae
+                          |    |  |  |  |  |  |     |  +--| (85)
+                          |    |  |  |  |  |  |     |  |  +---Chimarra_teresae
+                          |    |  |  |  |  |  |     +--| (74)
+                          |    |  |  |  |  |  |        |        +---Chimarra_geranoides
+                          |    |  |  |  |  |  |        |     +--| (95)
+                          |    |  |  |  |  |  |        |     |  +---Chimarra_peruviana
+                          |    |  |  |  |  |  |        |  +--| (100)
+                          |    |  |  |  |  |  |        |  |  +----Chimarra_mycterophora
+                          |    |  |  |  |  |  |        +--| (87)
+                          |    |  |  |  |  |  |           +------Chimarra_piliferosa
+                          |    |  |  |  |  +--| (37)
+                          |    |  |  |  |     +--------Chimarra_maldonadoi
+                          |    |  |  +--| (65)
+                          |    |  |     |       +--Chimarra_laguna
+                          |    |  |     +-------| (100)
+                          |    |  |             +--Chimarra_texana
+                          |    +--| (100)
+                          |       |  +-------Chimarra_barinita
+                          |       +--| (75)
+                          |          +-------Chimarra_costaricensis
+                      +---| (92)
+                      |   |            +-------Chimarrhodella_ulmeri
+                      |   |     +------| (100)
+                      |   |     |      +----Chimarrhodella_peruviana
+                      |   |  +--| (100)
+                      |   |  |  +--Chimarrhodella_costaricensis
+                      |   +--| (100)
+                      |      |     +------Chimarrhodella_galeata
+                      |      |  +--| (98)
+                      |      |  |  +------Chimarrhodella_nigra
+                      |      +--| (94)
+                      |         |        +-------------Chimarrhodella_pilcopata
+                      |         |     +--| (98)
+                      |         |     |  +-----Chimarrhodella_tobagoensis
+                      |         |  +--| (68)
+                      |         |  |  +----------Chimarrhodella_tapanti
+                      |         +--| (97)
+                      |            +-----------------------------Gunungiella_fiarafiazga
+                   +--| (77)
+                   |  |        +--------Kisaura_consagia
+                   |  |     +--| (97)
+                   |  |     |  |  +--Kisaura_aurascens
+                   |  |     |  +--| (99)
+                   |  |     |     |        +--Kisaura_borealis
+                   |  |     |     |     +--| (100)
+                   |  |     |     |     |  +--Kisaura_nozakii
+                   |  |     |     |  +--| (100)
+                   |  |     |     |  |  +--Kisaura_tsudai
+                   |  |     |     +--| (98)
+                   |  |     |        +------Kisaura_obrussa
+                   |  |  +--| (83)
+                   |  |  |  |  +------Kisaura_hattorii
+                   |  |  |  +--| (71)
+                   |  |  |     |  +--Kisaura_schimplzichta
+                   |  |  |     +--| (100)
+                   |  |  |        +--Kisaura_sura
+                   |  +--| (84)
+                   |     |  +-------------Doloclanes_mohri
+                   |     +--| (76)
+                   |        +----Kisaura_cina
+                +--| (74)
+                |  |        +-----Dolophilodes_distinctus
+                |  |     +--| (93)
+                |  |     |  +------Dolophilodes_novusamericanus
+                |  |  +--| (100)
+                |  |  |  |     +--------Dolophilodes_aequalis
+                |  |  |  |  +--| (100)
+                |  |  |  |  |  +---Dolophilodes_torrentis
+                |  |  |  +--| (93)
+                |  |  |     +----Dolophilodes_pallidipes
+                |  +--| (99)
+                |     +------Dolophilodes_nomugiensis
+             +--| (82)
+             |  |              +-----Hydrobiosella_stenocerca
+             |  |           +--| (99)
+             |  |           |  +--Hydrobiosella_mixta
+             |  |        +--| (50)
+             |  |        |  +------Hydrobiosella_uncinata
+             |  |     +--| (67)
+             |  |     |  +-----Dolophilodes_elongatus
+             |  |  +--| (42)
+             |  |  |  |     +-------Hydrobiosella_bispina
+             |  |  |  |  +--| (99)
+             |  |  |  |  |  +----Hydrobiosella_waddama
+             |  |  |  +--| (89)
+             |  |  |     +--------Xenobiosella_motueka
+             |  +--| (76)
+             |     |        +-----------------Dolophilodes_forcipatus
+             |     |     +--| (90)
+             |     |     |  +--Dolophilodes_spiniferus
+             |     |  +--| (74)
+             |     |  |  |     +----Cryptobiosella_hastata
+             |     |  |  |  +--| (93)
+             |     |  |  |  |  |  +-----Dolophilodes_chilensis
+             |     |  |  |  |  +--| (94)
+             |     |  |  |  |     +------Dolophilodes_dorcus
+             |     |  |  +--| (82)
+             |     |  |     |  +--Cryptobiosella_spinosa
+             |     |  |     +--| (97)
+             |     |  |        +---Cryptobiosella_tridens
+             |     +--| (75)
+             |        +--------Hydrobiosella_tonela
+          +--| (74)
+          |  |        +----------------Stenopsyche_marmorata
+          |  |  +-----| (96)
+          |  |  |     |               +---Polycentropus_interruptus
+          |  |  |     |       +-------| (100)
+          |  |  |     |       |       +-----------------------Chimarra_beckeri
+          |  |  |     +-------| (100)
+          |  |  |             +----------------Lype_diversa
+          |  +--| (71)
+          |     +----------Dolophilodes_major
+       +--| (85)
+       |  |             +----Wormaldia_gabriella
+       |  |          +--| (100)
+       |  |          |  +--------Wormaldia_niiensis
+       |  |       +--| (96)
+       |  |       |  +---Wormaldia_shawnee
+       |  |    +--| (63)
+       |  |    |  |  +-------Wormaldia_moesta
+       |  |    |  +--| (85)
+       |  |    |     |      +--Wormaldia_triangulifera
+       |  |    |     |  +---| (100)
+       |  |    |     |  |   |           +--Chimarra_marginata
+       |  |    |     |  |   |        +--| (100)
+       |  |    |     |  |   |        |  +--Wormaldia_subnigra
+       |  |    |     |  |   |     +--| (100)
+       |  |    |     |  |   |     |  +---Wormaldia_occipitalis
+       |  |    |     |  |   |  +--| (98)
+       |  |    |     |  |   |  |  +----Wormaldia_khourmai
+       |  |    |     |  |   +--| (93)
+       |  |    |     |  |      |     +--Wormaldia_lusitanica
+       |  |    |     |  |      |  +--| (99)
+       |  |    |     |  |      |  |  +---------Wormaldia_variegata
+       |  |    |     |  |      +--| (93)
+       |  |    |     |  |         +------Wormaldia_mediana
+       |  |    |     +--| (64)
+       |  |    |        |  +--------Wormaldia_kakopteros
+       |  |    |        +--| (59)
+       |  |    |           +-------Wormaldia_occidea
+       |  +----| (99)
+       |       |           +-----------Wormaldia_insignis
+       |       |        +--| (62)
+       |       |        |  +----Wormaldia_planae
+       |       |     +--| (91)
+       |       |     |  |     +----Wormaldia_arizonensis
+       |       |     |  |  +--| (100)
+       |       |     |  |  |  +-----Wormaldia_tarasca
+       |       |     |  +--| (100)
+       |       |     |     +------Wormaldia_palma
+       |       |  +--| (93)
+       |       |  |  |  +----Wormaldia_copiosa
+       |       |  |  +--| (50)
+       |       |  |     |   +------Wormaldia_corvina
+       |       |  |     +---| (100)
+       |       |  |         +----Wormaldia_pulla
+       |       +--| (61)
+       |          +----Wormaldia_anilla
+    +--| (90)
+    |  |            +-------Philopotamus_montanus
+    |  |        +---| (98)
+    |  |        |   +-----Philopotamus_ludificatus
+    |  |     +--| (57)
+    |  |     |  +---Philopotamus_variegatus
+    |  +-----| (100)
+    |        +-----Philopotamus_liguricus
++---| (96)
+|   +----------Gunungiella_segsafiazga
+|
++--------------Arctopsyche_grandis
+|
++---------------------------------------------Oxyethira_rossi
+
+
+Consensus tree in newick format: 
+
+((((((((((((((((((Chimarra_feria:0.1246898621,Chimarra_aterrima:0.1246486593)94:0.0708512213,(((Chimarra_acuta:0.0910268394,Chimarra_ruficeps:0.2165418168)74:0.0267530961,((((Chimarra_ortiziana:0.0105604217,Chimarra_paraortiziana:0.0087643617)100:0.0480323973,(Chimarra_colmillo:0.1395992840,(Chimarra_platyrhina:0.0948744392,(Chimarra_villalobosi:0.0000024509,Chimarra_wilcuma:0.0044676348)100:0.0546582323)100:0.0218133787)97:0.0165603949)98:0.0247022073,Chimarra_virgencita:0.1148611814)98:0.0123002573,(((Chimarra_bidens:0.0573313651,Chimarra_caribea:0.0784994456)100:0.0212164475,Chimarra_duckworthi:0.1014170198)100:0.0539366180,Chimarra_dentosa:0.1824720125)52:0.0125143299)99:0.0164836027)69:0.0146754113,(((Chimarra_poolei:0.0554226177,Chimarra_spangleri:0.1118367053)100:0.0118553250,Chimarra_rafita:0.0806331343)88:0.0028538098,(Chimarra_adamsae:0.0780404636,Chimarra_adnama:0.1636266156)94:0.0073389652)98:0.0330667604)6:0.0041318080)6:0.0104672235,((((((Chimarra_dulitensis:0.1525187490,(Chimarra_ambulans:0.1873012849,Chimarra_primula:0.0992334543)98:0.0139447559)98:0.0378842704,(((Chimarra_khamuorum:0.0016207491,Chimarra_chiangmaiensis:0.0056931624)100:0.0659037300,(Chimarra_okuihorum:0.0017525202,Chimarra_wiharawela:0.0052632235)100:0.0375056148)100:0.0621098732,Chimarra_zagroensis:0.1445033732)98:0.0509322224)70:0.0073877607,(Chimarra_augusta:0.1750815929,Chimarra_fuscipes:0.1192682547)82:0.0284576360)54:0.0123638729,(Chimarra_monticola:0.1195651612,Chimarra_ridleyi:0.1603358183)93:0.0305167064)89:0.0199667057,Chimarra_paracreagra:0.1270944250)64:0.0146217688,((((Chimarra_obscura:0.0862667210,Chimarra_socia:0.1118483271)97:0.0308787889,(Chimarra_falculata:0.0993052206,Chimarra_florida:0.0865578862)99:0.0659396281)88:0.0165854953,((((Chimarra_adella:0.0008932096,Chimarra_schiza:0.0009248447)100:0.0713355048,Chimarra_angustipennis:0.1137982939)100:0.0509553934,Chimarra_utahensis:0.1081922709)95:0.0208609361,Chimarra_uara:0.1639890214)99:0.0290832412)78:0.0099826163,(((Chimarra_creagra:0.0897336780,Chimarra_limon:0.0340026262)100:0.0735154805,Chimarra_jemima:0.0978833968)100:0.0567465673,((Chimarra_emima:0.0006591332,Chimarra_picea:0.0007203259)100:0.0014580134,Chimarra_tapanti:0.0006884824)100:0.1090399813)99:0.0416680720)71:0.0104369368)60:0.0218371097)18:0.0229138422,((((Chimarra_ariadne:0.0229375405,Chimarra_monorum:0.0565105158)100:0.0404466462,Chimarra_akkaorum:0.1623508606)97:0.0533437090,((Chimarra_demeter:0.0000021032,Chimarra_argax:0.0006966704)100:0.0020304027,Chimarra_shanorum:0.0000024509)100:0.0846549719)71:0.0351277615,((Chimarra_australica:0.0933629175,((((Chimarra_calundoensis:0.1733931090,Chimarra_amarganth:0.1157751827)57:0.0177287307,Chimarra_uppita:0.1117147178)58:0.0315646719,(Chimarra_indigota:0.0461240166,(Chimarra_malaisei:0.0454360249,Chimarra_elia:0.1117314579)100:0.0263635888)100:0.1066937083)58:0.0389125131,Chimarra_uranka:0.1358567932)59:0.0227468475)58:0.0271177366,(Chimarra_protuberans:0.1425744642,Chimarra_rhamphodes:0.1184692672)44:0.0364059482)32:0.0107387298)33:0.0137278308)61:0.0132488944,Chimarra_bispinosa:0.1427016121)63:0.0186532008,((((Chimarra_tsudai:0.1305233744,Chimarra_htinorum:0.1147616968)82:0.0382619264,(((Chimarra_argeia:0.0027233780,Chimarra_atara:0.0000024509)100:0.1189768708,Chimarra_spinifera:0.1420253964)99:0.0266140967,Chimarra_batukaua:0.1540543345)87:0.0095931925)82:0.0175977380,((Chimarra_auronitens:0.1307463238,Chimarra_suadulla:0.1146254449)92:0.0427337979,(Chimarra_burmana:0.1327679453,(Chimarra_haimuoi:0.0400071571,(Chimarra_lannaensis:0.1277897299,Chimarra_suthepensis:0.0331270504)85:0.0307664835)95:0.0302425059)88:0.0244069262)48:0.0000020844)95:0.0098221757,(Chimarra_aberrans:0.0641985726,Chimarra_joliveti:0.0950052869)94:0.0702788514)95:0.0299737616)42:0.0000021799,(((Chimarra_beameri:0.0582663858,Chimarra_flinti:0.0437939336)73:0.0098818394,Chimarra_munozi:0.1091305817)98:0.0471967872,Chimarra_sadayu:0.1418922089)72:0.0256896286)90:0.0187733235,((Chimarra_bimbltona:0.0008416340,Chimarra_pipake:0.0000024509)100:0.1338886735,Chimarra_biramosa:0.1821679332)95:0.0515165363)100:0.0574641006,((((Chimarra_rossi:0.0445040975,(Doloclanes_carinata:0.0251991516,Wormaldia_thyria:0.1881795679)100:0.0970555346)98:0.0266217143,Chimarra_septifera:0.0867313141)98:0.1060591622,(((((((Chimarra_forcipata:0.2153712337,(Chimarra_camella:0.1033593284,Chimarra_camura:0.1807681335)100:0.0609926674)93:0.0208889527,Chimarra_kontilos:0.1715144320)94:0.0177669907,Chimarra_usitatissima:0.1287274020)98:0.0215396666,Chimarra_chrysosoma:0.1418680169)88:0.0229370963,((((Chimarra_albomaculata:0.0998255871,(Chimarra_braconoides:0.0726308213,Chimarra_gilvimacula:0.0540425215)100:0.0653770735)98:0.0205096025,(Chimarra_distermina:0.1795716829,Chimarra_patosa:0.1305275351)63:0.0219254488)61:0.0165540229,(Chimarra_boraceia:0.1476445098,(Chimarra_centrispina:0.1255330584,Chimarra_froehlichi:0.1426819364)89:0.0338206956)84:0.0473411194)83:0.0165054447,Chimarra_puertoricensis:0.1991128496)41:0.0000025131)47:0.0213556999,(((((((Chimarra_irwini:0.0265140242,Chimarra_straminea:0.0250018868)100:0.0563906000,Chimarra_banksi:0.1651075481)99:0.0503080029,(Chimarra_donamariae:0.1808410687,Chimarra_simpliciforma:0.1162482949)98:0.0275254625)95:0.0119885324,((Chimarra_peytoni:0.0000025059,Chimarra_immaculata:0.0000024509)100:0.0038263545,Chimarra_persimilis:0.0010652824)100:0.1199389724)98:0.0707781621,((Chimarra_aureopunctata:0.1291847171,Chimarra_barrettae:0.1027709135)84:0.0203794265,((Chimarra_bisectilis:0.0889981912,Chimarra_didyma:0.1422672679)96:0.0236231867,Chimarra_pablito:0.1276160053)93:0.0326752733)82:0.0258286615)55:0.0199480665,((((Chimarra_brasiliana:0.0439315502,Chimarra_parana:0.0136801031)100:0.0289396273,Chimarra_cultellata:0.0989413879)100:0.0489052871,Chimarra_centralis:0.1206495423)42:0.0000026810,((Chimarra_camposae:0.0690018118,Chimarra_teresae:0.0875852529)85:0.0290422234,(((Chimarra_geranoides:0.0773466825,Chimarra_peruviana:0.0742738198)95:0.0459687716,Chimarra_mycterophora:0.1012404699)100:0.0544415806,Chimarra_piliferosa:0.1230444228)87:0.0151749113)74:0.0177059475)79:0.0195511906)38:0.0274343905,Chimarra_maldonadoi:0.1740063630)37:0.0212666602)43:0.0142735200,(Chimarra_laguna:0.0129891487,Chimarra_texana:0.0117517286)100:0.1433583582)65:0.0126583228)72:0.0165498951,(Chimarra_barinita:0.1463874340,Chimarra_costaricensis:0.1489218946)75:0.0468833768)100:0.0451574901)100:0.1004349741,(((Chimarrhodella_ulmeri:0.1419998958,Chimarrhodella_peruviana:0.1014191742)100:0.1365301909,Chimarrhodella_costaricensis:0.0689325686)100:0.0558158370,((Chimarrhodella_galeata:0.1265227438,Chimarrhodella_nigra:0.1278636782)98:0.0113515037,(((Chimarrhodella_pilcopata:0.2485811931,Chimarrhodella_tobagoensis:0.1159511120)98:0.0295721123,Chimarrhodella_tapanti:0.2024094373)68:0.0000021122,Gunungiella_fiarafiazga:0.5381584036)97:0.0346119201)94:0.0340495654)100:0.0454009105)92:0.0790579618,(((Kisaura_consagia:0.1628949881,(Kisaura_aurascens:0.0556629251,(((Kisaura_borealis:0.0392881152,Kisaura_nozakii:0.0537680730)100:0.0117431400,Kisaura_tsudai:0.0532470750)100:0.0246969257,Kisaura_obrussa:0.1230542680)98:0.0152646838)99:0.0208100962)97:0.0331857221,(Kisaura_hattorii:0.1256094588,(Kisaura_schimplzichta:0.0430274951,Kisaura_sura:0.0213253141)100:0.0605238973)71:0.0000020651)83:0.0172809645,(Doloclanes_mohri:0.2595252881,Kisaura_cina:0.1026019269)76:0.0106033437)84:0.0287731656)77:0.0436094668,(((Dolophilodes_distinctus:0.1074755307,Dolophilodes_novusamericanus:0.1272836761)93:0.0478098044,((Dolophilodes_aequalis:0.1584036019,Dolophilodes_torrentis:0.0750925054)100:0.0300870899,Dolophilodes_pallidipes:0.0992140081)93:0.0152930150)100:0.0135036768,Dolophilodes_nomugiensis:0.1231368974)99:0.0337964771)74:0.0284611956,(((((Hydrobiosella_stenocerca:0.1142423331,Hydrobiosella_mixta:0.0511332821)99:0.0400394679,Hydrobiosella_uncinata:0.1317474806)50:0.0341600749,Dolophilodes_elongatus:0.1119606332)67:0.0393519183,((Hydrobiosella_bispina:0.1515025815,Hydrobiosella_waddama:0.0965585276)99:0.0262495959,Xenobiosella_motueka:0.1731574333)89:0.0403515786)42:0.0029126451,(((Dolophilodes_forcipatus:0.3280203362,Dolophilodes_spiniferus:0.0667311413)90:0.0538492553,((Cryptobiosella_hastata:0.0966109835,(Dolophilodes_chilensis:0.1083739292,Dolophilodes_dorcus:0.1341904578)94:0.0410068018)93:0.0308460439,(Cryptobiosella_spinosa:0.0558985244,Cryptobiosella_tridens:0.0775299587)97:0.0152396864)82:0.0251933236)74:0.0076668608,Hydrobiosella_tonela:0.1671919916)75:0.0240072936)76:0.0317496977)82:0.0173526369,((Stenopsyche_marmorata:0.2986915672,((Polycentropus_interruptus:0.0818756115,Chimarra_beckeri:0.4228581217)100:0.1471936289,Lype_diversa:0.3087110332)100:0.1456474444)96:0.1113740123,Dolophilodes_major:0.1995141897)71:0.0093148693)74:0.0141979695,((((Wormaldia_gabriella:0.1047532026,Wormaldia_niiensis:0.1656729071)100:0.0258240296,Wormaldia_shawnee:0.0843944213)96:0.0253602559,(Wormaldia_moesta:0.1452025661,((Wormaldia_triangulifera:0.0694918438,((((Chimarra_marginata:0.0054317995,Wormaldia_subnigra:0.0058038871)100:0.0589207939,Wormaldia_occipitalis:0.0783203178)100:0.0288046269,Wormaldia_khourmai:0.1046378662)98:0.0334231547,((Wormaldia_lusitanica:0.0279772422,Wormaldia_variegata:0.1784966282)99:0.0322445527,Wormaldia_mediana:0.1312868139)93:0.0125682260)93:0.0339303079)100:0.0845579758,(Wormaldia_kakopteros:0.1626375668,Wormaldia_occidea:0.1469688069)59:0.0020983759)64:0.0068465611)85:0.0110619269)63:0.0393819953,((((Wormaldia_insignis:0.2149248483,Wormaldia_planae:0.0964505117)62:0.0160278605,((Wormaldia_arizonensis:0.0933419067,Wormaldia_tarasca:0.1209768014)100:0.0663703435,Wormaldia_palma:0.1305176511)100:0.0651232765)91:0.0430442975,(Wormaldia_copiosa:0.0981498530,(Wormaldia_corvina:0.1358459210,Wormaldia_pulla:0.1025518331)100:0.0766241821)50:0.0180323853)93:0.0081725988,Wormaldia_anilla:0.0996058998)61:0.0055618413)99:0.1011481157)85:0.0592216358,(((Philopotamus_montanus:0.1416297958,Philopotamus_ludificatus:0.1150310312)98:0.0859723076,Philopotamus_variegatus:0.0841324421)57:0.0000022404,Philopotamus_liguricus:0.1209651747)100:0.1169950073)90:0.0676219188,Gunungiella_segsafiazga:0.1959282857)96:0.0760693043,Arctopsyche_grandis:0.2656012297,Oxyethira_rossi:0.8133307962);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 00:11:47 2027
+Total CPU time used: 3246.529168 seconds (0h:54m:6s)
+Total wall-clock time used: 3304.556397 seconds (0h:55m:4s)
+

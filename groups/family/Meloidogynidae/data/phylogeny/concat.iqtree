@@ -1,0 +1,384 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 57 taxa with 5 partitions and 3765 total sites (39.1179% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	37	1605	717	324	670	670	18S.fasta
+   2	DNA	35	713	280	132	447	447	28S.fasta
+   3	DNA	36	463	246	128	256	256	COI.fasta
+   4	DNA	14	472	312	322	83	83	COII.fasta
+   5	DNA	45	512	350	143	222	222	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2+F+R2:18S.fasta,TIM3+I+R2:28S.fasta,TIM+F+I+R3:COI.fasta,TN+F+I:COII.fasta,GTR+I+R2:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2+F+R2         -9372.947   18763.895 + 3.03e-314   18764.008 + 3.23e-314   18812.323 + 1.48e-323
+   2  TIM3+I+R2         -4170.712    8355.424 + 3.03e-314    8355.582 + 3.23e-314    8387.410 + 1.48e-323
+   3  TIM+F+I+R3        -3917.895    7859.790 + 3.03e-314    7860.484 + 3.23e-314    7909.443 + 1.48e-323
+   4  TN+F+I            -3549.120    7112.240 + 3.03e-314    7112.481 + 3.23e-314    7141.339 + 1.48e-323
+   5  GTR+I+R2          -4727.375    9472.749 + 3.03e-314    9473.108 + 3.23e-314    9510.894 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F+R2      0.2492  TIM2{1.54765,2.01465,3.6452}+F{0.269353,0.214771,0.266753,0.249123}+R2{0.926095,0.664806,0.0739052,5.20027}
+   2  TIM3+F+I+R2    0.2111  TIM3{0.545018,2.49694,5.07786}+F{0.2626,0.208867,0.294832,0.233701}+I{0.289419}+R2{0.608238,0.608241,0.102343,6.1562}
+   3  TIM+F+I+R3     1.0458  TIM{7.64311,2.85978,2.89979}+F{0.279359,0.123588,0.223761,0.373292}+I{0.387306}+R3{0.399399,0.199052,0.125545,1.63803,0.0877495,8.14651}
+   4  TN+F+I         5.4436  TN{1.66675,0.744798}+F{0.323356,0.0769208,0.138082,0.461641}+I{0.133037}
+   5  GTR+F+I+R2     0.3143  GTR{1.0042,2.24973,1.96256,0.683113,4.06243}+F{0.255616,0.225047,0.275055,0.244281}+I{0.292397}+R2{0.580414,0.703383,0.127189,4.65249}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -25595.7533 (s.e. 420.7826)
+Unconstrained log-likelihood (without tree): -20157.4778
+Number of free parameters (#branches + #model parameters): 160
+Akaike information criterion (AIC) score: 51511.5065
+Corrected Akaike information criterion (AICc) score: 51525.8018
+Bayesian information criterion (BIC) score: 52508.8670
+
+Marginal log-likelihood of the tree: -30176.3620
+Marginal Akaike information criterion (mAIC) score: 60672.7240
+
+Total tree length (sum of branch lengths): 9.4625
+Sum of internal branch lengths: 2.6832 (28.3559% of tree length)
+
+WARNING: 4 near-zero internal branches (<0.0003) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Geocenamus_brevidens' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                  +----Meloidogyne_africana
+               +--| (67)
+               |  +--Meloidogyne_coffeicola
+            +--| (51)
+            |  |        +--Meloidogyne_ichinohei
+            |  |     +--| (96)
+            |  |     |  |     +-----Meloidogyne_daklakensis
+            |  |     |  |  +--| (90)
+            |  |     |  |  |  +----Meloidogyne_panyuensis
+            |  |     |  +--| (97)
+            |  |     |     +--Meloidogyne_megadora
+            |  |  +--| (71)
+            |  |  |  +--Meloidogyne_oleae
+            |  +--| (73)
+            |     +----Meloidogyne_camelliae
+         +--| (92)
+         |  |                 +--Meloidogyne_ardenensis
+         |  |              +**| (20)
+         |  |              |  |  +--Meloidogyne_hapla
+         |  |              |  +--| (45)
+         |  |              |     |  +--Meloidogyne_partityla
+         |  |              |     +--| (54)
+         |  |              |        +--Meloidogyne_silvestris
+         |  |           +--| (74)
+         |  |           |  |  +--Meloidogyne_duytsi
+         |  |           |  +--| (54)
+         |  |           |     |     +--Meloidogyne_graminis
+         |  |           |     |  +--| (100)
+         |  |           |     |  |  +--Meloidogyne_marylandi
+         |  |           |     +--| (100)
+         |  |           |        +--Meloidogyne_spartinae
+         |  |        +--| (59)
+         |  |        |  |                             +**Meloidogyne_arenaria
+         |  |        |  |                          +--| (51)
+         |  |        |  |                          |  +**Meloidogyne_inornata
+         |  |        |  |                       +--| (47)
+         |  |        |  |                       |  |  +--Meloidogyne_morocciensis
+         |  |        |  |                       |  +**| (74)
+         |  |        |  |                       |     +--Meloidogyne_phaseoli
+         |  |        |  |                    +--| (77)
+         |  |        |  |                    |  |              +--Meloidogyne_ethiopica
+         |  |        |  |                    |  |           +--| (76)
+         |  |        |  |                    |  |           |  +--Meloidogyne_luci
+         |  |        |  |                    |  |        +--| (47)
+         |  |        |  |                    |  |        |  |  +--Meloidogyne_hispanica
+         |  |        |  |                    |  |        |  +**| (38)
+         |  |        |  |                    |  |        |     +**Meloidogyne_floridensis
+         |  |        |  |                    |  |     +--| (54)
+         |  |        |  |                    |  |     |  +--Meloidogyne_paranaensis
+         |  |        |  |                    |  |  +--| (51)
+         |  |        |  |                    |  |  |  +--Meloidogyne_izalcoensis
+         |  |        |  |                    |  +--| (53)
+         |  |        |  |                    |     +--Meloidogyne_konaensis
+         |  |        |  |                 +--| (75)
+         |  |        |  |                 |  +--Meloidogyne_javanica
+         |  |        |  |              +--| (75)
+         |  |        |  |              |  +--Meloidogyne_incognita
+         |  |        |  |           +--| (67)
+         |  |        |  |           |  |  +**Meloidogyne_cruciani
+         |  |        |  |           |  +--| (52)
+         |  |        |  |           |     +--Meloidogyne_exigua
+         |  |        |  |        +--| (71)
+         |  |        |  |        |  +--Meloidogyne_oryzae
+         |  |        |  |     +--| (67)
+         |  |        |  |     |  +--Meloidogyne_haplanaria
+         |  |        |  |  +--| (70)
+         |  |        |  |  |  +--Meloidogyne_enterolobii
+         |  |        |  +--| (69)
+         |  |        |     +--Meloidogyne_megatyla
+         |  |     +--| (34)
+         |  |     |  +--Meloidogyne_christiei
+         |  |  +--| (86)
+         |  |  |  |        +--Meloidogyne_chitwoodi
+         |  |  |  |     +--| (93)
+         |  |  |  |     |  |                        +------------------------Meloidogyne_fallax
+         |  |  |  |     |  +------------------------| (100)
+         |  |  |  |     |                           +-----------------Meloidogyne_thailandica
+         |  |  |  |  +--| (100)
+         |  |  |  |  |  +--Meloidogyne_minor
+         |  |  |  +--| (76)
+         |  |  |     |     +--Meloidogyne_graminicola
+         |  |  |     |  +--| (100)
+         |  |  |     |  |  |  +**Meloidogyne_salasi
+         |  |  |     |  |  +**| (78)
+         |  |  |     |  |     +--Meloidogyne_trifoliophila
+         |  |  |     +--| (60)
+         |  |  |        |  +--Meloidogyne_kralli
+         |  |  |        +--| (55)
+         |  |  |           +--Meloidogyne_naasi
+         |  +--| (81)
+         |     |     +--Meloidogyne_artiellia
+         |     |  +--| (98)
+         |     |  |  +--Meloidogyne_baetica
+         |     +--| (65)
+         |        |  +--Meloidogyne_mali
+         |        +--| (100)
+         |           |  +**Meloidogyne_vitis
+         |           +--| (100)
+         |              +--Meloidogyne_suginamiensis
+      +--| (95)
+      |  |  +--Meloidogyne_indica
+      |  +--| (92)
+      |     +----Meloidogyne_kikuyensis
+   +--| (99)
+   |  +--Meloidogyne_nataliei
++--| (100)
+|  +--Tylenchorhynchus_leviterminalis
+|
+|  +------Radopholus_similis
++--| (100)
+|  +---Rotylenchulus_reniformis
+|
++----Geocenamus_brevidens
+
+Tree in newick format:
+
+(((((((Meloidogyne_africana:0.2687652659,Meloidogyne_coffeicola:0.0729173694)67:0.0212514230,(((Meloidogyne_ichinohei:0.0991274720,((Meloidogyne_daklakensis:0.3311393096,Meloidogyne_panyuensis:0.2936812016)90:0.0219108022,Meloidogyne_megadora:0.0877808711)97:0.0655313787)96:0.0355669943,Meloidogyne_oleae:0.0062755303)71:0.0160797733,Meloidogyne_camelliae:0.2936873613)73:0.0141656547)51:0.0241370402,((((((Meloidogyne_ardenensis:0.0623148275,(Meloidogyne_hapla:0.0504320271,(Meloidogyne_partityla:0.0322550471,Meloidogyne_silvestris:0.1841519289)54:0.0285760757)45:0.0046399547)20:0.0000024088,(Meloidogyne_duytsi:0.0298024080,((Meloidogyne_graminis:0.0191759856,Meloidogyne_marylandi:0.0221918705)100:0.0320200464,Meloidogyne_spartinae:0.0848217750)100:0.0255600292)54:0.0076263024)74:0.0088792795,((((((((((Meloidogyne_arenaria:0.0000027134,Meloidogyne_inornata:0.0000011635)51:0.0009963643,(Meloidogyne_morocciensis:0.0020787071,Meloidogyne_phaseoli:0.0036905968)74:0.0000023814)47:0.0004327314,(((((Meloidogyne_ethiopica:0.0049117264,Meloidogyne_luci:0.0021694615)76:0.0026947423,(Meloidogyne_hispanica:0.0040172673,Meloidogyne_floridensis:0.0000011635)38:0.0000022274)47:0.0013343198,Meloidogyne_paranaensis:0.0187589653)54:0.0037503934,Meloidogyne_izalcoensis:0.0366935073)51:0.0022590897,Meloidogyne_konaensis:0.0070454967)53:0.0030446971)77:0.0523228057,Meloidogyne_javanica:0.0475817147)75:0.0211165983,Meloidogyne_incognita:0.0150161672)75:0.0230891876,(Meloidogyne_cruciani:0.0000025095,Meloidogyne_exigua:0.0505933438)52:0.0113726595)67:0.0119264745,Meloidogyne_oryzae:0.1886310446)71:0.0075412196,Meloidogyne_haplanaria:0.0682549336)67:0.0024099683,Meloidogyne_enterolobii:0.0312063908)70:0.0040379443,Meloidogyne_megatyla:0.1510443680)69:0.0045927314)59:0.0088617339,Meloidogyne_christiei:0.1550511104)34:0.0036550051,(((Meloidogyne_chitwoodi:0.0281710850,(Meloidogyne_fallax:1.2870895204,Meloidogyne_thailandica:0.9268924228)100:1.2626202780)93:0.0152005979,Meloidogyne_minor:0.0218077407)100:0.0719266390,((Meloidogyne_graminicola:0.0025454102,(Meloidogyne_salasi:0.0000011635,Meloidogyne_trifoliophila:0.0129706526)78:0.0000025277)100:0.0252726945,(Meloidogyne_kralli:0.0375901341,Meloidogyne_naasi:0.0460668642)55:0.0107893639)60:0.0128544265)76:0.0135348483)86:0.1331503128,((Meloidogyne_artiellia:0.0599623385,Meloidogyne_baetica:0.1019377458)98:0.0829105856,(Meloidogyne_mali:0.0573307207,(Meloidogyne_vitis:0.0000028775,Meloidogyne_suginamiensis:0.0180149174)100:0.1416155180)100:0.0528314429)65:0.0235695010)81:0.0292711541)92:0.0563511384,(Meloidogyne_indica:0.0695466801,Meloidogyne_kikuyensis:0.2869429021)92:0.0440220754)95:0.0307643539,Meloidogyne_nataliei:0.1243470322)99:0.0264007385,Tylenchorhynchus_leviterminalis:0.1259068862)100:0.0614409975,(Radopholus_similis:0.3658635373,Rotylenchulus_reniformis:0.2242296963)100:0.1182562549,Geocenamus_brevidens:0.2558274872);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -25595.756326
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                  +----Meloidogyne_africana
+               +--| (67)
+               |  +--Meloidogyne_coffeicola
+            +--| (51)
+            |  |        +--Meloidogyne_ichinohei
+            |  |     +--| (96)
+            |  |     |  |     +-----Meloidogyne_daklakensis
+            |  |     |  |  +--| (90)
+            |  |     |  |  |  +----Meloidogyne_panyuensis
+            |  |     |  +--| (97)
+            |  |     |     +--Meloidogyne_megadora
+            |  |  +--| (71)
+            |  |  |  +--Meloidogyne_oleae
+            |  +--| (73)
+            |     +----Meloidogyne_camelliae
+         +--| (92)
+         |  |                 +--Meloidogyne_ardenensis
+         |  |              +--| (20)
+         |  |              |  |  +--Meloidogyne_hapla
+         |  |              |  +--| (45)
+         |  |              |     |  +--Meloidogyne_partityla
+         |  |              |     +--| (54)
+         |  |              |        +--Meloidogyne_silvestris
+         |  |           +--| (74)
+         |  |           |  |  +--Meloidogyne_duytsi
+         |  |           |  +--| (54)
+         |  |           |     |     +--Meloidogyne_graminis
+         |  |           |     |  +--| (100)
+         |  |           |     |  |  +--Meloidogyne_marylandi
+         |  |           |     +--| (100)
+         |  |           |        +--Meloidogyne_spartinae
+         |  |        +--| (59)
+         |  |        |  |                             +--Meloidogyne_arenaria
+         |  |        |  |                          +--| (51)
+         |  |        |  |                          |  +--Meloidogyne_inornata
+         |  |        |  |                       +--| (47)
+         |  |        |  |                       |  |  +--Meloidogyne_morocciensis
+         |  |        |  |                       |  +--| (74)
+         |  |        |  |                       |     +--Meloidogyne_phaseoli
+         |  |        |  |                    +--| (77)
+         |  |        |  |                    |  |                 +--Meloidogyne_ethiopica
+         |  |        |  |                    |  |              +--| (76)
+         |  |        |  |                    |  |              |  +--Meloidogyne_luci
+         |  |        |  |                    |  |           +--| (39)
+         |  |        |  |                    |  |           |  +--Meloidogyne_hispanica
+         |  |        |  |                    |  |        +--| (47)
+         |  |        |  |                    |  |        |  +--Meloidogyne_floridensis
+         |  |        |  |                    |  |     +--| (54)
+         |  |        |  |                    |  |     |  +--Meloidogyne_paranaensis
+         |  |        |  |                    |  |  +--| (51)
+         |  |        |  |                    |  |  |  +--Meloidogyne_izalcoensis
+         |  |        |  |                    |  +--| (53)
+         |  |        |  |                    |     +--Meloidogyne_konaensis
+         |  |        |  |                 +--| (75)
+         |  |        |  |                 |  +--Meloidogyne_javanica
+         |  |        |  |              +--| (75)
+         |  |        |  |              |  +--Meloidogyne_incognita
+         |  |        |  |           +--| (67)
+         |  |        |  |           |  |  +--Meloidogyne_cruciani
+         |  |        |  |           |  +--| (52)
+         |  |        |  |           |     +--Meloidogyne_exigua
+         |  |        |  |        +--| (71)
+         |  |        |  |        |  +--Meloidogyne_oryzae
+         |  |        |  |     +--| (67)
+         |  |        |  |     |  +--Meloidogyne_haplanaria
+         |  |        |  |  +--| (70)
+         |  |        |  |  |  +--Meloidogyne_enterolobii
+         |  |        |  +--| (69)
+         |  |        |     +--Meloidogyne_megatyla
+         |  |     +--| (34)
+         |  |     |  +--Meloidogyne_christiei
+         |  |  +--| (86)
+         |  |  |  |        +--Meloidogyne_chitwoodi
+         |  |  |  |     +--| (93)
+         |  |  |  |     |  |                        +------------------------Meloidogyne_fallax
+         |  |  |  |     |  +------------------------| (100)
+         |  |  |  |     |                           +-----------------Meloidogyne_thailandica
+         |  |  |  |  +--| (100)
+         |  |  |  |  |  +--Meloidogyne_minor
+         |  |  |  +--| (76)
+         |  |  |     |     +--Meloidogyne_graminicola
+         |  |  |     |  +--| (100)
+         |  |  |     |  |  |  +--Meloidogyne_salasi
+         |  |  |     |  |  +--| (78)
+         |  |  |     |  |     +--Meloidogyne_trifoliophila
+         |  |  |     +--| (60)
+         |  |  |        |  +--Meloidogyne_kralli
+         |  |  |        +--| (55)
+         |  |  |           +--Meloidogyne_naasi
+         |  +--| (81)
+         |     |     +--Meloidogyne_artiellia
+         |     |  +--| (98)
+         |     |  |  +--Meloidogyne_baetica
+         |     +--| (65)
+         |        |  +--Meloidogyne_mali
+         |        +--| (100)
+         |           |  +--Meloidogyne_vitis
+         |           +--| (100)
+         |              +--Meloidogyne_suginamiensis
+      +--| (95)
+      |  |  +--Meloidogyne_indica
+      |  +--| (92)
+      |     +----Meloidogyne_kikuyensis
+   +--| (99)
+   |  +--Meloidogyne_nataliei
++--| (100)
+|  +--Tylenchorhynchus_leviterminalis
+|
+|  +------Radopholus_similis
++--| (100)
+|  +---Rotylenchulus_reniformis
+|
++----Geocenamus_brevidens
+
+
+Consensus tree in newick format: 
+
+(((((((Meloidogyne_africana:0.2687126040,Meloidogyne_coffeicola:0.0729069955)67:0.0212767386,(((Meloidogyne_ichinohei:0.0990351241,((Meloidogyne_daklakensis:0.3309793109,Meloidogyne_panyuensis:0.2936169073)90:0.0219674322,Meloidogyne_megadora:0.0877792308)97:0.0655600945)96:0.0356514224,Meloidogyne_oleae:0.0062918386)71:0.0160610632,Meloidogyne_camelliae:0.2936428108)73:0.0141891067)51:0.0241424263,((((((Meloidogyne_ardenensis:0.0622905238,(Meloidogyne_hapla:0.0504148827,(Meloidogyne_partityla:0.0322355126,Meloidogyne_silvestris:0.1840452431)54:0.0285762042)45:0.0046504549)20:0.0000020985,(Meloidogyne_duytsi:0.0297926422,((Meloidogyne_graminis:0.0191690737,Meloidogyne_marylandi:0.0221826795)100:0.0320097587,Meloidogyne_spartinae:0.0847931052)100:0.0255502808)54:0.0076282290)74:0.0088803030,((((((((((Meloidogyne_arenaria:0.0000027291,Meloidogyne_inornata:0.0000020357)51:0.0009953353,(Meloidogyne_morocciensis:0.0020779290,Meloidogyne_phaseoli:0.0036894753)74:0.0000027268)47:0.0004352816,((((((Meloidogyne_ethiopica:0.0049123289,Meloidogyne_luci:0.0021695158)76:0.0026942552,Meloidogyne_hispanica:0.0040203208)39:0.0000020873,Meloidogyne_floridensis:0.0000020488)47:0.0013322798,Meloidogyne_paranaensis:0.0187479980)54:0.0037489150,Meloidogyne_izalcoensis:0.0366777920)51:0.0022587880,Meloidogyne_konaensis:0.0070430014)53:0.0030435661)77:0.0523256963,Meloidogyne_javanica:0.0475784858)75:0.0211136032,Meloidogyne_incognita:0.0150131183)75:0.0230939218,(Meloidogyne_cruciani:0.0000022205,Meloidogyne_exigua:0.0505642605)52:0.0113712483)67:0.0119286247,Meloidogyne_oryzae:0.1885210634)71:0.0075397859,Meloidogyne_haplanaria:0.0682304558)67:0.0024088452,Meloidogyne_enterolobii:0.0312089123)70:0.0040409059,Meloidogyne_megatyla:0.1509862768)69:0.0045966107)59:0.0088675895,Meloidogyne_christiei:0.1549878151)34:0.0036562083,(((Meloidogyne_chitwoodi:0.0281317170,(Meloidogyne_fallax:1.2866404833,Meloidogyne_thailandica:0.9266098986)100:1.2630101089)93:0.0152590855,Meloidogyne_minor:0.0217959272)100:0.0718945840,((Meloidogyne_graminicola:0.0025448102,(Meloidogyne_salasi:0.0000025970,Meloidogyne_trifoliophila:0.0129656635)78:0.0000024203)100:0.0252648041,(Meloidogyne_kralli:0.0375785084,Meloidogyne_naasi:0.0460451709)55:0.0108045079)60:0.0128572997)76:0.0135404490)86:0.1331169004,((Meloidogyne_artiellia:0.0599428632,Meloidogyne_baetica:0.1018990659)98:0.0829166444,(Meloidogyne_mali:0.0573099988,(Meloidogyne_vitis:0.0000026723,Meloidogyne_suginamiensis:0.0180087820)100:0.1415733422)100:0.0528317942)65:0.0235683603)81:0.0292619914)92:0.0565323466,(Meloidogyne_indica:0.0694658312,Meloidogyne_kikuyensis:0.2868568526)92:0.0441299824)95:0.0293731055,Meloidogyne_nataliei:0.1249513610)99:0.0275893695,Tylenchorhynchus_leviterminalis:0.1259160997)100:0.0613525282,(Radopholus_similis:0.3658167002,Rotylenchulus_reniformis:0.2241845184)100:0.1182825700,Geocenamus_brevidens:0.2557733439);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 20:59:14 2026
+Total CPU time used: 301.395897 seconds (0h:5m:1s)
+Total wall-clock time used: 306.6847448 seconds (0h:5m:6s)
+

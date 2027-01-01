@@ -1,0 +1,282 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 33 taxa with 3 partitions and 2693 total sites (49.0902% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	13	1735	87	23	1656	1656	18S.fasta
+   2	DNA	30	602	251	208	371	371	COI.fasta
+   3	DNA	13	356	99	52	271	271	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TN+I:18S.fasta,GTR+F+R4:COI.fasta,TN+F+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TN+I              -3064.661    6137.321 + 3.01e-314    6137.344 + 3.23e-314    6159.156 + 1.48e-323
+   2  GTR+F+R4          -6002.253   12034.506 + 3.01e-314   12035.325 + 3.23e-314   12100.510 + 1.48e-323
+   3  TN+F+G4           -1410.638    2835.277 + 3.01e-314    2835.599 + 3.23e-314    2862.401 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TN+F+I         0.1088  TN{0.917013,5.33564}+F{0.233702,0.244257,0.280003,0.242038}+I{0.876138}
+   2  GTR+F+R4       3.6533  GTR{0.263688,7.82527,3.76259,0.0001,14.6013}+F{0.25189,0.190268,0.197317,0.360525}+R4{0.630437,0.00587721,0.169048,0.793934,0.172684,2.65665,0.0278309,14.4918}
+   3  TN+F+G4        0.8565  TN{0.990608,6.31973}+F{0.211679,0.340538,0.280257,0.167527}+G4{0.144578}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -10465.7735 (s.e. 353.4323)
+Unconstrained log-likelihood (without tree): -7662.9222
+Number of free parameters (#branches + #model parameters): 91
+Akaike information criterion (AIC) score: 21113.5470
+Corrected Akaike information criterion (AICc) score: 21119.9845
+Bayesian information criterion (BIC) score: 21650.3024
+
+Marginal log-likelihood of the tree: -12439.7522
+Marginal Akaike information criterion (mAIC) score: 25061.5043
+
+Total tree length (sum of branch lengths): 1.5756
+Sum of internal branch lengths: 0.3354 (21.2879% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0004) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Nesameletus_ornatus' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                      +**Edmundsius_agilis
+                                   +**| (83)
+                                   |  |  +---Siphlonurus_croaticus
+                                   |  +--| (79)
+                                   |     +---------Siphlonurus_lacustris
+                              +----| (19)
+                              |    +------Siphlonurus_columbianus
+                           +--| (22)
+                           |  |    +-----Siphlonurus_barbaroides
+                           |  +----| (96)
+                           |       +--------------Siphlonurus_occidentalis
+                        +--| (25)
+                        |  |        +--Siphlonurus_rapidus
+                        |  +--------| (100)
+                        |           +--Siphlonurus_typicus
+                     +--| (39)
+                     |  |    +----------------Siphlonurus_marshalli
+                     |  +----| (96)
+                     |       |  +------------Siphlonurus_minnoi
+                     |       +--| (87)
+                     |          +--------Siphlonurus_quebecensis
+                  +--| (58)
+                  |  |  +----Siphlonurus_alternatus
+                  |  +--| (72)
+                  |     +-------Siphlonurus_phyllis
+               +--| (74)
+               |  |          +-----------------Siphlonurus_yoshinoensis
+               |  +----------| (98)
+               |             +-----------Siphlonurus_palaearcticus
+       +-------| (99)
+       |       |          +---------------Siphlonurus_binotatus
+       |       |       +--| (83)
+       |       |       |  |            +--Siphlonurus_aestivalis
+       |       |       |  |  +---------| (100)
+       |       |       |  |  |         +--Siphlonurus_armatus
+       |       |       |  +--| (83)
+       |       |       |     |       +----Siphlonurus_chankae
+       |       |       |     +-------| (99)
+       |       |       |             +--------Siphlonurus_zhelochovtsevi
+       |       |  +----| (92)
+       |       |  |    +--------------------------Siphlonurus_sanukensis
+       |       +--| (88)
+       |          +----------------Siphlonurus_davidi
++------| (66)
+|      |           +----------------------Ameletus_costalis
+|      |     +-----| (48)
+|      |     |     |         +-------------------Parameletus_chelifer
+|      |     |     +---------| (96)
+|      |     |               +--------------------------------Parameletus_midas
+|      |  +--| (17)
+|      |  |  +------------------------------Metretopus_borealis
+|      +--| (43)
+|         |      +-----------------------------------------Dipteromimus_tipuliformis
+|         |  +---| (21)
+|         |  |   |         +----------------------Ameletopsis_perscitus
+|         |  |   +---------| (56)
+|         |  |             +---------------------------Parameletus_columbiae
+|         +--| (20)
+|            +----------------------Oniscigaster_distans
+|
+|   +--------Siphlaenigma_janae
++---| (62)
+|   +---------------------------------------Siphlonurus_immanis
+|
++------------------------------------------Nesameletus_ornatus
+
+Tree in newick format:
+
+((((((((((Edmundsius_agilis:0.0000023519,(Siphlonurus_croaticus:0.0103999914,Siphlonurus_lacustris:0.0235197465)79:0.0020528440)83:0.0000025998,Siphlonurus_columbianus:0.0171285688)19:0.0133626741,(Siphlonurus_barbaroides:0.0148372864,Siphlonurus_occidentalis:0.0374518089)96:0.0130285726)22:0.0048554523,(Siphlonurus_rapidus:0.0043077231,Siphlonurus_typicus:0.0014408989)100:0.0222733976)25:0.0045800835,(Siphlonurus_marshalli:0.0410311480,(Siphlonurus_minnoi:0.0314422582,Siphlonurus_quebecensis:0.0224609517)87:0.0064293991)96:0.0124648115)39:0.0032754016,(Siphlonurus_alternatus:0.0124067191,Siphlonurus_phyllis:0.0201839716)72:0.0050121025)58:0.0059296713,(Siphlonurus_yoshinoensis:0.0424032806,Siphlonurus_palaearcticus:0.0288445166)98:0.0269187747)74:0.0034656080,(((Siphlonurus_binotatus:0.0376570276,((Siphlonurus_aestivalis:0.0036828169,Siphlonurus_armatus:0.0025179604)100:0.0241309621,(Siphlonurus_chankae:0.0126641082,Siphlonurus_zhelochovtsevi:0.0221583367)99:0.0200831728)83:0.0052902177)83:0.0056407364,Siphlonurus_sanukensis:0.0639287477)92:0.0125258607,Siphlonurus_davidi:0.0415726325)88:0.0051366737)99:0.0200287339,(((Ameletus_costalis:0.0553547897,(Parameletus_chelifer:0.0470326010,Parameletus_midas:0.0775404253)96:0.0242839793)48:0.0141508023,Metretopus_borealis:0.0737637153)17:0.0039797323,((Dipteromimus_tipuliformis:0.0986173420,(Ameletopsis_perscitus:0.0555161395,Parameletus_columbiae:0.0659795599)56:0.0253602435)21:0.0104376308,Oniscigaster_distans:0.0556096408)20:0.0085948144)43:0.0041061803)66:0.0164538026,(Siphlaenigma_janae:0.0217056866,Siphlonurus_immanis:0.0948508742)62:0.0115647274,Nesameletus_ornatus:0.1022012748);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -10465.781208
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                      +--Edmundsius_agilis
+                                 +----| (83)
+                                 |    |  +---Siphlonurus_croaticus
+                                 |    +--| (79)
+                                 |       +---------Siphlonurus_lacustris
+                              +--| (66)
+                              |  |    +-----Siphlonurus_barbaroides
+                              |  +----| (96)
+                              |       +--------------Siphlonurus_occidentalis
+                           +--| (65)
+                           |  |        +--Siphlonurus_rapidus
+                           |  +--------| (100)
+                           |           +--Siphlonurus_typicus
+                        +--| (58)
+                        |  |    +----------------Siphlonurus_marshalli
+                        |  +----| (96)
+                        |       |  +------------Siphlonurus_minnoi
+                        |       +--| (87)
+                        |          +--------Siphlonurus_quebecensis
+                     +--| (39)
+                     |  +------Siphlonurus_columbianus
+                  +--| (58)
+                  |  |  +----Siphlonurus_alternatus
+                  |  +--| (72)
+                  |     +-------Siphlonurus_phyllis
+               +--| (74)
+               |  |          +-----------------Siphlonurus_yoshinoensis
+               |  +----------| (98)
+               |             +-----------Siphlonurus_palaearcticus
+       +-------| (99)
+       |       |          +---------------Siphlonurus_binotatus
+       |       |       +--| (83)
+       |       |       |  |            +--Siphlonurus_aestivalis
+       |       |       |  |  +---------| (100)
+       |       |       |  |  |         +--Siphlonurus_armatus
+       |       |       |  +--| (83)
+       |       |       |     |       +----Siphlonurus_chankae
+       |       |       |     +-------| (99)
+       |       |       |             +--------Siphlonurus_zhelochovtsevi
+       |       |  +----| (92)
+       |       |  |    +--------------------------Siphlonurus_sanukensis
+       |       +--| (88)
+       |          +----------------Siphlonurus_davidi
++------| (66)
+|      |           +----------------------Ameletus_costalis
+|      |     +-----| (48)
+|      |     |     |         +-------------------Parameletus_chelifer
+|      |     |     +---------| (96)
+|      |     |               +--------------------------------Parameletus_midas
+|      |  +--| (17)
+|      |  |  +------------------------------Metretopus_borealis
+|      +--| (43)
+|         |      +-----------------------------------------Dipteromimus_tipuliformis
+|         |  +---| (21)
+|         |  |   |         +----------------------Ameletopsis_perscitus
+|         |  |   +---------| (56)
+|         |  |             +---------------------------Parameletus_columbiae
+|         +--| (20)
+|            +----------------------Oniscigaster_distans
+|
+|   +--------Siphlaenigma_janae
++---| (62)
+|   +---------------------------------------Siphlonurus_immanis
+|
++------------------------------------------Nesameletus_ornatus
+
+
+Consensus tree in newick format: 
+
+((((((((((Edmundsius_agilis:0.0000024351,(Siphlonurus_croaticus:0.0103143533,Siphlonurus_lacustris:0.0235432093)79:0.0024013460)83:0.0130673238,(Siphlonurus_barbaroides:0.0148363117,Siphlonurus_occidentalis:0.0374530447)96:0.0130216835)66:0.0048672496,(Siphlonurus_rapidus:0.0043028233,Siphlonurus_typicus:0.0014445919)100:0.0222632115)65:0.0045889009,(Siphlonurus_marshalli:0.0410286807,(Siphlonurus_minnoi:0.0314434789,Siphlonurus_quebecensis:0.0224577028)87:0.0064295825)96:0.0124605126)58:0.0018744426,Siphlonurus_columbianus:0.0170978988)39:0.0014077331,(Siphlonurus_alternatus:0.0124048951,Siphlonurus_phyllis:0.0201839276)72:0.0050104339)58:0.0059442075,(Siphlonurus_yoshinoensis:0.0424007857,Siphlonurus_palaearcticus:0.0288400824)98:0.0269118343)74:0.0034648177,(((Siphlonurus_binotatus:0.0376531697,((Siphlonurus_aestivalis:0.0036819282,Siphlonurus_armatus:0.0025185295)100:0.0241274256,(Siphlonurus_chankae:0.0126604528,Siphlonurus_zhelochovtsevi:0.0221579046)99:0.0200831992)83:0.0052893848)83:0.0056454004,Siphlonurus_sanukensis:0.0639138865)92:0.0125221529,Siphlonurus_davidi:0.0415672207)88:0.0051341168)99:0.0200427380,(((Ameletus_costalis:0.0553479213,(Parameletus_chelifer:0.0470299043,Parameletus_midas:0.0775328176)96:0.0242938729)48:0.0141509327,Metretopus_borealis:0.0737580710)17:0.0039803914,((Dipteromimus_tipuliformis:0.0986111632,(Ameletopsis_perscitus:0.0554640944,Parameletus_columbiae:0.0659550879)56:0.0254198342)21:0.0104321524,Oniscigaster_distans:0.0556064992)20:0.0085947178)43:0.0041058457)66:0.0164586987,(Siphlaenigma_janae:0.0217103765,Siphlonurus_immanis:0.0948359489)62:0.0115557547,Nesameletus_ornatus:0.1021897575);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 01:05:31 2027
+Total CPU time used: 24.021968 seconds (0h:0m:24s)
+Total wall-clock time used: 24.41097116 seconds (0h:0m:24s)
+

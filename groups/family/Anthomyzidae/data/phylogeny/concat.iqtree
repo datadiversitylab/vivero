@@ -1,0 +1,419 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 65 taxa with 7 partitions and 4179 total sites (19.9849% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	58	341	128	54	226	226	12S.fasta
+   2	DNA	58	381	253	110	113	113	16S.fasta
+   3	DNA	54	609	347	209	277	277	28S.fasta
+   4	DNA	60	1260	583	373	690	690	COI.fasta
+   5	DNA	36	558	276	190	290	290	COII.fasta
+   6	DNA	37	513	277	152	256	256	CYTB.fasta
+   7	DNA	54	517	452	285	99	99	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM3u+F+R2:12S.fasta,K3Pu+F+R2:16S.fasta,HKY+F+I+R2:28S.fasta,GTR+F+I+R3:COI.fasta,TIM2+F+I+R3:COII.fasta,GTR+F+I+G4:CYTB.fasta,HKY+F+R3:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM3u+F+R2        -1757.681    3531.361 + 3.01e-314    3531.795 + 3.23e-314    3562.016 + 1.48e-323
+   2  K3Pu+F+R2         -3682.702    7381.404 + 3.01e-314    7381.791 + 3.23e-314    7412.946 + 1.48e-323
+   3  HKY+F+I+R2        -4671.671    9359.342 + 3.01e-314    9359.582 + 3.23e-314    9394.636 + 1.48e-323
+   4  GTR+F+I+R3       -10874.821   21777.643 + 3.01e-314   21777.980 + 3.23e-314   21849.587 + 1.48e-323
+   5  TIM2+F+I+R3       -5065.949   10155.897 + 3.01e-314   10156.470 + 3.23e-314   10207.790 + 1.48e-323
+   6  GTR+F+I+G4        -4575.044    9172.088 + 3.01e-314    9172.615 + 3.23e-314    9218.731 + 1.48e-323
+   7  HKY+F+R3          -7815.711   15649.421 + 3.01e-314   15649.776 + 3.23e-314   15687.654 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM3u+F+R2     0.2004  TPM3u{0.127434,2.38913}+F{0.349163,0.0945412,0.159476,0.396819}+R2{0.879243,0.335674,0.120757,5.83701}
+   2  K3Pu+F+R2      0.5242  K3Pu{2.46405,1.43199}+F{0.375202,0.0687982,0.137882,0.418118}+R2{0.824068,0.265158,0.175932,4.442}
+   3  HKY+F+I+R2     0.3911  HKY{2.6345}+F{0.327099,0.139767,0.174373,0.358762}+I{0.258418}+R2{0.66021,0.884868,0.0813724,5.10987}
+   4  GTR+F+I+R3     1.0752  GTR{3.79443,21.4994,22.7526,4.71977,81.1112}+F{0.300253,0.159371,0.167346,0.373029}+I{0.47526}+R3{0.290442,0.260386,0.189494,2.84454,0.0448038,8.60081}
+   5  TIM2+F+I+R3    1.4755  TIM2{4.48071,8.80045,40.103}+F{0.342593,0.164079,0.131261,0.362067}+I{0.252666}+R3{0.407529,0.0670672,0.229386,1.13983,0.110419,6.44096}
+   6  GTR+F+I+G4     1.3673  GTR{5.07704,22.5625,19.3664,4.13189,100}+F{0.3307,0.17539,0.128011,0.365899}+I{0.208487}+G4{0.291654}
+   7  HKY+F+R3       1.5342  HKY{1.56483}+F{0.388627,0.114942,0.125023,0.371408}+R3{0.51019,0.121359,0.234992,1.04368,0.254818,2.71891}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -38362.2398 (s.e. 645.3509)
+Unconstrained log-likelihood (without tree): -21373.4704
+Number of free parameters (#branches + #model parameters): 196
+Akaike information criterion (AIC) score: 77116.4796
+Corrected Akaike information criterion (AICc) score: 77135.8729
+Bayesian information criterion (BIC) score: 78358.6938
+
+Marginal log-likelihood of the tree: -42803.5354
+Marginal Akaike information criterion (mAIC) score: 85999.0709
+
+Total tree length (sum of branch lengths): 8.6820
+Sum of internal branch lengths: 1.2790 (14.7317% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Apis_mellifera' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                                      +--Amygdalops_thomasseti
+                                                   +--| (99)
+                                                   |  +--Amygdalops_sevciki
+                                                +--| (97)
+                                                |  +--Amygdalops_bisinus
+                                             +--| (78)
+                                             |  |  +-------------------------Culex_pipiens
+                                             |  +--| (99)
+                                             |     +--Exorista_larvarum
+                                          +--| (57)
+                                          |  |  +--Anagnota_bicolor
+                                          |  +--| (66)
+                                          |     +--Typhamyza_bifasciata
+                                       +--| (66)
+                                       |  |  +--Paranthomyza_nitida
+                                       |  +--| (92)
+                                       |     +--Quametopia_clintonia
+                                    +--| (64)
+                                    |  +--Santhomyza_inermis
+                                 +--| (75)
+                                 |  |        +--Carexomyza_browni
+                                 |  |     +--| (91)
+                                 |  |     |  |  +--Carexomyza_lonsdalei
+                                 |  |     |  +--| (100)
+                                 |  |     |     +--Carexomyza_marshalli
+                                 |  |  +--| (100)
+                                 |  |  |  +--Carexomyza_caricis
+                                 |  +--| (97)
+                                 |     |  +--Mumetopia_occipitalis
+                                 |     +--| (100)
+                                 |        |              +--Stiphrosoma_balteatum
+                                 |        |           +--| (100)
+                                 |        |           |  +--Stiphrosoma_hirtum
+                                 |        |        +--| (100)
+                                 |        |        |  +--Stiphrosoma_setipleurum
+                                 |        |     +--| (99)
+                                 |        |     |  |  +--Stiphrosoma_humerale
+                                 |        |     |  +--| (100)
+                                 |        |     |     +--Stiphrosoma_laetum
+                                 |        |  +--| (100)
+                                 |        |  |  +--Stiphrosoma_cingulatum
+                                 |        +--| (91)
+                                 |           |  +--Stiphrosoma_fissum
+                                 |           +--| (100)
+                                 |              |  +--Stiphrosoma_sabulosum
+                                 |              +--| (87)
+                                 |                 +--Stiphrosoma_pectinatum
+                              +--| (73)
+                              |  |           +--Arganthomyza_bivittata
+                              |  |        +--| (100)
+                              |  |        |  +--Arganthomyza_duplex
+                              |  |     +--| (96)
+                              |  |     |  +--Arganthomyza_disjuncta
+                              |  |  +--| (90)
+                              |  |  |  |  +--Arganthomyza_carbo
+                              |  |  |  +--| (99)
+                              |  |  |     +--Arganthomyza_versitheca
+                              |  +--| (100)
+                              |     +--Ischnomyia_spinosa
+                           +--| (50)
+                           |  |              +--Anthomyza_macra
+                           |  |           +--| (100)
+                           |  |           |  +-----Cercagnota_collini
+                           |  |        +--| (100)
+                           |  |        |  +--Anthomyza_pleuralis
+                           |  |     +--| (100)
+                           |  |     |  +--Anthomyza_tenuis
+                           |  |  +--| (100)
+                           |  |  |  |  +--Anthomyza_oblonga
+                           |  |  |  +--| (100)
+                           |  |  |     +--Anthomyza_silvatica
+                           |  +--| (66)
+                           |     +--Epischnomyia_merzi
+                        +--| (62)
+                        |  +--Anthomyza_flavosterna
+                     +--| (4)
+                     |  |        +--Anthomyza_baezi
+                     |  |     +--| (99)
+                     |  |     |  +--Anthomyza_umbrosa
+                     |  |  +--| (99)
+                     |  |  |  +--Anthomyza_drachma
+                     |  +--| (60)
+                     |     |        +--Anthomyza_elbergi
+                     |     |     +--| (99)
+                     |     |     |  +--Anthomyza_gracilis
+                     |     |  +--| (100)
+                     |     |  |  |  +--Anthomyza_equiseti
+                     |     |  |  +--| (100)
+                     |     |  |     +--Anthomyza_vulgaris
+                     |     +--| (83)
+                     |        |  +--Anthomyza_gilviventris
+                     |        +--| (100)
+                     |           +--Anthomyza_shewelli
+                  +--| (6)
+                  |  |     +--Anthomyza_concolor
+                  |  |  +--| (99)
+                  |  |  |  +--Anthomyza_vockerothi
+                  |  +--| (98)
+                  |     |     +--Anthomyza_dissors
+                  |     |  +--| (100)
+                  |     |  |  +--Anthomyza_mcalpinei
+                  |     +--| (54)
+                  |        |  +--Anthomyza_pallida
+                  |        +--| (91)
+                  |           +--Anthomyza_pengellyi
+               +--| (6)
+               |  |  +--Anthomyza_anderssoni
+               |  +--| (100)
+               |     +**Anthomyza_collini
+            +--| (11)
+            |  |  +--Anthomyza_trifurca
+            |  +--| (50)
+            |     +--Marshallya_platythorax
+         +--| (10)
+         |  +--Anthomyza_neglecta
+      +--| (4)
+      |  +--Anthomyza_orineglecta
+   +--| (5)
+   |  +--Anthomyza_paraneglecta
++--| (2)
+|  |  +--Anthomyza_dichroa
+|  +--| (94)
+|     +--Anthomyza_variegata
+|
+|  +--Anthomyza_gibbiger
++--| (100)
+|  +--Anthomyza_orthogibbus
+|
++----------------------------------------------------------Apis_mellifera
+
+Tree in newick format:
+
+(((((((((((((((((((Amygdalops_thomasseti:0.0708053716,Amygdalops_sevciki:0.0466120189)99:0.0347288868,Amygdalops_bisinus:0.0740354313)97:0.0260965096,(Culex_pipiens:1.5001132479,Exorista_larvarum:0.1277480924)99:0.0984218262)78:0.0280325593,(Anagnota_bicolor:0.0705990095,Typhamyza_bifasciata:0.1239497986)66:0.0064015523)57:0.0080434096,(Paranthomyza_nitida:0.0884807475,Quametopia_clintonia:0.0858926775)92:0.0465208146)66:0.0127081082,Santhomyza_inermis:0.1293970122)64:0.0024670670,(((Carexomyza_browni:0.0160329198,(Carexomyza_lonsdalei:0.0262132982,Carexomyza_marshalli:0.0171200896)100:0.0161186213)91:0.0150577916,Carexomyza_caricis:0.0098732953)100:0.0586696827,(Mumetopia_occipitalis:0.0816395784,(((((Stiphrosoma_balteatum:0.0270307189,Stiphrosoma_hirtum:0.0183647455)100:0.0052676411,Stiphrosoma_setipleurum:0.0202847649)100:0.0070856759,(Stiphrosoma_humerale:0.0035190895,Stiphrosoma_laetum:0.0072601338)100:0.0161765930)99:0.0041067953,Stiphrosoma_cingulatum:0.0255045855)100:0.0198210530,(Stiphrosoma_fissum:0.0248696337,(Stiphrosoma_sabulosum:0.0567812759,Stiphrosoma_pectinatum:0.0586852251)87:0.0042784095)100:0.0380603690)91:0.0079522660)100:0.0392040378)97:0.0178645614)75:0.0276842035,((((Arganthomyza_bivittata:0.0291825597,Arganthomyza_duplex:0.0180420660)100:0.0202694571,Arganthomyza_disjuncta:0.0388692520)96:0.0246440389,(Arganthomyza_carbo:0.0355640032,Arganthomyza_versitheca:0.0422479184)99:0.0319193132)90:0.0112735017,Ischnomyia_spinosa:0.0777371401)100:0.0277392612)73:0.0200976358,(((((Anthomyza_macra:0.0092667704,Cercagnota_collini:0.3364375847)100:0.0236291572,Anthomyza_pleuralis:0.0285603262)100:0.0632086173,Anthomyza_tenuis:0.0022201909)100:0.0390933452,(Anthomyza_oblonga:0.0077765676,Anthomyza_silvatica:0.0120239988)100:0.0180623582)100:0.0637584997,Epischnomyia_merzi:0.0830824764)66:0.0108136127)50:0.0071067153,Anthomyza_flavosterna:0.0627599543)62:0.0092439483,(((Anthomyza_baezi:0.0146434483,Anthomyza_umbrosa:0.0314672385)99:0.0054719793,Anthomyza_drachma:0.0245279539)99:0.0246249200,(((Anthomyza_elbergi:0.0226156888,Anthomyza_gracilis:0.0366617026)99:0.0128071585,(Anthomyza_equiseti:0.0006976198,Anthomyza_vulgaris:0.0026054905)100:0.0370904844)100:0.0296710896,(Anthomyza_gilviventris:0.0076060149,Anthomyza_shewelli:0.0078088020)100:0.0399358630)83:0.0099358566)60:0.0094928129)4:0.0048097390,((Anthomyza_concolor:0.0033572610,Anthomyza_vockerothi:0.0129536920)99:0.0168405104,((Anthomyza_dissors:0.0063358517,Anthomyza_mcalpinei:0.0036615700)100:0.0083668154,(Anthomyza_pallida:0.0260591412,Anthomyza_pengellyi:0.0186798541)91:0.0070242190)54:0.0036403348)98:0.0328995790)6:0.0052318355,(Anthomyza_anderssoni:0.0064604149,Anthomyza_collini:0.0000010122)100:0.0533202435)6:0.0054196874,(Anthomyza_trifurca:0.0324053416,Marshallya_platythorax:0.1686128198)50:0.0133244124)11:0.0106630806,Anthomyza_neglecta:0.0254742493)10:0.0049203097,Anthomyza_orineglecta:0.0203029795)4:0.0049880120,Anthomyza_paraneglecta:0.0312298515)5:0.0064806996,(Anthomyza_dichroa:0.0177196831,Anthomyza_variegata:0.0253039518)94:0.0035196390)2:0.0022687950,(Anthomyza_gibbiger:0.0028241412,Anthomyza_orthogibbus:0.0014754521)100:0.0146281573,Apis_mellifera:3.3569292412);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -38362.885203
+Robinson-Foulds distance between ML tree and consensus tree: 16
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                 +--Amygdalops_thomasseti
+                              +--| (99)
+                              |  +--Amygdalops_sevciki
+                           +--| (97)
+                           |  +--Amygdalops_bisinus
+                        +--| (78)
+                        |  |  +-------------------------Culex_pipiens
+                        |  +--| (99)
+                        |     +--Exorista_larvarum
+                     +--| (57)
+                     |  |  +--Anagnota_bicolor
+                     |  +--| (66)
+                     |     +--Typhamyza_bifasciata
+                  +--| (66)
+                  |  |  +--Paranthomyza_nitida
+                  |  +--| (92)
+                  |     +--Quametopia_clintonia
+               +--| (64)
+               |  +--Santhomyza_inermis
+            +--| (75)
+            |  |        +--Carexomyza_browni
+            |  |     +--| (91)
+            |  |     |  |  +--Carexomyza_lonsdalei
+            |  |     |  +--| (100)
+            |  |     |     +--Carexomyza_marshalli
+            |  |  +--| (100)
+            |  |  |  +--Carexomyza_caricis
+            |  +--| (97)
+            |     |  +--Mumetopia_occipitalis
+            |     +--| (100)
+            |        |              +--Stiphrosoma_balteatum
+            |        |           +--| (100)
+            |        |           |  +--Stiphrosoma_hirtum
+            |        |        +--| (100)
+            |        |        |  +--Stiphrosoma_setipleurum
+            |        |     +--| (99)
+            |        |     |  |  +--Stiphrosoma_humerale
+            |        |     |  +--| (100)
+            |        |     |     +--Stiphrosoma_laetum
+            |        |  +--| (100)
+            |        |  |  +--Stiphrosoma_cingulatum
+            |        +--| (91)
+            |           |  +--Stiphrosoma_fissum
+            |           +--| (100)
+            |              |  +--Stiphrosoma_sabulosum
+            |              +--| (87)
+            |                 +--Stiphrosoma_pectinatum
+         +--| (73)
+         |  |           +--Arganthomyza_bivittata
+         |  |        +--| (100)
+         |  |        |  +--Arganthomyza_duplex
+         |  |     +--| (96)
+         |  |     |  +--Arganthomyza_disjuncta
+         |  |  +--| (90)
+         |  |  |  |  +--Arganthomyza_carbo
+         |  |  |  +--| (99)
+         |  |  |     +--Arganthomyza_versitheca
+         |  +--| (100)
+         |     +--Ischnomyia_spinosa
+      +--| (50)
+      |  |              +--Anthomyza_macra
+      |  |           +--| (100)
+      |  |           |  +-----Cercagnota_collini
+      |  |        +--| (100)
+      |  |        |  +--Anthomyza_pleuralis
+      |  |     +--| (100)
+      |  |     |  +--Anthomyza_tenuis
+      |  |  +--| (100)
+      |  |  |  |  +--Anthomyza_oblonga
+      |  |  |  +--| (100)
+      |  |  |     +--Anthomyza_silvatica
+      |  +--| (66)
+      |     +--Epischnomyia_merzi
+   +--| (62)
+   |  +--Anthomyza_flavosterna
++--| (52)
+|  |     +--Anthomyza_anderssoni
+|  |  +--| (100)
+|  |  |  +--Anthomyza_collini
+|  +--| (46)
+|     |        +--Anthomyza_concolor
+|     |     +--| (99)
+|     |     |  +--Anthomyza_vockerothi
+|     |  +--| (98)
+|     |  |  |     +--Anthomyza_dissors
+|     |  |  |  +--| (100)
+|     |  |  |  |  +--Anthomyza_mcalpinei
+|     |  |  +--| (54)
+|     |  |     |  +--Anthomyza_pallida
+|     |  |     +--| (91)
+|     |  |        +--Anthomyza_pengellyi
+|     +--| (34)
+|        |                 +--Anthomyza_dichroa
+|        |              +--| (94)
+|        |              |  +--Anthomyza_variegata
+|        |           +--| (97)
+|        |           |  |  +--Anthomyza_gibbiger
+|        |           |  +--| (100)
+|        |           |     +--Anthomyza_orthogibbus
+|        |        +--| (77)
+|        |        |  +--Anthomyza_paraneglecta
+|        |     +--| (73)
+|        |     |  +--Anthomyza_orineglecta
+|        |  +--| (75)
+|        |  |  +--Anthomyza_neglecta
+|        +--| (36)
+|           |  +--Anthomyza_trifurca
+|           +--| (50)
+|              +--Marshallya_platythorax
+|
+|        +--Anthomyza_baezi
+|     +--| (99)
+|     |  +--Anthomyza_umbrosa
+|  +--| (99)
+|  |  +--Anthomyza_drachma
++--| (60)
+|  |        +--Anthomyza_elbergi
+|  |     +--| (99)
+|  |     |  +--Anthomyza_gracilis
+|  |  +--| (100)
+|  |  |  |  +--Anthomyza_equiseti
+|  |  |  +--| (100)
+|  |  |     +--Anthomyza_vulgaris
+|  +--| (83)
+|     |  +--Anthomyza_gilviventris
+|     +--| (100)
+|        +--Anthomyza_shewelli
+|
++-----------------------------------------------------------Apis_mellifera
+
+
+Consensus tree in newick format: 
+
+((((((((((((Amygdalops_thomasseti:0.0708065238,Amygdalops_sevciki:0.0466513999)99:0.0348934684,Amygdalops_bisinus:0.0738868875)97:0.0256572236,(Culex_pipiens:1.4985832096,Exorista_larvarum:0.1274810885)99:0.0983079179)78:0.0279628668,(Anagnota_bicolor:0.0706757847,Typhamyza_bifasciata:0.1233934711)66:0.0062383294)57:0.0079896447,(Paranthomyza_nitida:0.0882248935,Quametopia_clintonia:0.0856883567)92:0.0466066509)66:0.0122482505,Santhomyza_inermis:0.1297207832)64:0.0024757132,(((Carexomyza_browni:0.0160161288,(Carexomyza_lonsdalei:0.0261502852,Carexomyza_marshalli:0.0170928279)100:0.0160638586)91:0.0150517146,Carexomyza_caricis:0.0098599527)100:0.0583382905,(Mumetopia_occipitalis:0.0815856302,(((((Stiphrosoma_balteatum:0.0269745673,Stiphrosoma_hirtum:0.0183186171)100:0.0052566705,Stiphrosoma_setipleurum:0.0202572477)100:0.0070748638,(Stiphrosoma_humerale:0.0035236808,Stiphrosoma_laetum:0.0072232438)100:0.0161335266)99:0.0040974861,Stiphrosoma_cingulatum:0.0255020403)100:0.0197439480,(Stiphrosoma_fissum:0.0248614116,(Stiphrosoma_sabulosum:0.0566828872,Stiphrosoma_pectinatum:0.0586303059)87:0.0043992321)100:0.0379711361)91:0.0079275988)100:0.0393003005)97:0.0181203253)75:0.0275082776,((((Arganthomyza_bivittata:0.0291414901,Arganthomyza_duplex:0.0180027384)100:0.0198782101,Arganthomyza_disjuncta:0.0391088433)96:0.0250349903,(Arganthomyza_carbo:0.0355575851,Arganthomyza_versitheca:0.0421065593)99:0.0319875444)90:0.0113841100,Ischnomyia_spinosa:0.0775714725)100:0.0275869122)73:0.0199072194,(((((Anthomyza_macra:0.0092529866,Cercagnota_collini:0.3359383921)100:0.0235887799,Anthomyza_pleuralis:0.0285141593)100:0.0631141459,Anthomyza_tenuis:0.0021815906)100:0.0389111708,(Anthomyza_oblonga:0.0077596264,Anthomyza_silvatica:0.0119937306)100:0.0181432342)100:0.0629428285,Epischnomyia_merzi:0.0831582372)66:0.0111180662)50:0.0070991062,Anthomyza_flavosterna:0.0622632817)62:0.0092125676,((Anthomyza_anderssoni:0.0065145486,Anthomyza_collini:0.0000026301)100:0.0541567086,(((Anthomyza_concolor:0.0033519321,Anthomyza_vockerothi:0.0129200528)99:0.0169660283,((Anthomyza_dissors:0.0063628571,Anthomyza_mcalpinei:0.0036614810)100:0.0083141404,(Anthomyza_pallida:0.0255353082,Anthomyza_pengellyi:0.0190130822)91:0.0066718866)54:0.0034371689)98:0.0324454382,((((((Anthomyza_dichroa:0.0174448364,Anthomyza_variegata:0.0252035183)94:0.0033107041,(Anthomyza_gibbiger:0.0028127697,Anthomyza_orthogibbus:0.0014707328)100:0.0173959468)97:0.0062658887,Anthomyza_paraneglecta:0.0312604745)77:0.0049079845,Anthomyza_orineglecta:0.0205214012)73:0.0051585371,Anthomyza_neglecta:0.0259327916)75:0.0098435354,(Anthomyza_trifurca:0.0333372454,Marshallya_platythorax:0.1657347973)50:0.0137344318)36:0.0064188940)34:0.0051153167)46:0.0031011070)52:0.0098728462,(((Anthomyza_baezi:0.0150359733,Anthomyza_umbrosa:0.0308592029)99:0.0062293432,Anthomyza_drachma:0.0243355219)99:0.0242446386,(((Anthomyza_elbergi:0.0224370245,Anthomyza_gracilis:0.0368381125)99:0.0126781635,(Anthomyza_equiseti:0.0006947483,Anthomyza_vulgaris:0.0026003558)100:0.0371983876)100:0.0295775144,(Anthomyza_gilviventris:0.0075690504,Anthomyza_shewelli:0.0078292569)100:0.0397316579)83:0.0099694041)60:0.0000022193,Apis_mellifera:3.3564190749);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 17:26:05 2026
+Total CPU time used: 303.290401 seconds (0h:5m:3s)
+Total wall-clock time used: 309.2314451 seconds (0h:5m:9s)
+

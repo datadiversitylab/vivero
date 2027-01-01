@@ -1,0 +1,803 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 161 taxa with 6 partitions and 4806 total sites (49.1504% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	34	262	195	161	77	77	12S.fasta
+   2	DNA	58	297	165	98	146	146	16S.fasta
+   3	DNA	30	785	94	31	722	722	18S.fasta
+   4	DNA	70	2105	330	173	1789	1789	28S.fasta
+   5	DNA	157	1031	614	401	536	536	COI.fasta
+   6	DNA	106	326	178	115	195	195	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2+F+I+R3:12S.fasta,TIM2+F+R4:16S.fasta,TIM2+I+G4:18S.fasta,TIM2+F+R3:28S.fasta,GTR+F+R6:COI.fasta,HKY+I+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2+F+I+R3       -4407.499    8838.998 + 3.03e-314    8840.251 + 3.23e-314    8881.818 + 1.48e-323
+   2  TIM2+F+R4         -3019.013    6064.025 + 3.03e-314    6065.311 + 3.23e-314    6112.044 + 1.48e-323
+   3  TIM2+I+G4         -1840.910    3693.819 + 3.03e-314    3693.927 + 3.23e-314    3721.814 + 1.48e-323
+   4  TIM2+F+R3         -7087.016   14196.032 + 3.03e-314   14196.158 + 3.23e-314   14258.204 + 1.48e-323
+   5  GTR+F+R6         -29314.361   58666.722 + 3.03e-314   58667.474 + 3.23e-314   58760.550 + 1.48e-323
+   6  HKY+I+G4          -4555.779    9119.557 + 3.03e-314    9119.682 + 3.23e-314    9134.705 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F+I+R3    2.6415  TIM2{4.76811,4.01674,15.9941}+F{0.395266,0.161107,0.115566,0.328061}+I{0.228832}+R3{0.263626,0.229634,0.446518,1.5679,0.0610241,3.92253}
+   2  TIM2+F+R4      0.7501  TIM2{10.3263,7.3727,37.091}+F{0.353539,0.17549,0.18305,0.28792}+R4{0.540465,0.0909638,0.351847,0.94874,0.0967432,4.21305,0.0109443,19.137}
+   3  TIM2+F+I+G4    0.0516  TIM2{4.73644,3.50389,9.05378}+F{0.243601,0.239409,0.272489,0.244501}+I{0.819012}+G4{0.606846}
+   4  TIM2+F+R3      0.1057  TIM2{1.44185,3.9359,7.88327}+F{0.193822,0.269514,0.327783,0.208881}+R3{0.82018,0.198726,0.169125,3.8908,0.010695,16.7348}
+   5  GTR+F+R6       3.3963  GTR{0.196572,16.0491,1.82665,0.64084,3.13062}+F{0.21691,0.138093,0.236379,0.408618}+R6{0.562758,0.00714043,0.104254,0.12512,0.0633497,0.529747,0.129324,1.29458,0.0808613,3.43217,0.0594534,8.48442}
+   6  HKY+F+I+G4     0.3879  HKY{4.56719}+F{0.257061,0.267064,0.258352,0.217523}+I{0.58448}+G4{2.09044}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -50096.6582 (s.e. 1673.7953)
+Unconstrained log-likelihood (without tree): -19808.5968
+Number of free parameters (#branches + #model parameters): 389
+Akaike information criterion (AIC) score: 100971.3164
+Corrected Akaike information criterion (AICc) score: 101040.0256
+Bayesian information criterion (BIC) score: 103491.1107
+
+Marginal log-likelihood of the tree: -54011.0479
+Marginal Akaike information criterion (mAIC) score: 108800.0958
+
+Total tree length (sum of branch lengths): 9.7762
+Sum of internal branch lengths: 2.4358 (24.9156% of tree length)
+
+WARNING: 3 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Trogloraptor_marchingtoni' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                              +--Dasumia_taeniifera
+                           +--| (100)
+                           |  +---Dasumia_canestrinii
+                        +--| (95)
+                        |  |  +--Harpactea_rubicunda
+                        |  +--| (98)
+                        |     +---Dasumia_kusceri
+                     +**| (68)
+                     |  +------Harpactea_saeva
+                  +--| (70)
+                  |  +-----Harpactea_srednagora
+               +--| (96)
+               |  |     +---Dasumia_crassipalpis
+               |  |  +--| (50)
+               |  |  |  +----------Minotauria_attemsi
+               |  +--| (55)
+               |     |  +-----Folkia_subcupressa
+               |     +--| (51)
+               |        +---------Harpactea_cecconii
+            +--| (86)
+            |  |           +----Harpactea_fageli
+            |  |        +--| (97)
+            |  |        |  +------Harpactea_rucnerorum
+            |  |     +--| (99)
+            |  |     |  |  +--Harpactea_hombergi
+            |  |     |  +--| (99)
+            |  |     |     +--Harpactea_villehardouini
+            |  |  +--| (96)
+            |  |  |  |            +--Folkia_mrazeki
+            |  |  |  |        +---| (100)
+            |  |  |  |        |   +--Folkia_pauciaculeata
+            |  |  |  |     +--| (99)
+            |  |  |  |     |  +---Stalagtia_hercegovinensis
+            |  |  |  |  +--| (45)
+            |  |  |  |  |  |           +--Harpactea_deltshevi
+            |  |  |  |  |  |        +--| (83)
+            |  |  |  |  |  |        |  +--Harpactea_grisea
+            |  |  |  |  |  |     +--| (98)
+            |  |  |  |  |  |     |  +---Harpactea_mateparlovi
+            |  |  |  |  |  |  +--| (98)
+            |  |  |  |  |  |  |  +--Harpactea_lepida
+            |  |  |  |  |  +--| (95)
+            |  |  |  |  |     +-----Harpactea_tenuiemboli
+            |  |  |  +--| (93)
+            |  |  |     +-------Harpactea_damini
+            |  +--| (84)
+            |     |  +-------Holissus_unciger
+            |     +--| (63)
+            |        |  +--Folkia_haasi
+            |        +--| (100)
+            |           +--Folkia_inermis
+         +--| (49)
+         |  |         +-----------Rhode_scutiventris
+         |  |      +--| (95)
+         |  |      |  +---------Rhode_stalitoides
+         |  |  +---| (100)
+         |  |  |   |  +----------Rhode_aspinifera
+         |  |  |   +--| (95)
+         |  |  |      +----------------------------------Rhode_magnifica
+         |  +--| (94)
+         |     |       +--Mesostalita_kratochvili
+         |     |    +--| (76)
+         |     |    |  +----Mesostalita_nocturna
+         |     +----| (100)
+         |          |  +-----Parastalita_stygia
+         |          +--| (93)
+         |             |        +--Stalita_hadzii
+         |             |     +--| (100)
+         |             |     |  +--Stalita_taenaria
+         |             |  +--| (100)
+         |             |  |  +--Stalita_pretneri
+         |             +--| (99)
+         |                +---Stalitella_noseki
+    +----| (65)
+    |    |                                            +--Dysdera_calderensis
+    |    |                                         +--| (100)
+    |    |                                         |  +--Dysdera_ramblae
+    |    |                                      +--| (100)
+    |    |                                      |  +--Dysdera_orahan
+    |    |                                   +--| (55)
+    |    |                                   |  |        +--Dysdera_gomerensis
+    |    |                                   |  |     +--| (66)
+    |    |                                   |  |     |  |           +--Dysdera_esquiveli
+    |    |                                   |  |     |  |        +--| (87)
+    |    |                                   |  |     |  |        |  +--Dysdera_hernandezi
+    |    |                                   |  |     |  |     +--| (74)
+    |    |                                   |  |     |  |     |  +--Dysdera_breviseta
+    |    |                                   |  |     |  |  +--| (89)
+    |    |                                   |  |     |  |  |  +--Dysdera_macra
+    |    |                                   |  |     |  +--| (76)
+    |    |                                   |  |     |     +--Dysdera_guayota
+    |    |                                   |  |  +--| (62)
+    |    |                                   |  |  |  |        +--Dysdera_arabisenen
+    |    |                                   |  |  |  |     +--| (64)
+    |    |                                   |  |  |  |     |  +--Dysdera_bandamae
+    |    |                                   |  |  |  |  +--| (68)
+    |    |                                   |  |  |  |  |  |        +--Dysdera_brevispina
+    |    |                                   |  |  |  |  |  |     +--| (56)
+    |    |                                   |  |  |  |  |  |     |  +--Dysdera_unguimmanis
+    |    |                                   |  |  |  |  |  |  +--| (55)
+    |    |                                   |  |  |  |  |  |  |  +--Dysdera_chioensis
+    |    |                                   |  |  |  |  |  +--| (50)
+    |    |                                   |  |  |  |  |     +--Dysdera_yguanirae
+    |    |                                   |  |  |  +--| (62)
+    |    |                                   |  |  |     |     +--Dysdera_gollumi
+    |    |                                   |  |  |     |  +--| (100)
+    |    |                                   |  |  |     |  |  +--Dysdera_levipes
+    |    |                                   |  |  |     +--| (71)
+    |    |                                   |  |  |        +--Dysdera_verneaui
+    |    |                                   |  +--| (52)
+    |    |                                   |     |        +---Dysdera_silvatica
+    |    |                                   |     |     +--| (65)
+    |    |                                   |     |     |  +--Dysdera_madai
+    |    |                                   |     |  +**| (49)
+    |    |                                   |     |  |  |     +--Dysdera_ambulotenta
+    |    |                                   |     |  |  |  +**| (49)
+    |    |                                   |     |  |  |  |  +--Dysdera_gibbifera
+    |    |                                   |     |  |  +--| (74)
+    |    |                                   |     |  |     +--Dysdera_cribellata
+    |    |                                   |     +--| (65)
+    |    |                                   |        |  +--Dysdera_montanetensis
+    |    |                                   |        +--| (97)
+    |    |                                   |           +--Dysdera_volcania
+    |    |                                +--| (72)
+    |    |                                |  |     +--Dysdera_insulana
+    |    |                                |  |  +--| (68)
+    |    |                                |  |  |  |  +----Dysdera_labradaensis
+    |    |                                |  |  |  +--| (68)
+    |    |                                |  |  |     +--Dysdera_rugichelis
+    |    |                                |  +--| (65)
+    |    |                                |     |  +--Dysdera_liostethus
+    |    |                                |     +--| (99)
+    |    |                                |        +--Dysdera_tilosensis
+    |    |                             +--| (65)
+    |    |                             |  |  +--Dysdera_paucispinosa
+    |    |                             |  +--| (100)
+    |    |                             |     +--Dysdera_ratonensis
+    |    |                          +--| (59)
+    |    |                          |  +--Dysdera_enghoffi
+    |    |                       +--| (75)
+    |    |                       |  +--Dysdera_iguanensis
+    |    |                    +--| (53)
+    |    |                    |  |           +--Dysdera_crocata
+    |    |                    |  |        +--| (81)
+    |    |                    |  |        |  +---Dysdera_mucronata
+    |    |                    |  |     +--| (73)
+    |    |                    |  |     |  |           +-----Dysdera_atlantica
+    |    |                    |  |     |  |        +--| (74)
+    |    |                    |  |     |  |        |  |  +---Dysdera_lancerotensis
+    |    |                    |  |     |  |        |  +--| (59)
+    |    |                    |  |     |  |        |     +----Dysdera_mauritanica
+    |    |                    |  |     |  |     +--| (73)
+    |    |                    |  |     |  |     |  +---Dysdera_lucidipes
+    |    |                    |  |     |  |  +--| (57)
+    |    |                    |  |     |  |  |  |  +--Dysdera_gamarrae
+    |    |                    |  |     |  |  |  +--| (99)
+    |    |                    |  |     |  |  |     +--Dysdera_seclusa
+    |    |                    |  |     |  +--| (56)
+    |    |                    |  |     |     +---Dysdera_edumifera
+    |    |                    |  |  +--| (56)
+    |    |                    |  |  |  |           +--Dysdera_coiffaiti
+    |    |                    |  |  |  |        +--| (100)
+    |    |                    |  |  |  |        |  +--Dysdera_teixeirai
+    |    |                    |  |  |  |     +--| (93)
+    |    |                    |  |  |  |     |  |        +--Dysdera_diversa
+    |    |                    |  |  |  |     |  |     +--| (100)
+    |    |                    |  |  |  |     |  |     |  +--Dysdera_sandrae
+    |    |                    |  |  |  |     |  |  +--| (100)
+    |    |                    |  |  |  |     |  |  |  +--Dysdera_exigua
+    |    |                    |  |  |  |     |  +--| (100)
+    |    |                    |  |  |  |     |     +--Dysdera_recondita
+    |    |                    |  |  |  |  +--| (96)
+    |    |                    |  |  |  |  |  |     +---Dysdera_dissimilis
+    |    |                    |  |  |  |  |  |  +--| (91)
+    |    |                    |  |  |  |  |  |  |  |  +---Dysdera_isambertoi
+    |    |                    |  |  |  |  |  |  |  +--| (98)
+    |    |                    |  |  |  |  |  |  |     +--Dysdera_precaria
+    |    |                    |  |  |  |  |  +--| (95)
+    |    |                    |  |  |  |  |     +---Dysdera_portisancti
+    |    |                    |  |  |  +--| (89)
+    |    |                    |  |  |     |  +--Dysdera_lusitanica
+    |    |                    |  |  |     +--| (97)
+    |    |                    |  |  |        +---Dysdera_falciformis
+    |    |                    |  +--| (70)
+    |    |                    |     |                             +--Dysdera_erythrina
+    |    |                    |     |                          +--| (100)
+    |    |                    |     |                          |  +--Dysdera_catalonica
+    |    |                    |     |                       +--| (100)
+    |    |                    |     |                       |  +--Dysdera_quindecima
+    |    |                    |     |                    +--| (100)
+    |    |                    |     |                    |  +--Dysdera_fabrorum
+    |    |                    |     |                 +--| (91)
+    |    |                    |     |                 |  +--Dysdera_septima
+    |    |                    |     |              +--| (92)
+    |    |                    |     |              |  |     +--Dysdera_minairo
+    |    |                    |     |              |  |  +--| (100)
+    |    |                    |     |              |  |  |  +--Dysdera_pradesensis
+    |    |                    |     |              |  +--| (98)
+    |    |                    |     |              |     +--Dysdera_pyrenaica
+    |    |                    |     |           +--| (98)
+    |    |                    |     |           |  |     +--Dysdera_garrafensis
+    |    |                    |     |           |  |  +--| (94)
+    |    |                    |     |           |  |  |  +--Dysdera_portsensis
+    |    |                    |     |           |  +--| (100)
+    |    |                    |     |           |     |  +--Dysdera_tredecima
+    |    |                    |     |           |     +--| (100)
+    |    |                    |     |           |        +--Dysdera_undecima
+    |    |                    |     |        +--| (100)
+    |    |                    |     |        |  |  +--Dysdera_corallina
+    |    |                    |     |        |  +--| (100)
+    |    |                    |     |        |     +--Dysdera_kropfi
+    |    |                    |     |     +--| (95)
+    |    |                    |     |     |  |     +--Dysdera_lantosquensis
+    |    |                    |     |     |  |  +--| (100)
+    |    |                    |     |     |  |  |  +--Dysdera_cechica
+    |    |                    |     |     |  +--| (99)
+    |    |                    |     |     |     |  +--Dysdera_fervida
+    |    |                    |     |     |     +--| (100)
+    |    |                    |     |     |        +----Dysdera_stahlavskyi
+    |    |                    |     |  +--| (79)
+    |    |                    |     |  |  |     +--Dysdera_shardana
+    |    |                    |     |  |  |  +--| (98)
+    |    |                    |     |  |  |  |  +----Dysdera_jana
+    |    |                    |     |  |  +--| (85)
+    |    |                    |     |  |     +----Dysdera_valentina
+    |    |                    |     +--| (74)
+    |    |                    |        |     +-------Dysdera_inermis
+    |    |                    |        |  +--| (100)
+    |    |                    |        |  |  +-----Dysdera_fuscipes
+    |    |                    |        +--| (77)
+    |    |                    |           +----Dysdera_lata
+    |    |                 +--| (71)
+    |    |                 |  |        +--Dysdera_alegranzaensis
+    |    |                 |  |     +--| (90)
+    |    |                 |  |     |  +----Dysdera_longa
+    |    |                 |  |  +--| (79)
+    |    |                 |  |  |  |     +**Dysdera_nesiotes
+    |    |                 |  |  |  |  +--| (96)
+    |    |                 |  |  |  |  |  +--Dysdera_spinidorsum
+    |    |                 |  |  |  +--| (97)
+    |    |                 |  |  |     +--Dysdera_aneris
+    |    |                 |  +--| (94)
+    |    |                 |     +--Dysdera_sanborondon
+    |    |              +--| (62)
+    |    |              |  |     +----Dysdera_andamanae
+    |    |              |  |  +--| (94)
+    |    |              |  |  |  +----Dysdera_sibyllina
+    |    |              |  +--| (63)
+    |    |              |     +----------Dysdera_scabricula
+    |    |           +--| (65)
+    |    |           |  |         +--Dysdera_ninnii
+    |    |           |  |     +---| (100)
+    |    |           |  |     |   +--Dysdera_moravica
+    |    |           |  +-----| (100)
+    |    |           |        +--Dysdera_microdonta
+    |    |        +--| (96)
+    |    |        |  |     +----Dysdera_adriatica
+    |    |        |  |  +--| (100)
+    |    |        |  |  |  |  +--Dysdera_hungarica
+    |    |        |  |  |  +--| (100)
+    |    |        |  |  |     +--Dysdera_pristiphora
+    |    |        |  +--| (80)
+    |    |        |     +-----Dysdera_longirostris
+    |    |     +--| (95)
+    |    |     |  |      +--Dysderocrates_egregius
+    |    |     |  |  +---| (100)
+    |    |     |  |  |   |  +--Dysderocrates_silvestris
+    |    |     |  |  |   +--| (100)
+    |    |     |  |  |      +--Dysderocrates_storkani
+    |    |     |  +--| (100)
+    |    |     |     +----Hygrocrates_lycaoniae
+    |    |  +--| (95)
+    |    |  |  |            +--Harpactocrates_apennicola
+    |    |  |  |         +--| (100)
+    |    |  |  |         |  +--Harpactocrates_intermedius
+    |    |  |  |      +--| (99)
+    |    |  |  |      |  +--Harpactocrates_drassoides
+    |    |  |  |  +---| (100)
+    |    |  |  |  |   |              +--Harpactocrates_cazorlensis
+    |    |  |  |  |   |           +--| (96)
+    |    |  |  |  |   |           |  +--Harpactocrates_meridionalis
+    |    |  |  |  |   |        +--| (90)
+    |    |  |  |  |   |        |  |  +--Harpactocrates_gredensis
+    |    |  |  |  |   |        |  +--| (99)
+    |    |  |  |  |   |        |     +--Harpactocrates_gurdus
+    |    |  |  |  |   |     +--| (100)
+    |    |  |  |  |   |     |  +--Harpactocrates_globifer
+    |    |  |  |  |   |  +--| (83)
+    |    |  |  |  |   |  |  +--Harpactocrates_radulifer
+    |    |  |  |  |   +--| (83)
+    |    |  |  |  |      +--Harpactocrates_ravastellus
+    |    |  |  +--| (100)
+    |    |  |     |              +--Parachtes_andreinii
+    |    |  |     |           +--| (100)
+    |    |  |     |           |  |  +--Parachtes_romandiolae
+    |    |  |     |           |  +--| (100)
+    |    |  |     |           |     |  +--Parachtes_siculus
+    |    |  |     |           |     +--| (100)
+    |    |  |     |           |        +--Parachtes_vernae
+    |    |  |     |        +--| (100)
+    |    |  |     |        |  +--Parachtes_ignavus
+    |    |  |     |     +--| (100)
+    |    |  |     |     |  +---Parachtes_limbarae
+    |    |  |     |  +--| (99)
+    |    |  |     |  |  +----Parachtes_deminutus
+    |    |  |     +--| (100)
+    |    |  |        |  +---Parachtes_loboi
+    |    |  |        +--| (100)
+    |    |  |           +--Parachtes_teruelis
+    |    +--| (83)
+    |       |  +-------------Kaemis_aeruginosus
+    |       +--| (87)
+    |          +-------Sardostalita_patrizii
++---| (66)
+|   |  +------------------Orsolobus_montt
+|   +--| (92)
+|      +--------------------------------------Oonops_procerus
+|
++----------Segestria_senoculata
+|
++-----------------------------------------------------Trogloraptor_marchingtoni
+
+Tree in newick format:
+
+((((((((((Dasumia_taeniifera:0.0311896336,Dasumia_canestrinii:0.0407668254)100:0.0364391680,(Harpactea_rubicunda:0.0397824845,Dasumia_kusceri:0.0484516081)98:0.0066897267)95:0.0120911092,Harpactea_saeva:0.0766290694)68:0.0000028903,Harpactea_srednagora:0.0665807096)70:0.0162867489,((Dasumia_crassipalpis:0.0486695423,Minotauria_attemsi:0.1132668672)50:0.0102330456,(Folkia_subcupressa:0.0669850978,Harpactea_cecconii:0.1073585420)51:0.0107040484)55:0.0185086493)96:0.0342891361,((((Harpactea_fageli:0.0541778623,Harpactea_rucnerorum:0.0780004249)97:0.0159062845,(Harpactea_hombergi:0.0219011686,Harpactea_villehardouini:0.0229450238)99:0.0394845714)99:0.0245892576,((((Folkia_mrazeki:0.0369671398,Folkia_pauciaculeata:0.0179825494)100:0.0418360235,Stalagtia_hercegovinensis:0.0444263155)99:0.0229623431,((((Harpactea_deltshevi:0.0252193441,Harpactea_grisea:0.0369692091)83:0.0038591371,Harpactea_mateparlovi:0.0414065992)98:0.0115476766,Harpactea_lepida:0.0388281660)98:0.0183273156,Harpactea_tenuiemboli:0.0641288814)95:0.0302257512)45:0.0009399739,Harpactea_damini:0.0854398966)93:0.0138456785)96:0.0109408162,(Holissus_unciger:0.0849717742,(Folkia_haasi:0.0262531872,Folkia_inermis:0.0214028383)100:0.0385438566)63:0.0045074157)84:0.0102030457)86:0.0193824659,(((Rhode_scutiventris:0.1308609769,Rhode_stalitoides:0.1083755860)95:0.0384115137,(Rhode_aspinifera:0.1118006352,Rhode_magnifica:0.3595103613)95:0.0399522414)100:0.0499901339,((Mesostalita_kratochvili:0.0268736668,Mesostalita_nocturna:0.0590878831)76:0.0165533622,(Parastalita_stygia:0.0623065066,(((Stalita_hadzii:0.0104774406,Stalita_taenaria:0.0148417807)100:0.0211842212,Stalita_pretneri:0.0303346304)100:0.0155699098,Stalitella_noseki:0.0503957935)99:0.0120549075)93:0.0047307373)100:0.0529842446)94:0.0381243077)49:0.0147133598,(((((((((((((((Dysdera_calderensis:0.0164277000,Dysdera_ramblae:0.0354379143)100:0.0056847145,Dysdera_orahan:0.0188790876)100:0.0258467077,(((Dysdera_gomerensis:0.0391972334,((((Dysdera_esquiveli:0.0369857644,Dysdera_hernandezi:0.0262191869)87:0.0069963124,Dysdera_breviseta:0.0106802603)74:0.0050389663,Dysdera_macra:0.0156315375)89:0.0053372791,Dysdera_guayota:0.0308998801)76:0.0054851109)66:0.0050869138,(((Dysdera_arabisenen:0.0284701258,Dysdera_bandamae:0.0298999417)64:0.0043404485,(((Dysdera_brevispina:0.0290046434,Dysdera_unguimmanis:0.0388651730)56:0.0053773836,Dysdera_chioensis:0.0252390265)55:0.0035751170,Dysdera_yguanirae:0.0188047581)50:0.0015550439)68:0.0054167422,((Dysdera_gollumi:0.0269159961,Dysdera_levipes:0.0333710302)100:0.0170391109,Dysdera_verneaui:0.0306058619)71:0.0041352474)62:0.0012264598)62:0.0040481116,(((Dysdera_silvatica:0.0404942171,Dysdera_madai:0.0295122289)65:0.0102204954,((Dysdera_ambulotenta:0.0278053671,Dysdera_gibbifera:0.0267072169)49:0.0000022158,Dysdera_cribellata:0.0221621591)74:0.0072367437)49:0.0001836417,(Dysdera_montanetensis:0.0121284355,Dysdera_volcania:0.0040084915)97:0.0141824011)65:0.0102078460)52:0.0013307126)55:0.0035037605,((Dysdera_insulana:0.0325668849,(Dysdera_labradaensis:0.0518926192,Dysdera_rugichelis:0.0378053472)68:0.0097195756)68:0.0074071124,(Dysdera_liostethus:0.0201442394,Dysdera_tilosensis:0.0273232831)99:0.0077083913)65:0.0025487084)72:0.0075457147,(Dysdera_paucispinosa:0.0252178367,Dysdera_ratonensis:0.0108184098)100:0.0242061300)65:0.0030639285,Dysdera_enghoffi:0.0374417517)59:0.0021810626,Dysdera_iguanensis:0.0333008628)75:0.0053127119,((((Dysdera_crocata:0.0400502519,Dysdera_mucronata:0.0433257079)81:0.0151428174,((((Dysdera_atlantica:0.0698659925,(Dysdera_lancerotensis:0.0488278529,Dysdera_mauritanica:0.0508048799)59:0.0104954339)74:0.0163466618,Dysdera_lucidipes:0.0435722291)73:0.0079231683,(Dysdera_gamarrae:0.0147171373,Dysdera_seclusa:0.0377893819)99:0.0170899232)57:0.0058789038,Dysdera_edumifera:0.0441242868)56:0.0034245599)73:0.0168617862,((((Dysdera_coiffaiti:0.0114681655,Dysdera_teixeirai:0.0147476179)100:0.0155691633,(((Dysdera_diversa:0.0129495959,Dysdera_sandrae:0.0146902895)100:0.0021862319,Dysdera_exigua:0.0128516504)100:0.0166757659,Dysdera_recondita:0.0232175720)100:0.0115948511)93:0.0052522447,((Dysdera_dissimilis:0.0435124320,(Dysdera_isambertoi:0.0450742904,Dysdera_precaria:0.0297768051)98:0.0245705854)91:0.0046812091,Dysdera_portisancti:0.0463486015)95:0.0087770570)96:0.0138863750,(Dysdera_lusitanica:0.0272933333,Dysdera_falciformis:0.0472806899)97:0.0204923469)89:0.0111281136)56:0.0023228684,((((((((((Dysdera_erythrina:0.0016521059,Dysdera_catalonica:0.0066509119)100:0.0071075693,Dysdera_quindecima:0.0191095221)100:0.0012957290,Dysdera_fabrorum:0.0113203916)100:0.0060905148,Dysdera_septima:0.0128151998)91:0.0013298801,((Dysdera_minairo:0.0122230984,Dysdera_pradesensis:0.0090690665)100:0.0031085180,Dysdera_pyrenaica:0.0220148495)98:0.0030450022)92:0.0037839739,((Dysdera_garrafensis:0.0097817385,Dysdera_portsensis:0.0146691826)94:0.0034456864,(Dysdera_tredecima:0.0039632888,Dysdera_undecima:0.0010524500)100:0.0043703820)100:0.0116407025)98:0.0047400056,(Dysdera_corallina:0.0077555217,Dysdera_kropfi:0.0065545221)100:0.0203664770)100:0.0181974364,((Dysdera_lantosquensis:0.0036993837,Dysdera_cechica:0.0097031548)100:0.0151671069,(Dysdera_fervida:0.0296136800,Dysdera_stahlavskyi:0.0542870519)100:0.0193763641)99:0.0178283781)95:0.0144591048,((Dysdera_shardana:0.0396246104,Dysdera_jana:0.0550305327)98:0.0139818458,Dysdera_valentina:0.0584008023)85:0.0137542645)79:0.0081962914,((Dysdera_inermis:0.0867341559,Dysdera_fuscipes:0.0680906956)100:0.0198429979,Dysdera_lata:0.0568017211)77:0.0203730790)74:0.0045131564)70:0.0097231917)53:0.0040223719,(((Dysdera_alegranzaensis:0.0399774062,Dysdera_longa:0.0582436790)90:0.0156011391,((Dysdera_nesiotes:0.0000022933,Dysdera_spinidorsum:0.0150896044)96:0.0170738180,Dysdera_aneris:0.0126518056)97:0.0170437307)79:0.0073867029,Dysdera_sanborondon:0.0310569119)94:0.0150247511)71:0.0149126551,((Dysdera_andamanae:0.0535643363,Dysdera_sibyllina:0.0555816463)94:0.0123331274,Dysdera_scabricula:0.1119324810)63:0.0197511030)62:0.0095199315,((Dysdera_ninnii:0.0045157661,Dysdera_moravica:0.0009368607)100:0.0484773799,Dysdera_microdonta:0.0340941870)100:0.0694052126)65:0.0064932162,((Dysdera_adriatica:0.0581058300,(Dysdera_hungarica:0.0180227050,Dysdera_pristiphora:0.0224983246)100:0.0266281953)100:0.0149557448,Dysdera_longirostris:0.0656511531)80:0.0238134398)96:0.0226877731,((Dysderocrates_egregius:0.0392441083,(Dysderocrates_silvestris:0.0333372735,Dysderocrates_storkani:0.0333376080)100:0.0305237680)100:0.0452817736,Hygrocrates_lycaoniae:0.0595786617)100:0.0196708803)95:0.0140947037,((((Harpactocrates_apennicola:0.0104914549,Harpactocrates_intermedius:0.0139482483)100:0.0231162351,Harpactocrates_drassoides:0.0274224272)99:0.0057211397,(((((Harpactocrates_cazorlensis:0.0273090759,Harpactocrates_meridionalis:0.0368689651)96:0.0215266441,(Harpactocrates_gredensis:0.0311186977,Harpactocrates_gurdus:0.0222135958)99:0.0039162484)90:0.0044814991,Harpactocrates_globifer:0.0253686622)100:0.0131310661,Harpactocrates_radulifer:0.0402604636)83:0.0106714195,Harpactocrates_ravastellus:0.0310483626)83:0.0086939592)100:0.0454111098,(((((Parachtes_andreinii:0.0254383507,(Parachtes_romandiolae:0.0188475459,(Parachtes_siculus:0.0072513049,Parachtes_vernae:0.0095247474)100:0.0142886671)100:0.0117158462)100:0.0126069198,Parachtes_ignavus:0.0335081556)100:0.0029187327,Parachtes_limbarae:0.0464318219)100:0.0190481714,Parachtes_deminutus:0.0601581378)99:0.0130535892,(Parachtes_loboi:0.0406103981,Parachtes_teruelis:0.0299483261)100:0.0398434978)100:0.0321300955)100:0.0354186828)95:0.0274625367,(Kaemis_aeruginosus:0.1481752557,Sardostalita_patrizii:0.0840304196)87:0.0205729449)83:0.0193368374)65:0.0558340486,(Orsolobus_montt:0.1987523265,Oonops_procerus:0.4008746735)92:0.0371629126)66:0.0476244136,Segestria_senoculata:0.1180212264,Trogloraptor_marchingtoni:0.5459810898);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -50096.697070
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                              +--Dasumia_taeniifera
+                           +--| (100)
+                           |  +---Dasumia_canestrinii
+                        +--| (95)
+                        |  |  +--Harpactea_rubicunda
+                        |  +--| (98)
+                        |     +---Dasumia_kusceri
+                     +--| (68)
+                     |  +------Harpactea_saeva
+                  +--| (70)
+                  |  +-----Harpactea_srednagora
+               +--| (96)
+               |  |     +---Dasumia_crassipalpis
+               |  |  +--| (50)
+               |  |  |  +----------Minotauria_attemsi
+               |  +--| (55)
+               |     |  +-----Folkia_subcupressa
+               |     +--| (51)
+               |        +---------Harpactea_cecconii
+            +--| (86)
+            |  |           +----Harpactea_fageli
+            |  |        +--| (97)
+            |  |        |  +------Harpactea_rucnerorum
+            |  |     +--| (99)
+            |  |     |  |  +--Harpactea_hombergi
+            |  |     |  +--| (99)
+            |  |     |     +--Harpactea_villehardouini
+            |  |  +--| (96)
+            |  |  |  |         +--Folkia_mrazeki
+            |  |  |  |     +---| (100)
+            |  |  |  |     |   +--Folkia_pauciaculeata
+            |  |  |  |  +--| (99)
+            |  |  |  |  |  +---Stalagtia_hercegovinensis
+            |  |  |  +--| (93)
+            |  |  |     |  +-------Harpactea_damini
+            |  |  |     +--| (51)
+            |  |  |        |           +--Harpactea_deltshevi
+            |  |  |        |        +--| (83)
+            |  |  |        |        |  +--Harpactea_grisea
+            |  |  |        |     +--| (98)
+            |  |  |        |     |  +---Harpactea_mateparlovi
+            |  |  |        |  +--| (98)
+            |  |  |        |  |  +--Harpactea_lepida
+            |  |  |        +--| (95)
+            |  |  |           +-----Harpactea_tenuiemboli
+            |  +--| (84)
+            |     |  +-------Holissus_unciger
+            |     +--| (63)
+            |        |  +--Folkia_haasi
+            |        +--| (100)
+            |           +--Folkia_inermis
+         +--| (49)
+         |  |         +-----------Rhode_scutiventris
+         |  |      +--| (95)
+         |  |      |  +---------Rhode_stalitoides
+         |  |  +---| (100)
+         |  |  |   |  +----------Rhode_aspinifera
+         |  |  |   +--| (95)
+         |  |  |      +----------------------------------Rhode_magnifica
+         |  +--| (94)
+         |     |       +--Mesostalita_kratochvili
+         |     |    +--| (76)
+         |     |    |  +----Mesostalita_nocturna
+         |     +----| (100)
+         |          |  +-----Parastalita_stygia
+         |          +--| (93)
+         |             |        +--Stalita_hadzii
+         |             |     +--| (100)
+         |             |     |  +--Stalita_taenaria
+         |             |  +--| (100)
+         |             |  |  +--Stalita_pretneri
+         |             +--| (99)
+         |                +---Stalitella_noseki
+    +----| (65)
+    |    |                                            +--Dysdera_calderensis
+    |    |                                         +--| (100)
+    |    |                                         |  +--Dysdera_ramblae
+    |    |                                      +--| (100)
+    |    |                                      |  +--Dysdera_orahan
+    |    |                                   +--| (55)
+    |    |                                   |  |        +--Dysdera_gomerensis
+    |    |                                   |  |     +--| (66)
+    |    |                                   |  |     |  |           +--Dysdera_esquiveli
+    |    |                                   |  |     |  |        +--| (87)
+    |    |                                   |  |     |  |        |  +--Dysdera_hernandezi
+    |    |                                   |  |     |  |     +--| (74)
+    |    |                                   |  |     |  |     |  +--Dysdera_breviseta
+    |    |                                   |  |     |  |  +--| (89)
+    |    |                                   |  |     |  |  |  +--Dysdera_macra
+    |    |                                   |  |     |  +--| (76)
+    |    |                                   |  |     |     +--Dysdera_guayota
+    |    |                                   |  |  +--| (62)
+    |    |                                   |  |  |  |        +--Dysdera_arabisenen
+    |    |                                   |  |  |  |     +--| (64)
+    |    |                                   |  |  |  |     |  +--Dysdera_bandamae
+    |    |                                   |  |  |  |  +--| (68)
+    |    |                                   |  |  |  |  |  |        +--Dysdera_brevispina
+    |    |                                   |  |  |  |  |  |     +--| (56)
+    |    |                                   |  |  |  |  |  |     |  +--Dysdera_unguimmanis
+    |    |                                   |  |  |  |  |  |  +--| (55)
+    |    |                                   |  |  |  |  |  |  |  +--Dysdera_chioensis
+    |    |                                   |  |  |  |  |  +--| (50)
+    |    |                                   |  |  |  |  |     +--Dysdera_yguanirae
+    |    |                                   |  |  |  +--| (62)
+    |    |                                   |  |  |     |     +--Dysdera_gollumi
+    |    |                                   |  |  |     |  +--| (100)
+    |    |                                   |  |  |     |  |  +--Dysdera_levipes
+    |    |                                   |  |  |     +--| (71)
+    |    |                                   |  |  |        +--Dysdera_verneaui
+    |    |                                   |  +--| (52)
+    |    |                                   |     |        +---Dysdera_silvatica
+    |    |                                   |     |     +--| (65)
+    |    |                                   |     |     |  +--Dysdera_madai
+    |    |                                   |     |  +--| (49)
+    |    |                                   |     |  |  |     +--Dysdera_ambulotenta
+    |    |                                   |     |  |  |  +--| (49)
+    |    |                                   |     |  |  |  |  +--Dysdera_gibbifera
+    |    |                                   |     |  |  +--| (74)
+    |    |                                   |     |  |     +--Dysdera_cribellata
+    |    |                                   |     +--| (65)
+    |    |                                   |        |  +--Dysdera_montanetensis
+    |    |                                   |        +--| (97)
+    |    |                                   |           +--Dysdera_volcania
+    |    |                                +--| (72)
+    |    |                                |  |     +--Dysdera_insulana
+    |    |                                |  |  +--| (68)
+    |    |                                |  |  |  |  +----Dysdera_labradaensis
+    |    |                                |  |  |  +--| (68)
+    |    |                                |  |  |     +--Dysdera_rugichelis
+    |    |                                |  +--| (65)
+    |    |                                |     |  +--Dysdera_liostethus
+    |    |                                |     +--| (99)
+    |    |                                |        +--Dysdera_tilosensis
+    |    |                             +--| (65)
+    |    |                             |  |  +--Dysdera_paucispinosa
+    |    |                             |  +--| (100)
+    |    |                             |     +--Dysdera_ratonensis
+    |    |                          +--| (59)
+    |    |                          |  +--Dysdera_enghoffi
+    |    |                       +--| (75)
+    |    |                       |  +--Dysdera_iguanensis
+    |    |                    +--| (53)
+    |    |                    |  |           +--Dysdera_crocata
+    |    |                    |  |        +--| (81)
+    |    |                    |  |        |  +---Dysdera_mucronata
+    |    |                    |  |     +--| (73)
+    |    |                    |  |     |  |           +-----Dysdera_atlantica
+    |    |                    |  |     |  |        +--| (74)
+    |    |                    |  |     |  |        |  |  +---Dysdera_lancerotensis
+    |    |                    |  |     |  |        |  +--| (59)
+    |    |                    |  |     |  |        |     +----Dysdera_mauritanica
+    |    |                    |  |     |  |     +--| (73)
+    |    |                    |  |     |  |     |  +---Dysdera_lucidipes
+    |    |                    |  |     |  |  +--| (57)
+    |    |                    |  |     |  |  |  |  +--Dysdera_gamarrae
+    |    |                    |  |     |  |  |  +--| (99)
+    |    |                    |  |     |  |  |     +--Dysdera_seclusa
+    |    |                    |  |     |  +--| (56)
+    |    |                    |  |     |     +---Dysdera_edumifera
+    |    |                    |  |  +--| (56)
+    |    |                    |  |  |  |           +--Dysdera_coiffaiti
+    |    |                    |  |  |  |        +--| (100)
+    |    |                    |  |  |  |        |  +--Dysdera_teixeirai
+    |    |                    |  |  |  |     +--| (93)
+    |    |                    |  |  |  |     |  |        +--Dysdera_diversa
+    |    |                    |  |  |  |     |  |     +--| (100)
+    |    |                    |  |  |  |     |  |     |  +--Dysdera_sandrae
+    |    |                    |  |  |  |     |  |  +--| (100)
+    |    |                    |  |  |  |     |  |  |  +--Dysdera_exigua
+    |    |                    |  |  |  |     |  +--| (100)
+    |    |                    |  |  |  |     |     +--Dysdera_recondita
+    |    |                    |  |  |  |  +--| (96)
+    |    |                    |  |  |  |  |  |     +---Dysdera_dissimilis
+    |    |                    |  |  |  |  |  |  +--| (91)
+    |    |                    |  |  |  |  |  |  |  |  +---Dysdera_isambertoi
+    |    |                    |  |  |  |  |  |  |  +--| (98)
+    |    |                    |  |  |  |  |  |  |     +--Dysdera_precaria
+    |    |                    |  |  |  |  |  +--| (95)
+    |    |                    |  |  |  |  |     +---Dysdera_portisancti
+    |    |                    |  |  |  +--| (89)
+    |    |                    |  |  |     |  +--Dysdera_lusitanica
+    |    |                    |  |  |     +--| (97)
+    |    |                    |  |  |        +---Dysdera_falciformis
+    |    |                    |  +--| (70)
+    |    |                    |     |                             +--Dysdera_erythrina
+    |    |                    |     |                          +--| (100)
+    |    |                    |     |                          |  +--Dysdera_catalonica
+    |    |                    |     |                       +--| (100)
+    |    |                    |     |                       |  +--Dysdera_quindecima
+    |    |                    |     |                    +--| (100)
+    |    |                    |     |                    |  +--Dysdera_fabrorum
+    |    |                    |     |                 +--| (91)
+    |    |                    |     |                 |  +--Dysdera_septima
+    |    |                    |     |              +--| (92)
+    |    |                    |     |              |  |     +--Dysdera_minairo
+    |    |                    |     |              |  |  +--| (100)
+    |    |                    |     |              |  |  |  +--Dysdera_pradesensis
+    |    |                    |     |              |  +--| (98)
+    |    |                    |     |              |     +--Dysdera_pyrenaica
+    |    |                    |     |           +--| (98)
+    |    |                    |     |           |  |     +--Dysdera_garrafensis
+    |    |                    |     |           |  |  +--| (94)
+    |    |                    |     |           |  |  |  +--Dysdera_portsensis
+    |    |                    |     |           |  +--| (100)
+    |    |                    |     |           |     |  +--Dysdera_tredecima
+    |    |                    |     |           |     +--| (100)
+    |    |                    |     |           |        +--Dysdera_undecima
+    |    |                    |     |        +--| (100)
+    |    |                    |     |        |  |  +--Dysdera_corallina
+    |    |                    |     |        |  +--| (100)
+    |    |                    |     |        |     +--Dysdera_kropfi
+    |    |                    |     |     +--| (95)
+    |    |                    |     |     |  |     +--Dysdera_lantosquensis
+    |    |                    |     |     |  |  +--| (100)
+    |    |                    |     |     |  |  |  +--Dysdera_cechica
+    |    |                    |     |     |  +--| (99)
+    |    |                    |     |     |     |  +--Dysdera_fervida
+    |    |                    |     |     |     +--| (100)
+    |    |                    |     |     |        +----Dysdera_stahlavskyi
+    |    |                    |     |  +--| (79)
+    |    |                    |     |  |  |     +--Dysdera_shardana
+    |    |                    |     |  |  |  +--| (98)
+    |    |                    |     |  |  |  |  +----Dysdera_jana
+    |    |                    |     |  |  +--| (85)
+    |    |                    |     |  |     +----Dysdera_valentina
+    |    |                    |     +--| (74)
+    |    |                    |        |     +-------Dysdera_inermis
+    |    |                    |        |  +--| (100)
+    |    |                    |        |  |  +-----Dysdera_fuscipes
+    |    |                    |        +--| (77)
+    |    |                    |           +----Dysdera_lata
+    |    |                 +--| (71)
+    |    |                 |  |        +--Dysdera_alegranzaensis
+    |    |                 |  |     +--| (90)
+    |    |                 |  |     |  +----Dysdera_longa
+    |    |                 |  |  +--| (79)
+    |    |                 |  |  |  |     +--Dysdera_nesiotes
+    |    |                 |  |  |  |  +--| (96)
+    |    |                 |  |  |  |  |  +--Dysdera_spinidorsum
+    |    |                 |  |  |  +--| (97)
+    |    |                 |  |  |     +--Dysdera_aneris
+    |    |                 |  +--| (94)
+    |    |                 |     +--Dysdera_sanborondon
+    |    |              +--| (62)
+    |    |              |  |     +----Dysdera_andamanae
+    |    |              |  |  +--| (94)
+    |    |              |  |  |  +----Dysdera_sibyllina
+    |    |              |  +--| (63)
+    |    |              |     +----------Dysdera_scabricula
+    |    |           +--| (65)
+    |    |           |  |         +--Dysdera_ninnii
+    |    |           |  |     +---| (100)
+    |    |           |  |     |   +--Dysdera_moravica
+    |    |           |  +-----| (100)
+    |    |           |        +--Dysdera_microdonta
+    |    |        +--| (96)
+    |    |        |  |     +----Dysdera_adriatica
+    |    |        |  |  +--| (100)
+    |    |        |  |  |  |  +--Dysdera_hungarica
+    |    |        |  |  |  +--| (100)
+    |    |        |  |  |     +--Dysdera_pristiphora
+    |    |        |  +--| (80)
+    |    |        |     +-----Dysdera_longirostris
+    |    |     +--| (95)
+    |    |     |  |      +--Dysderocrates_egregius
+    |    |     |  |  +---| (100)
+    |    |     |  |  |   |  +--Dysderocrates_silvestris
+    |    |     |  |  |   +--| (100)
+    |    |     |  |  |      +--Dysderocrates_storkani
+    |    |     |  +--| (100)
+    |    |     |     +----Hygrocrates_lycaoniae
+    |    |  +--| (95)
+    |    |  |  |            +--Harpactocrates_apennicola
+    |    |  |  |         +--| (100)
+    |    |  |  |         |  +--Harpactocrates_intermedius
+    |    |  |  |      +--| (99)
+    |    |  |  |      |  +--Harpactocrates_drassoides
+    |    |  |  |  +---| (100)
+    |    |  |  |  |   |              +--Harpactocrates_cazorlensis
+    |    |  |  |  |   |           +--| (96)
+    |    |  |  |  |   |           |  +--Harpactocrates_meridionalis
+    |    |  |  |  |   |        +--| (90)
+    |    |  |  |  |   |        |  |  +--Harpactocrates_gredensis
+    |    |  |  |  |   |        |  +--| (99)
+    |    |  |  |  |   |        |     +--Harpactocrates_gurdus
+    |    |  |  |  |   |     +--| (100)
+    |    |  |  |  |   |     |  +--Harpactocrates_globifer
+    |    |  |  |  |   |  +--| (83)
+    |    |  |  |  |   |  |  +--Harpactocrates_radulifer
+    |    |  |  |  |   +--| (83)
+    |    |  |  |  |      +--Harpactocrates_ravastellus
+    |    |  |  +--| (100)
+    |    |  |     |              +--Parachtes_andreinii
+    |    |  |     |           +--| (100)
+    |    |  |     |           |  |  +--Parachtes_romandiolae
+    |    |  |     |           |  +--| (100)
+    |    |  |     |           |     |  +--Parachtes_siculus
+    |    |  |     |           |     +--| (100)
+    |    |  |     |           |        +--Parachtes_vernae
+    |    |  |     |        +--| (100)
+    |    |  |     |        |  +--Parachtes_ignavus
+    |    |  |     |     +--| (100)
+    |    |  |     |     |  +---Parachtes_limbarae
+    |    |  |     |  +--| (99)
+    |    |  |     |  |  +----Parachtes_deminutus
+    |    |  |     +--| (100)
+    |    |  |        |  +---Parachtes_loboi
+    |    |  |        +--| (100)
+    |    |  |           +--Parachtes_teruelis
+    |    +--| (83)
+    |       |  +-------------Kaemis_aeruginosus
+    |       +--| (87)
+    |          +-------Sardostalita_patrizii
++---| (66)
+|   |  +------------------Orsolobus_montt
+|   +--| (92)
+|      +--------------------------------------Oonops_procerus
+|
++----------Segestria_senoculata
+|
++-----------------------------------------------------Trogloraptor_marchingtoni
+
+
+Consensus tree in newick format: 
+
+((((((((((Dasumia_taeniifera:0.0312124539,Dasumia_canestrinii:0.0407610358)100:0.0364662994,(Harpactea_rubicunda:0.0397822263,Dasumia_kusceri:0.0484504550)98:0.0067026847)95:0.0121046460,Harpactea_saeva:0.0766000306)68:0.0000024111,Harpactea_srednagora:0.0665421486)70:0.0163589042,((Dasumia_crassipalpis:0.0486673361,Minotauria_attemsi:0.1132223025)50:0.0102291441,(Folkia_subcupressa:0.0669782251,Harpactea_cecconii:0.1073248540)51:0.0106932304)55:0.0184940080)96:0.0340531845,((((Harpactea_fageli:0.0541180249,Harpactea_rucnerorum:0.0780222495)97:0.0157650865,(Harpactea_hombergi:0.0217445509,Harpactea_villehardouini:0.0231453264)99:0.0396003133)99:0.0250013223,(((Folkia_mrazeki:0.0369891641,Folkia_pauciaculeata:0.0179660181)100:0.0419959522,Stalagtia_hercegovinensis:0.0442379245)99:0.0232733735,(Harpactea_damini:0.0855009937,((((Harpactea_deltshevi:0.0251537862,Harpactea_grisea:0.0370206263)83:0.0038259694,Harpactea_mateparlovi:0.0414796155)98:0.0116659482,Harpactea_lepida:0.0387535664)98:0.0188660302,Harpactea_tenuiemboli:0.0638711583)95:0.0297410440)51:0.0009209717)93:0.0139864006)96:0.0107674633,(Holissus_unciger:0.0851146048,(Folkia_haasi:0.0262672930,Folkia_inermis:0.0213830345)100:0.0381984747)63:0.0044877283)84:0.0102302280)86:0.0195294369,(((Rhode_scutiventris:0.1308597441,Rhode_stalitoides:0.1083981073)95:0.0383450912,(Rhode_aspinifera:0.1118739233,Rhode_magnifica:0.3594533105)95:0.0398819258)100:0.0499994816,((Mesostalita_kratochvili:0.0268645246,Mesostalita_nocturna:0.0590971358)76:0.0165527310,(Parastalita_stygia:0.0623143467,(((Stalita_hadzii:0.0104781568,Stalita_taenaria:0.0148412379)100:0.0211871214,Stalita_pretneri:0.0303293501)100:0.0155740535,Stalitella_noseki:0.0503941560)99:0.0120479662)93:0.0047290088)100:0.0530088469)94:0.0381421123)49:0.0146834359,(((((((((((((((Dysdera_calderensis:0.0164317310,Dysdera_ramblae:0.0354431351)100:0.0056840764,Dysdera_orahan:0.0188810746)100:0.0258438075,(((Dysdera_gomerensis:0.0391982811,((((Dysdera_esquiveli:0.0369902870,Dysdera_hernandezi:0.0262237191)87:0.0070005283,Dysdera_breviseta:0.0106802019)74:0.0050398445,Dysdera_macra:0.0156350616)89:0.0053359691,Dysdera_guayota:0.0309023441)76:0.0054839936)66:0.0050878508,(((Dysdera_arabisenen:0.0284739360,Dysdera_bandamae:0.0299026220)64:0.0043385429,(((Dysdera_brevispina:0.0290095214,Dysdera_unguimmanis:0.0388690743)56:0.0053751247,Dysdera_chioensis:0.0252418085)55:0.0035755112,Dysdera_yguanirae:0.0188064473)50:0.0015550314)68:0.0054174833,((Dysdera_gollumi:0.0269201852,Dysdera_levipes:0.0333740481)100:0.0170414707,Dysdera_verneaui:0.0306140424)71:0.0041316865)62:0.0012271889)62:0.0040471208,(((Dysdera_silvatica:0.0405059558,Dysdera_madai:0.0295247479)65:0.0102148207,((Dysdera_ambulotenta:0.0278089241,Dysdera_gibbifera:0.0267120313)49:0.0000024568,Dysdera_cribellata:0.0221640345)74:0.0072360861)49:0.0001781285,(Dysdera_montanetensis:0.0120463523,Dysdera_volcania:0.0040012584)97:0.0142979092)65:0.0102140938)52:0.0013324928)55:0.0035055948,((Dysdera_insulana:0.0325701626,(Dysdera_labradaensis:0.0519020269,Dysdera_rugichelis:0.0378085018)68:0.0097179471)68:0.0074073794,(Dysdera_liostethus:0.0201461064,Dysdera_tilosensis:0.0273248287)99:0.0077066128)65:0.0025482251)72:0.0075458552,(Dysdera_paucispinosa:0.0252198236,Dysdera_ratonensis:0.0108182239)100:0.0242094986)65:0.0030648188,Dysdera_enghoffi:0.0374464443)59:0.0021805578,Dysdera_iguanensis:0.0333016792)75:0.0053151311,((((Dysdera_crocata:0.0400610294,Dysdera_mucronata:0.0433286262)81:0.0151350667,((((Dysdera_atlantica:0.0698719904,(Dysdera_lancerotensis:0.0488310116,Dysdera_mauritanica:0.0508073799)59:0.0104964589)74:0.0163462699,Dysdera_lucidipes:0.0435755535)73:0.0079230877,(Dysdera_gamarrae:0.0147177468,Dysdera_seclusa:0.0377946923)99:0.0170923496)57:0.0058780018,Dysdera_edumifera:0.0441292162)56:0.0034255336)73:0.0168612100,((((Dysdera_coiffaiti:0.0114698588,Dysdera_teixeirai:0.0147485041)100:0.0155711753,(((Dysdera_diversa:0.0129524034,Dysdera_sandrae:0.0146920816)100:0.0021857293,Dysdera_exigua:0.0128542320)100:0.0166779003,Dysdera_recondita:0.0232197953)100:0.0115962374)93:0.0052490446,((Dysdera_dissimilis:0.0435182409,(Dysdera_isambertoi:0.0450697588,Dysdera_precaria:0.0297814389)98:0.0245701906)91:0.0046771170,Dysdera_portisancti:0.0463534488)95:0.0087800965)96:0.0138885120,(Dysdera_lusitanica:0.0272941948,Dysdera_falciformis:0.0472943252)97:0.0204930197)89:0.0111265217)56:0.0023233212,((((((((((Dysdera_erythrina:0.0016535552,Dysdera_catalonica:0.0066523556)100:0.0071092833,Dysdera_quindecima:0.0191139375)100:0.0012970444,Dysdera_fabrorum:0.0113220639)100:0.0060927655,Dysdera_septima:0.0128183647)91:0.0013281014,((Dysdera_minairo:0.0122254753,Dysdera_pradesensis:0.0090710468)100:0.0031094379,Dysdera_pyrenaica:0.0220191465)98:0.0030454972)92:0.0037854179,((Dysdera_garrafensis:0.0097835336,Dysdera_portsensis:0.0146719559)94:0.0034452083,(Dysdera_tredecima:0.0039640381,Dysdera_undecima:0.0010533160)100:0.0043723797)100:0.0116429647)98:0.0047367641,(Dysdera_corallina:0.0077567398,Dysdera_kropfi:0.0065565523)100:0.0203741632)100:0.0181993692,((Dysdera_lantosquensis:0.0037007447,Dysdera_cechica:0.0097034753)100:0.0151609231,(Dysdera_fervida:0.0296155994,Dysdera_stahlavskyi:0.0542983522)100:0.0193841737)99:0.0178355805)95:0.0144632501,((Dysdera_shardana:0.0396254986,Dysdera_jana:0.0550405929)98:0.0139808066,Dysdera_valentina:0.0584030267)85:0.0137515586)79:0.0081949355,((Dysdera_inermis:0.0867437448,Dysdera_fuscipes:0.0680914734)100:0.0198430034,Dysdera_lata:0.0568130375)77:0.0203667379)74:0.0045128009)70:0.0097241350)53:0.0040225432,(((Dysdera_alegranzaensis:0.0399850228,Dysdera_longa:0.0582413325)90:0.0155957324,((Dysdera_nesiotes:0.0000024144,Dysdera_spinidorsum:0.0150913389)96:0.0170730812,Dysdera_aneris:0.0126621495)97:0.0170516112)79:0.0073804650,Dysdera_sanborondon:0.0310588517)94:0.0150270336)71:0.0149124262,((Dysdera_andamanae:0.0535733994,Dysdera_sibyllina:0.0555862121)94:0.0123300752,Dysdera_scabricula:0.1119422071)63:0.0197509346)62:0.0095202072,((Dysdera_ninnii:0.0045159483,Dysdera_moravica:0.0009382925)100:0.0484824218,Dysdera_microdonta:0.0340966320)100:0.0693963771)65:0.0064897659,((Dysdera_adriatica:0.0581085204,(Dysdera_hungarica:0.0180205210,Dysdera_pristiphora:0.0225007562)100:0.0266347579)100:0.0149546456,Dysdera_longirostris:0.0656554769)80:0.0238172744)96:0.0226932352,((Dysderocrates_egregius:0.0392231839,(Dysderocrates_silvestris:0.0333379010,Dysderocrates_storkani:0.0333402528)100:0.0305287806)100:0.0453235902,Hygrocrates_lycaoniae:0.0595701336)100:0.0196694233)95:0.0140959804,((((Harpactocrates_apennicola:0.0104920823,Harpactocrates_intermedius:0.0139490615)100:0.0231175649,Harpactocrates_drassoides:0.0274225577)99:0.0057205412,(((((Harpactocrates_cazorlensis:0.0273083914,Harpactocrates_meridionalis:0.0368721720)96:0.0215268305,(Harpactocrates_gredensis:0.0311186729,Harpactocrates_gurdus:0.0222163776)99:0.0039165606)90:0.0044818766,Harpactocrates_globifer:0.0253725186)100:0.0131302799,Harpactocrates_radulifer:0.0402629130)83:0.0106725051,Harpactocrates_ravastellus:0.0310494985)83:0.0086946569)100:0.0454104470,(((((Parachtes_andreinii:0.0254389989,(Parachtes_romandiolae:0.0188473822,(Parachtes_siculus:0.0072524798,Parachtes_vernae:0.0095251082)100:0.0142895344)100:0.0117159478)100:0.0126065044,Parachtes_ignavus:0.0335085331)100:0.0029251370,Parachtes_limbarae:0.0464290686)100:0.0190421245,Parachtes_deminutus:0.0601617528)99:0.0130527049,(Parachtes_loboi:0.0406109661,Parachtes_teruelis:0.0299520294)100:0.0398472188)100:0.0321330882)100:0.0354064582)95:0.0274780742,(Kaemis_aeruginosus:0.1481795188,Sardostalita_patrizii:0.0840137585)87:0.0205813437)83:0.0192914912)65:0.0558357468,(Orsolobus_montt:0.1987429915,Oonops_procerus:0.4009154476)92:0.0371396484)66:0.0475988391,Segestria_senoculata:0.1180470427,Trogloraptor_marchingtoni:0.5459652343);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 18:35:59 2026
+Total CPU time used: 828.411723 seconds (0h:13m:48s)
+Total wall-clock time used: 844.3696852 seconds (0h:14m:4s)
+

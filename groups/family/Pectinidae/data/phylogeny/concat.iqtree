@@ -1,0 +1,667 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 127 taxa with 6 partitions and 6792 total sites (34.8445% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	113	488	411	265	119	119	12S.fasta
+   2	DNA	123	685	441	278	307	307	16S.fasta
+   3	DNA	35	1815	292	89	1603	1603	18S.fasta
+   4	DNA	112	2514	697	344	1742	1742	28S.fasta
+   5	DNA	40	903	634	490	305	305	COI.fasta
+   6	DNA	107	387	194	94	257	257	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: GTR+F+R4:12S.fasta,GTR+F+R4:16S.fasta,HKY+R3:18S.fasta,TN+R3:28S.fasta,K3Pu+F+R4:COI.fasta,TIM2+I+R3:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  GTR+F+R4         -10731.387   21492.774 + 3.03e-314   21493.791 + 3.23e-314   21555.629 + 1.48e-323
+   2  GTR+F+R4         -10707.371   21444.742 + 3.03e-314   21445.459 + 3.23e-314   21512.683 + 1.48e-323
+   3  HKY+R3            -4458.968    8929.936 + 3.03e-314    8929.982 + 3.23e-314    8962.959 + 1.48e-323
+   4  TN+R3            -15660.573   31335.145 + 3.03e-314   31335.190 + 3.23e-314   31375.953 + 1.48e-323
+   5  K3Pu+F+R4        -15542.532   31109.064 + 3.03e-314   31109.414 + 3.23e-314   31166.732 + 1.48e-323
+   6  TIM2+I+R3         -4324.347    8666.694 + 3.03e-314    8667.172 + 3.23e-314    8702.320 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  GTR+F+R4       1.1273  GTR{0.859238,3.68192,1.63078,0.741241,4.67443}+F{0.27195,0.199661,0.269849,0.25854}+R4{0.399383,0.109485,0.306694,0.461123,0.21752,1.96321,0.0764037,5.07583}
+   2  GTR+F+R4       0.7786  GTR{0.964025,3.96497,1.56236,0.530087,5.90972}+F{0.250453,0.192702,0.281987,0.274858}+R4{0.410577,0.0614986,0.297182,0.405406,0.200605,1.92041,0.0916351,5.11842}
+   3  HKY+F+R3       0.0608  HKY{3.19048}+F{0.253845,0.227032,0.263121,0.256001}+R3{0.713847,8.73369e-16,0.276312,2.50595,0.00984124,31.2539}
+   4  TN+F+R3        0.2121  TN{2.05392,3.39381}+F{0.215243,0.257002,0.313714,0.21404}+R3{0.87508,0.419071,0.101917,3.13092,0.0230036,13.6581}
+   5  K3Pu+F+R4      5.4347  K3Pu{11.0769,1.93014}+F{0.197373,0.173836,0.247747,0.381044}+R4{0.453771,0.0141557,0.180364,0.207972,0.242826,1.22872,0.123039,5.34547}
+   6  TIM2+F+I+R3    0.4072  TIM2{3.07339,4.95987,12.7662}+F{0.261177,0.302931,0.258661,0.177232}+I{0.543974}+R3{0.267227,0.371193,0.117482,2.84493,0.0713177,7.94446}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -61415.4470 (s.e. 1220.0682)
+Unconstrained log-likelihood (without tree): -33593.3351
+Number of free parameters (#branches + #model parameters): 323
+Akaike information criterion (AIC) score: 123476.8940
+Corrected Akaike information criterion (AICc) score: 123509.2539
+Bayesian information criterion (BIC) score: 125680.8848
+
+Marginal log-likelihood of the tree: -67981.9339
+Marginal Akaike information criterion (mAIC) score: 136609.8678
+
+Total tree length (sum of branch lengths): 10.7697
+Sum of internal branch lengths: 2.4793 (23.0215% of tree length)
+
+WARNING: 4 near-zero internal branches (<0.0001) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Mytilus_galloprovincialis' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+              +--Adamussium_colbecki
+           +--| (62)
+           |  |     +--Cryptopecten_nux
+           |  |  +--| (63)
+           |  |  |  +--Mesopeplum_convexum
+           |  +--| (69)
+           |     |     +--Delectopecten_fosterianus
+           |     |  +--| (85)
+           |     |  |  +--Mimachlamys_gloriosa
+           |     +--| (84)
+           |        +--Juxtamusium_coudeini
+        +--| (100)
+        |  |              +--Aequipecten_glyptus
+        |  |           +--| (99)
+        |  |           |  |  +--Cryptopecten_bullatus
+        |  |           |  +--| (92)
+        |  |           |     |  +--Cryptopecten_vesiculosus
+        |  |           |     +--| (100)
+        |  |           |        |  +--Serratovola_pallula
+        |  |           |        +--| (100)
+        |  |           |           +--Serratovola_angusticostata
+        |  |        +--| (91)
+        |  |        |  |     +--Aequipecten_opercularis
+        |  |        |  |  +--| (100)
+        |  |        |  |  |  |  +**Flexopecten_flexuosus
+        |  |        |  |  |  +--| (100)
+        |  |        |  |  |     +--Flexopecten_glaber
+        |  |        |  +--| (100)
+        |  |        |     |        +**Aequipecten_tehuelchus
+        |  |        |     |     +--| (100)
+        |  |        |     |     |  +**Flexopecten_felipponei
+        |  |        |     |  +--| (100)
+        |  |        |     |  |  |     +--Argopecten_gibbus
+        |  |        |     |  |  |  +--| (100)
+        |  |        |     |  |  |  |  |  +--Argopecten_irradians
+        |  |        |     |  |  |  |  +--| (100)
+        |  |        |     |  |  |  |     +--Argopecten_nucleus
+        |  |        |     |  |  +--| (100)
+        |  |        |     |  |     |  +--Argopecten_purpuratus
+        |  |        |     |  |     +--| (100)
+        |  |        |     |  |        +--Argopecten_ventricosus
+        |  |        |     +--| (100)
+        |  |        |        |  +--Leptopecten_latiauratus
+        |  |        |        +--| (100)
+        |  |        |           +--Paraleptopecten_bavayi
+        |  |     +--| (99)
+        |  |     |  |        +--Amusium_pleuronectes
+        |  |     |  |     +--| (94)
+        |  |     |  |     |  |  +--Euvola_chazaliei
+        |  |     |  |     |  +--| (97)
+        |  |     |  |     |     |     +--Euvola_perulus
+        |  |     |  |     |     |  +--| (100)
+        |  |     |  |     |     |  |  +--Euvola_vogdesi
+        |  |     |  |     |     +--| (100)
+        |  |     |  |     |        |  +--Euvola_raveneli
+        |  |     |  |     |        +--| (100)
+        |  |     |  |     |           +--Euvola_ziczac
+        |  |     |  |  +--| (94)
+        |  |     |  |  |  |  +-------------------------------------------------Nodipecten_nodosus
+        |  |     |  |  |  +**| (41)
+        |  |     |  |  |     |        +--Pecten_fumatus
+        |  |     |  |  |     |     +--| (92)
+        |  |     |  |  |     |     |  +--Pecten_novaezelandiae
+        |  |     |  |  |     |  +--| (74)
+        |  |     |  |  |     |  |  |        +**Pecten_jacobaeus
+        |  |     |  |  |     |  |  |     +**| (89)
+        |  |     |  |  |     |  |  |     |  +--Pecten_keppelianus
+        |  |     |  |  |     |  |  |  +--| (56)
+        |  |     |  |  |     |  |  |  |  +**Pecten_sulcicostatus
+        |  |     |  |  |     |  |  +--| (66)
+        |  |     |  |  |     |  |     +--Pecten_maximus
+        |  |     |  |  |     +--| (99)
+        |  |     |  |  |        +--Pecten_albicans
+        |  |     |  +--| (97)
+        |  |     |     +--Nodipecten_subnodosus
+        |  |  +--| (59)
+        |  |  |  |                    +--Anguipecten_picturatus
+        |  |  |  |                 +--| (81)
+        |  |  |  |                 |  |  +--Dentamussium_obliteratum
+        |  |  |  |                 |  +--| (100)
+        |  |  |  |                 |     +--Palliolum_minutulum
+        |  |  |  |              +--| (90)
+        |  |  |  |              |  +--Anguipecten_superbus
+        |  |  |  |           +--| (98)
+        |  |  |  |           |  |        +--Bractechlamys_vexillum
+        |  |  |  |           |  |     +--| (97)
+        |  |  |  |           |  |     |  |  +--Decatopecten_plica
+        |  |  |  |           |  |     |  +--| (100)
+        |  |  |  |           |  |     |     +--Decatopecten_strangei
+        |  |  |  |           |  |  +--| (100)
+        |  |  |  |           |  |  |  +--Decatopecten_radula
+        |  |  |  |           |  +--| (90)
+        |  |  |  |           |     +--Mirapecten_tuberosus
+        |  |  |  |        +--| (59)
+        |  |  |  |        |  |     +--Excellichlamys_spectabilis
+        |  |  |  |        |  |  +--| (94)
+        |  |  |  |        |  |  |  |     +--Gloripallium_pallium
+        |  |  |  |        |  |  |  |  +--| (100)
+        |  |  |  |        |  |  |  |  |  +--Gloripallium_speciosum
+        |  |  |  |        |  |  |  +--| (94)
+        |  |  |  |        |  |  |     |  +--Mirapecten_moluccensis
+        |  |  |  |        |  |  |     +--| (100)
+        |  |  |  |        |  |  |        |  +--Mirapecten_rastellum
+        |  |  |  |        |  |  |        +--| (94)
+        |  |  |  |        |  |  |           +--Mirapecten_spiceri
+        |  |  |  |        |  +--| (100)
+        |  |  |  |        |     +--Mirapecten_mirificus
+        |  |  |  |     +--| (85)
+        |  |  |  |     |  |        +--Annachlamys_flabellata
+        |  |  |  |     |  |     +--| (99)
+        |  |  |  |     |  |     |  +--Annachlamys_striatula
+        |  |  |  |     |  |  +--| (94)
+        |  |  |  |     |  |  |  +--Annachlamys_kuhnholtzi
+        |  |  |  |     |  +--| (93)
+        |  |  |  |     |     |  +--Ylistrum_balloti
+        |  |  |  |     |     +--| (100)
+        |  |  |  |     |        +--Ylistrum_japonicum
+        |  |  |  |  +--| (94)
+        |  |  |  |  |  +--Antillipecten_antillarum
+        |  |  |  +**| (28)
+        |  |  |     +--Scaeochlamys_ruschenbergerii
+        |  +--| (48)
+        |     |                             +--Caribachlamys_mildredae
+        |     |                          +**| (58)
+        |     |                          |  +--Spathochlamys_benedicti
+        |     |                       +--| (91)
+        |     |                       |  |  +--Caribachlamys_ornata
+        |     |                       |  +--| (100)
+        |     |                       |     +--Caribachlamys_sentis
+        |     |                    +--| (24)
+        |     |                    |  |           +--Complicachlamys_wardiana
+        |     |                    |  |        +--| (66)
+        |     |                    |  |        |  |     +--Equichlamys_bifrons
+        |     |                    |  |        |  |  +--| (98)
+        |     |                    |  |        |  |  |  +--Notochlamys_hexactes
+        |     |                    |  |        |  +--| (100)
+        |     |                    |  |        |     +--Semipallium_fulvicostatum
+        |     |                    |  |     +--| (23)
+        |     |                    |  |     |  |  +--Laevichlamys_squamosa
+        |     |                    |  |     |  +--| (37)
+        |     |                    |  |     |     +--Semipallium_dianae
+        |     |                    |  |  +--| (45)
+        |     |                    |  |  |  |     +--Semipallium_amicum
+        |     |                    |  |  |  |  +--| (100)
+        |     |                    |  |  |  |  |  +--Semipallium_dringi
+        |     |                    |  |  |  +--| (97)
+        |     |                    |  |  |     +--Semipallium_marybellae
+        |     |                    |  +--| (45)
+        |     |                    |     |  +--Laevichlamys_weberi
+        |     |                    |     +--| (68)
+        |     |                    |        |  +--Mimachlamys_townsendi
+        |     |                    |        +--| (86)
+        |     |                    |           +--Scaeochlamys_livida
+        |     |                 +--| (29)
+        |     |                 |  |  +**Coralichlamys_madreporarum
+        |     |                 |  +--| (100)
+        |     |                 |     +--Laevichlamys_wilhelminae
+        |     |              +--| (55)
+        |     |              |  +--Manupecten_pesfelis
+        |     |           +--| (26)
+        |     |           |  +--Pedum_spondyloideum
+        |     |        +--| (59)
+        |     |        |  |     +--Laevichlamys_gladysiae
+        |     |        |  |  +--| (73)
+        |     |        |  |  |  |  +--Volachlamys_hirasei
+        |     |        |  |  |  +--| (100)
+        |     |        |  |  |     +--Volachlamys_singaporina
+        |     |        |  +--| (66)
+        |     |        |     |     +--Mimachlamys_asperrima
+        |     |        |     |  +--| (89)
+        |     |        |     |  |  |  +--Mimachlamys_crassicostata
+        |     |        |     |  |  +--| (100)
+        |     |        |     |  |     +--Mimachlamys_sanguinea
+        |     |        |     +--| (85)
+        |     |        |        +--Mimachlamys_albolineata
+        |     |     +--| (71)
+        |     |     |  |                    +--Chlamys_behringiana
+        |     |     |  |                 +--| (63)
+        |     |     |  |                 |  |  +--Mizuhopecten_yessoensis
+        |     |     |  |                 |  +--| (100)
+        |     |     |  |                 |     +--Patinopecten_caurinus
+        |     |     |  |              +--| (61)
+        |     |     |  |              |  +--Chlamys_hastata
+        |     |     |  |           +--| (96)
+        |     |     |  |           |  +--Swiftopecten_swiftii
+        |     |     |  |        +--| (93)
+        |     |     |  |        |  |  +--Chlamys_islandica
+        |     |     |  |        |  +--| (94)
+        |     |     |  |        |     +--Chlamys_rubida
+        |     |     |  |     +--| (100)
+        |     |     |  |     |  +--Crassadoma_gigantea
+        |     |     |  |  +--| (64)
+        |     |     |  |  |  |     +--Laevichlamys_cuneata
+        |     |     |  |  |  |  +--| (64)
+        |     |     |  |  |  |  |  +--Scaeochlamys_lemniscata
+        |     |     |  |  |  +--| (65)
+        |     |     |  |  |     |  +--Scaeochlamys_farreri
+        |     |     |  |  |     +--| (100)
+        |     |     |  |  |        +--Scaeochlamys_squamata
+        |     |     |  +--| (61)
+        |     |     |     |     +--Mimachlamys_cloacata
+        |     |     |     |  +--| (100)
+        |     |     |     |  |  +--Pascahinnites_coruscans
+        |     |     |     +--| (99)
+        |     |     |        |  +--Mimachlamys_varia
+        |     |     |        +--| (99)
+        |     |     |           |  +--Talochlamys_multistriata
+        |     |     |           +--| (100)
+        |     |     |              +--Talochlamys_pusio
+        |     |  +--| (55)
+        |     |  |  |     +--Laevichlamys_multisquamata
+        |     |  |  |  +--| (95)
+        |     |  |  |  |  |        +--Talochlamys_dichroa
+        |     |  |  |  |  |     +--| (100)
+        |     |  |  |  |  |     |  +--Talochlamys_gemmulata
+        |     |  |  |  |  |  +--| (100)
+        |     |  |  |  |  |  |  +--Zygochlamys_patagonica
+        |     |  |  |  |  +--| (99)
+        |     |  |  |  |     +--Zygochlamys_delicatula
+        |     |  |  +--| (99)
+        |     |  |     |  +--Talochlamys_jousseaumei
+        |     |  |     +--| (100)
+        |     |  |        +--Veprichlamys_kiwaensis
+        |     +--| (47)
+        |        |           +--Delectopecten_vitreus
+        |        |        +--| (100)
+        |        |        |  +--Palliolum_striatum
+        |        |     +--| (82)
+        |        |     |  |     +--Karnekampia_sulcata
+        |        |     |  |  +--| (100)
+        |        |     |  |  |  +--Palliolum_tigerinum
+        |        |     |  +--| (100)
+        |        |     |     |  +--Pseudamussium_clavatum
+        |        |     |     +--| (100)
+        |        |     |        +**Pseudamussium_peslutrae
+        |        |  +--| (82)
+        |        |  |  +--Placopecten_magellanicus
+        |        +--| (100)
+        |           +--Palliolum_incomparabile
+     +--| (100)
+     |  +--Delectopecten_vancouverensis
++----| (100)
+|    |  +-----Propeamussium_dalli
+|    +--| (100)
+|       +---Spondylus_tenuis
+|
++--------------Mytilus_galloprovincialis
+|
+|  +-------------------------Caribachlamys_pellucens
++--| (98)
+   |   +--Pododesmus_patelliformis
+   +---| (100)
+       +-----Dimya_lima
+
+Tree in newick format:
+
+(((((Adamussium_colbecki:0.0683432924,((Cryptopecten_nux:0.0942047824,Mesopeplum_convexum:0.0893560511)63:0.0062742333,((Delectopecten_fosterianus:0.0482578242,Mimachlamys_gloriosa:0.0475740706)85:0.0090718749,Juxtamusium_coudeini:0.0657282194)84:0.0106043078)69:0.0168213203)62:0.0087588196,(((((Aequipecten_glyptus:0.0312779404,(Cryptopecten_bullatus:0.0648438784,(Cryptopecten_vesiculosus:0.0153951509,(Serratovola_pallula:0.0074544915,Serratovola_angusticostata:0.0121922235)100:0.0655880606)100:0.0490481535)92:0.0044859710)99:0.0138771323,((Aequipecten_opercularis:0.1003147321,(Flexopecten_flexuosus:0.0000023611,Flexopecten_glaber:0.0056399539)100:0.0699495740)100:0.0590971481,(((Aequipecten_tehuelchus:0.0000010259,Flexopecten_felipponei:0.0000010259)100:0.0366595148,((Argopecten_gibbus:0.0179878014,(Argopecten_irradians:0.0126018112,Argopecten_nucleus:0.0089701832)100:0.0075633983)100:0.0106508569,(Argopecten_purpuratus:0.0054242256,Argopecten_ventricosus:0.0143387633)100:0.0142672183)100:0.0172380204)100:0.0061018786,(Leptopecten_latiauratus:0.0569551602,Paraleptopecten_bavayi:0.0580850349)100:0.0327487822)100:0.0103351540)100:0.0183825966)91:0.0059902678,(((Amusium_pleuronectes:0.0308354841,(Euvola_chazaliei:0.0254674442,((Euvola_perulus:0.0046187875,Euvola_vogdesi:0.0036722023)100:0.0073012679,(Euvola_raveneli:0.0040320447,Euvola_ziczac:0.0022414265)100:0.0133598003)100:0.0191144243)97:0.0144776819)94:0.0089132921,(Nodipecten_nodosus:2.1960695729,(((Pecten_fumatus:0.0107813382,Pecten_novaezelandiae:0.0012209436)92:0.0059763267,(((Pecten_jacobaeus:0.0000020903,Pecten_keppelianus:0.0027041368)89:0.0000021407,Pecten_sulcicostatus:0.0000010259)56:0.0001876332,Pecten_maximus:0.0007026500)66:0.0070288517)74:0.0070055456,Pecten_albicans:0.0066733162)99:0.0168767274)41:0.0000022477)94:0.0079571458,Nodipecten_subnodosus:0.0423344394)97:0.0070471365)99:0.0247019077,(((((((Anguipecten_picturatus:0.0248918375,(Dentamussium_obliteratum:0.0115056668,Palliolum_minutulum:0.1192872657)100:0.0278794541)81:0.0044914201,Anguipecten_superbus:0.0375619837)90:0.0139250459,(((Bractechlamys_vexillum:0.0333388160,(Decatopecten_plica:0.0070340092,Decatopecten_strangei:0.0166239902)100:0.0113787668)97:0.0139341742,Decatopecten_radula:0.0962135116)100:0.0053567247,Mirapecten_tuberosus:0.0241458107)90:0.0191344638)98:0.0122866325,((Excellichlamys_spectabilis:0.0753331898,((Gloripallium_pallium:0.0019863604,Gloripallium_speciosum:0.0056207665)100:0.0146494627,(Mirapecten_moluccensis:0.0962821110,(Mirapecten_rastellum:0.0027913077,Mirapecten_spiceri:0.0171348755)94:0.0059200383)100:0.0067605764)94:0.0086878302)94:0.0145376386,Mirapecten_mirificus:0.0284093933)100:0.0343146660)59:0.0076003131,(((Annachlamys_flabellata:0.0276274705,Annachlamys_striatula:0.0222511165)99:0.0130914619,Annachlamys_kuhnholtzi:0.0351863148)94:0.0134155857,(Ylistrum_balloti:0.0187806175,Ylistrum_japonicum:0.0049944536)100:0.0357314097)93:0.0142613025)85:0.0087786093,Antillipecten_antillarum:0.0823240204)94:0.0100692828,Scaeochlamys_ruschenbergerii:0.0206994145)28:0.0000022247)59:0.0188815933,((((((((((Caribachlamys_mildredae:0.0507674039,Spathochlamys_benedicti:0.0179799887)58:0.0000022422,(Caribachlamys_ornata:0.0041502499,Caribachlamys_sentis:0.0077257743)100:0.0080987125)91:0.0225551895,((((Complicachlamys_wardiana:0.0550349080,((Equichlamys_bifrons:0.0502141172,Notochlamys_hexactes:0.0080732830)98:0.0280070894,Semipallium_fulvicostatum:0.0391760802)100:0.0174162636)66:0.0153019936,(Laevichlamys_squamosa:0.0247867955,Semipallium_dianae:0.0454370249)37:0.0056020618)23:0.0031763705,((Semipallium_amicum:0.0346102811,Semipallium_dringi:0.0285412585)100:0.0153002453,Semipallium_marybellae:0.0177113179)97:0.0085302777)45:0.0037814330,(Laevichlamys_weberi:0.0468215578,(Mimachlamys_townsendi:0.0139620639,Scaeochlamys_livida:0.0540838573)86:0.0080429112)68:0.0150895031)45:0.0052556140)24:0.0018514802,(Coralichlamys_madreporarum:0.0000023153,Laevichlamys_wilhelminae:0.0113639789)100:0.0524028527)29:0.0051559110,Manupecten_pesfelis:0.0209154864)55:0.0187860265,Pedum_spondyloideum:0.0378365529)26:0.0075983300,((Laevichlamys_gladysiae:0.0275746750,(Volachlamys_hirasei:0.0189755200,Volachlamys_singaporina:0.0197576357)100:0.0358968853)73:0.0112899923,((Mimachlamys_asperrima:0.0244884925,(Mimachlamys_crassicostata:0.0043107461,Mimachlamys_sanguinea:0.0059245618)100:0.0419834769)89:0.0056623769,Mimachlamys_albolineata:0.0551555359)85:0.0179069147)66:0.0243881197)59:0.0059868942,(((((((Chlamys_behringiana:0.0040696962,(Mizuhopecten_yessoensis:0.0102826444,Patinopecten_caurinus:0.0530722229)100:0.0103275422)63:0.0051934957,Chlamys_hastata:0.0155210812)61:0.0011828417,Swiftopecten_swiftii:0.0331296779)96:0.0046247122,(Chlamys_islandica:0.0303368418,Chlamys_rubida:0.0027045901)94:0.0018561289)93:0.0045062438,Crassadoma_gigantea:0.0304200177)100:0.0137610639,((Laevichlamys_cuneata:0.0416998829,Scaeochlamys_lemniscata:0.0163877177)64:0.0098350102,(Scaeochlamys_farreri:0.0167385686,Scaeochlamys_squamata:0.0106637559)100:0.0219259241)65:0.0143521941)64:0.0141989473,((Mimachlamys_cloacata:0.0181641267,Pascahinnites_coruscans:0.0092816568)100:0.0864710128,(Mimachlamys_varia:0.0338703642,(Talochlamys_multistriata:0.0131389874,Talochlamys_pusio:0.0104422930)100:0.0454353266)99:0.0152043156)99:0.0094692383)61:0.0060918315)71:0.0109193252,((Laevichlamys_multisquamata:0.0639573521,(((Talochlamys_dichroa:0.0128791349,Talochlamys_gemmulata:0.0248982731)100:0.0233564260,Zygochlamys_patagonica:0.0044604976)100:0.0146903698,Zygochlamys_delicatula:0.0521251493)99:0.0193842615)95:0.0091021542,(Talochlamys_jousseaumei:0.0184740694,Veprichlamys_kiwaensis:0.0258853317)100:0.0209166555)99:0.0188827624)55:0.0095735395,((((Delectopecten_vitreus:0.0313597135,Palliolum_striatum:0.0030670839)100:0.0171583007,((Karnekampia_sulcata:0.0185529451,Palliolum_tigerinum:0.0074575125)100:0.0186098106,(Pseudamussium_clavatum:0.0044190591,Pseudamussium_peslutrae:0.0000904165)100:0.0166371369)100:0.0130184371)82:0.0047358717,Placopecten_magellanicus:0.0178951623)82:0.0080151989,Palliolum_incomparabile:0.0251298267)100:0.0358932549)47:0.0061621695)48:0.0046294767)100:0.0485278610,Delectopecten_vancouverensis:0.1399861472)100:0.0433234416,(Propeamussium_dalli:0.2731537692,Spondylus_tenuis:0.2141205526)100:0.0828793245)100:0.2506902035,Mytilus_galloprovincialis:0.6755772158,(Caribachlamys_pellucens:1.1280513904,(Pododesmus_patelliformis:0.1714102479,Dimya_lima:0.2990959499)100:0.1952243442)98:0.0656117306);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -61416.656978
+Robinson-Foulds distance between ML tree and consensus tree: 12
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+              +--Adamussium_colbecki
+           +--| (62)
+           |  |     +--Cryptopecten_nux
+           |  |  +--| (63)
+           |  |  |  +--Mesopeplum_convexum
+           |  +--| (69)
+           |     |     +--Delectopecten_fosterianus
+           |     |  +--| (85)
+           |     |  |  +--Mimachlamys_gloriosa
+           |     +--| (84)
+           |        +--Juxtamusium_coudeini
+        +--| (100)
+        |  |                 +--Aequipecten_glyptus
+        |  |              +--| (99)
+        |  |              |  |  +--Cryptopecten_bullatus
+        |  |              |  +--| (92)
+        |  |              |     |  +--Cryptopecten_vesiculosus
+        |  |              |     +--| (100)
+        |  |              |        |  +--Serratovola_pallula
+        |  |              |        +--| (100)
+        |  |              |           +--Serratovola_angusticostata
+        |  |           +--| (91)
+        |  |           |  |     +--Aequipecten_opercularis
+        |  |           |  |  +--| (100)
+        |  |           |  |  |  |  +--Flexopecten_flexuosus
+        |  |           |  |  |  +--| (100)
+        |  |           |  |  |     +--Flexopecten_glaber
+        |  |           |  +--| (100)
+        |  |           |     |        +--Aequipecten_tehuelchus
+        |  |           |     |     +--| (100)
+        |  |           |     |     |  +--Flexopecten_felipponei
+        |  |           |     |  +--| (100)
+        |  |           |     |  |  |     +--Argopecten_gibbus
+        |  |           |     |  |  |  +--| (100)
+        |  |           |     |  |  |  |  |  +--Argopecten_irradians
+        |  |           |     |  |  |  |  +--| (100)
+        |  |           |     |  |  |  |     +--Argopecten_nucleus
+        |  |           |     |  |  +--| (100)
+        |  |           |     |  |     |  +--Argopecten_purpuratus
+        |  |           |     |  |     +--| (100)
+        |  |           |     |  |        +--Argopecten_ventricosus
+        |  |           |     +--| (100)
+        |  |           |        |  +--Leptopecten_latiauratus
+        |  |           |        +--| (100)
+        |  |           |           +--Paraleptopecten_bavayi
+        |  |        +--| (99)
+        |  |        |  |           +--Amusium_pleuronectes
+        |  |        |  |        +--| (94)
+        |  |        |  |        |  |  +--Euvola_chazaliei
+        |  |        |  |        |  +--| (97)
+        |  |        |  |        |     |     +--Euvola_perulus
+        |  |        |  |        |     |  +--| (100)
+        |  |        |  |        |     |  |  +--Euvola_vogdesi
+        |  |        |  |        |     +--| (100)
+        |  |        |  |        |        |  +--Euvola_raveneli
+        |  |        |  |        |        +--| (100)
+        |  |        |  |        |           +--Euvola_ziczac
+        |  |        |  |     +--| (49)
+        |  |        |  |     |  +-------------------------------------------------Nodipecten_nodosus
+        |  |        |  |  +--| (94)
+        |  |        |  |  |  |        +--Pecten_fumatus
+        |  |        |  |  |  |     +--| (92)
+        |  |        |  |  |  |     |  +--Pecten_novaezelandiae
+        |  |        |  |  |  |  +--| (74)
+        |  |        |  |  |  |  |  |        +--Pecten_jacobaeus
+        |  |        |  |  |  |  |  |     +--| (89)
+        |  |        |  |  |  |  |  |     |  +--Pecten_keppelianus
+        |  |        |  |  |  |  |  |  +--| (56)
+        |  |        |  |  |  |  |  |  |  +--Pecten_sulcicostatus
+        |  |        |  |  |  |  |  +--| (66)
+        |  |        |  |  |  |  |     +--Pecten_maximus
+        |  |        |  |  |  +--| (99)
+        |  |        |  |  |     +--Pecten_albicans
+        |  |        |  +--| (97)
+        |  |        |     +--Nodipecten_subnodosus
+        |  |     +--| (64)
+        |  |     |  |                 +--Anguipecten_picturatus
+        |  |     |  |              +--| (81)
+        |  |     |  |              |  |  +--Dentamussium_obliteratum
+        |  |     |  |              |  +--| (100)
+        |  |     |  |              |     +--Palliolum_minutulum
+        |  |     |  |           +--| (90)
+        |  |     |  |           |  +--Anguipecten_superbus
+        |  |     |  |        +--| (98)
+        |  |     |  |        |  |        +--Bractechlamys_vexillum
+        |  |     |  |        |  |     +--| (97)
+        |  |     |  |        |  |     |  |  +--Decatopecten_plica
+        |  |     |  |        |  |     |  +--| (100)
+        |  |     |  |        |  |     |     +--Decatopecten_strangei
+        |  |     |  |        |  |  +--| (100)
+        |  |     |  |        |  |  |  +--Decatopecten_radula
+        |  |     |  |        |  +--| (90)
+        |  |     |  |        |     +--Mirapecten_tuberosus
+        |  |     |  |     +--| (59)
+        |  |     |  |     |  |     +--Excellichlamys_spectabilis
+        |  |     |  |     |  |  +--| (94)
+        |  |     |  |     |  |  |  |     +--Gloripallium_pallium
+        |  |     |  |     |  |  |  |  +--| (100)
+        |  |     |  |     |  |  |  |  |  +--Gloripallium_speciosum
+        |  |     |  |     |  |  |  +--| (94)
+        |  |     |  |     |  |  |     |  +--Mirapecten_moluccensis
+        |  |     |  |     |  |  |     +--| (100)
+        |  |     |  |     |  |  |        |  +--Mirapecten_rastellum
+        |  |     |  |     |  |  |        +--| (94)
+        |  |     |  |     |  |  |           +--Mirapecten_spiceri
+        |  |     |  |     |  +--| (100)
+        |  |     |  |     |     +--Mirapecten_mirificus
+        |  |     |  |  +--| (85)
+        |  |     |  |  |  |        +--Annachlamys_flabellata
+        |  |     |  |  |  |     +--| (99)
+        |  |     |  |  |  |     |  +--Annachlamys_striatula
+        |  |     |  |  |  |  +--| (94)
+        |  |     |  |  |  |  |  +--Annachlamys_kuhnholtzi
+        |  |     |  |  |  +--| (93)
+        |  |     |  |  |     |  +--Ylistrum_balloti
+        |  |     |  |  |     +--| (100)
+        |  |     |  |  |        +--Ylistrum_japonicum
+        |  |     |  +--| (94)
+        |  |     |     +--Antillipecten_antillarum
+        |  |  +--| (59)
+        |  |  |  +--Scaeochlamys_ruschenbergerii
+        |  +--| (48)
+        |     |                             +--Caribachlamys_mildredae
+        |     |                          +--| (58)
+        |     |                          |  +--Spathochlamys_benedicti
+        |     |                       +--| (91)
+        |     |                       |  |  +--Caribachlamys_ornata
+        |     |                       |  +--| (100)
+        |     |                       |     +--Caribachlamys_sentis
+        |     |                    +--| (38)
+        |     |                    |  +--Manupecten_pesfelis
+        |     |                 +--| (42)
+        |     |                 |  |        +--Complicachlamys_wardiana
+        |     |                 |  |     +--| (66)
+        |     |                 |  |     |  |     +--Equichlamys_bifrons
+        |     |                 |  |     |  |  +--| (98)
+        |     |                 |  |     |  |  |  +--Notochlamys_hexactes
+        |     |                 |  |     |  +--| (100)
+        |     |                 |  |     |     +--Semipallium_fulvicostatum
+        |     |                 |  |  +--| (45)
+        |     |                 |  |  |  |  +--Laevichlamys_squamosa
+        |     |                 |  |  |  +--| (32)
+        |     |                 |  |  |     |        +--Semipallium_amicum
+        |     |                 |  |  |     |     +--| (100)
+        |     |                 |  |  |     |     |  +--Semipallium_dringi
+        |     |                 |  |  |     |  +--| (97)
+        |     |                 |  |  |     |  |  +--Semipallium_marybellae
+        |     |                 |  |  |     +--| (55)
+        |     |                 |  |  |        +--Semipallium_dianae
+        |     |                 |  +--| (45)
+        |     |                 |     |  +--Laevichlamys_weberi
+        |     |                 |     +--| (68)
+        |     |                 |        |  +--Mimachlamys_townsendi
+        |     |                 |        +--| (86)
+        |     |                 |           +--Scaeochlamys_livida
+        |     |              +--| (55)
+        |     |              |  |  +--Coralichlamys_madreporarum
+        |     |              |  +--| (100)
+        |     |              |     +--Laevichlamys_wilhelminae
+        |     |           +--| (26)
+        |     |           |  +--Pedum_spondyloideum
+        |     |        +--| (59)
+        |     |        |  |     +--Laevichlamys_gladysiae
+        |     |        |  |  +--| (73)
+        |     |        |  |  |  |  +--Volachlamys_hirasei
+        |     |        |  |  |  +--| (100)
+        |     |        |  |  |     +--Volachlamys_singaporina
+        |     |        |  +--| (66)
+        |     |        |     |     +--Mimachlamys_asperrima
+        |     |        |     |  +--| (89)
+        |     |        |     |  |  |  +--Mimachlamys_crassicostata
+        |     |        |     |  |  +--| (100)
+        |     |        |     |  |     +--Mimachlamys_sanguinea
+        |     |        |     +--| (85)
+        |     |        |        +--Mimachlamys_albolineata
+        |     |     +--| (71)
+        |     |     |  |                    +--Chlamys_behringiana
+        |     |     |  |                 +--| (63)
+        |     |     |  |                 |  |  +--Mizuhopecten_yessoensis
+        |     |     |  |                 |  +--| (100)
+        |     |     |  |                 |     +--Patinopecten_caurinus
+        |     |     |  |              +--| (61)
+        |     |     |  |              |  +--Chlamys_hastata
+        |     |     |  |           +--| (96)
+        |     |     |  |           |  +--Swiftopecten_swiftii
+        |     |     |  |        +--| (93)
+        |     |     |  |        |  |  +--Chlamys_islandica
+        |     |     |  |        |  +--| (94)
+        |     |     |  |        |     +--Chlamys_rubida
+        |     |     |  |     +--| (100)
+        |     |     |  |     |  +--Crassadoma_gigantea
+        |     |     |  |  +--| (64)
+        |     |     |  |  |  |     +--Laevichlamys_cuneata
+        |     |     |  |  |  |  +--| (64)
+        |     |     |  |  |  |  |  +--Scaeochlamys_lemniscata
+        |     |     |  |  |  +--| (65)
+        |     |     |  |  |     |  +--Scaeochlamys_farreri
+        |     |     |  |  |     +--| (100)
+        |     |     |  |  |        +--Scaeochlamys_squamata
+        |     |     |  +--| (61)
+        |     |     |     |     +--Mimachlamys_cloacata
+        |     |     |     |  +--| (100)
+        |     |     |     |  |  +--Pascahinnites_coruscans
+        |     |     |     +--| (99)
+        |     |     |        |  +--Mimachlamys_varia
+        |     |     |        +--| (99)
+        |     |     |           |  +--Talochlamys_multistriata
+        |     |     |           +--| (100)
+        |     |     |              +--Talochlamys_pusio
+        |     |  +--| (55)
+        |     |  |  |     +--Laevichlamys_multisquamata
+        |     |  |  |  +--| (95)
+        |     |  |  |  |  |        +--Talochlamys_dichroa
+        |     |  |  |  |  |     +--| (100)
+        |     |  |  |  |  |     |  +--Talochlamys_gemmulata
+        |     |  |  |  |  |  +--| (100)
+        |     |  |  |  |  |  |  +--Zygochlamys_patagonica
+        |     |  |  |  |  +--| (99)
+        |     |  |  |  |     +--Zygochlamys_delicatula
+        |     |  |  +--| (99)
+        |     |  |     |  +--Talochlamys_jousseaumei
+        |     |  |     +--| (100)
+        |     |  |        +--Veprichlamys_kiwaensis
+        |     +--| (47)
+        |        |           +--Delectopecten_vitreus
+        |        |        +--| (100)
+        |        |        |  +--Palliolum_striatum
+        |        |     +--| (82)
+        |        |     |  |     +--Karnekampia_sulcata
+        |        |     |  |  +--| (100)
+        |        |     |  |  |  +--Palliolum_tigerinum
+        |        |     |  +--| (100)
+        |        |     |     |  +--Pseudamussium_clavatum
+        |        |     |     +--| (100)
+        |        |     |        +--Pseudamussium_peslutrae
+        |        |  +--| (82)
+        |        |  |  +--Placopecten_magellanicus
+        |        +--| (100)
+        |           +--Palliolum_incomparabile
+     +--| (100)
+     |  +--Delectopecten_vancouverensis
++----| (100)
+|    |  +-----Propeamussium_dalli
+|    +--| (100)
+|       +---Spondylus_tenuis
+|
++--------------Mytilus_galloprovincialis
+|
+|  +-------------------------Caribachlamys_pellucens
++--| (98)
+   |   +--Pododesmus_patelliformis
+   +---| (100)
+       +-----Dimya_lima
+
+
+Consensus tree in newick format: 
+
+(((((Adamussium_colbecki:0.0682767207,((Cryptopecten_nux:0.0941263448,Mesopeplum_convexum:0.0893411991)63:0.0062746138,((Delectopecten_fosterianus:0.0482742802,Mimachlamys_gloriosa:0.0476157536)85:0.0090825614,Juxtamusium_coudeini:0.0656745697)84:0.0106145549)69:0.0168506400)62:0.0087549819,((((((Aequipecten_glyptus:0.0313147862,(Cryptopecten_bullatus:0.0648413699,(Cryptopecten_vesiculosus:0.0153675884,(Serratovola_pallula:0.0074585147,Serratovola_angusticostata:0.0121880535)100:0.0656140899)100:0.0490506460)92:0.0044885505)99:0.0138946079,((Aequipecten_opercularis:0.1002950861,(Flexopecten_flexuosus:0.0000021640,Flexopecten_glaber:0.0056410421)100:0.0699746272)100:0.0591045920,(((Aequipecten_tehuelchus:0.0000029199,Flexopecten_felipponei:0.0000029199)100:0.0366465113,((Argopecten_gibbus:0.0179881105,(Argopecten_irradians:0.0126015960,Argopecten_nucleus:0.0089698232)100:0.0075671705)100:0.0106587432,(Argopecten_purpuratus:0.0054258891,Argopecten_ventricosus:0.0143362656)100:0.0142671276)100:0.0172555125)100:0.0061086441,(Leptopecten_latiauratus:0.0569402048,Paraleptopecten_bavayi:0.0580680742)100:0.0327150615)100:0.0103259404)100:0.0183911613)91:0.0059911066,((((Amusium_pleuronectes:0.0308398033,(Euvola_chazaliei:0.0254701092,((Euvola_perulus:0.0046186983,Euvola_vogdesi:0.0036719031)100:0.0073014856,(Euvola_raveneli:0.0040321693,Euvola_ziczac:0.0022396190)100:0.0133597696)100:0.0191114764)97:0.0144782738)94:0.0089205677,Nodipecten_nodosus:2.1955483277)49:0.0000025901,(((Pecten_fumatus:0.0107812329,Pecten_novaezelandiae:0.0012208881)92:0.0059750450,(((Pecten_jacobaeus:0.0000025326,Pecten_keppelianus:0.0027034162)89:0.0000696420,Pecten_sulcicostatus:0.0000024275)56:0.0001243077,Pecten_maximus:0.0006983642)66:0.0070437989)74:0.0069855517,Pecten_albicans:0.0066621577)99:0.0168965474)94:0.0079212451,Nodipecten_subnodosus:0.0423836502)97:0.0070492730)99:0.0246973204,((((((Anguipecten_picturatus:0.0248992459,(Dentamussium_obliteratum:0.0115041751,Palliolum_minutulum:0.1193008463)100:0.0278798911)81:0.0044905524,Anguipecten_superbus:0.0375875081)90:0.0139537297,(((Bractechlamys_vexillum:0.0333589390,(Decatopecten_plica:0.0070196073,Decatopecten_strangei:0.0166425736)100:0.0113777672)97:0.0139414738,Decatopecten_radula:0.0961907419)100:0.0053613619,Mirapecten_tuberosus:0.0241476114)90:0.0191408015)98:0.0122822223,((Excellichlamys_spectabilis:0.0753575900,((Gloripallium_pallium:0.0019855463,Gloripallium_speciosum:0.0056227686)100:0.0146559758,(Mirapecten_moluccensis:0.0962900969,(Mirapecten_rastellum:0.0027921973,Mirapecten_spiceri:0.0171371488)94:0.0059203929)100:0.0067612550)94:0.0086757796)94:0.0145355605,Mirapecten_mirificus:0.0284140407)100:0.0343129502)59:0.0075996345,(((Annachlamys_flabellata:0.0276217453,Annachlamys_striatula:0.0222510242)99:0.0130964521,Annachlamys_kuhnholtzi:0.0352139281)94:0.0134265208,(Ylistrum_balloti:0.0188020364,Ylistrum_japonicum:0.0049693578)100:0.0357375505)93:0.0142809791)85:0.0087667024,Antillipecten_antillarum:0.0823823343)94:0.0100851218)64:0.0000026390,Scaeochlamys_ruschenbergerii:0.0207018101)59:0.0188926111,((((((((((Caribachlamys_mildredae:0.0510430688,Spathochlamys_benedicti:0.0177054484)58:0.0000025452,(Caribachlamys_ornata:0.0041725724,Caribachlamys_sentis:0.0077317299)100:0.0084296306)91:0.0174858036,Manupecten_pesfelis:0.0244096881)38:0.0055877987,(((Complicachlamys_wardiana:0.0551779405,((Equichlamys_bifrons:0.0502925573,Notochlamys_hexactes:0.0081554135)98:0.0269578138,Semipallium_fulvicostatum:0.0403244882)100:0.0170493909)66:0.0158336624,(Laevichlamys_squamosa:0.0271057776,(((Semipallium_amicum:0.0347539813,Semipallium_dringi:0.0282680796)100:0.0151682971,Semipallium_marybellae:0.0184262931)97:0.0050202327,Semipallium_dianae:0.0438014188)55:0.0030063198)32:0.0055831192)45:0.0046169091,(Laevichlamys_weberi:0.0470021076,(Mimachlamys_townsendi:0.0138347743,Scaeochlamys_livida:0.0546364093)86:0.0078373112)68:0.0145200504)45:0.0047695077)42:0.0026366415,(Coralichlamys_madreporarum:0.0000022484,Laevichlamys_wilhelminae:0.0113729989)100:0.0515613315)55:0.0231804224,Pedum_spondyloideum:0.0381250761)26:0.0072046249,((Laevichlamys_gladysiae:0.0275858982,(Volachlamys_hirasei:0.0190241854,Volachlamys_singaporina:0.0197095566)100:0.0360125878)73:0.0112295656,((Mimachlamys_asperrima:0.0243594384,(Mimachlamys_crassicostata:0.0043120938,Mimachlamys_sanguinea:0.0059146446)100:0.0420900217)89:0.0055481027,Mimachlamys_albolineata:0.0551123331)85:0.0179450487)66:0.0243170680)59:0.0063165925,(((((((Chlamys_behringiana:0.0040690772,(Mizuhopecten_yessoensis:0.0102911722,Patinopecten_caurinus:0.0530383166)100:0.0103235479)63:0.0051963677,Chlamys_hastata:0.0155182213)61:0.0011805406,Swiftopecten_swiftii:0.0331323971)96:0.0046163055,(Chlamys_islandica:0.0303483762,Chlamys_rubida:0.0027029583)94:0.0018606143)93:0.0045127683,Crassadoma_gigantea:0.0304041327)100:0.0137576865,((Laevichlamys_cuneata:0.0417010855,Scaeochlamys_lemniscata:0.0163750715)64:0.0098376622,(Scaeochlamys_farreri:0.0167539460,Scaeochlamys_squamata:0.0106418144)100:0.0218985198)65:0.0143721392)64:0.0142428352,((Mimachlamys_cloacata:0.0181650517,Pascahinnites_coruscans:0.0092736160)100:0.0866153351,(Mimachlamys_varia:0.0338555915,(Talochlamys_multistriata:0.0131305090,Talochlamys_pusio:0.0104452926)100:0.0454303632)99:0.0151262062)99:0.0094905400)61:0.0060950688)71:0.0109144782,((Laevichlamys_multisquamata:0.0639821522,(((Talochlamys_dichroa:0.0128792252,Talochlamys_gemmulata:0.0248930978)100:0.0233650007,Zygochlamys_patagonica:0.0044513056)100:0.0146965455,Zygochlamys_delicatula:0.0521233965)99:0.0194237447)95:0.0091494486,(Talochlamys_jousseaumei:0.0184633600,Veprichlamys_kiwaensis:0.0258759646)100:0.0207807173)99:0.0188664318)55:0.0095977415,((((Delectopecten_vitreus:0.0313596353,Palliolum_striatum:0.0030670362)100:0.0171582000,((Karnekampia_sulcata:0.0185556557,Palliolum_tigerinum:0.0074528135)100:0.0186184707,(Pseudamussium_clavatum:0.0044182192,Pseudamussium_peslutrae:0.0000899441)100:0.0166352398)100:0.0130191837)82:0.0047404468,Placopecten_magellanicus:0.0178909076)82:0.0080059070,Palliolum_incomparabile:0.0251299147)100:0.0359265149)47:0.0061705182)48:0.0046241545)100:0.0485248813,Delectopecten_vancouverensis:0.1398949193)100:0.0433282565,(Propeamussium_dalli:0.2731093425,Spondylus_tenuis:0.2140583934)100:0.0828459850)100:0.2506688230,Mytilus_galloprovincialis:0.6754680667,(Caribachlamys_pellucens:1.1279585694,(Pododesmus_patelliformis:0.1714177220,Dimya_lima:0.2990225737)100:0.1951798755)98:0.0656212991);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 22:58:53 2026
+Total CPU time used: 525.584823 seconds (0h:8m:45s)
+Total wall-clock time used: 534.827261 seconds (0h:8m:54s)
+

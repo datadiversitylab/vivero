@@ -1,0 +1,235 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 22 taxa with 2 partitions and 1003 total sites (50.0363% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	21	286	208	138	47	47	16S.fasta
+   2	DNA	7	717	261	74	289	289	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: K3Pu+F+R3:16S.fasta,F81+F+I:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  K3Pu+F+R3         -2847.887    5715.774 + 3.01e-314    5716.574 + 3.23e-314    5752.334 + 1.48e-323
+   2  F81+F+I           -2712.144    5434.287 + 3.01e-314    5434.372 + 3.23e-314    5457.162 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  K3Pu+F+R3      2.2367  K3Pu{3.80569,2.2087}+F{0.368039,0.11605,0.178312,0.337599}+R3{0.577675,0.114119,0.321776,1.4908,0.100549,4.51891}
+   2  F81+F+I        0.5067  F81+F{0.205685,0.268878,0.298307,0.22713}+I{0.0787124}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -5558.1736 (s.e. 143.5813)
+Unconstrained log-likelihood (without tree): -5025.5257
+Number of free parameters (#branches + #model parameters): 55
+Akaike information criterion (AIC) score: 11226.3472
+Corrected Akaike information criterion (AICc) score: 11232.8520
+Bayesian information criterion (BIC) score: 11496.4385
+
+Marginal log-likelihood of the tree: -6064.0223
+Marginal Akaike information criterion (mAIC) score: 12238.0446
+
+Total tree length (sum of branch lengths): 5.1784
+Sum of internal branch lengths: 0.6903 (13.3303% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0010) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Mytilus_edulis' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+      +--Aegopis_verticillus
+   +--| (98)
+   |  |  +--Troglaegopis_mosorensis
+   |  +--| (85)
+   |     +--Meledella_werneri
++--| (53)
+|  |     +--Turcozonites_corax
+|  |  +--| (61)
+|  |  |  |     +--Zonites_caricus
+|  |  |  |  +--| (38)
+|  |  |  |  |  |  +--Zonites_casius
+|  |  |  |  |  +--| (88)
+|  |  |  |  |     +--Zonites_festai
+|  |  |  +--| (56)
+|  |  |     |  +--Zonites_chloroticus
+|  |  |     +--| (91)
+|  |  |        +--Zonites_smyrnensis
+|  +--| (70)
+|     |           +--Zonites_algirus
+|     |        +--| (95)
+|     |        |  +--Zonites_parnonensis
+|     |     +--| (71)
+|     |     |  +--Zonites_oertzeni
+|     |  +--| (95)
+|     |  |  |     +--Zonites_graecus
+|     |  |  |  +--| (60)
+|     |  |  |  |  +**Zonites_kobelti
+|     |  |  +--| (94)
+|     |  |     +--Zonites_messenicus
+|     +**| (35)
+|        |     +**Zonites_anaphiensis
+|        |  +--| (85)
+|        |  |  +--Zonites_astakidae
+|        +--| (61)
+|           |  +--Zonites_pergranulatus
+|           +--| (83)
+|              +--Zonites_rhodius
+|
+|    +---Aplysia_punctata
++----| (72)
+|    +------------------------------------------Notoacmea_elongata
+|
++-----------------------------------------------------------Mytilus_edulis
+
+Tree in newick format:
+
+(((Aegopis_verticillus:0.0631775887,(Troglaegopis_mosorensis:0.0415801729,Meledella_werneri:0.0126590002)85:0.0132473262)98:0.1387355746,((Turcozonites_corax:0.0726810046,((Zonites_caricus:0.0368947193,(Zonites_casius:0.0115365548,Zonites_festai:0.0025815914)88:0.0237601752)38:0.0093580162,(Zonites_chloroticus:0.0637492894,Zonites_smyrnensis:0.0898934017)91:0.0474905828)56:0.0118540366)61:0.0251141091,((((Zonites_algirus:0.0025332107,Zonites_parnonensis:0.0042571512)95:0.0157144828,Zonites_oertzeni:0.0309531755)71:0.0087225161,((Zonites_graecus:0.0101171959,Zonites_kobelti:0.0000010004)60:0.0033167810,Zonites_messenicus:0.0032891460)94:0.0240309227)95:0.0411028668,((Zonites_anaphiensis:0.0000010004,Zonites_astakidae:0.0341649998)85:0.0299315090,(Zonites_pergranulatus:0.0157161489,Zonites_rhodius:0.0120024423)83:0.0176203756)61:0.0227772185)35:0.0000020704)70:0.0441738013)53:0.0034899808,(Aplysia_punctata:0.1486627370,Notoacmea_elongata:1.6176643822)72:0.2098546344,Mytilus_edulis:2.2140041752);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -5558.300501
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+      +--Aegopis_verticillus
+   +--| (98)
+   |  |  +--Troglaegopis_mosorensis
+   |  +--| (85)
+   |     +--Meledella_werneri
++--| (53)
+|  |     +--Turcozonites_corax
+|  |  +--| (61)
+|  |  |  |  +--Zonites_caricus
+|  |  |  +--| (56)
+|  |  |     |     +--Zonites_casius
+|  |  |     |  +--| (88)
+|  |  |     |  |  +--Zonites_festai
+|  |  |     +--| (39)
+|  |  |        |  +--Zonites_chloroticus
+|  |  |        +--| (91)
+|  |  |           +--Zonites_smyrnensis
+|  +--| (70)
+|     |           +--Zonites_algirus
+|     |        +--| (95)
+|     |        |  +--Zonites_parnonensis
+|     |     +--| (71)
+|     |     |  +--Zonites_oertzeni
+|     |  +--| (95)
+|     |  |  |     +--Zonites_graecus
+|     |  |  |  +--| (60)
+|     |  |  |  |  +--Zonites_kobelti
+|     |  |  +--| (94)
+|     |  |     +--Zonites_messenicus
+|     +--| (35)
+|        |     +--Zonites_anaphiensis
+|        |  +--| (85)
+|        |  |  +--Zonites_astakidae
+|        +--| (61)
+|           |  +--Zonites_pergranulatus
+|           +--| (83)
+|              +--Zonites_rhodius
+|
+|    +---Aplysia_punctata
++----| (72)
+|    +------------------------------------------Notoacmea_elongata
+|
++-----------------------------------------------------------Mytilus_edulis
+
+
+Consensus tree in newick format: 
+
+(((Aegopis_verticillus:0.0631179474,(Troglaegopis_mosorensis:0.0415444504,Meledella_werneri:0.0126652033)85:0.0132151126)98:0.1381602903,((Turcozonites_corax:0.0714742657,(Zonites_caricus:0.0345165527,((Zonites_casius:0.0113470308,Zonites_festai:0.0027068906)88:0.0199131437,(Zonites_chloroticus:0.0592491131,Zonites_smyrnensis:0.0954585137)91:0.0518632711)39:0.0079193842)56:0.0168175414)61:0.0250469404,((((Zonites_algirus:0.0025741157,Zonites_parnonensis:0.0041939534)95:0.0152716320,Zonites_oertzeni:0.0311098105)71:0.0082083388,((Zonites_graecus:0.0100942462,Zonites_kobelti:0.0000022997)60:0.0033111399,Zonites_messenicus:0.0032804682)94:0.0247377496)95:0.0439160994,((Zonites_anaphiensis:0.0000027417,Zonites_astakidae:0.0340591511)85:0.0325513519,(Zonites_pergranulatus:0.0157486740,Zonites_rhodius:0.0119233982)83:0.0144656260)61:0.0223240222)35:0.0000023552)70:0.0439175680)53:0.0048238271,(Aplysia_punctata:0.1498391291,Notoacmea_elongata:1.6176673117)72:0.2085535395,Mytilus_edulis:2.2143554872);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 01:45:00 2027
+Total CPU time used: 8.43821 seconds (0h:0m:8s)
+Total wall-clock time used: 8.696378946 seconds (0h:0m:8s)
+

@@ -1,0 +1,199 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 12 taxa with 4 partitions and 3906 total sites (40.5914% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	6	532	240	89	223	223	16S.fasta
+   2	DNA	6	1496	131	11	696	696	18S.fasta
+   3	DNA	12	735	336	289	409	409	COI.fasta
+   4	DNA	6	1143	311	265	578	578	CYTB.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: HKY+F+I:16S.fasta,F81+F:18S.fasta,TN+F+G4:COI.fasta,K3Pu+F+R2:CYTB.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  HKY+F+I           -2309.878    4631.756 + 3.01e-314    4631.916 + 3.23e-314    4657.416 + 1.48e-323
+   2  F81+F             -4132.649    8273.298 + 3.01e-314    8273.324 + 3.23e-314    8294.540 + 1.48e-323
+   3  TN+F+G4           -4260.790    8535.581 + 3.01e-314    8535.735 + 3.23e-314    8567.780 + 1.48e-323
+   4  K3Pu+F+R2         -4679.682    9375.363 + 3.01e-314    9375.490 + 3.23e-314    9415.694 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  HKY+F+I        0.8139  HKY{2.02627}+F{0.290393,0.168315,0.2501,0.291191}+I{0.154064}
+   2  F81+F          0.0391  F81+F{0.206706,0.273537,0.316098,0.203659}
+   3  TN+F+G4        2.8979  TN{6.19834,70.4288}+F{0.235915,0.209459,0.201371,0.353256}+G4{0.104524}
+   4  K3Pu+F+R2      1.1239  K3Pu{19.065,4.7267}+F{0.250381,0.249429,0.172126,0.328065}+R2{0.686333,0.0125081,0.313667,3.16073}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -15373.7090 (s.e. 184.9678)
+Unconstrained log-likelihood (without tree): -17706.9315
+Number of free parameters (#branches + #model parameters): 45
+Akaike information criterion (AIC) score: 30837.4180
+Corrected Akaike information criterion (AICc) score: 30838.4906
+Bayesian information criterion (BIC) score: 31119.5801
+
+Marginal log-likelihood of the tree: -17276.9024
+Marginal Akaike information criterion (mAIC) score: 34643.8047
+
+Total tree length (sum of branch lengths): 27.9318
+Sum of internal branch lengths: 14.1550 (50.6771% of tree length)
+
+WARNING: 2 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon 'Gallus_gallus' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                                           +--Branchiostoma_belcheri
+                                                        +--| (87)
+                                                        |  +--Branchiostoma_japonicum
+                                                     +--| (100)
+                                                     |  |     +--Branchiostoma_californiense
+                                                     |  |  +--| (77)
+                                                     |  |  |  +--Branchiostoma_lanceolatum
+                                                     |  +--| (36)
+                                                     |     |        +--Branchiostoma_floridae
+                                                     |     |     +--| (100)
+                                                     |     |     |  +--Branchiostoma_virginiae
+                                                     |     |  +--| (54)
+                                                     |     |  |  +--Epigonichthys_maldivensis
+                                                     |     +--| (54)
+                                                     |        +--Branchiostoma_malayanum
+                                                  +--| (84)
+                                                  |  +--Asymmetron_inferum
++-------------------------------------------------| (100)
+|                                                 +--Asymmetron_lucayanum
+|
++**Corvus_macrorhynchos
+|
++-------------------------------------------------Gallus_gallus
+
+Tree in newick format:
+
+(((((Branchiostoma_belcheri:0.1209823383,Branchiostoma_japonicum:0.1313448779)87:0.0696237863,((Branchiostoma_californiense:0.2461482480,Branchiostoma_lanceolatum:0.1261127177)77:0.0539443331,(((Branchiostoma_floridae:0.0146142340,Branchiostoma_virginiae:0.0921339123)100:0.4813871706,Epigonichthys_maldivensis:0.5540942406)54:0.0987605981,Branchiostoma_malayanum:0.2686137137)54:0.2515929108)36:0.0466261998)100:0.9310246785,Asymmetron_inferum:0.0833014453)84:0.3189794111,Asymmetron_lucayanum:0.2784134100)100:11.9031104900,Corvus_macrorhynchos:0.0000024220,Gallus_gallus:11.8610293191);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -15382.990416
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                                             +--Branchiostoma_belcheri
+                                                          +--| (87)
+                                                          |  +--Branchiostoma_japonicum
+                                                       +--| (37)
+                                                       |  |  +--Branchiostoma_californiense
+                                                       |  +--| (77)
+                                                       |     +--Branchiostoma_lanceolatum
+                                                  +----| (100)
+                                                  |    |        +--Branchiostoma_floridae
+                                                  |    |     +--| (100)
+                                                  |    |     |  +--Branchiostoma_virginiae
+                                                  |    |  +--| (54)
+                                                  |    |  |  +--Epigonichthys_maldivensis
+                                                  |    +--| (54)
+                                                  |       +--Branchiostoma_malayanum
+                                               +--| (84)
+                                               |  +--Asymmetron_inferum
++----------------------------------------------| (100)
+|                                              +--Asymmetron_lucayanum
+|
++--Corvus_macrorhynchos
+|
++----------------------------------------------Gallus_gallus
+
+
+Consensus tree in newick format: 
+
+((((((Branchiostoma_belcheri:0.1196666136,Branchiostoma_japonicum:0.1324013270)87:0.0991639688,(Branchiostoma_californiense:0.2476882127,Branchiostoma_lanceolatum:0.1287894427)77:0.0612524710)37:0.1549034086,(((Branchiostoma_floridae:0.0000024011,Branchiostoma_virginiae:0.0987942281)100:0.4515335308,Epigonichthys_maldivensis:0.5576772857)54:0.1064665747,Branchiostoma_malayanum:0.2911525194)54:0.1210278437)100:1.1622742727,Asymmetron_inferum:0.0000023253)84:0.6519531394,Asymmetron_lucayanum:0.1054445306)100:9.9999983431,Corvus_macrorhynchos:0.0000025674,Gallus_gallus:9.9999989535);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 17:40:29 2026
+Total CPU time used: 9.007039 seconds (0h:0m:9s)
+Total wall-clock time used: 9.161362171 seconds (0h:0m:9s)
+

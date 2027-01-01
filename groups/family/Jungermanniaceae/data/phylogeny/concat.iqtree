@@ -1,0 +1,272 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 29 taxa with 6 partitions and 4613 total sites (27.6595% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	15	1036	105	19	978	978	28S.fasta
+   2	DNA	19	492	132	33	381	381	ITS.fasta
+   3	DNA	16	702	126	70	590	590	PSBA.fasta
+   4	DNA	25	1407	351	187	1098	1098	RBCL.fasta
+   5	DNA	25	616	213	128	392	392	RPS4.fasta
+   6	DNA	28	360	151	56	246	246	TRNLF.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TN+F+I:28S.fasta,K2P+G4:ITS.fasta,TPM3u+F+G4:PSBA.fasta,TIM3+F+I+R2:RBCL.fasta,TVM+F+I+G4:RPS4.fasta,HKY+F+R2:TRNLF.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TN+F+I            -1951.100    3916.199 + 3.01e-314    3916.308 + 3.23e-314    3950.801 + 1.48e-323
+   2  K2P+G4            -1549.545    3105.090 + 3.01e-314    3105.139 + 3.23e-314    3117.685 + 1.48e-323
+   3  TPM3u+F+G4        -1888.286    3790.571 + 3.01e-314    3790.733 + 3.23e-314    3822.449 + 1.48e-323
+   4  TIM3+F+I+R2       -5220.054   10460.108 + 3.01e-314   10460.265 + 3.23e-314   10512.600 + 1.48e-323
+   5  TVM+F+I+G4        -3194.206    6408.412 + 3.01e-314    6408.775 + 3.23e-314    6452.644 + 1.48e-323
+   6  HKY+F+R2          -1679.652    3373.305 + 3.01e-314    3373.623 + 3.23e-314    3400.507 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TN+F+I         0.1712  TN{2.9064,7.2338}+F{0.230399,0.246347,0.333323,0.18993}+I{0.886769}
+   2  K2P+G4         1.1623  K2P{3.36457}+FQ+G4{0.355811}
+   3  TPM3u+F+G4     1.1226  TPM3u{0.199957,6.9369}+F{0.294073,0.170849,0.198258,0.33682}+G4{0.0824497}
+   4  TIM3+F+I+R2    1.0477  TIM3{1.85908,8.54682,19.6216}+F{0.287885,0.1706,0.228739,0.312776}+I{0.698219}+R2{0.273767,2.34506,0.0280133,12.7796}
+   5  TVM+F+I+G4     1.7801  TVM{1.00173,5.37199,0.0942205,1.27989}+F{0.366436,0.14994,0.173876,0.309748}+I{0.345373}+G4{0.730583}
+   6  HKY+F+R2       1.4029  HKY{6.04315}+F{0.32489,0.178696,0.214799,0.281614}+R2{0.891999,0.367128,0.108001,6.22697}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -15481.6113 (s.e. 285.2274)
+Unconstrained log-likelihood (without tree): -16427.0871
+Number of free parameters (#branches + #model parameters): 98
+Akaike information criterion (AIC) score: 31159.2226
+Corrected Akaike information criterion (AICc) score: 31163.5212
+Bayesian information criterion (BIC) score: 31790.0127
+
+Marginal log-likelihood of the tree: -18725.7962
+Marginal Akaike information criterion (mAIC) score: 37647.5924
+
+Total tree length (sum of branch lengths): 0.6174
+Sum of internal branch lengths: 0.1650 (26.7309% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Isotachis_lyallii' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                      +----------------Eremonotus_myriocarpus
+               +------| (100)
+               |      |        +----Jungermannia_atrovirens
+               |      |     +--| (94)
+               |      |     |  +**Jungermannia_konstantinovae
+               |      +-----| (99)
+               |            |     +--------Jungermannia_exsertifolia
+               |            |  +--| (96)
+               |            |  |  +----Jungermannia_pumila
+               |            +--| (88)
+               |               +---Jungermannia_borealis
+            +--| (49)
+            |  |                   +--Liochlaena_lanceolata
+            |  |     +-------------| (100)
+            |  |     |             +--Liochlaena_subulata
+            |  +-----| (100)
+            |        |        +--------------------------------Xenochila_integrifolia
+            |        +--------| (92)
+            |                 +-----------Delavayella_serrata
+      +-----| (100)
+      |     |                      +**Mesoptychia_bantriensis
+      |     |                   +--| (98)
+      |     |                   |  +--Mesoptychia_fitzgeraldiae
+      |     |                +--| (97)
+      |     |                |  +--Mesoptychia_collaris
+      |     |             +--| (100)
+      |     |             |  +--Mesoptychia_gillmanii
+      |     |          +--| (86)
+      |     |          |  +--Mesoptychia_rutheana
+      |     |       +--| (99)
+      |     |       |  |    +---------Mesoptychia_badensis
+      |     |       |  +----| (97)
+      |     |       |       |       +----------Mesoptychia_turbinata
+      |     |       |       |    +--| (91)
+      |     |       |       |    |  +----------Mesoptychia_morrisoncola
+      |     |       |       +----| (88)
+      |     |       |            |     +**Mesoptychia_polymorpha
+      |     |       |            +-----| (99)
+      |     |       |                  +**Mesoptychia_ussuriensis
+      |     |   +---| (100)
+      |     |   |   +----Mesoptychia_sahlbergii
+      |     +---| (100)
+      |         +-------------Mesoptychia_heterocolpos
+   +--| (28)
+   |  |  +----------------Gymnomitrion_concinnatum
+   |  +--| (46)
+   |     +-------------------------------Harpanthus_scutatus
++--| (60)
+|  |                       +------Anthelia_julacea
+|  |  +--------------------| (100)
+|  |  |                    +-----------Hygrobiella_laxifolia
+|  +--| (22)
+|     +---------------------------------------------Calypogeia_integristipula
+|
++----------------Geocalyx_graveolens
+|
++----------------------------------Isotachis_lyallii
+
+Tree in newick format:
+
+((((((Eremonotus_myriocarpus:0.0242234212,((Jungermannia_atrovirens:0.0083476994,Jungermannia_konstantinovae:0.0000011979)94:0.0026674026,((Jungermannia_exsertifolia:0.0128184496,Jungermannia_pumila:0.0072541686)96:0.0043329222,Jungermannia_borealis:0.0061613365)88:0.0025511209)99:0.0085096881)100:0.0106092526,((Liochlaena_lanceolata:0.0017626395,Liochlaena_subulata:0.0006204464)100:0.0200937582,(Xenochila_integrifolia:0.0464896391,Delavayella_serrata:0.0179403393)92:0.0136378631)100:0.0088012955)49:0.0014336265,(((((((Mesoptychia_bantriensis:0.0000010265,Mesoptychia_fitzgeraldiae:0.0003205183)98:0.0011368623,Mesoptychia_collaris:0.0008400609)97:0.0007398146,Mesoptychia_gillmanii:0.0009636127)100:0.0052497401,Mesoptychia_rutheana:0.0052293705)86:0.0010132714,(Mesoptychia_badensis:0.0143562937,((Mesoptychia_turbinata:0.0163454932,Mesoptychia_morrisoncola:0.0158289299)91:0.0055396860,(Mesoptychia_polymorpha:0.0000022007,Mesoptychia_ussuriensis:0.0000011979)99:0.0096878781)88:0.0078296015)97:0.0082222529)99:0.0036386932,Mesoptychia_sahlbergii:0.0070602473)100:0.0063230997,Mesoptychia_heterocolpos:0.0195799632)100:0.0062316429)100:0.0089124359,(Gymnomitrion_concinnatum:0.0249480572,Harpanthus_scutatus:0.0451682566)46:0.0026020275)28:0.0017436848,((Anthelia_julacea:0.0102224139,Hygrobiella_laxifolia:0.0168492849)100:0.0293855836,Calypogeia_integristipula:0.0650807436)22:0.0012622815)60:0.0025732693,Geocalyx_graveolens:0.0248888552,Isotachis_lyallii:0.0493806637);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -15482.160735
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                         +----------------Eremonotus_myriocarpus
+                  +------| (100)
+                  |      |        +----Jungermannia_atrovirens
+                  |      |     +--| (94)
+                  |      |     |  +--Jungermannia_konstantinovae
+                  |      +-----| (99)
+                  |            |     +--------Jungermannia_exsertifolia
+                  |            |  +--| (96)
+                  |            |  |  +----Jungermannia_pumila
+                  |            +--| (88)
+                  |               +---Jungermannia_borealis
+               +--| (49)
+               |  |                   +--Liochlaena_lanceolata
+               |  |     +-------------| (100)
+               |  |     |             +--Liochlaena_subulata
+               |  +-----| (100)
+               |        |        +--------------------------------Xenochila_integrifolia
+               |        +--------| (92)
+               |                 +-----------Delavayella_serrata
+         +-----| (100)
+         |     |                      +--Mesoptychia_bantriensis
+         |     |                   +--| (98)
+         |     |                   |  +--Mesoptychia_fitzgeraldiae
+         |     |                +--| (97)
+         |     |                |  +--Mesoptychia_collaris
+         |     |             +--| (100)
+         |     |             |  +--Mesoptychia_gillmanii
+         |     |          +--| (86)
+         |     |          |  +--Mesoptychia_rutheana
+         |     |       +--| (99)
+         |     |       |  |    +---------Mesoptychia_badensis
+         |     |       |  +----| (97)
+         |     |       |       |        +----------Mesoptychia_turbinata
+         |     |       |       |    +---| (91)
+         |     |       |       |    |   +----------Mesoptychia_morrisoncola
+         |     |       |       +----| (88)
+         |     |       |            |     +--Mesoptychia_polymorpha
+         |     |       |            +-----| (99)
+         |     |       |                  +--Mesoptychia_ussuriensis
+         |     |   +---| (100)
+         |     |   |   +----Mesoptychia_sahlbergii
+         |     +---| (100)
+         |         +-------------Mesoptychia_heterocolpos
+      +--| (28)
+      |  |  +----------------Gymnomitrion_concinnatum
+      |  +--| (46)
+      |     +-------------------------------Harpanthus_scutatus
+   +--| (26)
+   |  |                    +------Anthelia_julacea
+   |  +--------------------| (100)
+   |                       +-----------Hygrobiella_laxifolia
++--| (60)
+|  +----------------------------------------------Calypogeia_integristipula
+|
++----------------Geocalyx_graveolens
+|
++----------------------------------Isotachis_lyallii
+
+
+Consensus tree in newick format: 
+
+(((((((Eremonotus_myriocarpus:0.0242504564,((Jungermannia_atrovirens:0.0083546446,Jungermannia_konstantinovae:0.0000023610)94:0.0026716746,((Jungermannia_exsertifolia:0.0128315660,Jungermannia_pumila:0.0072625313)96:0.0043364994,Jungermannia_borealis:0.0061678480)88:0.0025521698)99:0.0085214795)100:0.0106126984,((Liochlaena_lanceolata:0.0017650542,Liochlaena_subulata:0.0006204224)100:0.0201076194,(Xenochila_integrifolia:0.0465477050,Delavayella_serrata:0.0179596391)92:0.0136333159)100:0.0088318441)49:0.0014344986,(((((((Mesoptychia_bantriensis:0.0000021335,Mesoptychia_fitzgeraldiae:0.0003196831)98:0.0011367636,Mesoptychia_collaris:0.0008408587)97:0.0007403609,Mesoptychia_gillmanii:0.0009636905)100:0.0052560177,Mesoptychia_rutheana:0.0052360027)86:0.0010140333,(Mesoptychia_badensis:0.0143759427,((Mesoptychia_turbinata:0.0162535449,Mesoptychia_morrisoncola:0.0158553915)91:0.0056711507,(Mesoptychia_polymorpha:0.0000024433,Mesoptychia_ussuriensis:0.0000023610)99:0.0096998623)88:0.0078353256)97:0.0082282859)99:0.0036429875,Mesoptychia_sahlbergii:0.0070673683)100:0.0063282368,Mesoptychia_heterocolpos:0.0196039313)100:0.0062374456)100:0.0089146972,(Gymnomitrion_concinnatum:0.0249529644,Harpanthus_scutatus:0.0452636098)46:0.0026171158)28:0.0016803433,(Anthelia_julacea:0.0102413316,Hygrobiella_laxifolia:0.0168272708)100:0.0305723290)26:0.0004813528,Calypogeia_integristipula:0.0659321397)60:0.0023954864,Geocalyx_graveolens:0.0247228640,Isotachis_lyallii:0.0492920765);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 20:00:29 2026
+Total CPU time used: 22.943493 seconds (0h:0m:22s)
+Total wall-clock time used: 23.35038996 seconds (0h:0m:23s)
+

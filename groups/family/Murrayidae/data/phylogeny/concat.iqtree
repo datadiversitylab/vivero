@@ -1,0 +1,195 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 12 taxa with 3 partitions and 3264 total sites (19.3576% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	10	1544	164	41	1349	1349	18S.fasta
+   2	DNA	9	1054	140	33	918	918	28S.fasta
+   3	DNA	10	666	330	245	305	305	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2+G4:18S.fasta,K2P+I:28S.fasta,TIM2+F+I+G4:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2+G4           -3519.831    7049.662 + 3.03e-314    7049.701 + 3.23e-314    7076.373 + 1.48e-323
+   2  K2P+I             -2413.479    4832.958 + 3.03e-314    4832.981 + 3.23e-314    4847.839 + 1.48e-323
+   3  TIM2+F+I+G4       -4288.434    8594.868 + 3.03e-314    8595.142 + 3.23e-314    8635.379 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F+G4      0.2253  TIM2{2.06963,3.07238,8.45747}+F{0.264634,0.215074,0.27346,0.246832}+G4{0.129325}
+   2  K2P+I          0.2364  K2P{3.14662}+FQ+I{0.721908}
+   3  TIM2+F+I+G4    4.0045  TIM2{3.04268,5.89678,15.023}+F{0.288096,0.205672,0.161889,0.344344}+I{0.316498}+G4{0.780466}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -10215.1327 (s.e. 188.2034)
+Unconstrained log-likelihood (without tree): -11866.2852
+Number of free parameters (#branches + #model parameters): 40
+Akaike information criterion (AIC) score: 20510.2655
+Corrected Akaike information criterion (AICc) score: 20511.2832
+Bayesian information criterion (BIC) score: 20753.8938
+
+Marginal log-likelihood of the tree: -11710.8593
+Marginal Akaike information criterion (mAIC) score: 23501.7186
+
+Total tree length (sum of branch lengths): 0.9369
+Sum of internal branch lengths: 0.0926 (9.8828% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Milnesium_tardigradum' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                            +**Dactylobiotus_ambiguus
+                         +--| (93)
+                         |  +--Dactylobiotus_parthenogeneticus
+                      +--| (24)
+                      |  +---------Dactylobiotus_selenicus
+                   +--| (54)
+                   |  +**Dactylobiotus_octavi
+                +--| (32)
+                |  +----Dactylobiotus_ovimutans
+             +--| (86)
+             |  +-------Murrayon_pullari
+          +--| (87)
+          |  +------------------Murrayon_dianeae
+       +--| (70)
+       |  +--------Adorybiotus_granulatus
+   +---| (95)
+   |   +----------------Paramacrobiotus_richtersi
++--| (69)
+|  +-------------------------Grevenius_granulifer
+|
++-------Ramazzottius_oberhaeuseri
+|
++-----------------------------------------------------------Milnesium_tardigradum
+
+Tree in newick format:
+
+((((((((((Dactylobiotus_ambiguus:0.0000021014,Dactylobiotus_parthenogeneticus:0.0127882396)93:0.0143900975,Dactylobiotus_selenicus:0.0521586084)24:0.0006043307,Dactylobiotus_octavi:0.0000010014)54:0.0104773920,Dactylobiotus_ovimutans:0.0298035580)32:0.0049808214,Murrayon_pullari:0.0431280377)86:0.0157979663,Murrayon_dianeae:0.0960123440)87:0.0068960695,Adorybiotus_granulatus:0.0495580402)70:0.0025813868,Paramacrobiotus_richtersi:0.0857435937)95:0.0209670192,Grevenius_granulifer:0.1333094557)69:0.0159013890,Ramazzottius_oberhaeuseri:0.0436659962,Milnesium_tardigradum:0.2981809429);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -10215.137888
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                            +--Dactylobiotus_ambiguus
+                         +--| (93)
+                         |  +--Dactylobiotus_parthenogeneticus
+                      +--| (60)
+                      |  +--Dactylobiotus_octavi
+                   +--| (54)
+                   |  +---------Dactylobiotus_selenicus
+                +--| (32)
+                |  +----Dactylobiotus_ovimutans
+             +--| (86)
+             |  +-------Murrayon_pullari
+          +--| (87)
+          |  +------------------Murrayon_dianeae
+       +--| (70)
+       |  +--------Adorybiotus_granulatus
+   +---| (95)
+   |   +----------------Paramacrobiotus_richtersi
++--| (69)
+|  +-------------------------Grevenius_granulifer
+|
++-------Ramazzottius_oberhaeuseri
+|
++-----------------------------------------------------------Milnesium_tardigradum
+
+
+Consensus tree in newick format: 
+
+((((((((((Dactylobiotus_ambiguus:0.0000020715,Dactylobiotus_parthenogeneticus:0.0125943897)93:0.0147770216,Dactylobiotus_octavi:0.0000025049)60:0.0000024832,Dactylobiotus_selenicus:0.0521187498)54:0.0109056276,Dactylobiotus_ovimutans:0.0298139855)32:0.0049230437,Murrayon_pullari:0.0431376171)86:0.0157939326,Murrayon_dianeae:0.0960164633)87:0.0068923116,Adorybiotus_granulatus:0.0495550744)70:0.0025702338,Paramacrobiotus_richtersi:0.0857481504)95:0.0209782474,Grevenius_granulifer:0.1333015488)69:0.0159034680,Ramazzottius_oberhaeuseri:0.0436622131,Milnesium_tardigradum:0.2981841078);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 21:06:26 2026
+Total CPU time used: 4.885986 seconds (0h:0m:4s)
+Total wall-clock time used: 5.026769876 seconds (0h:0m:5s)
+

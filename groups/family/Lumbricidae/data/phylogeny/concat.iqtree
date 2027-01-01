@@ -1,0 +1,668 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 125 taxa with 9 partitions and 8236 total sites (57.5058% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	37	552	226	88	389	389	12S.fasta
+   2	DNA	44	443	191	102	285	285	16S.fasta
+   3	DNA	51	1791	185	51	1605	1605	18S.fasta
+   4	DNA	48	2573	418	161	2191	2191	28S.fasta
+   5	DNA	107	717	393	281	379	379	COI.fasta
+   6	DNA	41	612	312	236	331	331	COII.fasta
+   7	DNA	28	325	125	92	202	202	H3.fasta
+   8	DNA	42	493	221	58	340	340	ITS.fasta
+   9	DNA	70	730	390	333	351	351	ND1.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2+I+R2:12S.fasta,TIM2+F+R3:16S.fasta,TNe+I:18S.fasta,TIM2+R3:28S.fasta,GTR+F+I+R6:COI.fasta,TIM3+F+I+R4:COII.fasta,TPM2u+F+G4:H3.fasta,TIM3+I+R2:ITS.fasta,GTR+F+I+R5:ND1.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2+I+R2         -2860.754    5735.508 + 3.02e-314    5735.714 + 3.23e-314    5765.703 + 1.48e-323
+   2  TIM2+F+R3         -3379.805    6781.610 + 3.02e-314    6782.223 + 3.23e-314    6826.640 + 1.48e-323
+   3  TNe+I             -4056.891    8121.783 + 3.02e-314    8121.805 + 3.23e-314    8143.745 + 1.48e-323
+   4  TIM2+R3           -7986.521   15989.041 + 3.02e-314   15989.097 + 3.23e-314   16035.864 + 1.48e-323
+   5  GTR+F+I+R6       -24680.202   49400.404 + 3.02e-314   49401.611 + 3.23e-314   49491.905 + 1.48e-323
+   6  TIM3+F+I+R4       -9218.526   18465.052 + 3.02e-314   18465.756 + 3.23e-314   18526.886 + 1.48e-323
+   7  TPM2u+F+G4        -2738.350    5490.700 + 3.02e-314    5491.053 + 3.23e-314    5517.187 + 1.48e-323
+   8  TIM3+I+R2         -2700.071    5414.143 + 3.02e-314    5414.374 + 3.23e-314    5443.546 + 1.48e-323
+   9  GTR+F+I+R5       -18536.799   37109.599 + 3.02e-314   37110.561 + 3.23e-314   37192.273 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F+I+R2    0.2677  TIM2{5.30303,9.11596,20.724}+F{0.281191,0.238614,0.225641,0.254554}+I{0.551468}+R2{0.341669,0.885711,0.106863,6.52594}
+   2  TIM2+F+R3      0.2630  TIM2{6.43718,13.67,34.5361}+F{0.312041,0.213987,0.215333,0.258639}+R3{0.702746,0.0526607,0.231601,1.59816,0.0656535,9.03009}
+   3  TNe+I          0.0186  TNe{1.14874,4.00508}+FQ+I{0.799804}
+   4  TIM2+F+R3      0.0573  TIM2{0.719141,0.926915,3.21019}+F{0.213652,0.274671,0.314712,0.196964}+R3{0.881058,0.279602,0.105943,3.95686,0.0129993,25.7287}
+   5  GTR+F+I+R6     4.8125  GTR{0.8207,4.75245,3.84594,0.212541,65.8691}+F{0.260986,0.233877,0.186965,0.318171}+I{0.506271}+R6{0.0950447,0.0731411,0.0750735,0.240925,0.0944288,0.502122,0.0542558,1.34919,0.056947,2.84321,0.11798,5.86909}
+   6  TIM3+F+I+R4    2.6028  TIM3{0.219087,17.6024,1.92682}+F{0.295124,0.171126,0.21764,0.31611}+I{0.469588}+R4{0.124491,0.0497739,0.223577,0.55503,0.105169,2.64971,0.0771743,7.65856}
+   7  TPM2u+F+G4     0.4703  TPM2u{1.67521,2.13028}+F{0.231693,0.309556,0.290528,0.168223}+G4{0.148525}
+   8  TIM3+F+I+R2    0.1436  TIM3{0.268266,0.515299,1.38865}+F{0.177276,0.296808,0.317927,0.207988}+I{0.458475}+R2{0.470652,0.817227,0.070873,8.68271}
+   9  GTR+F+I+R5     3.4572  GTR{2.7525,19.9538,5.50129,1.9854,100}+F{0.311124,0.210433,0.155569,0.322875}+I{0.377933}+R5{0.166777,0.0169652,0.103636,0.272281,0.169625,0.736746,0.106363,2.54692,0.075667,7.57376}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -75683.3157 (s.e. 1813.9932)
+Unconstrained log-likelihood (without tree): -34629.2408
+Number of free parameters (#branches + #model parameters): 351
+Akaike information criterion (AIC) score: 152068.6315
+Corrected Akaike information criterion (AICc) score: 152099.9739
+Bayesian information criterion (BIC) score: 154531.3423
+
+Marginal log-likelihood of the tree: -86341.2809
+Marginal Akaike information criterion (mAIC) score: 173384.5618
+
+Total tree length (sum of branch lengths): 19.3266
+Sum of internal branch lengths: 2.9224 (15.1210% of tree length)
+
+WARNING: 3 near-zero internal branches (<0.0001) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Tubifex_tubifex' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                 +--Allolobophora_chlorotica
+                              +--| (100)
+                              |  |        +--Aporrectodea_icterica
+                              |  |     +--| (96)
+                              |  |     |  +--Allolobophora_delitescens
+                              |  |  +--| (85)
+                              |  |  |  +--Aporrectodea_dubiosa
+                              |  +--| (100)
+                              |     +--Allolobophora_molleri
+                           +--| (55)
+                           |  +--Dendrobaena_cognettii
+                        +--| (46)
+                        |  |        +--Octodrilus_complanatus
+                        |  |     +--| (96)
+                        |  |     |  +--Healyella_boluana
+                        |  |  +--| (95)
+                        |  |  |  +--Octodrilus_transpadanus
+                        |  +--| (96)
+                        |     |        +--Octolasion_cyaneum
+                        |     |     +--| (99)
+                        |     |     |  |  +--Octolasion_lacteum
+                        |     |     |  +--| (95)
+                        |     |     |     +--Octolasion_tyrtaeum
+                        |     |  +--| (98)
+                        |     |  |  +--Lumbricus_baicalensis
+                        |     +--| (79)
+                        |        +--Octodriloides_kovacevici
+                     +--| (62)
+                     |  |        +--Allolobophora_robusta
+                     |  |     +--| (100)
+                     |  |     |  +--Allolobophora_sturanyi
+                     |  |  +--| (89)
+                     |  |  |  |              +--Gatesona_chaetophora
+                     |  |  |  |           +--| (100)
+                     |  |  |  |           |  +--Helodrilus_musicus
+                     |  |  |  |        +--| (99)
+                     |  |  |  |        |  +--Helodrilus_cortezi
+                     |  |  |  |     +--| (100)
+                     |  |  |  |     |  |  +--Gatesona_sausseyi
+                     |  |  |  |     |  +--| (100)
+                     |  |  |  |     |     +--Gatesona_transmatica
+                     |  |  |  |  +--| (86)
+                     |  |  |  |  |  |  +--Allolobophora_hrabei
+                     |  |  |  |  |  +--| (77)
+                     |  |  |  |  |     |  +--Allolobophora_zicsica
+                     |  |  |  |  |     +--| (77)
+                     |  |  |  |  |        +--Kritodrilus_calarensis
+                     |  |  |  +--| (93)
+                     |  |  |     |  +--Cataladrilus_monticola
+                     |  |  |     +--| (97)
+                     |  |  |        +--Zophoscolex_atlanticus
+                     |  +--| (50)
+                     |     |        +--Dendrobaena_alpina
+                     |     |     +--| (87)
+                     |     |     |  |     +--Dendrobaena_pentheri
+                     |     |     |  |  +--| (99)
+                     |     |     |  |  |  +--Dendrobaena_ressli
+                     |     |     |  +--| (89)
+                     |     |     |     |  +--Dendrobaena_fridericae
+                     |     |     |     +--| (100)
+                     |     |     |        +--Dendrobaena_persimilis
+                     |     |  +--| (95)
+                     |     |  |  |        +--Dendrobaena_hortensis
+                     |     |  |  |     +--| (99)
+                     |     |  |  |     |  +--Dendrobaena_veneta
+                     |     |  |  |  +--| (94)
+                     |     |  |  |  |  |  +--Dendrobaena_karacadagi
+                     |     |  |  |  |  +--| (100)
+                     |     |  |  |  |     +--Dendrobaena_pavliceki
+                     |     |  |  +--| (86)
+                     |     |  |     |  +--Healyella_mariae
+                     |     |  |     +--| (94)
+                     |     |  |        +--Healyella_zicsii
+                     |     +--| (88)
+                     |        |  +--Fitzingeria_platyura
+                     |        +--| (91)
+                     |           +--Dendrobaena_ganglbaueri
+                  +--| (86)
+                  |  |  +--Satchellius_madeirensis
+                  |  +**| (39)
+                  |     |        +-------Perionyx_excavatus
+                  |     |     +--| (100)
+                  |     |     |  +------------Polytoreutus_finni
+                  |     |  +--| (78)
+                  |     |  |  +--Aporrectodea_handlirschi
+                  |     +--| (71)
+                  |        +--Eisenia_balatonica
+               +--| (86)
+               |  |        +--Bimastos_eiseni
+               |  |     +--| (91)
+               |  |     |  |  +--Bimastos_schwerti
+               |  |     |  +--| (100)
+               |  |     |     |  +--Bimastos_magnum
+               |  |     |     +--| (100)
+               |  |     |        +--Bimastos_nanae
+               |  |  +--| (74)
+               |  |  |  |  +--Bimastos_rubidus
+               |  |  |  +--| (77)
+               |  |  |     +--Bimastos_welchi
+               |  +--| (100)
+               |     +--Bimastos_palustris
+            +--| (81)
+            |  |           +--Allolobophora_leoni
+            |  |        +--| (53)
+            |  |        |  |     +--Aporrectodea_caliginosa
+            |  |        |  |  +--| (100)
+            |  |        |  |  |  +--Aporrectodea_jassyensis
+            |  |        |  +--| (100)
+            |  |        |     +--Aporrectodea_longa
+            |  |     +--| (47)
+            |  |     |  |  +--Aporrectodea_limicola
+            |  |     |  +--| (52)
+            |  |     |     |  +--Aporrectodea_smaragdina
+            |  |     |     +--| (97)
+            |  |     |        |           +--Scherotheca_gigas
+            |  |     |        |        +--| (100)
+            |  |     |        |        |  +--Scherotheca_rhodana
+            |  |     |        |     +--| (84)
+            |  |     |        |     |  |              +--Scherotheca_savignyi
+            |  |     |        |     |  |           +--| (97)
+            |  |     |        |     |  |           |  |  +--Scherotheca_chicharia
+            |  |     |        |     |  |           |  +--| (98)
+            |  |     |        |     |  |           |     +--Scherotheca_occidentalis
+            |  |     |        |     |  |        +--| (84)
+            |  |     |        |     |  |        |  +--Scherotheca_nivicola
+            |  |     |        |     |  |     +--| (97)
+            |  |     |        |     |  |     |  |  +--Scherotheca_minor
+            |  |     |        |     |  |     |  +--| (82)
+            |  |     |        |     |  |     |     +--Scherotheca_thibauti
+            |  |     |        |     |  |  +--| (96)
+            |  |     |        |     |  |  |  |  +--Scherotheca_guipuzcoana
+            |  |     |        |     |  |  |  +--| (96)
+            |  |     |        |     |  |  |     +--Scherotheca_navarrensis
+            |  |     |        |     |  +--| (70)
+            |  |     |        |     |     +--Scherotheca_michaelseni
+            |  |     |        |  +--| (76)
+            |  |     |        |  |  |        +--Scherotheca_aquitania
+            |  |     |        |  |  |     +--| (77)
+            |  |     |        |  |  |     |  +--Scherotheca_dinoscolex
+            |  |     |        |  |  |  +**| (45)
+            |  |     |        |  |  |  |  |           +--Scherotheca_brevisella
+            |  |     |        |  |  |  |  |        +--| (94)
+            |  |     |        |  |  |  |  |        |  +--Scherotheca_targionii
+            |  |     |        |  |  |  |  |     +--| (84)
+            |  |     |        |  |  |  |  |     |  +--Eumenescolex_emiliae
+            |  |     |        |  |  |  |  |  +--| (90)
+            |  |     |        |  |  |  |  |  |  |  +--Scherotheca_rouxi
+            |  |     |        |  |  |  |  |  |  +--| (100)
+            |  |     |        |  |  |  |  |  |     +--Scherotheca_shuangae
+            |  |     |        |  |  |  |  +--| (91)
+            |  |     |        |  |  |  |     |  +--Scherotheca_pereli
+            |  |     |        |  |  |  |     +--| (90)
+            |  |     |        |  |  |  |        +--Scherotheca_sarae
+            |  |     |        |  |  +--| (74)
+            |  |     |        |  |     +--Scherotheca_provincialis
+            |  |     |        +--| (96)
+            |  |     |           |                 +--Scherotheca_corsicana
+            |  |     |           |              +--| (100)
+            |  |     |           |              |  +--Scherotheca_albomaculata
+            |  |     |           |           +--| (100)
+            |  |     |           |           |  +--Scherotheca_evae
+            |  |     |           |        +--| (80)
+            |  |     |           |        |  +--Scherotheca_aubrac
+            |  |     |           |     +--| (66)
+            |  |     |           |     |  +--Scherotheca_portonana
+            |  |     |           |  +--| (76)
+            |  |     |           |  |  |  +--Scherotheca_dugesi
+            |  |     |           |  |  +--| (96)
+            |  |     |           |  |     +**Scherotheca_sanaryensis
+            |  |     |           +--| (74)
+            |  |     |              +--Scherotheca_orbiensis
+            |  |  +--| (16)
+            |  |  |  |     +--Aporrectodea_rosea
+            |  |  |  |  +--| (99)
+            |  |  |  |  |  +--Eisenia_nordenskioldi
+            |  |  |  +--| (25)
+            |  |  |     +--Aporrectodea_cupulifera
+            |  +--| (81)
+            |     |                    +--Imetescolex_patriarchalis
+            |     |                 +--| (99)
+            |     |                 |  +--Imetescolex_movilensis
+            |     |              +--| (100)
+            |     |              |  |  +--Helodrilus_mozsaryorum
+            |     |              |  +--| (100)
+            |     |              |     +--Imetescolex_orientalis
+            |     |           +--| (84)
+            |     |           |  +--Proctodrilus_tuberculatus
+            |     |        +--| (29)
+            |     |        |  |  +--Helodrilus_oculatus
+            |     |        |  +--| (90)
+            |     |        |     +--Murchieona_minuscula
+            |     |     +**| (40)
+            |     |     |  +--Helodrilus_cernosvitovianus
+            |     |  +--| (44)
+            |     |  |  +--Aporrectodea_georgii
+            |     +--| (18)
+            |        |  +--Eiseniella_neapolitana
+            |        +--| (53)
+            |           |  +--Flabellodrilus_bartolii
+            |           +--| (100)
+            |              +--Flabellodrilus_luberonensis
+         +--| (89)
+         |  |        +--Lumbricus_castaneus
+         |  |     +--| (99)
+         |  |     |  +--Lumbricus_rubellus
+         |  |  +--| (100)
+         |  |  |  |              +--Lumbricus_terrestris
+         |  |  |  |           +--| (98)
+         |  |  |  |           |  +--Lumbricus_herculeus
+         |  |  |  |        +--| (98)
+         |  |  |  |        |  +--Lumbricus_festivus
+         |  |  |  |     +--| (93)
+         |  |  |  |     |  |  +--Lumbricus_friendi
+         |  |  |  |     |  +--| (93)
+         |  |  |  |     |     +--Lumbricus_bouchei
+         |  |  |  |  +--| (60)
+         |  |  |  |  |  |  +--Lumbricus_polyphemus
+         |  |  |  |  |  +--| (95)
+         |  |  |  |  |     +--Lumbricus_badensis
+         |  |  |  +--| (94)
+         |  |  |     +--Lumbricus_meliboeus
+         |  +--| (77)
+         |     +--Satchellius_mammalis
+      +--| (72)
+      |  |           +--Eisenia_fetida
+      |  |        +--| (100)
+      |  |        |  +--Eisenia_spelaea
+      |  |     +--| (100)
+      |  |     |  +--Eisenia_andrei
+      |  |  +--| (99)
+      |  |  |  +--Eisenia_lucens
+      |  +--| (99)
+      |     +--Eisenia_japonica
+   +--| (76)
+   |  |     +--Dendrobaena_byblica
+   |  |  +--| (93)
+   |  |  |  +--Eophila_tellinii
+   |  +--| (83)
+   |     +--Eiseniella_tetraedra
++--| (76)
+|  +--Dendrobaena_pygmaea
+|
+|  +--Dendrobaena_attemsi
++--| (94)
+|  |  +--Dendrobaena_octaedra
+|  +--| (100)
+|     +--Dendrobaena_illyrica
+|
++-----------------------------------------------------------Tubifex_tubifex
+
+Tree in newick format:
+
+((((((((((((Allolobophora_chlorotica:0.1165098843,(((Aporrectodea_icterica:0.0771417250,Allolobophora_delitescens:0.1052018387)96:0.0163967199,Aporrectodea_dubiosa:0.0790681359)85:0.0110056177,Allolobophora_molleri:0.0760759173)100:0.0207768559)100:0.0197851017,Dendrobaena_cognettii:0.1720399909)55:0.0153099436,(((Octodrilus_complanatus:0.0843686159,Healyella_boluana:0.1164321833)96:0.0309290575,Octodrilus_transpadanus:0.1151435433)95:0.0270893717,(((Octolasion_cyaneum:0.0654592104,(Octolasion_lacteum:0.0331759365,Octolasion_tyrtaeum:0.0282142024)95:0.0256486703)99:0.0275100259,Lumbricus_baicalensis:0.1433997244)98:0.0578305580,Octodriloides_kovacevici:0.1759571507)79:0.0046490807)96:0.0282673585)46:0.0117626524,(((Allolobophora_robusta:0.0966758599,Allolobophora_sturanyi:0.1089407247)100:0.0761912597,(((((Gatesona_chaetophora:0.0161843129,Helodrilus_musicus:0.0565104319)100:0.0266522427,Helodrilus_cortezi:0.1619867762)99:0.0509165139,(Gatesona_sausseyi:0.0329596969,Gatesona_transmatica:0.0241117992)100:0.0403354351)100:0.0858280396,(Allolobophora_hrabei:0.2041825158,(Allolobophora_zicsica:0.1120156244,Kritodrilus_calarensis:0.1477247975)77:0.0050992857)77:0.0132075472)86:0.0069263489,(Cataladrilus_monticola:0.1489467467,Zophoscolex_atlanticus:0.1705853184)97:0.0309696117)93:0.0105859858)89:0.0205520200,(((Dendrobaena_alpina:0.1801281465,((Dendrobaena_pentheri:0.1032138290,Dendrobaena_ressli:0.1273422002)99:0.0190014992,(Dendrobaena_fridericae:0.0772749101,Dendrobaena_persimilis:0.0818722544)100:0.0421989222)89:0.0317120106)87:0.0081553728,(((Dendrobaena_hortensis:0.1137409620,Dendrobaena_veneta:0.0987866593)99:0.0191072446,(Dendrobaena_karacadagi:0.0668880207,Dendrobaena_pavliceki:0.0578026243)100:0.0552978086)94:0.0208643125,(Healyella_mariae:0.1299871924,Healyella_zicsii:0.0930265281)94:0.0185606737)86:0.0166494582)95:0.0387214818,(Fitzingeria_platyura:0.1169337999,Dendrobaena_ganglbaueri:0.1670122233)91:0.0343298759)88:0.0238939133)50:0.0039024313)62:0.0065212769,(Satchellius_madeirensis:0.1928348959,(((Perionyx_excavatus:0.5553716790,Polytoreutus_finni:0.9060577604)100:0.0995377242,Aporrectodea_handlirschi:0.0004816870)78:0.1513800575,Eisenia_balatonica:0.1535104219)71:0.0204630123)39:0.0000022298)86:0.0043448878,(((Bimastos_eiseni:0.0986839375,(Bimastos_schwerti:0.1143695954,(Bimastos_magnum:0.0897975927,Bimastos_nanae:0.0533297188)100:0.0372686985)100:0.0321047172)91:0.0098477177,(Bimastos_rubidus:0.0941548277,Bimastos_welchi:0.0887832327)77:0.0165192587)74:0.0080086227,Bimastos_palustris:0.1213944598)100:0.0514165421)86:0.0046291096,((((Allolobophora_leoni:0.0938195050,((Aporrectodea_caliginosa:0.0578863418,Aporrectodea_jassyensis:0.0838393623)100:0.0483142956,Aporrectodea_longa:0.1213215441)100:0.0301476511)53:0.0118201751,(Aporrectodea_limicola:0.1244576721,(Aporrectodea_smaragdina:0.1141272983,((((Scherotheca_gigas:0.0014017471,Scherotheca_rhodana:0.0024291376)100:0.0790341839,(((((Scherotheca_savignyi:0.0521978104,(Scherotheca_chicharia:0.0424576716,Scherotheca_occidentalis:0.0354330319)98:0.0122817334)97:0.0118676285,Scherotheca_nivicola:0.0600904649)84:0.0045873018,(Scherotheca_minor:0.0627014964,Scherotheca_thibauti:0.0683457529)82:0.0081706185)97:0.0104469027,(Scherotheca_guipuzcoana:0.0757781370,Scherotheca_navarrensis:0.0812479986)96:0.0179327886)96:0.0076816913,Scherotheca_michaelseni:0.0697350756)70:0.0086542395)84:0.0064181142,(((Scherotheca_aquitania:0.0851312495,Scherotheca_dinoscolex:0.0714915523)77:0.0150098474,((((Scherotheca_brevisella:0.0899767109,Scherotheca_targionii:0.0761079805)94:0.0089203153,Eumenescolex_emiliae:0.0680684760)84:0.0064584385,(Scherotheca_rouxi:0.0435658703,Scherotheca_shuangae:0.0281356833)100:0.0481862025)90:0.0057582831,(Scherotheca_pereli:0.0700875581,Scherotheca_sarae:0.0719731820)90:0.0089041816)91:0.0073557501)45:0.0000027380,Scherotheca_provincialis:0.0862931591)74:0.0119651290)76:0.0112550691,((((((Scherotheca_corsicana:0.0012071207,Scherotheca_albomaculata:0.0001374608)100:0.0349018094,Scherotheca_evae:0.0910044535)100:0.0226048025,Scherotheca_aubrac:0.1035897017)80:0.0169256409,Scherotheca_portonana:0.0901867736)66:0.0027710208,(Scherotheca_dugesi:0.0003441741,Scherotheca_sanaryensis:0.0000010135)96:0.0555553293)76:0.0126631850,Scherotheca_orbiensis:0.0690069772)74:0.0117402449)96:0.0203731882)97:0.0095575560)52:0.0087664625)47:0.0145788305,((Aporrectodea_rosea:0.0852942142,Eisenia_nordenskioldi:0.1210051558)99:0.0528653217,Aporrectodea_cupulifera:0.1257861410)25:0.0122884929)16:0.0046278288,(((((((Imetescolex_patriarchalis:0.0685190218,Imetescolex_movilensis:0.0344518535)99:0.0071643929,(Helodrilus_mozsaryorum:0.0713512569,Imetescolex_orientalis:0.0764082380)100:0.0239512016)100:0.0313295656,Proctodrilus_tuberculatus:0.1143249820)84:0.0066467686,(Helodrilus_oculatus:0.1016563887,Murchieona_minuscula:0.1128153044)90:0.0202446997)29:0.0046185424,Helodrilus_cernosvitovianus:0.1348504801)40:0.0000026084,Aporrectodea_georgii:0.1128655782)44:0.0147348356,(Eiseniella_neapolitana:0.1610914621,(Flabellodrilus_bartolii:0.0524496587,Flabellodrilus_luberonensis:0.0374516621)100:0.0573409806)53:0.0265920760)18:0.0049038592)81:0.0091960773)81:0.0095883002,(((Lumbricus_castaneus:0.0748965028,Lumbricus_rubellus:0.0722325938)99:0.0260726237,(((((Lumbricus_terrestris:0.0493822732,Lumbricus_herculeus:0.0655438358)98:0.0141560388,Lumbricus_festivus:0.0790860786)98:0.0136509863,(Lumbricus_friendi:0.0652676679,Lumbricus_bouchei:0.0878469759)93:0.0247248126)93:0.0214239039,(Lumbricus_polyphemus:0.0727283827,Lumbricus_badensis:0.1429815182)95:0.0099885928)60:0.0084033183,Lumbricus_meliboeus:0.1084972525)94:0.0189723995)100:0.0814631629,Satchellius_mammalis:0.1757410089)77:0.0049078982)89:0.0200364734,((((Eisenia_fetida:0.0535833532,Eisenia_spelaea:0.0602107126)100:0.0318025682,Eisenia_andrei:0.0642544018)100:0.0400430828,Eisenia_lucens:0.1381990538)99:0.0158683277,Eisenia_japonica:0.1153117271)99:0.0277809698)72:0.0112504160,((Dendrobaena_byblica:0.1822611607,Eophila_tellinii:0.0928142284)93:0.0255255172,Eiseniella_tetraedra:0.2405205335)83:0.0211214714)76:0.0114989127,Dendrobaena_pygmaea:0.1915169110)76:0.0488620996,(Dendrobaena_attemsi:0.1214862234,(Dendrobaena_octaedra:0.0151498211,Dendrobaena_illyrica:0.0274765585)100:0.0969182694)94:0.0315335988,Tubifex_tubifex:3.9515031713);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -75683.773351
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                 +--Allolobophora_chlorotica
+                              +--| (100)
+                              |  |        +--Aporrectodea_icterica
+                              |  |     +--| (96)
+                              |  |     |  +--Allolobophora_delitescens
+                              |  |  +--| (85)
+                              |  |  |  +--Aporrectodea_dubiosa
+                              |  +--| (100)
+                              |     +--Allolobophora_molleri
+                           +--| (55)
+                           |  +--Dendrobaena_cognettii
+                        +--| (46)
+                        |  |        +--Octodrilus_complanatus
+                        |  |     +--| (96)
+                        |  |     |  +--Healyella_boluana
+                        |  |  +--| (95)
+                        |  |  |  +--Octodrilus_transpadanus
+                        |  +--| (96)
+                        |     |        +--Octolasion_cyaneum
+                        |     |     +--| (99)
+                        |     |     |  |  +--Octolasion_lacteum
+                        |     |     |  +--| (95)
+                        |     |     |     +--Octolasion_tyrtaeum
+                        |     |  +--| (98)
+                        |     |  |  +--Lumbricus_baicalensis
+                        |     +--| (79)
+                        |        +--Octodriloides_kovacevici
+                     +--| (62)
+                     |  |        +--Allolobophora_robusta
+                     |  |     +--| (100)
+                     |  |     |  +--Allolobophora_sturanyi
+                     |  |  +--| (89)
+                     |  |  |  |              +--Gatesona_chaetophora
+                     |  |  |  |           +--| (100)
+                     |  |  |  |           |  +--Helodrilus_musicus
+                     |  |  |  |        +--| (99)
+                     |  |  |  |        |  +--Helodrilus_cortezi
+                     |  |  |  |     +--| (100)
+                     |  |  |  |     |  |  +--Gatesona_sausseyi
+                     |  |  |  |     |  +--| (100)
+                     |  |  |  |     |     +--Gatesona_transmatica
+                     |  |  |  |  +--| (86)
+                     |  |  |  |  |  |  +--Allolobophora_hrabei
+                     |  |  |  |  |  +--| (77)
+                     |  |  |  |  |     |  +--Allolobophora_zicsica
+                     |  |  |  |  |     +--| (77)
+                     |  |  |  |  |        +--Kritodrilus_calarensis
+                     |  |  |  +--| (93)
+                     |  |  |     |  +--Cataladrilus_monticola
+                     |  |  |     +--| (97)
+                     |  |  |        +--Zophoscolex_atlanticus
+                     |  +--| (50)
+                     |     |        +--Dendrobaena_alpina
+                     |     |     +--| (87)
+                     |     |     |  |     +--Dendrobaena_pentheri
+                     |     |     |  |  +--| (99)
+                     |     |     |  |  |  +--Dendrobaena_ressli
+                     |     |     |  +--| (89)
+                     |     |     |     |  +--Dendrobaena_fridericae
+                     |     |     |     +--| (100)
+                     |     |     |        +--Dendrobaena_persimilis
+                     |     |  +--| (95)
+                     |     |  |  |        +--Dendrobaena_hortensis
+                     |     |  |  |     +--| (99)
+                     |     |  |  |     |  +--Dendrobaena_veneta
+                     |     |  |  |  +--| (94)
+                     |     |  |  |  |  |  +--Dendrobaena_karacadagi
+                     |     |  |  |  |  +--| (100)
+                     |     |  |  |  |     +--Dendrobaena_pavliceki
+                     |     |  |  +--| (86)
+                     |     |  |     |  +--Healyella_mariae
+                     |     |  |     +--| (94)
+                     |     |  |        +--Healyella_zicsii
+                     |     +--| (88)
+                     |        |  +--Fitzingeria_platyura
+                     |        +--| (91)
+                     |           +--Dendrobaena_ganglbaueri
+                  +--| (86)
+                  |  |  +--Satchellius_madeirensis
+                  |  +--| (39)
+                  |     |        +-------Perionyx_excavatus
+                  |     |     +--| (100)
+                  |     |     |  +------------Polytoreutus_finni
+                  |     |  +--| (78)
+                  |     |  |  +--Aporrectodea_handlirschi
+                  |     +--| (71)
+                  |        +--Eisenia_balatonica
+               +--| (86)
+               |  |        +--Bimastos_eiseni
+               |  |     +--| (91)
+               |  |     |  |  +--Bimastos_schwerti
+               |  |     |  +--| (100)
+               |  |     |     |  +--Bimastos_magnum
+               |  |     |     +--| (100)
+               |  |     |        +--Bimastos_nanae
+               |  |  +--| (74)
+               |  |  |  |  +--Bimastos_rubidus
+               |  |  |  +--| (77)
+               |  |  |     +--Bimastos_welchi
+               |  +--| (100)
+               |     +--Bimastos_palustris
+            +--| (81)
+            |  |           +--Allolobophora_leoni
+            |  |        +--| (53)
+            |  |        |  |     +--Aporrectodea_caliginosa
+            |  |        |  |  +--| (100)
+            |  |        |  |  |  +--Aporrectodea_jassyensis
+            |  |        |  +--| (100)
+            |  |        |     +--Aporrectodea_longa
+            |  |     +--| (47)
+            |  |     |  |  +--Aporrectodea_limicola
+            |  |     |  +--| (52)
+            |  |     |     |  +--Aporrectodea_smaragdina
+            |  |     |     +--| (97)
+            |  |     |        |           +--Scherotheca_gigas
+            |  |     |        |        +--| (100)
+            |  |     |        |        |  +--Scherotheca_rhodana
+            |  |     |        |     +--| (84)
+            |  |     |        |     |  |              +--Scherotheca_savignyi
+            |  |     |        |     |  |           +--| (97)
+            |  |     |        |     |  |           |  |  +--Scherotheca_chicharia
+            |  |     |        |     |  |           |  +--| (98)
+            |  |     |        |     |  |           |     +--Scherotheca_occidentalis
+            |  |     |        |     |  |        +--| (84)
+            |  |     |        |     |  |        |  +--Scherotheca_nivicola
+            |  |     |        |     |  |     +--| (97)
+            |  |     |        |     |  |     |  |  +--Scherotheca_minor
+            |  |     |        |     |  |     |  +--| (82)
+            |  |     |        |     |  |     |     +--Scherotheca_thibauti
+            |  |     |        |     |  |  +--| (96)
+            |  |     |        |     |  |  |  |  +--Scherotheca_guipuzcoana
+            |  |     |        |     |  |  |  +--| (96)
+            |  |     |        |     |  |  |     +--Scherotheca_navarrensis
+            |  |     |        |     |  +--| (70)
+            |  |     |        |     |     +--Scherotheca_michaelseni
+            |  |     |        |  +--| (76)
+            |  |     |        |  |  |        +--Scherotheca_aquitania
+            |  |     |        |  |  |     +--| (77)
+            |  |     |        |  |  |     |  +--Scherotheca_dinoscolex
+            |  |     |        |  |  |  +--| (45)
+            |  |     |        |  |  |  |  |           +--Scherotheca_brevisella
+            |  |     |        |  |  |  |  |        +--| (94)
+            |  |     |        |  |  |  |  |        |  +--Scherotheca_targionii
+            |  |     |        |  |  |  |  |     +--| (84)
+            |  |     |        |  |  |  |  |     |  +--Eumenescolex_emiliae
+            |  |     |        |  |  |  |  |  +--| (90)
+            |  |     |        |  |  |  |  |  |  |  +--Scherotheca_rouxi
+            |  |     |        |  |  |  |  |  |  +--| (100)
+            |  |     |        |  |  |  |  |  |     +--Scherotheca_shuangae
+            |  |     |        |  |  |  |  +--| (91)
+            |  |     |        |  |  |  |     |  +--Scherotheca_pereli
+            |  |     |        |  |  |  |     +--| (90)
+            |  |     |        |  |  |  |        +--Scherotheca_sarae
+            |  |     |        |  |  +--| (74)
+            |  |     |        |  |     +--Scherotheca_provincialis
+            |  |     |        +--| (96)
+            |  |     |           |                 +--Scherotheca_corsicana
+            |  |     |           |              +--| (100)
+            |  |     |           |              |  +--Scherotheca_albomaculata
+            |  |     |           |           +--| (100)
+            |  |     |           |           |  +--Scherotheca_evae
+            |  |     |           |        +--| (80)
+            |  |     |           |        |  +--Scherotheca_aubrac
+            |  |     |           |     +--| (66)
+            |  |     |           |     |  +--Scherotheca_portonana
+            |  |     |           |  +--| (76)
+            |  |     |           |  |  |  +--Scherotheca_dugesi
+            |  |     |           |  |  +--| (96)
+            |  |     |           |  |     +--Scherotheca_sanaryensis
+            |  |     |           +--| (74)
+            |  |     |              +--Scherotheca_orbiensis
+            |  |  +--| (20)
+            |  |  |  |  +--Aporrectodea_rosea
+            |  |  |  +--| (99)
+            |  |  |     +--Eisenia_nordenskioldi
+            |  +--| (81)
+            |     |                       +--Imetescolex_patriarchalis
+            |     |                    +--| (99)
+            |     |                    |  +--Imetescolex_movilensis
+            |     |                 +--| (100)
+            |     |                 |  |  +--Helodrilus_mozsaryorum
+            |     |                 |  +--| (100)
+            |     |                 |     +--Imetescolex_orientalis
+            |     |              +--| (84)
+            |     |              |  +--Proctodrilus_tuberculatus
+            |     |           +--| (29)
+            |     |           |  |  +--Helodrilus_oculatus
+            |     |           |  +--| (90)
+            |     |           |     +--Murchieona_minuscula
+            |     |        +--| (40)
+            |     |        |  +--Helodrilus_cernosvitovianus
+            |     |     +--| (44)
+            |     |     |  +--Aporrectodea_georgii
+            |     |  +--| (20)
+            |     |  |  +--Aporrectodea_cupulifera
+            |     +--| (30)
+            |        |  +--Eiseniella_neapolitana
+            |        +--| (53)
+            |           |  +--Flabellodrilus_bartolii
+            |           +--| (100)
+            |              +--Flabellodrilus_luberonensis
+         +--| (89)
+         |  |        +--Lumbricus_castaneus
+         |  |     +--| (99)
+         |  |     |  +--Lumbricus_rubellus
+         |  |  +--| (100)
+         |  |  |  |              +--Lumbricus_terrestris
+         |  |  |  |           +--| (98)
+         |  |  |  |           |  +--Lumbricus_herculeus
+         |  |  |  |        +--| (98)
+         |  |  |  |        |  +--Lumbricus_festivus
+         |  |  |  |     +--| (93)
+         |  |  |  |     |  |  +--Lumbricus_friendi
+         |  |  |  |     |  +--| (93)
+         |  |  |  |     |     +--Lumbricus_bouchei
+         |  |  |  |  +--| (60)
+         |  |  |  |  |  |  +--Lumbricus_polyphemus
+         |  |  |  |  |  +--| (95)
+         |  |  |  |  |     +--Lumbricus_badensis
+         |  |  |  +--| (94)
+         |  |  |     +--Lumbricus_meliboeus
+         |  +--| (77)
+         |     +--Satchellius_mammalis
+      +--| (72)
+      |  |           +--Eisenia_fetida
+      |  |        +--| (100)
+      |  |        |  +--Eisenia_spelaea
+      |  |     +--| (100)
+      |  |     |  +--Eisenia_andrei
+      |  |  +--| (99)
+      |  |  |  +--Eisenia_lucens
+      |  +--| (99)
+      |     +--Eisenia_japonica
+   +--| (76)
+   |  |     +--Dendrobaena_byblica
+   |  |  +--| (93)
+   |  |  |  +--Eophila_tellinii
+   |  +--| (83)
+   |     +--Eiseniella_tetraedra
++--| (76)
+|  +--Dendrobaena_pygmaea
+|
+|  +--Dendrobaena_attemsi
++--| (94)
+|  |  +--Dendrobaena_octaedra
+|  +--| (100)
+|     +--Dendrobaena_illyrica
+|
++-----------------------------------------------------------Tubifex_tubifex
+
+
+Consensus tree in newick format: 
+
+((((((((((((Allolobophora_chlorotica:0.1165870536,(((Aporrectodea_icterica:0.0771239317,Allolobophora_delitescens:0.1052212888)96:0.0163687182,Aporrectodea_dubiosa:0.0791171566)85:0.0110753501,Allolobophora_molleri:0.0762815927)100:0.0206496136)100:0.0199394671,Dendrobaena_cognettii:0.1719515480)55:0.0151555382,(((Octodrilus_complanatus:0.0845007386,Healyella_boluana:0.1164300159)96:0.0308749453,Octodrilus_transpadanus:0.1152117129)95:0.0271057292,(((Octolasion_cyaneum:0.0655299809,(Octolasion_lacteum:0.0332056588,Octolasion_tyrtaeum:0.0281994064)95:0.0255891542)99:0.0271752350,Lumbricus_baicalensis:0.1436680194)98:0.0585251974,Octodriloides_kovacevici:0.1761335896)79:0.0044283503)96:0.0282433866)46:0.0117907479,(((Allolobophora_robusta:0.0966859367,Allolobophora_sturanyi:0.1090043803)100:0.0762496772,(((((Gatesona_chaetophora:0.0162096474,Helodrilus_musicus:0.0565361369)100:0.0266281166,Helodrilus_cortezi:0.1620328575)99:0.0508684246,(Gatesona_sausseyi:0.0329568307,Gatesona_transmatica:0.0241489783)100:0.0404361075)100:0.0859341124,(Allolobophora_hrabei:0.2043026846,(Allolobophora_zicsica:0.1120104647,Kritodrilus_calarensis:0.1476838315)77:0.0050872788)77:0.0131975463)86:0.0069214150,(Cataladrilus_monticola:0.1488829678,Zophoscolex_atlanticus:0.1706546371)97:0.0309894949)93:0.0105898370)89:0.0205929220,(((Dendrobaena_alpina:0.1802119284,((Dendrobaena_pentheri:0.1033997795,Dendrobaena_ressli:0.1274505961)99:0.0190047875,(Dendrobaena_fridericae:0.0774230856,Dendrobaena_persimilis:0.0818431396)100:0.0423591734)89:0.0314879076)87:0.0083072700,(((Dendrobaena_hortensis:0.1138304736,Dendrobaena_veneta:0.0988091158)99:0.0190814170,(Dendrobaena_karacadagi:0.0668621096,Dendrobaena_pavliceki:0.0578882259)100:0.0552378151)94:0.0209416285,(Healyella_mariae:0.1299818967,Healyella_zicsii:0.0931489877)94:0.0184963270)86:0.0166319528)95:0.0387022650,(Fitzingeria_platyura:0.1168259179,Dendrobaena_ganglbaueri:0.1672229616)91:0.0344895504)88:0.0238412303)50:0.0038236236)62:0.0064625818,(Satchellius_madeirensis:0.1929309271,(((Perionyx_excavatus:0.5554597376,Polytoreutus_finni:0.9062510682)100:0.0997013592,Aporrectodea_handlirschi:0.0005219968)78:0.1512334374,Eisenia_balatonica:0.1535382833)71:0.0206023555)39:0.0000028013)86:0.0042876225,(((Bimastos_eiseni:0.0988382734,(Bimastos_schwerti:0.1144904211,(Bimastos_magnum:0.0896756598,Bimastos_nanae:0.0536233679)100:0.0372624472)100:0.0319809913)91:0.0098679594,(Bimastos_rubidus:0.0941486470,Bimastos_welchi:0.0887971205)77:0.0165089400)74:0.0079280013,Bimastos_palustris:0.1214340134)100:0.0514870607)86:0.0046319529,((((Allolobophora_leoni:0.0939956183,((Aporrectodea_caliginosa:0.0580665139,Aporrectodea_jassyensis:0.0837423758)100:0.0480290518,Aporrectodea_longa:0.1215312906)100:0.0299629782)53:0.0117270972,(Aporrectodea_limicola:0.1243257969,(Aporrectodea_smaragdina:0.1134690458,((((Scherotheca_gigas:0.0013840757,Scherotheca_rhodana:0.0024482257)100:0.0790218809,(((((Scherotheca_savignyi:0.0522795671,(Scherotheca_chicharia:0.0424857666,Scherotheca_occidentalis:0.0354619096)98:0.0122815211)97:0.0118292004,Scherotheca_nivicola:0.0601602206)84:0.0045777128,(Scherotheca_minor:0.0627860027,Scherotheca_thibauti:0.0683947275)82:0.0082091977)97:0.0104344227,(Scherotheca_guipuzcoana:0.0758598104,Scherotheca_navarrensis:0.0814568535)96:0.0178944338)96:0.0077383841,Scherotheca_michaelseni:0.0697093422)70:0.0086888374)84:0.0063160555,(((Scherotheca_aquitania:0.0851945145,Scherotheca_dinoscolex:0.0715441708)77:0.0149940237,((((Scherotheca_brevisella:0.0899457740,Scherotheca_targionii:0.0760567975)94:0.0093722796,Eumenescolex_emiliae:0.0681870188)84:0.0059818390,(Scherotheca_rouxi:0.0436721772,Scherotheca_shuangae:0.0280265865)100:0.0481314352)90:0.0059590034,(Scherotheca_pereli:0.0700823211,Scherotheca_sarae:0.0720697232)90:0.0088318032)91:0.0073805551)45:0.0000028259,Scherotheca_provincialis:0.0863619529)74:0.0119407066)76:0.0114564398,((((((Scherotheca_corsicana:0.0011863522,Scherotheca_albomaculata:0.0001571134)100:0.0350886659,Scherotheca_evae:0.0909479643)100:0.0226468323,Scherotheca_aubrac:0.1038830399)80:0.0161598586,Scherotheca_portonana:0.0900653434)66:0.0035485537,(Scherotheca_dugesi:0.0003444104,Scherotheca_sanaryensis:0.0000023636)96:0.0556170809)76:0.0124570541,Scherotheca_orbiensis:0.0689745724)74:0.0116681975)96:0.0202358518)97:0.0099678309)52:0.0089627704)47:0.0152276279,(Aporrectodea_rosea:0.0881736746,Eisenia_nordenskioldi:0.1206280975)99:0.0620003319)20:0.0035043002,((((((((Imetescolex_patriarchalis:0.0676810523,Imetescolex_movilensis:0.0345583354)99:0.0071059723,(Helodrilus_mozsaryorum:0.0716069580,Imetescolex_orientalis:0.0763307846)100:0.0244182916)100:0.0306928723,Proctodrilus_tuberculatus:0.1150204040)84:0.0064730487,(Helodrilus_oculatus:0.1027141008,Murchieona_minuscula:0.1102885087)90:0.0203806759)29:0.0048326170,Helodrilus_cernosvitovianus:0.1345563859)40:0.0000029597,Aporrectodea_georgii:0.1128068221)44:0.0045287802,Aporrectodea_cupulifera:0.1325734770)20:0.0094581207,(Eiseniella_neapolitana:0.1615580244,(Flabellodrilus_bartolii:0.0522071093,Flabellodrilus_luberonensis:0.0376478744)100:0.0568827930)53:0.0265323681)30:0.0072667970)81:0.0087961732)81:0.0095936423,(((Lumbricus_castaneus:0.0749210272,Lumbricus_rubellus:0.0722513172)99:0.0260866591,(((((Lumbricus_terrestris:0.0493795492,Lumbricus_herculeus:0.0655981181)98:0.0141651432,Lumbricus_festivus:0.0791697602)98:0.0136659634,(Lumbricus_friendi:0.0652754312,Lumbricus_bouchei:0.0878823295)93:0.0246846743)93:0.0214712886,(Lumbricus_polyphemus:0.0729874594,Lumbricus_badensis:0.1430122213)95:0.0097202254)60:0.0083487390,Lumbricus_meliboeus:0.1087181767)94:0.0189876158)100:0.0813921838,Satchellius_mammalis:0.1760702796)77:0.0049178035)89:0.0201603927,((((Eisenia_fetida:0.0536823950,Eisenia_spelaea:0.0602316871)100:0.0318565181,Eisenia_andrei:0.0642311621)100:0.0401798291,Eisenia_lucens:0.1381235735)99:0.0157848916,Eisenia_japonica:0.1159753117)99:0.0276439591)72:0.0113138380,((Dendrobaena_byblica:0.1820772200,Eophila_tellinii:0.0931522035)93:0.0258649333,Eiseniella_tetraedra:0.2404683049)83:0.0211824184)76:0.0114943859,Dendrobaena_pygmaea:0.1917532973)76:0.0506884927,(Dendrobaena_attemsi:0.1214112423,(Dendrobaena_octaedra:0.0151640013,Dendrobaena_illyrica:0.0274862969)100:0.0969425187)94:0.0299098992,Tubifex_tubifex:3.9524084012);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 20:53:35 2026
+Total CPU time used: 854.609583 seconds (0h:14m:14s)
+Total wall-clock time used: 868.1166701 seconds (0h:14m:28s)
+

@@ -1,0 +1,302 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 38 taxa with 3 partitions and 2436 total sites (35.7705% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	19	399	159	145	175	175	16S.fasta
+   2	DNA	31	628	311	224	354	354	COI.fasta
+   3	DNA	23	1409	648	361	794	794	RAG1.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM2u+R2:16S.fasta,TIM+F+I+G4:COI.fasta,TN+F+G4:RAG1.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM2u+R2          -2106.809    4223.618 + 3.03e-314    4223.771 + 3.23e-314    4243.563 + 1.48e-323
+   2  TIM+F+I+G4        -7076.991   14171.982 + 3.03e-314   14172.273 + 3.23e-314   14211.965 + 1.48e-323
+   3  TN+F+G4           -8230.298   16474.596 + 3.03e-314   16474.676 + 3.23e-314   16511.350 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM2u+F+R2     0.3340  TPM2u{1.79293,4.31554}+F{0.247622,0.261074,0.254416,0.236888}+R2{0.920061,0.680594,0.0799388,4.67623}
+   2  TIM+F+I+G4     2.9271  TIM{6.44934,0.385483,9.70339}+F{0.237955,0.301546,0.192173,0.268326}+I{0.515235}+G4{0.501285}
+   3  TN+F+G4        0.3297  TN{3.12909,4.43532}+F{0.24732,0.247889,0.285881,0.21891}+G4{0.354272}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -17394.6760 (s.e. 403.5655)
+Unconstrained log-likelihood (without tree): -12376.2574
+Number of free parameters (#branches + #model parameters): 96
+Akaike information criterion (AIC) score: 34981.3520
+Corrected Akaike information criterion (AICc) score: 34989.3144
+Bayesian information criterion (BIC) score: 35537.9708
+
+Marginal log-likelihood of the tree: -19405.5527
+Marginal Akaike information criterion (mAIC) score: 39003.1055
+
+Total tree length (sum of branch lengths): 5.3349
+Sum of internal branch lengths: 1.0619 (19.9041% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0004) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Sargocentron_rubrum' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                         +---Aphyonus_gelatinosus
+                                      +--| (61)
+                                      |  |           +--Barathronus_diaphanus
+                                      |  |        +**| (68)
+                                      |  |        |  +--Barathronus_maculatus
+                                      |  |     +--| (96)
+                                      |  |     |  +--Sciadonus_galatheae
+                                      |  |  +--| (72)
+                                      |  |  |  +--Barathronus_pacificus
+                                      |  +--| (85)
+                                      |     +--Barathronus_multidens
+                                   +--| (59)
+                                   |  |  +--Bellottia_galatheae
+                                   |  +--| (48)
+                                   |     |           +--Diplacanthopoma_brachysoma
+                                   |     |        +--| (98)
+                                   |     |        |  +--Diplacanthopoma_brunneum
+                                   |     |     +--| (96)
+                                   |     |     |  +--Diplacanthopoma_kovacsi
+                                   |     |  +--| (86)
+                                   |     |  |  +--Sciadonus_pedicellaris
+                                   |     +--| (52)
+                                   |        +----Grammonus_robustus
+                                +--| (32)
+                                |  +-------Parabrotula_tanseimaru
+                             +--| (22)
+                             |  |     +--Cataetyx_messieri
+                             |  |  +--| (98)
+                             |  |  |  +--Cataetyx_chthamalorhynchus
+                             |  +--| (89)
+                             |     |  +--Cataetyx_rubrirostris
+                             |     +--| (90)
+                             |        +--Cataetyx_alleni
+                          +--| (40)
+                          |  |        +--Megacataetyx_niki
+                          |  |     +--| (81)
+                          |  |     |  +--Cataetyx_laticeps
+                          |  |  +--| (11)
+                          |  |  |  |  +--Cataetyx_lepidogenys
+                          |  |  |  +--| (29)
+                          |  |  |     +-----Saccogaster_maculata
+                          |  +--| (31)
+                          |     |  +--Paraphyonus_bolini
+                          |     +--| (100)
+                          |        +--Paraphyonus_rassi
+                       +--| (76)
+                       |  +--Bidenichthys_capensis
+                    +--| (48)
+                    |  |  +--Tuamotuichthys_schwarzhansi
+                    |  +--| (50)
+                    |     |     +--------------------------Carapus_mourlani
+                    |     +-----| (42)
+                    |           +-----------------Barathronus_roulei
+                 +--| (45)
+                 |  +--Brosmophycis_marginata
+              +--| (85)
+              |  |  +--Dinematichthys_iluocoeteoides
+              |  +--| (51)
+              |     |   +----------------------------------Opsariichthys_bidens
+              |     +---| (53)
+              |         +--------Ptychochromis_grandidieri
+           +--| (63)
+           |  |  +--Lucifuga_dentata
+           |  +--| (87)
+           |     +--Lucifuga_subterranea
+      +----| (92)
+      |    +------Brosmophyciops_pautzkei
++-----| (86)
+|     +-----Calamopteryx_goslinei
+|
+|  +--------Neobythites_sivicola
++--| (83)
+|  +---------Petrotyx_sanguineus
+|
++--------------------Sargocentron_rubrum
+
+Tree in newick format:
+
+(((((((((((((Aphyonus_gelatinosus:0.0937301926,((((Barathronus_diaphanus:0.0065554848,Barathronus_maculatus:0.0151815823)68:0.0000022252,Sciadonus_galatheae:0.0116702462)96:0.0119242249,Barathronus_pacificus:0.0467325549)72:0.0033401110,Barathronus_multidens:0.0178269105)85:0.0171334207)61:0.0085794495,(Bellottia_galatheae:0.0408680488,((((Diplacanthopoma_brachysoma:0.0272089077,Diplacanthopoma_brunneum:0.0227039576)98:0.0074059948,Diplacanthopoma_kovacsi:0.0203477514)96:0.0117672503,Sciadonus_pedicellaris:0.0667125818)86:0.0050887908,Grammonus_robustus:0.1111369499)52:0.0053697854)48:0.0023180051)59:0.0031337488,Parabrotula_tanseimaru:0.1653359945)32:0.0027956093,((Cataetyx_messieri:0.0089953773,Cataetyx_chthamalorhynchus:0.0156119330)98:0.0093806005,(Cataetyx_rubrirostris:0.0153015032,Cataetyx_alleni:0.0163817566)90:0.0052644788)89:0.0184480890)22:0.0021766271,(((Megacataetyx_niki:0.0073625526,Cataetyx_laticeps:0.0222045449)81:0.0084911010,(Cataetyx_lepidogenys:0.0387817582,Saccogaster_maculata:0.1294596972)29:0.0180334722)11:0.0028315438,(Paraphyonus_bolini:0.0379101177,Paraphyonus_rassi:0.0396047636)100:0.0613221612)31:0.0172099201)40:0.0088173403,Bidenichthys_capensis:0.0471803854)76:0.0067169427,(Tuamotuichthys_schwarzhansi:0.0478945047,(Carapus_mourlani:0.5649779893,Barathronus_roulei:0.3837928927)42:0.1331691646)50:0.0701471783)48:0.0082759626,Brosmophycis_marginata:0.0510126982)45:0.0182756988,(Dinematichthys_iluocoeteoides:0.0701480773,(Opsariichthys_bidens:0.7233691363,Ptychochromis_grandidieri:0.1970123912)53:0.0996796769)51:0.0209533692)85:0.0782405193,(Lucifuga_dentata:0.0320450210,Lucifuga_subterranea:0.0507838437)87:0.0425908637)63:0.0520703669,Brosmophyciops_pautzkei:0.1543391317)92:0.1110625932,Calamopteryx_goslinei:0.1284895122)86:0.1427708621,(Neobythites_sivicola:0.1887981366,Petrotyx_sanguineus:0.2221411371)83:0.0470791959,Sargocentron_rubrum:0.4334266827);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -17395.792925
+Robinson-Foulds distance between ML tree and consensus tree: 12
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                      +---Aphyonus_gelatinosus
+                                   +--| (61)
+                                   |  |           +--Barathronus_diaphanus
+                                   |  |        +--| (68)
+                                   |  |        |  +--Barathronus_maculatus
+                                   |  |     +--| (96)
+                                   |  |     |  +--Sciadonus_galatheae
+                                   |  |  +--| (72)
+                                   |  |  |  +--Barathronus_pacificus
+                                   |  +--| (85)
+                                   |     +--Barathronus_multidens
+                                +--| (59)
+                                |  |  +--Bellottia_galatheae
+                                |  +--| (48)
+                                |     |           +--Diplacanthopoma_brachysoma
+                                |     |        +--| (98)
+                                |     |        |  +--Diplacanthopoma_brunneum
+                                |     |     +--| (96)
+                                |     |     |  +--Diplacanthopoma_kovacsi
+                                |     |  +--| (86)
+                                |     |  |  +--Sciadonus_pedicellaris
+                                |     +--| (52)
+                                |        +----Grammonus_robustus
+                             +--| (12)
+                             |  |        +--Megacataetyx_niki
+                             |  |     +--| (81)
+                             |  |     |  +--Cataetyx_laticeps
+                             |  |  +--| (50)
+                             |  |  |  +--Cataetyx_lepidogenys
+                             |  +--| (53)
+                             |     |  +--Paraphyonus_bolini
+                             |     +--| (100)
+                             |        +--Paraphyonus_rassi
+                          +--| (30)
+                          |  |        +--Cataetyx_messieri
+                          |  |     +--| (98)
+                          |  |     |  +--Cataetyx_chthamalorhynchus
+                          |  |  +--| (89)
+                          |  |  |  |  +--Cataetyx_rubrirostris
+                          |  |  |  +--| (90)
+                          |  |  |     +--Cataetyx_alleni
+                          |  +--| (43)
+                          |     +-----Saccogaster_maculata
+                       +--| (76)
+                       |  |  +--Bidenichthys_capensis
+                       |  +--| (52)
+                       |     +------Parabrotula_tanseimaru
+                    +--| (48)
+                    |  |  +--Tuamotuichthys_schwarzhansi
+                    |  +--| (50)
+                    |     |     +--------------------------Carapus_mourlani
+                    |     +-----| (42)
+                    |           +-----------------Barathronus_roulei
+                 +--| (45)
+                 |  +--Brosmophycis_marginata
+              +--| (85)
+              |  |  +--Dinematichthys_iluocoeteoides
+              |  +--| (51)
+              |     |   +----------------------------------Opsariichthys_bidens
+              |     +---| (53)
+              |         +--------Ptychochromis_grandidieri
+           +--| (63)
+           |  |  +--Lucifuga_dentata
+           |  +--| (87)
+           |     +--Lucifuga_subterranea
+      +----| (92)
+      |    +------Brosmophyciops_pautzkei
++-----| (86)
+|     +-----Calamopteryx_goslinei
+|
+|  +--------Neobythites_sivicola
++--| (83)
+|  +---------Petrotyx_sanguineus
+|
++--------------------Sargocentron_rubrum
+
+
+Consensus tree in newick format: 
+
+((((((((((((Aphyonus_gelatinosus:0.0938284866,((((Barathronus_diaphanus:0.0065559535,Barathronus_maculatus:0.0146319427)68:0.0000024096,Sciadonus_galatheae:0.0116640664)96:0.0125415941,Barathronus_pacificus:0.0470460322)72:0.0021158333,Barathronus_multidens:0.0179663508)85:0.0178246978)61:0.0083516214,(Bellottia_galatheae:0.0409538862,((((Diplacanthopoma_brachysoma:0.0276283587,Diplacanthopoma_brunneum:0.0226318021)98:0.0060982252,Diplacanthopoma_kovacsi:0.0208945132)96:0.0110467532,Sciadonus_pedicellaris:0.0679914122)86:0.0051733699,Grammonus_robustus:0.1078264986)52:0.0064608344)48:0.0021325254)59:0.0057391016,(((Megacataetyx_niki:0.0070441681,Cataetyx_laticeps:0.0226118267)81:0.0078948228,Cataetyx_lepidogenys:0.0572048945)50:0.0033011452,(Paraphyonus_bolini:0.0377142125,Paraphyonus_rassi:0.0396980693)100:0.0605011051)53:0.0178602323)12:0.0031425971,(((Cataetyx_messieri:0.0092898716,Cataetyx_chthamalorhynchus:0.0152723192)98:0.0093486989,(Cataetyx_rubrirostris:0.0151400839,Cataetyx_alleni:0.0164438789)90:0.0049893398)89:0.0131731363,Saccogaster_maculata:0.1267501849)43:0.0041189935)30:0.0051278837,(Bidenichthys_capensis:0.0383721251,Parabrotula_tanseimaru:0.1522547799)52:0.0135275235)76:0.0074901915,(Tuamotuichthys_schwarzhansi:0.0480978863,(Carapus_mourlani:0.5647613172,Barathronus_roulei:0.3780701647)42:0.1323547502)50:0.0687244702)48:0.0112586559,Brosmophycis_marginata:0.0508543212)45:0.0181851220,(Dinematichthys_iluocoeteoides:0.0701801042,(Opsariichthys_bidens:0.7226240669,Ptychochromis_grandidieri:0.1964991603)53:0.1000107065)51:0.0210955870)85:0.0767848983,(Lucifuga_dentata:0.0328828926,Lucifuga_subterranea:0.0495630620)87:0.0421584200)63:0.0533794035,Brosmophyciops_pautzkei:0.1512759340)92:0.1163682434,Calamopteryx_goslinei:0.1282924021)86:0.1372812019,(Neobythites_sivicola:0.1890271873,Petrotyx_sanguineus:0.2215493439)83:0.0470079546,Sargocentron_rubrum:0.4330462791);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 17:44:01 2026
+Total CPU time used: 80.384557 seconds (0h:1m:20s)
+Total wall-clock time used: 82.52897596 seconds (0h:1m:22s)
+

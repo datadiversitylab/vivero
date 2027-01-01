@@ -1,0 +1,188 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 11 taxa with 2 partitions and 3182 total sites (0% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	11	1865	134	51	1698	1698	18S.fasta
+   2	DNA	11	1317	198	90	1019	1019	28S.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM3u+I:18S.fasta,TPM3u+I+R2:28S.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM3u+I           -3871.681    7751.361 + 3.02e-314    7751.383 + 3.23e-314    7773.485 + 1.48e-323
+   2  TPM3u+I+R2        -3893.491    7798.982 + 3.02e-314    7799.046 + 3.23e-314    7830.081 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM3u+F+I      0.5263  TPM3u{0.500554,2.42602}+F{0.239314,0.225798,0.282086,0.252802}+I{0.855661}
+   2  TPM3u+F+I+R2   1.6708  TPM3u{0.477583,3.01679}+F{0.233884,0.231157,0.308658,0.226301}+I{0.525624}+R2{0.45233,1.38293,0.0220462,16.9851}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -7752.2014 (s.e. 140.3128)
+Unconstrained log-likelihood (without tree): -8524.0252
+Number of free parameters (#branches + #model parameters): 34
+Akaike information criterion (AIC) score: 15572.4029
+Corrected Akaike information criterion (AICc) score: 15573.1592
+Bayesian information criterion (BIC) score: 15778.6219
+
+Marginal log-likelihood of the tree: -7816.5146
+Marginal Akaike information criterion (mAIC) score: 15701.0292
+
+Total tree length (sum of branch lengths): 0.2851
+Sum of internal branch lengths: 0.0382 (13.3875% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Proteocephalus_macrocephalus' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                           +----Fossobothrium_perplexum
+                        +--| (98)
+                        |  |     +--Iobothrium_elegans
+                        |  |  +--| (100)
+                        |  |  |  +---Proemotobothrium_linstowi
+                        |  +--| (61)
+                        |     +--Poecilancistrium_caryophyllum
+                     +--| (57)
+                     |  +------Parotobothrium_balli
+                  +--| (56)
+                  |  +--Otobothrium_propecysticum
+               +--| (62)
+               |  +---Otobothrium_carcharidis
+            +--| (81)
+            |  +---Otobothrium_penetrans
++-----------| (96)
+|           +---------Grillotia_erinaceus
+|
++------------------------------------------------Dollfusiella_spinulifera
+|
++-----------------------------------------------------------Proteocephalus_macrocephalus
+
+Tree in newick format:
+
+(((((((Fossobothrium_perplexum:0.0090564840,((Iobothrium_elegans:0.0040915573,Proemotobothrium_linstowi:0.0073511572)100:0.0038062077,Poecilancistrium_caryophyllum:0.0053272878)61:0.0012701423)98:0.0042219182,Parotobothrium_balli:0.0114741566)57:0.0008632180,Otobothrium_propecysticum:0.0017207134)56:0.0008587921,Otobothrium_carcharidis:0.0069815073)62:0.0013119672,Otobothrium_penetrans:0.0068834516)81:0.0050009234,Grillotia_erinaceus:0.0173958162)96:0.0208329752,Dollfusiella_spinulifera:0.0798807506,Proteocephalus_macrocephalus:0.0967599468);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -7752.201445
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                           +----Fossobothrium_perplexum
+                        +--| (98)
+                        |  |     +--Iobothrium_elegans
+                        |  |  +--| (100)
+                        |  |  |  +---Proemotobothrium_linstowi
+                        |  +--| (61)
+                        |     +--Poecilancistrium_caryophyllum
+                     +--| (57)
+                     |  +------Parotobothrium_balli
+                  +--| (56)
+                  |  +--Otobothrium_propecysticum
+               +--| (62)
+               |  +---Otobothrium_carcharidis
+            +--| (81)
+            |  +---Otobothrium_penetrans
++-----------| (96)
+|           +---------Grillotia_erinaceus
+|
++------------------------------------------------Dollfusiella_spinulifera
+|
++-----------------------------------------------------------Proteocephalus_macrocephalus
+
+
+Consensus tree in newick format: 
+
+(((((((Fossobothrium_perplexum:0.0090551343,((Iobothrium_elegans:0.0040911443,Proemotobothrium_linstowi:0.0073489781)100:0.0038050399,Poecilancistrium_caryophyllum:0.0053261610)61:0.0012699377)98:0.0042212183,Parotobothrium_balli:0.0114722788)57:0.0008631484,Otobothrium_propecysticum:0.0017206674)56:0.0008589233,Otobothrium_carcharidis:0.0069806457)62:0.0013114204,Otobothrium_penetrans:0.0068823053)81:0.0050034657,Grillotia_erinaceus:0.0173921840)96:0.0208537877,Dollfusiella_spinulifera:0.0798639884,Proteocephalus_macrocephalus:0.0967385346);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 22:36:17 2026
+Total CPU time used: 2.039841 seconds (0h:0m:2s)
+Total wall-clock time used: 2.13553381 seconds (0h:0m:2s)
+

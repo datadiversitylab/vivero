@@ -1,0 +1,926 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 192 taxa with 5 partitions and 4258 total sites (42.4627% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	12	1031	72	14	969	969	28S.fasta
+   2	DNA	187	850	704	471	230	230	ITS.fasta
+   3	DNA	147	1424	672	322	928	928	RBCL.fasta
+   4	DNA	131	658	452	232	300	300	RPS4.fasta
+   5	DNA	12	295	59	11	258	258	TRNLF.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TN+F+I:28S.fasta,TIM3+F+I+R4:ITS.fasta,GTR+F+I+R4:RBCL.fasta,TVM+F+R3:RPS4.fasta,TNe+I:TRNLF.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TN+F+I            -1952.346    3918.692 + 3.03e-314    3918.801 + 3.23e-314    3953.260 + 1.48e-323
+   2  TIM3+F+I+R4      -25394.580   50817.161 + 3.03e-314   50817.664 + 3.23e-314   50883.594 + 1.48e-323
+   3  GTR+F+I+R4       -13642.231   27316.462 + 3.03e-314   27316.848 + 3.23e-314   27400.641 + 1.48e-323
+   4  TVM+F+R3          -7761.451   15546.901 + 3.03e-314   15547.385 + 3.23e-314   15600.772 + 1.48e-323
+   5  TNe+I              -698.380    1404.759 + 3.03e-314    1404.897 + 3.23e-314    1419.507 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TN+F+I         0.1653  TN{2.13497,9.65984}+F{0.243698,0.245914,0.280922,0.229465}+I{0.878892}
+   2  TIM3+F+I+R4    2.6394  TIM3{0.590353,2.20321,3.16206}+F{0.188897,0.268309,0.31669,0.226103}+I{0.11943}+R4{0.346685,0.18613,0.252253,0.8855,0.232611,2.11783,0.0490213,4.47706}
+   3  GTR+F+I+R4     0.7557  GTR{2.31011,4.8721,0.655324,1.63306,8.71158}+F{0.282299,0.167683,0.231044,0.318974}+I{0.477743}+R4{0.310862,0.388161,0.162805,2.69489,0.0391603,7.51653,0.00942975,15.5089}
+   4  TVM+F+R3       1.0292  TVM{0.847864,4.39459,0.159115,0.591421}+F{0.365591,0.156803,0.171746,0.30586}+R3{0.525587,0.108261,0.358726,1.27197,0.115687,4.20798}
+   5  TNe+I          0.3077  TNe{15.3693,8.66588}+FQ+I{0.775633}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+
+**NOTE**: Consensus tree has higher likelihood than ML tree found! Please use consensus tree below.
+Log-likelihood of the tree: -49351.1900 (s.e. 1280.3099)
+Unconstrained log-likelihood (without tree): -20229.7707
+Number of free parameters (#branches + #model parameters): 433
+Akaike information criterion (AIC) score: 99568.3800
+Corrected Akaike information criterion (AICc) score: 99666.6656
+Bayesian information criterion (BIC) score: 102320.7683
+
+Marginal log-likelihood of the tree: -53807.7770
+Marginal Akaike information criterion (mAIC) score: 108481.5540
+
+Total tree length (sum of branch lengths): 2.9834
+Sum of internal branch lengths: 0.7046 (23.6178% of tree length)
+
+WARNING: 4 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Blepharostoma_trichophyllum' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                      +----Chiastocaulon_biserialis
+                                   +--| (55)
+                                   |  +-----Chiastocaulon_dendroides
+                                +--| (46)
+                                |  |   +----Chiastocaulon_caledonicum
+                                |  +---| (100)
+                                |      |        +--Chiastocaulon_geminifolium
+                                |      |     +--| (100)
+                                |      |     |  +--Chiastocaulon_oppositum
+                                |      |  +--| (100)
+                                |      |  |  +------Chiastocaulon_theriotianum
+                                |      +--| (100)
+                                |         +----Chiastocaulon_mayebarae
+                             +--| (93)
+                             |  |     +--Chiastocaulon_conjugatum
+                             |  |  +--| (100)
+                             |  |  |  +--Chiastocaulon_braunianum
+                             |  +--| (49)
+                             |     +---------Chiastocaulon_flamabilis
+                          +--| (100)
+                          |  +----Chiastocaulon_proliferum
+                       +--| (93)
+                       |  |     +---------Pedinophyllopsis_abdita
+                       |  |  +--| (93)
+                       |  |  |  +-----Pedinophyllum_interruptum
+                       |  +--| (93)
+                       |     +-----Cryptoplagiochila_radiculosa
+                    +--| (98)
+                    |  |                             +---Plagiochila_austinii
+                    |  |                          +--| (100)
+                    |  |                          |  |   +--Plagiochila_flexuosa
+                    |  |                          |  +---| (100)
+                    |  |                          |      +--Plagiochila_trabeculata
+                    |  |                       +--| (100)
+                    |  |                       |  |  +--Plagiochila_frondescens
+                    |  |                       |  +--| (100)
+                    |  |                       |     |  +--Plagiochila_fruticosa
+                    |  |                       |     +--| (100)
+                    |  |                       |        +--Plagiochila_pulcherrima
+                    |  |                    +--| (90)
+                    |  |                    |  |                    +--Plagiochila_arctica
+                    |  |                    |  |                 +--| (98)
+                    |  |                    |  |                 |  +--Plagiochila_sichotensis
+                    |  |                    |  |              +--| (89)
+                    |  |                    |  |              |  |        +--Plagiochila_asplenioides
+                    |  |                    |  |              |  |     +--| (100)
+                    |  |                    |  |              |  |     |  +--Plagiochila_britannica
+                    |  |                    |  |              |  |  +--| (81)
+                    |  |                    |  |              |  |  |  +--Plagiochila_porelloides
+                    |  |                    |  |              |  +--| (92)
+                    |  |                    |  |              |     |     +--Plagiochila_hakkodensis
+                    |  |                    |  |              |     |  +--| (84)
+                    |  |                    |  |              |     |  |  |  +--Plagiochila_korthalsiana
+                    |  |                    |  |              |     |  |  +--| (91)
+                    |  |                    |  |              |     |  |     +--Plagiochila_taiwanensis
+                    |  |                    |  |              |     +--| (79)
+                    |  |                    |  |              |        +--Plagiochila_orbicularis
+                    |  |                    |  |           +--| (100)
+                    |  |                    |  |           |  +--Plagiochila_ovalifolia
+                    |  |                    |  |        +--| (97)
+                    |  |                    |  |        |  +--Plagiochila_elegans
+                    |  |                    |  |     +--| (83)
+                    |  |                    |  |     |  +------Plagiochila_trapezoidea
+                    |  |                    |  |  +--| (100)
+                    |  |                    |  |  |  +-----Plagiochila_bischleriana
+                    |  |                    |  +--| (88)
+                    |  |                    |     |           +--Plagiochila_magna
+                    |  |                    |     |        +--| (99)
+                    |  |                    |     |        |  +--Plagiochila_renitens
+                    |  |                    |     |     +--| (100)
+                    |  |                    |     |     |  +--Plagiochila_semidecurrens
+                    |  |                    |     |  +--| (94)
+                    |  |                    |     |  |  +--Plagiochila_peculiaris
+                    |  |                    |     +--| (97)
+                    |  |                    |        +--Plagiochila_pseudorenitens
+                    |  |                 +--| (93)
+                    |  |                 |  |     +----Plagiochila_abietina
+                    |  |                 |  |  +--| (100)
+                    |  |                 |  |  |  +--Plagiochila_hampeana
+                    |  |                 |  +--| (95)
+                    |  |                 |     |    +--Plagiochila_carringtonii
+                    |  |                 |     +----| (100)
+                    |  |                 |          +--Plagiochila_poeltii
+                    |  |              +--| (80)
+                    |  |              |  |                                      +--Plagiochila_squamulosa
+                    |  |              |  |                                   +--| (99)
+                    |  |              |  |                                   |  |  +---Plagiochila_strictifolia
+                    |  |              |  |                                   |  +--| (100)
+                    |  |              |  |                                   |     +--Plagiochila_terebrans
+                    |  |              |  |                                +--| (100)
+                    |  |              |  |                                |  +--Plagiochila_divergens
+                    |  |              |  |                             +--| (82)
+                    |  |              |  |                             |  |           +--Plagiochila_angustitexta
+                    |  |              |  |                             |  |        +--| (84)
+                    |  |              |  |                             |  |        |  |  +----Plagiochila_drepanophylla
+                    |  |              |  |                             |  |        |  +--| (88)
+                    |  |              |  |                             |  |        |     +--------Plagiochila_effusa
+                    |  |              |  |                             |  |     +--| (37)
+                    |  |              |  |                             |  |     |  |           +--Plagiochila_crispabilis
+                    |  |              |  |                             |  |     |  |        +--| (91)
+                    |  |              |  |                             |  |     |  |        |  +--Plagiochila_raddiana
+                    |  |              |  |                             |  |     |  |     +--| (92)
+                    |  |              |  |                             |  |     |  |     |  |  +--Plagiochila_disticha
+                    |  |              |  |                             |  |     |  |     |  +--| (97)
+                    |  |              |  |                             |  |     |  |     |     +--Plagiochila_montagnei
+                    |  |              |  |                             |  |     |  |  +--| (83)
+                    |  |              |  |                             |  |     |  |  |  |     +--Plagiochila_patula
+                    |  |              |  |                             |  |     |  |  |  |  +--| (99)
+                    |  |              |  |                             |  |     |  |  |  |  |  +---Plagiochila_virginica
+                    |  |              |  |                             |  |     |  |  |  +--| (65)
+                    |  |              |  |                             |  |     |  |  |     +--Plagiochila_tamariscina
+                    |  |              |  |                             |  |     |  +--| (45)
+                    |  |              |  |                             |  |     |     +--Plagiochila_fastigiata
+                    |  |              |  |                             |  |  +--| (55)
+                    |  |              |  |                             |  |  |  +--Plagiochila_deflexirama
+                    |  |              |  |                             |  +--| (88)
+                    |  |              |  |                             |     +------Plagiochila_laetevirens
+                    |  |              |  |                          +--| (65)
+                    |  |              |  |                          |  |        +----Plagiochila_corrugata
+                    |  |              |  |                          |  |     +--| (100)
+                    |  |              |  |                          |  |     |  +----Plagiochila_teysmannii
+                    |  |              |  |                          |  |  +--| (47)
+                    |  |              |  |                          |  |  |  |  +--Plagiochila_obtusa
+                    |  |              |  |                          |  |  |  +--| (94)
+                    |  |              |  |                          |  |  |     |  +---Plagiochila_propinqua
+                    |  |              |  |                          |  |  |     +--| (100)
+                    |  |              |  |                          |  |  |        +--Plagiochila_streimannii
+                    |  |              |  |                          |  +--| (46)
+                    |  |              |  |                          |     |  +---Plagiochila_javanica
+                    |  |              |  |                          |     +--| (100)
+                    |  |              |  |                          |        +--Plagiochila_salacensis
+                    |  |              |  |                       +--| (100)
+                    |  |              |  |                       |  +-----Plagiochila_paucidens
+                    |  |              |  |                    +--| (99)
+                    |  |              |  |                    |  +--Plagiochila_junghuhniana
+                    |  |              |  |                 +--| (85)
+                    |  |              |  |                 |  |  +--Plagiochila_incerta
+                    |  |              |  |                 |  +--| (100)
+                    |  |              |  |                 |     |  +--Plagiochila_lastii
+                    |  |              |  |                 |     +--| (100)
+                    |  |              |  |                 |        +--Plagiochila_repanda
+                    |  |              |  |              +--| (89)
+                    |  |              |  |              |  +--Plagiochila_daviesiana
+                    |  |              |  |           +--| (72)
+                    |  |              |  |           |  |             +--Plagiochila_alta
+                    |  |              |  |           |  |          +--| (100)
+                    |  |              |  |           |  |          |  +--Plagiochila_pacifica
+                    |  |              |  |           |  |     +----| (81)
+                    |  |              |  |           |  |     |    +--Plagiochila_arbuscula
+                    |  |              |  |           |  |  +--| (76)
+                    |  |              |  |           |  |  |  |  +--Plagiochila_parvifolia
+                    |  |              |  |           |  |  |  +--| (100)
+                    |  |              |  |           |  |  |     +--Plagiochila_subtropica
+                    |  |              |  |           |  +--| (74)
+                    |  |              |  |           |     |     +**Plagiochila_kunmingensis
+                    |  |              |  |           |     |  +--| (100)
+                    |  |              |  |           |     |  |  +**Plagiochila_wightii
+                    |  |              |  |           |     +--| (100)
+                    |  |              |  |           |        +--Plagiochila_nepalensis
+                    |  |              |  |        +--| (75)
+                    |  |              |  |        |  +---Plagiochila_ericicola
+                    |  |              |  |     +--| (79)
+                    |  |              |  |     |  |  +--Plagiochila_fusifera
+                    |  |              |  |     |  +--| (100)
+                    |  |              |  |     |     +--Plagiochila_kiaeri
+                    |  |              |  |  +--| (76)
+                    |  |              |  |  |  |  +---Plagiochila_barteri
+                    |  |              |  |  |  +--| (100)
+                    |  |              |  |  |     +---Plagiochila_colorans
+                    |  |              |  +--| (76)
+                    |  |              |     |               +--Plagiochila_bantamensis
+                    |  |              |     |            +--| (62)
+                    |  |              |     |            |  |    +-----------Plagiochila_chauviniana
+                    |  |              |     |            |  +----| (83)
+                    |  |              |     |            |       +----Plagiochila_vitiensis
+                    |  |              |     |         +--| (69)
+                    |  |              |     |         |  +------Plagiochila_sandei
+                    |  |              |     |      +--| (69)
+                    |  |              |     |      |  |      +--Plagiochila_duthieana
+                    |  |              |     |      |  +------| (100)
+                    |  |              |     |      |         +--Plagiochila_sciophila
+                    |  |              |     |   +--| (68)
+                    |  |              |     |   |  +-----------Plagiochila_subplana
+                    |  |              |     +---| (100)
+                    |  |              |         +-----Plagiochila_integerrima
+                    |  |           +--| (79)
+                    |  |           |  +--Plagiochila_andina
+                    |  |        +--| (80)
+                    |  |        |  |                 +--Plagiochila_aerea
+                    |  |        |  |              +**| (89)
+                    |  |        |  |              |  +--Plagiochila_fuscolutea
+                    |  |        |  |           +--| (99)
+                    |  |        |  |           |  +--Plagiochila_dependula
+                    |  |        |  |        +--| (100)
+                    |  |        |  |        |  +--Plagiochila_longiramea
+                    |  |        |  |     +--| (100)
+                    |  |        |  |     |  +-----Plagiochila_tabinensis
+                    |  |        |  |  +--| (96)
+                    |  |        |  |  |  |  +---Plagiochila_cristata
+                    |  |        |  |  |  +--| (100)
+                    |  |        |  |  |     +--Plagiochila_grandicrista
+                    |  |        |  +--| (100)
+                    |  |        |     |           +--Plagiochila_amicta
+                    |  |        |     |        +--| (100)
+                    |  |        |     |        |  +--Plagiochila_ensiformis
+                    |  |        |     |     +--| (98)
+                    |  |        |     |     |  |  +--Plagiochila_boryana
+                    |  |        |     |     |  +--| (98)
+                    |  |        |     |     |     |           +--Plagiochila_cucullifolia
+                    |  |        |     |     |     |        +--| (100)
+                    |  |        |     |     |     |        |  +--Plagiochila_patriciae
+                    |  |        |     |     |     |     +--| (99)
+                    |  |        |     |     |     |     |  |  +--Plagiochila_dimorpha
+                    |  |        |     |     |     |     |  +--| (100)
+                    |  |        |     |     |     |     |     +--Plagiochila_turgida
+                    |  |        |     |     |     |  +**| (99)
+                    |  |        |     |     |     |  |  +--Plagiochila_macrostachya
+                    |  |        |     |     |     +--| (98)
+                    |  |        |     |     |        +---Plagiochila_flabelliflora
+                    |  |        |     |  +--| (100)
+                    |  |        |     |  |  +----------Plagiochila_superba
+                    |  |        |     +--| (100)
+                    |  |        |        +--------Plagiochila_vincentina
+                    |  |     +--| (53)
+                    |  |     |  |       +--Plagiochila_diversifolia
+                    |  |     |  |  +----| (100)
+                    |  |     |  |  |    +--Plagiochila_longispina
+                    |  |     |  +--| (100)
+                    |  |     |     |  +----Plagiochila_dusenii
+                    |  |     |     +--| (99)
+                    |  |     |        +---Plagiochila_validissima
+                    |  |  +--| (99)
+                    |  |  |  |           +--Plagiochila_acanthocaulis
+                    |  |  |  |        +--| (96)
+                    |  |  |  |        |  |  +--Plagiochila_deltoidea
+                    |  |  |  |        |  +--| (100)
+                    |  |  |  |        |     +--Plagiochila_ramosissima
+                    |  |  |  |     +--| (93)
+                    |  |  |  |     |  +------Plagiochila_bicornuta
+                    |  |  |  |  +--| (96)
+                    |  |  |  |  |  |     +--Plagiochila_crozetensis
+                    |  |  |  |  |  |  +--| (100)
+                    |  |  |  |  |  |  |  +--Plagiochila_heterodonta
+                    |  |  |  |  |  +--| (100)
+                    |  |  |  |  |     +----Plagiochila_dura
+                    |  |  |  +--| (77)
+                    |  |  |     |           +-------Plagiochila_annotina
+                    |  |  |     |        +--| (75)
+                    |  |  |     |        |  |     +------Plagiochila_fusca
+                    |  |  |     |        |  |  +--| (99)
+                    |  |  |     |        |  |  |  +----------Plagiochila_gymnoclada
+                    |  |  |     |        |  +--| (96)
+                    |  |  |     |        |     +--Plagiochila_stephensoniana
+                    |  |  |     |     +--| (80)
+                    |  |  |     |     |  |                    +--Plagiochila_baylisii
+                    |  |  |     |     |  |                 +**| (99)
+                    |  |  |     |     |  |                 |  +--Plagiochila_conturbata
+                    |  |  |     |     |  |              +--| (99)
+                    |  |  |     |     |  |              |  +--Plagiochila_hartziana
+                    |  |  |     |     |  |           +--| (100)
+                    |  |  |     |     |  |           |  +--Plagiochila_trispicata
+                    |  |  |     |     |  |        +--| (100)
+                    |  |  |     |     |  |        |  +--Plagiochila_fasciculata
+                    |  |  |     |     |  |     +--| (82)
+                    |  |  |     |     |  |     |  +---Plagiochila_colensoi
+                    |  |  |     |     |  |  +--| (80)
+                    |  |  |     |     |  |  |  +--Plagiochila_incurvicolla
+                    |  |  |     |     |  +--| (73)
+                    |  |  |     |     |     +-----Plagiochila_strombifolia
+                    |  |  |     |  +--| (79)
+                    |  |  |     |  |  |  +--Plagiochila_circinalis
+                    |  |  |     |  |  +--| (99)
+                    |  |  |     |  |     |  +--Plagiochila_circumdentata
+                    |  |  |     |  |     +--| (98)
+                    |  |  |     |  |        +---Plagiochila_kirkii
+                    |  |  |     +--| (80)
+                    |  |  |        |        +--Plagiochila_badia
+                    |  |  |        |     +--| (99)
+                    |  |  |        |     |  +--Plagiochila_sticticola
+                    |  |  |        |  +--| (100)
+                    |  |  |        |  |  |        +-----Plagiochila_bifaria
+                    |  |  |        |  |  |     +--| (100)
+                    |  |  |        |  |  |     |  |        +--Plagiochila_lunata
+                    |  |  |        |  |  |     |  |     +--| (100)
+                    |  |  |        |  |  |     |  |     |  +--Plagiochila_spinulosa
+                    |  |  |        |  |  |     |  |  +--| (100)
+                    |  |  |        |  |  |     |  |  |  +--Plagiochila_punctata
+                    |  |  |        |  |  |     |  +--| (100)
+                    |  |  |        |  |  |     |     |  +----Plagiochila_pachyloma
+                    |  |  |        |  |  |     |     +--| (100)
+                    |  |  |        |  |  |     |        +--Plagiochila_stricta
+                    |  |  |        |  |  |  +--| (100)
+                    |  |  |        |  |  |  |  |  +--Plagiochila_retrorsa
+                    |  |  |        |  |  |  |  +--| (100)
+                    |  |  |        |  |  |  |     +---Plagiochila_tenuis
+                    |  |  |        |  |  +--| (100)
+                    |  |  |        |  |     +--Plagiochila_rubescens
+                    |  |  |        +--| (100)
+                    |  |  |           |            +-------Plagiochila_bicuspidata
+                    |  |  |           |         +--| (96)
+                    |  |  |           |         |  +-------------------Plagiochila_loriloba
+                    |  |  |           |     +---| (100)
+                    |  |  |           |     |   |  +-----------------Plagiochila_caduciloba
+                    |  |  |           |     |   +--| (97)
+                    |  |  |           |     |      |     +----Plagiochila_cuneata
+                    |  |  |           |     |      |  +--| (95)
+                    |  |  |           |     |      |  |  +--Plagiochila_steyermarkii
+                    |  |  |           |     |      +--| (97)
+                    |  |  |           |     |         +-------Plagiochila_exigua
+                    |  |  |           |  +--| (100)
+                    |  |  |           |  |  |        +----Plagiochila_gymnocalycina
+                    |  |  |           |  |  |     +--| (100)
+                    |  |  |           |  |  |     |  +--Plagiochila_heteromalla
+                    |  |  |           |  |  |  +--| (98)
+                    |  |  |           |  |  |  |  +--------Plagiochila_trichostoma
+                    |  |  |           |  |  +--| (100)
+                    |  |  |           |  |     +---------Plagiochila_maderensis
+                    |  |  |           +--| (100)
+                    |  |  |              |     +---Plagiochila_deflexa
+                    |  |  |              |  +--| (100)
+                    |  |  |              |  |  +--Plagiochila_pectinata
+                    |  |  |              +--| (96)
+                    |  |  |                 +----Plagiochila_rutilans
+                    |  +--| (100)
+                    |     |                          +----------Plagiochila_alternans
+                    |     |                       +**| (21)
+                    |     |                       |  |       +--Plagiochila_ansata
+                    |     |                       |  |    +--| (100)
+                    |     |                       |  |    |  +--Plagiochila_minutula
+                    |     |                       |  +----| (100)
+                    |     |                       |       +--Plagiochila_obovata
+                    |     |                    +--| (97)
+                    |     |                    |  |  +----Plagiochila_banksiana
+                    |     |                    |  +--| (24)
+                    |     |                    |     +-------Plagiochila_gregaria
+                    |     |                 +--| (66)
+                    |     |                 |  +--Plagiochila_equitans
+                    |     |              +--| (43)
+                    |     |              |  |         +--Plagiochila_chonotica
+                    |     |              |  |     +---| (100)
+                    |     |              |  |     |   +--Plagiochila_latifrons
+                    |     |              |  |  +--| (100)
+                    |     |              |  |  |  +-----Plagiochila_hookeriana
+                    |     |              |  +--| (99)
+                    |     |              |     +-----Plagiochila_ovata
+                    |     |           +--| (48)
+                    |     |           |  +----Plagiochila_subpectinata
+                    |     |        +--| (45)
+                    |     |        |  |     +----Plagiochila_baileyana
+                    |     |        |  |  +--| (99)
+                    |     |        |  |  |  +--Plagiochila_intertexta
+                    |     |        |  +--| (98)
+                    |     |        |     |  +--Plagiochila_fuscella
+                    |     |        |     +--| (100)
+                    |     |        |        |  +--Plagiochila_gigantea
+                    |     |        |        +--| (100)
+                    |     |        |           +--Plagiochila_retrospectans
+                    |     |     +--| (97)
+                    |     |     |  +---Plagiochila_rutlandii
+                    |     |  +--| (100)
+                    |     |  |  +--------Plagiochila_nobilis
+                    |     +--| (100)
+                    |        +------Plagiochila_fragmentissima
+                 +--| (98)
+                 |  +-------------Pseudolophocolea_denticulata
+             +---| (100)
+             |   |          +--Dinckleria_pleurata
+             |   |       +--| (99)
+             |   |       |  +------------Dinckleria_fruticella
+             |   +-------| (100)
+             |           +------------Dinckleria_singularis
+        +----| (100)
+        |    +---------------------Lophocolea_heterophylla
+     +--| (91)
+     |  +---------------------------------Trichocolea_tomentella
++----| (96)
+|    |  +--------------------------------------Lepidozia_ulothrix
+|    +--| (95)
+|       +------------------Triandrophyllum_subtrifidum
+|
++-------------------------------------Blepharostoma_trichophyllum
+|
++-----------------------------------Pedinophyllum_truncatum
+
+Tree in newick format:
+
+((((((((((((Chiastocaulon_biserialis:0.0130322099,Chiastocaulon_dendroides:0.0163701148)55:0.0060208460,(Chiastocaulon_caledonicum:0.0141776315,(((Chiastocaulon_geminifolium:0.0049249042,Chiastocaulon_oppositum:0.0072933632)100:0.0059571512,Chiastocaulon_theriotianum:0.0179178138)100:0.0055030636,Chiastocaulon_mayebarae:0.0138571573)100:0.0038201956)100:0.0103926647)46:0.0008872137,((Chiastocaulon_conjugatum:0.0042028305,Chiastocaulon_braunianum:0.0088000796)100:0.0093646311,Chiastocaulon_flamabilis:0.0248390803)49:0.0041345807)93:0.0013095467,Chiastocaulon_proliferum:0.0136795537)100:0.0020101287,((Pedinophyllopsis_abdita:0.0259092131,Pedinophyllum_interruptum:0.0160690690)93:0.0051414253,Cryptoplagiochila_radiculosa:0.0144092082)93:0.0016229048)93:0.0034151167,((((((((((Plagiochila_austinii:0.0104268736,(Plagiochila_flexuosa:0.0013653245,Plagiochila_trabeculata:0.0009115257)100:0.0096738240)100:0.0037372546,(Plagiochila_frondescens:0.0090565574,(Plagiochila_fruticosa:0.0029077993,Plagiochila_pulcherrima:0.0023698758)100:0.0046334371)100:0.0028356875)100:0.0057984211,(((((((Plagiochila_arctica:0.0030865803,Plagiochila_sichotensis:0.0084658559)98:0.0014000647,(((Plagiochila_asplenioides:0.0053272743,Plagiochila_britannica:0.0009970145)100:0.0028182585,Plagiochila_porelloides:0.0042361193)81:0.0023430197,((Plagiochila_hakkodensis:0.0030079009,(Plagiochila_korthalsiana:0.0053109078,Plagiochila_taiwanensis:0.0024770946)91:0.0007249189)84:0.0007067939,Plagiochila_orbicularis:0.0036558457)79:0.0006844193)92:0.0012336152)89:0.0013298441,Plagiochila_ovalifolia:0.0079584014)100:0.0012374335,Plagiochila_elegans:0.0063738760)97:0.0017053427,Plagiochila_trapezoidea:0.0173013018)83:0.0006794765,Plagiochila_bischleriana:0.0147489179)100:0.0020745900,((((Plagiochila_magna:0.0059161057,Plagiochila_renitens:0.0093946591)99:0.0002761948,Plagiochila_semidecurrens:0.0075460539)100:0.0024817049,Plagiochila_peculiaris:0.0079389604)94:0.0015840441,Plagiochila_pseudorenitens:0.0084296398)97:0.0018531246)88:0.0010310345)90:0.0003299884,((Plagiochila_abietina:0.0138205177,Plagiochila_hampeana:0.0061559817)100:0.0074848431,(Plagiochila_carringtonii:0.0075344450,Plagiochila_poeltii:0.0031971008)100:0.0137773476)95:0.0017019490)93:0.0018429840,(((((((((((((Plagiochila_squamulosa:0.0053754825,(Plagiochila_strictifolia:0.0116282816,Plagiochila_terebrans:0.0076264793)100:0.0018293783)99:0.0018207463,Plagiochila_divergens:0.0050476569)100:0.0019490585,((((Plagiochila_angustitexta:0.0081100830,(Plagiochila_drepanophylla:0.0140294457,Plagiochila_effusa:0.0215888196)88:0.0019688283)84:0.0024765641,((((Plagiochila_crispabilis:0.0044813024,Plagiochila_raddiana:0.0060107516)91:0.0016006026,(Plagiochila_disticha:0.0089068260,Plagiochila_montagnei:0.0072921846)97:0.0039013767)92:0.0012304320,((Plagiochila_patula:0.0032952051,Plagiochila_virginica:0.0103937414)99:0.0027685846,Plagiochila_tamariscina:0.0047623596)65:0.0007290200)83:0.0008900227,Plagiochila_fastigiata:0.0068524935)45:0.0004955766)37:0.0002998528,Plagiochila_deflexirama:0.0052518701)55:0.0007925049,Plagiochila_laetevirens:0.0170624909)88:0.0027648322)82:0.0008026308,(((Plagiochila_corrugata:0.0135913182,Plagiochila_teysmannii:0.0123724442)100:0.0060677078,(Plagiochila_obtusa:0.0049844838,(Plagiochila_propinqua:0.0116149761,Plagiochila_streimannii:0.0007446401)100:0.0064335168)94:0.0020144994)47:0.0007145836,(Plagiochila_javanica:0.0109451532,Plagiochila_salacensis:0.0041299469)100:0.0065589359)46:0.0003155501)65:0.0016067595,Plagiochila_paucidens:0.0144817997)100:0.0036840012,Plagiochila_junghuhniana:0.0088519616)99:0.0026695125,(Plagiochila_incerta:0.0035341749,(Plagiochila_lastii:0.0042911072,Plagiochila_repanda:0.0066751863)100:0.0034289069)100:0.0040287992)85:0.0004639283,Plagiochila_daviesiana:0.0089455781)89:0.0004186579,((((Plagiochila_alta:0.0061881554,Plagiochila_pacifica:0.0014244362)100:0.0041476665,Plagiochila_arbuscula:0.0018953506)81:0.0132287320,(Plagiochila_parvifolia:0.0011976696,Plagiochila_subtropica:0.0021890140)100:0.0077860345)76:0.0015958115,((Plagiochila_kunmingensis:0.0000025004,Plagiochila_wightii:0.0000028641)100:0.0007673497,Plagiochila_nepalensis:0.0030699644)100:0.0039522454)74:0.0015099608)72:0.0024858786,Plagiochila_ericicola:0.0100699591)75:0.0012874316,(Plagiochila_fusifera:0.0015834961,Plagiochila_kiaeri:0.0054625867)100:0.0089277124)79:0.0014151167,(Plagiochila_barteri:0.0112524399,Plagiochila_colorans:0.0100811349)100:0.0031012500)76:0.0011324051,(((((Plagiochila_bantamensis:0.0076903521,(Plagiochila_chauviniana:0.0287926995,Plagiochila_vitiensis:0.0124329743)83:0.0128801879)62:0.0081203193,Plagiochila_sandei:0.0172571800)69:0.0038328517,(Plagiochila_duthieana:0.0064882383,Plagiochila_sciophila:0.0042086780)100:0.0185391413)69:0.0034621844,Plagiochila_subplana:0.0304987795)68:0.0025153489,Plagiochila_integerrima:0.0151889381)100:0.0116077729)76:0.0012604668)80:0.0020981657,Plagiochila_andina:0.0072097758)79:0.0028807290,((((((Plagiochila_aerea:0.0084545638,Plagiochila_fuscolutea:0.0087070806)89:0.0000028213,Plagiochila_dependula:0.0023852872)99:0.0019559422,Plagiochila_longiramea:0.0060611980)100:0.0055935897,Plagiochila_tabinensis:0.0162142579)100:0.0055810335,(Plagiochila_cristata:0.0099096113,Plagiochila_grandicrista:0.0062501189)100:0.0058219059)96:0.0022060052,((((Plagiochila_amicta:0.0040988168,Plagiochila_ensiformis:0.0078600011)100:0.0046522114,(Plagiochila_boryana:0.0035536619,((((Plagiochila_cucullifolia:0.0039972427,Plagiochila_patriciae:0.0036798889)100:0.0016935297,(Plagiochila_dimorpha:0.0026584814,Plagiochila_turgida:0.0008791871)100:0.0035842013)99:0.0027042195,Plagiochila_macrostachya:0.0051601824)99:0.0001654927,Plagiochila_flabelliflora:0.0111096439)98:0.0038369857)98:0.0025273978)98:0.0024278686,Plagiochila_superba:0.0279003224)100:0.0038139583,Plagiochila_vincentina:0.0237349743)100:0.0042653303)100:0.0038495877)80:0.0038343776,((Plagiochila_diversifolia:0.0034257645,Plagiochila_longispina:0.0036496421)100:0.0140676174,(Plagiochila_dusenii:0.0132089505,Plagiochila_validissima:0.0107116367)99:0.0016997270)100:0.0043787468)53:0.0013956308,((((Plagiochila_acanthocaulis:0.0072386901,(Plagiochila_deltoidea:0.0003966973,Plagiochila_ramosissima:0.0015055065)100:0.0055020504)96:0.0007548545,Plagiochila_bicornuta:0.0182101243)93:0.0014991400,((Plagiochila_crozetensis:0.0010665894,Plagiochila_heterodonta:0.0019145053)100:0.0090629838,Plagiochila_dura:0.0124955061)100:0.0050889357)96:0.0040287898,((((Plagiochila_annotina:0.0200339510,((Plagiochila_fusca:0.0168257929,Plagiochila_gymnoclada:0.0267708296)99:0.0018416118,Plagiochila_stephensoniana:0.0077434772)96:0.0030396936)75:0.0005651943,(((((((Plagiochila_baylisii:0.0024979160,Plagiochila_conturbata:0.0014982006)99:0.0001289644,Plagiochila_hartziana:0.0020405634)99:0.0020379025,Plagiochila_trispicata:0.0010047284)100:0.0035325131,Plagiochila_fasciculata:0.0076150732)100:0.0032053607,Plagiochila_colensoi:0.0109242871)82:0.0013993382,Plagiochila_incurvicolla:0.0064296861)80:0.0010753069,Plagiochila_strombifolia:0.0144403704)73:0.0007520429)80:0.0023537635,(Plagiochila_circinalis:0.0093929049,(Plagiochila_circumdentata:0.0082638664,Plagiochila_kirkii:0.0099685980)98:0.0012384605)99:0.0062642944)79:0.0026727533,(((Plagiochila_badia:0.0038678371,Plagiochila_sticticola:0.0018073643)99:0.0018930535,(((Plagiochila_bifaria:0.0159003898,(((Plagiochila_lunata:0.0041199862,Plagiochila_spinulosa:0.0017248307)100:0.0038695176,Plagiochila_punctata:0.0066140448)100:0.0009250354,(Plagiochila_pachyloma:0.0137546833,Plagiochila_stricta:0.0059947092)100:0.0015226705)100:0.0009919811)100:0.0011506666,(Plagiochila_retrorsa:0.0053510773,Plagiochila_tenuis:0.0110106907)100:0.0014983944)100:0.0044460587,Plagiochila_rubescens:0.0032947068)100:0.0032765690)100:0.0034462898,((((Plagiochila_bicuspidata:0.0205634149,Plagiochila_loriloba:0.0484287260)96:0.0043625872,(Plagiochila_caduciloba:0.0445084300,((Plagiochila_cuneata:0.0127251461,Plagiochila_steyermarkii:0.0093262933)95:0.0004169749,Plagiochila_exigua:0.0205919393)97:0.0014429879)97:0.0080075938)100:0.0099204405,(((Plagiochila_gymnocalycina:0.0129749609,Plagiochila_heteromalla:0.0036462650)100:0.0067718151,Plagiochila_trichostoma:0.0220971122)98:0.0031352411,Plagiochila_maderensis:0.0241040438)100:0.0039058840)100:0.0040697356,((Plagiochila_deflexa:0.0099083203,Plagiochila_pectinata:0.0018946117)100:0.0048473278,Plagiochila_rutilans:0.0133462460)96:0.0033070324)100:0.0084699720)100:0.0040593083)80:0.0054615253)77:0.0017015079)99:0.0046500165,(((((((((Plagiochila_alternans:0.0282953072,((Plagiochila_ansata:0.0019118439,Plagiochila_minutula:0.0012139652)100:0.0048676550,Plagiochila_obovata:0.0045717829)100:0.0133713933)21:0.0000027823,(Plagiochila_banksiana:0.0141983142,Plagiochila_gregaria:0.0212828899)24:0.0016109583)97:0.0010879768,Plagiochila_equitans:0.0092394909)66:0.0006970164,(((Plagiochila_chonotica:0.0012345855,Plagiochila_latifrons:0.0044042045)100:0.0109999252,Plagiochila_hookeriana:0.0153116011)100:0.0033682553,Plagiochila_ovata:0.0144998620)99:0.0015043575)43:0.0003870863,Plagiochila_subpectinata:0.0123724079)48:0.0011152889,((Plagiochila_baileyana:0.0143538414,Plagiochila_intertexta:0.0033446386)99:0.0049773601,(Plagiochila_fuscella:0.0042735861,(Plagiochila_gigantea:0.0052789257,Plagiochila_retrospectans:0.0043114598)100:0.0003730530)100:0.0051630901)98:0.0011707123)45:0.0004852312,Plagiochila_rutlandii:0.0099946548)97:0.0010772939,Plagiochila_nobilis:0.0225799658)100:0.0079438392,Plagiochila_fragmentissima:0.0187039516)100:0.0051397873)100:0.0063954213)98:0.0043036652,Pseudolophocolea_denticulata:0.0344960185)98:0.0020674336,((Dinckleria_pleurata:0.0090551442,Dinckleria_fruticella:0.0314074783)99:0.0083407369,Dinckleria_singularis:0.0316712237)100:0.0206617730)100:0.0108224260,Lophocolea_heterophylla:0.0540947536)100:0.0137544673,Trichocolea_tomentella:0.0829805246)91:0.0026546948,(Lepidozia_ulothrix:0.0947290403,Triandrophyllum_subtrifidum:0.0460305689)95:0.0059133117)96:0.0126469402,Blepharostoma_trichophyllum:0.0927128623,Pedinophyllum_truncatum:0.0875334214);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -49350.458113
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                      +----Chiastocaulon_biserialis
+                                   +--| (55)
+                                   |  +-----Chiastocaulon_dendroides
+                                +--| (46)
+                                |  |   +----Chiastocaulon_caledonicum
+                                |  +---| (100)
+                                |      |        +--Chiastocaulon_geminifolium
+                                |      |     +--| (100)
+                                |      |     |  +--Chiastocaulon_oppositum
+                                |      |  +--| (100)
+                                |      |  |  +------Chiastocaulon_theriotianum
+                                |      +--| (100)
+                                |         +----Chiastocaulon_mayebarae
+                             +--| (93)
+                             |  |     +--Chiastocaulon_conjugatum
+                             |  |  +--| (100)
+                             |  |  |  +--Chiastocaulon_braunianum
+                             |  +--| (49)
+                             |     +---------Chiastocaulon_flamabilis
+                          +--| (100)
+                          |  +----Chiastocaulon_proliferum
+                       +--| (93)
+                       |  |     +---------Pedinophyllopsis_abdita
+                       |  |  +--| (93)
+                       |  |  |  +-----Pedinophyllum_interruptum
+                       |  +--| (93)
+                       |     +-----Cryptoplagiochila_radiculosa
+                    +--| (98)
+                    |  |                             +---Plagiochila_austinii
+                    |  |                          +--| (100)
+                    |  |                          |  |   +--Plagiochila_flexuosa
+                    |  |                          |  +---| (100)
+                    |  |                          |      +--Plagiochila_trabeculata
+                    |  |                       +--| (100)
+                    |  |                       |  |  +--Plagiochila_frondescens
+                    |  |                       |  +--| (100)
+                    |  |                       |     |  +--Plagiochila_fruticosa
+                    |  |                       |     +--| (100)
+                    |  |                       |        +--Plagiochila_pulcherrima
+                    |  |                    +--| (90)
+                    |  |                    |  |                    +--Plagiochila_arctica
+                    |  |                    |  |                 +--| (98)
+                    |  |                    |  |                 |  +--Plagiochila_sichotensis
+                    |  |                    |  |              +--| (89)
+                    |  |                    |  |              |  |        +--Plagiochila_asplenioides
+                    |  |                    |  |              |  |     +--| (100)
+                    |  |                    |  |              |  |     |  +--Plagiochila_britannica
+                    |  |                    |  |              |  |  +--| (81)
+                    |  |                    |  |              |  |  |  +--Plagiochila_porelloides
+                    |  |                    |  |              |  +--| (92)
+                    |  |                    |  |              |     |     +--Plagiochila_hakkodensis
+                    |  |                    |  |              |     |  +--| (84)
+                    |  |                    |  |              |     |  |  |  +--Plagiochila_korthalsiana
+                    |  |                    |  |              |     |  |  +--| (91)
+                    |  |                    |  |              |     |  |     +--Plagiochila_taiwanensis
+                    |  |                    |  |              |     +--| (79)
+                    |  |                    |  |              |        +--Plagiochila_orbicularis
+                    |  |                    |  |           +--| (100)
+                    |  |                    |  |           |  +--Plagiochila_ovalifolia
+                    |  |                    |  |        +--| (97)
+                    |  |                    |  |        |  +--Plagiochila_elegans
+                    |  |                    |  |     +--| (83)
+                    |  |                    |  |     |  +------Plagiochila_trapezoidea
+                    |  |                    |  |  +--| (100)
+                    |  |                    |  |  |  +-----Plagiochila_bischleriana
+                    |  |                    |  +--| (88)
+                    |  |                    |     |           +--Plagiochila_magna
+                    |  |                    |     |        +--| (99)
+                    |  |                    |     |        |  +--Plagiochila_renitens
+                    |  |                    |     |     +--| (100)
+                    |  |                    |     |     |  +--Plagiochila_semidecurrens
+                    |  |                    |     |  +--| (94)
+                    |  |                    |     |  |  +--Plagiochila_peculiaris
+                    |  |                    |     +--| (97)
+                    |  |                    |        +--Plagiochila_pseudorenitens
+                    |  |                 +--| (93)
+                    |  |                 |  |     +----Plagiochila_abietina
+                    |  |                 |  |  +--| (100)
+                    |  |                 |  |  |  +--Plagiochila_hampeana
+                    |  |                 |  +--| (95)
+                    |  |                 |     |    +--Plagiochila_carringtonii
+                    |  |                 |     +----| (100)
+                    |  |                 |          +--Plagiochila_poeltii
+                    |  |              +--| (80)
+                    |  |              |  |                                      +--Plagiochila_squamulosa
+                    |  |              |  |                                   +--| (99)
+                    |  |              |  |                                   |  |  +---Plagiochila_strictifolia
+                    |  |              |  |                                   |  +--| (100)
+                    |  |              |  |                                   |     +--Plagiochila_terebrans
+                    |  |              |  |                                +--| (100)
+                    |  |              |  |                                |  +--Plagiochila_divergens
+                    |  |              |  |                             +--| (82)
+                    |  |              |  |                             |  |           +--Plagiochila_angustitexta
+                    |  |              |  |                             |  |        +--| (84)
+                    |  |              |  |                             |  |        |  |  +----Plagiochila_drepanophylla
+                    |  |              |  |                             |  |        |  +--| (88)
+                    |  |              |  |                             |  |        |     +--------Plagiochila_effusa
+                    |  |              |  |                             |  |     +--| (37)
+                    |  |              |  |                             |  |     |  |           +--Plagiochila_crispabilis
+                    |  |              |  |                             |  |     |  |        +--| (91)
+                    |  |              |  |                             |  |     |  |        |  +--Plagiochila_raddiana
+                    |  |              |  |                             |  |     |  |     +--| (92)
+                    |  |              |  |                             |  |     |  |     |  |  +--Plagiochila_disticha
+                    |  |              |  |                             |  |     |  |     |  +--| (97)
+                    |  |              |  |                             |  |     |  |     |     +--Plagiochila_montagnei
+                    |  |              |  |                             |  |     |  |  +--| (83)
+                    |  |              |  |                             |  |     |  |  |  |     +--Plagiochila_patula
+                    |  |              |  |                             |  |     |  |  |  |  +--| (99)
+                    |  |              |  |                             |  |     |  |  |  |  |  +---Plagiochila_virginica
+                    |  |              |  |                             |  |     |  |  |  +--| (65)
+                    |  |              |  |                             |  |     |  |  |     +--Plagiochila_tamariscina
+                    |  |              |  |                             |  |     |  +--| (45)
+                    |  |              |  |                             |  |     |     +--Plagiochila_fastigiata
+                    |  |              |  |                             |  |  +--| (55)
+                    |  |              |  |                             |  |  |  +--Plagiochila_deflexirama
+                    |  |              |  |                             |  +--| (88)
+                    |  |              |  |                             |     +------Plagiochila_laetevirens
+                    |  |              |  |                          +--| (65)
+                    |  |              |  |                          |  |        +----Plagiochila_corrugata
+                    |  |              |  |                          |  |     +--| (100)
+                    |  |              |  |                          |  |     |  +----Plagiochila_teysmannii
+                    |  |              |  |                          |  |  +--| (47)
+                    |  |              |  |                          |  |  |  |  +--Plagiochila_obtusa
+                    |  |              |  |                          |  |  |  +--| (94)
+                    |  |              |  |                          |  |  |     |  +---Plagiochila_propinqua
+                    |  |              |  |                          |  |  |     +--| (100)
+                    |  |              |  |                          |  |  |        +--Plagiochila_streimannii
+                    |  |              |  |                          |  +--| (46)
+                    |  |              |  |                          |     |  +---Plagiochila_javanica
+                    |  |              |  |                          |     +--| (100)
+                    |  |              |  |                          |        +--Plagiochila_salacensis
+                    |  |              |  |                       +--| (100)
+                    |  |              |  |                       |  +-----Plagiochila_paucidens
+                    |  |              |  |                    +--| (99)
+                    |  |              |  |                    |  +--Plagiochila_junghuhniana
+                    |  |              |  |                 +--| (85)
+                    |  |              |  |                 |  |  +--Plagiochila_incerta
+                    |  |              |  |                 |  +--| (100)
+                    |  |              |  |                 |     |  +--Plagiochila_lastii
+                    |  |              |  |                 |     +--| (100)
+                    |  |              |  |                 |        +--Plagiochila_repanda
+                    |  |              |  |              +--| (89)
+                    |  |              |  |              |  +--Plagiochila_daviesiana
+                    |  |              |  |           +--| (72)
+                    |  |              |  |           |  |             +--Plagiochila_alta
+                    |  |              |  |           |  |          +--| (100)
+                    |  |              |  |           |  |          |  +--Plagiochila_pacifica
+                    |  |              |  |           |  |     +----| (81)
+                    |  |              |  |           |  |     |    +--Plagiochila_arbuscula
+                    |  |              |  |           |  |  +--| (76)
+                    |  |              |  |           |  |  |  |  +--Plagiochila_parvifolia
+                    |  |              |  |           |  |  |  +--| (100)
+                    |  |              |  |           |  |  |     +--Plagiochila_subtropica
+                    |  |              |  |           |  +--| (74)
+                    |  |              |  |           |     |     +--Plagiochila_kunmingensis
+                    |  |              |  |           |     |  +--| (100)
+                    |  |              |  |           |     |  |  +--Plagiochila_wightii
+                    |  |              |  |           |     +--| (100)
+                    |  |              |  |           |        +--Plagiochila_nepalensis
+                    |  |              |  |        +--| (75)
+                    |  |              |  |        |  +---Plagiochila_ericicola
+                    |  |              |  |     +--| (79)
+                    |  |              |  |     |  |  +--Plagiochila_fusifera
+                    |  |              |  |     |  +--| (100)
+                    |  |              |  |     |     +--Plagiochila_kiaeri
+                    |  |              |  |  +--| (76)
+                    |  |              |  |  |  |  +---Plagiochila_barteri
+                    |  |              |  |  |  +--| (100)
+                    |  |              |  |  |     +---Plagiochila_colorans
+                    |  |              |  +--| (76)
+                    |  |              |     |               +--Plagiochila_bantamensis
+                    |  |              |     |            +--| (62)
+                    |  |              |     |            |  |    +-----------Plagiochila_chauviniana
+                    |  |              |     |            |  +----| (83)
+                    |  |              |     |            |       +----Plagiochila_vitiensis
+                    |  |              |     |         +--| (69)
+                    |  |              |     |         |  +------Plagiochila_sandei
+                    |  |              |     |      +--| (69)
+                    |  |              |     |      |  |      +--Plagiochila_duthieana
+                    |  |              |     |      |  +------| (100)
+                    |  |              |     |      |         +--Plagiochila_sciophila
+                    |  |              |     |   +--| (68)
+                    |  |              |     |   |  +-----------Plagiochila_subplana
+                    |  |              |     +---| (100)
+                    |  |              |         +-----Plagiochila_integerrima
+                    |  |           +--| (79)
+                    |  |           |  +--Plagiochila_andina
+                    |  |        +--| (80)
+                    |  |        |  |                 +--Plagiochila_aerea
+                    |  |        |  |              +--| (89)
+                    |  |        |  |              |  +--Plagiochila_fuscolutea
+                    |  |        |  |           +--| (99)
+                    |  |        |  |           |  +--Plagiochila_dependula
+                    |  |        |  |        +--| (100)
+                    |  |        |  |        |  +--Plagiochila_longiramea
+                    |  |        |  |     +--| (100)
+                    |  |        |  |     |  +-----Plagiochila_tabinensis
+                    |  |        |  |  +--| (96)
+                    |  |        |  |  |  |  +---Plagiochila_cristata
+                    |  |        |  |  |  +--| (100)
+                    |  |        |  |  |     +--Plagiochila_grandicrista
+                    |  |        |  +--| (100)
+                    |  |        |     |           +--Plagiochila_amicta
+                    |  |        |     |        +--| (100)
+                    |  |        |     |        |  +--Plagiochila_ensiformis
+                    |  |        |     |     +--| (98)
+                    |  |        |     |     |  |  +--Plagiochila_boryana
+                    |  |        |     |     |  +--| (98)
+                    |  |        |     |     |     |           +--Plagiochila_cucullifolia
+                    |  |        |     |     |     |        +--| (100)
+                    |  |        |     |     |     |        |  +--Plagiochila_patriciae
+                    |  |        |     |     |     |     +--| (99)
+                    |  |        |     |     |     |     |  |  +--Plagiochila_dimorpha
+                    |  |        |     |     |     |     |  +--| (100)
+                    |  |        |     |     |     |     |     +--Plagiochila_turgida
+                    |  |        |     |     |     |  +--| (99)
+                    |  |        |     |     |     |  |  +--Plagiochila_macrostachya
+                    |  |        |     |     |     +--| (98)
+                    |  |        |     |     |        +---Plagiochila_flabelliflora
+                    |  |        |     |  +--| (100)
+                    |  |        |     |  |  +----------Plagiochila_superba
+                    |  |        |     +--| (100)
+                    |  |        |        +--------Plagiochila_vincentina
+                    |  |     +--| (53)
+                    |  |     |  |       +--Plagiochila_diversifolia
+                    |  |     |  |  +----| (100)
+                    |  |     |  |  |    +--Plagiochila_longispina
+                    |  |     |  +--| (100)
+                    |  |     |     |  +----Plagiochila_dusenii
+                    |  |     |     +--| (99)
+                    |  |     |        +---Plagiochila_validissima
+                    |  |  +--| (99)
+                    |  |  |  |           +--Plagiochila_acanthocaulis
+                    |  |  |  |        +--| (96)
+                    |  |  |  |        |  |  +--Plagiochila_deltoidea
+                    |  |  |  |        |  +--| (100)
+                    |  |  |  |        |     +--Plagiochila_ramosissima
+                    |  |  |  |     +--| (93)
+                    |  |  |  |     |  +------Plagiochila_bicornuta
+                    |  |  |  |  +--| (96)
+                    |  |  |  |  |  |     +--Plagiochila_crozetensis
+                    |  |  |  |  |  |  +--| (100)
+                    |  |  |  |  |  |  |  +--Plagiochila_heterodonta
+                    |  |  |  |  |  +--| (100)
+                    |  |  |  |  |     +----Plagiochila_dura
+                    |  |  |  +--| (77)
+                    |  |  |     |           +-------Plagiochila_annotina
+                    |  |  |     |        +--| (75)
+                    |  |  |     |        |  |     +------Plagiochila_fusca
+                    |  |  |     |        |  |  +--| (99)
+                    |  |  |     |        |  |  |  +----------Plagiochila_gymnoclada
+                    |  |  |     |        |  +--| (96)
+                    |  |  |     |        |     +--Plagiochila_stephensoniana
+                    |  |  |     |     +--| (80)
+                    |  |  |     |     |  |                    +--Plagiochila_baylisii
+                    |  |  |     |     |  |                 +--| (99)
+                    |  |  |     |     |  |                 |  +--Plagiochila_conturbata
+                    |  |  |     |     |  |              +--| (99)
+                    |  |  |     |     |  |              |  +--Plagiochila_hartziana
+                    |  |  |     |     |  |           +--| (100)
+                    |  |  |     |     |  |           |  +--Plagiochila_trispicata
+                    |  |  |     |     |  |        +--| (100)
+                    |  |  |     |     |  |        |  +--Plagiochila_fasciculata
+                    |  |  |     |     |  |     +--| (82)
+                    |  |  |     |     |  |     |  +---Plagiochila_colensoi
+                    |  |  |     |     |  |  +--| (80)
+                    |  |  |     |     |  |  |  +--Plagiochila_incurvicolla
+                    |  |  |     |     |  +--| (73)
+                    |  |  |     |     |     +-----Plagiochila_strombifolia
+                    |  |  |     |  +--| (79)
+                    |  |  |     |  |  |  +--Plagiochila_circinalis
+                    |  |  |     |  |  +--| (99)
+                    |  |  |     |  |     |  +--Plagiochila_circumdentata
+                    |  |  |     |  |     +--| (98)
+                    |  |  |     |  |        +---Plagiochila_kirkii
+                    |  |  |     +--| (80)
+                    |  |  |        |        +--Plagiochila_badia
+                    |  |  |        |     +--| (99)
+                    |  |  |        |     |  +--Plagiochila_sticticola
+                    |  |  |        |  +--| (100)
+                    |  |  |        |  |  |        +-----Plagiochila_bifaria
+                    |  |  |        |  |  |     +--| (100)
+                    |  |  |        |  |  |     |  |        +--Plagiochila_lunata
+                    |  |  |        |  |  |     |  |     +--| (100)
+                    |  |  |        |  |  |     |  |     |  +--Plagiochila_spinulosa
+                    |  |  |        |  |  |     |  |  +--| (100)
+                    |  |  |        |  |  |     |  |  |  +--Plagiochila_punctata
+                    |  |  |        |  |  |     |  +--| (100)
+                    |  |  |        |  |  |     |     |  +----Plagiochila_pachyloma
+                    |  |  |        |  |  |     |     +--| (100)
+                    |  |  |        |  |  |     |        +--Plagiochila_stricta
+                    |  |  |        |  |  |  +--| (100)
+                    |  |  |        |  |  |  |  |  +--Plagiochila_retrorsa
+                    |  |  |        |  |  |  |  +--| (100)
+                    |  |  |        |  |  |  |     +---Plagiochila_tenuis
+                    |  |  |        |  |  +--| (100)
+                    |  |  |        |  |     +--Plagiochila_rubescens
+                    |  |  |        +--| (100)
+                    |  |  |           |            +-------Plagiochila_bicuspidata
+                    |  |  |           |         +--| (96)
+                    |  |  |           |         |  +-------------------Plagiochila_loriloba
+                    |  |  |           |     +---| (100)
+                    |  |  |           |     |   |  +-----------------Plagiochila_caduciloba
+                    |  |  |           |     |   +--| (97)
+                    |  |  |           |     |      |     +----Plagiochila_cuneata
+                    |  |  |           |     |      |  +--| (95)
+                    |  |  |           |     |      |  |  +--Plagiochila_steyermarkii
+                    |  |  |           |     |      +--| (97)
+                    |  |  |           |     |         +-------Plagiochila_exigua
+                    |  |  |           |  +--| (100)
+                    |  |  |           |  |  |        +----Plagiochila_gymnocalycina
+                    |  |  |           |  |  |     +--| (100)
+                    |  |  |           |  |  |     |  +--Plagiochila_heteromalla
+                    |  |  |           |  |  |  +--| (98)
+                    |  |  |           |  |  |  |  +--------Plagiochila_trichostoma
+                    |  |  |           |  |  +--| (100)
+                    |  |  |           |  |     +---------Plagiochila_maderensis
+                    |  |  |           +--| (100)
+                    |  |  |              |     +---Plagiochila_deflexa
+                    |  |  |              |  +--| (100)
+                    |  |  |              |  |  +--Plagiochila_pectinata
+                    |  |  |              +--| (96)
+                    |  |  |                 +----Plagiochila_rutilans
+                    |  +--| (100)
+                    |     |                          +----------Plagiochila_alternans
+                    |     |                       +--| (75)
+                    |     |                       |  +----Plagiochila_banksiana
+                    |     |                    +--| (97)
+                    |     |                    |  |          +--Plagiochila_ansata
+                    |     |                    |  |       +--| (100)
+                    |     |                    |  |       |  +--Plagiochila_minutula
+                    |     |                    |  |  +----| (100)
+                    |     |                    |  |  |    +--Plagiochila_obovata
+                    |     |                    |  +--| (73)
+                    |     |                    |     +--------Plagiochila_gregaria
+                    |     |                 +--| (66)
+                    |     |                 |  +--Plagiochila_equitans
+                    |     |              +--| (43)
+                    |     |              |  |         +--Plagiochila_chonotica
+                    |     |              |  |     +---| (100)
+                    |     |              |  |     |   +--Plagiochila_latifrons
+                    |     |              |  |  +--| (100)
+                    |     |              |  |  |  +-----Plagiochila_hookeriana
+                    |     |              |  +--| (99)
+                    |     |              |     +-----Plagiochila_ovata
+                    |     |           +--| (48)
+                    |     |           |  +----Plagiochila_subpectinata
+                    |     |        +--| (53)
+                    |     |        |  +---Plagiochila_rutlandii
+                    |     |     +--| (97)
+                    |     |     |  |     +----Plagiochila_baileyana
+                    |     |     |  |  +--| (99)
+                    |     |     |  |  |  +--Plagiochila_intertexta
+                    |     |     |  +--| (98)
+                    |     |     |     |  +--Plagiochila_fuscella
+                    |     |     |     +--| (100)
+                    |     |     |        |  +--Plagiochila_gigantea
+                    |     |     |        +--| (100)
+                    |     |     |           +--Plagiochila_retrospectans
+                    |     |  +--| (100)
+                    |     |  |  +--------Plagiochila_nobilis
+                    |     +--| (100)
+                    |        +------Plagiochila_fragmentissima
+                 +--| (98)
+                 |  +-------------Pseudolophocolea_denticulata
+             +---| (100)
+             |   |          +--Dinckleria_pleurata
+             |   |       +--| (99)
+             |   |       |  +------------Dinckleria_fruticella
+             |   +-------| (100)
+             |           +------------Dinckleria_singularis
+        +----| (100)
+        |    +---------------------Lophocolea_heterophylla
+     +--| (91)
+     |  +---------------------------------Trichocolea_tomentella
++----| (96)
+|    |  +--------------------------------------Lepidozia_ulothrix
+|    +--| (95)
+|       +------------------Triandrophyllum_subtrifidum
+|
++-------------------------------------Blepharostoma_trichophyllum
+|
++-----------------------------------Pedinophyllum_truncatum
+
+
+Consensus tree in newick format: 
+
+((((((((((((Chiastocaulon_biserialis:0.0130266085,Chiastocaulon_dendroides:0.0163721306)55:0.0060184783,(Chiastocaulon_caledonicum:0.0141796145,(((Chiastocaulon_geminifolium:0.0049252430,Chiastocaulon_oppositum:0.0072933652)100:0.0059565312,Chiastocaulon_theriotianum:0.0179155022)100:0.0055047920,Chiastocaulon_mayebarae:0.0138588702)100:0.0038159966)100:0.0103952855)46:0.0008862217,((Chiastocaulon_conjugatum:0.0042034723,Chiastocaulon_braunianum:0.0087996776)100:0.0093630979,Chiastocaulon_flamabilis:0.0248327927)49:0.0041330413)93:0.0013106122,Chiastocaulon_proliferum:0.0136790450)100:0.0020214645,((Pedinophyllopsis_abdita:0.0259194221,Pedinophyllum_interruptum:0.0160591569)93:0.0051404368,Cryptoplagiochila_radiculosa:0.0144003371)93:0.0016221157)93:0.0034132130,((((((((((Plagiochila_austinii:0.0104264122,(Plagiochila_flexuosa:0.0013655884,Plagiochila_trabeculata:0.0009115874)100:0.0096711546)100:0.0037426317,(Plagiochila_frondescens:0.0090581490,(Plagiochila_fruticosa:0.0029087927,Plagiochila_pulcherrima:0.0023700907)100:0.0046336043)100:0.0028355597)100:0.0057983375,(((((((Plagiochila_arctica:0.0030866070,Plagiochila_sichotensis:0.0084655236)98:0.0014011265,(((Plagiochila_asplenioides:0.0053283889,Plagiochila_britannica:0.0009975106)100:0.0028191162,Plagiochila_porelloides:0.0042361255)81:0.0023437984,((Plagiochila_hakkodensis:0.0030085348,(Plagiochila_korthalsiana:0.0053117280,Plagiochila_taiwanensis:0.0024785038)91:0.0007248194)84:0.0007071288,Plagiochila_orbicularis:0.0036567869)79:0.0006847463)92:0.0012344799)89:0.0013304511,Plagiochila_ovalifolia:0.0079600559)100:0.0012367617,Plagiochila_elegans:0.0063748933)97:0.0017064539,Plagiochila_trapezoidea:0.0172998892)83:0.0006793478,Plagiochila_bischleriana:0.0147572569)100:0.0020744895,((((Plagiochila_magna:0.0059157460,Plagiochila_renitens:0.0093953285)99:0.0002768682,Plagiochila_semidecurrens:0.0075472606)100:0.0024822396,Plagiochila_peculiaris:0.0079393535)94:0.0015840076,Plagiochila_pseudorenitens:0.0084311124)97:0.0018540569)88:0.0010325428)90:0.0003286934,((Plagiochila_abietina:0.0138226018,Plagiochila_hampeana:0.0061577198)100:0.0074855325,(Plagiochila_carringtonii:0.0075356625,Plagiochila_poeltii:0.0031975490)100:0.0137793398)95:0.0017027513)93:0.0018445886,(((((((((((((Plagiochila_squamulosa:0.0053765014,(Plagiochila_strictifolia:0.0116306684,Plagiochila_terebrans:0.0076285435)100:0.0018293017)99:0.0018216227,Plagiochila_divergens:0.0050480687)100:0.0019495020,((((Plagiochila_angustitexta:0.0081117731,(Plagiochila_drepanophylla:0.0140343221,Plagiochila_effusa:0.0215952574)88:0.0019678342)84:0.0024764851,((((Plagiochila_crispabilis:0.0044821906,Plagiochila_raddiana:0.0060128490)91:0.0016012575,(Plagiochila_disticha:0.0089080961,Plagiochila_montagnei:0.0072936115)97:0.0039015684)92:0.0012295909,((Plagiochila_patula:0.0032956342,Plagiochila_virginica:0.0103935430)99:0.0027697639,Plagiochila_tamariscina:0.0047622660)65:0.0007284248)83:0.0008919123,Plagiochila_fastigiata:0.0068529017)45:0.0004968077)37:0.0003006966,Plagiochila_deflexirama:0.0052521586)55:0.0007924334,Plagiochila_laetevirens:0.0170626096)88:0.0027656781)82:0.0008031385,(((Plagiochila_corrugata:0.0135930625,Plagiochila_teysmannii:0.0123740947)100:0.0060682458,(Plagiochila_obtusa:0.0049839807,(Plagiochila_propinqua:0.0116168388,Plagiochila_streimannii:0.0007458623)100:0.0064344493)94:0.0020135301)47:0.0007152969,(Plagiochila_javanica:0.0109479242,Plagiochila_salacensis:0.0041308480)100:0.0065585491)46:0.0003155225)65:0.0016076725,Plagiochila_paucidens:0.0144853091)100:0.0036881464,Plagiochila_junghuhniana:0.0088525202)99:0.0026750723,(Plagiochila_incerta:0.0035381726,(Plagiochila_lastii:0.0043199633,Plagiochila_repanda:0.0066719880)100:0.0033988018)100:0.0040357692)85:0.0003687608,Plagiochila_daviesiana:0.0089684812)89:0.0005018513,((((Plagiochila_alta:0.0061889544,Plagiochila_pacifica:0.0014244774)100:0.0041476045,Plagiochila_arbuscula:0.0018976173)81:0.0132226494,(Plagiochila_parvifolia:0.0011976309,Plagiochila_subtropica:0.0021897307)100:0.0077994638)76:0.0015782798,((Plagiochila_kunmingensis:0.0000023326,Plagiochila_wightii:0.0000024863)100:0.0007675248,Plagiochila_nepalensis:0.0030775821)100:0.0039611357)74:0.0015124339)72:0.0024673257,Plagiochila_ericicola:0.0100727115)75:0.0012997358,(Plagiochila_fusifera:0.0015848408,Plagiochila_kiaeri:0.0054634378)100:0.0089276471)79:0.0014165476,(Plagiochila_barteri:0.0112510816,Plagiochila_colorans:0.0100784719)100:0.0031065438)76:0.0011326417,(((((Plagiochila_bantamensis:0.0076949615,(Plagiochila_chauviniana:0.0287916113,Plagiochila_vitiensis:0.0124324077)83:0.0128800423)62:0.0081193991,Plagiochila_sandei:0.0172575842)69:0.0038348788,(Plagiochila_duthieana:0.0064893628,Plagiochila_sciophila:0.0042099786)100:0.0185422691)69:0.0034622690,Plagiochila_subplana:0.0305077222)68:0.0025164284,Plagiochila_integerrima:0.0151922154)100:0.0116082277)76:0.0012598220)80:0.0020996092,Plagiochila_andina:0.0072085822)79:0.0028807613,((((((Plagiochila_aerea:0.0084565899,Plagiochila_fuscolutea:0.0087080705)89:0.0000021717,Plagiochila_dependula:0.0023856847)99:0.0019582752,Plagiochila_longiramea:0.0060618607)100:0.0055969988,Plagiochila_tabinensis:0.0162152122)100:0.0055792885,(Plagiochila_cristata:0.0099125444,Plagiochila_grandicrista:0.0062487573)100:0.0058199266)96:0.0022072966,((((Plagiochila_amicta:0.0040979192,Plagiochila_ensiformis:0.0078610066)100:0.0046523869,(Plagiochila_boryana:0.0035547625,((((Plagiochila_cucullifolia:0.0039983837,Plagiochila_patriciae:0.0036800796)100:0.0016928275,(Plagiochila_dimorpha:0.0026593217,Plagiochila_turgida:0.0008798012)100:0.0035846020)99:0.0027050790,Plagiochila_macrostachya:0.0051615415)99:0.0001647693,Plagiochila_flabelliflora:0.0111106984)98:0.0038381498)98:0.0025288937)98:0.0024292279,Plagiochila_superba:0.0279045196)100:0.0038123573,Plagiochila_vincentina:0.0237298507)100:0.0042665623)100:0.0038488356)80:0.0038129596,((Plagiochila_diversifolia:0.0034257098,Plagiochila_longispina:0.0036500107)100:0.0140696198,(Plagiochila_dusenii:0.0132184787,Plagiochila_validissima:0.0107022934)99:0.0016982116)100:0.0043955487)53:0.0013947807,((((Plagiochila_acanthocaulis:0.0072406198,(Plagiochila_deltoidea:0.0003959357,Plagiochila_ramosissima:0.0015054406)100:0.0055017006)96:0.0007505443,Plagiochila_bicornuta:0.0182133595)93:0.0015015150,((Plagiochila_crozetensis:0.0010670046,Plagiochila_heterodonta:0.0019167687)100:0.0090634519,Plagiochila_dura:0.0124958007)100:0.0050903912)96:0.0040268476,((((Plagiochila_annotina:0.0200302680,((Plagiochila_fusca:0.0168246282,Plagiochila_gymnoclada:0.0267717683)99:0.0018397805,Plagiochila_stephensoniana:0.0077442459)96:0.0030422833)75:0.0005635004,(((((((Plagiochila_baylisii:0.0024934980,Plagiochila_conturbata:0.0015028888)99:0.0021571344,Plagiochila_hartziana:0.0020408679)99:0.0000024474,Plagiochila_trispicata:0.0010087558)100:0.0035283994,Plagiochila_fasciculata:0.0076143875)100:0.0032054627,Plagiochila_colensoi:0.0109244745)82:0.0013992559,Plagiochila_incurvicolla:0.0064281815)80:0.0010759800,Plagiochila_strombifolia:0.0144407058)73:0.0007515952)80:0.0023538139,(Plagiochila_circinalis:0.0093948320,(Plagiochila_circumdentata:0.0082642665,Plagiochila_kirkii:0.0099688134)98:0.0012373354)99:0.0062647729)79:0.0026732160,(((Plagiochila_badia:0.0038679317,Plagiochila_sticticola:0.0018083575)99:0.0018919126,(((Plagiochila_bifaria:0.0159023408,(((Plagiochila_lunata:0.0041201585,Plagiochila_spinulosa:0.0017249174)100:0.0038698332,Plagiochila_punctata:0.0066136192)100:0.0009254421,(Plagiochila_pachyloma:0.0137522941,Plagiochila_stricta:0.0059954830)100:0.0015242689)100:0.0009915603)100:0.0011520458,(Plagiochila_retrorsa:0.0053519349,Plagiochila_tenuis:0.0110068045)100:0.0014986253)100:0.0044468338,Plagiochila_rubescens:0.0032955310)100:0.0032774803)100:0.0034499699,((((Plagiochila_bicuspidata:0.0205568173,Plagiochila_loriloba:0.0484094134)96:0.0043738633,(Plagiochila_caduciloba:0.0444996829,((Plagiochila_cuneata:0.0127241325,Plagiochila_steyermarkii:0.0093264900)95:0.0004240690,Plagiochila_exigua:0.0205908581)97:0.0014417001)97:0.0079989522)100:0.0099201388,(((Plagiochila_gymnocalycina:0.0129700633,Plagiochila_heteromalla:0.0036481291)100:0.0067669104,Plagiochila_trichostoma:0.0220958735)98:0.0031432329,Plagiochila_maderensis:0.0240992864)100:0.0039004674)100:0.0040767234,((Plagiochila_deflexa:0.0099076924,Plagiochila_pectinata:0.0018945069)100:0.0048458437,Plagiochila_rutilans:0.0133445166)96:0.0033065542)100:0.0084674881)100:0.0040587069)80:0.0054638619)77:0.0017188597)99:0.0046560635,(((((((((Plagiochila_alternans:0.0267869454,Plagiochila_banksiana:0.0142787504)75:0.0014541358,(((Plagiochila_ansata:0.0019085346,Plagiochila_minutula:0.0012168456)100:0.0049011889,Plagiochila_obovata:0.0045404329)100:0.0124971429,Plagiochila_gregaria:0.0219072687)73:0.0009201700)97:0.0010023007,Plagiochila_equitans:0.0092493169)66:0.0006999148,(((Plagiochila_chonotica:0.0012314010,Plagiochila_latifrons:0.0044083470)100:0.0109884073,Plagiochila_hookeriana:0.0153089844)100:0.0033802833,Plagiochila_ovata:0.0145109611)99:0.0015133508)43:0.0002843817,Plagiochila_subpectinata:0.0123642716)48:0.0005959638,Plagiochila_rutlandii:0.0102539095)53:0.0008467406,((Plagiochila_baileyana:0.0143220285,Plagiochila_intertexta:0.0033771009)99:0.0048430146,(Plagiochila_fuscella:0.0042755805,(Plagiochila_gigantea:0.0052829563,Plagiochila_retrospectans:0.0043079057)100:0.0003721682)100:0.0053065131)98:0.0009410488)97:0.0015231644,Plagiochila_nobilis:0.0223753880)100:0.0078912850,Plagiochila_fragmentissima:0.0186939388)100:0.0051408596)100:0.0063880126)98:0.0043057417,Pseudolophocolea_denticulata:0.0344697240)98:0.0020638144,((Dinckleria_pleurata:0.0090526404,Dinckleria_fruticella:0.0314037007)99:0.0083378217,Dinckleria_singularis:0.0316634034)100:0.0206505949)100:0.0108205142,Lophocolea_heterophylla:0.0540975909)100:0.0137457223,Trichocolea_tomentella:0.0829464649)91:0.0026495727,(Lepidozia_ulothrix:0.0946958834,Triandrophyllum_subtrifidum:0.0460043766)95:0.0059283230)96:0.0126970748,Blepharostoma_trichophyllum:0.0926742128,Pedinophyllum_truncatum:0.0874916630);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 23:38:58 2026
+Total CPU time used: 803.674951 seconds (0h:13m:23s)
+Total wall-clock time used: 816.9945669 seconds (0h:13m:36s)
+

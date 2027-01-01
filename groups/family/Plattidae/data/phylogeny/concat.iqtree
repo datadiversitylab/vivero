@@ -1,0 +1,192 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 12 taxa with 2 partitions and 1516 total sites (2.34719% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	12	1089	166	80	909	909	28S.fasta
+   2	DNA	11	427	294	174	151	151	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM3+R2:28S.fasta,TVM+G4:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM3+R2           -2895.393    5802.785 + 3.04e-314    5802.863 + 3.23e-314    5832.744 + 1.48e-323
+   2  TVM+G4            -2950.278    5912.557 + 3.04e-314    5912.757 + 3.23e-314    5936.897 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM3+F+R2      0.2761  TIM3{0.313712,2.20424,5.50126}+F{0.27004,0.21617,0.298742,0.215049}+R2{0.873751,0.268461,0.126249,6.06287}
+   2  TVM+F+G4       2.8461  TVM{1.19802,2.96414,3.59917,0.641745}+F{0.242019,0.216197,0.256338,0.285446}+G4{0.499462}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -5826.6704 (s.e. 144.4901)
+Unconstrained log-likelihood (without tree): -5787.5759
+Number of free parameters (#branches + #model parameters): 38
+Akaike information criterion (AIC) score: 11729.3409
+Corrected Akaike information criterion (AICc) score: 11731.3476
+Bayesian information criterion (BIC) score: 11931.6464
+
+Marginal log-likelihood of the tree: -6165.5967
+Marginal Akaike information criterion (mAIC) score: 12407.1935
+
+Total tree length (sum of branch lengths): 1.3297
+Sum of internal branch lengths: 0.2347 (17.6485% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Paralecithodendrium_chilostomum' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                   +--Coeuritrema_platti
+                                +--| (79)
+                                |  |        +**Hapalorhynchus_foliorchis
+                                |  |  +-----| (98)
+                                |  |  |     +**Hapalorhynchus_gracilis
+                                |  +--| (60)
+                                |     |                +--Platt_sinuosus
+                                |     +----------------| (100)
+                                |                      +--Platt_snyderi
+                             +--| (67)
+                             |  +--Hapalorhynchus_reelfooti
+                 +-----------| (99)
+                 |           +--Hapalorhynchus_conecuhensis
+      +----------| (95)
+      |          +--------------------------------------Schistosoma_japonicum
+   +--| (42)
+   |  +-------------------------------------------------Cardicola_orientalis
++--| (37)
+|  +------------------------------------------------Diplostomum_phoxini
+|
++--------------------------------Postharmostomum_commutatum
+|
++-----------------------------------------------------------Paralecithodendrium_chilostomum
+
+Tree in newick format:
+
+(((((((Coeuritrema_platti:0.0124396720,((Hapalorhynchus_foliorchis:0.0000025847,Hapalorhynchus_gracilis:0.0000010067)98:0.0303930541,(Platt_sinuosus:0.0113311706,Platt_snyderi:0.0055235088)100:0.0758766966)60:0.0095713111)79:0.0133008318,Hapalorhynchus_reelfooti:0.0045431700)67:0.0027256487,Hapalorhynchus_conecuhensis:0.0092336065)99:0.0566064469,Schistosoma_japonicum:0.1748356147)95:0.0483569248,Cardicola_orientalis:0.2225064551)42:0.0138079324,Diplostomum_phoxini:0.2160905856)37:0.0144217286,Postharmostomum_commutatum:0.1453807862,Paralecithodendrium_chilostomum:0.2627247846);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -5826.670837
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                   +--Coeuritrema_platti
+                                +--| (79)
+                                |  |        +--Hapalorhynchus_foliorchis
+                                |  |  +-----| (98)
+                                |  |  |     +--Hapalorhynchus_gracilis
+                                |  +--| (60)
+                                |     |                +--Platt_sinuosus
+                                |     +----------------| (100)
+                                |                      +--Platt_snyderi
+                             +--| (67)
+                             |  +--Hapalorhynchus_reelfooti
+                 +-----------| (99)
+                 |           +--Hapalorhynchus_conecuhensis
+      +----------| (95)
+      |          +--------------------------------------Schistosoma_japonicum
+   +--| (42)
+   |  +-------------------------------------------------Cardicola_orientalis
++--| (37)
+|  +------------------------------------------------Diplostomum_phoxini
+|
++--------------------------------Postharmostomum_commutatum
+|
++-----------------------------------------------------------Paralecithodendrium_chilostomum
+
+
+Consensus tree in newick format: 
+
+(((((((Coeuritrema_platti:0.0124394450,((Hapalorhynchus_foliorchis:0.0000022751,Hapalorhynchus_gracilis:0.0000027938)98:0.0303662556,(Platt_sinuosus:0.0113319894,Platt_snyderi:0.0055191061)100:0.0758416322)60:0.0095727104)79:0.0132951865,Hapalorhynchus_reelfooti:0.0045420802)67:0.0027268483,Hapalorhynchus_conecuhensis:0.0092297600)99:0.0566165374,Schistosoma_japonicum:0.1747550555)95:0.0483521559,Cardicola_orientalis:0.2224303879)42:0.0138005204,Diplostomum_phoxini:0.2160261743)37:0.0144407576,Postharmostomum_commutatum:0.1453395376,Paralecithodendrium_chilostomum:0.2626564468);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 23:34:17 2026
+Total CPU time used: 3.633477 seconds (0h:0m:3s)
+Total wall-clock time used: 3.750189066 seconds (0h:0m:3s)
+

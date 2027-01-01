@@ -1,0 +1,242 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 23 taxa with 3 partitions and 1483 total sites (36.6736% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	9	496	221	110	235	235	16S.fasta
+   2	DNA	23	616	241	192	346	346	COI.fasta
+   3	DNA	8	371	179	99	66	66	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TVM+F+G4:16S.fasta,HKY+F+I+R3:COI.fasta,HKY+F+I+R2:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TVM+F+G4          -2233.729    4485.457 + 3.04e-314    4485.828 + 3.23e-314    4523.317 + 1.48e-323
+   2  HKY+F+I+R3        -3882.221    7784.442 + 3.04e-314    7784.806 + 3.23e-314    7828.675 + 1.48e-323
+   3  HKY+F+I+R2        -2026.821    4069.642 + 3.04e-314    4070.040 + 3.23e-314    4100.971 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TVM+F+G4       0.2434  TVM{1.9646,11.1178,9.16263,0.666526}+F{0.351514,0.152952,0.194176,0.301358}+G4{0.477893}
+   2  HKY+F+I+R3     0.7647  HKY{8.31263}+F{0.274214,0.206585,0.19286,0.32634}+I{0.515846}+R3{0.226632,0.275611,0.205162,1.79354,0.0523605,10.8779}
+   3  HKY+F+I+R2     2.4021  HKY{1.8786}+F{0.188522,0.294297,0.305591,0.21159}+I{0.102466}+R2{0.724527,0.336194,0.173007,4.37218}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -8134.8639 (s.e. 177.0742)
+Unconstrained log-likelihood (without tree): -6376.1267
+Number of free parameters (#branches + #model parameters): 69
+Akaike information criterion (AIC) score: 16407.7278
+Corrected Akaike information criterion (AICc) score: 16414.5643
+Bayesian information criterion (BIC) score: 16773.5535
+
+Marginal log-likelihood of the tree: -9033.6919
+Marginal Akaike information criterion (mAIC) score: 18205.3837
+
+Total tree length (sum of branch lengths): 9.4738
+Sum of internal branch lengths: 1.0679 (11.2726% of tree length)
+
+WARNING: 2 near-zero internal branches (<0.0007) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Aplysia_punctata' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                     +--Liobaicalia_stiedae
+                  +--| (62)
+                  |  |     +--Maackia_bythiniopsis
+                  |  |  +--| (37)
+                  |  |  |  +--Pseudobaikalia_zachwatkini
+                  |  +--| (48)
+                  |     |     +--Pseudobaikalia_pulla
+                  |     |  +--| (58)
+                  |     |  |  +--Parabaikalia_elata
+                  |     +--| (56)
+                  |        |  +--Parabaikalia_florii
+                  |        +--| (89)
+                  |           +--Parabaikalia_oviformis
+               +**| (24)
+               |  |           +--Baicalia_carinata
+               |  |        +--| (99)
+               |  |        |  +--Baicalia_rugosa
+               |  |     +--| (100)
+               |  |     |  +--Baicalia_turriformis
+               |  |  +--| (97)
+               |  |  |  +--Baicalia_dybowskiana
+               |  +--| (80)
+               |     |  +--Baicalia_carinatocostata
+               |     +**| (49)
+               |        |     +--Godlewskia_wrzesniowskii
+               |        |  +--| (51)
+               |        |  |  +--Maackia_herderiana
+               |        +--| (49)
+               |           +--Pseudobaikalia_elegantula
+            +--| (59)
+            |  +--Maackia_costata
+         +--| (59)
+         |  +--Godlewskia_pulchella
+   +-----| (100)
+   |     +**Pseudobaikalia_contabulata
++--| (84)
+|  +-----Pyrgulopsis_peculiaris
+|
+|  +---Coxiella_striata
++--| (66)
+|  |  +---------Crepidula_unguiformis
+|  +--| (79)
+|     +----------------------Melanella_acicula
+|
++-----------------------------------------------------------Aplysia_punctata
+
+Tree in newick format:
+
+(((((((Liobaicalia_stiedae:0.0155788356,((Maackia_bythiniopsis:0.0250235850,Pseudobaikalia_zachwatkini:0.0271943504)37:0.0017901422,((Pseudobaikalia_pulla:0.0282429895,Parabaikalia_elata:0.0291155849)58:0.0044113426,(Parabaikalia_florii:0.0112960910,Parabaikalia_oviformis:0.0198878363)89:0.0108907947)56:0.0048309003)48:0.0138829936)62:0.0166289221,((((Baicalia_carinata:0.0030009157,Baicalia_rugosa:0.0074153196)99:0.0138468600,Baicalia_turriformis:0.0168626496)100:0.0217763816,Baicalia_dybowskiana:0.0418464827)97:0.0201573049,(Baicalia_carinatocostata:0.0542326178,((Godlewskia_wrzesniowskii:0.0299727809,Maackia_herderiana:0.0787426108)51:0.0098479016,Pseudobaikalia_elegantula:0.0621474920)49:0.0049770355)49:0.0000022198)80:0.0058275358)24:0.0000020106,Maackia_costata:0.0166743523)59:0.0160816615,Godlewskia_pulchella:0.0397129879)59:0.0078381135,Pseudobaikalia_contabulata:0.0000023081)100:0.5101818888,Pyrgulopsis_peculiaris:0.5019727995)84:0.1248469809,(Coxiella_striata:0.3740314838,(Crepidula_unguiformis:0.7543236884,Melanella_acicula:1.7596572345)79:0.2167098573)66:0.0634137643,Aplysia_punctata:4.5089565827);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -8134.865033
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                  +--Liobaicalia_stiedae
+               +--| (62)
+               |  |     +--Maackia_bythiniopsis
+               |  |  +--| (37)
+               |  |  |  +--Pseudobaikalia_zachwatkini
+               |  +--| (48)
+               |     |     +--Pseudobaikalia_pulla
+               |     |  +--| (58)
+               |     |  |  +--Parabaikalia_elata
+               |     +--| (56)
+               |        |  +--Parabaikalia_florii
+               |        +--| (89)
+               |           +--Parabaikalia_oviformis
+            +--| (59)
+            |  |  +--Maackia_costata
+            |  +--| (37)
+            |     |           +--Baicalia_carinata
+            |     |        +--| (99)
+            |     |        |  +--Baicalia_rugosa
+            |     |     +--| (100)
+            |     |     |  +--Baicalia_turriformis
+            |     |  +--| (97)
+            |     |  |  +--Baicalia_dybowskiana
+            |     +--| (80)
+            |        |  +--Baicalia_carinatocostata
+            |        +--| (49)
+            |           |     +--Godlewskia_wrzesniowskii
+            |           |  +--| (51)
+            |           |  |  +--Maackia_herderiana
+            |           +--| (49)
+            |              +--Pseudobaikalia_elegantula
+         +--| (59)
+         |  +--Godlewskia_pulchella
+   +-----| (100)
+   |     +--Pseudobaikalia_contabulata
++--| (84)
+|  +-----Pyrgulopsis_peculiaris
+|
+|  +---Coxiella_striata
++--| (66)
+|  |  +---------Crepidula_unguiformis
+|  +--| (79)
+|     +----------------------Melanella_acicula
+|
++----------------------------------------------------------Aplysia_punctata
+
+
+Consensus tree in newick format: 
+
+((((((Liobaicalia_stiedae:0.0155734122,((Maackia_bythiniopsis:0.0250258279,Pseudobaikalia_zachwatkini:0.0272014199)37:0.0017900579,((Pseudobaikalia_pulla:0.0282469455,Parabaikalia_elata:0.0291251041)58:0.0044100026,(Parabaikalia_florii:0.0112999375,Parabaikalia_oviformis:0.0198921714)89:0.0108909426)56:0.0048326522)48:0.0138821104)62:0.0166334783,(Maackia_costata:0.0166700964,((((Baicalia_carinata:0.0030007244,Baicalia_rugosa:0.0074157363)99:0.0138502253,Baicalia_turriformis:0.0168610322)100:0.0217815491,Baicalia_dybowskiana:0.0418514682)97:0.0201546478,(Baicalia_carinatocostata:0.0542340745,((Godlewskia_wrzesniowskii:0.0299740432,Maackia_herderiana:0.0787324077)51:0.0098413642,Pseudobaikalia_elegantula:0.0621447326)49:0.0049730925)49:0.0000025307)80:0.0058276480)37:0.0000026166)59:0.0160782178,Godlewskia_pulchella:0.0397066300)59:0.0078370283,Pseudobaikalia_contabulata:0.0000023189)100:0.5104664547,Pyrgulopsis_peculiaris:0.5019489489)84:0.1201144195,(Coxiella_striata:0.3741894068,(Crepidula_unguiformis:0.7539130755,Melanella_acicula:1.7592000898)79:0.2172651228)66:0.0671591075,Aplysia_punctata:4.5085808237);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 17:34:05 2026
+Total CPU time used: 11.330268 seconds (0h:0m:11s)
+Total wall-clock time used: 11.54075384 seconds (0h:0m:11s)
+

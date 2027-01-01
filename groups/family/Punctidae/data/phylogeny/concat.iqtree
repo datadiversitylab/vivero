@@ -1,0 +1,355 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 52 taxa with 2 partitions and 1764 total sites (14.5365% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	51	607	263	228	350	350	COI.fasta
+   2	DNA	41	1157	476	261	680	680	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: GTR+F+I+G4:COI.fasta,GTR+F+I+G4:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  GTR+F+I+G4        -8229.728   16481.457 + 3.01e-314   16481.900 + 3.23e-314   16529.950 + 1.48e-323
+   2  GTR+F+I+G4        -7165.334   14352.667 + 3.01e-314   14352.898 + 3.23e-314   14408.257 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  GTR+F+I+G4     2.1990  GTR{0.113463,17.8406,3.99489,1.3237,11.9729}+F{0.25769,0.135605,0.19789,0.408815}+I{0.546396}+G4{0.638076}
+   2  GTR+F+I+G4     0.3710  GTR{0.9208,1.74639,2.02991,0.454916,3.74384}+F{0.215448,0.267003,0.305377,0.212172}+I{0.34781}+G4{0.737366}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -15379.3987 (s.e. 493.0088)
+Unconstrained log-likelihood (without tree): -8098.7075
+Number of free parameters (#branches + #model parameters): 122
+Akaike information criterion (AIC) score: 31002.7974
+Corrected Akaike information criterion (AICc) score: 31021.0863
+Bayesian information criterion (BIC) score: 31670.7888
+
+Marginal log-likelihood of the tree: -16213.7380
+Marginal Akaike information criterion (mAIC) score: 32671.4761
+
+Total tree length (sum of branch lengths): 4.9962
+Sum of internal branch lengths: 1.0012 (20.0387% of tree length)
+
+WARNING: 2 near-zero internal branches (<0.0006) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Aplysia_punctata' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                  +-----Allenella_belli
+                               +--| (96)
+                               |  +------Pernastela_gnoma
+                            +--| (98)
+                            |  |           +--Allenella_formalis
+                            |  |        +--| (93)
+                            |  |        |  |  +--Charopinesta_goweri
+                            |  |        |  +--| (97)
+                            |  |        |     +--Semilaoma_lidgbirdensis
+                            |  |     +--| (92)
+                            |  |     |  +--Semilaoma_costata
+                            |  |  +--| (80)
+                            |  |  |  +--Charopinesta_suavis
+                            |  +**| (70)
+                            |     +--Allenella_planorum
+                         +--| (53)
+                         |  |  +--Dignamoconcha_charon
+                         |  +--| (100)
+                         |     |  +--Dignamoconcha_dulcissima
+                         |     +--| (99)
+                         |        +--Dignamoconcha_wilkinsoni
+                      +--| (72)
+                      |  +--Paralaoma_ninguicola
+                   +--| (99)
+                   |  +--Phrixgnathus_hamiltoni
+                +--| (76)
+                |  |     +--Cryptocharopa_exagitans
+                |  |  +--| (81)
+                |  |  |  |     +--Frustropa_alea
+                |  |  |  |  +--| (98)
+                |  |  |  |  |  +--Penescosta_mathewsi
+                |  |  |  +--| (81)
+                |  |  |     +--Norfolcioconcha_inimica
+                |  +--| (100)
+                |     +--Norfolcioconcha_norfolkensis
+             +--| (99)
+             |  |        +--Magilaoma_canobla
+             |  |     +--| (95)
+             |  |     |  |  +**Paralaoma_gelida
+             |  |     |  +--| (100)
+             |  |     |     +**Paralaoma_globula
+             |  |  +--| (86)
+             |  |  |  |                 +--Paralaoma_amblygona
+             |  |  |  |              +--| (94)
+             |  |  |  |              |  +--Paralaoma_borealis
+             |  |  |  |           +--| (89)
+             |  |  |  |           |  |  +--Paralaoma_hobarti
+             |  |  |  |           |  +--| (77)
+             |  |  |  |           |     +--Paralaoma_servilis
+             |  |  |  |        +--| (100)
+             |  |  |  |        |  |  +--Paralaoma_morti
+             |  |  |  |        |  +--| (100)
+             |  |  |  |        |     +--Paralaoma_retinoides
+             |  |  |  |     +--| (66)
+             |  |  |  |     |  |  +--Paralaoma_aprica
+             |  |  |  |     |  +--| (100)
+             |  |  |  |     |     +--Paralaoma_excavata
+             |  |  |  |  +--| (37)
+             |  |  |  |  |  +--Paralaoma_caputspinulae
+             |  |  |  +--| (56)
+             |  |  |     |        +--Paralaoma_cara
+             |  |  |     |     +**| (28)
+             |  |  |     |     |  +--Paralaoma_microcosmos
+             |  |  |     |  +--| (61)
+             |  |  |     |  |  |  +--Paralaoma_collisi
+             |  |  |     |  |  +--| (30)
+             |  |  |     |  |     +--Paralaoma_eurysiana
+             |  |  |     +--| (22)
+             |  |  |        |  +--Paralaoma_halli
+             |  |  |        +--| (35)
+             |  |  |           |     +--Paralaoma_parvissima
+             |  |  |           |  +--| (100)
+             |  |  |           |  |  +--Paralaoma_sinistra
+             |  |  |           +--| (69)
+             |  |  |              +--Paralaoma_weldii
+             |  +--| (95)
+             |     +--Paralaoma_mucoides
+          +--| (87)
+          |  |  +--Punctum_atomus
+          |  +--| (100)
+          |     |     +--Punctum_californicum
+          |     |  +--| (100)
+          |     |  |  |  +--Punctum_minutissimum
+          |     |  |  +--| (95)
+          |     |  |     +--Punctum_randolphii
+          |     +--| (80)
+          |        +--Punctum_pygmaeum
+       +--| (65)
+       |  |  +-----Sinployea_atiensis
+       |  +--| (73)
+       |     +----------Cystopelta_bicolor
+   +---| (94)
+   |   |     +--Laoma_leimonias
+   |   |  +--| (100)
+   |   |  |  +--Phrixgnathus_viridulus
+   |   +--| (99)
+   |      +--Phrixgnathus_celia
++--| (83)
+|  +------Pedicamista_coesus
+|
++--Magilaoma_penolensis
+|
++-----------------------------------------------------------Aplysia_punctata
+
+Tree in newick format:
+
+((((((((((((Allenella_belli:0.1668448861,Pernastela_gnoma:0.2034352938)96:0.0404662652,((((Allenella_formalis:0.0333294619,(Charopinesta_goweri:0.0489367566,Semilaoma_lidgbirdensis:0.0488384560)97:0.0076482564)93:0.0015825061,Semilaoma_costata:0.0534231400)92:0.0033273324,Charopinesta_suavis:0.0402331012)80:0.0045102541,Allenella_planorum:0.0240489754)70:0.0000021608)98:0.0203739539,(Dignamoconcha_charon:0.0250937046,(Dignamoconcha_dulcissima:0.0526426928,Dignamoconcha_wilkinsoni:0.0570844766)99:0.0078182940)100:0.1047773746)53:0.0105450438,Paralaoma_ninguicola:0.0496347962)72:0.0087403957,Phrixgnathus_hamiltoni:0.0669607052)99:0.0192835063,((Cryptocharopa_exagitans:0.0119394907,((Frustropa_alea:0.0159987423,Penescosta_mathewsi:0.0155654390)98:0.0079810283,Norfolcioconcha_inimica:0.0244726161)81:0.0012034929)81:0.0032919726,Norfolcioconcha_norfolkensis:0.0178352894)100:0.0831927251)76:0.0177766446,(((Magilaoma_canobla:0.0397694630,(Paralaoma_gelida:0.0000010000,Paralaoma_globula:0.0000020909)100:0.0281083871)95:0.0103854673,((((((Paralaoma_amblygona:0.0192788982,Paralaoma_borealis:0.0175912687)94:0.0087452124,(Paralaoma_hobarti:0.0250476655,Paralaoma_servilis:0.0173096402)77:0.0053011613)89:0.0054563417,(Paralaoma_morti:0.0035515289,Paralaoma_retinoides:0.0163344280)100:0.0111401840)100:0.0197828406,(Paralaoma_aprica:0.0047947482,Paralaoma_excavata:0.0152732288)100:0.0332282878)66:0.0039314317,Paralaoma_caputspinulae:0.0362284216)37:0.0014215086,(((Paralaoma_cara:0.0476737572,Paralaoma_microcosmos:0.0309886165)28:0.0000022058,(Paralaoma_collisi:0.0393586378,Paralaoma_eurysiana:0.0473677888)30:0.0044871593)61:0.0054732471,(Paralaoma_halli:0.0273474518,((Paralaoma_parvissima:0.0346172154,Paralaoma_sinistra:0.0218529489)100:0.0129687281,Paralaoma_weldii:0.0205357093)69:0.0072178173)35:0.0024071211)22:0.0015186999)56:0.0082242377)86:0.0091378986,Paralaoma_mucoides:0.0353488136)95:0.0133350504)99:0.0345553875,(Punctum_atomus:0.0206956751,((Punctum_californicum:0.0132276692,(Punctum_minutissimum:0.0219939188,Punctum_randolphii:0.0207977706)95:0.0040097253)100:0.0100782868,Punctum_pygmaeum:0.0151927965)80:0.0013700508)100:0.0755641668)87:0.0253322542,(Sinployea_atiensis:0.1671787788,Cystopelta_bicolor:0.2967218070)73:0.0562219868)65:0.0354707275,((Laoma_leimonias:0.0124005545,Phrixgnathus_viridulus:0.0982683444)100:0.0430520762,Phrixgnathus_celia:0.0677734374)99:0.0358434484)94:0.1138455637,Pedicamista_coesus:0.1904152013)83:0.0591435632,Magilaoma_penolensis:0.0066693939,Aplysia_punctata:1.5789809950);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -15379.431082
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                  +-----Allenella_belli
+                               +--| (96)
+                               |  +------Pernastela_gnoma
+                            +--| (98)
+                            |  |           +--Allenella_formalis
+                            |  |        +--| (93)
+                            |  |        |  |  +--Charopinesta_goweri
+                            |  |        |  +--| (97)
+                            |  |        |     +--Semilaoma_lidgbirdensis
+                            |  |     +--| (92)
+                            |  |     |  +--Semilaoma_costata
+                            |  |  +--| (80)
+                            |  |  |  +--Charopinesta_suavis
+                            |  +--| (70)
+                            |     +--Allenella_planorum
+                         +--| (53)
+                         |  |  +--Dignamoconcha_charon
+                         |  +--| (100)
+                         |     |  +--Dignamoconcha_dulcissima
+                         |     +--| (99)
+                         |        +--Dignamoconcha_wilkinsoni
+                      +--| (72)
+                      |  +--Paralaoma_ninguicola
+                   +--| (99)
+                   |  +--Phrixgnathus_hamiltoni
+                +--| (76)
+                |  |     +--Cryptocharopa_exagitans
+                |  |  +--| (81)
+                |  |  |  |     +--Frustropa_alea
+                |  |  |  |  +--| (98)
+                |  |  |  |  |  +--Penescosta_mathewsi
+                |  |  |  +--| (81)
+                |  |  |     +--Norfolcioconcha_inimica
+                |  +--| (100)
+                |     +--Norfolcioconcha_norfolkensis
+             +--| (99)
+             |  |        +--Magilaoma_canobla
+             |  |     +--| (95)
+             |  |     |  |  +--Paralaoma_gelida
+             |  |     |  +--| (100)
+             |  |     |     +--Paralaoma_globula
+             |  |  +--| (86)
+             |  |  |  |                 +--Paralaoma_amblygona
+             |  |  |  |              +--| (94)
+             |  |  |  |              |  +--Paralaoma_borealis
+             |  |  |  |           +--| (89)
+             |  |  |  |           |  |  +--Paralaoma_hobarti
+             |  |  |  |           |  +--| (77)
+             |  |  |  |           |     +--Paralaoma_servilis
+             |  |  |  |        +--| (100)
+             |  |  |  |        |  |  +--Paralaoma_morti
+             |  |  |  |        |  +--| (100)
+             |  |  |  |        |     +--Paralaoma_retinoides
+             |  |  |  |     +--| (66)
+             |  |  |  |     |  |  +--Paralaoma_aprica
+             |  |  |  |     |  +--| (100)
+             |  |  |  |     |     +--Paralaoma_excavata
+             |  |  |  |  +--| (37)
+             |  |  |  |  |  +--Paralaoma_caputspinulae
+             |  |  |  +--| (56)
+             |  |  |     |           +--Paralaoma_cara
+             |  |  |     |        +--| (41)
+             |  |  |     |        |  +--Paralaoma_eurysiana
+             |  |  |     |     +--| (41)
+             |  |  |     |     |  +--Paralaoma_microcosmos
+             |  |  |     |  +--| (61)
+             |  |  |     |  |  +--Paralaoma_collisi
+             |  |  |     +--| (22)
+             |  |  |        |  +--Paralaoma_halli
+             |  |  |        +--| (35)
+             |  |  |           |     +--Paralaoma_parvissima
+             |  |  |           |  +--| (100)
+             |  |  |           |  |  +--Paralaoma_sinistra
+             |  |  |           +--| (69)
+             |  |  |              +--Paralaoma_weldii
+             |  +--| (95)
+             |     +--Paralaoma_mucoides
+          +--| (87)
+          |  |  +--Punctum_atomus
+          |  +--| (100)
+          |     |     +--Punctum_californicum
+          |     |  +--| (100)
+          |     |  |  |  +--Punctum_minutissimum
+          |     |  |  +--| (95)
+          |     |  |     +--Punctum_randolphii
+          |     +--| (80)
+          |        +--Punctum_pygmaeum
+       +--| (65)
+       |  |  +-----Sinployea_atiensis
+       |  +--| (73)
+       |     +----------Cystopelta_bicolor
+   +---| (94)
+   |   |     +--Laoma_leimonias
+   |   |  +--| (100)
+   |   |  |  +--Phrixgnathus_viridulus
+   |   +--| (99)
+   |      +--Phrixgnathus_celia
++--| (83)
+|  +------Pedicamista_coesus
+|
++--Magilaoma_penolensis
+|
++-----------------------------------------------------------Aplysia_punctata
+
+
+Consensus tree in newick format: 
+
+((((((((((((Allenella_belli:0.1668164497,Pernastela_gnoma:0.2031365154)96:0.0405324426,((((Allenella_formalis:0.0332419474,(Charopinesta_goweri:0.0488425853,Semilaoma_lidgbirdensis:0.0487085490)97:0.0076311439)93:0.0015823528,Semilaoma_costata:0.0532188128)92:0.0033336835,Charopinesta_suavis:0.0399834517)80:0.0044354045,Allenella_planorum:0.0240243774)70:0.0000024019)98:0.0203250833,(Dignamoconcha_charon:0.0251215324,(Dignamoconcha_dulcissima:0.0523187537,Dignamoconcha_wilkinsoni:0.0565539422)99:0.0077884393)100:0.1046426799)53:0.0105176742,Paralaoma_ninguicola:0.0495527071)72:0.0087144729,Phrixgnathus_hamiltoni:0.0669455500)99:0.0192133478,((Cryptocharopa_exagitans:0.0119157246,((Frustropa_alea:0.0159404292,Penescosta_mathewsi:0.0155163318)98:0.0079710102,Norfolcioconcha_inimica:0.0244252325)81:0.0011531397)81:0.0032863836,Norfolcioconcha_norfolkensis:0.0177840056)100:0.0831142221)76:0.0177749805,(((Magilaoma_canobla:0.0396958274,(Paralaoma_gelida:0.0000026127,Paralaoma_globula:0.0000022553)100:0.0280213205)95:0.0102725578,((((((Paralaoma_amblygona:0.0192253784,Paralaoma_borealis:0.0174088937)94:0.0086769045,(Paralaoma_hobarti:0.0249028683,Paralaoma_servilis:0.0172791991)77:0.0052835891)89:0.0054289208,(Paralaoma_morti:0.0035308964,Paralaoma_retinoides:0.0162672838)100:0.0111286023)100:0.0197174411,(Paralaoma_aprica:0.0048010839,Paralaoma_excavata:0.0151875274)100:0.0330583152)66:0.0039470280,Paralaoma_caputspinulae:0.0362133221)37:0.0014306909,((((Paralaoma_cara:0.0445784101,Paralaoma_eurysiana:0.0482894714)41:0.0027689194,Paralaoma_microcosmos:0.0307717000)41:0.0010774464,Paralaoma_collisi:0.0424287591)61:0.0047082484,(Paralaoma_halli:0.0272227083,((Paralaoma_parvissima:0.0345686498,Paralaoma_sinistra:0.0217030807)100:0.0129716494,Paralaoma_weldii:0.0204999843)69:0.0070997190)35:0.0024226342)22:0.0015522716)56:0.0081844782)86:0.0091563027,Paralaoma_mucoides:0.0352478390)95:0.0133003981)99:0.0344501363,(Punctum_atomus:0.0206447917,((Punctum_californicum:0.0131841290,(Punctum_minutissimum:0.0218739271,Punctum_randolphii:0.0207335296)95:0.0039883925)100:0.0100516229,Punctum_pygmaeum:0.0151260136)80:0.0013348758)100:0.0755503035)87:0.0252784609,(Sinployea_atiensis:0.1671222331,Cystopelta_bicolor:0.2966439475)73:0.0561224542)65:0.0355209269,((Laoma_leimonias:0.0124982338,Phrixgnathus_viridulus:0.0974201627)100:0.0427554586,Phrixgnathus_celia:0.0675255689)99:0.0356982007)94:0.1136993150,Pedicamista_coesus:0.1905564144)83:0.0551428803,Magilaoma_penolensis:0.0092081636,Aplysia_punctata:1.5812067689);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 00:28:27 2027
+Total CPU time used: 61.118029 seconds (0h:1m:1s)
+Total wall-clock time used: 62.34297323 seconds (0h:1m:2s)
+

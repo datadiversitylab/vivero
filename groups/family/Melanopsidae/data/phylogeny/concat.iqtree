@@ -1,0 +1,217 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 16 taxa with 4 partitions and 1368 total sites (26.2427% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	10	290	62	14	227	227	16S.fasta
+   2	DNA	16	506	199	126	308	308	COI.fasta
+   3	DNA	9	271	35	11	231	231	H3.fasta
+   4	DNA	9	301	139	187	59	59	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM2u+G4:16S.fasta,TPM2u+F+I+G4:COI.fasta,HKY+I:H3.fasta,F81+I:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM2u+G4           -756.876    1521.753 + 3.03e-314    1521.893 + 3.23e-314    1536.432 + 1.48e-323
+   2  TPM2u+F+I+G4      -2790.624    5597.248 + 3.03e-314    5597.538 + 3.23e-314    5631.060 + 1.48e-323
+   3  HKY+I              -639.654    1285.308 + 3.03e-314    1285.398 + 3.23e-314    1296.114 + 1.48e-323
+   4  F81+I             -1675.520    3355.040 + 3.03e-314    3355.080 + 3.23e-314    3362.454 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM2u+F+G4     0.0720  TPM2u{26.764,100}+F{0.261277,0.206554,0.283463,0.248706}+G4{0.140362}
+   2  TPM2u+F+I+G4   1.6428  TPM2u{3.61397,59.2143}+F{0.258535,0.190783,0.232799,0.317883}+I{0.200384}+G4{0.135006}
+   3  HKY+F+I        0.0662  HKY{8.85332}+F{0.209592,0.330171,0.266572,0.193666}+I{0.810082}
+   4  F81+F+I        1.6542  F81+F{0.200079,0.264517,0.291117,0.244287}+I{0.129873}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -5841.1864 (s.e. 147.8423)
+Unconstrained log-likelihood (without tree): -4997.3678
+Number of free parameters (#branches + #model parameters): 54
+Akaike information criterion (AIC) score: 11790.3729
+Corrected Akaike information criterion (AICc) score: 11794.8969
+Bayesian information criterion (BIC) score: 12072.3125
+
+Marginal log-likelihood of the tree: -6833.2742
+Marginal Akaike information criterion (mAIC) score: 13774.5483
+
+Total tree length (sum of branch lengths): 11.7869
+Sum of internal branch lengths: 1.0446 (8.8622% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0007) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Aplysia_punctata' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                  +--Esperiana_esperi
+               +--| (63)
+               |  |           +--Melanopsis_praemorsa
+               |  |        +--| (85)
+               |  |        |  +--Melanopsis_cariosa
+               |  |     +--| (83)
+               |  |     |  +--Melanopsis_tricarinata
+               |  |  +--| (89)
+               |  |  |  +--Melanopsis_etrusca
+               |  +--| (63)
+               |     |  +--Microcolpia_daudebartii
+               |     +--| (96)
+               |        +--Microcolpia_parreyssii
+            +--| (65)
+            |  |  +--Melanopsis_astropaliae
+            |  +--| (76)
+            |     +--Melanopsis_wagneri
+         +**| (19)
+         |  +--Melanopsis_ammonis
+      +--| (28)
+      |  +--Melanopsis_infracincta
+   +--| (26)
+   |  |  +**Melanopsis_saulcyi
+   |  +--| (68)
+   |     +---Paludomus_siamensis
++--| (57)
+|  +**Melanopsis_buccinoidea
+|
++--Cerithium_eburneum
+|
++-----------------------------------------------------------Aplysia_punctata
+
+Tree in newick format:
+
+(((((((Esperiana_esperi:0.0661150722,((((Melanopsis_praemorsa:0.0127157140,Melanopsis_cariosa:0.0111950193)85:0.0095495088,Melanopsis_tricarinata:0.0219735788)83:0.0344993725,Melanopsis_etrusca:0.0342805500)89:0.0575825408,(Microcolpia_daudebartii:0.0050627171,Microcolpia_parreyssii:0.0140353733)96:0.0344587094)63:0.0070710626)63:0.0108402489,(Melanopsis_astropaliae:0.0191368487,Melanopsis_wagneri:0.0339139997)76:0.0215000235)65:0.4867248023,Melanopsis_ammonis:0.0335726085)19:0.0006626442,Melanopsis_infracincta:0.0103630752)28:0.0137569381,(Melanopsis_saulcyi:0.0000719626,Paludomus_siamensis:0.7044970889)68:0.0178372105)26:0.0098761484,Melanopsis_buccinoidea:0.0000024993)57:0.3402209359,Cerithium_eburneum:0.4601852946,Aplysia_punctata:9.3152027087);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -5841.386301
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+               +--Esperiana_esperi
+            +--| (63)
+            |  |           +--Melanopsis_praemorsa
+            |  |        +--| (85)
+            |  |        |  +--Melanopsis_cariosa
+            |  |     +--| (83)
+            |  |     |  +--Melanopsis_tricarinata
+            |  |  +--| (89)
+            |  |  |  +--Melanopsis_etrusca
+            |  +--| (63)
+            |     |  +--Microcolpia_daudebartii
+            |     +--| (96)
+            |        +--Microcolpia_parreyssii
+         +--| (65)
+         |  |  +--Melanopsis_astropaliae
+         |  +--| (76)
+         |     +--Melanopsis_wagneri
+      +--| (19)
+      |  +--Melanopsis_ammonis
+   +--| (28)
+   |  +--Melanopsis_infracincta
++--| (57)
+|  |  +--Melanopsis_buccinoidea
+|  +--| (32)
+|     |  +--Melanopsis_saulcyi
+|     +--| (68)
+|        +---Paludomus_siamensis
+|
++--Cerithium_eburneum
+|
++-----------------------------------------------------------Aplysia_punctata
+
+
+Consensus tree in newick format: 
+
+((((((Esperiana_esperi:0.0661593589,((((Melanopsis_praemorsa:0.0126817298,Melanopsis_cariosa:0.0111938967)85:0.0095760733,Melanopsis_tricarinata:0.0218719367)83:0.0350331484,Melanopsis_etrusca:0.0337848031)89:0.0574255783,(Microcolpia_daudebartii:0.0051079916,Microcolpia_parreyssii:0.0139868908)96:0.0343663959)63:0.0071104874)63:0.0108122686,(Melanopsis_astropaliae:0.0188671411,Melanopsis_wagneri:0.0341063376)76:0.0216189309)65:0.4866310000,Melanopsis_ammonis:0.0334329333)19:0.0007892884,Melanopsis_infracincta:0.0103350409)28:0.0000020480,(Melanopsis_buccinoidea:0.0098546052,(Melanopsis_saulcyi:0.0002435962,Paludomus_siamensis:0.7034914791)68:0.0176281828)32:0.0137540652)57:0.3792377280,Cerithium_eburneum:0.4254835272,Aplysia_punctata:9.3182204077);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 20:53:55 2026
+Total CPU time used: 6.943389 seconds (0h:0m:6s)
+Total wall-clock time used: 7.326557875 seconds (0h:0m:7s)
+

@@ -1,0 +1,514 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 90 taxa with 5 partitions and 4242 total sites (20.143% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	59	330	207	139	121	121	12S.fasta
+   2	DNA	89	482	316	209	179	179	16S.fasta
+   3	DNA	61	1761	74	29	1620	1620	18S.fasta
+   4	DNA	74	616	79	30	534	534	28S.fasta
+   5	DNA	85	1053	516	377	565	565	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM+F+R4:12S.fasta,GTR+F+R4:16S.fasta,HKY+R3:18S.fasta,HKY+R3:28S.fasta,GTR+F+I+R5:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM+F+R4          -4553.491    9132.982 + 3.01e-314    9134.134 + 3.23e-314    9182.370 + 1.48e-323
+   2  GTR+F+R4          -8580.763   17191.526 + 3.01e-314   17192.556 + 3.23e-314   17254.195 + 1.48e-323
+   3  HKY+R3            -3623.414    7258.827 + 3.01e-314    7258.875 + 3.23e-314    7291.669 + 1.48e-323
+   4  HKY+R3            -2057.573    4127.147 + 3.01e-314    4127.285 + 3.23e-314    4153.686 + 1.48e-323
+   5  GTR+F+I+R5       -19857.586   39751.172 + 3.01e-314   39751.834 + 3.23e-314   39840.441 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM+F+R4       1.5038  TIM{7.53232,2.75788,13.6848}+F{0.413881,0.0806011,0.133045,0.372473}+R4{0.370473,0.0498737,0.334266,0.328341,0.237403,1.92681,0.0578589,7.16123}
+   2  GTR+F+R4       1.2423  GTR{2.1275,13.1644,4.60712,2.03126,21.9631}+F{0.374575,0.113317,0.148199,0.363908}+R4{0.546547,0.0250369,0.261254,0.731538,0.139257,2.82034,0.0529421,7.60166}
+   3  HKY+F+R3       0.0197  HKY{3.68287}+F{0.254379,0.235325,0.275669,0.234626}+R3{0.869541,4.10872e-15,0.122621,4.13935,0.00783785,62.8271}
+   4  HKY+F+R3       0.0911  HKY{4.22791}+F{0.225482,0.256978,0.319027,0.198513}+R3{0.932073,0.0655135,0.0520932,6.39058,0.0158338,38.2746}
+   5  GTR+F+I+R5     2.9023  GTR{0.351636,49.7516,4.94288,0.596437,6.98188}+F{0.222993,0.137973,0.216643,0.422391}+I{0.466241}+R5{0.190579,0.0534822,0.0924653,0.639173,0.155613,1.87891,0.0492652,3.94231,0.0458358,9.68902}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -38675.9258 (s.e. 1138.4954)
+Unconstrained log-likelihood (without tree): -14891.5672
+Number of free parameters (#branches + #model parameters): 240
+Akaike information criterion (AIC) score: 77831.8517
+Corrected Akaike information criterion (AICc) score: 77860.7644
+Bayesian information criterion (BIC) score: 79356.5213
+
+Marginal log-likelihood of the tree: -41517.5274
+Marginal Akaike information criterion (mAIC) score: 83515.0549
+
+Total tree length (sum of branch lengths): 14.3356
+Sum of internal branch lengths: 1.2815 (8.9396% of tree length)
+
+WARNING: 1 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon 'Aphonopelma_seemanni' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                                   +--Balsateres_cisnerosi
+                                                +--| (100)
+                                                |  +--Thorellius_cristimanus
+                                             +--| (91)
+                                             |  +--Thorellius_intrepidus
+                                          +--| (100)
+                                          |  |                 +--Kochius_barbatus
+                                          |  |              +--| (100)
+                                          |  |              |  +--Kochius_cerralvensis
+                                          |  |           +--| (100)
+                                          |  |           |  +--Kochius_magdalensis
+                                          |  |        +--| (85)
+                                          |  |        |  |  +--Kochius_insularis
+                                          |  |        |  +--| (99)
+                                          |  |        |     +--Kochius_villosus
+                                          |  |     +--| (93)
+                                          |  |     |  |  +--Kochius_bruneus
+                                          |  |     |  +--| (55)
+                                          |  |     |     +--Kochius_hirsuticauda
+                                          |  |  +--| (95)
+                                          |  |  |  +--Kochius_punctipalpi
+                                          |  +--| (89)
+                                          |     +--Kochius_sonorae
+                                       +--| (91)
+                                       |  +--Kuarapu_purhepecha
+                                    +--| (100)
+                                    |  |           +--Chihuahuanus_bilineatus
+                                    |  |        +--| (84)
+                                    |  |        |  |     +--Chihuahuanus_cazieri
+                                    |  |        |  |  +--| (100)
+                                    |  |        |  |  |  +--Chihuahuanus_coahuilae
+                                    |  |        |  +--| (91)
+                                    |  |        |     +--Chihuahuanus_crassimanus
+                                    |  |     +--| (99)
+                                    |  |     |  |     +--Chihuahuanus_glabrimanus
+                                    |  |     |  |  +--| (100)
+                                    |  |     |  |  |  +--Chihuahuanus_kovariki
+                                    |  |     |  +--| (88)
+                                    |  |     |     |  +--Chihuahuanus_globosus
+                                    |  |     |     +--| (94)
+                                    |  |     |        +--Chihuahuanus_russelli
+                                    |  |  +--| (66)
+                                    |  |  |  |        +--Mesomexovis_atenango
+                                    |  |  |  |     +--| (92)
+                                    |  |  |  |     |  |     +--Mesomexovis_oaxaca
+                                    |  |  |  |     |  |  +--| (99)
+                                    |  |  |  |     |  |  |  +--Mesomexovis_occidentalis
+                                    |  |  |  |     |  +--| (94)
+                                    |  |  |  |     |     +--Mesomexovis_punctatus
+                                    |  |  |  |  +--| (100)
+                                    |  |  |  |  |  +--Mesomexovis_subcristatus
+                                    |  |  |  +--| (66)
+                                    |  |  |     |  +--Mesomexovis_spadix
+                                    |  |  |     +--| (100)
+                                    |  |  |        +--Mesomexovis_variegatus
+                                    |  +--| (81)
+                                    |     |           +--Paravaejovis_confusus
+                                    |     |        +--| (93)
+                                    |     |        |  +--Paravaejovis_waeringi
+                                    |     |     +--| (32)
+                                    |     |     |  |     +--Paravaejovis_diazi
+                                    |     |     |  |  +--| (99)
+                                    |     |     |  |  |  +--Paravaejovis_hoffmanni
+                                    |     |     |  +--| (79)
+                                    |     |     |     |  +--Paravaejovis_gravicaudus
+                                    |     |     |     +--| (90)
+                                    |     |     |        +--Paravaejovis_spinigerus
+                                    |     |  +--| (36)
+                                    |     |  |  |  +--Paravaejovis_puritanus
+                                    |     |  |  +--| (100)
+                                    |     |  |     +--Paravaejovis_schwenkmeyeri
+                                    |     +--| (100)
+                                    |        |  +--Paravaejovis_eusthenura
+                                    |        +--| (76)
+                                    |           +--Paravaejovis_pumilis
+                                 +--| (78)
+                                 |  +--Maaykuyak_vittatus
+                              +--| (88)
+                              |  |  +--Syntropis_macrura
+                              |  +--| (100)
+                              |     +--Syntropis_williamsi
+                           +--| (35)
+                           |  |  +--Konetontli_acapulco
+                           |  +--| (62)
+                           |     +--Vizcaino_viscainensis
+                        +--| (70)
+                        |  +--Maaykuyak_waueri
+                     +--| (100)
+                     |  |  +--Konetontli_chamelaensis
+                     |  +--| (100)
+                     |     |  +--Konetontli_nayarit
+                     |     +--| (100)
+                     |        +--Konetontli_pattersoni
+                  +--| (96)
+                  |  |     +--Franckeus_kochi
+                  |  |  +--| (99)
+                  |  |  |  +--Vaejovis_carolinianus
+                  |  +--| (100)
+                  |     +--Vaejovis_intermedius
+               +--| (99)
+               |  |     +--Stahnkeus_deserticola
+               |  |  +--| (99)
+               |  |  |  |  +--Vaejovis_pequeno
+               |  |  |  +--| (74)
+               |  |  |     |  +--Serradigitus_gertschi
+               |  |  |     +--| (69)
+               |  |  |        +--Serradigitus_torridus
+               |  +--| (99)
+               |     |  +--Wernerius_spicatus
+               |     +--| (100)
+               |        +--Wernerius_inyoensis
+            +--| (79)
+            |  |              +--Smeringurus_grandis
+            |  |           +--| (98)
+            |  |           |  |  +--Smeringurus_aridus
+            |  |           |  +--| (100)
+            |  |           |     +--Smeringurus_vachoni
+            |  |        +--| (100)
+            |  |        |  +--Smeringurus_mesaensis
+            |  |     +--| (34)
+            |  |     |  |  +--Paruroctonus_boreus
+            |  |     |  +--| (87)
+            |  |     |     +--Paruroctonus_utahensis
+            |  |  +--| (100)
+            |  |  |  |        +--Paruroctonus_becki
+            |  |  |  |     +--| (96)
+            |  |  |  |     |  +--Paruroctonus_variabilis
+            |  |  |  |  +--| (92)
+            |  |  |  |  |  +--Paruroctonus_luteolus
+            |  |  |  +--| (69)
+            |  |  |     +--Paruroctonus_silvestrii
+            |  +--| (77)
+            |     |        +--Vaejovis_mexicanus
+            |     |     +--| (99)
+            |     |     |  |  +--Vaejovis_granulatus
+            |     |     |  +--| (74)
+            |     |     |     +--Vaejovis_smithi
+            |     |  +--| (100)
+            |     |  |  +--Vaejovis_franckei
+            |     +--| (100)
+            |        |  +--Vaejovis_rossmani
+            |        +--| (100)
+            |           +--Vaejovis_montanus
+         +--| (53)
+         |  |  +--Uroctonites_giulianii
+         |  +--| (63)
+         |     +--Pseudouroctonus_peccatum
+      +--| (87)
+      |  |  +--Pseudouroctonus_reddelli
+      |  +--| (98)
+      |     +--Pseudouroctonus_sprousei
+   +--| (96)
+   |  |           +--Vaejovis_lapidicola
+   |  |        +--| (100)
+   |  |        |  +--Vaejovis_crumpi
+   |  |     +--| (90)
+   |  |     |  |        +--Vaejovis_bandido
+   |  |     |  |     +--| (100)
+   |  |     |  |     |  |  +--Vaejovis_cashi
+   |  |     |  |     |  +--| (97)
+   |  |     |  |     |     +--Vaejovis_electrum
+   |  |     |  |  +--| (98)
+   |  |     |  |  |  +--Vaejovis_feti
+   |  |     |  +--| (94)
+   |  |     |     |  +--Vaejovis_jonesi
+   |  |     |     +--| (95)
+   |  |     |        +--Vaejovis_paysonensis
+   |  |  +--| (88)
+   |  |  |  +--Vaejovis_tenuipalpus
+   |  +--| (99)
+   |     |  +--Vaejovis_deboerae
+   |     +--| (99)
+   |        +--Vaejovis_vorhiesi
++--| (85)
+|  +--Liocheles_australasiae
+|
++--Heterometrus_laoticus
+|
++-----------------------------------------------------------Aphonopelma_seemanni
+
+Tree in newick format:
+
+((((((((((((((((((Balsateres_cisnerosi:0.0255134615,Thorellius_cristimanus:0.0477468283)100:0.0119812277,Thorellius_intrepidus:0.0356544876)91:0.0033200185,((((((Kochius_barbatus:0.0043576725,Kochius_cerralvensis:0.0057687874)100:0.0144248167,Kochius_magdalensis:0.0135625684)100:0.0168430843,(Kochius_insularis:0.0216352539,Kochius_villosus:0.0246733642)99:0.0072848933)85:0.0041533326,(Kochius_bruneus:0.0248478403,Kochius_hirsuticauda:0.0239156979)55:0.0037364167)93:0.0055210240,Kochius_punctipalpi:0.0404659083)95:0.0039791635,Kochius_sonorae:0.0291066980)89:0.0035273142)100:0.0070720647,Kuarapu_purhepecha:0.0400896961)91:0.0019435998,((((Chihuahuanus_bilineatus:0.0415310811,((Chihuahuanus_cazieri:0.0267651383,Chihuahuanus_coahuilae:0.0293882625)100:0.0190865546,Chihuahuanus_crassimanus:0.0439990409)91:0.0053107948)84:0.0065346918,((Chihuahuanus_glabrimanus:0.0215355778,Chihuahuanus_kovariki:0.0167744956)100:0.0154297401,(Chihuahuanus_globosus:0.0365275455,Chihuahuanus_russelli:0.0326151015)94:0.0095142091)88:0.0050207080)99:0.0072525200,(((Mesomexovis_atenango:0.0398515691,((Mesomexovis_oaxaca:0.0223437297,Mesomexovis_occidentalis:0.0230524175)99:0.0104166428,Mesomexovis_punctatus:0.0361699886)94:0.0060641757)92:0.0009969265,Mesomexovis_subcristatus:0.0345459306)100:0.0024916343,(Mesomexovis_spadix:0.0212509863,Mesomexovis_variegatus:0.0355008619)100:0.0167979809)66:0.0015917855)66:0.0024326497,((((Paravaejovis_confusus:0.0161123570,Paravaejovis_waeringi:0.0274149256)93:0.0043711770,((Paravaejovis_diazi:0.0277408077,Paravaejovis_hoffmanni:0.0215718756)99:0.0055298690,(Paravaejovis_gravicaudus:0.0220324737,Paravaejovis_spinigerus:0.0261001334)90:0.0037053288)79:0.0019303835)32:0.0006611012,(Paravaejovis_puritanus:0.0135442727,Paravaejovis_schwenkmeyeri:0.0151643886)100:0.0129868200)36:0.0018186839,(Paravaejovis_eusthenura:0.0306125172,Paravaejovis_pumilis:0.0255407690)76:0.0049822884)100:0.0068143796)81:0.0027121580)100:0.0076917483,Maaykuyak_vittatus:0.0619053023)78:0.0019390357,(Syntropis_macrura:0.0136002079,Syntropis_williamsi:0.0119246783)100:0.0384543847)88:0.0070666438,(Konetontli_acapulco:0.0496031520,Vizcaino_viscainensis:0.0531457058)62:0.0048379046)35:0.0006135147,Maaykuyak_waueri:0.0422656250)70:0.0064657125,(Konetontli_chamelaensis:0.0454599457,(Konetontli_nayarit:0.0492809614,Konetontli_pattersoni:0.0372036977)100:0.0087555188)100:0.0091081431)100:0.0370843115,((Franckeus_kochi:0.0275762027,Vaejovis_carolinianus:0.0190235231)99:0.0179907436,Vaejovis_intermedius:0.0366668783)100:0.0505653184)96:0.0058763783,((Stahnkeus_deserticola:0.0237250046,(Vaejovis_pequeno:0.0237059589,(Serradigitus_gertschi:0.0283681283,Serradigitus_torridus:0.0645926564)69:0.0038324019)74:0.0022761484)99:0.0136635959,(Wernerius_spicatus:0.0338777191,Wernerius_inyoensis:0.0205268356)100:0.0240782242)99:0.0116742260)99:0.0073406151,(((((Smeringurus_grandis:0.0075269358,(Smeringurus_aridus:0.0332797029,Smeringurus_vachoni:0.0205074666)100:0.0276888356)98:0.0041114967,Smeringurus_mesaensis:0.0048199989)100:0.0406970038,(Paruroctonus_boreus:0.0195583344,Paruroctonus_utahensis:0.0498210826)87:0.0138577027)34:0.0015091901,(((Paruroctonus_becki:0.0211677826,Paruroctonus_variabilis:0.0178383366)96:0.0054809347,Paruroctonus_luteolus:0.0880600638)92:0.0054999616,Paruroctonus_silvestrii:0.0195052860)69:0.0054790910)100:0.0759182394,(((Vaejovis_mexicanus:0.0253520962,(Vaejovis_granulatus:0.0271521876,Vaejovis_smithi:0.0356154675)74:0.0066179088)99:0.0164383687,Vaejovis_franckei:0.0275120151)100:0.0533401837,(Vaejovis_rossmani:0.0298402084,Vaejovis_montanus:0.0300977860)100:0.0422812095)100:0.0284084489)77:0.0087184009)79:0.0098452332,(Uroctonites_giulianii:0.0840002025,Pseudouroctonus_peccatum:0.0589667589)63:0.0089135026)53:0.0017750716,(Pseudouroctonus_reddelli:0.0552969898,Pseudouroctonus_sprousei:0.0792621776)98:0.0197681608)87:0.0133073727,((((Vaejovis_lapidicola:0.0214005604,Vaejovis_crumpi:0.0174323633)100:0.0430524822,(((Vaejovis_bandido:0.0327465365,(Vaejovis_cashi:0.0291375371,Vaejovis_electrum:0.0254058819)97:0.0127845329)100:0.0338253994,Vaejovis_feti:0.0341666786)98:0.0131426390,(Vaejovis_jonesi:0.0426900531,Vaejovis_paysonensis:0.0778404733)95:0.0136041398)94:0.0071150561)90:0.0064752530,Vaejovis_tenuipalpus:0.0379222977)88:0.0074156982,(Vaejovis_deboerae:0.0353850941,Vaejovis_vorhiesi:0.0328640850)99:0.0095458851)99:0.0623895019)96:0.1249497741,Liocheles_australasiae:0.1890322993)85:0.0600309164,Heterometrus_laoticus:0.1534695668,Aphonopelma_seemanni:9.9219474370);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -38676.371830
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                                   +--Balsateres_cisnerosi
+                                                +--| (100)
+                                                |  +--Thorellius_cristimanus
+                                             +--| (91)
+                                             |  +--Thorellius_intrepidus
+                                          +--| (100)
+                                          |  |                 +--Kochius_barbatus
+                                          |  |              +--| (100)
+                                          |  |              |  +--Kochius_cerralvensis
+                                          |  |           +--| (100)
+                                          |  |           |  +--Kochius_magdalensis
+                                          |  |        +--| (85)
+                                          |  |        |  |  +--Kochius_insularis
+                                          |  |        |  +--| (99)
+                                          |  |        |     +--Kochius_villosus
+                                          |  |     +--| (93)
+                                          |  |     |  |  +--Kochius_bruneus
+                                          |  |     |  +--| (55)
+                                          |  |     |     +--Kochius_hirsuticauda
+                                          |  |  +--| (95)
+                                          |  |  |  +--Kochius_punctipalpi
+                                          |  +--| (89)
+                                          |     +--Kochius_sonorae
+                                       +--| (91)
+                                       |  +--Kuarapu_purhepecha
+                                    +--| (100)
+                                    |  |           +--Chihuahuanus_bilineatus
+                                    |  |        +--| (84)
+                                    |  |        |  |     +--Chihuahuanus_cazieri
+                                    |  |        |  |  +--| (100)
+                                    |  |        |  |  |  +--Chihuahuanus_coahuilae
+                                    |  |        |  +--| (91)
+                                    |  |        |     +--Chihuahuanus_crassimanus
+                                    |  |     +--| (99)
+                                    |  |     |  |     +--Chihuahuanus_glabrimanus
+                                    |  |     |  |  +--| (100)
+                                    |  |     |  |  |  +--Chihuahuanus_kovariki
+                                    |  |     |  +--| (88)
+                                    |  |     |     |  +--Chihuahuanus_globosus
+                                    |  |     |     +--| (94)
+                                    |  |     |        +--Chihuahuanus_russelli
+                                    |  |  +--| (66)
+                                    |  |  |  |        +--Mesomexovis_atenango
+                                    |  |  |  |     +--| (92)
+                                    |  |  |  |     |  |     +--Mesomexovis_oaxaca
+                                    |  |  |  |     |  |  +--| (99)
+                                    |  |  |  |     |  |  |  +--Mesomexovis_occidentalis
+                                    |  |  |  |     |  +--| (94)
+                                    |  |  |  |     |     +--Mesomexovis_punctatus
+                                    |  |  |  |  +--| (100)
+                                    |  |  |  |  |  +--Mesomexovis_subcristatus
+                                    |  |  |  +--| (66)
+                                    |  |  |     |  +--Mesomexovis_spadix
+                                    |  |  |     +--| (100)
+                                    |  |  |        +--Mesomexovis_variegatus
+                                    |  +--| (81)
+                                    |     |           +--Paravaejovis_confusus
+                                    |     |        +--| (93)
+                                    |     |        |  +--Paravaejovis_waeringi
+                                    |     |     +--| (32)
+                                    |     |     |  |     +--Paravaejovis_diazi
+                                    |     |     |  |  +--| (99)
+                                    |     |     |  |  |  +--Paravaejovis_hoffmanni
+                                    |     |     |  +--| (79)
+                                    |     |     |     |  +--Paravaejovis_gravicaudus
+                                    |     |     |     +--| (90)
+                                    |     |     |        +--Paravaejovis_spinigerus
+                                    |     |  +--| (41)
+                                    |     |  |  |  +--Paravaejovis_eusthenura
+                                    |     |  |  +--| (76)
+                                    |     |  |     +--Paravaejovis_pumilis
+                                    |     +--| (100)
+                                    |        |  +--Paravaejovis_puritanus
+                                    |        +--| (100)
+                                    |           +--Paravaejovis_schwenkmeyeri
+                                 +--| (78)
+                                 |  +--Maaykuyak_vittatus
+                              +--| (88)
+                              |  |  +--Syntropis_macrura
+                              |  +--| (100)
+                              |     +--Syntropis_williamsi
+                           +--| (61)
+                           |  +--Maaykuyak_waueri
+                        +--| (70)
+                        |  |  +--Konetontli_acapulco
+                        |  +--| (62)
+                        |     +--Vizcaino_viscainensis
+                     +--| (100)
+                     |  |  +--Konetontli_chamelaensis
+                     |  +--| (100)
+                     |     |  +--Konetontli_nayarit
+                     |     +--| (100)
+                     |        +--Konetontli_pattersoni
+                  +--| (96)
+                  |  |     +--Franckeus_kochi
+                  |  |  +--| (99)
+                  |  |  |  +--Vaejovis_carolinianus
+                  |  +--| (100)
+                  |     +--Vaejovis_intermedius
+               +--| (99)
+               |  |     +--Stahnkeus_deserticola
+               |  |  +--| (99)
+               |  |  |  |  +--Vaejovis_pequeno
+               |  |  |  +--| (74)
+               |  |  |     |  +--Serradigitus_gertschi
+               |  |  |     +--| (69)
+               |  |  |        +--Serradigitus_torridus
+               |  +--| (99)
+               |     |  +--Wernerius_spicatus
+               |     +--| (100)
+               |        +--Wernerius_inyoensis
+            +--| (79)
+            |  |           +--Smeringurus_grandis
+            |  |        +--| (98)
+            |  |        |  |  +--Smeringurus_aridus
+            |  |        |  +--| (100)
+            |  |        |     +--Smeringurus_vachoni
+            |  |     +--| (100)
+            |  |     |  +--Smeringurus_mesaensis
+            |  |  +--| (100)
+            |  |  |  |           +--Paruroctonus_becki
+            |  |  |  |        +--| (96)
+            |  |  |  |        |  +--Paruroctonus_variabilis
+            |  |  |  |     +--| (92)
+            |  |  |  |     |  +--Paruroctonus_luteolus
+            |  |  |  |  +--| (69)
+            |  |  |  |  |  +--Paruroctonus_silvestrii
+            |  |  |  +--| (45)
+            |  |  |     |  +--Paruroctonus_boreus
+            |  |  |     +--| (87)
+            |  |  |        +--Paruroctonus_utahensis
+            |  +--| (77)
+            |     |        +--Vaejovis_mexicanus
+            |     |     +--| (99)
+            |     |     |  |  +--Vaejovis_granulatus
+            |     |     |  +--| (74)
+            |     |     |     +--Vaejovis_smithi
+            |     |  +--| (100)
+            |     |  |  +--Vaejovis_franckei
+            |     +--| (100)
+            |        |  +--Vaejovis_rossmani
+            |        +--| (100)
+            |           +--Vaejovis_montanus
+         +--| (53)
+         |  |  +--Uroctonites_giulianii
+         |  +--| (63)
+         |     +--Pseudouroctonus_peccatum
+      +--| (87)
+      |  |  +--Pseudouroctonus_reddelli
+      |  +--| (98)
+      |     +--Pseudouroctonus_sprousei
+   +--| (96)
+   |  |           +--Vaejovis_lapidicola
+   |  |        +--| (100)
+   |  |        |  +--Vaejovis_crumpi
+   |  |     +--| (90)
+   |  |     |  |        +--Vaejovis_bandido
+   |  |     |  |     +--| (100)
+   |  |     |  |     |  |  +--Vaejovis_cashi
+   |  |     |  |     |  +--| (97)
+   |  |     |  |     |     +--Vaejovis_electrum
+   |  |     |  |  +--| (98)
+   |  |     |  |  |  +--Vaejovis_feti
+   |  |     |  +--| (94)
+   |  |     |     |  +--Vaejovis_jonesi
+   |  |     |     +--| (95)
+   |  |     |        +--Vaejovis_paysonensis
+   |  |  +--| (88)
+   |  |  |  +--Vaejovis_tenuipalpus
+   |  +--| (99)
+   |     |  +--Vaejovis_deboerae
+   |     +--| (99)
+   |        +--Vaejovis_vorhiesi
++--| (85)
+|  +--Liocheles_australasiae
+|
++--Heterometrus_laoticus
+|
++-----------------------------------------------------------Aphonopelma_seemanni
+
+
+Consensus tree in newick format: 
+
+((((((((((((((((((Balsateres_cisnerosi:0.0254659223,Thorellius_cristimanus:0.0476554874)100:0.0119634615,Thorellius_intrepidus:0.0353791658)91:0.0031802927,((((((Kochius_barbatus:0.0043459432,Kochius_cerralvensis:0.0057511535)100:0.0143261925,Kochius_magdalensis:0.0135564512)100:0.0167457073,(Kochius_insularis:0.0215155865,Kochius_villosus:0.0245954504)99:0.0072343869)85:0.0041186633,(Kochius_bruneus:0.0247247787,Kochius_hirsuticauda:0.0238996339)55:0.0037640616)93:0.0055330156,Kochius_punctipalpi:0.0401444815)95:0.0039458471,Kochius_sonorae:0.0289523605)89:0.0036611391)100:0.0064815460,Kuarapu_purhepecha:0.0405649936)91:0.0020261622,((((Chihuahuanus_bilineatus:0.0411768208,((Chihuahuanus_cazieri:0.0267208894,Chihuahuanus_coahuilae:0.0292177233)100:0.0189605380,Chihuahuanus_crassimanus:0.0439789647)91:0.0054980108)84:0.0066965897,((Chihuahuanus_glabrimanus:0.0214478192,Chihuahuanus_kovariki:0.0167111227)100:0.0152379455,(Chihuahuanus_globosus:0.0365771064,Chihuahuanus_russelli:0.0322946897)94:0.0094997137)88:0.0048031426)99:0.0077957176,(((Mesomexovis_atenango:0.0396998275,((Mesomexovis_oaxaca:0.0223830059,Mesomexovis_occidentalis:0.0228425357)99:0.0103439980,Mesomexovis_punctatus:0.0360916071)94:0.0060297637)92:0.0010856477,Mesomexovis_subcristatus:0.0342643849)100:0.0024725681,(Mesomexovis_spadix:0.0211199215,Mesomexovis_variegatus:0.0353028265)100:0.0162607278)66:0.0011482367)66:0.0024569688,((((Paravaejovis_confusus:0.0161173420,Paravaejovis_waeringi:0.0272626964)93:0.0045741110,((Paravaejovis_diazi:0.0278221498,Paravaejovis_hoffmanni:0.0213740561)99:0.0053348399,(Paravaejovis_gravicaudus:0.0218387277,Paravaejovis_spinigerus:0.0260948788)90:0.0038726169)79:0.0018861921)32:0.0000022881,(Paravaejovis_eusthenura:0.0309820186,Paravaejovis_pumilis:0.0248124776)76:0.0065307188)41:0.0021140097,(Paravaejovis_puritanus:0.0132263124,Paravaejovis_schwenkmeyeri:0.0153581953)100:0.0119221964)100:0.0068436060)81:0.0027937690)100:0.0077303228,Maaykuyak_vittatus:0.0609664869)78:0.0020783002,(Syntropis_macrura:0.0136285648,Syntropis_williamsi:0.0118355089)100:0.0382086008)88:0.0069892518,Maaykuyak_waueri:0.0418665474)61:0.0012401294,(Konetontli_acapulco:0.0492284384,Vizcaino_viscainensis:0.0530158370)62:0.0047004224)70:0.0065244107,(Konetontli_chamelaensis:0.0454975205,(Konetontli_nayarit:0.0489722514,Konetontli_pattersoni:0.0370652256)100:0.0085613651)100:0.0089858468)100:0.0367919522,((Franckeus_kochi:0.0275162931,Vaejovis_carolinianus:0.0189369602)99:0.0179254036,Vaejovis_intermedius:0.0365195068)100:0.0502601500)96:0.0059114505,((Stahnkeus_deserticola:0.0236800016,(Vaejovis_pequeno:0.0235967527,(Serradigitus_gertschi:0.0285590362,Serradigitus_torridus:0.0645540485)69:0.0030544843)74:0.0022747184)99:0.0135600995,(Wernerius_spicatus:0.0337462728,Wernerius_inyoensis:0.0204792603)100:0.0240507617)99:0.0117284307)99:0.0072623942,((((Smeringurus_grandis:0.0075402125,(Smeringurus_aridus:0.0330778876,Smeringurus_vachoni:0.0204197041)100:0.0275867484)98:0.0040750345,Smeringurus_mesaensis:0.0048151797)100:0.0403454143,((((Paruroctonus_becki:0.0209874218,Paruroctonus_variabilis:0.0178862878)96:0.0054938871,Paruroctonus_luteolus:0.0874670410)92:0.0055409066,Paruroctonus_silvestrii:0.0194317538)69:0.0052318277,(Paruroctonus_boreus:0.0191055847,Paruroctonus_utahensis:0.0492921808)87:0.0145778760)45:0.0019743678)100:0.0755905885,(((Vaejovis_mexicanus:0.0252834511,(Vaejovis_granulatus:0.0270706388,Vaejovis_smithi:0.0354374043)74:0.0065886497)99:0.0164124437,Vaejovis_franckei:0.0273824350)100:0.0530907239,(Vaejovis_rossmani:0.0298230320,Vaejovis_montanus:0.0298915924)100:0.0421518977)100:0.0282468405)77:0.0087097257)79:0.0098550003,(Uroctonites_giulianii:0.0837819115,Pseudouroctonus_peccatum:0.0587231311)63:0.0089191230)53:0.0017401678,(Pseudouroctonus_reddelli:0.0550167043,Pseudouroctonus_sprousei:0.0788279049)98:0.0196440196)87:0.0132932692,((((Vaejovis_lapidicola:0.0213361855,Vaejovis_crumpi:0.0173545486)100:0.0428552594,(((Vaejovis_bandido:0.0326225605,(Vaejovis_cashi:0.0290337359,Vaejovis_electrum:0.0252803903)97:0.0127450177)100:0.0337051573,Vaejovis_feti:0.0340027735)98:0.0130845956,(Vaejovis_jonesi:0.0425113569,Vaejovis_paysonensis:0.0775388721)95:0.0135333998)94:0.0070888001)90:0.0064777607,Vaejovis_tenuipalpus:0.0377829884)88:0.0074064023,(Vaejovis_deboerae:0.0352437274,Vaejovis_vorhiesi:0.0327225702)99:0.0094975174)99:0.0621006817)96:0.1248555605,Liocheles_australasiae:0.1881878812)85:0.0615349141,Heterometrus_laoticus:0.1513992209,Aphonopelma_seemanni:9.9098897164);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 01:43:19 2027
+Total CPU time used: 278.526455 seconds (0h:4m:38s)
+Total wall-clock time used: 283.6038172 seconds (0h:4m:43s)
+

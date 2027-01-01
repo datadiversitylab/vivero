@@ -1,0 +1,351 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 50 taxa with 3 partitions and 1653 total sites (54.1839% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	41	617	276	244	320	320	COI.fasta
+   2	DNA	13	587	81	34	500	500	CYTB.fasta
+   3	DNA	11	449	121	73	335	335	EF1A.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: GTR+F+G4:COI.fasta,TIM+F+G4:CYTB.fasta,HKY+F+I:EF1A.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  GTR+F+G4          -4578.231    9176.463 + 3.04e-314    9176.826 + 3.23e-314    9220.712 + 1.48e-323
+   2  TIM+F+G4          -1418.086    2852.173 + 3.04e-314    2852.422 + 3.23e-314    2887.173 + 1.48e-323
+   3  HKY+F+I           -1652.844    3317.688 + 3.04e-314    3317.878 + 3.23e-314    3342.330 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  GTR+F+G4       0.9694  GTR{1.10528,6.04085,11.7997,0.874213,20.1737}+F{0.302173,0.177188,0.214249,0.30639}+G4{0.362136}
+   2  TIM+F+G4       0.8566  TIM{24.5276,19.7514,100}+F{0.34592,0.171758,0.167152,0.315171}+G4{0.0712654}
+   3  HKY+F+I        1.2295  HKY{6.79307}+F{0.231624,0.294161,0.282078,0.192136}+I{0.739447}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -7622.0529 (s.e. 256.0762)
+Unconstrained log-likelihood (without tree): -6345.3442
+Number of free parameters (#branches + #model parameters): 120
+Akaike information criterion (AIC) score: 15484.1057
+Corrected Akaike information criterion (AICc) score: 15503.0613
+Bayesian information criterion (BIC) score: 16133.3474
+
+Marginal log-likelihood of the tree: -9114.6089
+Marginal Akaike information criterion (mAIC) score: 18469.2178
+
+Total tree length (sum of branch lengths): 13.4994
+Sum of internal branch lengths: 11.0504 (81.8585% of tree length)
+
+WARNING: 5 near-zero internal branches (<0.0006) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+WARNING: 1 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon 'Danaus_plexippus' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                     +--Greya_enchrysa
+                  +--| (99)
+                  |  +--Greya_politella
+               +--| (66)
+               |  +--Greya_obscuromaculata
+            +--| (67)
+            |  |     +--Greya_mitellae
+            |  |  +--| (100)
+            |  |  |  |  +--Greya_piperella
+            |  |  |  +--| (97)
+            |  |  |     +--Greya_punctiferella
+            |  +--| (85)
+            |     |  +--Greya_obscura
+            |     +--| (92)
+            |        +--Greya_subalba
+         +--| (65)
+         |  |  +--Greya_pectinifera
+         |  +--| (64)
+         |     |  +--Lampronia_capitella
+         |     +--| (49)
+         |        +--Lampronia_rupella
+      +--| (87)
+      |  +--Lampronia_fuscatella
+   +--| (68)
+   |  |              +--Lampronia_corticella
+   |  |           +--| (97)
+   |  |           |  +--Tetragma_gei
+   |  |        +--| (61)
+   |  |        |  |  +--Lampronia_morosa
+   |  |        |  +--| (64)
+   |  |        |     +--Lampronia_standfussiella
+   |  |     +--| (81)
+   |  |     |  +--Lampronia_provectella
+   |  |  +--| (91)
+   |  |  |  |  +--Lampronia_flavimitrella
+   |  |  |  +--| (61)
+   |  |  |     +--Lampronia_luzella
+   |  +--| (70)
+   |     |     +--Prodoxus_barberella
+   |     |  +--| (50)
+   |     |  |  +--Andesiana_lamellata
+   |     +--| (45)
+   |        |     +--Prodoxus_cinereus
+   |        |  +--| (73)
+   |        |  |  |        +--Prodoxus_coloradensis
+   |        |  |  |     +**| (78)
+   |        |  |  |     |  +--Prodoxus_weethumpi
+   |        |  |  |  +--| (94)
+   |        |  |  |  |  +--Prodoxus_decipiens
+   |        |  |  +--| (88)
+   |        |  |     +--Prodoxus_sordidus
+   |        +--| (81)
+   |           |        +--Tegeticula_antithetica
+   |           |     +--| (98)
+   |           |     |  +--Tegeticula_synthetica
+   |           |  +--| (64)
+   |           |  |  |              +--Tegeticula_baja
+   |           |  |  |           +--| (85)
+   |           |  |  |           |  +--Tegeticula_cassandra
+   |           |  |  |        +--| (65)
+   |           |  |  |        |  +--Tegeticula_yuccasella
+   |           |  |  |     +--| (53)
+   |           |  |  |     |  |        +--Tegeticula_altiplanella
+   |           |  |  |     |  |     +--| (92)
+   |           |  |  |     |  |     |  |  +--Tegeticula_elatella
+   |           |  |  |     |  |     |  +--| (99)
+   |           |  |  |     |  |     |     +**Tegeticula_superficiella
+   |           |  |  |     |  |  +--| (79)
+   |           |  |  |     |  |  |  +--Tegeticula_rostratella
+   |           |  |  |     |  +**| (32)
+   |           |  |  |     |     |  +--Tegeticula_californica
+   |           |  |  |     |     +--| (71)
+   |           |  |  |     |        +--Tegeticula_corruptrix
+   |           |  |  |  +--| (53)
+   |           |  |  |  |  +--Tegeticula_baccatella
+   |           |  |  +**| (49)
+   |           |  |     +--Tegeticula_mexicana
+   |           +--| (62)
+   |              +--Tegeticula_mojavella
++--| (97)
+|  |                                                            +--Lampronia_aenescens
+|  |  +---------------------------------------------------------| (100)
+|  |  |                                                         |              +--Mesepiola_specca
+|  |  |                                                         |           +--| (90)
+|  |  |                                                         |           |  +--Tegeticula_maculata
+|  |  |                                                         |        +**| (69)
+|  |  |                                                         |        |  +--Prodoxus_aenescens
+|  |  |                                                         |     +--| (73)
+|  |  |                                                         |     |  +--Prodoxus_marginatus
+|  |  |                                                         |  +--| (51)
+|  |  |                                                         |  |  +--Prodoxus_pallida
+|  |  |                                                         +--| (44)
+|  |  |                                                            +--Parategeticula_pollenifera
+|  +**| (54)
+|     +--Lampronia_russatella
+|
++--Danaus_plexippus
+|
++--Parnassius_stubbendorfii
+
+Tree in newick format:
+
+((((((((Greya_enchrysa:0.0237185291,Greya_politella:0.0478260739)99:0.0507256311,Greya_obscuromaculata:0.1174924817)66:0.0167955361,((Greya_mitellae:0.0190246510,(Greya_piperella:0.0162570780,Greya_punctiferella:0.0182557275)97:0.0176102584)100:0.0727300753,(Greya_obscura:0.0933536058,Greya_subalba:0.0827373622)92:0.0310865948)85:0.0100150314)67:0.0220843785,(Greya_pectinifera:0.1479261429,(Lampronia_capitella:0.0548352004,Lampronia_rupella:0.1237628523)49:0.0078228350)64:0.0100198065)65:0.0068408101,Lampronia_fuscatella:0.1029507964)87:0.0074687926,(((((Lampronia_corticella:0.0398542813,Tetragma_gei:0.0709195171)97:0.0269068220,(Lampronia_morosa:0.0343604186,Lampronia_standfussiella:0.0662127050)64:0.0180773631)61:0.0207180228,Lampronia_provectella:0.0913773055)81:0.0084376209,(Lampronia_flavimitrella:0.0609578289,Lampronia_luzella:0.1075895981)61:0.0188774554)91:0.0319959971,((Prodoxus_barberella:0.0589418623,Andesiana_lamellata:0.1189873970)50:0.0092398183,((Prodoxus_cinereus:0.0418697444,(((Prodoxus_coloradensis:0.0135539879,Prodoxus_weethumpi:0.0148598231)78:0.0000023759,Prodoxus_decipiens:0.0308410099)94:0.0020107966,Prodoxus_sordidus:0.0076938227)88:0.0162766887)73:0.0155453207,(((Tegeticula_antithetica:0.0017439798,Tegeticula_synthetica:0.0092305287)98:0.0120871298,(((((Tegeticula_baja:0.0191539302,Tegeticula_cassandra:0.0109774280)85:0.0038685391,Tegeticula_yuccasella:0.0081977979)65:0.0046740648,(((Tegeticula_altiplanella:0.0067903617,(Tegeticula_elatella:0.0067123340,Tegeticula_superficiella:0.0000011013)99:0.0068129937)92:0.0023187652,Tegeticula_rostratella:0.0090843254)79:0.0032919038,(Tegeticula_californica:0.0081706951,Tegeticula_corruptrix:0.0150594010)71:0.0046304350)32:0.0000029801)53:0.0042347019,Tegeticula_baccatella:0.0087914327)53:0.0033278132,Tegeticula_mexicana:0.0202553643)49:0.0002381017)64:0.0149198820,Tegeticula_mojavella:0.0036345553)62:0.0017355690)81:0.0246892593)45:0.0196954652)70:0.0223519206)68:0.0157928672,((Lampronia_aenescens:0.1335254253,(((((Mesepiola_specca:0.0775326300,Tegeticula_maculata:0.0433932445)90:0.0124986969,Prodoxus_aenescens:0.0277705398)69:0.0000024781,Prodoxus_marginatus:0.0422031496)73:0.0047889544,Prodoxus_pallida:0.0707480346)51:0.0041276792,Parategeticula_pollenifera:0.0320822526)44:0.1042048797)100:10.3033564100,Lampronia_russatella:0.1007028398)54:0.0000413130)97:0.0553930828,Danaus_plexippus:0.0782479986,Parnassius_stubbendorfii:0.1088143590);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -7622.305866
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                     +--Greya_enchrysa
+                  +--| (99)
+                  |  +--Greya_politella
+               +--| (66)
+               |  +--Greya_obscuromaculata
+            +--| (67)
+            |  |     +--Greya_mitellae
+            |  |  +--| (100)
+            |  |  |  |  +--Greya_piperella
+            |  |  |  +--| (97)
+            |  |  |     +--Greya_punctiferella
+            |  +--| (85)
+            |     |  +--Greya_obscura
+            |     +--| (92)
+            |        +--Greya_subalba
+         +--| (65)
+         |  |  +--Greya_pectinifera
+         |  +--| (64)
+         |     |  +--Lampronia_capitella
+         |     +--| (49)
+         |        +--Lampronia_rupella
+      +--| (87)
+      |  +--Lampronia_fuscatella
+   +--| (68)
+   |  |              +--Lampronia_corticella
+   |  |           +--| (97)
+   |  |           |  +--Tetragma_gei
+   |  |        +--| (61)
+   |  |        |  |  +--Lampronia_morosa
+   |  |        |  +--| (64)
+   |  |        |     +--Lampronia_standfussiella
+   |  |     +--| (81)
+   |  |     |  +--Lampronia_provectella
+   |  |  +--| (91)
+   |  |  |  |  +--Lampronia_flavimitrella
+   |  |  |  +--| (61)
+   |  |  |     +--Lampronia_luzella
+   |  +--| (70)
+   |     |     +--Prodoxus_barberella
+   |     |  +--| (50)
+   |     |  |  +--Andesiana_lamellata
+   |     +--| (45)
+   |        |     +--Prodoxus_cinereus
+   |        |  +--| (73)
+   |        |  |  |        +--Prodoxus_coloradensis
+   |        |  |  |     +--| (78)
+   |        |  |  |     |  +--Prodoxus_weethumpi
+   |        |  |  |  +--| (94)
+   |        |  |  |  |  +--Prodoxus_decipiens
+   |        |  |  +--| (88)
+   |        |  |     +--Prodoxus_sordidus
+   |        +--| (81)
+   |           |        +--Tegeticula_antithetica
+   |           |     +--| (98)
+   |           |     |  +--Tegeticula_synthetica
+   |           |  +--| (64)
+   |           |  |  |              +--Tegeticula_baja
+   |           |  |  |           +--| (85)
+   |           |  |  |           |  +--Tegeticula_cassandra
+   |           |  |  |        +--| (65)
+   |           |  |  |        |  +--Tegeticula_yuccasella
+   |           |  |  |     +--| (53)
+   |           |  |  |     |  |        +--Tegeticula_altiplanella
+   |           |  |  |     |  |     +--| (92)
+   |           |  |  |     |  |     |  |  +--Tegeticula_elatella
+   |           |  |  |     |  |     |  +--| (99)
+   |           |  |  |     |  |     |     +--Tegeticula_superficiella
+   |           |  |  |     |  |  +--| (79)
+   |           |  |  |     |  |  |  +--Tegeticula_rostratella
+   |           |  |  |     |  +--| (32)
+   |           |  |  |     |     |  +--Tegeticula_californica
+   |           |  |  |     |     +--| (71)
+   |           |  |  |     |        +--Tegeticula_corruptrix
+   |           |  |  |  +--| (53)
+   |           |  |  |  |  +--Tegeticula_baccatella
+   |           |  |  +--| (49)
+   |           |  |     +--Tegeticula_mexicana
+   |           +--| (62)
+   |              +--Tegeticula_mojavella
++--| (97)
+|  |                                                               +--Lampronia_aenescens
+|  |                                                            +--| (50)
+|  |                                                            |  +--Parategeticula_pollenifera
+|  |  +---------------------------------------------------------| (100)
+|  |  |                                                         |           +--Mesepiola_specca
+|  |  |                                                         |        +--| (90)
+|  |  |                                                         |        |  +--Tegeticula_maculata
+|  |  |                                                         |     +--| (69)
+|  |  |                                                         |     |  +--Prodoxus_aenescens
+|  |  |                                                         |  +--| (73)
+|  |  |                                                         |  |  +--Prodoxus_marginatus
+|  |  |                                                         +--| (51)
+|  |  |                                                            +--Prodoxus_pallida
+|  +--| (54)
+|     +--Lampronia_russatella
+|
++--Danaus_plexippus
+|
++--Parnassius_stubbendorfii
+
+
+Consensus tree in newick format: 
+
+((((((((Greya_enchrysa:0.0230851453,Greya_politella:0.0465475606)99:0.0493454459,Greya_obscuromaculata:0.1143265059)66:0.0163688651,((Greya_mitellae:0.0185129391,(Greya_piperella:0.0158232481,Greya_punctiferella:0.0177667855)97:0.0171401471)100:0.0707794510,(Greya_obscura:0.0908566778,Greya_subalba:0.0805017597)92:0.0302965694)85:0.0097479966)67:0.0214859585,(Greya_pectinifera:0.1439165048,(Lampronia_capitella:0.0534442033,Lampronia_rupella:0.1204275195)49:0.0076515218)64:0.0097571724)65:0.0066819111,Lampronia_fuscatella:0.1001186233)87:0.0073519985,(((((Lampronia_corticella:0.0387860039,Tetragma_gei:0.0689906189)97:0.0261897027,(Lampronia_morosa:0.0334425315,Lampronia_standfussiella:0.0644176034)64:0.0175950463)61:0.0201727389,Lampronia_provectella:0.0888768151)81:0.0082190003,(Lampronia_flavimitrella:0.0593085758,Lampronia_luzella:0.1046497183)61:0.0183973277)91:0.0311090470,((Prodoxus_barberella:0.0573560278,Andesiana_lamellata:0.1157190885)50:0.0090054056,((Prodoxus_cinereus:0.0406797355,(((Prodoxus_coloradensis:0.0132205326,Prodoxus_weethumpi:0.0144937268)78:0.0000029483,Prodoxus_decipiens:0.0300089908)94:0.0019609636,Prodoxus_sordidus:0.0075090726)88:0.0159103795)73:0.0152376266,(((Tegeticula_antithetica:0.0017029202,Tegeticula_synthetica:0.0090030406)98:0.0117248971,(((((Tegeticula_baja:0.0186778269,Tegeticula_cassandra:0.0106275497)85:0.0037758271,Tegeticula_yuccasella:0.0078917862)65:0.0042555984,(((Tegeticula_altiplanella:0.0065378805,(Tegeticula_elatella:0.0064637038,Tegeticula_superficiella:0.0000026925)99:0.0065592244)92:0.0022334176,Tegeticula_rostratella:0.0087470247)79:0.0032432665,(Tegeticula_californica:0.0077934576,Tegeticula_corruptrix:0.0145766257)71:0.0044642120)32:0.0000022504)53:0.0037592864,Tegeticula_baccatella:0.0085104736)53:0.0029434532,Tegeticula_mexicana:0.0196205576)49:0.0015456953)64:0.0121739367,Tegeticula_mojavella:0.0039200029)62:0.0039383372)81:0.0240224493)45:0.0190896019)70:0.0216303319)68:0.0153230208,(((Lampronia_aenescens:0.2291267386,Parategeticula_pollenifera:0.0306329014)50:0.0046063929,((((Mesepiola_specca:0.0756528318,Tegeticula_maculata:0.0423189849)90:0.0121486238,Prodoxus_aenescens:0.0270183493)69:0.0000023924,Prodoxus_marginatus:0.0410548318)73:0.0046403268,Prodoxus_pallida:0.0688062712)51:0.0000023184)100:9.9999988030,Lampronia_russatella:0.0670089264)54:0.0312057801)97:0.0536172496,Danaus_plexippus:0.0760642815,Parnassius_stubbendorfii:0.1058694197);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 00:11:09 2027
+Total CPU time used: 35.773022 seconds (0h:0m:35s)
+Total wall-clock time used: 36.28629398 seconds (0h:0m:36s)
+

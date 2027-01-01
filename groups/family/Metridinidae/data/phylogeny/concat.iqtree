@@ -1,0 +1,259 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 25 taxa with 6 partitions and 4352 total sites (35.25% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	9	473	238	190	203	203	12S.fasta
+   2	DNA	14	308	214	164	94	94	16S.fasta
+   3	DNA	19	1715	314	155	1275	1275	18S.fasta
+   4	DNA	19	495	291	136	173	173	28S.fasta
+   5	DNA	23	483	243	159	269	269	COI.fasta
+   6	DNA	10	878	194	47	431	431	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: HKY+F+G4:12S.fasta,HKY+F+I+G4:16S.fasta,TIM2e+I:18S.fasta,HKY+I:28S.fasta,TIM2+F+G4:COI.fasta,HKY+G4:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  HKY+F+G4          -2999.991    6011.981 + 3.01e-314    6012.162 + 3.23e-314    6036.936 + 1.48e-323
+   2  HKY+F+I+G4        -2968.078    5950.156 + 3.01e-314    5950.529 + 3.23e-314    5976.266 + 1.48e-323
+   3  TIM2e+I           -5459.327   10928.655 + 3.01e-314   10928.690 + 3.23e-314   10955.891 + 1.48e-323
+   4  HKY+I             -2539.311    5084.622 + 3.01e-314    5084.671 + 3.23e-314    5097.236 + 1.48e-323
+   5  TIM2+F+G4         -4342.663    8701.325 + 3.01e-314    8701.629 + 3.23e-314    8734.766 + 1.48e-323
+   6  HKY+G4            -2846.220    5698.441 + 3.01e-314    5698.468 + 3.23e-314    5712.774 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  HKY+F+G4       3.5750  HKY{4.05066}+F{0.30838,0.169095,0.167794,0.35473}+G4{0.481857}
+   2  HKY+F+I+G4     4.1207  HKY{3.93912}+F{0.36808,0.132038,0.165589,0.334293}+I{0.237576}+G4{0.69494}
+   3  TIM2e+I        0.0475  TIM2e{1.66101,2.14038,4.14788}+FQ+I{0.621407}
+   4  HKY+F+I        0.1828  HKY{1.82879}+F{0.248946,0.215918,0.294426,0.240709}+I{0.177077}
+   5  TIM2+F+G4      2.1332  TIM2{1.51253,5.2392,9.36905}+F{0.258695,0.188814,0.259562,0.292929}+G4{0.0900043}
+   6  HKY+F+G4       0.2159  HKY{1.83432}+F{0.238016,0.223959,0.280269,0.257756}+G4{2.5087}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -21139.3605 (s.e. 340.1279)
+Unconstrained log-likelihood (without tree): -19209.7281
+Number of free parameters (#branches + #model parameters): 84
+Akaike information criterion (AIC) score: 42446.7210
+Corrected Akaike information criterion (AICc) score: 42450.0676
+Bayesian information criterion (BIC) score: 42982.5059
+
+Marginal log-likelihood of the tree: -25525.0980
+Marginal Akaike information criterion (mAIC) score: 51218.1959
+
+Total tree length (sum of branch lengths): 11.3181
+Sum of internal branch lengths: 1.3458 (11.8911% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Apis_mellifera' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                             +--Metridia_asymmetrica
+                          +--| (95)
+                          |  +--Metridia_curticauda
+                       +--| (88)
+                       |  +--Metridia_effusa
+                    +--| (23)
+                    |  +--Metridia_brevicauda
+                 +--| (40)
+                 |  |           +--Metridia_lucens
+                 |  |        +**| (62)
+                 |  |        |  +----------Metridia_gerlachei
+                 |  |     +--| (96)
+                 |  |     |  +--Metridia_pacifica
+                 |  |  +--| (86)
+                 |  |  |  +--Metridia_okhotensis
+                 |  +--| (39)
+                 |     +--Metridia_longa
+              +--| (46)
+              |  +--Metridia_princeps
+           +--| (56)
+           |  +--Metridia_ornata
+    +------| (100)
+    |      |     +--Metridia_venusta
+    |      |  +--| (36)
+    |      |  |  |        +--Pleuromamma_abdominalis
+    |      |  |  |     +--| (85)
+    |      |  |  |     |  +--Pleuromamma_scutullata
+    |      |  |  |  +--| (90)
+    |      |  |  |  |  +--Pleuromamma_xiphias
+    |      |  |  +--| (95)
+    |      |  |     |        +--Pleuromamma_piseki
+    |      |  |     |     +--| (100)
+    |      |  |     |     |  +--Pleuromamma_gracilis
+    |      |  |     |  +--| (100)
+    |      |  |     |  |  +--Pleuromamma_borealis
+    |      |  |     +--| (52)
+    |      |  |        |     +--Pleuromamma_antarctica
+    |      |  |        |  +--| (99)
+    |      |  |        |  |  +**Pleuromamma_robusta
+    |      |  |        +--| (72)
+    |      |  |           +--Pleuromamma_indica
+    |      +--| (49)
+    |         +--Gaussia_princeps
++---| (96)
+|   +---------------------Eurytemora_affinis
+|
++-----------------------------------------------------------Apis_mellifera
+|
++-----------Paralaophonte_congenera
+
+Tree in newick format:
+
+(((((((((Metridia_asymmetrica:0.0258017985,Metridia_curticauda:0.0468242378)95:0.0165227560,Metridia_effusa:0.0418477621)88:0.0065644009,Metridia_brevicauda:0.0533801656)23:0.0195834425,((((Metridia_lucens:0.0191362985,Metridia_gerlachei:0.9931435283)62:0.0000026554,Metridia_pacifica:0.0260487747)96:0.0131523086,Metridia_okhotensis:0.0248080862)86:0.0206485260,Metridia_longa:0.0959948308)39:0.0070590346)40:0.0209766350,Metridia_princeps:0.0703502337)46:0.0023750053,Metridia_ornata:0.0438068429)56:0.0194482887,((Metridia_venusta:0.1072020861,(((Pleuromamma_abdominalis:0.0579990723,Pleuromamma_scutullata:0.0374524988)85:0.0126533786,Pleuromamma_xiphias:0.0376880009)90:0.0322486012,(((Pleuromamma_piseki:0.0045423883,Pleuromamma_gracilis:0.0004189076)100:0.0286708833,Pleuromamma_borealis:0.0233263104)100:0.0496429644,((Pleuromamma_antarctica:0.0188341002,Pleuromamma_robusta:0.0000022097)99:0.0298108885,Pleuromamma_indica:0.0485652086)72:0.0106953207)52:0.0069722003)95:0.0371884641)36:0.0003875042,Gaussia_princeps:0.0599602565)49:0.0107376041)100:0.6411874304,Eurytemora_affinis:1.9371719241)96:0.3593085215,Apis_mellifera:5.1033914974,Paralaophonte_congenera:1.0945180390);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -21139.439711
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                             +--Metridia_asymmetrica
+                          +--| (95)
+                          |  +--Metridia_curticauda
+                       +--| (88)
+                       |  +--Metridia_effusa
+                    +--| (23)
+                    |  +--Metridia_brevicauda
+                 +--| (40)
+                 |  |           +--Metridia_lucens
+                 |  |        +--| (62)
+                 |  |        |  +----------Metridia_gerlachei
+                 |  |     +--| (96)
+                 |  |     |  +--Metridia_pacifica
+                 |  |  +--| (86)
+                 |  |  |  +--Metridia_okhotensis
+                 |  +--| (39)
+                 |     +--Metridia_longa
+              +--| (46)
+              |  +--Metridia_princeps
+           +--| (56)
+           |  +--Metridia_ornata
+    +------| (100)
+    |      |  +--Metridia_venusta
+    |      +--| (49)
+    |         |           +--Pleuromamma_abdominalis
+    |         |        +--| (85)
+    |         |        |  +--Pleuromamma_scutullata
+    |         |     +--| (90)
+    |         |     |  +--Pleuromamma_xiphias
+    |         |  +--| (95)
+    |         |  |  |        +--Pleuromamma_piseki
+    |         |  |  |     +--| (100)
+    |         |  |  |     |  +--Pleuromamma_gracilis
+    |         |  |  |  +--| (100)
+    |         |  |  |  |  +--Pleuromamma_borealis
+    |         |  |  +--| (52)
+    |         |  |     |     +--Pleuromamma_antarctica
+    |         |  |     |  +--| (99)
+    |         |  |     |  |  +--Pleuromamma_robusta
+    |         |  |     +--| (72)
+    |         |  |        +--Pleuromamma_indica
+    |         +--| (43)
+    |            +--Gaussia_princeps
++---| (96)
+|   +---------------------Eurytemora_affinis
+|
++-----------------------------------------------------------Apis_mellifera
+|
++-----------Paralaophonte_congenera
+
+
+Consensus tree in newick format: 
+
+(((((((((Metridia_asymmetrica:0.0258209929,Metridia_curticauda:0.0468038810)95:0.0163620754,Metridia_effusa:0.0418882612)88:0.0090617755,Metridia_brevicauda:0.0551882366)23:0.0171947474,((((Metridia_lucens:0.0101661670,Metridia_gerlachei:0.9937312316)62:0.0089191536,Metridia_pacifica:0.0260589364)96:0.0131458294,Metridia_okhotensis:0.0248074096)86:0.0206553852,Metridia_longa:0.0959624219)39:0.0070706519)40:0.0207358203,Metridia_princeps:0.0704196742)46:0.0019268219,Metridia_ornata:0.0440222761)56:0.0207731230,(Metridia_venusta:0.1071778021,((((Pleuromamma_abdominalis:0.0579680628,Pleuromamma_scutullata:0.0374492754)85:0.0126663893,Pleuromamma_xiphias:0.0376573767)90:0.0322354500,(((Pleuromamma_piseki:0.0045421324,Pleuromamma_gracilis:0.0004156595)100:0.0286248683,Pleuromamma_borealis:0.0233689301)100:0.0496246017,((Pleuromamma_antarctica:0.0188246538,Pleuromamma_robusta:0.0000021318)99:0.0299440540,Pleuromamma_indica:0.0483291068)72:0.0106257599)52:0.0069879157)95:0.0367831300,Gaussia_princeps:0.0599803461)43:0.0008359676)49:0.0099816336)100:0.6411759150,Eurytemora_affinis:1.9371713317)96:0.3591185354,Apis_mellifera:5.1021937274,Paralaophonte_congenera:1.0939732766);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 20:58:16 2026
+Total CPU time used: 28.689286 seconds (0h:0m:28s)
+Total wall-clock time used: 29.120682 seconds (0h:0m:29s)
+

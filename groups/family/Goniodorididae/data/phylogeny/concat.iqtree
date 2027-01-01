@@ -1,0 +1,512 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 91 taxa with 3 partitions and 1358 total sites (34.7699% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	12	440	260	136	96	96	16S.fasta
+   2	DNA	81	594	343	266	225	225	COI.fasta
+   3	DNA	84	324	159	117	187	187	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: K3Pu+F+R2:16S.fasta,K3Pu+F+I+R4:COI.fasta,TPM2u+F+I+R3:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  K3Pu+F+R2         -2991.818    5999.636 + 3.05e-314    5999.970 + 3.23e-314    6032.330 + 1.48e-323
+   2  K3Pu+F+I+R4      -15593.462   31212.923 + 3.05e-314   31213.551 + 3.23e-314   31269.953 + 1.48e-323
+   3  TPM2u+F+I+R3      -5186.184   10394.367 + 3.05e-314   10395.214 + 3.23e-314   10435.956 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  K3Pu+F+R2      0.5099  K3Pu{3.38595,2.86743}+F{0.288992,0.189006,0.227377,0.294624}+R2{0.718886,0.148243,0.281114,3.17818}
+   2  K3Pu+F+I+R4    1.6721  K3Pu{36.3172,9.36722}+F{0.246927,0.150278,0.203691,0.399103}+I{0.299004}+R4{0.341613,0.0382637,0.119429,0.781158,0.17742,2.28298,0.0625347,7.81309}
+   3  TPM2u+F+I+R3   0.4334  TPM2u{1.71308,9.19031}+F{0.248724,0.324987,0.249333,0.176957}+I{0.554386}+R3{0.178919,0.218535,0.0988113,1.86948,0.167884,4.62329}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -23746.1006 (s.e. 910.1939)
+Unconstrained log-likelihood (without tree): -6655.1709
+Number of free parameters (#branches + #model parameters): 210
+Akaike information criterion (AIC) score: 47912.2012
+Corrected Akaike information criterion (AICc) score: 47989.4636
+Bayesian information criterion (BIC) score: 49007.0925
+
+Marginal log-likelihood of the tree: -24791.3111
+Marginal Akaike information criterion (mAIC) score: 50002.6221
+
+Total tree length (sum of branch lengths): 26.5812
+Sum of internal branch lengths: 5.3063 (19.9626% of tree length)
+
+WARNING: 1 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon 'Mytilus_trossulus' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                       +--Ancula_gibbosa
+                    +--| (100)
+                    |  |  +--Ancula_kariyana
+                    |  +--| (100)
+                    |     +--Ancula_pacifica
+                 +--| (70)
+                 |  |                             +--Bermudella_vena
+                 |  |                          +--| (98)
+                 |  |                          |  |  +--Bermudella_pellucida
+                 |  |                          |  +--| (100)
+                 |  |                          |     +--Bermudella_purpureolineata
+                 |  |                       +--| (90)
+                 |  |                       |  +--Bermudella_polycerelloides
+                 |  |                    +--| (91)
+                 |  |                    |  +--Bermudella_brunneomaculata
+                 |  |                 +--| (83)
+                 |  |                 |  +--Bermudella_japonica
+                 |  |              +--| (75)
+                 |  |              |  |           +--Okenia_aspersa
+                 |  |              |  |        +--| (48)
+                 |  |              |  |        |  +--Okenia_echinata
+                 |  |              |  |     +--| (73)
+                 |  |              |  |     |  |  +--Okenia_elegans
+                 |  |              |  |     |  +--| (62)
+                 |  |              |  |     |     +--Okenia_rhinorma
+                 |  |              |  |  +--| (83)
+                 |  |              |  |  |  |     +--Okenia_nodosa
+                 |  |              |  |  |  |  +--| (57)
+                 |  |              |  |  |  |  |  |  +--Okenia_academica
+                 |  |              |  |  |  |  |  +--| (100)
+                 |  |              |  |  |  |  |     +--Okenia_angelica
+                 |  |              |  |  |  +--| (67)
+                 |  |              |  |  |     |  +--Okenia_amoenula
+                 |  |              |  |  |     +--| (100)
+                 |  |              |  |  |        |  +--Okenia_aurorapapillata
+                 |  |              |  |  |        +--| (87)
+                 |  |              |  |  |           +--Okenia_mediterranea
+                 |  |              |  +--| (60)
+                 |  |              |     |        +--Bermudella_angelensis
+                 |  |              |     |     +--| (99)
+                 |  |              |     |     |  +--Bermudella_mica
+                 |  |              |     |  +--| (99)
+                 |  |              |     |  |  +--Bermudella_harastii
+                 |  |              |     +--| (98)
+                 |  |              |        +--Bermudella_zoobotryon
+                 |  |           +--| (71)
+                 |  |           |  |              +--Ceratodoris_kendi
+                 |  |           |  |           +--| (99)
+                 |  |           |  |           |  |     +--Ceratodoris_barnardi
+                 |  |           |  |           |  |  +--| (100)
+                 |  |           |  |           |  |  |  +--Ceratodoris_elisae
+                 |  |           |  |           |  +--| (100)
+                 |  |           |  |           |     +--Ceratodoris_tenuifibrata
+                 |  |           |  |        +--| (96)
+                 |  |           |  |        |  +--Ceratodoris_nakanoae
+                 |  |           |  |     +--| (99)
+                 |  |           |  |     |  +--Ceratodoris_plebeia
+                 |  |           |  |  +--| (98)
+                 |  |           |  |  |  |  +--Ceratodoris_hallucigenia
+                 |  |           |  |  |  +--| (100)
+                 |  |           |  |  |     |  +--Ceratodoris_hiroi
+                 |  |           |  |  |     +--| (99)
+                 |  |           |  |  |        +--Ceratodoris_rosacea
+                 |  |           |  +--| (61)
+                 |  |           |     +--Lophodoris_danielsseni
+                 |  |        +--| (56)
+                 |  |        |  |              +--Goniodoridella_picoensis
+                 |  |        |  |           +--| (100)
+                 |  |        |  |           |  +--Goniodoridella_felis
+                 |  |        |  |        +--| (68)
+                 |  |        |  |        |  |  +--Goniodoridella_borealis
+                 |  |        |  |        |  +--| (100)
+                 |  |        |  |        |     +--Goniodoridella_savignyi
+                 |  |        |  |     +--| (83)
+                 |  |        |  |     |  |  +--Goniodoridella_geminae
+                 |  |        |  |     |  +--| (71)
+                 |  |        |  |     |     |  +--Goniodoridella_unidonta
+                 |  |        |  |     |     +--| (81)
+                 |  |        |  |     |        +--Goniodoridella_serrata
+                 |  |        |  |  +--| (29)
+                 |  |        |  |  |  +--Naisdoris_liklik
+                 |  |        |  +--| (50)
+                 |  |        |     |        +--Pelagella_castanea
+                 |  |        |     |     +--| (86)
+                 |  |        |     |     |  +--Pelagella_longicornis
+                 |  |        |     |  +--| (86)
+                 |  |        |     |  |  |  +--Pelagella_balanoyensis
+                 |  |        |     |  |  +--| (100)
+                 |  |        |     |  |     +--Pelagella_rubrobranchiata
+                 |  |        |     +--| (88)
+                 |  |        |        +--Pelagella_albopunctata
+                 |  |     +--| (47)
+                 |  |     |  |        +--Cargoa_impexa
+                 |  |     |  |     +--| (98)
+                 |  |     |  |     |  +--Cargoa_problematica
+                 |  |     |  |  +--| (61)
+                 |  |     |  |  |  |  +--Pelagella_joubini
+                 |  |     |  |  |  +--| (95)
+                 |  |     |  |  |     +--Pelagella_scottjohnsoni
+                 |  |     |  +--| (56)
+                 |  |     |     |     +--Ceratodoris_pilosa
+                 |  |     |     |  +--| (100)
+                 |  |     |     |  |  +--Ceratodoris_plana
+                 |  |     |     +--| (65)
+                 |  |     |        +--Cargoa_cupella
+                 |  |  +--| (59)
+                 |  |  |  |  +--Murphydoris_adusta
+                 |  |  |  +--| (71)
+                 |  |  |     |     +--Murphydoris_cobbi
+                 |  |  |     |  +--| (100)
+                 |  |  |     |  |  |  +**Murphydoris_puncticulata
+                 |  |  |     |  |  +--| (99)
+                 |  |  |     |  |     +--Bermudella_siderata
+                 |  |  |     +--| (64)
+                 |  |  |        +--Murphydoris_maracabranchia
+                 |  +--| (67)
+                 |     |                          +--Trapania_lineata
+                 |     |                       +--| (96)
+                 |     |                       |  +--Trapania_orteai
+                 |     |                    +--| (99)
+                 |     |                    |  |  +--Trapania_cirrita
+                 |     |                    |  +--| (100)
+                 |     |                    |     +--Trapania_sanctipetrensis
+                 |     |                 +--| (99)
+                 |     |                 |  +--Trapania_maculata
+                 |     |              +--| (98)
+                 |     |              |  +--Trapania_velox
+                 |     |           +--| (96)
+                 |     |           |  +--Trapania_goddardi
+                 |     |        +--| (78)
+                 |     |        |  |     +--Trapania_aurata
+                 |     |        |  |  +--| (100)
+                 |     |        |  |  |  +--Trapania_vitta
+                 |     |        |  +--| (69)
+                 |     |        |     +--Trapania_miltabrancha
+                 |     |     +--| (64)
+                 |     |     |  |        +--Trapania_circinata
+                 |     |     |  |     +--| (100)
+                 |     |     |  |     |  +--Trapania_naeva
+                 |     |     |  |  +--| (92)
+                 |     |     |  |  |  +--Trapania_lemnalioides
+                 |     |     |  +--| (69)
+                 |     |     |     |        +--Trapania_kahel
+                 |     |     |     |     +--| (79)
+                 |     |     |     |     |  +--Trapania_scurra
+                 |     |     |     |  +--| (71)
+                 |     |     |     |  |  +--Trapania_palmula
+                 |     |     |     +--| (86)
+                 |     |     |        +--Trapania_tatsulok
+                 |     |  +--| (31)
+                 |     |  |  +--Trapania_brunnea
+                 |     +--| (68)
+                 |        |                    +--Trapania_reticulata
+                 |        |                 +--| (100)
+                 |        |                 |  +**Trapania_darvelli
+                 |        |              +--| (99)
+                 |        |              |  +--Trapania_tigger
+                 |        |           +--| (77)
+                 |        |           |  +--Trapania_tamaraw
+                 |        |        +--| (85)
+                 |        |        |  |  +--Trapania_kamagong
+                 |        |        |  +--| (100)
+                 |        |        |     +--Trapania_stegodon
+                 |        |     +--| (57)
+                 |        |     |  |  +--Trapania_gibbera
+                 |        |     |  +--| (100)
+                 |        |     |     +--Trapania_undulata
+                 |        |  +--| (26)
+                 |        |  |  |  +--Trapania_euryeia
+                 |        |  |  +--| (62)
+                 |        |  |     +--Trapania_kanaloa
+                 |        +--| (70)
+                 |           +--Trapania_toddi
+              +--| (98)
+              |  +--Ancula_lentiginosa
++-------------| (100)
+|             +--Aplysia_punctata
+|
++-------------------------Patelloida_saccharina
+|
++-----------------------------------------------------------Mytilus_trossulus
+
+Tree in newick format:
+
+(((((Ancula_gibbosa:0.0645803043,(Ancula_kariyana:0.0358881977,Ancula_pacifica:0.0275856622)100:0.0570217896)100:0.0547948563,((((((((((Bermudella_vena:0.1097455008,(Bermudella_pellucida:0.0289996787,Bermudella_purpureolineata:0.0446235730)100:0.1017008808)98:0.0082089676,Bermudella_polycerelloides:0.1486504279)90:0.0206891658,Bermudella_brunneomaculata:0.1137557335)91:0.0247903644,Bermudella_japonica:0.1684200626)83:0.0108435600,((((Okenia_aspersa:0.0705530977,Okenia_echinata:0.1146254354)48:0.0063637165,(Okenia_elegans:0.0574290249,Okenia_rhinorma:0.1079385942)62:0.0078092655)73:0.0127585896,((Okenia_nodosa:0.0659647343,(Okenia_academica:0.0065816716,Okenia_angelica:0.0078510212)100:0.0545599030)57:0.0184602580,(Okenia_amoenula:0.0121310766,(Okenia_aurorapapillata:0.0467147396,Okenia_mediterranea:0.0228557239)87:0.0075773170)100:0.0610970435)67:0.0132213334)83:0.0139307993,(((Bermudella_angelensis:0.0302240364,Bermudella_mica:0.0674431615)99:0.0207637192,Bermudella_harastii:0.0868230129)99:0.0301645366,Bermudella_zoobotryon:0.1122632160)98:0.0326970694)60:0.0128688012)75:0.0175139185,(((((Ceratodoris_kendi:0.0682417788,((Ceratodoris_barnardi:0.0377053171,Ceratodoris_elisae:0.0788994144)100:0.0266353808,Ceratodoris_tenuifibrata:0.0525099800)100:0.0116027358)99:0.0227326987,Ceratodoris_nakanoae:0.0612172380)96:0.0056511086,Ceratodoris_plebeia:0.0846202780)99:0.0324293814,(Ceratodoris_hallucigenia:0.0766327122,(Ceratodoris_hiroi:0.0698365894,Ceratodoris_rosacea:0.0659288486)99:0.0071085024)100:0.0276969344)98:0.0203260699,Lophodoris_danielsseni:0.1239711114)61:0.0104553873)71:0.0170124703,(((((Goniodoridella_picoensis:0.1348529592,Goniodoridella_felis:0.0571399304)100:0.1185246737,(Goniodoridella_borealis:0.0049725189,Goniodoridella_savignyi:0.0124625874)100:0.1042359417)68:0.0077982275,(Goniodoridella_geminae:0.0937202053,(Goniodoridella_unidonta:0.1226560533,Goniodoridella_serrata:0.0425546593)81:0.0255021161)71:0.0176264354)83:0.0334609590,Naisdoris_liklik:0.1754448259)29:0.0021055292,(((Pelagella_castanea:0.0630649498,Pelagella_longicornis:0.0539423061)86:0.0120169544,(Pelagella_balanoyensis:0.0669593298,Pelagella_rubrobranchiata:0.0428901790)100:0.0244000818)86:0.0116485283,Pelagella_albopunctata:0.0641664173)88:0.0328456471)50:0.0170655938)56:0.0168293016,(((Cargoa_impexa:0.0816976713,Cargoa_problematica:0.1225689491)98:0.0369748970,(Pelagella_joubini:0.1582963955,Pelagella_scottjohnsoni:0.0435761003)95:0.0792270793)61:0.0161018755,((Ceratodoris_pilosa:0.0423879674,Ceratodoris_plana:0.0194459352)100:0.0586347920,Cargoa_cupella:0.2258152449)65:0.0289680279)56:0.0118564665)47:0.0149408772,(Murphydoris_adusta:0.1472231981,((Murphydoris_cobbi:0.0635149368,(Murphydoris_puncticulata:0.0000022996,Bermudella_siderata:0.0073372112)99:0.0371250805)100:0.1259786619,Murphydoris_maracabranchia:0.2026938398)64:0.0237482446)71:0.0545741387)59:0.0335123550,(((((((((Trapania_lineata:0.0434848608,Trapania_orteai:0.0869171652)96:0.0197147490,(Trapania_cirrita:0.0189353664,Trapania_sanctipetrensis:0.0160980594)100:0.0385125488)99:0.0127999093,Trapania_maculata:0.0843302988)99:0.0322762990,Trapania_velox:0.0967709669)98:0.0076734600,Trapania_goddardi:0.0703875699)96:0.0240715683,((Trapania_aurata:0.0950267263,Trapania_vitta:0.0790207806)100:0.0414412735,Trapania_miltabrancha:0.1043097668)69:0.0069672182)78:0.0163965745,(((Trapania_circinata:0.0470187579,Trapania_naeva:0.0255270304)100:0.0639907682,Trapania_lemnalioides:0.0896837773)92:0.0555630704,(((Trapania_kahel:0.0983220301,Trapania_scurra:0.0835383775)79:0.0276076304,Trapania_palmula:0.0780261059)71:0.0114694673,Trapania_tatsulok:0.1059750820)86:0.0183363972)69:0.0133891676)64:0.0141406661,Trapania_brunnea:0.0820527891)31:0.0056323933,(((((((Trapania_reticulata:0.0093440514,Trapania_darvelli:0.0000507345)100:0.0421894587,Trapania_tigger:0.0304340278)99:0.0332974974,Trapania_tamaraw:0.0959413299)77:0.0185464071,(Trapania_kamagong:0.0167959575,Trapania_stegodon:0.0356937094)100:0.0810612838)85:0.0276606923,(Trapania_gibbera:0.0568055797,Trapania_undulata:0.0479743820)100:0.0505882552)57:0.0160375016,(Trapania_euryeia:0.0608488220,Trapania_kanaloa:0.0344735548)62:0.0084803347)26:0.0096385527,Trapania_toddi:0.0670356945)70:0.0528310638)68:0.0378721735)67:0.0283247479)70:0.0595425568,Ancula_lentiginosa:0.0457689914)98:0.2873055849,Aplysia_punctata:0.4687032694)100:2.4277379350,Patelloida_saccharina:4.5065124053,Mytilus_trossulus:10.1724893767);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -23746.326908
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                       +--Ancula_gibbosa
+                    +--| (100)
+                    |  |  +--Ancula_kariyana
+                    |  +--| (100)
+                    |     +--Ancula_pacifica
+                 +--| (70)
+                 |  |                             +--Bermudella_vena
+                 |  |                          +--| (98)
+                 |  |                          |  |  +--Bermudella_pellucida
+                 |  |                          |  +--| (100)
+                 |  |                          |     +--Bermudella_purpureolineata
+                 |  |                       +--| (90)
+                 |  |                       |  +--Bermudella_polycerelloides
+                 |  |                    +--| (91)
+                 |  |                    |  +--Bermudella_brunneomaculata
+                 |  |                 +--| (83)
+                 |  |                 |  +--Bermudella_japonica
+                 |  |              +--| (75)
+                 |  |              |  |           +--Okenia_aspersa
+                 |  |              |  |        +--| (48)
+                 |  |              |  |        |  +--Okenia_echinata
+                 |  |              |  |     +--| (73)
+                 |  |              |  |     |  |  +--Okenia_elegans
+                 |  |              |  |     |  +--| (62)
+                 |  |              |  |     |     +--Okenia_rhinorma
+                 |  |              |  |  +--| (83)
+                 |  |              |  |  |  |     +--Okenia_nodosa
+                 |  |              |  |  |  |  +--| (57)
+                 |  |              |  |  |  |  |  |  +--Okenia_academica
+                 |  |              |  |  |  |  |  +--| (100)
+                 |  |              |  |  |  |  |     +--Okenia_angelica
+                 |  |              |  |  |  +--| (67)
+                 |  |              |  |  |     |  +--Okenia_amoenula
+                 |  |              |  |  |     +--| (100)
+                 |  |              |  |  |        |  +--Okenia_aurorapapillata
+                 |  |              |  |  |        +--| (87)
+                 |  |              |  |  |           +--Okenia_mediterranea
+                 |  |              |  +--| (60)
+                 |  |              |     |        +--Bermudella_angelensis
+                 |  |              |     |     +--| (99)
+                 |  |              |     |     |  +--Bermudella_mica
+                 |  |              |     |  +--| (99)
+                 |  |              |     |  |  +--Bermudella_harastii
+                 |  |              |     +--| (98)
+                 |  |              |        +--Bermudella_zoobotryon
+                 |  |           +--| (71)
+                 |  |           |  |              +--Ceratodoris_kendi
+                 |  |           |  |           +--| (99)
+                 |  |           |  |           |  |     +--Ceratodoris_barnardi
+                 |  |           |  |           |  |  +--| (100)
+                 |  |           |  |           |  |  |  +--Ceratodoris_elisae
+                 |  |           |  |           |  +--| (100)
+                 |  |           |  |           |     +--Ceratodoris_tenuifibrata
+                 |  |           |  |        +--| (96)
+                 |  |           |  |        |  +--Ceratodoris_nakanoae
+                 |  |           |  |     +--| (99)
+                 |  |           |  |     |  +--Ceratodoris_plebeia
+                 |  |           |  |  +--| (98)
+                 |  |           |  |  |  |  +--Ceratodoris_hallucigenia
+                 |  |           |  |  |  +--| (100)
+                 |  |           |  |  |     |  +--Ceratodoris_hiroi
+                 |  |           |  |  |     +--| (99)
+                 |  |           |  |  |        +--Ceratodoris_rosacea
+                 |  |           |  +--| (61)
+                 |  |           |     +--Lophodoris_danielsseni
+                 |  |        +--| (56)
+                 |  |        |  |              +--Goniodoridella_picoensis
+                 |  |        |  |           +--| (100)
+                 |  |        |  |           |  +--Goniodoridella_felis
+                 |  |        |  |        +--| (68)
+                 |  |        |  |        |  |  +--Goniodoridella_borealis
+                 |  |        |  |        |  +--| (100)
+                 |  |        |  |        |     +--Goniodoridella_savignyi
+                 |  |        |  |     +--| (83)
+                 |  |        |  |     |  |  +--Goniodoridella_geminae
+                 |  |        |  |     |  +--| (71)
+                 |  |        |  |     |     |  +--Goniodoridella_unidonta
+                 |  |        |  |     |     +--| (81)
+                 |  |        |  |     |        +--Goniodoridella_serrata
+                 |  |        |  |  +--| (29)
+                 |  |        |  |  |  +--Naisdoris_liklik
+                 |  |        |  +--| (50)
+                 |  |        |     |        +--Pelagella_castanea
+                 |  |        |     |     +--| (86)
+                 |  |        |     |     |  +--Pelagella_longicornis
+                 |  |        |     |  +--| (86)
+                 |  |        |     |  |  |  +--Pelagella_balanoyensis
+                 |  |        |     |  |  +--| (100)
+                 |  |        |     |  |     +--Pelagella_rubrobranchiata
+                 |  |        |     +--| (88)
+                 |  |        |        +--Pelagella_albopunctata
+                 |  |     +--| (47)
+                 |  |     |  |        +--Cargoa_impexa
+                 |  |     |  |     +--| (98)
+                 |  |     |  |     |  +--Cargoa_problematica
+                 |  |     |  |  +--| (61)
+                 |  |     |  |  |  |  +--Pelagella_joubini
+                 |  |     |  |  |  +--| (95)
+                 |  |     |  |  |     +--Pelagella_scottjohnsoni
+                 |  |     |  +--| (56)
+                 |  |     |     |     +--Ceratodoris_pilosa
+                 |  |     |     |  +--| (100)
+                 |  |     |     |  |  +--Ceratodoris_plana
+                 |  |     |     +--| (65)
+                 |  |     |        +--Cargoa_cupella
+                 |  |  +--| (59)
+                 |  |  |  |  +--Murphydoris_adusta
+                 |  |  |  +--| (71)
+                 |  |  |     |     +--Murphydoris_cobbi
+                 |  |  |     |  +--| (100)
+                 |  |  |     |  |  |  +--Murphydoris_puncticulata
+                 |  |  |     |  |  +--| (99)
+                 |  |  |     |  |     +--Bermudella_siderata
+                 |  |  |     +--| (64)
+                 |  |  |        +--Murphydoris_maracabranchia
+                 |  +--| (67)
+                 |     |                       +--Trapania_lineata
+                 |     |                    +--| (96)
+                 |     |                    |  +--Trapania_orteai
+                 |     |                 +--| (99)
+                 |     |                 |  |  +--Trapania_cirrita
+                 |     |                 |  +--| (100)
+                 |     |                 |     +--Trapania_sanctipetrensis
+                 |     |              +--| (99)
+                 |     |              |  +--Trapania_maculata
+                 |     |           +--| (98)
+                 |     |           |  +--Trapania_velox
+                 |     |        +--| (96)
+                 |     |        |  +--Trapania_goddardi
+                 |     |     +--| (78)
+                 |     |     |  |     +--Trapania_aurata
+                 |     |     |  |  +--| (100)
+                 |     |     |  |  |  +--Trapania_vitta
+                 |     |     |  +--| (69)
+                 |     |     |     +--Trapania_miltabrancha
+                 |     |  +--| (64)
+                 |     |  |  |        +--Trapania_circinata
+                 |     |  |  |     +--| (100)
+                 |     |  |  |     |  +--Trapania_naeva
+                 |     |  |  |  +--| (92)
+                 |     |  |  |  |  +--Trapania_lemnalioides
+                 |     |  |  +--| (69)
+                 |     |  |     |        +--Trapania_kahel
+                 |     |  |     |     +--| (79)
+                 |     |  |     |     |  +--Trapania_scurra
+                 |     |  |     |  +--| (71)
+                 |     |  |     |  |  +--Trapania_palmula
+                 |     |  |     +--| (86)
+                 |     |  |        +--Trapania_tatsulok
+                 |     +--| (68)
+                 |        |                    +--Trapania_reticulata
+                 |        |                 +--| (100)
+                 |        |                 |  +--Trapania_darvelli
+                 |        |              +--| (99)
+                 |        |              |  +--Trapania_tigger
+                 |        |           +--| (77)
+                 |        |           |  +--Trapania_tamaraw
+                 |        |        +--| (85)
+                 |        |        |  |  +--Trapania_kamagong
+                 |        |        |  +--| (100)
+                 |        |        |     +--Trapania_stegodon
+                 |        |     +--| (57)
+                 |        |     |  |  +--Trapania_gibbera
+                 |        |     |  +--| (100)
+                 |        |     |     +--Trapania_undulata
+                 |        |  +--| (70)
+                 |        |  |  |     +--Trapania_euryeia
+                 |        |  |  |  +--| (62)
+                 |        |  |  |  |  +--Trapania_kanaloa
+                 |        |  |  +--| (51)
+                 |        |  |     +--Trapania_toddi
+                 |        +--| (32)
+                 |           +--Trapania_brunnea
+              +--| (98)
+              |  +--Ancula_lentiginosa
++-------------| (100)
+|             +--Aplysia_punctata
+|
++-------------------------Patelloida_saccharina
+|
++-----------------------------------------------------------Mytilus_trossulus
+
+
+Consensus tree in newick format: 
+
+(((((Ancula_gibbosa:0.0644193462,(Ancula_kariyana:0.0356226954,Ancula_pacifica:0.0274583753)100:0.0569131616)100:0.0537495029,((((((((((Bermudella_vena:0.1089273913,(Bermudella_pellucida:0.0288172910,Bermudella_purpureolineata:0.0441436062)100:0.1015909418)98:0.0084551914,Bermudella_polycerelloides:0.1474597923)90:0.0205532634,Bermudella_brunneomaculata:0.1130498003)91:0.0246805411,Bermudella_japonica:0.1680859966)83:0.0107625568,((((Okenia_aspersa:0.0701743354,Okenia_echinata:0.1141042919)48:0.0065066948,(Okenia_elegans:0.0576986411,Okenia_rhinorma:0.1077713967)62:0.0077440603)73:0.0127384483,((Okenia_nodosa:0.0652367764,(Okenia_academica:0.0065515248,Okenia_angelica:0.0078109624)100:0.0542295499)57:0.0189552246,(Okenia_amoenula:0.0119567059,(Okenia_aurorapapillata:0.0462974946,Okenia_mediterranea:0.0225530926)87:0.0074643848)100:0.0609902860)67:0.0131591197)83:0.0137915084,(((Bermudella_angelensis:0.0300257225,Bermudella_mica:0.0668623346)99:0.0206688249,Bermudella_harastii:0.0864305197)99:0.0306390628,Bermudella_zoobotryon:0.1115597314)98:0.0328133118)60:0.0126942377)75:0.0175642054,(((((Ceratodoris_kendi:0.0679093317,((Ceratodoris_barnardi:0.0373407377,Ceratodoris_elisae:0.0786532800)100:0.0264252768,Ceratodoris_tenuifibrata:0.0522462883)100:0.0114925266)99:0.0227521365,Ceratodoris_nakanoae:0.0608843513)96:0.0056488668,Ceratodoris_plebeia:0.0842215279)99:0.0319856426,(Ceratodoris_hallucigenia:0.0760883539,(Ceratodoris_hiroi:0.0695814257,Ceratodoris_rosacea:0.0658116187)99:0.0071178999)100:0.0279124944)98:0.0203226522,Lophodoris_danielsseni:0.1245176608)61:0.0104211387)71:0.0170449911,(((((Goniodoridella_picoensis:0.1346801105,Goniodoridella_felis:0.0562770272)100:0.1179398105,(Goniodoridella_borealis:0.0048723012,Goniodoridella_savignyi:0.0122234644)100:0.1036958881)68:0.0079852979,(Goniodoridella_geminae:0.0936167765,(Goniodoridella_unidonta:0.1217127705,Goniodoridella_serrata:0.0423566116)81:0.0253712133)71:0.0177406131)83:0.0331058139,Naisdoris_liklik:0.1751405530)29:0.0022937736,(((Pelagella_castanea:0.0626575865,Pelagella_longicornis:0.0540487278)86:0.0121877729,(Pelagella_balanoyensis:0.0667179957,Pelagella_rubrobranchiata:0.0429777208)100:0.0245500379)86:0.0117580441,Pelagella_albopunctata:0.0637364144)88:0.0329939176)50:0.0174093089)56:0.0167624944,(((Cargoa_impexa:0.0809532900,Cargoa_problematica:0.1220452544)98:0.0367563230,(Pelagella_joubini:0.1580161104,Pelagella_scottjohnsoni:0.0429392045)95:0.0788927081)61:0.0169828711,((Ceratodoris_pilosa:0.0422428586,Ceratodoris_plana:0.0190303183)100:0.0586411216,Cargoa_cupella:0.2242706603)65:0.0289594639)56:0.0120924954)47:0.0135559942,(Murphydoris_adusta:0.1458423848,((Murphydoris_cobbi:0.0630510397,(Murphydoris_puncticulata:0.0000021024,Bermudella_siderata:0.0073029875)99:0.0369569771)100:0.1255434427,Murphydoris_maracabranchia:0.2027416557)64:0.0238289834)71:0.0564957188)59:0.0348554028,((((((((Trapania_lineata:0.0438117498,Trapania_orteai:0.0862665609)96:0.0196350930,(Trapania_cirrita:0.0188220653,Trapania_sanctipetrensis:0.0160456392)100:0.0385111171)99:0.0123182251,Trapania_maculata:0.0845362338)99:0.0326994912,Trapania_velox:0.0963159198)98:0.0078615510,Trapania_goddardi:0.0712206988)96:0.0244287769,((Trapania_aurata:0.0949100673,Trapania_vitta:0.0784941745)100:0.0399609537,Trapania_miltabrancha:0.1049484766)69:0.0069226190)78:0.0168864384,(((Trapania_circinata:0.0463114805,Trapania_naeva:0.0256443374)100:0.0633467183,Trapania_lemnalioides:0.0898089465)92:0.0555575624,(((Trapania_kahel:0.0975109459,Trapania_scurra:0.0829901161)79:0.0272672151,Trapania_palmula:0.0781339727)71:0.0114227094,Trapania_tatsulok:0.1053936985)86:0.0180350132)69:0.0122655872)64:0.0179387511,(((((((Trapania_reticulata:0.0081842531,Trapania_darvelli:0.0009958171)100:0.0421527190,Trapania_tigger:0.0289444159)99:0.0343062011,Trapania_tamaraw:0.0959754702)77:0.0184783239,(Trapania_kamagong:0.0162642757,Trapania_stegodon:0.0355789064)100:0.0803072907)85:0.0241711027,(Trapania_gibbera:0.0576961865,Trapania_undulata:0.0462611808)100:0.0505447247)57:0.0138175120,((Trapania_euryeia:0.0609127555,Trapania_kanaloa:0.0339491445)62:0.0070163755,Trapania_toddi:0.0727736238)51:0.0127565332)70:0.0493613786,Trapania_brunnea:0.0789075816)32:0.0038179663)68:0.0400900686)67:0.0276717101)70:0.0582484914,Ancula_lentiginosa:0.0475469047)98:0.2865011646,Aplysia_punctata:0.4655947979)100:2.4374541309,Patelloida_saccharina:4.4818695057,Mytilus_trossulus:9.9999984400);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 19:08:32 2026
+Total CPU time used: 181.237898 seconds (0h:3m:1s)
+Total wall-clock time used: 185.394779 seconds (0h:3m:5s)
+

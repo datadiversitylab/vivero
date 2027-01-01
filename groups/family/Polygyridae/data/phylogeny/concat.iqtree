@@ -1,0 +1,483 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 83 taxa with 3 partitions and 1574 total sites (38.8436% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	40	457	368	259	73	73	16S.fasta
+   2	DNA	77	598	428	261	228	228	COI.fasta
+   3	DNA	30	519	344	307	122	122	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM2u+F+R4:16S.fasta,TIM3+F+I+R5:COI.fasta,HKY+G4:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM2u+F+R4        -8751.539   17527.078 + 3.05e-314   17527.780 + 3.23e-314   17576.574 + 1.48e-323
+   2  TIM3+F+I+R5      -15269.720   30571.441 + 3.05e-314   30572.377 + 3.23e-314   30641.738 + 1.48e-323
+   3  HKY+G4            -3814.236    7634.473 + 3.05e-314    7634.519 + 3.23e-314    7647.228 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM2u+F+R4     0.7093  TPM2u{1.39807,2.63803}+F{0.332829,0.141265,0.199201,0.326705}+R4{0.513969,0.0573499,0.158164,0.596564,0.245628,1.99868,0.0822384,4.68439}
+   2  TIM3+F+I+R5    1.9567  TIM3{1.93391,9.66847,13.0674}+F{0.241303,0.160734,0.228334,0.369629}+I{0.268603}+R5{0.339446,0.0200799,0.0957008,0.167315,0.10363,0.592821,0.0469988,1.5166,0.145621,5.799}
+   3  HKY+F+G4       0.1536  HKY{1.87919}+F{0.196745,0.262493,0.279063,0.261698}+G4{2.33924}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -27615.0306 (s.e. 890.7538)
+Unconstrained log-likelihood (without tree): -8916.2804
+Number of free parameters (#branches + #model parameters): 196
+Akaike information criterion (AIC) score: 55622.0612
+Corrected Akaike information criterion (AICc) score: 55678.1426
+Bayesian information criterion (BIC) score: 56672.8908
+
+Marginal log-likelihood of the tree: -29132.3507
+Marginal Akaike information criterion (mAIC) score: 58656.7014
+
+Total tree length (sum of branch lengths): 37.5009
+Sum of internal branch lengths: 8.4070 (22.4182% of tree length)
+
+WARNING: 3 near-zero internal branches (<0.0006) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+WARNING: 1 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon 'Mytilus_trossulus' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                     +--Allogona_townsendiana
+                  +--| (96)
+                  |  +--Allogona_lombardii
+               +--| (77)
+               |  +--Allogona_profunda
+            +--| (83)
+            |  |                                                +--Ashmunella_angulata
+            |  |                                             +--| (55)
+            |  |                                             |  |     +--Ashmunella_animasensis
+            |  |                                             |  |  +--| (47)
+            |  |                                             |  |  |  |  +--Ashmunella_auriculata
+            |  |                                             |  |  |  +--| (100)
+            |  |                                             |  |  |     +--Ashmunella_rhyssa
+            |  |                                             |  +--| (85)
+            |  |                                             |     |     +--Ashmunella_mearnsii
+            |  |                                             |     |  +--| (99)
+            |  |                                             |     |  |  +--Ashmunella_organensis
+            |  |                                             |     +--| (100)
+            |  |                                             |        +--Ashmunella_todseni
+            |  |                             +---------------| (100)
+            |  |                             |               |  +--Ashmunella_ashmuni
+            |  |                             |               +--| (98)
+            |  |                             |                  +--Ashmunella_pseudodonta
+            |  |                          +--| (92)
+            |  |                          |  +**Mesodon_normalis
+            |  |                       +--| (95)
+            |  |                       |  +--Neohelix_major
+            |  |                    +--| (95)
+            |  |                    |  +--Mesodon_zaletus
+            |  |                 +--| (94)
+            |  |                 |  +--Mesodon_thyroidus
+            |  |              +--| (97)
+            |  |              |  +--Appalachina_sayana
+            |  |           +--| (97)
+            |  |           |  +--Triodopsis_vulgata
+            |  |        +--| (91)
+            |  |        |  |        +--Triodopsis_alabamensis
+            |  |        |  |     +--| (100)
+            |  |        |  |     |  +--Triodopsis_vannostrandi
+            |  |        |  |  +--| (78)
+            |  |        |  |  |  +--Triodopsis_tridentata
+            |  |        |  +--| (96)
+            |  |        |     +--Inflectarius_inflectus
+            |  |     +--| (68)
+            |  |     |  |     +--Neohelix_albolabris
+            |  |     |  |  +--| (43)
+            |  |     |  |  |  |      +--Aplysia_punctata
+            |  |     |  |  |  +------| (100)
+            |  |     |  |  |         +-----------------------------------------Notoacmea_elongata
+            |  |     |  +--| (65)
+            |  |     |     |  +--Patera_clarkii
+            |  |     |     +--| (70)
+            |  |     |        +--Patera_perigrapta
+            |  |  +--| (60)
+            |  |  |  |        +--Neohelix_alleni
+            |  |  |  |     +--| (98)
+            |  |  |  |     |  |  +--Neohelix_divesta
+            |  |  |  |     |  +--| (99)
+            |  |  |  |     |     +--Neohelix_solemi
+            |  |  |  |  +--| (86)
+            |  |  |  |  |  |  +--Neohelix_lioderma
+            |  |  |  |  |  +--| (87)
+            |  |  |  |  |     +--Webbhelix_multilineata
+            |  |  |  +--| (77)
+            |  |  |     |  +--Neohelix_dentifera
+            |  |  |     +--| (86)
+            |  |  |        |  +--Xolotrema_denotatum
+            |  |  |        +--| (99)
+            |  |  |           +--Xolotrema_fosteri
+            |  +--| (31)
+            |     |        +--Cryptomastix_devia
+            |     |     +--| (100)
+            |     |     |  +--Cryptomastix_hendersoni
+            |     |  +--| (93)
+            |     |  |  |     +--Euchemotrema_fraternum
+            |     |  |  |  +--| (94)
+            |     |  |  |  |  |  +--Euchemotrema_leaii
+            |     |  |  |  |  +--| (100)
+            |     |  |  |  |     +--Euchemotrema_wichitorum
+            |     |  |  +--| (100)
+            |     |  |     +--Euchemotrema_hubrichti
+            |     +--| (95)
+            |        |     +--Cryptomastix_germana
+            |        |  +--| (96)
+            |        |  |  |              +--Stenotrema_altispira
+            |        |  |  |           +--| (83)
+            |        |  |  |           |  |  +--Stenotrema_edgarianum
+            |        |  |  |           |  +--| (87)
+            |        |  |  |           |     +--Stenotrema_florida
+            |        |  |  |        +--| (68)
+            |        |  |  |        |  |  +--Stenotrema_exodon
+            |        |  |  |        |  +--| (90)
+            |        |  |  |        |     +--Stenotrema_turbinella
+            |        |  |  |     +--| (44)
+            |        |  |  |     |  |        +--Stenotrema_barbatum
+            |        |  |  |     |  |     +--| (100)
+            |        |  |  |     |  |     |  +--Stenotrema_hirsutum
+            |        |  |  |     |  |  +--| (100)
+            |        |  |  |     |  |  |  +--Stenotrema_blandianum
+            |        |  |  |     |  +--| (71)
+            |        |  |  |     |     +--Stenotrema_unciferum
+            |        |  |  |  +--| (14)
+            |        |  |  |  |  |                 +--Stenotrema_angellum
+            |        |  |  |  |  |              +**| (74)
+            |        |  |  |  |  |              |  +--Stenotrema_macgregori
+            |        |  |  |  |  |           +--| (99)
+            |        |  |  |  |  |           |  +--Stenotrema_stenotrema
+            |        |  |  |  |  |        +--| (70)
+            |        |  |  |  |  |        |  +--Stenotrema_barbigerum
+            |        |  |  |  |  |     +--| (56)
+            |        |  |  |  |  |     |  +--Stenotrema_labrosum
+            |        |  |  |  |  |  +--| (19)
+            |        |  |  |  |  |  |  |  +--Stenotrema_edvardsi
+            |        |  |  |  |  |  |  +--| (75)
+            |        |  |  |  |  |  |     |  +--Stenotrema_pilula
+            |        |  |  |  |  |  |     +--| (98)
+            |        |  |  |  |  |  |        +--Stenotrema_maxillatum
+            |        |  |  |  |  +**| (10)
+            |        |  |  |  |     +--Stenotrema_spinosum
+            |        |  |  +--| (90)
+            |        |  |     |           +--Stenotrema_cohuttense
+            |        |  |     |        +--| (98)
+            |        |  |     |        |  +--Stenotrema_pilsbryi
+            |        |  |     |     +--| (96)
+            |        |  |     |     |  +--Stenotrema_deceptum
+            |        |  |     |  +--| (67)
+            |        |  |     |  |  +--Stenotrema_depilatum
+            |        |  |     +--| (67)
+            |        |  |        +--Stenotrema_magnifumosum
+            |        +--| (90)
+            |           |  +--Vespericola_columbianus
+            |           +--| (99)
+            |              +--Vespericola_sierranus
+         +--| (83)
+         |  |     +--Daedalochila_hippocrepis
+         |  |  +--| (99)
+         |  |  |  +--Praticolella_jejuna
+         |  +--| (83)
+         |     +--Daedalochila_mooreana
+      +--| (99)
+      |  |        +--Praticolella_berlandieriana
+      |  |     +--| (100)
+      |  |     |  |     +--Praticolella_candida
+      |  |     |  |  +--| (100)
+      |  |     |  |  |  +--Praticolella_taeniata
+      |  |     |  +--| (100)
+      |  |     |     +--Praticolella_pachyloma
+      |  |  +--| (77)
+      |  |  |  +--Praticolella_griseola
+      |  +--| (100)
+      |     |     +--Praticolella_flavescens
+      |     |  +--| (76)
+      |     |  |  +--Praticolella_trimatris
+      |     +**| (52)
+      |        +--Praticolella_mexicana
+   +--| (89)
+   |  |  +--Polygyra_cereolus
+   |  +--| (99)
+   |     +--Polygyra_septemvolva
++--| (87)
+|  +--Praticolella_martensiana
+|
++--Linisa_tamaulipasensis
+|
++-----------------------------------------------------------Mytilus_trossulus
+
+Tree in newick format:
+
+((((((((Allogona_townsendiana:0.0613820652,Allogona_lombardii:0.0474370218)96:0.1149321655,Allogona_profunda:0.2028790707)77:0.1508493510,((((((((((((Ashmunella_angulata:0.2655815689,((Ashmunella_animasensis:0.1211426212,(Ashmunella_auriculata:0.0232221756,Ashmunella_rhyssa:0.0072176270)100:0.0594099681)47:0.0287707781,((Ashmunella_mearnsii:0.0210377979,Ashmunella_organensis:0.0770159718)99:0.0477007118,Ashmunella_todseni:0.1531937337)100:0.0938910253)85:0.0232439377)55:0.0031751458,(Ashmunella_ashmuni:0.0024475307,Ashmunella_pseudodonta:0.0210213062)98:0.0335807338)100:2.7730897550,Mesodon_normalis:0.0000027758)92:0.0172187027,Neohelix_major:0.0434134415)95:0.1444376841,Mesodon_zaletus:0.0997824390)95:0.1078776702,Mesodon_thyroidus:0.1815952127)94:0.0679683000,Appalachina_sayana:0.1744504435)97:0.0749372186,Triodopsis_vulgata:0.1664906732)97:0.0258812011,(((Triodopsis_alabamensis:0.2727335554,Triodopsis_vannostrandi:0.0071282061)100:0.1384624454,Triodopsis_tridentata:0.2541271752)78:0.0046698922,Inflectarius_inflectus:0.2221184990)96:0.0855635461)91:0.0598808714,((Neohelix_albolabris:0.2117501130,(Aplysia_punctata:0.1683643580,Notoacmea_elongata:7.2557817958)100:1.3459574500)43:0.0742983439,(Patera_clarkii:0.1451596333,Patera_perigrapta:0.1436284339)70:0.0392077182)65:0.0651882875)68:0.0697947439,(((Neohelix_alleni:0.0815945532,(Neohelix_divesta:0.1199358556,Neohelix_solemi:0.4537032334)99:0.1166438737)98:0.0676915908,(Neohelix_lioderma:0.2615446943,Webbhelix_multilineata:0.2001731375)87:0.0336237093)86:0.0187836904,(Neohelix_dentifera:0.2178733129,(Xolotrema_denotatum:0.2203573073,Xolotrema_fosteri:0.1251874197)99:0.0312371671)86:0.0534438716)77:0.0167054881)60:0.0508511653,(((Cryptomastix_devia:0.1412033607,Cryptomastix_hendersoni:0.0982868801)100:0.1472224750,((Euchemotrema_fraternum:0.2504733368,(Euchemotrema_leaii:0.1344744258,Euchemotrema_wichitorum:0.0695984605)100:0.1119982627)94:0.0566717654,Euchemotrema_hubrichti:0.1014204617)100:0.1807441550)93:0.0361429139,((Cryptomastix_germana:0.1651203359,(((((Stenotrema_altispira:0.1798439361,(Stenotrema_edgarianum:0.1555051242,Stenotrema_florida:0.2426771588)87:0.0230158556)83:0.0331956184,(Stenotrema_exodon:0.0880099294,Stenotrema_turbinella:0.1506529837)90:0.0571218613)68:0.0083646629,(((Stenotrema_barbatum:0.0177635719,Stenotrema_hirsutum:0.0159423616)100:0.0700910141,Stenotrema_blandianum:0.1375748947)100:0.0404053438,Stenotrema_unciferum:0.2614663748)71:0.0207512157)44:0.0111942623,((((((Stenotrema_angellum:0.1359962693,Stenotrema_macgregori:0.0127021177)74:0.0000022375,Stenotrema_stenotrema:0.1308223087)99:0.0420872825,Stenotrema_barbigerum:0.1671838212)70:0.0127893486,Stenotrema_labrosum:0.1505325000)56:0.0107145110,(Stenotrema_edvardsi:0.1413248477,(Stenotrema_pilula:0.0732932792,Stenotrema_maxillatum:0.1844582054)98:0.0716402756)75:0.0423614810)19:0.0141544547,Stenotrema_spinosum:0.2013269784)10:0.0005222555)14:0.0229305415,((((Stenotrema_cohuttense:0.2324531275,Stenotrema_pilsbryi:0.1064481724)98:0.0663062942,Stenotrema_deceptum:0.1183518248)96:0.0428940435,Stenotrema_depilatum:0.1195778993)67:0.0303499352,Stenotrema_magnifumosum:0.1073285010)67:0.0598714969)90:0.0281992187)96:0.0280317378,(Vespericola_columbianus:0.1990746617,Vespericola_sierranus:0.1831067962)99:0.0453482876)90:0.0194615948)95:0.0423789619)31:0.0283329318)83:0.0381228456,((Daedalochila_hippocrepis:0.5294603813,Praticolella_jejuna:0.3072470092)99:0.0271868848,Daedalochila_mooreana:0.2274733482)83:0.0657263984)83:0.0570763297,(((Praticolella_berlandieriana:0.1850579957,((Praticolella_candida:0.0098587893,Praticolella_taeniata:0.0060219535)100:0.0414812833,Praticolella_pachyloma:0.0775877986)100:0.0500501565)100:0.0544159789,Praticolella_griseola:0.1581841306)77:0.0228613299,((Praticolella_flavescens:0.1806326590,Praticolella_trimatris:0.1479519797)76:0.0407005170,Praticolella_mexicana:0.1352636447)52:0.0000028600)100:0.1165805755)99:0.1175386291,(Polygyra_cereolus:0.0459580130,Polygyra_septemvolva:0.1160361486)99:0.2006440016)89:0.1016924687,Praticolella_martensiana:0.1922681311)87:0.0286716255,Linisa_tamaulipasensis:0.1073652804,Mytilus_trossulus:10.1630573566);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -27615.854345
+Robinson-Foulds distance between ML tree and consensus tree: 8
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                        +--Allogona_townsendiana
+                     +--| (96)
+                     |  +--Allogona_lombardii
+                  +--| (77)
+                  |  +--Allogona_profunda
+               +--| (32)
+               |  |        +--Cryptomastix_devia
+               |  |     +--| (100)
+               |  |     |  +--Cryptomastix_hendersoni
+               |  |  +--| (93)
+               |  |  |  |     +--Euchemotrema_fraternum
+               |  |  |  |  +--| (94)
+               |  |  |  |  |  |  +--Euchemotrema_leaii
+               |  |  |  |  |  +--| (100)
+               |  |  |  |  |     +--Euchemotrema_wichitorum
+               |  |  |  +--| (100)
+               |  |  |     +--Euchemotrema_hubrichti
+               |  +--| (95)
+               |     |     +--Cryptomastix_germana
+               |     |  +--| (96)
+               |     |  |  |              +--Stenotrema_altispira
+               |     |  |  |           +--| (83)
+               |     |  |  |           |  |  +--Stenotrema_edgarianum
+               |     |  |  |           |  +--| (87)
+               |     |  |  |           |     +--Stenotrema_florida
+               |     |  |  |        +--| (68)
+               |     |  |  |        |  |  +--Stenotrema_exodon
+               |     |  |  |        |  +--| (90)
+               |     |  |  |        |     +--Stenotrema_turbinella
+               |     |  |  |     +--| (44)
+               |     |  |  |     |  |        +--Stenotrema_barbatum
+               |     |  |  |     |  |     +--| (100)
+               |     |  |  |     |  |     |  +--Stenotrema_hirsutum
+               |     |  |  |     |  |  +--| (100)
+               |     |  |  |     |  |  |  +--Stenotrema_blandianum
+               |     |  |  |     |  +--| (71)
+               |     |  |  |     |     +--Stenotrema_unciferum
+               |     |  |  |  +--| (18)
+               |     |  |  |  |  |                 +--Stenotrema_angellum
+               |     |  |  |  |  |              +--| (74)
+               |     |  |  |  |  |              |  +--Stenotrema_macgregori
+               |     |  |  |  |  |           +--| (99)
+               |     |  |  |  |  |           |  +--Stenotrema_stenotrema
+               |     |  |  |  |  |        +--| (70)
+               |     |  |  |  |  |        |  +--Stenotrema_barbigerum
+               |     |  |  |  |  |     +--| (56)
+               |     |  |  |  |  |     |  +--Stenotrema_labrosum
+               |     |  |  |  |  |  +--| (40)
+               |     |  |  |  |  |  |  |           +--Stenotrema_cohuttense
+               |     |  |  |  |  |  |  |        +--| (98)
+               |     |  |  |  |  |  |  |        |  +--Stenotrema_pilsbryi
+               |     |  |  |  |  |  |  |     +--| (96)
+               |     |  |  |  |  |  |  |     |  +--Stenotrema_deceptum
+               |     |  |  |  |  |  |  |  +--| (67)
+               |     |  |  |  |  |  |  |  |  +--Stenotrema_depilatum
+               |     |  |  |  |  |  |  +--| (67)
+               |     |  |  |  |  |  |     +--Stenotrema_magnifumosum
+               |     |  |  |  |  +--| (22)
+               |     |  |  |  |     |  +--Stenotrema_edvardsi
+               |     |  |  |  |     +--| (75)
+               |     |  |  |  |        |  +--Stenotrema_pilula
+               |     |  |  |  |        +--| (98)
+               |     |  |  |  |           +--Stenotrema_maxillatum
+               |     |  |  +--| (90)
+               |     |  |     +--Stenotrema_spinosum
+               |     +--| (90)
+               |        |  +--Vespericola_columbianus
+               |        +--| (99)
+               |           +--Vespericola_sierranus
+            +--| (83)
+            |  |                                            +--Ashmunella_angulata
+            |  |                                         +--| (55)
+            |  |                                         |  |     +--Ashmunella_animasensis
+            |  |                                         |  |  +--| (47)
+            |  |                                         |  |  |  |  +--Ashmunella_auriculata
+            |  |                                         |  |  |  +--| (100)
+            |  |                                         |  |  |     +--Ashmunella_rhyssa
+            |  |                                         |  +--| (85)
+            |  |                                         |     |     +--Ashmunella_mearnsii
+            |  |                                         |     |  +--| (99)
+            |  |                                         |     |  |  +--Ashmunella_organensis
+            |  |                                         |     +--| (100)
+            |  |                                         |        +--Ashmunella_todseni
+            |  |                          +--------------| (100)
+            |  |                          |              |  +--Ashmunella_ashmuni
+            |  |                          |              +--| (98)
+            |  |                          |                 +--Ashmunella_pseudodonta
+            |  |                       +--| (92)
+            |  |                       |  +--Mesodon_normalis
+            |  |                    +--| (95)
+            |  |                    |  +--Neohelix_major
+            |  |                 +--| (95)
+            |  |                 |  +--Mesodon_zaletus
+            |  |              +--| (94)
+            |  |              |  +--Mesodon_thyroidus
+            |  |           +--| (97)
+            |  |           |  +--Appalachina_sayana
+            |  |        +--| (97)
+            |  |        |  +--Triodopsis_vulgata
+            |  |     +--| (91)
+            |  |     |  |        +--Triodopsis_alabamensis
+            |  |     |  |     +--| (100)
+            |  |     |  |     |  +--Triodopsis_vannostrandi
+            |  |     |  |  +--| (78)
+            |  |     |  |  |  +--Triodopsis_tridentata
+            |  |     |  +--| (96)
+            |  |     |     +--Inflectarius_inflectus
+            |  |  +--| (68)
+            |  |  |  |     +--Neohelix_albolabris
+            |  |  |  |  +--| (43)
+            |  |  |  |  |  |      +--Aplysia_punctata
+            |  |  |  |  |  +------| (100)
+            |  |  |  |  |         +-----------------------------------------Notoacmea_elongata
+            |  |  |  +--| (65)
+            |  |  |     |  +--Patera_clarkii
+            |  |  |     +--| (70)
+            |  |  |        +--Patera_perigrapta
+            |  +--| (60)
+            |     |        +--Neohelix_alleni
+            |     |     +--| (98)
+            |     |     |  |  +--Neohelix_divesta
+            |     |     |  +--| (99)
+            |     |     |     +--Neohelix_solemi
+            |     |  +--| (86)
+            |     |  |  |  +--Neohelix_lioderma
+            |     |  |  +--| (87)
+            |     |  |     +--Webbhelix_multilineata
+            |     +--| (77)
+            |        |  +--Neohelix_dentifera
+            |        +--| (86)
+            |           |  +--Xolotrema_denotatum
+            |           +--| (99)
+            |              +--Xolotrema_fosteri
+         +--| (83)
+         |  |     +--Daedalochila_hippocrepis
+         |  |  +--| (99)
+         |  |  |  +--Praticolella_jejuna
+         |  +--| (83)
+         |     +--Daedalochila_mooreana
+      +--| (99)
+      |  |        +--Praticolella_berlandieriana
+      |  |     +--| (100)
+      |  |     |  |     +--Praticolella_candida
+      |  |     |  |  +--| (100)
+      |  |     |  |  |  +--Praticolella_taeniata
+      |  |     |  +--| (100)
+      |  |     |     +--Praticolella_pachyloma
+      |  |  +--| (77)
+      |  |  |  +--Praticolella_griseola
+      |  +--| (100)
+      |     |     +--Praticolella_flavescens
+      |     |  +--| (76)
+      |     |  |  +--Praticolella_trimatris
+      |     +--| (52)
+      |        +--Praticolella_mexicana
+   +--| (89)
+   |  |  +--Polygyra_cereolus
+   |  +--| (99)
+   |     +--Polygyra_septemvolva
++--| (87)
+|  +--Praticolella_martensiana
+|
++--Linisa_tamaulipasensis
+|
++-----------------------------------------------------------Mytilus_trossulus
+
+
+Consensus tree in newick format: 
+
+(((((((((Allogona_townsendiana:0.0625647839,Allogona_lombardii:0.0462581942)96:0.1111707561,Allogona_profunda:0.2073219819)77:0.1569030567,(((Cryptomastix_devia:0.1424581011,Cryptomastix_hendersoni:0.0953877773)100:0.1394131343,((Euchemotrema_fraternum:0.2488059183,(Euchemotrema_leaii:0.1340904122,Euchemotrema_wichitorum:0.0684906117)100:0.1114417695)94:0.0560389438,Euchemotrema_hubrichti:0.1009314304)100:0.1849227438)93:0.0368955829,((Cryptomastix_germana:0.1581548575,(((((Stenotrema_altispira:0.1783351015,(Stenotrema_edgarianum:0.1549180575,Stenotrema_florida:0.2413108655)87:0.0229027724)83:0.0328610343,(Stenotrema_exodon:0.0877128552,Stenotrema_turbinella:0.1493334736)90:0.0574104713)68:0.0084022253,(((Stenotrema_barbatum:0.0175117406,Stenotrema_hirsutum:0.0157145490)100:0.0691637254,Stenotrema_blandianum:0.1370485369)100:0.0404687800,Stenotrema_unciferum:0.2590755199)71:0.0200474301)44:0.0105775095,((((((Stenotrema_angellum:0.1403797528,Stenotrema_macgregori:0.0125854901)74:0.0000023128,Stenotrema_stenotrema:0.1242702371)99:0.0410291711,Stenotrema_barbigerum:0.1732927806)70:0.0166761678,Stenotrema_labrosum:0.1553457845)56:0.0000022795,((((Stenotrema_cohuttense:0.2255077782,Stenotrema_pilsbryi:0.1114055673)98:0.0653447376,Stenotrema_deceptum:0.1103830840)96:0.0555794852,Stenotrema_depilatum:0.1177556138)67:0.0318324940,Stenotrema_magnifumosum:0.1035040662)67:0.0683457698)40:0.0074653599,(Stenotrema_edvardsi:0.1441626561,(Stenotrema_pilula:0.0736756473,Stenotrema_maxillatum:0.1827576057)98:0.0673742585)75:0.0440857359)22:0.0089171083)18:0.0000026900,Stenotrema_spinosum:0.2012894007)90:0.0342901862)96:0.0355007960,(Vespericola_columbianus:0.1974847721,Vespericola_sierranus:0.1820781953)99:0.0447505687)90:0.0240465265)95:0.0392643365)32:0.0231379355,(((((((((((Ashmunella_angulata:0.2635972924,((Ashmunella_animasensis:0.1202744848,(Ashmunella_auriculata:0.0228573757,Ashmunella_rhyssa:0.0071074399)100:0.0590387234)47:0.0287251254,((Ashmunella_mearnsii:0.0208102742,Ashmunella_organensis:0.0766043945)99:0.0473475685,Ashmunella_todseni:0.1524113603)100:0.0930881540)85:0.0223139698)55:0.0052654149,(Ashmunella_ashmuni:0.0024470714,Ashmunella_pseudodonta:0.0207122805)98:0.0320063991)100:2.6582346265,Mesodon_normalis:0.0000024250)92:0.0172016034,Neohelix_major:0.0427234625)95:0.1421908371,Mesodon_zaletus:0.0997484951)95:0.1111380030,Mesodon_thyroidus:0.1783776256)94:0.0700509732,Appalachina_sayana:0.1736002409)97:0.0730383818,Triodopsis_vulgata:0.1673379897)97:0.0257887660,(((Triodopsis_alabamensis:0.2708103248,Triodopsis_vannostrandi:0.0069391698)100:0.1384886629,Triodopsis_tridentata:0.2508351347)78:0.0039810713,Inflectarius_inflectus:0.2189694593)96:0.0837600802)91:0.0604646096,((Neohelix_albolabris:0.2112822051,(Aplysia_punctata:0.1654352000,Notoacmea_elongata:7.1446775113)100:1.3086337879)43:0.0766209721,(Patera_clarkii:0.1425626422,Patera_perigrapta:0.1432911025)70:0.0372908812)65:0.0626804521)68:0.0869301730,(((Neohelix_alleni:0.0796828447,(Neohelix_divesta:0.1162272032,Neohelix_solemi:0.4534714040)99:0.1202016953)98:0.0683985076,(Neohelix_lioderma:0.2618912794,Webbhelix_multilineata:0.1981759923)87:0.0335860218)86:0.0189802737,(Neohelix_dentifera:0.2179425919,(Xolotrema_denotatum:0.2179047380,Xolotrema_fosteri:0.1257640802)99:0.0299122066)86:0.0561235471)77:0.0000022963)60:0.0437697533)83:0.0509707895,((Daedalochila_hippocrepis:0.5238903718,Praticolella_jejuna:0.3112813969)99:0.0281473243,Daedalochila_mooreana:0.2202045536)83:0.0679161466)83:0.0539178161,(((Praticolella_berlandieriana:0.1839143586,((Praticolella_candida:0.0097338952,Praticolella_taeniata:0.0059138615)100:0.0413551335,Praticolella_pachyloma:0.0766808962)100:0.0496651873)100:0.0541119348,Praticolella_griseola:0.1565642186)77:0.0227633081,((Praticolella_flavescens:0.1794849111,Praticolella_trimatris:0.1468233312)76:0.0400670654,Praticolella_mexicana:0.1346777993)52:0.0000020056)100:0.1176165898)99:0.1151917851,(Polygyra_cereolus:0.0467460775,Polygyra_septemvolva:0.1145448970)99:0.1968340731)89:0.0999973399,Praticolella_martensiana:0.1898921197)87:0.0377797709,Linisa_tamaulipasensis:0.1000629695,Mytilus_trossulus:9.9999980063);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 23:59:31 2026
+Total CPU time used: 348.896968 seconds (0h:5m:48s)
+Total wall-clock time used: 356.0126519 seconds (0h:5m:56s)
+

@@ -1,0 +1,384 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 59 taxa with 2 partitions and 1668 total sites (28.654% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	34	1081	408	339	674	674	CAD.fasta
+   2	DNA	57	587	348	409	129	129	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM3+F+I+G4:CAD.fasta,GTR+F+R3:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM3+F+I+G4       -9200.914   18419.828 + 3.04e-314   18419.996 + 3.23e-314   18464.699 + 1.48e-323
+   2  GTR+F+R3          -8953.963   17933.926 + 3.04e-314   17934.562 + 3.23e-314   17990.802 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM3+F+I+G4    0.9973  TIM3{1.62119,3.51345,6.47834}+F{0.299388,0.168233,0.24152,0.290858}+I{0.615483}+G4{1.41026}
+   2  GTR+F+R3       1.0049  GTR{0.948434,13.6671,20.4848,4.0553,39.789}+F{0.288918,0.164108,0.172356,0.374618}+R3{0.697637,0.150073,0.132772,1.38276,0.16959,4.19665}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -18108.1887 (s.e. 539.0060)
+Unconstrained log-likelihood (without tree): -7889.0254
+Number of free parameters (#branches + #model parameters): 136
+Akaike information criterion (AIC) score: 36488.3775
+Corrected Akaike information criterion (AICc) score: 36512.7171
+Bayesian information criterion (BIC) score: 37225.4132
+
+Marginal log-likelihood of the tree: -18989.9381
+Marginal Akaike information criterion (mAIC) score: 38251.8762
+
+Total tree length (sum of branch lengths): 15.0123
+Sum of internal branch lengths: 11.4958 (76.5762% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0006) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+WARNING: 1 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon 'Mongoloraphidia_martynovae' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                  +--Australysmus_lacustris
+               +--| (99)
+               |  |  +--Kempynus_digoniostigma
+               |  +--| (96)
+               |     |  +--Kempynus_incisus
+               |     +--| (97)
+               |        +--Kempynus_latiusculus
+            +--| (40)
+            |  |                          +--Carinosmylus_durus
+            |  |                       +--| (99)
+            |  |                       |  +--Stenosmylus_tenuis
+            |  |                    +--| (39)
+            |  |                    |  |     +**Oedosmylus_brevis
+            |  |                    |  |  +--| (96)
+            |  |                    |  |  |  +**Stenosmylus_stenopterus
+            |  |                    |  +--| (26)
+            |  |                    |     +--Oedosmylus_latipennis
+            |  |                 +--| (80)
+            |  |                 |  +--Oedosmylus_nebulosus
+            |  |              +--| (82)
+            |  |              |  |  +--Porismus_strigatus
+            |  |              |  +--| (93)
+            |  |              |     +--Phymatosmylus_caprorum
+            |  |           +--| (99)
+            |  |           |  +--Stenolysmus_extraneus
+            |  |        +--| (94)
+            |  |        |  +--Isostenosmylus_morenoi
+            |  |     +--| (96)
+            |  |     |  |  +**Isostenosmylus_fasciatus
+            |  |     |  +--| (100)
+            |  |     |     +--Isostenosmylus_fusciceps
+            |  |  +--| (57)
+            |  |  |  +--Spilosmylus_tuberculatus
+            |  +--| (24)
+            |     |              +--Osmylus_atomatus
+            |     |           +--| (97)
+            |     |           |  |     +--Osmylus_zheanus
+            |     |           |  |  +--| (98)
+            |     |           |  |  |  +--Osmylus_decoratus
+            |     |           |  +--| (93)
+            |     |           |     +--Osmylus_hyalinatus
+            |     |        +--| (98)
+            |     |        |  +--Osmylus_lucalatus
+            |     |     +--| (95)
+            |     |     |  +--Osmylus_pryeri
+            |     |  +--| (94)
+            |     |  |  +--Parosmylus_liupanshanensis
+            |     +--| (99)
+            |        |  +--Osmylus_fulvicephalus
+            |        +--| (94)
+            |           +--Osmylus_tessellatus
+         +--| (80)
+         |  |                    +--Heterosmylus_wolonganus
+         |  |                 +--| (83)
+         |  |                 |  +--Heterosmylus_primus
+         |  |              +--| (66)
+         |  |              |  +--Heterosmylus_flavidus
+         |  |           +--| (68)
+         |  |           |  +--Heterosmylus_limulus
+         |  |        +--| (69)
+         |  |        |  +--Heterosmylus_shennonganus
+         |  |     +--| (74)
+         |  |     |  |        +--Heterosmylus_yunnanus
+         |  |     |  |     +--| (48)
+         |  |     |  |     |  +--Lysmus_zanganus
+         |  |     |  |  +--| (27)
+         |  |     |  |  |  |        +--Lysmus_canimaculatus
+         |  |     |  |  |  |     +--| (100)
+         |  |     |  |  |  |     |  +--Lysmus_oberthurinus
+         |  |     |  |  |  |  +--| (100)
+         |  |     |  |  |  |  |  +**Lysmus_pallidius
+         |  |     |  |  |  +--| (86)
+         |  |     |  |  |     +--Lysmus_ogatai
+         |  |     |  +--| (71)
+         |  |     |     +--Heterosmylus_processus
+         |  |  +--| (74)
+         |  |  |  +--Lysmus_harmandinus
+         |  +--| (55)
+         |     |           +--Spilosmylus_reflexus
+         |     |        +--| (45)
+         |     |        |  |     +--Thyridosmylus_perspicillaris
+         |     |        |  |  +--| (100)
+         |     |        |  |  |  +--Thyridosmylus_triypsiloneurus
+         |     |        |  +--| (95)
+         |     |        |     +--Thyridosmylus_qianus
+         |     |     +--| (56)
+         |     |     |  |  +--Thyridosmylus_medoganus
+         |     |     |  +--| (92)
+         |     |     |     |  +**Spilosmylus_flavicornis
+         |     |     |     +--| (100)
+         |     |     |        +--Spilosmylus_nipponensis
+         |     |  +--| (83)
+         |     |  |  |     +--Thaumatosmylus_zheanus
+         |     |  |  |  +--| (100)
+         |     |  |  |  |  +--Thaumatosmylus_punctulosus
+         |     |  |  +--| (85)
+         |     |  |     +--Thyridosmylus_pulchrus
+         |     +--| (55)
+         |        |  +--Thyridosmylus_langii
+         |        +--| (52)
+         |           +--Spilosmylus_tristis
+      +--| (71)
+      |  +--Climacia_areolaris
+   +--| (88)
+   |  |                                                              +--Kempynus_kimminsi
+   |  |     +--------------------------------------------------------| (100)
+   |  |     |                                                        +--Corydalus_cornutus
+   |  |  +**| (43)
+   |  |  |  +--Apochrysa_lutea
+   |  +--| (80)
+   |     +--Stilbopteryx_costalis
++--| (100)
+|  +--Austroneurorthus_brunneipennis
+|
++--Sialis_californica
+|
++--Mongoloraphidia_martynovae
+
+Tree in newick format:
+
+(((((((Australysmus_lacustris:0.0745765643,(Kempynus_digoniostigma:0.0411119460,(Kempynus_incisus:0.0644886978,Kempynus_latiusculus:0.0551364517)97:0.0201114242)96:0.0184127996)99:0.0396203225,(((((((((Carinosmylus_durus:0.0199371125,Stenosmylus_tenuis:0.0422350587)99:0.0169859214,((Oedosmylus_brevis:0.0000010486,Stenosmylus_stenopterus:0.0000010486)96:0.0082004068,Oedosmylus_latipennis:0.0288997145)26:0.0233498250)39:0.0020243572,Oedosmylus_nebulosus:0.0748657983)80:0.0118554599,(Porismus_strigatus:0.0453505903,Phymatosmylus_caprorum:0.0375676600)93:0.0182356149)82:0.0080439627,Stenolysmus_extraneus:0.0444807345)99:0.0282917954,Isostenosmylus_morenoi:0.0428099595)94:0.0063072748,(Isostenosmylus_fasciatus:0.0000028948,Isostenosmylus_fusciceps:0.0016867649)100:0.0170656338)96:0.0227789802,Spilosmylus_tuberculatus:0.0286550645)57:0.0469816927,(((((Osmylus_atomatus:0.0170894282,((Osmylus_zheanus:0.0200502216,Osmylus_decoratus:0.0740332238)98:0.0097413132,Osmylus_hyalinatus:0.0353377354)93:0.0065070262)97:0.0231472477,Osmylus_lucalatus:0.0682742948)98:0.0244488788,Osmylus_pryeri:0.0363697295)95:0.0276436084,Parosmylus_liupanshanensis:0.0224962268)94:0.0254951887,(Osmylus_fulvicephalus:0.0410854394,Osmylus_tessellatus:0.0693719735)94:0.0172398780)99:0.0576069705)24:0.0163134281)40:0.0329368223,(((((((Heterosmylus_wolonganus:0.1147763792,Heterosmylus_primus:0.0191176538)83:0.0903820264,Heterosmylus_flavidus:0.0344325348)66:0.0068623820,Heterosmylus_limulus:0.0108116459)68:0.0198365474,Heterosmylus_shennonganus:0.0176134092)69:0.0220280015,(((Heterosmylus_yunnanus:0.0480143291,Lysmus_zanganus:0.0273947630)48:0.0044264784,(((Lysmus_canimaculatus:0.0021012287,Lysmus_oberthurinus:0.0019776643)100:0.0043013636,Lysmus_pallidius:0.0000023444)100:0.0132290546,Lysmus_ogatai:0.0237303295)86:0.0066647601)27:0.0031274980,Heterosmylus_processus:0.0400520482)71:0.0291715657)74:0.0220873598,Lysmus_harmandinus:0.0669552329)74:0.0160086451,((((Spilosmylus_reflexus:0.0489758697,((Thyridosmylus_perspicillaris:0.0159587159,Thyridosmylus_triypsiloneurus:0.0249912815)100:0.0262103017,Thyridosmylus_qianus:0.0397993566)95:0.0091088951)45:0.0028656206,(Thyridosmylus_medoganus:0.0308366596,(Spilosmylus_flavicornis:0.0000010486,Spilosmylus_nipponensis:0.0034445232)100:0.0376044538)92:0.0197118487)56:0.0061594913,((Thaumatosmylus_zheanus:0.0066876481,Thaumatosmylus_punctulosus:0.0135514391)100:0.0307593535,Thyridosmylus_pulchrus:0.0815527839)85:0.0123116018)83:0.0254007023,(Thyridosmylus_langii:0.0724519578,Spilosmylus_tristis:0.0788568055)52:0.0109034718)55:0.0368822331)55:0.0448554886)80:0.0221706676,Climacia_areolaris:0.1938864887)71:0.0178536238,(((Kempynus_kimminsi:0.2678617527,Corydalus_cornutus:0.2389160848)100:10.2934647500,Apochrysa_lutea:0.1731064771)43:0.0000027053,Stilbopteryx_costalis:0.2322154888)80:0.0495039948)88:0.0294646388,Austroneurorthus_brunneipennis:0.1873543650)100:0.0613204377,Sialis_californica:0.1985570659,Mongoloraphidia_martynovae:0.2063346272);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -18108.767393
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                     +--Australysmus_lacustris
+                  +--| (99)
+                  |  |  +--Kempynus_digoniostigma
+                  |  +--| (96)
+                  |     |  +--Kempynus_incisus
+                  |     +--| (97)
+                  |        +--Kempynus_latiusculus
+               +--| (28)
+               |  |                          +--Carinosmylus_durus
+               |  |                       +--| (99)
+               |  |                       |  +--Stenosmylus_tenuis
+               |  |                    +--| (62)
+               |  |                    |  |  +--Oedosmylus_brevis
+               |  |                    |  +--| (96)
+               |  |                    |     +--Stenosmylus_stenopterus
+               |  |                 +--| (39)
+               |  |                 |  +--Oedosmylus_latipennis
+               |  |              +--| (80)
+               |  |              |  +--Oedosmylus_nebulosus
+               |  |           +--| (82)
+               |  |           |  |  +--Porismus_strigatus
+               |  |           |  +--| (93)
+               |  |           |     +--Phymatosmylus_caprorum
+               |  |        +--| (99)
+               |  |        |  +--Stenolysmus_extraneus
+               |  |     +--| (94)
+               |  |     |  +--Isostenosmylus_morenoi
+               |  |  +--| (96)
+               |  |  |  |  +--Isostenosmylus_fasciatus
+               |  |  |  +--| (100)
+               |  |  |     +--Isostenosmylus_fusciceps
+               |  +--| (57)
+               |     +--Spilosmylus_tuberculatus
+            +--| (40)
+            |  |              +--Osmylus_atomatus
+            |  |           +--| (97)
+            |  |           |  |     +--Osmylus_zheanus
+            |  |           |  |  +--| (98)
+            |  |           |  |  |  +--Osmylus_decoratus
+            |  |           |  +--| (93)
+            |  |           |     +--Osmylus_hyalinatus
+            |  |        +--| (98)
+            |  |        |  +--Osmylus_lucalatus
+            |  |     +--| (95)
+            |  |     |  +--Osmylus_pryeri
+            |  |  +--| (94)
+            |  |  |  +--Parosmylus_liupanshanensis
+            |  +--| (99)
+            |     |  +--Osmylus_fulvicephalus
+            |     +--| (94)
+            |        +--Osmylus_tessellatus
+         +--| (80)
+         |  |                    +--Heterosmylus_wolonganus
+         |  |                 +--| (83)
+         |  |                 |  +--Heterosmylus_primus
+         |  |              +--| (66)
+         |  |              |  +--Heterosmylus_flavidus
+         |  |           +--| (68)
+         |  |           |  +--Heterosmylus_limulus
+         |  |        +--| (69)
+         |  |        |  +--Heterosmylus_shennonganus
+         |  |     +--| (74)
+         |  |     |  |        +--Heterosmylus_yunnanus
+         |  |     |  |     +--| (48)
+         |  |     |  |     |  +--Lysmus_zanganus
+         |  |     |  |  +--| (27)
+         |  |     |  |  |  |        +--Lysmus_canimaculatus
+         |  |     |  |  |  |     +--| (100)
+         |  |     |  |  |  |     |  +--Lysmus_oberthurinus
+         |  |     |  |  |  |  +--| (100)
+         |  |     |  |  |  |  |  +--Lysmus_pallidius
+         |  |     |  |  |  +--| (86)
+         |  |     |  |  |     +--Lysmus_ogatai
+         |  |     |  +--| (71)
+         |  |     |     +--Heterosmylus_processus
+         |  |  +--| (74)
+         |  |  |  +--Lysmus_harmandinus
+         |  +--| (55)
+         |     |           +--Spilosmylus_reflexus
+         |     |        +--| (45)
+         |     |        |  |     +--Thyridosmylus_perspicillaris
+         |     |        |  |  +--| (100)
+         |     |        |  |  |  +--Thyridosmylus_triypsiloneurus
+         |     |        |  +--| (95)
+         |     |        |     +--Thyridosmylus_qianus
+         |     |     +--| (56)
+         |     |     |  |  +--Thyridosmylus_medoganus
+         |     |     |  +--| (92)
+         |     |     |     |  +--Spilosmylus_flavicornis
+         |     |     |     +--| (100)
+         |     |     |        +--Spilosmylus_nipponensis
+         |     |  +--| (83)
+         |     |  |  |     +--Thaumatosmylus_zheanus
+         |     |  |  |  +--| (100)
+         |     |  |  |  |  +--Thaumatosmylus_punctulosus
+         |     |  |  +--| (85)
+         |     |  |     +--Thyridosmylus_pulchrus
+         |     +--| (55)
+         |        |  +--Thyridosmylus_langii
+         |        +--| (52)
+         |           +--Spilosmylus_tristis
+      +--| (71)
+      |  +--Climacia_areolaris
+   +--| (88)
+   |  |                                                              +--Kempynus_kimminsi
+   |  |     +--------------------------------------------------------| (100)
+   |  |     |                                                        +--Corydalus_cornutus
+   |  |  +--| (43)
+   |  |  |  +--Apochrysa_lutea
+   |  +--| (80)
+   |     +--Stilbopteryx_costalis
++--| (100)
+|  +--Austroneurorthus_brunneipennis
+|
++--Sialis_californica
+|
++--Mongoloraphidia_martynovae
+
+
+Consensus tree in newick format: 
+
+((((((((Australysmus_lacustris:0.0735348409,(Kempynus_digoniostigma:0.0391492392,(Kempynus_incisus:0.0633397661,Kempynus_latiusculus:0.0537861295)97:0.0204231035)96:0.0181701516)99:0.0372021785,(((((((((Carinosmylus_durus:0.0195661869,Stenosmylus_tenuis:0.0409865964)99:0.0148880406,(Oedosmylus_brevis:0.0000028141,Stenosmylus_stenopterus:0.0000028068)96:0.0306826730)62:0.0032408839,Oedosmylus_latipennis:0.0513250596)39:0.0011753096,Oedosmylus_nebulosus:0.0736108956)80:0.0104971605,(Porismus_strigatus:0.0442269591,Phymatosmylus_caprorum:0.0367637476)93:0.0179248883)82:0.0080029173,Stenolysmus_extraneus:0.0432828463)99:0.0278112990,Isostenosmylus_morenoi:0.0415661367)94:0.0060517047,(Isostenosmylus_fasciatus:0.0000024740,Isostenosmylus_fusciceps:0.0016472789)100:0.0169445857)96:0.0191460285,Spilosmylus_tuberculatus:0.0308117969)57:0.0534469657)28:0.0234783638,(((((Osmylus_atomatus:0.0167420428,((Osmylus_zheanus:0.0194336298,Osmylus_decoratus:0.0724397195)98:0.0094869173,Osmylus_hyalinatus:0.0344830025)93:0.0063164403)97:0.0217068815,Osmylus_lucalatus:0.0673437151)98:0.0234960185,Osmylus_pryeri:0.0361621567)95:0.0243818145,Parosmylus_liupanshanensis:0.0235171758)94:0.0244612926,(Osmylus_fulvicephalus:0.0395828827,Osmylus_tessellatus:0.0684018790)94:0.0167662649)99:0.0548134401)40:0.0233162820,(((((((Heterosmylus_wolonganus:0.1124994616,Heterosmylus_primus:0.0186116897)83:0.0887263218,Heterosmylus_flavidus:0.0335463498)66:0.0068617350,Heterosmylus_limulus:0.0105669722)68:0.0191330186,Heterosmylus_shennonganus:0.0173620842)69:0.0206762495,(((Heterosmylus_yunnanus:0.0469027838,Lysmus_zanganus:0.0267270817)48:0.0043932690,(((Lysmus_canimaculatus:0.0020476643,Lysmus_oberthurinus:0.0019321363)100:0.0041926144,Lysmus_pallidius:0.0000021720)100:0.0128482262,Lysmus_ogatai:0.0231496423)86:0.0063633034)27:0.0029653294,Heterosmylus_processus:0.0391754075)71:0.0288975509)74:0.0224175460,Lysmus_harmandinus:0.0652078430)74:0.0141644874,((((Spilosmylus_reflexus:0.0477622252,((Thyridosmylus_perspicillaris:0.0155169023,Thyridosmylus_triypsiloneurus:0.0244048554)100:0.0254975392,Thyridosmylus_qianus:0.0388263654)95:0.0088619689)45:0.0028689738,(Thyridosmylus_medoganus:0.0300337337,(Spilosmylus_flavicornis:0.0000026666,Spilosmylus_nipponensis:0.0033536052)100:0.0367733155)92:0.0191820882)56:0.0058429955,((Thaumatosmylus_zheanus:0.0062959878,Thaumatosmylus_punctulosus:0.0134896865)100:0.0303717872,Thyridosmylus_pulchrus:0.0796921630)85:0.0118331921)83:0.0239473758,(Thyridosmylus_langii:0.0707310360,Spilosmylus_tristis:0.0773213582)52:0.0114708357)55:0.0365314052)55:0.0421638268)80:0.0220363131,Climacia_areolaris:0.1881656004)71:0.0171783045,(((Kempynus_kimminsi:0.2730834291,Corydalus_cornutus:0.2228685356)100:9.9999988143,Apochrysa_lutea:0.1672885210)43:0.0000028836,Stilbopteryx_costalis:0.2281746782)80:0.0477382452)88:0.0300928950,Austroneurorthus_brunneipennis:0.1804991405)100:0.0628062029,Sialis_californica:0.1929648475,Mongoloraphidia_martynovae:0.2028289111);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 22:35:10 2026
+Total CPU time used: 63.07783 seconds (0h:1m:3s)
+Total wall-clock time used: 64.52914906 seconds (0h:1m:4s)
+

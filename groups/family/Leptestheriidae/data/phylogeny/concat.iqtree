@@ -1,0 +1,192 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 12 taxa with 2 partitions and 800 total sites (27.875% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	12	354	121	89	252	252	COI.fasta
+   2	DNA	6	446	49	10	407	407	EF1A.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM3u+R3:COI.fasta,TN+I:EF1A.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM3u+R3          -1800.589    3615.179 + 3.01e-314    3615.503 + 3.23e-314    3642.264 + 1.48e-323
+   2  TN+I               -889.627    1787.254 + 3.01e-314    1787.345 + 3.23e-314    1803.656 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM3u+F+R3     2.1732  TPM3u{0.0001,4.83074}+F{0.274957,0.217984,0.306168,0.200892}+R3{0.705034,0.00181963,0.233353,0.69345,0.0616124,13.5833}
+   2  TN+F+I         0.0688  TN{1.1537,7.95075}+F{0.282516,0.219337,0.304415,0.193733}+I{0.731301}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -2680.2818 (s.e. 123.4240)
+Unconstrained log-likelihood (without tree): -2392.1742
+Number of free parameters (#branches + #model parameters): 37
+Akaike information criterion (AIC) score: 5434.5637
+Corrected Akaike information criterion (AICc) score: 5438.2539
+Bayesian information criterion (BIC) score: 5607.8943
+
+Marginal log-likelihood of the tree: -2980.5916
+Marginal Akaike information criterion (mAIC) score: 6035.1832
+
+Total tree length (sum of branch lengths): 2.7369
+Sum of internal branch lengths: 0.3473 (12.6876% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Cyzicus_californicus' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                +--------Leptestheria_brasiliensis
+             +--| (48)
+             |  +-----------Leptestheria_venezuelica
+          +--| (33)
+          |  |            +----------------------------------Leptestheria_brevirostris
+          |  |     +------| (59)
+          |  |     |      +----Leptestheria_rubidgei
+          |  |  +--| (35)
+          |  |  |  |  +------------Leptestheria_mayeti
+          |  |  |  +--| (40)
+          |  |  |     +--------------Leptestheria_nobilis
+          |  +--| (22)
+          |     |     +-----------------Leptestheria_dahalacensis
+          |     |  +--| (29)
+          |     |  |  +-----------Leptestheria_kawachiensis
+          |     +--| (27)
+          |        +--------------------------Maghrebestheria_maroccana
++---------| (70)
+|         +-------------Leptestheria_compleximanus
+|
++-----------------Paralimnadia_urukhai
+|
++---------------------------------------Cyzicus_californicus
+
+Tree in newick format:
+
+((((Leptestheria_brasiliensis:0.1048111723,Leptestheria_venezuelica:0.1344430800)48:0.0344456252,(((Leptestheria_brevirostris:0.3822575652,Leptestheria_rubidgei:0.0548172386)59:0.0771014278,(Leptestheria_mayeti:0.1413431316,Leptestheria_nobilis:0.1705603993)40:0.0164717270)35:0.0360170779,((Leptestheria_dahalacensis:0.1925774342,Leptestheria_kawachiensis:0.1376882919)29:0.0140093161,Maghrebestheria_maroccana:0.2901978139)27:0.0236409504)22:0.0126980748)33:0.0232546705,Leptestheria_compleximanus:0.1543636852)70:0.1096118335,Paralimnadia_urukhai:0.1989021073,Cyzicus_californicus:0.4277231112);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -2680.406298
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                +--------Leptestheria_brasiliensis
+             +--| (48)
+             |  +-----------Leptestheria_venezuelica
+          +--| (33)
+          |  |            +----------------------------------Leptestheria_brevirostris
+          |  |     +------| (59)
+          |  |     |      +---Leptestheria_rubidgei
+          |  |  +--| (35)
+          |  |  |  |  +------------Leptestheria_mayeti
+          |  |  |  +--| (40)
+          |  |  |     +---------------Leptestheria_nobilis
+          |  +--| (22)
+          |     |     +-----------------Leptestheria_dahalacensis
+          |     |  +--| (32)
+          |     |  |  +-------------------------Maghrebestheria_maroccana
+          |     +--| (27)
+          |        +------------Leptestheria_kawachiensis
++---------| (70)
+|         +-------------Leptestheria_compleximanus
+|
++-----------------Paralimnadia_urukhai
+|
++---------------------------------------Cyzicus_californicus
+
+
+Consensus tree in newick format: 
+
+((((Leptestheria_brasiliensis:0.1024654578,Leptestheria_venezuelica:0.1354167228)48:0.0345822335,(((Leptestheria_brevirostris:0.3821910220,Leptestheria_rubidgei:0.0516434644)59:0.0784472293,(Leptestheria_mayeti:0.1411406248,Leptestheria_nobilis:0.1714840805)40:0.0158678168)35:0.0363050745,((Leptestheria_dahalacensis:0.1943646682,Maghrebestheria_maroccana:0.2870294698)32:0.0055411725,Leptestheria_kawachiensis:0.1455979020)27:0.0266333760)22:0.0127769724)33:0.0229092902,Leptestheria_compleximanus:0.1557130498)70:0.1098880280,Paralimnadia_urukhai:0.1988913831,Cyzicus_californicus:0.4294427631);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 20:04:36 2026
+Total CPU time used: 2.770042 seconds (0h:0m:2s)
+Total wall-clock time used: 2.848664999 seconds (0h:0m:2s)
+

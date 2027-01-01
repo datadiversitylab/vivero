@@ -1,0 +1,643 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 124 taxa with 2 partitions and 2205 total sites (12.3425% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	121	777	619	396	155	155	ITS.fasta
+   2	DNA	102	1428	453	116	1034	1034	RBCL.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM3u+F+G4:ITS.fasta,TIM+R2:RBCL.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM3u+F+G4        -8979.545   17973.090 + 3.01e-314   17973.236 + 3.23e-314   18005.679 + 1.48e-323
+   2  TIM+R2            -4838.194    9688.388 + 3.01e-314    9688.447 + 3.23e-314    9719.972 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM3u+F+G4     2.3324  TPM3u{0.665729,1.90437}+F{0.160001,0.293969,0.313237,0.232793}+G4{0.747471}
+   2  TIM+F+R2       0.2750  TIM{4.64673,0.495235,12.8569}+F{0.273075,0.195955,0.241247,0.289722}+R2{0.975657,0.493101,0.0243431,21.3162}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -13806.7545 (s.e. 350.4305)
+Unconstrained log-likelihood (without tree): -12356.5163
+Number of free parameters (#branches + #model parameters): 260
+Akaike information criterion (AIC) score: 28133.5090
+Corrected Akaike information criterion (AICc) score: 28203.3238
+Bayesian information criterion (BIC) score: 29615.1145
+
+Marginal log-likelihood of the tree: -15141.9617
+Marginal Akaike information criterion (mAIC) score: 30803.9233
+
+Total tree length (sum of branch lengths): 2.6259
+Sum of internal branch lengths: 0.5991 (22.8169% of tree length)
+
+WARNING: 43 near-zero internal branches (<0.0005) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Huperzia_serrata' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                +--Isoetes_abyssinica
+                             +--| (87)
+                             |  |  +--Isoetes_aequinoctialis
+                             |  +**| (54)
+                             |     +**Isoetes_biafrana
+                          +--| (88)
+                          |  |  +**Isoetes_giessii
+                          |  +--| (100)
+                          |     +**Isoetes_transvaalensis
+                       +--| (100)
+                       |  |     +**Isoetes_boryana
+                       |  |  +--| (100)
+                       |  |  |  +**Isoetes_fluitans
+                       |  +--| (65)
+                       |     |  +--Isoetes_dixitii
+                       |     +--| (74)
+                       |        +--Isoetes_olympica
+                    +--| (100)
+                    |  |     +--Isoetes_minima
+                    |  |  +--| (100)
+                    |  |  |  +--Isoetes_nuttallii
+                    |  +--| (100)
+                    |     +--Isoetes_orcuttii
+                 +--| (100)
+                 |  |  +--Isoetes_duriei
+                 |  +--| (100)
+                 |     |  +--Isoetes_gymnocarpa
+                 |     +--| (98)
+                 |        +**Isoetes_histrix
+              +--| (72)
+              |  |                             +**Isoetes_alpina
+              |  |                          +--| (99)
+              |  |                          |  +--Isoetes_kirkii
+              |  |                       +**| (99)
+              |  |                       |  +**Isoetes_humilior
+              |  |                    +--| (100)
+              |  |                    |  +--Isoetes_muelleri
+              |  |                 +--| (97)
+              |  |                 |  +--Isoetes_pusilla
+              |  |              +**| (85)
+              |  |              |  |     +--Isoetes_drummondii
+              |  |              |  |  +--| (94)
+              |  |              |  |  |  +--Isoetes_gunnii
+              |  |              |  +--| (96)
+              |  |              |     +--Isoetes_sahyadrii
+              |  |           +--| (96)
+              |  |           |  |                    +**Isoetes_coreana
+              |  |           |  |                 +**| (69)
+              |  |           |  |                 |  |     +--Isoetes_hallasanensis
+              |  |           |  |                 |  |  +--| (98)
+              |  |           |  |                 |  |  |  +--Isoetes_jejuensis
+              |  |           |  |                 |  +**| (53)
+              |  |           |  |                 |     +--Isoetes_philippinensis
+              |  |           |  |              +**| (35)
+              |  |           |  |              |  |        +--Isoetes_habbemensis
+              |  |           |  |              |  |     +--| (99)
+              |  |           |  |              |  |     |  +--Isoetes_stevensii
+              |  |           |  |              |  |  +**| (81)
+              |  |           |  |              |  |  |  +--Isoetes_hopei
+              |  |           |  |              |  +--| (99)
+              |  |           |  |              |     +--Isoetes_neoguineensis
+              |  |           |  |           +--| (48)
+              |  |           |  |           |  |     +**Isoetes_japonica
+              |  |           |  |           |  |  +--| (100)
+              |  |           |  |           |  |  |  +**Isoetes_pseudojaponica
+              |  |           |  |           |  +**| (46)
+              |  |           |  |           |     +--Isoetes_yunguiensis
+              |  |           |  |        +--| (50)
+              |  |           |  |        |  |  +--Isoetes_sinensis
+              |  |           |  |        |  +**| (43)
+              |  |           |  |        |     +--Isoetes_taiwanensis
+              |  |           |  |     +--| (89)
+              |  |           |  |     |  +--Isoetes_orientalis
+              |  |           |  |  +--| (55)
+              |  |           |  |  |  +**Isoetes_shangrilaensis
+              |  |           |  +--| (99)
+              |  |           |     +**Isoetes_inflata
+              |  |        +--| (100)
+              |  |        |  |     +**Isoetes_australis
+              |  |        |  |  +--| (97)
+              |  |        |  |  |  +--Isoetes_caroli
+              |  |        |  +--| (100)
+              |  |        |     +--Isoetes_brevicula
+              |  |     +--| (87)
+              |  |     |  +--Isoetes_hypsophila
+              |  |  +--| (95)
+              |  |  |  |                          +--Isoetes_andicola
+              |  |  |  |                       +--| (100)
+              |  |  |  |                       |  +--Isoetes_andina
+              |  |  |  |                    +**| (76)
+              |  |  |  |                    |  +--Isoetes_prototypus
+              |  |  |  |                 +--| (75)
+              |  |  |  |                 |  |  +--Isoetes_engelmannii
+              |  |  |  |                 |  +**| (63)
+              |  |  |  |                 |     +--Isoetes_flaccida
+              |  |  |  |              +**| (38)
+              |  |  |  |              |  +--Isoetes_butleri
+              |  |  |  |           +**| (59)
+              |  |  |  |           |  |                    +--Isoetes_asiatica
+              |  |  |  |           |  |                 +**| (65)
+              |  |  |  |           |  |                 |  |  +**Isoetes_hawaiiensis
+              |  |  |  |           |  |                 |  +**| (70)
+              |  |  |  |           |  |                 |     +--Isoetes_maritima
+              |  |  |  |           |  |              +**| (60)
+              |  |  |  |           |  |              |  +**Isoetes_riparia
+              |  |  |  |           |  |           +**| (71)
+              |  |  |  |           |  |           |  +--Isoetes_eatonii
+              |  |  |  |           |  |        +--| (100)
+              |  |  |  |           |  |        |  +**Isoetes_echinospora
+              |  |  |  |           |  |     +**| (61)
+              |  |  |  |           |  |     |  |     +--Isoetes_karstenii
+              |  |  |  |           |  |     |  |  +--| (98)
+              |  |  |  |           |  |     |  |  |  |  +--Isoetes_palmeri
+              |  |  |  |           |  |     |  |  |  +**| (87)
+              |  |  |  |           |  |     |  |  |     +--Isoetes_storkii
+              |  |  |  |           |  |     |  +--| (69)
+              |  |  |  |           |  |     |     +--Isoetes_valida
+              |  |  |  |           |  |  +**| (8)
+              |  |  |  |           |  |  |  |  +--Isoetes_montezumae
+              |  |  |  |           |  |  |  +**| (9)
+              |  |  |  |           |  |  |     +--Isoetes_occidentalis
+              |  |  |  |           |  +--| (59)
+              |  |  |  |           |     |                          +--Isoetes_azorica
+              |  |  |  |           |     |                       +**| (54)
+              |  |  |  |           |     |                       |  +--Isoetes_quiririensis
+              |  |  |  |           |     |                    +**| (60)
+              |  |  |  |           |     |                    |  +**Isoetes_maxima
+              |  |  |  |           |     |                 +**| (16)
+              |  |  |  |           |     |                 |  |     +**Isoetes_melanospora
+              |  |  |  |           |     |                 |  |  +**| (79)
+              |  |  |  |           |     |                 |  |  |  +**Isoetes_tuckermanii
+              |  |  |  |           |     |                 |  +--| (96)
+              |  |  |  |           |     |                 |     |  +**Isoetes_virginica
+              |  |  |  |           |     |                 |     +--| (96)
+              |  |  |  |           |     |                 |        +--Isoetes_tegetiformans
+              |  |  |  |           |     |              +**| (13)
+              |  |  |  |           |     |              |  |           +**Isoetes_boliviensis
+              |  |  |  |           |     |              |  |        +**| (71)
+              |  |  |  |           |     |              |  |        |  +**Isoetes_herzogii
+              |  |  |  |           |     |              |  |     +**| (68)
+              |  |  |  |           |     |              |  |     |  |     +**Isoetes_ecuadoriensis
+              |  |  |  |           |     |              |  |     |  |  +**| (57)
+              |  |  |  |           |     |              |  |     |  |  |  +**Isoetes_saracochensis
+              |  |  |  |           |     |              |  |     |  +**| (40)
+              |  |  |  |           |     |              |  |     |     +--Isoetes_killipii
+              |  |  |  |           |     |              |  |  +--| (99)
+              |  |  |  |           |     |              |  |  |  +**Isoetes_lechleri
+              |  |  |  |           |     |              |  +**| (9)
+              |  |  |  |           |     |              |     +--Isoetes_howellii
+              |  |  |  |           |     |           +**| (34)
+              |  |  |  |           |     |           |  |     +**Isoetes_caparaoensis
+              |  |  |  |           |     |           |  |  +--| (98)
+              |  |  |  |           |     |           |  |  |  |  +**Isoetes_sehnemii
+              |  |  |  |           |     |           |  |  |  +--| (100)
+              |  |  |  |           |     |           |  |  |     +**Isoetes_spannagelii
+              |  |  |  |           |     |           |  +--| (72)
+              |  |  |  |           |     |           |     |  +**Isoetes_martii
+              |  |  |  |           |     |           |     +--| (95)
+              |  |  |  |           |     |           |        +**Isoetes_ulei
+              |  |  |  |           |     |        +**| (43)
+              |  |  |  |           |     |        |  |        +--Isoetes_mourabaptistae
+              |  |  |  |           |     |        |  |     +**| (80)
+              |  |  |  |           |     |        |  |     |  +**Isoetes_ramboi
+              |  |  |  |           |     |        |  |  +**| (84)
+              |  |  |  |           |     |        |  |  |  +**Isoetes_organensis
+              |  |  |  |           |     |        |  +--| (99)
+              |  |  |  |           |     |        |     +**Isoetes_smithii
+              |  |  |  |           |     |     +**| (65)
+              |  |  |  |           |     |     |  |  +--Isoetes_brasiliensis
+              |  |  |  |           |     |     |  +--| (99)
+              |  |  |  |           |     |     |     |  +--Isoetes_savatieri
+              |  |  |  |           |     |     |     +**| (70)
+              |  |  |  |           |     |     |        +**Isoetes_weberi
+              |  |  |  |           |     |  +**| (36)
+              |  |  |  |           |     |  |  +--Isoetes_hyemalis
+              |  |  |  |           |     +--| (48)
+              |  |  |  |           |        +--Isoetes_tuerckheimii
+              |  |  |  |        +--| (71)
+              |  |  |  |        |  +--Isoetes_mexicana
+              |  |  |  |     +**| (57)
+              |  |  |  |     |  +**Isoetes_bolanderi
+              |  |  |  |  +--| (98)
+              |  |  |  |  |  |  +--Isoetes_lithophila
+              |  |  |  |  |  +--| (100)
+              |  |  |  |  |     +**Isoetes_melanopoda
+              |  |  |  +--| (92)
+              |  |  |     |     +**Isoetes_delilei
+              |  |  |     |  +--| (100)
+              |  |  |     |  |  +**Isoetes_longissima
+              |  |  |     +--| (100)
+              |  |  |        +**Isoetes_phrygia
+              |  +--| (75)
+              |     |  +--Isoetes_anatolica
+              |     +--| (100)
+              |        +--Isoetes_malinverniana
+           +--| (87)
+           |  |                                    +--Isoetes_cangae
+           |  |                                 +**| (96)
+           |  |                                 |  +--Isoetes_gigantea
+           |  |                              +--| (91)
+           |  |                              |  +**Isoetes_ovata
+           |  |                           +**| (62)
+           |  |                           |  +--Isoetes_pedersenii
+           |  |                        +**| (61)
+           |  |                        |  +--Isoetes_luetzelburgii
+           |  |                     +--| (92)
+           |  |                     |  +**Isoetes_amazonica
+           |  |                  +--| (91)
+           |  |                  |  +--Isoetes_serracarajensis
+           |  |               +--| (86)
+           |  |               |  +--Isoetes_panamensis
+           |  |            +--| (48)
+           |  |            |  |  +--Isoetes_gardneriana
+           |  |            |  +--| (100)
+           |  |            |     +--Isoetes_pallida
+           |  |         +--| (97)
+           |  |         |  |  +**Isoetes_cubana
+           |  |         |  +--| (95)
+           |  |         |     +**Isoetes_bradei
+           |  |      +--| (98)
+           |  |      |  +--Isoetes_jamaicensis
+           |  |   +--| (100)
+           |  |   |  |     +--Isoetes_coromandelina
+           |  |   |  |  +**| (91)
+           |  |   |  |  |  |  +**Isoetes_nigritiana
+           |  |   |  |  |  +--| (100)
+           |  |   |  |  |     +**Isoetes_schweinfurthii
+           |  |   |  +--| (100)
+           |  |   |     |  +--Isoetes_jaegeri
+           |  |   |     +--| (98)
+           |  |   |        +--Isoetes_welwitschii
+           |  +---| (95)
+           |      |            +--Isoetes_capensis
+           |      |         +--| (99)
+           |      |         |  +--Isoetes_eludens
+           |      |      +--| (99)
+           |      |      |  +--Isoetes_toximontana
+           |      |  +---| (99)
+           |      |  |   +--Isoetes_stellenbossiensis
+           |      +--| (73)
+           |         +----------------------------------Isoetes_lacustris
++----------| (100)
+|          +------------Isoetes_wormaldii
+|
++-----------------------------------------------------------Selaginella_bisulcata
+|
++----------------------------Huperzia_serrata
+
+Tree in newick format:
+
+(((((((((Isoetes_abyssinica:0.0268434918,(Isoetes_aequinoctialis:0.0004903430,Isoetes_biafrana:0.0000010031)54:0.0000027822)87:0.0009814310,(Isoetes_giessii:0.0000010031,Isoetes_transvaalensis:0.0000010031)100:0.0019792789)88:0.0004717307,((Isoetes_boryana:0.0000010031,Isoetes_fluitans:0.0000010031)100:0.0011407070,(Isoetes_dixitii:0.0024970743,Isoetes_olympica:0.0010702817)74:0.0023878572)65:0.0014817031)100:0.0105148556,((Isoetes_minima:0.0030271987,Isoetes_nuttallii:0.0022625325)100:0.0042532805,Isoetes_orcuttii:0.0092632177)100:0.0055520016)100:0.0084423752,(Isoetes_duriei:0.0015349295,(Isoetes_gymnocarpa:0.0038113081,Isoetes_histrix:0.0000027837)98:0.0020801186)100:0.0165175610)100:0.0208341642,((((((((((Isoetes_alpina:0.0000010031,Isoetes_kirkii:0.0009862485)99:0.0009525611,Isoetes_humilior:0.0000010031)99:0.0004404067,Isoetes_muelleri:0.0029738986)100:0.0038714844,Isoetes_pusilla:0.0083261380)97:0.0005523851,((Isoetes_drummondii:0.0014188810,Isoetes_gunnii:0.0009870793)94:0.0009579558,Isoetes_sahyadrii:0.0122696207)96:0.0004721445)85:0.0000020785,(((((((Isoetes_coreana:0.0000010031,((Isoetes_hallasanensis:0.0005148775,Isoetes_jejuensis:0.0005144009)98:0.0005154009,Isoetes_philippinensis:0.0009562383)53:0.0000010030)69:0.0000010030,(((Isoetes_habbemensis:0.0011729271,Isoetes_stevensii:0.0004848860)99:0.0004852946,Isoetes_hopei:0.0004904543)81:0.0000010030,Isoetes_neoguineensis:0.0004780750)99:0.0004772371)35:0.0000010030,((Isoetes_japonica:0.0000010031,Isoetes_pseudojaponica:0.0000010031)100:0.0004783477,Isoetes_yunguiensis:0.0011106252)46:0.0000010030)48:0.0009150544,(Isoetes_sinensis:0.0009303618,Isoetes_taiwanensis:0.0004755477)43:0.0000010030)50:0.0006064068,Isoetes_orientalis:0.0017289163)89:0.0018448122,Isoetes_shangrilaensis:0.0000010031)55:0.0012230300,Isoetes_inflata:0.0000010031)99:0.0018358433)96:0.0018105697,((Isoetes_australis:0.0000022053,Isoetes_caroli:0.0011869225)97:0.0011552410,Isoetes_brevicula:0.0066517911)100:0.0118521256)100:0.0051756722,Isoetes_hypsophila:0.0031340668)87:0.0015311649,(((((((((Isoetes_andicola:0.0004879379,Isoetes_andina:0.0017293095)100:0.0046331585,Isoetes_prototypus:0.0011031590)76:0.0000023181,(Isoetes_engelmannii:0.0029831982,Isoetes_flaccida:0.0039498926)63:0.0004408332)75:0.0014482753,Isoetes_butleri:0.0039008508)38:0.0000011175,(((((((Isoetes_asiatica:0.0004969708,(Isoetes_hawaiiensis:0.0000010031,Isoetes_maritima:0.0005137145)70:0.0000010030)65:0.0000010030,Isoetes_riparia:0.0000010031)60:0.0000010030,Isoetes_eatonii:0.0024411107)71:0.0000024060,Isoetes_echinospora:0.0000026475)100:0.0019051609,((Isoetes_karstenii:0.0024558966,(Isoetes_palmeri:0.0009602578,Isoetes_storkii:0.0009699563)87:0.0000010030)98:0.0009587250,Isoetes_valida:0.0017768352)69:0.0004793329)61:0.0000027994,(Isoetes_montezumae:0.0014609549,Isoetes_occidentalis:0.0004806371)9:0.0000010030)8:0.0000024584,(((((((((Isoetes_azorica:0.0009584743,Isoetes_quiririensis:0.0015616272)54:0.0000010030,Isoetes_maxima:0.0000010031)60:0.0000010030,((Isoetes_melanospora:0.0000010031,Isoetes_tuckermanii:0.0000010031)79:0.0000028890,(Isoetes_virginica:0.0000010031,Isoetes_tegetiformans:0.0086909668)96:0.0004813749)96:0.0004810577)16:0.0000028749,((((Isoetes_boliviensis:0.0000010031,Isoetes_herzogii:0.0000010031)71:0.0000010030,((Isoetes_ecuadoriensis:0.0000010031,Isoetes_saracochensis:0.0000010031)57:0.0000010030,Isoetes_killipii:0.0004829116)40:0.0000010030)68:0.0000010030,Isoetes_lechleri:0.0000010031)99:0.0014351802,Isoetes_howellii:0.0048946429)9:0.0000010030)13:0.0000010030,((Isoetes_caparaoensis:0.0000010031,(Isoetes_sehnemii:0.0000010031,Isoetes_spannagelii:0.0000010031)100:0.0014420976)98:0.0004809273,(Isoetes_martii:0.0000010031,Isoetes_ulei:0.0000010031)95:0.0004867202)72:0.0004820074)34:0.0000010030,(((Isoetes_mourabaptistae:0.0005387226,Isoetes_ramboi:0.0000010031)80:0.0000010030,Isoetes_organensis:0.0000010031)84:0.0000028109,Isoetes_smithii:0.0000010031)99:0.0004680190)43:0.0000027065,(Isoetes_brasiliensis:0.0011459049,(Isoetes_savatieri:0.0019490000,Isoetes_weberi:0.0000010031)70:0.0000010030)99:0.0009500118)65:0.0000046390,Isoetes_hyemalis:0.0007500866)36:0.0000073223,Isoetes_tuerckheimii:0.0044867148)48:0.0009203408)59:0.0004646439)59:0.0000029559,Isoetes_mexicana:0.0014560212)71:0.0004987318,Isoetes_bolanderi:0.0000010031)57:0.0000028639,(Isoetes_lithophila:0.0005841119,Isoetes_melanopoda:0.0000010031)100:0.0010579712)98:0.0050391341,((Isoetes_delilei:0.0000010031,Isoetes_longissima:0.0000021838)100:0.0005223354,Isoetes_phrygia:0.0000010031)100:0.0054705217)92:0.0016243182)95:0.0127268413,(Isoetes_anatolica:0.0044117465,Isoetes_malinverniana:0.0031105357)100:0.0381380315)75:0.0088094722)72:0.0118401047,((((((((((((Isoetes_cangae:0.0027282657,Isoetes_gigantea:0.0089911027)96:0.0004388691,Isoetes_ovata:0.0000010031)91:0.0004950060,Isoetes_pedersenii:0.0009892241)62:0.0000010030,Isoetes_luetzelburgii:0.0010616595)61:0.0000016589,Isoetes_amazonica:0.0000010031)92:0.0007354295,Isoetes_serracarajensis:0.0005606095)91:0.0007507651,Isoetes_panamensis:0.0024899615)86:0.0013534884,(Isoetes_gardneriana:0.0014798918,Isoetes_pallida:0.0004818308)100:0.0030862870)48:0.0005057772,(Isoetes_cubana:0.0000023098,Isoetes_bradei:0.0000010031)95:0.0023165150)97:0.0024247388,Isoetes_jamaicensis:0.0046810425)98:0.0036006827,((Isoetes_coromandelina:0.0064902803,(Isoetes_nigritiana:0.0000010031,Isoetes_schweinfurthii:0.0000010031)100:0.0097878917)91:0.0004251615,(Isoetes_jaegeri:0.0075640344,Isoetes_welwitschii:0.0026332728)98:0.0015009026)100:0.0092168053)100:0.0451610863,((((Isoetes_capensis:0.0017966533,Isoetes_eludens:0.0026943375)99:0.0020568769,Isoetes_toximontana:0.0066576690)99:0.0018610965,Isoetes_stellenbossiensis:0.0158342329)99:0.0579020674,Isoetes_lacustris:0.4602902047)73:0.0121179702)95:0.0579807524)87:0.0358389765,Isoetes_wormaldii:0.1710897873)100:0.1502011894,Selaginella_bisulcata:0.7736355321,Huperzia_serrata:0.3780544922);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -13807.263318
+Robinson-Foulds distance between ML tree and consensus tree: 10
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                +--Isoetes_abyssinica
+                             +--| (87)
+                             |  |  +--Isoetes_aequinoctialis
+                             |  +--| (54)
+                             |     +--Isoetes_biafrana
+                          +--| (88)
+                          |  |  +--Isoetes_giessii
+                          |  +--| (100)
+                          |     +--Isoetes_transvaalensis
+                       +--| (100)
+                       |  |     +--Isoetes_boryana
+                       |  |  +--| (100)
+                       |  |  |  +--Isoetes_fluitans
+                       |  +--| (65)
+                       |     |  +--Isoetes_dixitii
+                       |     +--| (74)
+                       |        +--Isoetes_olympica
+                    +--| (100)
+                    |  |     +--Isoetes_minima
+                    |  |  +--| (100)
+                    |  |  |  +--Isoetes_nuttallii
+                    |  +--| (100)
+                    |     +--Isoetes_orcuttii
+                 +--| (100)
+                 |  |  +--Isoetes_duriei
+                 |  +--| (100)
+                 |     |  +--Isoetes_gymnocarpa
+                 |     +--| (98)
+                 |        +--Isoetes_histrix
+              +--| (72)
+              |  |                             +--Isoetes_alpina
+              |  |                          +--| (99)
+              |  |                          |  +--Isoetes_kirkii
+              |  |                       +--| (99)
+              |  |                       |  +--Isoetes_humilior
+              |  |                    +--| (100)
+              |  |                    |  +--Isoetes_muelleri
+              |  |                 +--| (97)
+              |  |                 |  +--Isoetes_pusilla
+              |  |              +--| (85)
+              |  |              |  |     +--Isoetes_drummondii
+              |  |              |  |  +--| (94)
+              |  |              |  |  |  +--Isoetes_gunnii
+              |  |              |  +--| (96)
+              |  |              |     +--Isoetes_sahyadrii
+              |  |           +--| (96)
+              |  |           |  |                    +--Isoetes_coreana
+              |  |           |  |                 +--| (69)
+              |  |           |  |                 |  |     +--Isoetes_hallasanensis
+              |  |           |  |                 |  |  +--| (98)
+              |  |           |  |                 |  |  |  +--Isoetes_jejuensis
+              |  |           |  |                 |  +--| (53)
+              |  |           |  |                 |     +--Isoetes_philippinensis
+              |  |           |  |              +--| (35)
+              |  |           |  |              |  |        +--Isoetes_habbemensis
+              |  |           |  |              |  |     +--| (99)
+              |  |           |  |              |  |     |  +--Isoetes_stevensii
+              |  |           |  |              |  |  +--| (81)
+              |  |           |  |              |  |  |  +--Isoetes_hopei
+              |  |           |  |              |  +--| (99)
+              |  |           |  |              |     +--Isoetes_neoguineensis
+              |  |           |  |           +--| (48)
+              |  |           |  |           |  |     +--Isoetes_japonica
+              |  |           |  |           |  |  +--| (100)
+              |  |           |  |           |  |  |  +--Isoetes_pseudojaponica
+              |  |           |  |           |  +--| (46)
+              |  |           |  |           |     +--Isoetes_yunguiensis
+              |  |           |  |        +--| (50)
+              |  |           |  |        |  |  +--Isoetes_sinensis
+              |  |           |  |        |  +--| (43)
+              |  |           |  |        |     +--Isoetes_taiwanensis
+              |  |           |  |     +--| (89)
+              |  |           |  |     |  +--Isoetes_orientalis
+              |  |           |  |  +--| (55)
+              |  |           |  |  |  +--Isoetes_shangrilaensis
+              |  |           |  +--| (99)
+              |  |           |     +--Isoetes_inflata
+              |  |        +--| (100)
+              |  |        |  |     +--Isoetes_australis
+              |  |        |  |  +--| (97)
+              |  |        |  |  |  +--Isoetes_caroli
+              |  |        |  +--| (100)
+              |  |        |     +--Isoetes_brevicula
+              |  |     +--| (87)
+              |  |     |  +--Isoetes_hypsophila
+              |  |  +--| (95)
+              |  |  |  |                          +--Isoetes_andicola
+              |  |  |  |                       +--| (100)
+              |  |  |  |                       |  +--Isoetes_andina
+              |  |  |  |                    +--| (76)
+              |  |  |  |                    |  +--Isoetes_prototypus
+              |  |  |  |                 +--| (75)
+              |  |  |  |                 |  |  +--Isoetes_engelmannii
+              |  |  |  |                 |  +--| (63)
+              |  |  |  |                 |     +--Isoetes_flaccida
+              |  |  |  |              +--| (38)
+              |  |  |  |              |  +--Isoetes_butleri
+              |  |  |  |           +--| (59)
+              |  |  |  |           |  |                       +--Isoetes_asiatica
+              |  |  |  |           |  |                    +--| (65)
+              |  |  |  |           |  |                    |  |  +--Isoetes_hawaiiensis
+              |  |  |  |           |  |                    |  +--| (70)
+              |  |  |  |           |  |                    |     +--Isoetes_maritima
+              |  |  |  |           |  |                 +--| (60)
+              |  |  |  |           |  |                 |  +--Isoetes_riparia
+              |  |  |  |           |  |              +--| (71)
+              |  |  |  |           |  |              |  +--Isoetes_eatonii
+              |  |  |  |           |  |           +--| (100)
+              |  |  |  |           |  |           |  +--Isoetes_echinospora
+              |  |  |  |           |  |        +--| (61)
+              |  |  |  |           |  |        |  |     +--Isoetes_karstenii
+              |  |  |  |           |  |        |  |  +--| (98)
+              |  |  |  |           |  |        |  |  |  |  +--Isoetes_palmeri
+              |  |  |  |           |  |        |  |  |  +--| (87)
+              |  |  |  |           |  |        |  |  |     +--Isoetes_storkii
+              |  |  |  |           |  |        |  +--| (69)
+              |  |  |  |           |  |        |     +--Isoetes_valida
+              |  |  |  |           |  |     +--| (36)
+              |  |  |  |           |  |     |  +--Isoetes_montezumae
+              |  |  |  |           |  |  +**| (39)
+              |  |  |  |           |  |  |  |                          +--Isoetes_azorica
+              |  |  |  |           |  |  |  |                       +--| (54)
+              |  |  |  |           |  |  |  |                       |  +--Isoetes_quiririensis
+              |  |  |  |           |  |  |  |                    +--| (60)
+              |  |  |  |           |  |  |  |                    |  +--Isoetes_maxima
+              |  |  |  |           |  |  |  |                 +--| (23)
+              |  |  |  |           |  |  |  |                 |  +--Isoetes_howellii
+              |  |  |  |           |  |  |  |              +--| (45)
+              |  |  |  |           |  |  |  |              |  |     +--Isoetes_melanospora
+              |  |  |  |           |  |  |  |              |  |  +--| (79)
+              |  |  |  |           |  |  |  |              |  |  |  +--Isoetes_tuckermanii
+              |  |  |  |           |  |  |  |              |  +--| (96)
+              |  |  |  |           |  |  |  |              |     |  +--Isoetes_virginica
+              |  |  |  |           |  |  |  |              |     +--| (96)
+              |  |  |  |           |  |  |  |              |        +--Isoetes_tegetiformans
+              |  |  |  |           |  |  |  |           +--| (34)
+              |  |  |  |           |  |  |  |           |  |           +--Isoetes_boliviensis
+              |  |  |  |           |  |  |  |           |  |        +--| (71)
+              |  |  |  |           |  |  |  |           |  |        |  +--Isoetes_herzogii
+              |  |  |  |           |  |  |  |           |  |     +--| (68)
+              |  |  |  |           |  |  |  |           |  |     |  |     +--Isoetes_ecuadoriensis
+              |  |  |  |           |  |  |  |           |  |     |  |  +--| (57)
+              |  |  |  |           |  |  |  |           |  |     |  |  |  +--Isoetes_saracochensis
+              |  |  |  |           |  |  |  |           |  |     |  +--| (40)
+              |  |  |  |           |  |  |  |           |  |     |     +--Isoetes_killipii
+              |  |  |  |           |  |  |  |           |  |  +--| (99)
+              |  |  |  |           |  |  |  |           |  |  |  +--Isoetes_lechleri
+              |  |  |  |           |  |  |  |           |  +--| (64)
+              |  |  |  |           |  |  |  |           |     |     +--Isoetes_caparaoensis
+              |  |  |  |           |  |  |  |           |     |  +--| (98)
+              |  |  |  |           |  |  |  |           |     |  |  |  +--Isoetes_sehnemii
+              |  |  |  |           |  |  |  |           |     |  |  +--| (100)
+              |  |  |  |           |  |  |  |           |     |  |     +--Isoetes_spannagelii
+              |  |  |  |           |  |  |  |           |     +--| (72)
+              |  |  |  |           |  |  |  |           |        |  +--Isoetes_martii
+              |  |  |  |           |  |  |  |           |        +--| (95)
+              |  |  |  |           |  |  |  |           |           +--Isoetes_ulei
+              |  |  |  |           |  |  |  |        +--| (43)
+              |  |  |  |           |  |  |  |        |  |        +--Isoetes_mourabaptistae
+              |  |  |  |           |  |  |  |        |  |     +--| (80)
+              |  |  |  |           |  |  |  |        |  |     |  +--Isoetes_ramboi
+              |  |  |  |           |  |  |  |        |  |  +--| (84)
+              |  |  |  |           |  |  |  |        |  |  |  +--Isoetes_organensis
+              |  |  |  |           |  |  |  |        |  +--| (99)
+              |  |  |  |           |  |  |  |        |     +--Isoetes_smithii
+              |  |  |  |           |  |  |  |     +--| (65)
+              |  |  |  |           |  |  |  |     |  |  +--Isoetes_brasiliensis
+              |  |  |  |           |  |  |  |     |  +--| (99)
+              |  |  |  |           |  |  |  |     |     |  +--Isoetes_savatieri
+              |  |  |  |           |  |  |  |     |     +--| (70)
+              |  |  |  |           |  |  |  |     |        +--Isoetes_weberi
+              |  |  |  |           |  |  |  |  +**| (36)
+              |  |  |  |           |  |  |  |  |  +--Isoetes_hyemalis
+              |  |  |  |           |  |  |  +--| (48)
+              |  |  |  |           |  |  |     +--Isoetes_tuerckheimii
+              |  |  |  |           |  +--| (59)
+              |  |  |  |           |     +--Isoetes_occidentalis
+              |  |  |  |        +--| (71)
+              |  |  |  |        |  +--Isoetes_mexicana
+              |  |  |  |     +--| (57)
+              |  |  |  |     |  +--Isoetes_bolanderi
+              |  |  |  |  +--| (98)
+              |  |  |  |  |  |  +--Isoetes_lithophila
+              |  |  |  |  |  +--| (100)
+              |  |  |  |  |     +--Isoetes_melanopoda
+              |  |  |  +--| (92)
+              |  |  |     |     +--Isoetes_delilei
+              |  |  |     |  +--| (100)
+              |  |  |     |  |  +--Isoetes_longissima
+              |  |  |     +--| (100)
+              |  |  |        +--Isoetes_phrygia
+              |  +--| (75)
+              |     |  +--Isoetes_anatolica
+              |     +--| (100)
+              |        +--Isoetes_malinverniana
+           +--| (87)
+           |  |                                    +--Isoetes_cangae
+           |  |                                 +--| (96)
+           |  |                                 |  +--Isoetes_gigantea
+           |  |                              +--| (91)
+           |  |                              |  +--Isoetes_ovata
+           |  |                           +--| (62)
+           |  |                           |  +--Isoetes_pedersenii
+           |  |                        +--| (61)
+           |  |                        |  +--Isoetes_luetzelburgii
+           |  |                     +--| (92)
+           |  |                     |  +--Isoetes_amazonica
+           |  |                  +--| (91)
+           |  |                  |  +--Isoetes_serracarajensis
+           |  |               +--| (86)
+           |  |               |  +--Isoetes_panamensis
+           |  |            +--| (48)
+           |  |            |  |  +--Isoetes_gardneriana
+           |  |            |  +--| (100)
+           |  |            |     +--Isoetes_pallida
+           |  |         +--| (97)
+           |  |         |  |  +--Isoetes_cubana
+           |  |         |  +--| (95)
+           |  |         |     +--Isoetes_bradei
+           |  |      +--| (98)
+           |  |      |  +--Isoetes_jamaicensis
+           |  |   +--| (100)
+           |  |   |  |     +--Isoetes_coromandelina
+           |  |   |  |  +--| (91)
+           |  |   |  |  |  |  +--Isoetes_nigritiana
+           |  |   |  |  |  +--| (100)
+           |  |   |  |  |     +--Isoetes_schweinfurthii
+           |  |   |  +--| (100)
+           |  |   |     |  +--Isoetes_jaegeri
+           |  |   |     +--| (98)
+           |  |   |        +--Isoetes_welwitschii
+           |  +---| (95)
+           |      |            +--Isoetes_capensis
+           |      |         +--| (99)
+           |      |         |  +--Isoetes_eludens
+           |      |      +--| (99)
+           |      |      |  +--Isoetes_toximontana
+           |      |  +---| (99)
+           |      |  |   +--Isoetes_stellenbossiensis
+           |      +--| (73)
+           |         +----------------------------------Isoetes_lacustris
++----------| (100)
+|          +------------Isoetes_wormaldii
+|
++-----------------------------------------------------------Selaginella_bisulcata
+|
++----------------------------Huperzia_serrata
+
+
+Consensus tree in newick format: 
+
+(((((((((Isoetes_abyssinica:0.0268455934,(Isoetes_aequinoctialis:0.0004903910,Isoetes_biafrana:0.0000027722)54:0.0000027722)87:0.0009811926,(Isoetes_giessii:0.0000027722,Isoetes_transvaalensis:0.0000027722)100:0.0019782490)88:0.0004713417,((Isoetes_boryana:0.0000027731,Isoetes_fluitans:0.0000022584)100:0.0011412498,(Isoetes_dixitii:0.0024957807,Isoetes_olympica:0.0010705450)74:0.0023870719)65:0.0014804129)100:0.0105160941,((Isoetes_minima:0.0030268551,Isoetes_nuttallii:0.0022618526)100:0.0042532589,Isoetes_orcuttii:0.0092637506)100:0.0055523641)100:0.0084437585,(Isoetes_duriei:0.0015348082,(Isoetes_gymnocarpa:0.0038121713,Isoetes_histrix:0.0000027610)98:0.0020797160)100:0.0165176347)100:0.0208341545,((((((((((Isoetes_alpina:0.0000022584,Isoetes_kirkii:0.0009860420)99:0.0009518060,Isoetes_humilior:0.0000027722)99:0.0004397934,Isoetes_muelleri:0.0029732958)100:0.0038708385,Isoetes_pusilla:0.0083268615)97:0.0005520003,((Isoetes_drummondii:0.0014186895,Isoetes_gunnii:0.0009871170)94:0.0009571246,Isoetes_sahyadrii:0.0122699557)96:0.0004722878)85:0.0000027722,(((((((Isoetes_coreana:0.0000027722,((Isoetes_hallasanensis:0.0005143587,Isoetes_jejuensis:0.0005138874)98:0.0005148874,Isoetes_philippinensis:0.0009544612)53:0.0000027722)69:0.0000027722,(((Isoetes_habbemensis:0.0011722734,Isoetes_stevensii:0.0004843733)99:0.0004847661,Isoetes_hopei:0.0004899582)81:0.0000027722,Isoetes_neoguineensis:0.0004775752)99:0.0004767362)35:0.0000027722,((Isoetes_japonica:0.0000027722,Isoetes_pseudojaponica:0.0000027722)100:0.0004773205,Isoetes_yunguiensis:0.0011099439)46:0.0000023289)48:0.0009150674,(Isoetes_sinensis:0.0009303637,Isoetes_taiwanensis:0.0004749612)43:0.0000027722)50:0.0006058665,Isoetes_orientalis:0.0017288811)89:0.0018450002,Isoetes_shangrilaensis:0.0000022584)55:0.0012222752,Isoetes_inflata:0.0000022584)99:0.0018340464)96:0.0018099755,((Isoetes_australis:0.0000024205,Isoetes_caroli:0.0011864574)97:0.0011544562,Isoetes_brevicula:0.0066515973)100:0.0118535393)100:0.0051750043,Isoetes_hypsophila:0.0031337035)87:0.0015321014,(((((((((Isoetes_andicola:0.0004875547,Isoetes_andina:0.0017290998)100:0.0046320113,Isoetes_prototypus:0.0011027274)76:0.0000027752,(Isoetes_engelmannii:0.0029819709,Isoetes_flaccida:0.0039492621)63:0.0004401532)75:0.0014481168,Isoetes_butleri:0.0038992164)38:0.0000027722,((((((((Isoetes_asiatica:0.0004965741,(Isoetes_hawaiiensis:0.0000022584,Isoetes_maritima:0.0005133555)70:0.0000023289)65:0.0000027722,Isoetes_riparia:0.0000027722)60:0.0000027722,Isoetes_eatonii:0.0024408704)71:0.0000027722,Isoetes_echinospora:0.0000027722)100:0.0019050292,((Isoetes_karstenii:0.0024556925,(Isoetes_palmeri:0.0009595260,Isoetes_storkii:0.0009691784)87:0.0000027722)98:0.0009571088,Isoetes_valida:0.0017766445)69:0.0004789609)61:0.0000027722,Isoetes_montezumae:0.0014615489)36:0.0000027722,(((((((((Isoetes_azorica:0.0009560717,Isoetes_quiririensis:0.0015620474)54:0.0000027722,Isoetes_maxima:0.0000027722)60:0.0000027722,Isoetes_howellii:0.0048949943)23:0.0000027722,((Isoetes_melanospora:0.0000027722,Isoetes_tuckermanii:0.0000027722)79:0.0000027722,(Isoetes_virginica:0.0000023284,Isoetes_tegetiformans:0.0086908755)96:0.0004818741)96:0.0004807137)45:0.0000027722,((((Isoetes_boliviensis:0.0000027722,Isoetes_herzogii:0.0000027722)71:0.0000027722,((Isoetes_ecuadoriensis:0.0000027722,Isoetes_saracochensis:0.0000027722)57:0.0000027722,Isoetes_killipii:0.0004830288)40:0.0000027722)68:0.0000027722,Isoetes_lechleri:0.0000027722)99:0.0009587840,((Isoetes_caparaoensis:0.0000022584,(Isoetes_sehnemii:0.0000022584,Isoetes_spannagelii:0.0000021812)100:0.0014425138)98:0.0009597479,(Isoetes_martii:0.0000027722,Isoetes_ulei:0.0000027722)95:0.0000027722)72:0.0004811814)64:0.0004667540)34:0.0000027722,(((Isoetes_mourabaptistae:0.0005384009,Isoetes_ramboi:0.0000027722)80:0.0000027722,Isoetes_organensis:0.0000027722)84:0.0000027722,Isoetes_smithii:0.0000027722)99:0.0004681710)43:0.0000027722,(Isoetes_brasiliensis:0.0011456658,(Isoetes_savatieri:0.0019488762,Isoetes_weberi:0.0000027722)70:0.0000023289)99:0.0009492520)65:0.0000023317,Isoetes_hyemalis:0.0007492041)36:0.0000012889,Isoetes_tuerckheimii:0.0044868257)48:0.0009279562)39:0.0000014760,Isoetes_occidentalis:0.0004809508)59:0.0004637931)59:0.0000027722,Isoetes_mexicana:0.0014558311)71:0.0004982876,Isoetes_bolanderi:0.0000027722)57:0.0000023303,(Isoetes_lithophila:0.0005849120,Isoetes_melanopoda:0.0000023289)100:0.0010574357)98:0.0050392881,((Isoetes_delilei:0.0000022584,Isoetes_longissima:0.0000021812)100:0.0005217807,Isoetes_phrygia:0.0000022584)100:0.0054711863)92:0.0016241594)95:0.0127266107,(Isoetes_anatolica:0.0044121070,Isoetes_malinverniana:0.0031105229)100:0.0381435115)75:0.0088114946)72:0.0118428591,((((((((((((Isoetes_cangae:0.0027272140,Isoetes_gigantea:0.0089912703)96:0.0004377272,Isoetes_ovata:0.0000027722)91:0.0004948619,Isoetes_pedersenii:0.0009889600)62:0.0000027938,Isoetes_luetzelburgii:0.0010610092)61:0.0005594722,Isoetes_amazonica:0.0000023671)92:0.0001773902,Isoetes_serracarajensis:0.0005610368)91:0.0007496536,Isoetes_panamensis:0.0024898033)86:0.0013532254,(Isoetes_gardneriana:0.0014794803,Isoetes_pallida:0.0004815026)100:0.0030859059)48:0.0005056593,(Isoetes_cubana:0.0000024498,Isoetes_bradei:0.0000023671)95:0.0023157083)97:0.0024240080,Isoetes_jamaicensis:0.0046815234)98:0.0036004895,((Isoetes_coromandelina:0.0064908206,(Isoetes_nigritiana:0.0000027722,Isoetes_schweinfurthii:0.0000025663)100:0.0097879091)91:0.0004242877,(Isoetes_jaegeri:0.0075639552,Isoetes_welwitschii:0.0026319700)98:0.0015002840)100:0.0092171730)100:0.0451606100,((((Isoetes_capensis:0.0017952234,Isoetes_eludens:0.0026941383)99:0.0020566821,Isoetes_toximontana:0.0066572564)99:0.0018629601,Isoetes_stellenbossiensis:0.0158336748)99:0.0577707270,Isoetes_lacustris:0.4602931834)73:0.0122648353)95:0.0579851654)87:0.0358418449,Isoetes_wormaldii:0.1711037288)100:0.1501832637,Selaginella_bisulcata:0.7736751858,Huperzia_serrata:0.3780856098);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 19:55:13 2026
+Total CPU time used: 159.032038 seconds (0h:2m:39s)
+Total wall-clock time used: 162.1503611 seconds (0h:2m:42s)
+

@@ -1,0 +1,279 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 33 taxa with 3 partitions and 3924 total sites (45.6075% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	16	1708	161	59	1541	1541	18S.fasta
+   2	DNA	16	1706	377	181	1301	1301	28S.fasta
+   3	DNA	31	510	293	195	254	254	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TN+I:18S.fasta,TIM2+F+G4:28S.fasta,TIM2+F+I+G4:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TN+I              -3703.214    7414.428 + 3.01e-314    7414.451 + 3.23e-314    7436.200 + 1.48e-323
+   2  TIM2+F+G4         -5341.900   10699.799 + 3.01e-314   10699.884 + 3.23e-314   10743.334 + 1.48e-323
+   3  TIM2+F+I+G4       -5773.163   11564.327 + 3.01e-314   11564.687 + 3.23e-314   11602.436 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TN+F+I         0.0403  TN{1.91359,5.14747}+F{0.261035,0.228605,0.264164,0.246196}+I{0.816011}
+   2  TIM2+F+G4      0.1137  TIM2{1.5376,2.54285,5.53743}+F{0.235677,0.248614,0.321951,0.193757}+G4{0.259156}
+   3  TIM2+F+I+G4    7.1787  TIM2{3.35404,4.26952,63.0887}+F{0.289681,0.208365,0.192529,0.309426}+I{0.23307}+G4{0.203153}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -14805.0188 (s.e. 361.5925)
+Unconstrained log-likelihood (without tree): -14873.4294
+Number of free parameters (#branches + #model parameters): 86
+Akaike information criterion (AIC) score: 29782.0376
+Corrected Akaike information criterion (AICc) score: 29785.9375
+Bayesian information criterion (BIC) score: 30321.6761
+
+Marginal log-likelihood of the tree: -16171.7713
+Marginal Akaike information criterion (mAIC) score: 32515.5426
+
+Total tree length (sum of branch lengths): 4.9377
+Sum of internal branch lengths: 0.9192 (18.6156% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Aphonopelma_seemanni' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                              +-----Ballarra_longipalpus
+                                           +--| (97)
+                                           |  |           +--Forsteropsalis_chiltoni
+                                           |  |        +--| (84)
+                                           |  |        |  |  +--Forsteropsalis_marplesi
+                                           |  |        |  +--| (63)
+                                           |  |        |     +--Shelob_inconstans
+                                           |  |     +--| (91)
+                                           |  |     |  +--Ungoliant_fabulosa
+                                           |  |  +--| (36)
+                                           |  |  |  |     +---Pakaka_grimmetti
+                                           |  |  |  |  +--| (61)
+                                           |  |  |  |  |  +--Ungoliant_bona
+                                           |  |  |  +--| (24)
+                                           |  |  |     +---Ungoliant_photophaga
+                                           |  +--| (89)
+                                           |     |     +--Forsteropsalis_wattsi
+                                           |     |  +--| (66)
+                                           |     |  |  |  +--Puwere_pureora
+                                           |     |  |  +--| (58)
+                                           |     |  |     +-------Spinicrurellum_nigricans
+                                           |     +--| (20)
+                                           |        |           +--Pantopsalis_listeri
+                                           |        |        +--| (100)
+                                           |        |        |  +**Pantopsalis_cheliferoides
+                                           |        |     +--| (84)
+                                           |        |     |  |           +--Pantopsalis_phocator
+                                           |        |     |  |        +--| (96)
+                                           |        |     |  |        |  +--Pantopsalis_pococki
+                                           |        |     |  |     +--| (88)
+                                           |        |     |  |     |  +--Pantopsalis_albipalpis
+                                           |        |     |  |  +--| (99)
+                                           |        |     |  |  |  +**Pantopsalis_coronata
+                                           |        |     |  +--| (55)
+                                           |        |     |     +---Pantopsalis_snaresensis
+                                           |        |  +--| (27)
+                                           |        |  |  |     +---Mangatangi_parvum
+                                           |        |  |  |  +--| (42)
+                                           |        |  |  |  |  +---Triascutum_triascuta
+                                           |        |  |  +--| (40)
+                                           |        |  |     |     +--Megalopsalis_stewarti
+                                           |        |  |     |  +--| (94)
+                                           |        |  |     |  |  +---Neopantopsalis_pentheter
+                                           |        |  |     +--| (96)
+                                           |        |  |        +--Megalopsalis_tasmanica
+                                           |        +--| (20)
+                                           |           +--Ungoliant_turneri
+                                        +--| (76)
+                                        |  +--Thrasychiroides_toryba
+                                     +--| (69)
+                                     |  +--------Thrasychirus_gulosus
+                                  +--| (77)
+                                  |  |  +--------Leiobunum_vittatum
+                                  |  +--| (81)
+                                  |     +---Phalangium_opilio
+                               +--| (76)
+                               |  +-----------------Vibone_vetusta
+        +----------------------| (100)
+        |                      +**Thrasychirus_modestus
++-------| (87)
+|       +--------------------------------------------------Zalmoxis_pygmaeus
+|
++--------------------Siro_rubens
+|
++-------------------------------------------------------Aphonopelma_seemanni
+
+Tree in newick format:
+
+((((((((Ballarra_longipalpus:0.1075378965,((((Forsteropsalis_chiltoni:0.0628184739,(Forsteropsalis_marplesi:0.0392229898,Shelob_inconstans:0.0513306328)63:0.0050154685)84:0.0089647432,Ungoliant_fabulosa:0.0356407420)91:0.0108651746,((Pakaka_grimmetti:0.0697829986,Ungoliant_bona:0.0364227015)61:0.0244042489,Ungoliant_photophaga:0.0764693931)24:0.0015547206)36:0.0064186789,((Forsteropsalis_wattsi:0.0341297943,(Puwere_pureora:0.0137607151,Spinicrurellum_nigricans:0.1370066995)58:0.0026646574)66:0.0173758603,((((Pantopsalis_listeri:0.0013307199,Pantopsalis_cheliferoides:0.0000022143)100:0.0356598199,((((Pantopsalis_phocator:0.0103530159,Pantopsalis_pococki:0.0008867155)96:0.0060678296,Pantopsalis_albipalpis:0.0034965272)88:0.0004926380,Pantopsalis_coronata:0.0000026853)99:0.0341571990,Pantopsalis_snaresensis:0.0719068889)55:0.0015169025)84:0.0118870252,((Mangatangi_parvum:0.0759844972,Triascutum_triascuta:0.0779202761)42:0.0028119702,((Megalopsalis_stewarti:0.0498775803,Neopantopsalis_pentheter:0.0716180370)94:0.0128867792,Megalopsalis_tasmanica:0.0329110881)96:0.0223004713)40:0.0059654533)27:0.0027859745,Ungoliant_turneri:0.0336414066)20:0.0047946769)20:0.0049123599)89:0.0140665599)97:0.0522484178,Thrasychiroides_toryba:0.0397792365)76:0.0070525315,Thrasychirus_gulosus:0.1568870080)69:0.0127788152,(Leiobunum_vittatum:0.1528200422,Phalangium_opilio:0.0797799297)81:0.0170170371)77:0.0362901481,Vibone_vetusta:0.3130178397)76:0.0089057805,Thrasychirus_modestus:0.0000023875)100:0.3996477767,Zalmoxis_pygmaeus:0.8642297654)87:0.1476756545,Siro_rubens:0.3623997151,Aphonopelma_seemanni:0.9555648711);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -14805.019176
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                              +-----Ballarra_longipalpus
+                                           +--| (97)
+                                           |  |           +--Forsteropsalis_chiltoni
+                                           |  |        +--| (84)
+                                           |  |        |  |  +--Forsteropsalis_marplesi
+                                           |  |        |  +--| (63)
+                                           |  |        |     +--Shelob_inconstans
+                                           |  |     +--| (91)
+                                           |  |     |  +--Ungoliant_fabulosa
+                                           |  |  +--| (36)
+                                           |  |  |  |     +---Pakaka_grimmetti
+                                           |  |  |  |  +--| (61)
+                                           |  |  |  |  |  +--Ungoliant_bona
+                                           |  |  |  +--| (24)
+                                           |  |  |     +---Ungoliant_photophaga
+                                           |  +--| (89)
+                                           |     |     +--Forsteropsalis_wattsi
+                                           |     |  +--| (66)
+                                           |     |  |  |  +--Puwere_pureora
+                                           |     |  |  +--| (58)
+                                           |     |  |     +-------Spinicrurellum_nigricans
+                                           |     +--| (20)
+                                           |        |           +--Pantopsalis_listeri
+                                           |        |        +--| (100)
+                                           |        |        |  +--Pantopsalis_cheliferoides
+                                           |        |     +--| (84)
+                                           |        |     |  |           +--Pantopsalis_phocator
+                                           |        |     |  |        +--| (96)
+                                           |        |     |  |        |  +--Pantopsalis_pococki
+                                           |        |     |  |     +--| (88)
+                                           |        |     |  |     |  +--Pantopsalis_albipalpis
+                                           |        |     |  |  +--| (99)
+                                           |        |     |  |  |  +--Pantopsalis_coronata
+                                           |        |     |  +--| (55)
+                                           |        |     |     +---Pantopsalis_snaresensis
+                                           |        |  +--| (27)
+                                           |        |  |  |     +---Mangatangi_parvum
+                                           |        |  |  |  +--| (42)
+                                           |        |  |  |  |  +---Triascutum_triascuta
+                                           |        |  |  +--| (40)
+                                           |        |  |     |     +--Megalopsalis_stewarti
+                                           |        |  |     |  +--| (94)
+                                           |        |  |     |  |  +---Neopantopsalis_pentheter
+                                           |        |  |     +--| (96)
+                                           |        |  |        +--Megalopsalis_tasmanica
+                                           |        +--| (20)
+                                           |           +--Ungoliant_turneri
+                                        +--| (76)
+                                        |  +--Thrasychiroides_toryba
+                                     +--| (69)
+                                     |  +--------Thrasychirus_gulosus
+                                  +--| (77)
+                                  |  |  +--------Leiobunum_vittatum
+                                  |  +--| (81)
+                                  |     +---Phalangium_opilio
+                               +--| (76)
+                               |  +-----------------Vibone_vetusta
+        +----------------------| (100)
+        |                      +--Thrasychirus_modestus
++-------| (87)
+|       +--------------------------------------------------Zalmoxis_pygmaeus
+|
++--------------------Siro_rubens
+|
++-------------------------------------------------------Aphonopelma_seemanni
+
+
+Consensus tree in newick format: 
+
+((((((((Ballarra_longipalpus:0.1076308921,((((Forsteropsalis_chiltoni:0.0628811087,(Forsteropsalis_marplesi:0.0392922898,Shelob_inconstans:0.0513782332)63:0.0049672321)84:0.0089555198,Ungoliant_fabulosa:0.0356573469)91:0.0108707055,((Pakaka_grimmetti:0.0698141749,Ungoliant_bona:0.0364790751)61:0.0244283533,Ungoliant_photophaga:0.0766066977)24:0.0014486119)36:0.0064224650,((Forsteropsalis_wattsi:0.0341354167,(Puwere_pureora:0.0137267776,Spinicrurellum_nigricans:0.1371681068)58:0.0027382326)66:0.0173737329,((((Pantopsalis_listeri:0.0013323544,Pantopsalis_cheliferoides:0.0000025829)100:0.0357083624,((((Pantopsalis_phocator:0.0103652458,Pantopsalis_pococki:0.0008888857)96:0.0060777620,Pantopsalis_albipalpis:0.0035006902)88:0.0004949220,Pantopsalis_coronata:0.0000029448)99:0.0341629541,Pantopsalis_snaresensis:0.0720040927)55:0.0015012588)84:0.0119063160,((Mangatangi_parvum:0.0763520893,Triascutum_triascuta:0.0782258751)42:0.0025273772,((Megalopsalis_stewarti:0.0499478516,Neopantopsalis_pentheter:0.0717204591)94:0.0128358443,Megalopsalis_tasmanica:0.0329378185)96:0.0223272477)40:0.0059615957)27:0.0027629238,Ungoliant_turneri:0.0336759007)20:0.0047839715)20:0.0049112013)89:0.0140614335)97:0.0522171500,Thrasychiroides_toryba:0.0397457524)76:0.0071367140,Thrasychirus_gulosus:0.1570533356)69:0.0128006498,(Leiobunum_vittatum:0.1529536361,Phalangium_opilio:0.0798891032)81:0.0169729175)77:0.0358228221,Vibone_vetusta:0.3137752760)76:0.0092336724,Thrasychirus_modestus:0.0000029917)100:0.3995735788,Zalmoxis_pygmaeus:0.8649322172)87:0.1475815363,Siro_rubens:0.3623053070,Aphonopelma_seemanni:0.9559188277);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 21:27:10 2026
+Total CPU time used: 57.292106 seconds (0h:0m:57s)
+Total wall-clock time used: 58.48701692 seconds (0h:0m:58s)
+

@@ -1,0 +1,275 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 32 taxa with 3 partitions and 1898 total sites (38.7678% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	23	466	345	313	124	124	16S.fasta
+   2	DNA	27	670	494	447	187	187	COI.fasta
+   3	DNA	11	762	174	116	578	578	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: GTR+F+I+G4:16S.fasta,TIM+F+I+G4:COI.fasta,HKY+F+G4:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  GTR+F+I+G4        -6520.523   13063.047 + 3.05e-314   13063.628 + 3.23e-314   13108.633 + 1.48e-323
+   2  TIM+F+I+G4       -11872.059   23762.119 + 3.05e-314   23762.391 + 3.23e-314   23802.684 + 1.48e-323
+   3  HKY+F+G4          -2834.989    5681.978 + 3.05e-314    5682.089 + 3.23e-314    5709.794 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  GTR+F+I+G4     1.4917  GTR{0.83128,1.87026,2.12085,0.580836,3.38829}+F{0.352675,0.149851,0.226476,0.270998}+I{0.223065}+G4{1.40771}
+   2  TIM+F+I+G4     1.4074  TIM{5.60118,5.7668,13.5704}+F{0.260108,0.162638,0.189971,0.387282}+I{0.235596}+G4{1.10556}
+   3  HKY+F+G4       0.3411  HKY{1.57887}+F{0.266213,0.200994,0.233175,0.299618}+G4{0.120505}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -21220.4589 (s.e. 467.4558)
+Unconstrained log-likelihood (without tree): -8702.5748
+Number of free parameters (#branches + #model parameters): 86
+Akaike information criterion (AIC) score: 42612.9177
+Corrected Akaike information criterion (AICc) score: 42621.1806
+Bayesian information criterion (BIC) score: 43090.0935
+
+Marginal log-likelihood of the tree: -22484.1544
+Marginal Akaike information criterion (mAIC) score: 45140.3087
+
+Total tree length (sum of branch lengths): 6.3689
+Sum of internal branch lengths: 1.8170 (28.5284% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Hydractinia_echinata' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                          +---Chelophyes_appendiculata
+                                  +-------| (100)
+                                  |       +---Chelophyes_contorta
+                               +--| (72)
+                               |  |         +--Diphyes_bojani
+                               |  |  +------| (100)
+                               |  |  |      |  +---Diphyes_chamissonis
+                               |  |  |      +--| (90)
+                               |  |  |         +--Diphyes_dispar
+                               |  +--| (75)
+                               |     |  +--Eudoxoides_mitra
+                               |     +--| (97)
+                               |        +-----Eudoxoides_spiralis
+                            +--| (90)
+                            |  |                +------Lensia_achilles
+                            |  |             +--| (89)
+                            |  |             |  +--Lensia_cordata
+                            |  |          +--| (53)
+                            |  |          |  +--------Sulculeolaria_quadrivalvis
+                            |  |       +--| (40)
+                            |  |       |  |     +----Lensia_conoidea
+                            |  |       |  |  +--| (54)
+                            |  |       |  |  |  +---Lensia_panikkari
+                            |  |       |  +--| (45)
+                            |  |       |     |  +------Lensia_subtiloides
+                            |  |       |     +--| (77)
+                            |  |       |        +--------Muggiaea_atlantica
+                            |  |    +--| (34)
+                            |  |    |  +---Lensia_leloupi
+                            |  +----| (100)
+                            |       +----Lensia_hotspur
+                         +--| (84)
+                         |  |    +------Lensia_cossack
+                         |  +----| (98)
+                         |       +----------Lensia_fowleri
+                      +--| (86)
+                      |  |          +--Gilia_reticulata
+                      |  |       +--| (63)
+                      |  |       |  |          +---Lensia_exeter
+                      |  |       |  |     +----| (100)
+                      |  |       |  |     |    +-------Lensia_grimaldii
+                      |  |       |  |  +--| (90)
+                      |  |       |  |  |  +-------Lensia_hostile
+                      |  |       |  +--| (94)
+                      |  |       |     +----Muggiaea_bargmannae
+                      |  +-------| (99)
+                      |          +-------------------------Lensia_meteori
+                   +--| (95)
+                   |  |   +------Lensia_havock
+                   |  +---| (98)
+                   |      +---------Lensia_multicristata
+          +--------| (100)
+          |        |   +------------Dimophyes_arctica
+          |        +---| (87)
+          |            +-------------------------Lensia_asymmetrica
+   +------| (100)
+   |      +-----Lensia_campanella
++--| (99)
+|  +------------Rosacea_flaccida
+|
++----Agalma_elegans
+|
++----Hydractinia_echinata
+
+Tree in newick format:
+
+((((((((((Chelophyes_appendiculata:0.0893340236,Chelophyes_contorta:0.0866559251)100:0.1536100732,((Diphyes_bojani:0.0688618573,(Diphyes_chamissonis:0.0817752660,Diphyes_dispar:0.0508798850)90:0.0096631701)100:0.1272961160,(Eudoxoides_mitra:0.0685890109,Eudoxoides_spiralis:0.1221565502)97:0.0365063597)75:0.0202717704)72:0.0569035341,(((((Lensia_achilles:0.1365281878,Lensia_cordata:0.0572703750)89:0.0321657033,Sulculeolaria_quadrivalvis:0.1707012768)53:0.0154603377,((Lensia_conoidea:0.0960520219,Lensia_panikkari:0.0763723460)54:0.0128375204,(Lensia_subtiloides:0.1339689617,Muggiaea_atlantica:0.1628772463)77:0.0376399655)45:0.0172580979)40:0.0308469084,Lensia_leloupi:0.0870552730)34:0.0033673766,Lensia_hotspur:0.0975770667)100:0.0903267895)90:0.0608906923,(Lensia_cossack:0.1283907930,Lensia_fowleri:0.2020494681)98:0.1002770700)84:0.0470386109,((Gilia_reticulata:0.0441063663,(((Lensia_exeter:0.0777767489,Lensia_grimaldii:0.1565416704)100:0.0983792642,Lensia_hostile:0.1619528992)90:0.0420594552,Muggiaea_bargmannae:0.0981287896)94:0.0603871966)63:0.0082728185,Lensia_meteori:0.4845489161)99:0.1537563287)86:0.0362386413,(Lensia_havock:0.1401384026,Lensia_multicristata:0.1885314732)98:0.0730119639)95:0.0564053819,(Dimophyes_arctica:0.2450464286,Lensia_asymmetrica:0.4769247356)87:0.0834694457)100:0.1768079233,Lensia_campanella:0.1158098787)100:0.1264342558,Rosacea_flaccida:0.2384093226)99:0.0493776554,Agalma_elegans:0.0995695837,Hydractinia_echinata:0.1074054435);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -21220.470300
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                          +---Chelophyes_appendiculata
+                                  +-------| (100)
+                                  |       +---Chelophyes_contorta
+                               +--| (72)
+                               |  |         +--Diphyes_bojani
+                               |  |  +------| (100)
+                               |  |  |      |  +---Diphyes_chamissonis
+                               |  |  |      +--| (90)
+                               |  |  |         +--Diphyes_dispar
+                               |  +--| (75)
+                               |     |  +--Eudoxoides_mitra
+                               |     +--| (97)
+                               |        +-----Eudoxoides_spiralis
+                            +--| (90)
+                            |  |                +------Lensia_achilles
+                            |  |             +--| (89)
+                            |  |             |  +--Lensia_cordata
+                            |  |          +--| (53)
+                            |  |          |  +--------Sulculeolaria_quadrivalvis
+                            |  |       +--| (40)
+                            |  |       |  |     +----Lensia_conoidea
+                            |  |       |  |  +--| (54)
+                            |  |       |  |  |  +---Lensia_panikkari
+                            |  |       |  +--| (45)
+                            |  |       |     |  +------Lensia_subtiloides
+                            |  |       |     +--| (77)
+                            |  |       |        +--------Muggiaea_atlantica
+                            |  |    +--| (46)
+                            |  |    |  +----Lensia_hotspur
+                            |  +----| (100)
+                            |       +---Lensia_leloupi
+                         +--| (84)
+                         |  |    +------Lensia_cossack
+                         |  +----| (98)
+                         |       +----------Lensia_fowleri
+                      +--| (86)
+                      |  |          +--Gilia_reticulata
+                      |  |       +--| (63)
+                      |  |       |  |          +---Lensia_exeter
+                      |  |       |  |     +----| (100)
+                      |  |       |  |     |    +-------Lensia_grimaldii
+                      |  |       |  |  +--| (90)
+                      |  |       |  |  |  +-------Lensia_hostile
+                      |  |       |  +--| (94)
+                      |  |       |     +----Muggiaea_bargmannae
+                      |  +-------| (99)
+                      |          +-------------------------Lensia_meteori
+                   +--| (95)
+                   |  |   +------Lensia_havock
+                   |  +---| (98)
+                   |      +---------Lensia_multicristata
+          +--------| (100)
+          |        |   +------------Dimophyes_arctica
+          |        +---| (87)
+          |            +-------------------------Lensia_asymmetrica
+   +------| (100)
+   |      +-----Lensia_campanella
++--| (99)
+|  +------------Rosacea_flaccida
+|
++----Agalma_elegans
+|
++----Hydractinia_echinata
+
+
+Consensus tree in newick format: 
+
+((((((((((Chelophyes_appendiculata:0.0893409703,Chelophyes_contorta:0.0866051114)100:0.1536805015,((Diphyes_bojani:0.0688634027,(Diphyes_chamissonis:0.0817665373,Diphyes_dispar:0.0508594412)90:0.0096574465)100:0.1271717943,(Eudoxoides_mitra:0.0686049014,Eudoxoides_spiralis:0.1220991288)97:0.0365474317)75:0.0202426555)72:0.0568355257,(((((Lensia_achilles:0.1365759312,Lensia_cordata:0.0572131889)89:0.0321034376,Sulculeolaria_quadrivalvis:0.1707057299)53:0.0154437520,((Lensia_conoidea:0.0960712487,Lensia_panikkari:0.0763586931)54:0.0127640454,(Lensia_subtiloides:0.1339214189,Muggiaea_atlantica:0.1628421041)77:0.0376637038)45:0.0173743308)40:0.0324720496,Lensia_hotspur:0.0980772018)46:0.0000020858,Lensia_leloupi:0.0864367609)100:0.0917430662)90:0.0611342086,(Lensia_cossack:0.1284038613,Lensia_fowleri:0.2019352067)98:0.1000702127)84:0.0470576607,((Gilia_reticulata:0.0441966292,(((Lensia_exeter:0.0777393787,Lensia_grimaldii:0.1565112914)100:0.0984039456,Lensia_hostile:0.1618906972)90:0.0420298108,Muggiaea_bargmannae:0.0981048059)94:0.0602955948)63:0.0085175218,Lensia_meteori:0.4843816966)99:0.1534561250)86:0.0362045375,(Lensia_havock:0.1401023715,Lensia_multicristata:0.1885038695)98:0.0730185574)95:0.0563576766,(Dimophyes_arctica:0.2451260487,Lensia_asymmetrica:0.4767062073)87:0.0832551003)100:0.1768245938,Lensia_campanella:0.1158029113)100:0.1263946128,Rosacea_flaccida:0.2383625158)99:0.0493744811,Agalma_elegans:0.0995632452,Hydractinia_echinata:0.1073854193);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 18:13:02 2026
+Total CPU time used: 26.940763 seconds (0h:0m:26s)
+Total wall-clock time used: 27.446908 seconds (0h:0m:27s)
+

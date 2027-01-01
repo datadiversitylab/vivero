@@ -1,0 +1,432 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 69 taxa with 6 partitions and 4441 total sites (50.6121% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	49	514	304	228	231	231	16S.fasta
+   2	DNA	27	1860	226	53	1511	1511	18S.fasta
+   3	DNA	12	562	82	16	439	439	28S.fasta
+   4	DNA	66	790	380	279	455	455	COI.fasta
+   5	DNA	39	328	113	58	238	238	H3.fasta
+   6	DNA	11	387	167	116	195	195	ND1.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: GTR+F+I+G4:16S.fasta,TNe+R2:18S.fasta,HKY+G4:28S.fasta,GTR+F+I+R4:COI.fasta,TPM2u+I+G4:H3.fasta,HKY+F+G4:ND1.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  GTR+F+I+G4        -6731.680   13485.360 + 3.01e-314   13485.886 + 3.23e-314   13532.025 + 1.48e-323
+   2  TNe+R2            -4953.652    9917.304 + 3.01e-314    9917.337 + 3.23e-314    9944.946 + 1.48e-323
+   3  HKY+G4            -1566.419    3138.838 + 3.01e-314    3138.881 + 3.23e-314    3151.833 + 1.48e-323
+   4  GTR+F+I+R4       -13188.239   26408.478 + 3.01e-314   26409.181 + 3.23e-314   26483.230 + 1.48e-323
+   5  TPM2u+I+G4        -1947.513    3905.027 + 3.01e-314    3905.213 + 3.23e-314    3923.992 + 1.48e-323
+   6  HKY+F+G4          -2306.820    4625.640 + 3.01e-314    4625.861 + 3.23e-314    4649.390 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  GTR+F+I+G4     0.9723  GTR{0.550167,5.4124,2.20846,0.31134,4.02709}+F{0.355993,0.107344,0.168754,0.367909}+I{0.27356}+G4{0.478642}
+   2  TNe+R2         0.0778  TNe{1.80873,2.92554}+FQ+R2{0.968286,0.622843,0.0317143,12.5152}
+   3  HKY+F+G4       0.1147  HKY{2.35389}+F{0.252331,0.238402,0.289634,0.219633}+G4{0.30693}
+   4  GTR+F+I+R4     1.5726  GTR{0.514605,9.22601,7.14384,0.668417,31.146}+F{0.280796,0.178962,0.194378,0.345864}+I{0.51844}+R4{0.139601,0.128609,0.112222,1.06005,0.163346,2.51076,0.0663911,6.82264}
+   5  TPM2u+F+I+G4   0.2881  TPM2u{3.23894,7.57133}+F{0.218298,0.366478,0.250861,0.164362}+I{0.566371}+G4{0.452596}
+   6  HKY+F+G4       6.1893  HKY{16.1479}+F{0.268806,0.161861,0.187401,0.381932}+G4{0.159769}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -30664.0876 (s.e. 822.9326)
+Unconstrained log-likelihood (without tree): -17005.6100
+Number of free parameters (#branches + #model parameters): 186
+Akaike information criterion (AIC) score: 61700.1751
+Corrected Akaike information criterion (AICc) score: 61716.5277
+Bayesian information criterion (BIC) score: 62890.3212
+
+Marginal log-likelihood of the tree: -35727.9944
+Marginal Akaike information criterion (mAIC) score: 71827.9887
+
+Total tree length (sum of branch lengths): 7.2357
+Sum of internal branch lengths: 1.5847 (21.9006% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Palaemon_macrodactylus' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+           +--Euphausia_americana
+        +--| (97)
+        |  +--Euphausia_recurva
+     +--| (75)
+     |  |     +--Euphausia_brevis
+     |  |  +--| (89)
+     |  |  |  +--Euphausia_diomedeae
+     |  +--| (73)
+     |     |                    +--Euphausia_frigida
+     |     |                 +--| (100)
+     |     |                 |  |  +--Euphausia_lucens
+     |     |                 |  +--| (100)
+     |     |                 |     +**Euphausia_vallentini
+     |     |              +--| (62)
+     |     |              |  |     +--Euphausia_superba
+     |     |              |  |  +--| (98)
+     |     |              |  |  |  +--Euphausia_crystallorophias
+     |     |              |  +--| (64)
+     |     |              |     +----Euphausia_lamelligera
+     |     |           +--| (66)
+     |     |           |  +--Euphausia_pacifica
+     |     |        +--| (56)
+     |     |        |  |                          +--Hansarsia_atlantica
+     |     |        |  |                       +--| (69)
+     |     |        |  |                       |  |     +--Hansarsia_tenella
+     |     |        |  |                       |  |  +--| (100)
+     |     |        |  |                       |  |  |  +--Hansarsia_microps
+     |     |        |  |                       |  +--| (71)
+     |     |        |  |                       |     |   +**Pseudeuphausia_latifrons
+     |     |        |  |                       |     +---| (100)
+     |     |        |  |                       |         +--Pseudeuphausia_sinica
+     |     |        |  |                    +--| (68)
+     |     |        |  |                    |  +--Hansarsia_gracilis
+     |     |        |  |                 +--| (85)
+     |     |        |  |                 |  |  +--Hansarsia_megalops
+     |     |        |  |                 |  +--| (99)
+     |     |        |  |                 |     +--Hansarsia_difficilis
+     |     |        |  |              +--| (55)
+     |     |        |  |              |  |           +--Thysanoessa_gregaria
+     |     |        |  |              |  |        +--| (98)
+     |     |        |  |              |  |        |  +--Thysanoessa_macrura
+     |     |        |  |              |  |     +--| (99)
+     |     |        |  |              |  |     |  +--Thysanoessa_vicina
+     |     |        |  |              |  |  +--| (94)
+     |     |        |  |              |  |  |  |     +--Thysanoessa_inermis
+     |     |        |  |              |  |  |  |  +--| (68)
+     |     |        |  |              |  |  |  |  |  +--Thysanoessa_raschii
+     |     |        |  |              |  |  |  +--| (68)
+     |     |        |  |              |  |  |     +--Thysanoessa_spinifera
+     |     |        |  |              |  +--| (99)
+     |     |        |  |              |     |  +--Thysanoessa_longicaudata
+     |     |        |  |              |     +--| (99)
+     |     |        |  |              |        |  +**Thysanoessa_longipes
+     |     |        |  |              |        +--| (100)
+     |     |        |  |              |           +--Thysanoessa_inspinata
+     |     |        |  |           +--| (77)
+     |     |        |  |           |  +--Tessarabrachion_oculatum
+     |     |        |  |        +--| (84)
+     |     |        |  |        |  |        +--Stylocheiron_abbreviatum
+     |     |        |  |        |  |     +--| (73)
+     |     |        |  |        |  |     |  +--Stylocheiron_robustum
+     |     |        |  |        |  |  +--| (97)
+     |     |        |  |        |  |  |  +--Stylocheiron_maximum
+     |     |        |  |        |  +--| (100)
+     |     |        |  |        |     |           +--Stylocheiron_affine
+     |     |        |  |        |     |        +--| (100)
+     |     |        |  |        |     |        |  +--Stylocheiron_suhmii
+     |     |        |  |        |     |     +--| (99)
+     |     |        |  |        |     |     |  +--Stylocheiron_longicorne
+     |     |        |  |        |     |  +--| (83)
+     |     |        |  |        |     |  |  +--Stylocheiron_elongatum
+     |     |        |  |        |     +--| (62)
+     |     |        |  |        |        +--Stylocheiron_carinatum
+     |     |        |  |     +--| (84)
+     |     |        |  |     |  |  +--Meganyctiphanes_norvegica
+     |     |        |  |     |  +--| (79)
+     |     |        |  |     |     |     +--Nyctiphanes_australis
+     |     |        |  |     |     |  +--| (98)
+     |     |        |  |     |     |  |  +--Nyctiphanes_simplex
+     |     |        |  |     |     +--| (100)
+     |     |        |  |     |        |  +--Nyctiphanes_capensis
+     |     |        |  |     |        +--| (98)
+     |     |        |  |     |           +--Nyctiphanes_couchii
+     |     |        |  |  +--| (82)
+     |     |        |  |  |  |        +--Nematobrachion_boopis
+     |     |        |  |  |  |     +--| (100)
+     |     |        |  |  |  |     |  |  +--Nematobrachion_flexipes
+     |     |        |  |  |  |     |  +--| (99)
+     |     |        |  |  |  |     |     +--Nematobrachion_sexspinosum
+     |     |        |  |  |  |  +--| (95)
+     |     |        |  |  |  |  |  |        +--Thysanopoda_aequalis
+     |     |        |  |  |  |  |  |     +--| (100)
+     |     |        |  |  |  |  |  |     |  +--Thysanopoda_obtusifrons
+     |     |        |  |  |  |  |  |  +--| (85)
+     |     |        |  |  |  |  |  |  |  |  +--Thysanopoda_monacantha
+     |     |        |  |  |  |  |  |  |  +--| (99)
+     |     |        |  |  |  |  |  |  |     +--Thysanopoda_pectinata
+     |     |        |  |  |  |  |  +--| (70)
+     |     |        |  |  |  |  |     |  +--Thysanopoda_cristata
+     |     |        |  |  |  |  |     +--| (89)
+     |     |        |  |  |  |  |        +--Thysanopoda_orientalis
+     |     |        |  |  |  +--| (92)
+     |     |        |  |  |     +--Thysanopoda_cornuta
+     |     |        |  +--| (83)
+     |     |        |     +------Bentheuphausia_amblyops
+     |     |     +--| (82)
+     |     |     |  |        +--Euphausia_hemigibba
+     |     |     |  |     +--| (100)
+     |     |     |  |     |  +--Euphausia_pseudogibba
+     |     |     |  |  +--| (72)
+     |     |     |  |  |  |  +--Euphausia_tenera
+     |     |     |  |  |  +--| (69)
+     |     |     |  |  |     +--------Thysanopoda_tricuspidata
+     |     |     |  +--| (53)
+     |     |     |     |     +--Euphausia_distinguenda
+     |     |     |     |  +--| (100)
+     |     |     |     |  |  +--Euphausia_sibogae
+     |     |     |     +--| (71)
+     |     |     |        +--Euphausia_triacantha
+     |     |  +--| (82)
+     |     |  |  +--Euphausia_mucronata
+     |     +--| (86)
+     |        |        +**Euphausia_gibboides
+     |        |     +--| (100)
+     |        |     |  +--Thysanopoda_acutifrons
+     |        |  +--| (95)
+     |        |  |  +--Euphausia_sanzoi
+     |        +--| (90)
+     |           |  +--Euphausia_longirostris
+     |           +--| (93)
+     |              +--Euphausia_similis
++----| (99)
+|    +--Euphausia_mutica
+|
++--Euphausia_eximia
+|
++-----------------------------------------------------------Palaemon_macrodactylus
+
+Tree in newick format:
+
+((((Euphausia_americana:0.0254278006,Euphausia_recurva:0.0172379923)97:0.0097127280,((Euphausia_brevis:0.0857437266,Euphausia_diomedeae:0.0235913065)89:0.0114499174,(((((((Euphausia_frigida:0.0374724217,(Euphausia_lucens:0.0047610626,Euphausia_vallentini:0.0000020382)100:0.0291023935)100:0.0792341661,((Euphausia_superba:0.0416618553,Euphausia_crystallorophias:0.0862483756)98:0.0117975682,Euphausia_lamelligera:0.1733997473)64:0.0097609500)62:0.0073443323,Euphausia_pacifica:0.0600674559)66:0.0238489220,(((((((((Hansarsia_atlantica:0.0512491451,((Hansarsia_tenella:0.0043274460,Hansarsia_microps:0.0091879733)100:0.0229591880,(Pseudeuphausia_latifrons:0.0000024809,Pseudeuphausia_sinica:0.0008780321)100:0.1505241779)71:0.0212728294)69:0.0107225549,Hansarsia_gracilis:0.0796418157)68:0.0157675055,(Hansarsia_megalops:0.0208654944,Hansarsia_difficilis:0.0337761955)99:0.0174048215)85:0.0159109574,((((Thysanoessa_gregaria:0.0725226777,Thysanoessa_macrura:0.0438964064)98:0.0099533505,Thysanoessa_vicina:0.0704891790)99:0.0255982112,((Thysanoessa_inermis:0.0141323255,Thysanoessa_raschii:0.0315752028)68:0.0086209859,Thysanoessa_spinifera:0.0323987104)68:0.0078436585)94:0.0102841170,(Thysanoessa_longicaudata:0.0575388102,(Thysanoessa_longipes:0.0000029579,Thysanoessa_inspinata:0.0011869169)100:0.0268915707)99:0.0130287820)99:0.0251805877)55:0.0049458663,Tessarabrachion_oculatum:0.0551506699)77:0.0063614551,(((Stylocheiron_abbreviatum:0.0804182794,Stylocheiron_robustum:0.0717938422)73:0.0106444563,Stylocheiron_maximum:0.0783144516)97:0.0418907467,((((Stylocheiron_affine:0.0519888658,Stylocheiron_suhmii:0.0623436814)100:0.0574822428,Stylocheiron_longicorne:0.0761366596)99:0.0232788939,Stylocheiron_elongatum:0.1129045987)83:0.0149422251,Stylocheiron_carinatum:0.1192145348)62:0.0062725886)100:0.0308741329)84:0.0119466457,(Meganyctiphanes_norvegica:0.0709261559,((Nyctiphanes_australis:0.0482867569,Nyctiphanes_simplex:0.0396087116)98:0.0044844309,(Nyctiphanes_capensis:0.0171574088,Nyctiphanes_couchii:0.0041961682)98:0.0093749605)100:0.0417799768)79:0.0091169546)84:0.0113573313,(((Nematobrachion_boopis:0.0551955348,(Nematobrachion_flexipes:0.0471283792,Nematobrachion_sexspinosum:0.0292143098)99:0.0167869635)100:0.0359616548,(((Thysanopoda_aequalis:0.0480089102,Thysanopoda_obtusifrons:0.0240486285)100:0.0326947579,(Thysanopoda_monacantha:0.0963152645,Thysanopoda_pectinata:0.0512894458)99:0.0272027590)85:0.0112016636,(Thysanopoda_cristata:0.0985847592,Thysanopoda_orientalis:0.0719744425)89:0.0177056164)70:0.0045727676)95:0.0157006061,Thysanopoda_cornuta:0.1044046840)92:0.0050775766)82:0.0053835200,Bentheuphausia_amblyops:0.2374850467)83:0.0369728428)56:0.0050431071,(((Euphausia_hemigibba:0.0195490592,Euphausia_pseudogibba:0.0375369204)100:0.0482210099,(Euphausia_tenera:0.0720045438,Thysanopoda_tricuspidata:0.3253191171)69:0.0298454551)72:0.0253377963,((Euphausia_distinguenda:0.0474497255,Euphausia_sibogae:0.0063503499)100:0.0772371606,Euphausia_triacantha:0.0290725219)71:0.0112019209)53:0.0084470988)82:0.0121929742,Euphausia_mucronata:0.1241383339)82:0.0091172770,(((Euphausia_gibboides:0.0000025512,Thysanopoda_acutifrons:0.0009034626)100:0.0305290425,Euphausia_sanzoi:0.0575917752)95:0.0088162668,(Euphausia_longirostris:0.0322953132,Euphausia_similis:0.0470620489)93:0.0039276928)90:0.0080938979)86:0.0274939000)73:0.0060323370)75:0.0178031738,Euphausia_mutica:0.0250722506)99:0.1970965095,Euphausia_eximia:0.0057267678,Palaemon_macrodactylus:1.9896083298);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -30664.087070
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+           +--Euphausia_americana
+        +--| (97)
+        |  +--Euphausia_recurva
+     +--| (75)
+     |  |     +--Euphausia_brevis
+     |  |  +--| (89)
+     |  |  |  +--Euphausia_diomedeae
+     |  +--| (73)
+     |     |                    +--Euphausia_frigida
+     |     |                 +--| (100)
+     |     |                 |  |  +--Euphausia_lucens
+     |     |                 |  +--| (100)
+     |     |                 |     +--Euphausia_vallentini
+     |     |              +--| (62)
+     |     |              |  |     +--Euphausia_superba
+     |     |              |  |  +--| (98)
+     |     |              |  |  |  +--Euphausia_crystallorophias
+     |     |              |  +--| (64)
+     |     |              |     +----Euphausia_lamelligera
+     |     |           +--| (66)
+     |     |           |  +--Euphausia_pacifica
+     |     |        +--| (56)
+     |     |        |  |                          +--Hansarsia_atlantica
+     |     |        |  |                       +--| (69)
+     |     |        |  |                       |  |     +--Hansarsia_tenella
+     |     |        |  |                       |  |  +--| (100)
+     |     |        |  |                       |  |  |  +--Hansarsia_microps
+     |     |        |  |                       |  +--| (71)
+     |     |        |  |                       |     |   +--Pseudeuphausia_latifrons
+     |     |        |  |                       |     +---| (100)
+     |     |        |  |                       |         +--Pseudeuphausia_sinica
+     |     |        |  |                    +--| (68)
+     |     |        |  |                    |  +--Hansarsia_gracilis
+     |     |        |  |                 +--| (85)
+     |     |        |  |                 |  |  +--Hansarsia_megalops
+     |     |        |  |                 |  +--| (99)
+     |     |        |  |                 |     +--Hansarsia_difficilis
+     |     |        |  |              +--| (55)
+     |     |        |  |              |  |           +--Thysanoessa_gregaria
+     |     |        |  |              |  |        +--| (98)
+     |     |        |  |              |  |        |  +--Thysanoessa_macrura
+     |     |        |  |              |  |     +--| (99)
+     |     |        |  |              |  |     |  +--Thysanoessa_vicina
+     |     |        |  |              |  |  +--| (94)
+     |     |        |  |              |  |  |  |     +--Thysanoessa_inermis
+     |     |        |  |              |  |  |  |  +--| (68)
+     |     |        |  |              |  |  |  |  |  +--Thysanoessa_raschii
+     |     |        |  |              |  |  |  +--| (68)
+     |     |        |  |              |  |  |     +--Thysanoessa_spinifera
+     |     |        |  |              |  +--| (99)
+     |     |        |  |              |     |  +--Thysanoessa_longicaudata
+     |     |        |  |              |     +--| (99)
+     |     |        |  |              |        |  +--Thysanoessa_longipes
+     |     |        |  |              |        +--| (100)
+     |     |        |  |              |           +--Thysanoessa_inspinata
+     |     |        |  |           +--| (77)
+     |     |        |  |           |  +--Tessarabrachion_oculatum
+     |     |        |  |        +--| (84)
+     |     |        |  |        |  |        +--Stylocheiron_abbreviatum
+     |     |        |  |        |  |     +--| (73)
+     |     |        |  |        |  |     |  +--Stylocheiron_robustum
+     |     |        |  |        |  |  +--| (97)
+     |     |        |  |        |  |  |  +--Stylocheiron_maximum
+     |     |        |  |        |  +--| (100)
+     |     |        |  |        |     |           +--Stylocheiron_affine
+     |     |        |  |        |     |        +--| (100)
+     |     |        |  |        |     |        |  +--Stylocheiron_suhmii
+     |     |        |  |        |     |     +--| (99)
+     |     |        |  |        |     |     |  +--Stylocheiron_longicorne
+     |     |        |  |        |     |  +--| (83)
+     |     |        |  |        |     |  |  +--Stylocheiron_elongatum
+     |     |        |  |        |     +--| (62)
+     |     |        |  |        |        +--Stylocheiron_carinatum
+     |     |        |  |     +--| (84)
+     |     |        |  |     |  |  +--Meganyctiphanes_norvegica
+     |     |        |  |     |  +--| (79)
+     |     |        |  |     |     |     +--Nyctiphanes_australis
+     |     |        |  |     |     |  +--| (98)
+     |     |        |  |     |     |  |  +--Nyctiphanes_simplex
+     |     |        |  |     |     +--| (100)
+     |     |        |  |     |        |  +--Nyctiphanes_capensis
+     |     |        |  |     |        +--| (98)
+     |     |        |  |     |           +--Nyctiphanes_couchii
+     |     |        |  |  +--| (82)
+     |     |        |  |  |  |        +--Nematobrachion_boopis
+     |     |        |  |  |  |     +--| (100)
+     |     |        |  |  |  |     |  |  +--Nematobrachion_flexipes
+     |     |        |  |  |  |     |  +--| (99)
+     |     |        |  |  |  |     |     +--Nematobrachion_sexspinosum
+     |     |        |  |  |  |  +--| (95)
+     |     |        |  |  |  |  |  |        +--Thysanopoda_aequalis
+     |     |        |  |  |  |  |  |     +--| (100)
+     |     |        |  |  |  |  |  |     |  +--Thysanopoda_obtusifrons
+     |     |        |  |  |  |  |  |  +--| (85)
+     |     |        |  |  |  |  |  |  |  |  +--Thysanopoda_monacantha
+     |     |        |  |  |  |  |  |  |  +--| (99)
+     |     |        |  |  |  |  |  |  |     +--Thysanopoda_pectinata
+     |     |        |  |  |  |  |  +--| (70)
+     |     |        |  |  |  |  |     |  +--Thysanopoda_cristata
+     |     |        |  |  |  |  |     +--| (89)
+     |     |        |  |  |  |  |        +--Thysanopoda_orientalis
+     |     |        |  |  |  +--| (92)
+     |     |        |  |  |     +--Thysanopoda_cornuta
+     |     |        |  +--| (83)
+     |     |        |     +------Bentheuphausia_amblyops
+     |     |     +--| (82)
+     |     |     |  |        +--Euphausia_hemigibba
+     |     |     |  |     +--| (100)
+     |     |     |  |     |  +--Euphausia_pseudogibba
+     |     |     |  |  +--| (72)
+     |     |     |  |  |  |  +--Euphausia_tenera
+     |     |     |  |  |  +--| (69)
+     |     |     |  |  |     +--------Thysanopoda_tricuspidata
+     |     |     |  +--| (53)
+     |     |     |     |     +--Euphausia_distinguenda
+     |     |     |     |  +--| (100)
+     |     |     |     |  |  +--Euphausia_sibogae
+     |     |     |     +--| (71)
+     |     |     |        +--Euphausia_triacantha
+     |     |  +--| (82)
+     |     |  |  +--Euphausia_mucronata
+     |     +--| (86)
+     |        |        +--Euphausia_gibboides
+     |        |     +--| (100)
+     |        |     |  +--Thysanopoda_acutifrons
+     |        |  +--| (95)
+     |        |  |  +--Euphausia_sanzoi
+     |        +--| (90)
+     |           |  +--Euphausia_longirostris
+     |           +--| (93)
+     |              +--Euphausia_similis
++----| (99)
+|    +--Euphausia_mutica
+|
++--Euphausia_eximia
+|
++-----------------------------------------------------------Palaemon_macrodactylus
+
+
+Consensus tree in newick format: 
+
+((((Euphausia_americana:0.0254261952,Euphausia_recurva:0.0172348541)97:0.0097047451,((Euphausia_brevis:0.0857274531,Euphausia_diomedeae:0.0235867581)89:0.0114569149,(((((((Euphausia_frigida:0.0374780678,(Euphausia_lucens:0.0047590031,Euphausia_vallentini:0.0000023118)100:0.0290843378)100:0.0792332697,((Euphausia_superba:0.0416529311,Euphausia_crystallorophias:0.0862292055)98:0.0118028069,Euphausia_lamelligera:0.1733486764)64:0.0097547681)62:0.0073461441,Euphausia_pacifica:0.0600593036)66:0.0238518526,(((((((((Hansarsia_atlantica:0.0512258870,((Hansarsia_tenella:0.0043237760,Hansarsia_microps:0.0091889823)100:0.0229778759,(Pseudeuphausia_latifrons:0.0000026174,Pseudeuphausia_sinica:0.0008774317)100:0.1504724912)71:0.0212451176)69:0.0107389634,Hansarsia_gracilis:0.0796299091)68:0.0157476898,(Hansarsia_megalops:0.0208645257,Hansarsia_difficilis:0.0337628417)99:0.0173975365)85:0.0159100851,((((Thysanoessa_gregaria:0.0724968991,Thysanoessa_macrura:0.0438830040)98:0.0099515289,Thysanoessa_vicina:0.0704618710)99:0.0255995364,((Thysanoessa_inermis:0.0141299977,Thysanoessa_raschii:0.0315644046)68:0.0086171635,Thysanoessa_spinifera:0.0323898649)68:0.0078420802)94:0.0102776286,(Thysanoessa_longicaudata:0.0575174888,(Thysanoessa_longipes:0.0000025211,Thysanoessa_inspinata:0.0011867730)100:0.0268836519)99:0.0130354486)99:0.0251720342)55:0.0049427173,Tessarabrachion_oculatum:0.0551361813)77:0.0063577363,(((Stylocheiron_abbreviatum:0.0803931223,Stylocheiron_robustum:0.0717691968)73:0.0106420864,Stylocheiron_maximum:0.0782930260)97:0.0418699025,((((Stylocheiron_affine:0.0519742273,Stylocheiron_suhmii:0.0623249990)100:0.0574598184,Stylocheiron_longicorne:0.0761205716)99:0.0232761840,Stylocheiron_elongatum:0.1128749201)83:0.0149402842,Stylocheiron_carinatum:0.1191850315)62:0.0062748058)100:0.0308818742)84:0.0119291377,(Meganyctiphanes_norvegica:0.0709129581,((Nyctiphanes_australis:0.0482737872,Nyctiphanes_simplex:0.0395990049)98:0.0044862763,(Nyctiphanes_capensis:0.0171526352,Nyctiphanes_couchii:0.0041947404)98:0.0093702030)100:0.0417735050)79:0.0091197938)84:0.0113497648,(((Nematobrachion_boopis:0.0552014646,(Nematobrachion_flexipes:0.0471191241,Nematobrachion_sexspinosum:0.0292073922)99:0.0167691223)100:0.0359594861,(((Thysanopoda_aequalis:0.0480002651,Thysanopoda_obtusifrons:0.0240423935)100:0.0326907123,(Thysanopoda_monacantha:0.0962798400,Thysanopoda_pectinata:0.0512781858)99:0.0271936894)85:0.0111964119,(Thysanopoda_cristata:0.0985525240,Thysanopoda_orientalis:0.0719460097)89:0.0177380456)70:0.0045732397)95:0.0156931670,Thysanopoda_cornuta:0.1043544620)92:0.0050607235)82:0.0055405341,Bentheuphausia_amblyops:0.2373204010)83:0.0368561360)56:0.0050391142,(((Euphausia_hemigibba:0.0195479753,Euphausia_pseudogibba:0.0375306864)100:0.0482016322,(Euphausia_tenera:0.0719230895,Thysanopoda_tricuspidata:0.3252351660)69:0.0299401139)72:0.0253373555,((Euphausia_distinguenda:0.0474537842,Euphausia_sibogae:0.0063464782)100:0.0772276045,Euphausia_triacantha:0.0290519961)71:0.0112186204)53:0.0084387577)82:0.0121783072,Euphausia_mucronata:0.1241145299)82:0.0091265949,(((Euphausia_gibboides:0.0000021595,Thysanopoda_acutifrons:0.0009026179)100:0.0305271343,Euphausia_sanzoi:0.0575776622)95:0.0088148370,(Euphausia_longirostris:0.0322884036,Euphausia_similis:0.0470539592)93:0.0039320641)90:0.0080915961)86:0.0274964102)73:0.0060316910)75:0.0179520514,Euphausia_mutica:0.0250049157)99:0.1969220595,Euphausia_eximia:0.0057369288,Palaemon_macrodactylus:1.9894947860);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 18:39:09 2026
+Total CPU time used: 129.684691 seconds (0h:2m:9s)
+Total wall-clock time used: 131.9627659 seconds (0h:2m:11s)
+

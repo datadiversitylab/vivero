@@ -1,0 +1,416 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 65 taxa with 6 partitions and 3275 total sites (25.6324% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	30	322	230	196	90	90	12S.fasta
+   2	DNA	43	395	254	201	160	160	16S.fasta
+   3	DNA	35	1019	114	84	918	918	28S.fasta
+   4	DNA	63	582	292	233	318	318	COI.fasta
+   5	DNA	62	295	96	65	205	205	H3.fasta
+   6	DNA	62	662	350	231	293	293	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: GTR+F+I+G4:12S.fasta,TVM+F+I+G4:16S.fasta,TN+F+I+G4:28S.fasta,GTR+F+I+R4:COI.fasta,TN+G4:H3.fasta,TIM2+F+R4:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  GTR+F+I+G4        -4705.894    9433.788 + 3.01e-314    9434.640 + 3.23e-314    9475.308 + 1.48e-323
+   2  TVM+F+I+G4        -6938.960   13897.920 + 3.01e-314   13898.493 + 3.23e-314   13937.709 + 1.48e-323
+   3  TN+F+I+G4         -2595.062    5206.124 + 3.01e-314    5206.267 + 3.23e-314    5245.537 + 1.48e-323
+   4  GTR+F+I+R4       -12572.719   25177.439 + 3.01e-314   25178.401 + 3.23e-314   25247.302 + 1.48e-323
+   5  TN+G4             -1881.003    3770.006 + 3.01e-314    3770.144 + 3.23e-314    3784.754 + 1.48e-323
+   6  TIM2+F+R4         -9011.981   18049.962 + 3.01e-314   18050.524 + 3.23e-314   18108.400 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  GTR+F+I+G4     0.7562  GTR{0.908609,3.6562,2.24829,0.921648,7.09799}+F{0.353864,0.160665,0.192119,0.293352}+I{0.193072}+G4{0.794217}
+   2  TVM+F+I+G4     0.6726  TVM{1.29234,4.16611,2.39321,0.722214}+F{0.304345,0.154041,0.226602,0.315012}+I{0.3521}+G4{0.708307}
+   3  TN+F+I+G4      0.0271  TN{1.70911,13.3452}+F{0.199657,0.285786,0.347733,0.166824}+I{0.7544}+G4{0.702581}
+   4  GTR+F+I+R4     4.2423  GTR{0.989169,33.4248,2.20885,6.34456,100}+F{0.239978,0.159749,0.220587,0.379685}+I{0.523847}+R4{0.135913,0.0323727,0.0897784,0.249597,0.0957841,1.07633,0.154677,5.62524}
+   5  TN+F+G4        0.0745  TN{3.43461,9.95516}+F{0.219222,0.300071,0.26884,0.211867}+G4{0.191847}
+   6  TIM2+F+R4      0.3735  TIM2{1.34396,1.46046,1.9938}+F{0.182886,0.291615,0.312788,0.212712}+R4{0.668301,0.0866174,0.188331,0.960155,0.0816453,3.39581,0.0617229,7.84207}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -37680.3942 (s.e. 980.8691)
+Unconstrained log-likelihood (without tree): -13226.9328
+Number of free parameters (#branches + #model parameters): 191
+Akaike information criterion (AIC) score: 75742.7884
+Corrected Akaike information criterion (AICc) score: 75766.5782
+Bayesian information criterion (BIC) score: 76906.7563
+
+Marginal log-likelihood of the tree: -40758.2129
+Marginal Akaike information criterion (mAIC) score: 81898.4259
+
+Total tree length (sum of branch lengths): 19.6728
+Sum of internal branch lengths: 5.2093 (26.4795% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Aplysia_juliana' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                        +----Alionchis_jailoloensis
+                     +--| (92)
+                     |  |                    +--Wallaconchis_achleitneri
+                     |  |                 +--| (100)
+                     |  |                 |  +--Wallaconchis_nangkauriensis
+                     |  |              +--| (100)
+                     |  |              |  +--Wallaconchis_ater
+                     |  |           +--| (98)
+                     |  |           |  |  +--Wallaconchis_graniferus
+                     |  |           |  +--| (99)
+                     |  |           |     +--Wallaconchis_uncinus
+                     |  |        +--| (100)
+                     |  |        |  |  +--Wallaconchis_gracilis
+                     |  |        |  +--| (99)
+                     |  |        |     +--Wallaconchis_sinanui
+                     |  |     +--| (93)
+                     |  |     |  +--Wallaconchis_buetschlii
+                     |  |  +--| (83)
+                     |  |  |  +-------------Angustipes_erinaceus
+                     |  +--| (98)
+                     |     |   +--Wallaconchis_comendadori
+                     |     +---| (100)
+                     |         +--Wallaconchis_melanesiensis
+                  +--| (95)
+                  |  |        +--Paromoionchis_boholensis
+                  |  |     +--| (100)
+                  |  |     |  +--Paromoionchis_daemelii
+                  |  |  +--| (96)
+                  |  |  |  |  +--Paromoionchis_goslineri
+                  |  |  |  +--| (100)
+                  |  |  |     +--Paromoionchis_penangensis
+                  |  +--| (100)
+                  |     +--Paromoionchis_tumidus
+               +--| (84)
+               |  |  +--Laspionchis_boucheti
+               |  +--| (97)
+               |     +--Laspionchis_bourkei
+            +--| (98)
+            |  |     +--Peronia_peronii
+            |  |  +--| (100)
+            |  |  |  +--Peronia_okinawensis
+            |  +--| (69)
+            |     |           +--Peronia_verruculata
+            |     |        +--| (99)
+            |     |        |  |  +--Peronia_griffithsi
+            |     |        |  +--| (58)
+            |     |        |     +--Peronia_setoensis
+            |     |     +--| (99)
+            |     |     |  |  +--Peronia_sydneyensis
+            |     |     |  +--| (100)
+            |     |     |     +--Peronia_willani
+            |     |  +--| (100)
+            |     |  |  +--Peronia_platei
+            |     +--| (83)
+            |        +--Peronia_madagascariensis
+         +--| (51)
+         |  +--Onchidina_australis
+      +--| (35)
+      |  |  +--Semperoncis_montanus
+      |  +--| (46)
+      |     +---------------Atopos_australis
+   +--| (68)
+   |  |                    +--Onchidella_celtica
+   |  |                 +--| (98)
+   |  |                 |  +--Onchidella_hansi
+   |  |              +--| (54)
+   |  |              |  +-------Onchidella_kurodai
+   |  |           +--| (61)
+   |  |           |  |        +--Onchidella_marginata
+   |  |           |  |     +--| (83)
+   |  |           |  |     |  +--Onchidella_nigricans
+   |  |           |  |  +--| (99)
+   |  |           |  |  |  +--Onchidella_maculata
+   |  |           |  +--| (54)
+   |  |           |     +---Onchidella_carpenteri
+   |  |  +--------| (99)
+   |  |  |        |       +--Onchidella_floridana
+   |  |  |        |  +----| (100)
+   |  |  |        |  |    +--Onchidella_incisa
+   |  |  |        +--| (97)
+   |  |  |           |  +---Onchidella_hildae
+   |  |  |           +--| (99)
+   |  |  |              +--Onchidella_binneyi
+   |  +--| (69)
+   |     |  +--Peronina_tenera
+   |     +--| (100)
+   |        +--Peronina_zulfigari
++--| (43)
+|  |        +--Onchidium_stuxbergi
+|  |     +--| (45)
+|  |     |  +--Onchidium_melakense
+|  |  +--| (42)
+|  |  |  +--Onchidium_typhae
+|  +--| (77)
+|     +--Onchidium_reevesii
+|
+|        +--Marmaronchis_marmoratus
+|     +--| (100)
+|     |  +--Marmaronchis_vaigiensis
+|  +--| (79)
+|  |  |        +--Melayonchis_aileenae
+|  |  |     +--| (98)
+|  |  |     |  +--Melayonchis_siongkiati
+|  |  |  +--| (98)
+|  |  |  |  |  +--Melayonchis_eloisae
+|  |  |  |  +--| (100)
+|  |  |  |     +--Melayonchis_eberlyi
+|  |  +--| (100)
+|  |     |  +--Melayonchis_annae
+|  |     +--| (99)
+|  |        +--Melayonchis_tillieri
++--| (66)
+|  |                 +--Platevindex_luteus
+|  |              +--| (100)
+|  |              |  +--Platevindex_applanatus
+|  |           +--| (99)
+|  |           |  +--Platevindex_burnupi
+|  |        +--| (62)
+|  |        |  +--Platevindex_coriaceus
+|  |     +--| (99)
+|  |     |  +--Platevindex_tigrinus
+|  |  +--| (94)
+|  |  |  |  +--Platevindex_martensi
+|  |  |  +--| (100)
+|  |  |     +--Platevindex_aptei
+|  +--| (95)
+|     +--Platevindex_amboinae
+|
++-----------------------------------------------------------Aplysia_juliana
+
+Tree in newick format:
+
+(((((((((Alionchis_jailoloensis:0.3996584359,(((((((Wallaconchis_achleitneri:0.0205063932,Wallaconchis_nangkauriensis:0.0183387566)100:0.0163446691,Wallaconchis_ater:0.0293516816)100:0.0425996987,(Wallaconchis_graniferus:0.0437188797,Wallaconchis_uncinus:0.0406582448)99:0.0125394386)98:0.0342804371,(Wallaconchis_gracilis:0.1603394137,Wallaconchis_sinanui:0.0577975695)99:0.0431023372)100:0.0759277036,Wallaconchis_buetschlii:0.2096551467)93:0.0342325341,Angustipes_erinaceus:1.1012988596)83:0.0608428087,(Wallaconchis_comendadori:0.2152614454,Wallaconchis_melanesiensis:0.1561259842)100:0.3329173208)98:0.0554269076)92:0.0572290665,(((Paromoionchis_boholensis:0.0711711786,Paromoionchis_daemelii:0.1038772908)100:0.0477280250,(Paromoionchis_goslineri:0.0283720031,Paromoionchis_penangensis:0.0544733758)100:0.0845629718)96:0.0181114721,Paromoionchis_tumidus:0.1320006246)100:0.1090650535)95:0.0469526611,(Laspionchis_boucheti:0.1135963673,Laspionchis_bourkei:0.1061388009)97:0.1777757047)84:0.0449527019,((Peronia_peronii:0.1077167665,Peronia_okinawensis:0.0892938474)100:0.1549348999,((((Peronia_verruculata:0.0385295956,(Peronia_griffithsi:0.0392893302,Peronia_setoensis:0.0243335363)58:0.0076196412)99:0.0143967071,(Peronia_sydneyensis:0.0204450467,Peronia_willani:0.0193286428)100:0.0273349511)99:0.0209732296,Peronia_platei:0.0507078018)100:0.0824903531,Peronia_madagascariensis:0.2307161399)83:0.0552833727)69:0.0345199122)98:0.2459225431,Onchidina_australis:0.2794893386)51:0.0234608143,(Semperoncis_montanus:0.2230274359,Atopos_australis:1.2491495418)46:0.1375153234)35:0.0220518167,(((((Onchidella_celtica:0.2447398195,Onchidella_hansi:0.2816787988)98:0.0765518136,Onchidella_kurodai:0.6525971223)54:0.0744708695,(((Onchidella_marginata:0.1404697840,Onchidella_nigricans:0.1215971689)83:0.0119680488,Onchidella_maculata:0.0964406082)99:0.2442757537,Onchidella_carpenteri:0.3656560467)54:0.1194332287)61:0.0668265108,((Onchidella_floridana:0.0727503835,Onchidella_incisa:0.0984558875)100:0.4105727413,(Onchidella_hildae:0.3056901973,Onchidella_binneyi:0.2089639591)99:0.1639184606)97:0.1020555170)99:0.6856337818,(Peronina_tenera:0.0607264274,Peronina_zulfigari:0.1526925271)100:0.0771080102)69:0.0913320190)68:0.1173210000,(((Onchidium_stuxbergi:0.1143003920,Onchidium_melakense:0.1187052230)45:0.0228002343,Onchidium_typhae:0.1304870944)42:0.0197845039,Onchidium_reevesii:0.1487116787)77:0.0497244135)43:0.0133597421,(((Marmaronchis_marmoratus:0.0428474759,Marmaronchis_vaigiensis:0.0215226218)100:0.1776497385,(((Melayonchis_aileenae:0.1302496083,Melayonchis_siongkiati:0.0719841577)98:0.0193300290,(Melayonchis_eloisae:0.0420194884,Melayonchis_eberlyi:0.0654817801)100:0.0362392492)98:0.0153755127,(Melayonchis_annae:0.1509374341,Melayonchis_tillieri:0.0969766600)99:0.0448427895)100:0.0434537728)79:0.0213271840,((((((Platevindex_luteus:0.0235664058,Platevindex_applanatus:0.0284312600)100:0.0378909674,Platevindex_burnupi:0.1051376741)99:0.0317649986,Platevindex_coriaceus:0.0530306017)62:0.0215258523,Platevindex_tigrinus:0.0353875555)99:0.0407580664,(Platevindex_martensi:0.0606311198,Platevindex_aptei:0.0579853546)100:0.1509443706)94:0.0348048808,Platevindex_amboinae:0.2127885943)95:0.0489327539)66:0.0161836080,Aplysia_juliana:4.5154886447);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -37680.483121
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                        +----Alionchis_jailoloensis
+                     +--| (92)
+                     |  |                    +--Wallaconchis_achleitneri
+                     |  |                 +--| (100)
+                     |  |                 |  +--Wallaconchis_nangkauriensis
+                     |  |              +--| (100)
+                     |  |              |  +--Wallaconchis_ater
+                     |  |           +--| (98)
+                     |  |           |  |  +--Wallaconchis_graniferus
+                     |  |           |  +--| (99)
+                     |  |           |     +--Wallaconchis_uncinus
+                     |  |        +--| (100)
+                     |  |        |  |  +--Wallaconchis_gracilis
+                     |  |        |  +--| (99)
+                     |  |        |     +--Wallaconchis_sinanui
+                     |  |     +--| (93)
+                     |  |     |  +--Wallaconchis_buetschlii
+                     |  |  +--| (83)
+                     |  |  |  +-------------Angustipes_erinaceus
+                     |  +--| (98)
+                     |     |   +--Wallaconchis_comendadori
+                     |     +---| (100)
+                     |         +--Wallaconchis_melanesiensis
+                  +--| (95)
+                  |  |        +--Paromoionchis_boholensis
+                  |  |     +--| (100)
+                  |  |     |  +--Paromoionchis_daemelii
+                  |  |  +--| (96)
+                  |  |  |  |  +--Paromoionchis_goslineri
+                  |  |  |  +--| (100)
+                  |  |  |     +--Paromoionchis_penangensis
+                  |  +--| (100)
+                  |     +--Paromoionchis_tumidus
+               +--| (84)
+               |  |  +--Laspionchis_boucheti
+               |  +--| (97)
+               |     +--Laspionchis_bourkei
+            +--| (98)
+            |  |     +--Peronia_peronii
+            |  |  +--| (100)
+            |  |  |  +--Peronia_okinawensis
+            |  +--| (69)
+            |     |           +--Peronia_verruculata
+            |     |        +--| (99)
+            |     |        |  |  +--Peronia_griffithsi
+            |     |        |  +--| (58)
+            |     |        |     +--Peronia_setoensis
+            |     |     +--| (99)
+            |     |     |  |  +--Peronia_sydneyensis
+            |     |     |  +--| (100)
+            |     |     |     +--Peronia_willani
+            |     |  +--| (100)
+            |     |  |  +--Peronia_platei
+            |     +--| (83)
+            |        +--Peronia_madagascariensis
+         +--| (51)
+         |  +--Onchidina_australis
+      +--| (35)
+      |  |  +--Semperoncis_montanus
+      |  +--| (46)
+      |     +---------------Atopos_australis
+   +--| (68)
+   |  |                    +--Onchidella_celtica
+   |  |                 +--| (98)
+   |  |                 |  +--Onchidella_hansi
+   |  |              +--| (54)
+   |  |              |  +-------Onchidella_kurodai
+   |  |           +--| (61)
+   |  |           |  |        +--Onchidella_marginata
+   |  |           |  |     +--| (83)
+   |  |           |  |     |  +--Onchidella_nigricans
+   |  |           |  |  +--| (99)
+   |  |           |  |  |  +--Onchidella_maculata
+   |  |           |  +--| (54)
+   |  |           |     +---Onchidella_carpenteri
+   |  |  +--------| (99)
+   |  |  |        |       +--Onchidella_floridana
+   |  |  |        |  +----| (100)
+   |  |  |        |  |    +--Onchidella_incisa
+   |  |  |        +--| (97)
+   |  |  |           |  +---Onchidella_hildae
+   |  |  |           +--| (99)
+   |  |  |              +--Onchidella_binneyi
+   |  +--| (69)
+   |     |  +--Peronina_tenera
+   |     +--| (100)
+   |        +--Peronina_zulfigari
++--| (43)
+|  |     +--Onchidium_stuxbergi
+|  |  +--| (48)
+|  |  |  +--Onchidium_reevesii
+|  +--| (77)
+|     |  +--Onchidium_typhae
+|     +--| (55)
+|        +--Onchidium_melakense
+|
+|        +--Marmaronchis_marmoratus
+|     +--| (100)
+|     |  +--Marmaronchis_vaigiensis
+|  +--| (79)
+|  |  |        +--Melayonchis_aileenae
+|  |  |     +--| (98)
+|  |  |     |  +--Melayonchis_siongkiati
+|  |  |  +--| (98)
+|  |  |  |  |  +--Melayonchis_eloisae
+|  |  |  |  +--| (100)
+|  |  |  |     +--Melayonchis_eberlyi
+|  |  +--| (100)
+|  |     |  +--Melayonchis_annae
+|  |     +--| (99)
+|  |        +--Melayonchis_tillieri
++--| (66)
+|  |                 +--Platevindex_luteus
+|  |              +--| (100)
+|  |              |  +--Platevindex_applanatus
+|  |           +--| (99)
+|  |           |  +--Platevindex_burnupi
+|  |        +--| (62)
+|  |        |  +--Platevindex_coriaceus
+|  |     +--| (99)
+|  |     |  +--Platevindex_tigrinus
+|  |  +--| (94)
+|  |  |  |  +--Platevindex_martensi
+|  |  |  +--| (100)
+|  |  |     +--Platevindex_aptei
+|  +--| (95)
+|     +--Platevindex_amboinae
+|
++-----------------------------------------------------------Aplysia_juliana
+
+
+Consensus tree in newick format: 
+
+(((((((((Alionchis_jailoloensis:0.3986538507,(((((((Wallaconchis_achleitneri:0.0204805672,Wallaconchis_nangkauriensis:0.0183111288)100:0.0163339657,Wallaconchis_ater:0.0293184607)100:0.0425142512,(Wallaconchis_graniferus:0.0436496305,Wallaconchis_uncinus:0.0406209611)99:0.0125114596)98:0.0342125844,(Wallaconchis_gracilis:0.1599933006,Wallaconchis_sinanui:0.0578130616)99:0.0428868589)100:0.0762259456,Wallaconchis_buetschlii:0.2086901067)93:0.0335648192,Angustipes_erinaceus:1.1003828438)83:0.0609814095,(Wallaconchis_comendadori:0.2146323235,Wallaconchis_melanesiensis:0.1558457199)100:0.3317524746)98:0.0552137990)92:0.0565342190,(((Paromoionchis_boholensis:0.0709807537,Paromoionchis_daemelii:0.1037699475)100:0.0474810144,(Paromoionchis_goslineri:0.0283665979,Paromoionchis_penangensis:0.0543053658)100:0.0843830548)96:0.0182387405,Paromoionchis_tumidus:0.1314409701)100:0.1093262677)95:0.0465645843,(Laspionchis_boucheti:0.1122029952,Laspionchis_bourkei:0.1068243554)97:0.1780801511)84:0.0445006343,((Peronia_peronii:0.1077547897,Peronia_okinawensis:0.0891439102)100:0.1548154468,((((Peronia_verruculata:0.0383683890,(Peronia_griffithsi:0.0391353470,Peronia_setoensis:0.0243315670)58:0.0075965431)99:0.0143800662,(Peronia_sydneyensis:0.0204015988,Peronia_willani:0.0192744489)100:0.0272057294)99:0.0209892152,Peronia_platei:0.0502004082)100:0.0822700557,Peronia_madagascariensis:0.2298671013)83:0.0551997705)69:0.0348908395)98:0.2453498017,Onchidina_australis:0.2776788195)51:0.0233611760,(Semperoncis_montanus:0.2271267156,Atopos_australis:1.2346834823)46:0.1388251729)35:0.0230942051,(((((Onchidella_celtica:0.2440421980,Onchidella_hansi:0.2817150194)98:0.0759072150,Onchidella_kurodai:0.6503585592)54:0.0740746845,(((Onchidella_marginata:0.1403804764,Onchidella_nigricans:0.1213641799)83:0.0120391000,Onchidella_maculata:0.0961608844)99:0.2434020348,Onchidella_carpenteri:0.3643040314)54:0.1188226724)61:0.0668152228,((Onchidella_floridana:0.0714551445,Onchidella_incisa:0.0991738215)100:0.4090906448,(Onchidella_hildae:0.3050345245,Onchidella_binneyi:0.2080265847)99:0.1627605862)97:0.1017112113)99:0.6838864584,(Peronina_tenera:0.0607179632,Peronina_zulfigari:0.1521836608)100:0.0752092824)69:0.0915018761)68:0.1172671920,((Onchidium_stuxbergi:0.1079154365,Onchidium_reevesii:0.1325065263)48:0.0241178676,(Onchidium_typhae:0.1155760355,Onchidium_melakense:0.1107087820)55:0.0287692742)77:0.0610535342)43:0.0127662520,(((Marmaronchis_marmoratus:0.0428247533,Marmaronchis_vaigiensis:0.0214383264)100:0.1765296556,(((Melayonchis_aileenae:0.1299853092,Melayonchis_siongkiati:0.0718556644)98:0.0193510396,(Melayonchis_eloisae:0.0420688970,Melayonchis_eberlyi:0.0651164009)100:0.0360531425)98:0.0148870805,(Melayonchis_annae:0.1509509285,Melayonchis_tillieri:0.0964481648)99:0.0448901834)100:0.0441247042)79:0.0221494693,((((((Platevindex_luteus:0.0235866976,Platevindex_applanatus:0.0282661143)100:0.0377862109,Platevindex_burnupi:0.1050324750)99:0.0317931091,Platevindex_coriaceus:0.0525112690)62:0.0211622729,Platevindex_tigrinus:0.0359269799)99:0.0414873102,(Platevindex_martensi:0.0598745534,Platevindex_aptei:0.0583021972)100:0.1501163752)94:0.0359958998,Platevindex_amboinae:0.2108991962)95:0.0453941611)66:0.0155132577,Aplysia_juliana:4.4819391436);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 22:24:07 2026
+Total CPU time used: 157.945343 seconds (0h:2m:37s)
+Total wall-clock time used: 163.4796951 seconds (0h:2m:43s)
+

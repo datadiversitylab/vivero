@@ -1,0 +1,799 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 163 taxa with 2 partitions and 1170 total sites (20.6984% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	162	866	507	383	432	432	COI.fasta
+   2	DNA	36	304	150	110	184	184	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: GTR+F+I+R6:COI.fasta,K2P+I+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  GTR+F+I+R6       -31807.760   63655.519 + 3.03e-314   63656.513 + 3.23e-314   63750.797 + 1.48e-323
+   2  K2P+I+G4          -3100.306    6208.612 + 3.03e-314    6208.746 + 3.23e-314    6223.480 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  GTR+F+I+R6     1.2520  GTR{0.492908,38.3673,3.35954,1.29149,6.9332}+F{0.211492,0.13974,0.237696,0.411072}+I{0.408746}+R6{0.176741,0.0295588,0.0349502,0.176144,0.0967923,0.470335,0.145076,1.15362,0.094013,3.85517,0.0436817,9.46152}
+   2  K2P+I+G4       0.2820  K2P{5.9897}+FQ+I{0.597255}+G4{3.36091}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -34593.9291 (s.e. 1575.0475)
+Unconstrained log-likelihood (without tree): -6131.8333
+Number of free parameters (#branches + #model parameters): 346
+Akaike information criterion (AIC) score: 69879.8583
+Corrected Akaike information criterion (AICc) score: 70171.6250
+Bayesian information criterion (BIC) score: 71632.2649
+
+Marginal log-likelihood of the tree: -35095.2661
+Marginal Akaike information criterion (mAIC) score: 70882.5321
+
+Total tree length (sum of branch lengths): 35.6043
+Sum of internal branch lengths: 8.5586 (24.0380% of tree length)
+
+WARNING: 7 near-zero internal branches (<0.0009) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Opopaea_simoni' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                         +---------Appaleptoneta_credula
+                      +--| (93)
+                      |  +--------------Rhyssoleptoneta_latitarsa
+                   +--| (67)
+                   |  |                    +----Barusia_insulana
+                   |  |              +-----| (100)
+                   |  |              |     |  +--Barusia_korculana
+                   |  |              |     +--| (100)
+                   |  |              |        +----Barusia_maheni
+                   |  |       +------| (99)
+                   |  |       |      +--------Cataleptoneta_lingulata
+                   |  |   +---| (98)
+                   |  |   |   |  +--Sulcia_nocturna
+                   |  |   |   +--| (100)
+                   |  |   |      +----Sulcia_orientalis
+                   |  +---| (97)
+                   |      +----------------------Cataleptoneta_aesculapii
+                +--| (64)
+                |  |                             +--------------Appaleptoneta_fiskei
+                |  |                          +--| (87)
+                |  |                          |  +--------Leptoneta_handeulgulensis
+                |  |                       +--| (86)
+                |  |                       |  |     +--Masirana_bonghwaensis
+                |  |                       |  |  +--| (81)
+                |  |                       |  |  |  +--------Masirana_glabra
+                |  |                       |  +--| (72)
+                |  |                       |     +----Masirana_ilweolensis
+                |  |                    +--| (92)
+                |  |                    |  +--------Masirana_flabelli
+                |  |                 +--| (89)
+                |  |                 |  +--------Falcileptoneta_unmunensis
+                |  |              +--| (90)
+                |  |              |  +----Falcileptoneta_juwangensis
+                |  |           +--| (59)
+                |  |           |  |      +--------Neoleptoneta_capilla
+                |  |           |  +------| (99)
+                |  |           |         +---------Neoleptoneta_rainesi
+                |  |        +--| (55)
+                |  |        |  +----------Masirana_longipalpis
+                |  |     +--| (49)
+                |  |     |  |                 +--Leptoneta_spinipalpus
+                |  |     |  |              +--| (100)
+                |  |     |  |              |  +--Longileptoneta_weolakensis
+                |  |     |  |           +--| (100)
+                |  |     |  |           |  |  +--Longileptoneta_byeonsanbando
+                |  |     |  |           |  +--| (100)
+                |  |     |  |           |     +--Longileptoneta_jangseongensis
+                |  |     |  |        +--| (98)
+                |  |     |  |        |  +--Longileptoneta_songniensis
+                |  |     |  |     +--| (81)
+                |  |     |  |     |  +--Longileptoneta_buyongsan
+                |  |     |  |  +--| (99)
+                |  |     |  |  |  +---Longileptoneta_gayaensis
+                |  |     |  +--| (96)
+                |  |     |     +---Longileptoneta_jirisan
+                |  |  +--| (62)
+                |  |  |  |           +------Falcileptoneta_baegunsanensis
+                |  |  |  |        +--| (97)
+                |  |  |  |        |  +-------Falcileptoneta_yebongsanensis
+                |  |  |  |     +--| (92)
+                |  |  |  |     |  |     +-------Falcileptoneta_odaesanensis
+                |  |  |  |     |  |  +--| (91)
+                |  |  |  |     |  |  |  +------Longileptoneta_gachangensis
+                |  |  |  |     |  +--| (90)
+                |  |  |  |     |     +------Leptoneta_taeguensis
+                |  |  |  |  +--| (92)
+                |  |  |  |  |  |  +--Falcileptoneta_boeunensis
+                |  |  |  |  |  +--| (95)
+                |  |  |  |  |     |              +--Falcileptoneta_coreana
+                |  |  |  |  |     |           +--| (100)
+                |  |  |  |  |     |           |  +----Leptoneta_hogyegulensis
+                |  |  |  |  |     |        +--| (98)
+                |  |  |  |  |     |        |  +--------Leptoneta_soryongensis
+                |  |  |  |  |     |     +--| (98)
+                |  |  |  |  |     |     |  +-------Falcileptoneta_simboggulensis
+                |  |  |  |  |     |  +**| (58)
+                |  |  |  |  |     |  |  +--------------Falcileptoneta_geumdaensis
+                |  |  |  |  |     +**| (38)
+                |  |  |  |  |        |  +--------Falcileptoneta_digitalis
+                |  |  |  |  |        +--| (92)
+                |  |  |  |  |           |           +--Falcileptoneta_dolsan
+                |  |  |  |  |           |        +--| (100)
+                |  |  |  |  |           |        |  +--Falcileptoneta_geumsanensis
+                |  |  |  |  |           |     +--| (98)
+                |  |  |  |  |           |     |  |         +-------Leptoneta_namhensis
+                |  |  |  |  |           |     |  +---------| (100)
+                |  |  |  |  |           |     |            +-----Leptoneta_paikmyeonggulensis
+                |  |  |  |  |           |  +--| (66)
+                |  |  |  |  |           |  |  +---Falcileptoneta_hansanensis
+                |  |  |  |  |           +--| (97)
+                |  |  |  |  |              +-------Leptoneta_seogwipoensis
+                |  |  |  +--| (87)
+                |  |  |     |              +----Falcileptoneta_bifurca
+                |  |  |     |           +--| (100)
+                |  |  |     |           |  +-------Falcileptoneta_sunchangensis
+                |  |  |     |        +--| (95)
+                |  |  |     |        |  +------------Falcileptoneta_taoqii
+                |  |  |     |     +--| (98)
+                |  |  |     |     |  |     +---Falcileptoneta_umyeonsanensis
+                |  |  |     |     |  |  +--| (98)
+                |  |  |     |     |  |  |  +-----Leptoneta_chilbosanensis
+                |  |  |     |     |  +--| (96)
+                |  |  |     |     |     +---Leptoneta_kwangreungensis
+                |  |  |     |  +--| (88)
+                |  |  |     |  |  |       +----Falcileptoneta_chiakensis
+                |  |  |     |  |  +-------| (100)
+                |  |  |     |  |          +--Falcileptoneta_secula
+                |  |  |     +--| (93)
+                |  |  |        |  +-----------Falcileptoneta_maewhaensis
+                |  |  |        +--| (87)
+                |  |  |           +-----------Falcileptoneta_moakensis
+                |  +--| (81)
+                |     |                  +--Leptoneta_convexa
+                |     |             +----| (99)
+                |     |             |    +---Leptoneta_microphthalma
+                |     |         +---| (99)
+                |     |         |   +----Leptoneta_paroculus
+                |     |  +------| (99)
+                |     |  |      +----Leptoneta_infuscata
+                |     +--| (56)
+                |        +---------------Protoleptoneta_bulgarica
+             +--| (89)
+             |  |                                     +---------Falcileptoneta_musculina
+             |  |                                  +--| (93)
+             |  |                                  |  |   +--Leptonetela_mengzongensis
+             |  |                                  |  +---| (100)
+             |  |                                  |      +--Leptonetela_tongzi
+             |  |                               +--| (90)
+             |  |                               |  |  +---------Leptonetela_reticulopecta
+             |  |                               |  +--| (100)
+             |  |                               |     +-----Leptonetela_sanyan
+             |  |                            +--| (88)
+             |  |                            |  +---------Leptonetela_nanmu
+             |  |                         +**| (62)
+             |  |                         |  +--------------Leptonetela_caucasica
+             |  |                      +--| (84)
+             |  |                      |  |  +---------Leptonetela_liuzhai
+             |  |                      |  +**| (35)
+             |  |                      |     +-----------Leptonetela_zhai
+             |  |                   +--| (43)
+             |  |                   |  |              +----------Leptonetela_anshun
+             |  |                   |  |     +--------| (90)
+             |  |                   |  |     |        +----------------Leptonetela_hamata
+             |  |                   |  |  +--| (49)
+             |  |                   |  |  |  |                         +--Leptonetela_arvanitidisi
+             |  |                   |  |  |  |                 +-------| (99)
+             |  |                   |  |  |  |                 |       +----Leptonetela_kanellisi
+             |  |                   |  |  |  |              +--| (90)
+             |  |                   |  |  |  |              |  |   +-----Leptonetela_paragamiani
+             |  |                   |  |  |  |              |  +---| (100)
+             |  |                   |  |  |  |              |      +--Leptonetela_penevi
+             |  |                   |  |  |  |           +--| (77)
+             |  |                   |  |  |  |           |  |      +-----Leptonetela_chiosensis
+             |  |                   |  |  |  |           |  |  +---| (81)
+             |  |                   |  |  |  |           |  |  |   +-------------Leptonetela_tianxingensis
+             |  |                   |  |  |  |           |  +--| (71)
+             |  |                   |  |  |  |           |     |   +----Leptonetela_parlonga
+             |  |                   |  |  |  |           |     +---| (100)
+             |  |                   |  |  |  |           |         +--Leptonetela_rudong
+             |  |                   |  |  |  |        +--| (56)
+             |  |                   |  |  |  |        |  |     +--------Leptonetela_hangzhouensis
+             |  |                   |  |  |  |        |  |  +--| (85)
+             |  |                   |  |  |  |        |  |  |  +-----------Leptonetela_jiahe
+             |  |                   |  |  |  |        |  +--| (71)
+             |  |                   |  |  |  |        |     |  +-------------Leptonetela_huoyan
+             |  |                   |  |  |  |        |     +--| (64)
+             |  |                   |  |  |  |        |        |  +---------------Leptonetela_tianxinensis
+             |  |                   |  |  |  |        |        +--| (98)
+             |  |                   |  |  |  |        |           +-----Leptonetela_xianren
+             |  |                   |  |  |  |     +--| (53)
+             |  |                   |  |  |  |     |  |            +--Leptonetela_digitata
+             |  |                   |  |  |  |     |  |  +---------| (100)
+             |  |                   |  |  |  |     |  |  |         +--Leptonetela_wuming
+             |  |                   |  |  |  |     |  +--| (95)
+             |  |                   |  |  |  |     |     |     +---------Leptonetela_encun
+             |  |                   |  |  |  |     |     |  +--| (98)
+             |  |                   |  |  |  |     |     |  |  |         +--Leptonetela_lihu
+             |  |                   |  |  |  |     |     |  |  +---------| (100)
+             |  |                   |  |  |  |     |     |  |            +-------Leptonetela_robustispina
+             |  |                   |  |  |  |     |     +--| (96)
+             |  |                   |  |  |  |     |        +-----Leptonetela_shuang
+             |  |                   |  |  |  |  +--| (54)
+             |  |                   |  |  |  |  |  |     +---------Leptonetela_erlong
+             |  |                   |  |  |  |  |  |  +**| (39)
+             |  |                   |  |  |  |  |  |  |  |   +--------Leptonetela_flabellaris
+             |  |                   |  |  |  |  |  |  |  +---| (100)
+             |  |                   |  |  |  |  |  |  |      +-----------Leptonetela_shicheng
+             |  |                   |  |  |  |  |  +--| (85)
+             |  |                   |  |  |  |  |     |         +-----Leptonetela_liping
+             |  |                   |  |  |  |  |     |     +---| (100)
+             |  |                   |  |  |  |  |     |     |   +----Leptonetela_qiangdao
+             |  |                   |  |  |  |  |     |  +--| (99)
+             |  |                   |  |  |  |  |     |  |  +----------Leptonetela_yaoi
+             |  |                   |  |  |  |  |     +--| (58)
+             |  |                   |  |  |  |  |        +--------------Leptonetela_meiwang
+             |  |                   |  |  |  +**| (40)
+             |  |                   |  |  |     |        +--------------Leptonetela_lineata
+             |  |                   |  |  |     |     +--| (90)
+             |  |                   |  |  |     |     |  |  +-------------Leptonetela_meitan
+             |  |                   |  |  |     |     |  +--| (99)
+             |  |                   |  |  |     |     |     +------Leptonetela_xinhua
+             |  |                   |  |  |     |  +--| (65)
+             |  |                   |  |  |     |  |  +-------------Leptonetela_liuguan
+             |  |                   |  |  |     +--| (61)
+             |  |                   |  |  |        +-----------Leptonetela_thracia
+             |  |                   |  +--| (44)
+             |  |                   |     |                          +--Leptonetela_changtu
+             |  |                   |     |                    +-----| (100)
+             |  |                   |     |                    |     +--Leptonetela_chuan
+             |  |                   |     |                 +--| (65)
+             |  |                   |     |                 |  +---------Leptonetela_jinsha
+             |  |                   |     |              +--| (66)
+             |  |                   |     |              |  +----------Leptonetela_quinquespinata
+             |  |                   |     |           +--| (98)
+             |  |                   |     |           |  +----------Leptonetela_tiankeng
+             |  |                   |     |        +--| (99)
+             |  |                   |     |        |  +--------Leptonetela_niubizi
+             |  |                   |     |     +--| (84)
+             |  |                   |     |     |  +--------------Leptonetela_pungitia
+             |  |                   |     |  +--| (86)
+             |  |                   |     |  |  |     +----------Leptonetela_liangfeng
+             |  |                   |     |  |  |  +--| (90)
+             |  |                   |     |  |  |  |  +------Leptonetela_mayang
+             |  |                   |     |  |  +--| (84)
+             |  |                   |     |  |     |    +----Leptonetela_longyu
+             |  |                   |     |  |     +----| (100)
+             |  |                   |     |  |          |      +--Leptonetela_sexdentata
+             |  |                   |     |  |          |  +---| (100)
+             |  |                   |     |  |          |  |   +----Leptonetela_tawo
+             |  |                   |     |  |          +--| (100)
+             |  |                   |     |  |             +-------Leptonetela_zakou
+             |  |                   |     +--| (71)
+             |  |                   |        |       +--Leptonetela_gang
+             |  |                   |        |    +--| (100)
+             |  |                   |        |    |  +--Leptonetela_jiulong
+             |  |                   |        +----| (99)
+             |  |                   |             |       +--Leptonetela_mita
+             |  |                   |             +-------| (100)
+             |  |                   |                     +--Leptonetela_panbao
+             |  |                +--| (53)
+             |  |                |  |        +-------------------Leptonetela_dashui
+             |  |                |  |     +--| (97)
+             |  |                |  |     |  +--------Leptonetela_feilong
+             |  |                |  |  +--| (70)
+             |  |                |  |  |  +---------------Leptonetela_rudicula
+             |  |                |  +--| (49)
+             |  |                |     +-----------Leptonetela_sexdigiti
+             |  |             +--| (51)
+             |  |             |  |        +------------Leptonetela_chakou
+             |  |             |  |     +--| (10)
+             |  |             |  |     |  |               +--Leptonetela_kangsa
+             |  |             |  |     |  |            +--| (100)
+             |  |             |  |     |  |            |  +--Leptonetela_shanji
+             |  |             |  |     |  |         +--| (99)
+             |  |             |  |     |  |         |  |  +--Leptonetela_langdong
+             |  |             |  |     |  |         |  +--| (100)
+             |  |             |  |     |  |         |     +--Leptonetela_shibingensis
+             |  |             |  |     |  |  +------| (100)
+             |  |             |  |     |  |  |      +--Leptonetela_wangjia
+             |  |             |  |     |  +--| (58)
+             |  |             |  |     |     +-----Leptonetela_palmata
+             |  |             |  |  +--| (17)
+             |  |             |  |  |  |             +----Leptonetela_chenjia
+             |  |             |  |  |  |        +----| (100)
+             |  |             |  |  |  |        |    +-------Leptonetela_yangi
+             |  |             |  |  |  |     +--| (100)
+             |  |             |  |  |  |     |  +-------Leptonetela_geminispina
+             |  |             |  |  |  |  +--| (48)
+             |  |             |  |  |  |  |  |   +--------Leptonetela_dabian
+             |  |             |  |  |  |  |  +---| (99)
+             |  |             |  |  |  |  |      +---Leptonetela_gigachela
+             |  |             |  |  |  +--| (32)
+             |  |             |  |  |     +-------Leptonetela_maxillacostata
+             |  |             |  +--| (57)
+             |  |             |     |     +---Leptonetela_curvispinosa
+             |  |             |     |  +--| (100)
+             |  |             |     |  |  |  +--Leptonetela_dao
+             |  |             |     |  |  +--| (100)
+             |  |             |     |  |     +--Leptonetela_xiaoyan
+             |  |             |     +--| (90)
+             |  |             |        +-----Leptonetela_pentakis
+             |  |          +**| (30)
+             |  |          |  |               +--Leptonetela_gubin
+             |  |          |  |            +--| (100)
+             |  |          |  |            |  +--Leptonetela_lujia
+             |  |          |  |     +------| (100)
+             |  |          |  |     |      +----Leptonetela_tetracantha
+             |  |          |  |  +--| (91)
+             |  |          |  |  |  +-------Leptonetela_longli
+             |  |          |  +--| (88)
+             |  |          |     +-----------Leptonetela_suae
+             |  |      +---| (57)
+             |  |      |   |              +--Leptonetela_danxia
+             |  |      |   |           +--| (99)
+             |  |      |   |           |  +--------Leptonetela_wenzhu
+             |  |      |   +-----------| (100)
+             |  |      |               +--Leptonetela_la
+             |  +------| (100)
+             |         |     +----Leptonetela_bama
+             |         |  +--| (91)
+             |         |  |  +--Leptonetela_shuilian
+             |         +--| (57)
+             |            +-----------------Leptonetela_lianhua
+       +-----| (91)
+       |     |            +-------Calileptoneta_helferi
+       |     |         +--| (99)
+       |     |         |  +----------Calileptoneta_sylva
+       |     |      +--| (85)
+       |     |      |  +----------Calileptoneta_noyoana
+       |     |   +--| (100)
+       |     |   |  +-----------------Calileptoneta_ubicki
+       |     +---| (84)
+       |         +--------------------------------Appaleptoneta_barrowsi
+    +--| (94)
+    |  |      +---------------------Archoleptoneta_schusteri
+    |  |  +---| (100)
+    |  |  |   +-------------Austrochilus_forsteri
+    |  +--| (87)
+    |     +------------------Gradungula_sorenseni
++---| (94)
+|   +------------Selenops_nesophilus
+|
++---Salticus_scenicus
+|
++-----------------------------------------------Opopaea_simoni
+
+Tree in newick format:
+
+((((((((Appaleptoneta_credula:0.2154481055,Rhyssoleptoneta_latitarsa:0.3064710709)93:0.0461515523,((((Barusia_insulana:0.1064524433,(Barusia_korculana:0.0693124766,Barusia_maheni:0.0983075072)100:0.0215972677)100:0.1329604509,Cataleptoneta_lingulata:0.1947524009)99:0.1432089863,(Sulcia_nocturna:0.0516473514,Sulcia_orientalis:0.1103078150)100:0.0683804568)98:0.0917589926,Cataleptoneta_aesculapii:0.4608014539)97:0.0790548080)67:0.0589305427,((((((((((Appaleptoneta_fiskei:0.3048825978,Leptoneta_handeulgulensis:0.1812432803)87:0.0731513913,((Masirana_bonghwaensis:0.0632438820,Masirana_glabra:0.1816595427)81:0.0102014838,Masirana_ilweolensis:0.1132758190)72:0.0315969473)86:0.0427838105,Masirana_flabelli:0.1949171993)92:0.0162604035,Falcileptoneta_unmunensis:0.1932440469)89:0.0429955590,Falcileptoneta_juwangensis:0.1138603680)90:0.0196359314,(Neoleptoneta_capilla:0.1782868884,Neoleptoneta_rainesi:0.2005180678)99:0.1509310504)59:0.0073002616,Masirana_longipalpis:0.2318853518)55:0.0177325982,((((((Leptoneta_spinipalpus:0.0075402117,Longileptoneta_weolakensis:0.0185950368)100:0.0532806013,(Longileptoneta_byeonsanbando:0.0283138069,Longileptoneta_jangseongensis:0.0362067824)100:0.0478425723)100:0.0190607314,Longileptoneta_songniensis:0.0726885446)98:0.0278497492,Longileptoneta_buyongsan:0.0441262056)81:0.0201903991,Longileptoneta_gayaensis:0.0850201895)99:0.0275000192,Longileptoneta_jirisan:0.0815216658)96:0.0779844057)49:0.0165409652,((((Falcileptoneta_baegunsanensis:0.1541100591,Falcileptoneta_yebongsanensis:0.1745334332)97:0.0626962622,((Falcileptoneta_odaesanensis:0.1578455654,Longileptoneta_gachangensis:0.1481235572)91:0.0083505893,Leptoneta_taeguensis:0.1509464966)90:0.0228760968)92:0.0412976210,(Falcileptoneta_boeunensis:0.0769513658,(((((Falcileptoneta_coreana:0.0760181929,Leptoneta_hogyegulensis:0.1025103460)100:0.0443813790,Leptoneta_soryongensis:0.1822468375)98:0.0371573644,Falcileptoneta_simboggulensis:0.1592361083)98:0.0740512980,Falcileptoneta_geumdaensis:0.3077050576)58:0.0000022980,(Falcileptoneta_digitalis:0.1891378816,((((Falcileptoneta_dolsan:0.0479797034,Falcileptoneta_geumsanensis:0.0682980597)100:0.0376439323,(Leptoneta_namhensis:0.1720863225,Leptoneta_paikmyeonggulensis:0.1249537361)100:0.1977228138)98:0.0604488155,Falcileptoneta_hansanensis:0.0861932074)66:0.0142475415,Leptoneta_seogwipoensis:0.1679861134)97:0.0284137446)92:0.0421285080)38:0.0000023695)95:0.0366619223)92:0.0333145908,(((((Falcileptoneta_bifurca:0.1152682358,Falcileptoneta_sunchangensis:0.1602792624)100:0.0168711608,Falcileptoneta_taoqii:0.2683526634)95:0.0341391619,((Falcileptoneta_umyeonsanensis:0.0820180234,Leptoneta_chilbosanensis:0.1288584663)98:0.0434699540,Leptoneta_kwangreungensis:0.0822634102)96:0.0682030591)98:0.0356878381,(Falcileptoneta_chiakensis:0.1094565708,Falcileptoneta_secula:0.0428081176)100:0.1697196629)88:0.0301708028,(Falcileptoneta_maewhaensis:0.2365896370,Falcileptoneta_moakensis:0.2429908378)87:0.0521203159)93:0.0206406645)87:0.0241538580)62:0.0459528969,((((Leptoneta_convexa:0.0706259523,Leptoneta_microphthalma:0.0976723078)99:0.0987378844,Leptoneta_paroculus:0.1086316488)99:0.0874237210,Leptoneta_infuscata:0.1132395842)99:0.1512015728,Protoleptoneta_bulgarica:0.3202391031)56:0.0188679247)81:0.0543753880)64:0.0475986937,(((((((((((Falcileptoneta_musculina:0.1969491566,(Leptonetela_mengzongensis:0.0734560396,Leptonetela_tongzi:0.0243721251)100:0.0938525490)93:0.0187305484,(Leptonetela_reticulopecta:0.2069842497,Leptonetela_sanyan:0.1320669085)100:0.0653631427)90:0.0276631810,Leptonetela_nanmu:0.1975818015)88:0.0322970339,Leptonetela_caucasica:0.3018047213)62:0.0002059066,(Leptonetela_liuzhai:0.2006014734,Leptonetela_zhai:0.2471142516)35:0.0000026452)84:0.0115264005,(((Leptonetela_anshun:0.2281392000,Leptonetela_hamata:0.3345156507)90:0.1775760326,(((((((Leptonetela_arvanitidisi:0.0582105864,Leptonetela_kanellisi:0.1117256721)99:0.1606396914,(Leptonetela_paragamiani:0.1268143795,Leptonetela_penevi:0.0195691173)100:0.0959554897)90:0.0302615060,((Leptonetela_chiosensis:0.1235439554,Leptonetela_tianxingensis:0.2789923146)81:0.0936967547,(Leptonetela_parlonga:0.1137636105,Leptonetela_rudong:0.0720187743)100:0.0909347144)71:0.0060202082)77:0.0301879843,((Leptonetela_hangzhouensis:0.1947792715,Leptonetela_jiahe:0.2389139376)85:0.0527708739,(Leptonetela_huoyan:0.2875081167,(Leptonetela_tianxinensis:0.3270666518,Leptonetela_xianren:0.1366554313)98:0.0271698800)64:0.0145908874)71:0.0114715500)56:0.0108689209,((Leptonetela_digitata:0.0407012334,Leptonetela_wuming:0.0455321848)100:0.2049671554,((Leptonetela_encun:0.1998199832,(Leptonetela_lihu:0.0762336262,Leptonetela_robustispina:0.1701829861)100:0.2023677580)98:0.0541519947,Leptonetela_shuang:0.1268785334)96:0.0300747727)95:0.0494480861)53:0.0068172798,((Leptonetela_erlong:0.2155396111,(Leptonetela_flabellaris:0.1881188304,Leptonetela_shicheng:0.2505756606)100:0.0915564282)39:0.0000021122,(((Leptonetela_liping:0.1298485481,Leptonetela_qiangdao:0.1087328782)100:0.0902598719,Leptonetela_yaoi:0.2272319840)99:0.0727759921,Leptonetela_meiwang:0.3047046221)58:0.0110125084)85:0.0289115155)54:0.0076406178,(((Leptonetela_lineata:0.3067167135,(Leptonetela_meitan:0.2840483668,Leptonetela_xinhua:0.1500656459)99:0.0626365967)90:0.0435967580,Leptonetela_liuguan:0.2919085505)65:0.0221771300,Leptonetela_thracia:0.2549473731)61:0.0087189253)40:0.0000027105)49:0.0136657183,((((((((Leptonetela_changtu:0.0494863797,Leptonetela_chuan:0.0185840337)100:0.1243591167,Leptonetela_jinsha:0.2031055452)65:0.0155516351,Leptonetela_quinquespinata:0.2178027281)66:0.0438248578,Leptonetela_tiankeng:0.2283530644)98:0.0439205553,Leptonetela_niubizi:0.1928122149)99:0.0360882690,Leptonetela_pungitia:0.3099200743)84:0.0188522025,((Leptonetela_liangfeng:0.2313458887,Leptonetela_mayang:0.1536569872)90:0.0296117315,(Leptonetela_longyu:0.1150213818,((Leptonetela_sexdentata:0.0684637166,Leptonetela_tawo:0.1072597867)100:0.0927167826,Leptonetela_zakou:0.1700707700)100:0.0402279096)100:0.1062253513)84:0.0213618420)86:0.0259297601,((Leptonetela_gang:0.0528808981,Leptonetela_jiulong:0.0510853569)100:0.0714455539,(Leptonetela_mita:0.0378232217,Leptonetela_panbao:0.0697884554)100:0.1628312852)99:0.1089487691)71:0.0206877895)44:0.0121627235)43:0.0067757212,(((Leptonetela_dashui:0.4020626172,Leptonetela_feilong:0.1818988038)97:0.0536893037,Leptonetela_rudicula:0.3325768469)70:0.0185953099,Leptonetela_sexdigiti:0.2539840523)49:0.0115401980)53:0.0191308167,(((Leptonetela_chakou:0.2668716627,((((Leptonetela_kangsa:0.0560084338,Leptonetela_shanji:0.0338669884)100:0.0139735353,(Leptonetela_langdong:0.0305237185,Leptonetela_shibingensis:0.0323801107)100:0.0119864655)99:0.0374456296,Leptonetela_wangjia:0.0471450550)100:0.1563922875,Leptonetela_palmata:0.1323775759)58:0.0420474750)10:0.0114049082,((((Leptonetela_chenjia:0.1126193766,Leptonetela_yangi:0.1691242923)100:0.1090696076,Leptonetela_geminispina:0.1584985952)100:0.0716085494,(Leptonetela_dabian:0.1882548271,Leptonetela_gigachela:0.0943179133)99:0.0868478989)48:0.0510231846,Leptonetela_maxillacostata:0.1659502940)32:0.0177984542)17:0.0082313258,((Leptonetela_curvispinosa:0.0974416225,(Leptonetela_dao:0.0174078650,Leptonetela_xiaoyan:0.0386365311)100:0.0417930977)100:0.0682571168,Leptonetela_pentakis:0.1368684537)90:0.0364467280)57:0.0360740985)51:0.0290835591,((((Leptonetela_gubin:0.0748521537,Leptonetela_lujia:0.0510821034)100:0.0081409076,Leptonetela_tetracantha:0.1085836601)100:0.1450386806,Leptonetela_longli:0.1764624392)91:0.0062473355,Leptonetela_suae:0.2421521250)88:0.0373150862)30:0.0000024338,((Leptonetela_danxia:0.0392445919,Leptonetela_wenzhu:0.1951303633)99:0.0257915126,Leptonetela_la:0.0404161540)100:0.2442389045)57:0.0843928771,((Leptonetela_bama:0.1168799726,Leptonetela_shuilian:0.0742608101)91:0.0430495419,Leptonetela_lianhua:0.3563246060)57:0.0183756790)100:0.1540875727)89:0.0353730756,((((Calileptoneta_helferi:0.1731038245,Calileptoneta_sylva:0.2229628307)99:0.0573190822,Calileptoneta_noyoana:0.2277092003)85:0.0731598808,Calileptoneta_ubicki:0.3685121256)100:0.0490119135,Appaleptoneta_barrowsi:0.6497998078)84:0.0840229519)91:0.1325853171,((Archoleptoneta_schusteri:0.4464666009,Austrochilus_forsteri:0.2813224106)100:0.0980224827,Gradungula_sorenseni:0.3864414486)87:0.0402302643)94:0.0754440037,Selenops_nesophilus:0.2704484277)94:0.0945750890,Salticus_scenicus:0.0891715646,Opopaea_simoni:0.9525070244);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -34593.837633
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                         +---------Appaleptoneta_credula
+                      +--| (93)
+                      |  +--------------Rhyssoleptoneta_latitarsa
+                   +--| (67)
+                   |  |                    +----Barusia_insulana
+                   |  |              +-----| (100)
+                   |  |              |     |  +--Barusia_korculana
+                   |  |              |     +--| (100)
+                   |  |              |        +----Barusia_maheni
+                   |  |       +------| (99)
+                   |  |       |      +--------Cataleptoneta_lingulata
+                   |  |   +---| (98)
+                   |  |   |   |  +--Sulcia_nocturna
+                   |  |   |   +--| (100)
+                   |  |   |      +----Sulcia_orientalis
+                   |  +---| (97)
+                   |      +----------------------Cataleptoneta_aesculapii
+                +--| (64)
+                |  |                             +--------------Appaleptoneta_fiskei
+                |  |                          +--| (87)
+                |  |                          |  +--------Leptoneta_handeulgulensis
+                |  |                       +--| (86)
+                |  |                       |  |     +--Masirana_bonghwaensis
+                |  |                       |  |  +--| (81)
+                |  |                       |  |  |  +--------Masirana_glabra
+                |  |                       |  +--| (72)
+                |  |                       |     +----Masirana_ilweolensis
+                |  |                    +--| (92)
+                |  |                    |  +--------Masirana_flabelli
+                |  |                 +--| (89)
+                |  |                 |  +--------Falcileptoneta_unmunensis
+                |  |              +--| (90)
+                |  |              |  +----Falcileptoneta_juwangensis
+                |  |           +--| (59)
+                |  |           |  |      +--------Neoleptoneta_capilla
+                |  |           |  +------| (99)
+                |  |           |         +---------Neoleptoneta_rainesi
+                |  |        +--| (55)
+                |  |        |  +----------Masirana_longipalpis
+                |  |     +--| (49)
+                |  |     |  |                 +--Leptoneta_spinipalpus
+                |  |     |  |              +--| (100)
+                |  |     |  |              |  +--Longileptoneta_weolakensis
+                |  |     |  |           +--| (100)
+                |  |     |  |           |  |  +--Longileptoneta_byeonsanbando
+                |  |     |  |           |  +--| (100)
+                |  |     |  |           |     +--Longileptoneta_jangseongensis
+                |  |     |  |        +--| (98)
+                |  |     |  |        |  +--Longileptoneta_songniensis
+                |  |     |  |     +--| (81)
+                |  |     |  |     |  +--Longileptoneta_buyongsan
+                |  |     |  |  +--| (99)
+                |  |     |  |  |  +---Longileptoneta_gayaensis
+                |  |     |  +--| (96)
+                |  |     |     +---Longileptoneta_jirisan
+                |  |  +--| (62)
+                |  |  |  |           +------Falcileptoneta_baegunsanensis
+                |  |  |  |        +--| (97)
+                |  |  |  |        |  +-------Falcileptoneta_yebongsanensis
+                |  |  |  |     +--| (92)
+                |  |  |  |     |  |     +-------Falcileptoneta_odaesanensis
+                |  |  |  |     |  |  +--| (91)
+                |  |  |  |     |  |  |  +------Longileptoneta_gachangensis
+                |  |  |  |     |  +--| (90)
+                |  |  |  |     |     +------Leptoneta_taeguensis
+                |  |  |  |  +--| (92)
+                |  |  |  |  |  |  +--Falcileptoneta_boeunensis
+                |  |  |  |  |  +--| (95)
+                |  |  |  |  |     |              +--Falcileptoneta_coreana
+                |  |  |  |  |     |           +--| (100)
+                |  |  |  |  |     |           |  +----Leptoneta_hogyegulensis
+                |  |  |  |  |     |        +--| (98)
+                |  |  |  |  |     |        |  +--------Leptoneta_soryongensis
+                |  |  |  |  |     |     +--| (98)
+                |  |  |  |  |     |     |  +-------Falcileptoneta_simboggulensis
+                |  |  |  |  |     |  +--| (58)
+                |  |  |  |  |     |  |  +--------------Falcileptoneta_geumdaensis
+                |  |  |  |  |     +--| (38)
+                |  |  |  |  |        |  +--------Falcileptoneta_digitalis
+                |  |  |  |  |        +--| (92)
+                |  |  |  |  |           |           +--Falcileptoneta_dolsan
+                |  |  |  |  |           |        +--| (100)
+                |  |  |  |  |           |        |  +--Falcileptoneta_geumsanensis
+                |  |  |  |  |           |     +--| (98)
+                |  |  |  |  |           |     |  |         +-------Leptoneta_namhensis
+                |  |  |  |  |           |     |  +---------| (100)
+                |  |  |  |  |           |     |            +-----Leptoneta_paikmyeonggulensis
+                |  |  |  |  |           |  +--| (66)
+                |  |  |  |  |           |  |  +---Falcileptoneta_hansanensis
+                |  |  |  |  |           +--| (97)
+                |  |  |  |  |              +-------Leptoneta_seogwipoensis
+                |  |  |  +--| (87)
+                |  |  |     |              +----Falcileptoneta_bifurca
+                |  |  |     |           +--| (100)
+                |  |  |     |           |  +-------Falcileptoneta_sunchangensis
+                |  |  |     |        +--| (95)
+                |  |  |     |        |  +------------Falcileptoneta_taoqii
+                |  |  |     |     +--| (98)
+                |  |  |     |     |  |     +---Falcileptoneta_umyeonsanensis
+                |  |  |     |     |  |  +--| (98)
+                |  |  |     |     |  |  |  +-----Leptoneta_chilbosanensis
+                |  |  |     |     |  +--| (96)
+                |  |  |     |     |     +---Leptoneta_kwangreungensis
+                |  |  |     |  +--| (88)
+                |  |  |     |  |  |       +----Falcileptoneta_chiakensis
+                |  |  |     |  |  +-------| (100)
+                |  |  |     |  |          +--Falcileptoneta_secula
+                |  |  |     +--| (93)
+                |  |  |        |  +-----------Falcileptoneta_maewhaensis
+                |  |  |        +--| (87)
+                |  |  |           +-----------Falcileptoneta_moakensis
+                |  +--| (81)
+                |     |                  +--Leptoneta_convexa
+                |     |             +----| (99)
+                |     |             |    +---Leptoneta_microphthalma
+                |     |         +---| (99)
+                |     |         |   +----Leptoneta_paroculus
+                |     |  +------| (99)
+                |     |  |      +----Leptoneta_infuscata
+                |     +--| (56)
+                |        +---------------Protoleptoneta_bulgarica
+             +--| (89)
+             |  |                                     +---------Falcileptoneta_musculina
+             |  |                                  +--| (93)
+             |  |                                  |  |   +--Leptonetela_mengzongensis
+             |  |                                  |  +---| (100)
+             |  |                                  |      +--Leptonetela_tongzi
+             |  |                               +--| (90)
+             |  |                               |  |  +---------Leptonetela_reticulopecta
+             |  |                               |  +--| (100)
+             |  |                               |     +-----Leptonetela_sanyan
+             |  |                            +--| (88)
+             |  |                            |  +---------Leptonetela_nanmu
+             |  |                         +--| (62)
+             |  |                         |  +--------------Leptonetela_caucasica
+             |  |                      +--| (84)
+             |  |                      |  |  +---------Leptonetela_liuzhai
+             |  |                      |  +--| (35)
+             |  |                      |     +-----------Leptonetela_zhai
+             |  |                   +--| (43)
+             |  |                   |  |              +----------Leptonetela_anshun
+             |  |                   |  |     +--------| (90)
+             |  |                   |  |     |        +----------------Leptonetela_hamata
+             |  |                   |  |  +--| (49)
+             |  |                   |  |  |  |                         +--Leptonetela_arvanitidisi
+             |  |                   |  |  |  |                 +-------| (99)
+             |  |                   |  |  |  |                 |       +----Leptonetela_kanellisi
+             |  |                   |  |  |  |              +--| (90)
+             |  |                   |  |  |  |              |  |   +-----Leptonetela_paragamiani
+             |  |                   |  |  |  |              |  +---| (100)
+             |  |                   |  |  |  |              |      +--Leptonetela_penevi
+             |  |                   |  |  |  |           +--| (77)
+             |  |                   |  |  |  |           |  |      +-----Leptonetela_chiosensis
+             |  |                   |  |  |  |           |  |  +---| (81)
+             |  |                   |  |  |  |           |  |  |   +-------------Leptonetela_tianxingensis
+             |  |                   |  |  |  |           |  +--| (71)
+             |  |                   |  |  |  |           |     |   +----Leptonetela_parlonga
+             |  |                   |  |  |  |           |     +---| (100)
+             |  |                   |  |  |  |           |         +--Leptonetela_rudong
+             |  |                   |  |  |  |        +--| (56)
+             |  |                   |  |  |  |        |  |     +--------Leptonetela_hangzhouensis
+             |  |                   |  |  |  |        |  |  +--| (85)
+             |  |                   |  |  |  |        |  |  |  +-----------Leptonetela_jiahe
+             |  |                   |  |  |  |        |  +--| (71)
+             |  |                   |  |  |  |        |     |  +-------------Leptonetela_huoyan
+             |  |                   |  |  |  |        |     +--| (64)
+             |  |                   |  |  |  |        |        |  +---------------Leptonetela_tianxinensis
+             |  |                   |  |  |  |        |        +--| (98)
+             |  |                   |  |  |  |        |           +-----Leptonetela_xianren
+             |  |                   |  |  |  |     +--| (53)
+             |  |                   |  |  |  |     |  |            +--Leptonetela_digitata
+             |  |                   |  |  |  |     |  |  +---------| (100)
+             |  |                   |  |  |  |     |  |  |         +--Leptonetela_wuming
+             |  |                   |  |  |  |     |  +--| (95)
+             |  |                   |  |  |  |     |     |     +---------Leptonetela_encun
+             |  |                   |  |  |  |     |     |  +--| (98)
+             |  |                   |  |  |  |     |     |  |  |         +--Leptonetela_lihu
+             |  |                   |  |  |  |     |     |  |  +---------| (100)
+             |  |                   |  |  |  |     |     |  |            +-------Leptonetela_robustispina
+             |  |                   |  |  |  |     |     +--| (96)
+             |  |                   |  |  |  |     |        +-----Leptonetela_shuang
+             |  |                   |  |  |  |  +--| (54)
+             |  |                   |  |  |  |  |  |     +---------Leptonetela_erlong
+             |  |                   |  |  |  |  |  |  +--| (39)
+             |  |                   |  |  |  |  |  |  |  |   +--------Leptonetela_flabellaris
+             |  |                   |  |  |  |  |  |  |  +---| (100)
+             |  |                   |  |  |  |  |  |  |      +-----------Leptonetela_shicheng
+             |  |                   |  |  |  |  |  +--| (85)
+             |  |                   |  |  |  |  |     |         +-----Leptonetela_liping
+             |  |                   |  |  |  |  |     |     +---| (100)
+             |  |                   |  |  |  |  |     |     |   +----Leptonetela_qiangdao
+             |  |                   |  |  |  |  |     |  +--| (99)
+             |  |                   |  |  |  |  |     |  |  +----------Leptonetela_yaoi
+             |  |                   |  |  |  |  |     +--| (58)
+             |  |                   |  |  |  |  |        +--------------Leptonetela_meiwang
+             |  |                   |  |  |  +--| (40)
+             |  |                   |  |  |     |        +--------------Leptonetela_lineata
+             |  |                   |  |  |     |     +--| (90)
+             |  |                   |  |  |     |     |  |  +-------------Leptonetela_meitan
+             |  |                   |  |  |     |     |  +--| (99)
+             |  |                   |  |  |     |     |     +------Leptonetela_xinhua
+             |  |                   |  |  |     |  +--| (65)
+             |  |                   |  |  |     |  |  +-------------Leptonetela_liuguan
+             |  |                   |  |  |     +--| (61)
+             |  |                   |  |  |        +------------Leptonetela_thracia
+             |  |                   |  +--| (44)
+             |  |                   |     |                          +--Leptonetela_changtu
+             |  |                   |     |                    +-----| (100)
+             |  |                   |     |                    |     +--Leptonetela_chuan
+             |  |                   |     |                 +--| (65)
+             |  |                   |     |                 |  +---------Leptonetela_jinsha
+             |  |                   |     |              +--| (66)
+             |  |                   |     |              |  +----------Leptonetela_quinquespinata
+             |  |                   |     |           +--| (98)
+             |  |                   |     |           |  +----------Leptonetela_tiankeng
+             |  |                   |     |        +--| (99)
+             |  |                   |     |        |  +--------Leptonetela_niubizi
+             |  |                   |     |     +--| (84)
+             |  |                   |     |     |  +--------------Leptonetela_pungitia
+             |  |                   |     |  +--| (86)
+             |  |                   |     |  |  |     +----------Leptonetela_liangfeng
+             |  |                   |     |  |  |  +--| (90)
+             |  |                   |     |  |  |  |  +------Leptonetela_mayang
+             |  |                   |     |  |  +--| (84)
+             |  |                   |     |  |     |    +----Leptonetela_longyu
+             |  |                   |     |  |     +----| (100)
+             |  |                   |     |  |          |      +--Leptonetela_sexdentata
+             |  |                   |     |  |          |  +---| (100)
+             |  |                   |     |  |          |  |   +----Leptonetela_tawo
+             |  |                   |     |  |          +--| (100)
+             |  |                   |     |  |             +-------Leptonetela_zakou
+             |  |                   |     +--| (71)
+             |  |                   |        |       +--Leptonetela_gang
+             |  |                   |        |    +--| (100)
+             |  |                   |        |    |  +--Leptonetela_jiulong
+             |  |                   |        +----| (99)
+             |  |                   |             |       +--Leptonetela_mita
+             |  |                   |             +-------| (100)
+             |  |                   |                     +--Leptonetela_panbao
+             |  |                +--| (53)
+             |  |                |  |        +-------------------Leptonetela_dashui
+             |  |                |  |     +--| (97)
+             |  |                |  |     |  +--------Leptonetela_feilong
+             |  |                |  |  +--| (70)
+             |  |                |  |  |  +---------------Leptonetela_rudicula
+             |  |                |  +--| (49)
+             |  |                |     +-----------Leptonetela_sexdigiti
+             |  |             +--| (51)
+             |  |             |  |  +------------Leptonetela_chakou
+             |  |             |  +--| (57)
+             |  |             |     |                   +----Leptonetela_chenjia
+             |  |             |     |              +----| (100)
+             |  |             |     |              |    +-------Leptonetela_yangi
+             |  |             |     |           +--| (100)
+             |  |             |     |           |  +-------Leptonetela_geminispina
+             |  |             |     |        +--| (48)
+             |  |             |     |        |  |   +--------Leptonetela_dabian
+             |  |             |     |        |  +---| (99)
+             |  |             |     |        |      +---Leptonetela_gigachela
+             |  |             |     |     +--| (32)
+             |  |             |     |     |  +-------Leptonetela_maxillacostata
+             |  |             |     |  +--| (34)
+             |  |             |     |  |  |               +--Leptonetela_kangsa
+             |  |             |     |  |  |            +--| (100)
+             |  |             |     |  |  |            |  +--Leptonetela_shanji
+             |  |             |     |  |  |         +--| (99)
+             |  |             |     |  |  |         |  |  +--Leptonetela_langdong
+             |  |             |     |  |  |         |  +--| (100)
+             |  |             |     |  |  |         |     +--Leptonetela_shibingensis
+             |  |             |     |  |  |  +------| (100)
+             |  |             |     |  |  |  |      +--Leptonetela_wangjia
+             |  |             |     |  |  +--| (58)
+             |  |             |     |  |     +------Leptonetela_palmata
+             |  |             |     +--| (27)
+             |  |             |        |     +---Leptonetela_curvispinosa
+             |  |             |        |  +--| (100)
+             |  |             |        |  |  |  +--Leptonetela_dao
+             |  |             |        |  |  +--| (100)
+             |  |             |        |  |     +--Leptonetela_xiaoyan
+             |  |             |        +--| (90)
+             |  |             |           +-----Leptonetela_pentakis
+             |  |          +--| (30)
+             |  |          |  |               +--Leptonetela_gubin
+             |  |          |  |            +--| (100)
+             |  |          |  |            |  +--Leptonetela_lujia
+             |  |          |  |     +------| (100)
+             |  |          |  |     |      +----Leptonetela_tetracantha
+             |  |          |  |  +--| (91)
+             |  |          |  |  |  +-------Leptonetela_longli
+             |  |          |  +--| (88)
+             |  |          |     +-----------Leptonetela_suae
+             |  |      +---| (57)
+             |  |      |   |              +--Leptonetela_danxia
+             |  |      |   |           +--| (99)
+             |  |      |   |           |  +--------Leptonetela_wenzhu
+             |  |      |   +-----------| (100)
+             |  |      |               +--Leptonetela_la
+             |  +------| (100)
+             |         |     +----Leptonetela_bama
+             |         |  +--| (91)
+             |         |  |  +--Leptonetela_shuilian
+             |         +--| (57)
+             |            +-----------------Leptonetela_lianhua
+       +-----| (91)
+       |     |            +-------Calileptoneta_helferi
+       |     |         +--| (99)
+       |     |         |  +----------Calileptoneta_sylva
+       |     |      +--| (85)
+       |     |      |  +----------Calileptoneta_noyoana
+       |     |   +--| (100)
+       |     |   |  +-----------------Calileptoneta_ubicki
+       |     +---| (84)
+       |         +--------------------------------Appaleptoneta_barrowsi
+    +--| (94)
+    |  |      +---------------------Archoleptoneta_schusteri
+    |  |  +---| (100)
+    |  |  |   +-------------Austrochilus_forsteri
+    |  +--| (87)
+    |     +------------------Gradungula_sorenseni
++---| (94)
+|   +------------Selenops_nesophilus
+|
++---Salticus_scenicus
+|
++-----------------------------------------------Opopaea_simoni
+
+
+Consensus tree in newick format: 
+
+((((((((Appaleptoneta_credula:0.2154148321,Rhyssoleptoneta_latitarsa:0.3066802870)93:0.0459211587,((((Barusia_insulana:0.1064367138,(Barusia_korculana:0.0693004708,Barusia_maheni:0.0983457577)100:0.0216472438)100:0.1331032557,Cataleptoneta_lingulata:0.1946504594)99:0.1430262692,(Sulcia_nocturna:0.0517937067,Sulcia_orientalis:0.1101624377)100:0.0683909032)98:0.0921070261,Cataleptoneta_aesculapii:0.4607679495)97:0.0791976981)67:0.0589915898,((((((((((Appaleptoneta_fiskei:0.3049266861,Leptoneta_handeulgulensis:0.1812509367)87:0.0731980124,((Masirana_bonghwaensis:0.0632981301,Masirana_glabra:0.1816486445)81:0.0102181419,Masirana_ilweolensis:0.1132321028)72:0.0315959446)86:0.0427617469,Masirana_flabelli:0.1949636011)92:0.0162683151,Falcileptoneta_unmunensis:0.1932495626)89:0.0429740194,Falcileptoneta_juwangensis:0.1139101120)90:0.0196373597,(Neoleptoneta_capilla:0.1783193235,Neoleptoneta_rainesi:0.2004896636)99:0.1509432244)59:0.0074576525,Masirana_longipalpis:0.2316446412)55:0.0175992025,((((((Leptoneta_spinipalpus:0.0075407171,Longileptoneta_weolakensis:0.0186006234)100:0.0532717796,(Longileptoneta_byeonsanbando:0.0283281903,Longileptoneta_jangseongensis:0.0362145142)100:0.0478483388)100:0.0190799171,Longileptoneta_songniensis:0.0726731027)98:0.0278473261,Longileptoneta_buyongsan:0.0441118350)81:0.0201844246,Longileptoneta_gayaensis:0.0850113752)99:0.0275162954,Longileptoneta_jirisan:0.0814911728)96:0.0779103267)49:0.0165485377,((((Falcileptoneta_baegunsanensis:0.1541378721,Falcileptoneta_yebongsanensis:0.1745353785)97:0.0626681269,((Falcileptoneta_odaesanensis:0.1577600599,Longileptoneta_gachangensis:0.1480407234)91:0.0085487209,Leptoneta_taeguensis:0.1509033390)90:0.0228527823)92:0.0412978692,(Falcileptoneta_boeunensis:0.0769779339,(((((Falcileptoneta_coreana:0.0760046129,Leptoneta_hogyegulensis:0.1025657574)100:0.0443537712,Leptoneta_soryongensis:0.1822564657)98:0.0371796713,Falcileptoneta_simboggulensis:0.1592059298)98:0.0740408906,Falcileptoneta_geumdaensis:0.3076696879)58:0.0000020712,(Falcileptoneta_digitalis:0.1891759045,((((Falcileptoneta_dolsan:0.0479617317,Falcileptoneta_geumsanensis:0.0683303983)100:0.0376831544,(Leptoneta_namhensis:0.1720716689,Leptoneta_paikmyeonggulensis:0.1250280382)100:0.1977268479)98:0.0604210298,Falcileptoneta_hansanensis:0.0861987913)66:0.0142489034,Leptoneta_seogwipoensis:0.1679764197)97:0.0284151803)92:0.0421345786)38:0.0000020722)95:0.0367079530)92:0.0333359527,(((((Falcileptoneta_bifurca:0.1152677991,Falcileptoneta_sunchangensis:0.1602934901)100:0.0168729754,Falcileptoneta_taoqii:0.2683421538)95:0.0341244156,((Falcileptoneta_umyeonsanensis:0.0820263745,Leptoneta_chilbosanensis:0.1288630640)98:0.0434543578,Leptoneta_kwangreungensis:0.0822818643)96:0.0681889128)98:0.0356754791,(Falcileptoneta_chiakensis:0.1094927967,Falcileptoneta_secula:0.0427886961)100:0.1697509519)88:0.0301531164,(Falcileptoneta_maewhaensis:0.2365851935,Falcileptoneta_moakensis:0.2429648484)87:0.0521254365)93:0.0206192139)87:0.0241845333)62:0.0453737642,((((Leptoneta_convexa:0.0705710111,Leptoneta_microphthalma:0.0976963362)99:0.0987342469,Leptoneta_paroculus:0.1085828917)99:0.0874011173,Leptoneta_infuscata:0.1133135247)99:0.1510581737,Protoleptoneta_bulgarica:0.3199635614)56:0.0190047313)81:0.0553323562)64:0.0477178354,(((((((((((Falcileptoneta_musculina:0.1970236395,(Leptonetela_mengzongensis:0.0732099392,Leptonetela_tongzi:0.0246353516)100:0.0937010903)93:0.0190799117,(Leptonetela_reticulopecta:0.2076338274,Leptonetela_sanyan:0.1315329202)100:0.0653937095)90:0.0273573660,Leptonetela_nanmu:0.1975377051)88:0.0324949228,Leptonetela_caucasica:0.3016418415)62:0.0000667646,(Leptonetela_liuzhai:0.2007731386,Leptonetela_zhai:0.2482400082)35:0.0000022333)84:0.0118593249,(((Leptonetela_anshun:0.2273516639,Leptonetela_hamata:0.3350103519)90:0.1777201320,(((((((Leptonetela_arvanitidisi:0.0580447855,Leptonetela_kanellisi:0.1118177220)99:0.1607095248,(Leptonetela_paragamiani:0.1269028183,Leptonetela_penevi:0.0194857068)100:0.0959955985)90:0.0303133691,((Leptonetela_chiosensis:0.1235484641,Leptonetela_tianxingensis:0.2790020185)81:0.0937597302,(Leptonetela_parlonga:0.1137995020,Leptonetela_rudong:0.0719767391)100:0.0909353383)71:0.0060862857)77:0.0304798768,((Leptonetela_hangzhouensis:0.1949724408,Leptonetela_jiahe:0.2387592189)85:0.0528015670,(Leptonetela_huoyan:0.2875683644,(Leptonetela_tianxinensis:0.3270055066,Leptonetela_xianren:0.1367168748)98:0.0271394001)64:0.0144809039)71:0.0114811467)56:0.0110176615,((Leptonetela_digitata:0.0407175615,Leptonetela_wuming:0.0455248355)100:0.2051867603,((Leptonetela_encun:0.1996224230,(Leptonetela_lihu:0.0762318371,Leptonetela_robustispina:0.1702417552)100:0.2024620182)98:0.0541539051,Leptonetela_shuang:0.1268962407)96:0.0299679279)95:0.0495049441)53:0.0066667262,((Leptonetela_erlong:0.2148168454,(Leptonetela_flabellaris:0.1877158210,Leptonetela_shicheng:0.2507856932)100:0.0912407297)39:0.0000025980,(((Leptonetela_liping:0.1299549555,Leptonetela_qiangdao:0.1086012577)100:0.0902882270,Leptonetela_yaoi:0.2272034430)99:0.0730208554,Leptonetela_meiwang:0.3044001964)58:0.0110395416)85:0.0288457714)54:0.0076141098,(((Leptonetela_lineata:0.3072041986,(Leptonetela_meitan:0.2841041670,Leptonetela_xinhua:0.1497918436)99:0.0622181229)90:0.0438572439,Leptonetela_liuguan:0.2918018643)65:0.0221578062,Leptonetela_thracia:0.2561177614)61:0.0087750385)40:0.0000026250)49:0.0143627871,((((((((Leptonetela_changtu:0.0494762936,Leptonetela_chuan:0.0186026530)100:0.1242705963,Leptonetela_jinsha:0.2033130763)65:0.0157103977,Leptonetela_quinquespinata:0.2175020440)66:0.0438144580,Leptonetela_tiankeng:0.2283927589)98:0.0438396178,Leptonetela_niubizi:0.1931140264)99:0.0362146379,Leptonetela_pungitia:0.3095416711)84:0.0191462610,((Leptonetela_liangfeng:0.2302862282,Leptonetela_mayang:0.1545274934)90:0.0294436409,(Leptonetela_longyu:0.1147517738,((Leptonetela_sexdentata:0.0684219284,Leptonetela_tawo:0.1073089364)100:0.0930046229,Leptonetela_zakou:0.1699326673)100:0.0404021508)100:0.1055086316)84:0.0214040612)86:0.0257709678,((Leptonetela_gang:0.0530965126,Leptonetela_jiulong:0.0508531101)100:0.0715537872,(Leptonetela_mita:0.0378652682,Leptonetela_panbao:0.0697512414)100:0.1631077387)99:0.1085807751)71:0.0205097604)44:0.0114635204)43:0.0071972110,(((Leptonetela_dashui:0.4037217516,Leptonetela_feilong:0.1820811309)97:0.0551570087,Leptonetela_rudicula:0.3292261450)70:0.0183478915,Leptonetela_sexdigiti:0.2544005543)49:0.0114127577)53:0.0193870097,(Leptonetela_chakou:0.2689494785,((((((Leptonetela_chenjia:0.1129193099,Leptonetela_yangi:0.1691301341)100:0.1098868001,Leptonetela_geminispina:0.1594098660)100:0.0612436531,(Leptonetela_dabian:0.1908336169,Leptonetela_gigachela:0.0907849329)99:0.0958993959)48:0.0507706949,Leptonetela_maxillacostata:0.1639478028)32:0.0101987715,((((Leptonetela_kangsa:0.0560351230,Leptonetela_shanji:0.0338032185)100:0.0138185092,(Leptonetela_langdong:0.0305896963,Leptonetela_shibingensis:0.0323417491)100:0.0121295576)99:0.0378524447,Leptonetela_wangjia:0.0470820912)100:0.1462334434,Leptonetela_palmata:0.1391426115)58:0.0420093637)34:0.0233276800,((Leptonetela_curvispinosa:0.0964748541,(Leptonetela_dao:0.0176049991,Leptonetela_xiaoyan:0.0384429066)100:0.0424498373)100:0.0674159351,Leptonetela_pentakis:0.1366122720)90:0.0354599298)27:0.0102419408)57:0.0273366427)51:0.0294691249,((((Leptonetela_gubin:0.0746902850,Leptonetela_lujia:0.0512525412)100:0.0080548833,Leptonetela_tetracantha:0.1086431262)100:0.1453680001,Leptonetela_longli:0.1759728809)91:0.0057277344,Leptonetela_suae:0.2423799956)88:0.0373883972)30:0.0000025021,((Leptonetela_danxia:0.0392763857,Leptonetela_wenzhu:0.1952766529)99:0.0259938520,Leptonetela_la:0.0401592563)100:0.2444506975)57:0.0838474848,((Leptonetela_bama:0.1159716519,Leptonetela_shuilian:0.0751028219)91:0.0426287762,Leptonetela_lianhua:0.3557470429)57:0.0179402555)100:0.1547034954)89:0.0351124520,((((Calileptoneta_helferi:0.1730285668,Calileptoneta_sylva:0.2230320373)99:0.0573057263,Calileptoneta_noyoana:0.2278179449)85:0.0730933066,Calileptoneta_ubicki:0.3684519474)100:0.0489674052,Appaleptoneta_barrowsi:0.6500127127)84:0.0840121923)91:0.1327356931,((Archoleptoneta_schusteri:0.4464699836,Austrochilus_forsteri:0.2813709919)100:0.0980224993,Gradungula_sorenseni:0.3864673108)87:0.0402175949)94:0.0754731331,Selenops_nesophilus:0.2705008367)94:0.0946402059,Salticus_scenicus:0.0891429263,Opopaea_simoni:0.9526788354);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 20:34:57 2026
+Total CPU time used: 1744.230092 seconds (0h:29m:4s)
+Total wall-clock time used: 1772.943923 seconds (0h:29m:32s)
+

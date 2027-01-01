@@ -1,0 +1,336 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 45 taxa with 5 partitions and 3320 total sites (40.7075% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	12	373	210	120	160	160	12S.fasta
+   2	DNA	34	412	180	101	242	242	16S.fasta
+   3	DNA	21	1415	131	35	1245	1245	18S.fasta
+   4	DNA	19	324	251	141	41	41	28S.fasta
+   5	DNA	43	796	364	247	500	500	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2+F+I+R2:12S.fasta,TPM2u+I+R2:16S.fasta,TIM3+G4:18S.fasta,TN+F+G4:28S.fasta,TIM2+F+I+G4:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2+F+I+R2       -2240.298    4500.596 + 3.01e-314    4501.204 + 3.23e-314    4539.812 + 1.48e-323
+   2  TPM2u+I+R2        -2339.594    4691.188 + 3.01e-314    4691.396 + 3.23e-314    4715.314 + 1.48e-323
+   3  TIM3+G4           -2992.933    5995.867 + 3.01e-314    5995.909 + 3.23e-314    6022.141 + 1.48e-323
+   4  TN+F+G4           -2300.714    4615.429 + 3.01e-314    4615.783 + 3.23e-314    4641.894 + 1.48e-323
+   5  TIM2+F+I+G4       -7388.902   14795.804 + 3.01e-314   14796.033 + 3.23e-314   14837.921 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F+I+R2    1.5080  TIM2{3.00292,5.79077,12.3575}+F{0.383084,0.21966,0.183923,0.213333}+I{0.293411}+R2{0.55436,0.438929,0.152229,4.97064}
+   2  TPM2u+F+I+R2   0.6752  TPM2u{2.26391,17.0053}+F{0.295877,0.276335,0.180649,0.247139}+I{0.519209}+R2{0.441131,1.101,0.03966,12.968}
+   3  TIM3+F+G4      0.0594  TIM3{2.97158,6.09527,16.3443}+F{0.240355,0.238773,0.295,0.225872}+G4{0.256868}
+   4  TN+F+G4        1.2934  TN{0.966915,1.9481}+F{0.203963,0.290136,0.341214,0.164687}+G4{4.89699}
+   5  TIM2+F+I+G4    2.4826  TIM2{6.02137,9.63294,40.6612}+F{0.281616,0.260301,0.185216,0.272867}+I{0.594267}+G4{1.05992}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -17194.7869 (s.e. 413.6216)
+Unconstrained log-likelihood (without tree): -14713.8045
+Number of free parameters (#branches + #model parameters): 129
+Akaike information criterion (AIC) score: 34647.5738
+Corrected Akaike information criterion (AICc) score: 34658.0879
+Bayesian information criterion (BIC) score: 35435.4697
+
+Marginal log-likelihood of the tree: -20503.6814
+Marginal Akaike information criterion (mAIC) score: 41265.3628
+
+Total tree length (sum of branch lengths): 3.3845
+Sum of internal branch lengths: 0.6136 (18.1298% of tree length)
+
+WARNING: 2 near-zero internal branches (<0.0003) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Holothuria_leucospilota' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                  +**Echinaster_echinophorus
+               +**| (90)
+               |  |  +--Echinaster_brasiliensis
+               |  +--| (99)
+               |     +--Echinaster_guyanensis
+            +--| (47)
+            |  +**Echinaster_spinulosus
+         +--| (47)
+         |  +-------------Echinaster_sentus
+      +--| (99)
+      |  +--Echinaster_paucispinus
+   +--| (71)
+   |  |                 +--Henricia_aspera
+   |  |              +--| (85)
+   |  |              |  |  +--Henricia_pachyderma
+   |  |              |  +--| (92)
+   |  |              |     +--Henricia_oculata
+   |  |           +--| (62)
+   |  |           |  |  +--Aleutihenricia_reticulata
+   |  |           |  +--| (99)
+   |  |           |     +--Aleutihenricia_beringiana
+   |  |        +--| (96)
+   |  |        |  |              +--Henricia_nipponica
+   |  |        |  |           +--| (44)
+   |  |        |  |           |  |  +--Henricia_compacta
+   |  |        |  |           |  +--| (87)
+   |  |        |  |           |     +--Henricia_obesa
+   |  |        |  |        +--| (75)
+   |  |        |  |        |  |        +--Henricia_kinkasana
+   |  |        |  |        |  |     +--| (87)
+   |  |        |  |        |  |     |  |  +--Henricia_pertusa
+   |  |        |  |        |  |     |  +--| (91)
+   |  |        |  |        |  |     |     |  +--Henricia_regularis
+   |  |        |  |        |  |     |     +--| (100)
+   |  |        |  |        |  |     |        +--Henricia_elachys
+   |  |        |  |        |  |  +--| (82)
+   |  |        |  |        |  |  |  |        +--Henricia_lisa
+   |  |        |  |        |  |  |  |     +--| (98)
+   |  |        |  |        |  |  |  |     |  +--Henricia_sanguinolenta
+   |  |        |  |        |  |  |  |  +--| (84)
+   |  |        |  |        |  |  |  |  |  +--Henricia_reniossa
+   |  |        |  |        |  |  |  +--| (81)
+   |  |        |  |        |  |  |     +--Henricia_olga
+   |  |        |  |        |  +--| (53)
+   |  |        |  |        |     +--Henricia_epiphysialis
+   |  |        |  |     +--| (81)
+   |  |        |  |     |  +--Henricia_tumida
+   |  |        |  |  +--| (99)
+   |  |        |  |  |  |  +--Henricia_leviuscula
+   |  |        |  |  |  +--| (100)
+   |  |        |  |  |     +--Henricia_djakonovi
+   |  |        |  +--| (49)
+   |  |        |     |     +--Henricia_ohshimai
+   |  |        |     |  +--| (100)
+   |  |        |     |  |  |     +--Henricia_perforata
+   |  |        |     |  |  |  +--| (100)
+   |  |        |     |  |  |  |  +**Henricia_orientalis
+   |  |        |     |  |  +--| (100)
+   |  |        |     |  |     |  +--Henricia_anomala
+   |  |        |     |  |     +--| (99)
+   |  |        |     |  |        +--Henricia_aucklandiae
+   |  |        |     +--| (69)
+   |  |        |        +--Odontohenricia_fisheri
+   |  |     +--| (87)
+   |  |     |  +--Echinaster_farquhari
+   |  |  +--| (93)
+   |  |  |  +----Rhopiella_hirsuta
+   |  +--| (95)
+   |     +--Henricia_pacifica
++--| (95)
+|  |              +--Echinaster_luzonicus
+|  |           +--| (100)
+|  |           |  +--Echinaster_purpureus
+|  |        +**| (28)
+|  |        |  +--Echinaster_stereosomus
+|  |     +--| (88)
+|  |     |  +--Echinaster_sepositus
+|  |  +--| (100)
+|  |  |  +--Echinaster_callosus
+|  +--| (93)
+|     +--Henricia_tahia
+|
+|  +---Patiria_miniata
++--| (86)
+|  |   +------------Asterias_forbesi
+|  +---| (92)
+|      +---Plectaster_decanus
+|
++-----------------------------------------------------------Holothuria_leucospilota
+
+Tree in newick format:
+
+(((((((Echinaster_echinophorus:0.0000023469,(Echinaster_brasiliensis:0.0010603120,Echinaster_guyanensis:0.0009310665)99:0.0027123154)90:0.0000028685,Echinaster_spinulosus:0.0000010121)47:0.0037418955,Echinaster_sentus:0.2995447539)47:0.0019497772,Echinaster_paucispinus:0.0053583039)99:0.0778635834,((((((Henricia_aspera:0.0272909212,(Henricia_pachyderma:0.0301455130,Henricia_oculata:0.0174510866)92:0.0077068153)85:0.0040394149,(Aleutihenricia_reticulata:0.0255900829,Aleutihenricia_beringiana:0.0233595635)99:0.0158968131)62:0.0036989841,(((((Henricia_nipponica:0.0373882996,(Henricia_compacta:0.0045582667,Henricia_obesa:0.0029876548)87:0.0010951149)44:0.0007663481,(((Henricia_kinkasana:0.0045047893,(Henricia_pertusa:0.0064873194,(Henricia_regularis:0.0037944805,Henricia_elachys:0.0020727188)100:0.0202626753)91:0.0020612757)87:0.0033244980,(((Henricia_lisa:0.0008743521,Henricia_sanguinolenta:0.0019015359)98:0.0067852161,Henricia_reniossa:0.0072102189)84:0.0036874205,Henricia_olga:0.0203088076)81:0.0042576985)82:0.0036921071,Henricia_epiphysialis:0.0198581466)53:0.0013500013)75:0.0060786216,Henricia_tumida:0.0477262055)81:0.0051850977,(Henricia_leviuscula:0.0006945160,Henricia_djakonovi:0.0011544418)100:0.0223842137)99:0.0112419037,((Henricia_ohshimai:0.0195759943,((Henricia_perforata:0.0023187518,Henricia_orientalis:0.0000022549)100:0.0114773351,(Henricia_anomala:0.0229971063,Henricia_aucklandiae:0.0095196074)99:0.0061932836)100:0.0122973320)100:0.0113237710,Odontohenricia_fisheri:0.0323388550)69:0.0047273935)49:0.0011912287)96:0.0062384560,Echinaster_farquhari:0.0228224529)87:0.0031204674,Rhopiella_hirsuta:0.1100774750)93:0.0113539181,Henricia_pacifica:0.0287633494)95:0.0112220879)71:0.0129531591,(((((Echinaster_luzonicus:0.0113467056,Echinaster_purpureus:0.0152639851)100:0.0208380019,Echinaster_stereosomus:0.0488703405)28:0.0000013521,Echinaster_sepositus:0.0777227621)88:0.0170507839,Echinaster_callosus:0.0286632559)100:0.0744280320,Henricia_tahia:0.0356599013)93:0.0185430668)95:0.0711035437,(Patiria_miniata:0.0930220958,(Asterias_forbesi:0.2800742863,Plectaster_decanus:0.0870850385)92:0.0865397917)86:0.0232238047,Holothuria_leucospilota:1.2525468151);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -17194.808921
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                  +--Echinaster_echinophorus
+               +--| (90)
+               |  |  +--Echinaster_brasiliensis
+               |  +--| (99)
+               |     +--Echinaster_guyanensis
+            +--| (47)
+            |  +--Echinaster_spinulosus
+         +--| (47)
+         |  +-------------Echinaster_sentus
+      +--| (99)
+      |  +--Echinaster_paucispinus
+   +--| (71)
+   |  |                 +--Henricia_aspera
+   |  |              +--| (85)
+   |  |              |  |  +--Henricia_pachyderma
+   |  |              |  +--| (92)
+   |  |              |     +--Henricia_oculata
+   |  |           +--| (62)
+   |  |           |  |  +--Aleutihenricia_reticulata
+   |  |           |  +--| (99)
+   |  |           |     +--Aleutihenricia_beringiana
+   |  |        +--| (96)
+   |  |        |  |              +--Henricia_nipponica
+   |  |        |  |           +--| (44)
+   |  |        |  |           |  |  +--Henricia_compacta
+   |  |        |  |           |  +--| (87)
+   |  |        |  |           |     +--Henricia_obesa
+   |  |        |  |        +--| (75)
+   |  |        |  |        |  |        +--Henricia_kinkasana
+   |  |        |  |        |  |     +--| (87)
+   |  |        |  |        |  |     |  |  +--Henricia_pertusa
+   |  |        |  |        |  |     |  +--| (91)
+   |  |        |  |        |  |     |     |  +--Henricia_regularis
+   |  |        |  |        |  |     |     +--| (100)
+   |  |        |  |        |  |     |        +--Henricia_elachys
+   |  |        |  |        |  |  +--| (82)
+   |  |        |  |        |  |  |  |        +--Henricia_lisa
+   |  |        |  |        |  |  |  |     +--| (98)
+   |  |        |  |        |  |  |  |     |  +--Henricia_sanguinolenta
+   |  |        |  |        |  |  |  |  +--| (84)
+   |  |        |  |        |  |  |  |  |  +--Henricia_reniossa
+   |  |        |  |        |  |  |  +--| (81)
+   |  |        |  |        |  |  |     +--Henricia_olga
+   |  |        |  |        |  +--| (53)
+   |  |        |  |        |     +--Henricia_epiphysialis
+   |  |        |  |     +--| (81)
+   |  |        |  |     |  +--Henricia_tumida
+   |  |        |  |  +--| (99)
+   |  |        |  |  |  |  +--Henricia_leviuscula
+   |  |        |  |  |  +--| (100)
+   |  |        |  |  |     +--Henricia_djakonovi
+   |  |        |  +--| (49)
+   |  |        |     |     +--Henricia_ohshimai
+   |  |        |     |  +--| (100)
+   |  |        |     |  |  |     +--Henricia_perforata
+   |  |        |     |  |  |  +--| (100)
+   |  |        |     |  |  |  |  +--Henricia_orientalis
+   |  |        |     |  |  +--| (100)
+   |  |        |     |  |     |  +--Henricia_anomala
+   |  |        |     |  |     +--| (99)
+   |  |        |     |  |        +--Henricia_aucklandiae
+   |  |        |     +--| (69)
+   |  |        |        +--Odontohenricia_fisheri
+   |  |     +--| (87)
+   |  |     |  +--Echinaster_farquhari
+   |  |  +--| (93)
+   |  |  |  +----Rhopiella_hirsuta
+   |  +--| (95)
+   |     +--Henricia_pacifica
++--| (95)
+|  |              +--Echinaster_luzonicus
+|  |           +--| (100)
+|  |           |  +--Echinaster_purpureus
+|  |        +--| (58)
+|  |        |  +--Echinaster_sepositus
+|  |     +--| (88)
+|  |     |  +--Echinaster_stereosomus
+|  |  +--| (100)
+|  |  |  +--Echinaster_callosus
+|  +--| (93)
+|     +--Henricia_tahia
+|
+|  +---Patiria_miniata
++--| (86)
+|  |   +------------Asterias_forbesi
+|  +---| (92)
+|      +---Plectaster_decanus
+|
++-----------------------------------------------------------Holothuria_leucospilota
+
+
+Consensus tree in newick format: 
+
+(((((((Echinaster_echinophorus:0.0000021861,(Echinaster_brasiliensis:0.0010603094,Echinaster_guyanensis:0.0009310199)99:0.0027119040)90:0.0029364442,Echinaster_spinulosus:0.0000023647)47:0.0008516237,Echinaster_sentus:0.2995434775)47:0.0017657444,Echinaster_paucispinus:0.0054609208)99:0.0779319833,((((((Henricia_aspera:0.0272848583,(Henricia_pachyderma:0.0301380757,Henricia_oculata:0.0174465846)92:0.0077067955)85:0.0040405542,(Aleutihenricia_reticulata:0.0255823427,Aleutihenricia_beringiana:0.0233529364)99:0.0158932200)62:0.0036968039,(((((Henricia_nipponica:0.0373784921,(Henricia_compacta:0.0045603440,Henricia_obesa:0.0029845287)87:0.0010936589)44:0.0007765045,(((Henricia_kinkasana:0.0045023620,(Henricia_pertusa:0.0064844379,(Henricia_regularis:0.0037940025,Henricia_elachys:0.0020733563)100:0.0202542642)91:0.0020626823)87:0.0033219880,(((Henricia_lisa:0.0008759322,Henricia_sanguinolenta:0.0018994501)98:0.0067831570,Henricia_reniossa:0.0072102305)84:0.0036840904,Henricia_olga:0.0202959096)81:0.0042659781)82:0.0037168708,Henricia_epiphysialis:0.0198510336)53:0.0013176351)75:0.0060746614,Henricia_tumida:0.0477111305)81:0.0051843294,(Henricia_leviuscula:0.0006953524,Henricia_djakonovi:0.0011543447)100:0.0223750818)99:0.0112434264,((Henricia_ohshimai:0.0195742991,((Henricia_perforata:0.0023180309,Henricia_orientalis:0.0000022279)100:0.0114738407,(Henricia_anomala:0.0229906427,Henricia_aucklandiae:0.0095169810)99:0.0061924335)100:0.0122919045)100:0.0113209648,Odontohenricia_fisheri:0.0323276340)69:0.0047266290)49:0.0011933156)96:0.0062354502,Echinaster_farquhari:0.0228214359)87:0.0031313051,Rhopiella_hirsuta:0.1100436871)93:0.0113544371,Henricia_pacifica:0.0287456259)95:0.0112183471)71:0.0129567401,(((((Echinaster_luzonicus:0.0113415587,Echinaster_purpureus:0.0152673839)100:0.0206965769,Echinaster_sepositus:0.0776987612)58:0.0004800901,Echinaster_stereosomus:0.0487410725)88:0.0167674256,Echinaster_callosus:0.0286464098)100:0.0744483209,Henricia_tahia:0.0356756075)93:0.0185321958)95:0.0711107135,(Patiria_miniata:0.0930076888,(Asterias_forbesi:0.2799918522,Plectaster_decanus:0.0870430458)92:0.0866159054)86:0.0232187223,Holothuria_leucospilota:1.2525011491);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 18:25:44 2026
+Total CPU time used: 52.93322 seconds (0h:0m:52s)
+Total wall-clock time used: 53.95588684 seconds (0h:0m:53s)
+

@@ -1,0 +1,336 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 45 taxa with 5 partitions and 4295 total sites (45.637% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	14	1005	105	39	928	928	28S.fasta
+   2	DNA	25	900	688	487	272	272	ITS.fasta
+   3	DNA	30	1381	396	194	1032	1032	RBCL.fasta
+   4	DNA	22	603	193	115	389	389	RPS4.fasta
+   5	DNA	34	406	152	65	283	283	TRNLF.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: HKY+F+I:28S.fasta,GTR+F+I+G4:ITS.fasta,TIM+F+I+G4:RBCL.fasta,TVM+F+G4:RPS4.fasta,HKY+F+G4:TRNLF.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  HKY+F+I           -2144.909    4301.817 + 3.03e-314    4301.901 + 3.23e-314    4331.293 + 1.48e-323
+   2  GTR+F+I+G4       -10014.504   20051.008 + 3.03e-314   20051.305 + 3.23e-314   20103.834 + 1.48e-323
+   3  TIM+F+I+G4        -5655.275   11328.550 + 3.03e-314   11328.681 + 3.23e-314   11375.625 + 1.48e-323
+   4  TVM+F+G4          -2815.433    5648.865 + 3.03e-314    5649.169 + 3.23e-314    5688.482 + 1.48e-323
+   5  HKY+F+G4          -1936.310    3884.620 + 3.03e-314    3884.830 + 3.23e-314    3908.658 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  HKY+F+I        0.1494  HKY{4.4257}+F{0.237034,0.242058,0.329873,0.191035}+I{0.890197}
+   2  GTR+F+I+G4     3.2892  GTR{0.541785,1.59272,1.0972,0.902303,2.33308}+F{0.170054,0.275616,0.360381,0.193949}+I{0.239166}+G4{1.79736}
+   3  TIM+F+I+G4     0.4275  TIM{2.89049,0.489764,6.5015}+F{0.29011,0.16518,0.221835,0.322875}+I{0.456262}+G4{0.623881}
+   4  TVM+F+G4       0.6531  TVM{1.51246,6.23301,0.212623,1.87883}+F{0.354928,0.150643,0.17858,0.315849}+G4{0.390759}
+   5  HKY+F+G4       0.4936  HKY{4.88291}+F{0.340438,0.161075,0.194034,0.304454}+G4{0.229593}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -22559.0911 (s.e. 397.6405)
+Unconstrained log-likelihood (without tree): -18264.9865
+Number of free parameters (#branches + #model parameters): 127
+Akaike information criterion (AIC) score: 45372.1823
+Corrected Akaike information criterion (AICc) score: 45379.9845
+Bayesian information criterion (BIC) score: 46180.5635
+
+Marginal log-likelihood of the tree: -27703.6128
+Marginal Akaike information criterion (mAIC) score: 55661.2257
+
+Total tree length (sum of branch lengths): 1.7948
+Sum of internal branch lengths: 0.5706 (31.7936% of tree length)
+
+WARNING: 5 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Lepidozia_ulothrix' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                           +------Anastrophyllopsis_subcomplicata
+                       +---| (99)
+                       |   +--Lophonardia_jamesonii
+                    +--| (98)
+                    |  |  +-----------Chaetophyllopsis_whiteleggei
+                    |  +--| (98)
+                    |     |              +--Gottschelia_schizopleura
+                    |     +--------------| (100)
+                    |                    +--Gottschelia_microphylla
+                 +--| (79)
+                 |  |     +---Lophozia_ventricosa
+                 |  |  +--| (93)
+                 |  |  |  +-----------------Scapania_nemorea
+                 |  +--| (84)
+                 |     +------Barbilophozia_sudetica
+              +--| (80)
+              |  |  +---------Nothogymnomitrion_erosum
+              |  +--| (95)
+              |     +-----Protolophozia_elongata
+           +--| (82)
+           |  |                   +**Herzogobryum_vermiculare
+           |  +-------------------| (100)
+           |                      +--Herzogobryum_atrocapillum
+     +-----| (100)
+     |     |                                  +---Cephalomitrion_aterrimum
+     |     |                               +--| (81)
+     |     |                               |  |           +--------Kymatocalyx_madagascariensis
+     |     |                               |  |        +--| (75)
+     |     |                               |  |        |  |  +--Cylindrocolea_recurvifolia
+     |     |                               |  |        |  +--| (84)
+     |     |                               |  |        |     +-----------Cephaloziopsis_intertexta
+     |     |                               |  |     +--| (49)
+     |     |                               |  |     |  +------Cephaloziella_microphylla
+     |     |                               |  |  +--| (69)
+     |     |                               |  |  |  +---Cylindrocolea_kiaeri
+     |     |                               |  +**| (46)
+     |     |                               |     +--Cephaloziella_tahora
+     |     |                            +--| (86)
+     |     |                            |  +-----------Cephaloziella_minutiloba
+     |     |                         +--| (57)
+     |     |                         |  |                    +**Cephaloziella_divaricata
+     |     |                         |  |                 +--| (17)
+     |     |                         |  |                 |  |  +--Cephaloziella_stellulifera
+     |     |                         |  |                 |  +**| (7)
+     |     |                         |  |                 |     +--Cephaloziella_grimsulana
+     |     |                         |  |              +--| (19)
+     |     |                         |  |              |  +--Cephaloziella_hampeana
+     |     |                         |  |           +**| (56)
+     |     |                         |  |           |  +---Cephaloziella_massalongoi
+     |     |                         |  |        +--| (98)
+     |     |                         |  |        |  |  +--Cephaloziella_varians
+     |     |                         |  |        |  +--| (89)
+     |     |                         |  |        |     +--Cephaloziella_polystratosa
+     |     |                         |  |     +--| (94)
+     |     |                         |  |     |  +------------Metacephalozia_crispata
+     |     |                         |  |  +--| (81)
+     |     |                         |  |  |  +--Cephaloziella_hirta
+     |     |                         |  +**| (28)
+     |     |                         |     +--Cylindrocolea_rhizantha
+     |     |                      +--| (53)
+     |     |                      |  |               +--Cephaloziella_aspericaulis
+     |     |                      |  |     +---------| (99)
+     |     |                      |  |     |         +**Cephaloziella_konstantinovae
+     |     |                      |  |  +--| (87)
+     |     |                      |  |  |  |        +------Douiniella_spinicaulis
+     |     |                      |  |  |  |     +**| (39)
+     |     |                      |  |  |  |     |  +----Chonecolea_schusteri
+     |     |                      |  |  |  |  +--| (79)
+     |     |                      |  |  |  |  |  +--Cephaloziella_fragillima
+     |     |                      |  |  |  +--| (87)
+     |     |                      |  |  |     +-------Chonecolea_doellingeri
+     |     |                      |  +--| (55)
+     |     |                      |     +----Gymnocoleopsis_cylindriformis
+     |     |                   +--| (63)
+     |     |                   |  |   +---Cephaloziella_elachista
+     |     |                   |  +---| (97)
+     |     |                   |      +--Cephaloziella_rubella
+     |     |                +--| (97)
+     |     |                |  +-----------Cephaloziella_verrucosa
+     |     +----------------| (100)
+     |                      |      +------Cephaloziella_turneri
+     |                      +------| (99)
+     |                             +----Kymatocalyx_dominicensis
++----| (99)
+|    +-------------------------Odontoschisma_denudatum
+|
++----------------Syzygiella_autumnalis
+|
++------------------------------------Lepidozia_ulothrix
+
+Tree in newick format:
+
+((((((((Anastrophyllopsis_subcomplicata:0.0319421150,Lophonardia_jamesonii:0.0152492155)99:0.0186466954,(Chaetophyllopsis_whiteleggei:0.0496820665,(Gottschelia_schizopleura:0.0042068737,Gottschelia_microphylla:0.0058967795)100:0.0626365594)98:0.0101188531)98:0.0099546842,((Lophozia_ventricosa:0.0190569524,Scapania_nemorea:0.0753407503)93:0.0052693869,Barbilophozia_sudetica:0.0321763973)84:0.0096609869)79:0.0026814264,(Nothogymnomitrion_erosum:0.0425807918,Protolophozia_elongata:0.0277117265)95:0.0106542973)80:0.0068131628,(Herzogobryum_vermiculare:0.0000027179,Herzogobryum_atrocapillum:0.0027311512)100:0.0821783949)82:0.0101698327,(((((((Cephalomitrion_aterrimum:0.0165896735,((((Kymatocalyx_madagascariensis:0.0396855980,(Cylindrocolea_recurvifolia:0.0066565362,Cephaloziopsis_intertexta:0.0490193403)84:0.0137618624)75:0.0020217563,Cephaloziella_microphylla:0.0290072659)49:0.0046873506,Cylindrocolea_kiaeri:0.0181699404)69:0.0068323170,Cephaloziella_tahora:0.0039241176)46:0.0000022905)81:0.0103821644,Cephaloziella_minutiloba:0.0506177216)86:0.0055317799,(((((((Cephaloziella_divaricata:0.0000022830,(Cephaloziella_stellulifera:0.0024763916,Cephaloziella_grimsulana:0.0056058743)7:0.0000026262)17:0.0024731286,Cephaloziella_hampeana:0.0087469888)19:0.0027352815,Cephaloziella_massalongoi:0.0176559316)56:0.0000012345,(Cephaloziella_varians:0.0021591115,Cephaloziella_polystratosa:0.0003203211)89:0.0007922755)98:0.0116889270,Metacephalozia_crispata:0.0559406492)94:0.0026375751,Cephaloziella_hirta:0.0130176994)81:0.0080867427,Cylindrocolea_rhizantha:0.0113315547)28:0.0000023554)57:0.0105034154,(((Cephaloziella_aspericaulis:0.0013547241,Cephaloziella_konstantinovae:0.0000010000)99:0.0412583367,(((Douiniella_spinicaulis:0.0318625831,Chonecolea_schusteri:0.0223276214)39:0.0000023043,Cephaloziella_fragillima:0.0075637693)79:0.0057847283,Chonecolea_doellingeri:0.0364321376)87:0.0090238304)87:0.0067486372,Gymnocoleopsis_cylindriformis:0.0241821459)55:0.0024096791)53:0.0064150677,(Cephaloziella_elachista:0.0177386973,Cephaloziella_rubella:0.0062668193)97:0.0200203053)63:0.0033552595,Cephaloziella_verrucosa:0.0518086867)97:0.0131050227,(Cephaloziella_turneri:0.0305312941,Kymatocalyx_dominicensis:0.0233174829)99:0.0323324500)100:0.0709729622)100:0.0255352025,Odontoschisma_denudatum:0.1090476834)99:0.0227305933,Syzygiella_autumnalis:0.0708540941,Lepidozia_ulothrix:0.1533557477);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -22559.125651
+Robinson-Foulds distance between ML tree and consensus tree: 8
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                           +------Anastrophyllopsis_subcomplicata
+                       +---| (99)
+                       |   +--Lophonardia_jamesonii
+                    +--| (98)
+                    |  |  +-----------Chaetophyllopsis_whiteleggei
+                    |  +--| (98)
+                    |     |              +--Gottschelia_schizopleura
+                    |     +--------------| (100)
+                    |                    +--Gottschelia_microphylla
+                 +--| (79)
+                 |  |     +---Lophozia_ventricosa
+                 |  |  +--| (93)
+                 |  |  |  +-----------------Scapania_nemorea
+                 |  +--| (84)
+                 |     +------Barbilophozia_sudetica
+              +--| (80)
+              |  |  +---------Nothogymnomitrion_erosum
+              |  +--| (95)
+              |     +-----Protolophozia_elongata
+           +--| (82)
+           |  |                   +--Herzogobryum_vermiculare
+           |  +-------------------| (100)
+           |                      +--Herzogobryum_atrocapillum
+     +-----| (100)
+     |     |                                     +---Cephalomitrion_aterrimum
+     |     |                                  +--| (81)
+     |     |                                  |  |           +--------Kymatocalyx_madagascariensis
+     |     |                                  |  |        +--| (75)
+     |     |                                  |  |        |  |  +--Cylindrocolea_recurvifolia
+     |     |                                  |  |        |  +--| (84)
+     |     |                                  |  |        |     +-----------Cephaloziopsis_intertexta
+     |     |                                  |  |     +--| (49)
+     |     |                                  |  |     |  +------Cephaloziella_microphylla
+     |     |                                  |  |  +--| (69)
+     |     |                                  |  |  |  +---Cylindrocolea_kiaeri
+     |     |                                  |  +--| (46)
+     |     |                                  |     +--Cephaloziella_tahora
+     |     |                               +--| (86)
+     |     |                               |  +-----------Cephaloziella_minutiloba
+     |     |                            +--| (35)
+     |     |                            |  |                    +--Cephaloziella_divaricata
+     |     |                            |  |                 +--| (75)
+     |     |                            |  |                 |  +--Cephaloziella_stellulifera
+     |     |                            |  |              +--| (39)
+     |     |                            |  |              |  +---Cephaloziella_massalongoi
+     |     |                            |  |           +--| (28)
+     |     |                            |  |           |  +--Cephaloziella_hampeana
+     |     |                            |  |        +--| (56)
+     |     |                            |  |        |  +--Cephaloziella_grimsulana
+     |     |                            |  |     +--| (98)
+     |     |                            |  |     |  |  +--Cephaloziella_varians
+     |     |                            |  |     |  +--| (89)
+     |     |                            |  |     |     +--Cephaloziella_polystratosa
+     |     |                            |  |  +--| (94)
+     |     |                            |  |  |  +------------Metacephalozia_crispata
+     |     |                            |  +--| (81)
+     |     |                            |     +--Cephaloziella_hirta
+     |     |                         +--| (57)
+     |     |                         |  +--Cylindrocolea_rhizantha
+     |     |                      +--| (53)
+     |     |                      |  |               +--Cephaloziella_aspericaulis
+     |     |                      |  |     +---------| (99)
+     |     |                      |  |     |         +--Cephaloziella_konstantinovae
+     |     |                      |  |  +--| (87)
+     |     |                      |  |  |  |        +------Douiniella_spinicaulis
+     |     |                      |  |  |  |     +--| (39)
+     |     |                      |  |  |  |     |  +----Chonecolea_schusteri
+     |     |                      |  |  |  |  +--| (79)
+     |     |                      |  |  |  |  |  +--Cephaloziella_fragillima
+     |     |                      |  |  |  +--| (87)
+     |     |                      |  |  |     +-------Chonecolea_doellingeri
+     |     |                      |  +--| (55)
+     |     |                      |     +----Gymnocoleopsis_cylindriformis
+     |     |                   +--| (63)
+     |     |                   |  |   +---Cephaloziella_elachista
+     |     |                   |  +---| (97)
+     |     |                   |      +--Cephaloziella_rubella
+     |     |                +--| (97)
+     |     |                |  +-----------Cephaloziella_verrucosa
+     |     +----------------| (100)
+     |                      |      +------Cephaloziella_turneri
+     |                      +------| (99)
+     |                             +----Kymatocalyx_dominicensis
++----| (99)
+|    +-------------------------Odontoschisma_denudatum
+|
++----------------Syzygiella_autumnalis
+|
++------------------------------------Lepidozia_ulothrix
+
+
+Consensus tree in newick format: 
+
+((((((((Anastrophyllopsis_subcomplicata:0.0319431112,Lophonardia_jamesonii:0.0152470320)99:0.0186426473,(Chaetophyllopsis_whiteleggei:0.0496815398,(Gottschelia_schizopleura:0.0042067468,Gottschelia_microphylla:0.0058974131)100:0.0626345655)98:0.0101166072)98:0.0099532097,((Lophozia_ventricosa:0.0190560576,Scapania_nemorea:0.0753383890)93:0.0052687687,Barbilophozia_sudetica:0.0321749123)84:0.0096598437)79:0.0026799678,(Nothogymnomitrion_erosum:0.0425800883,Protolophozia_elongata:0.0277117734)95:0.0106527095)80:0.0068136623,(Herzogobryum_vermiculare:0.0000026166,Herzogobryum_atrocapillum:0.0027300693)100:0.0821750978)82:0.0101691070,((((((((Cephalomitrion_aterrimum:0.0165857386,((((Kymatocalyx_madagascariensis:0.0395057549,(Cylindrocolea_recurvifolia:0.0070494001,Cephaloziopsis_intertexta:0.0489929052)84:0.0122763475)75:0.0030965531,Cephaloziella_microphylla:0.0290143369)49:0.0046751899,Cylindrocolea_kiaeri:0.0181755894)69:0.0067241360,Cephaloziella_tahora:0.0039242612)46:0.0000023090)81:0.0104667320,Cephaloziella_minutiloba:0.0506251784)86:0.0055245052,(((((((Cephaloziella_divaricata:0.0000029357,Cephaloziella_stellulifera:0.0024793377)75:0.0014001370,Cephaloziella_massalongoi:0.0176551823)39:0.0010734051,Cephaloziella_hampeana:0.0087462345)28:0.0014500943,Cephaloziella_grimsulana:0.0056049182)56:0.0012859607,(Cephaloziella_varians:0.0021582698,Cephaloziella_polystratosa:0.0003194543)89:0.0007919071)98:0.0116910923,Metacephalozia_crispata:0.0559405869)94:0.0026384806,Cephaloziella_hirta:0.0130115858)81:0.0080892589)35:0.0060966281,Cylindrocolea_rhizantha:0.0113164060)57:0.0044082609,(((Cephaloziella_aspericaulis:0.0013545666,Cephaloziella_konstantinovae:0.0000028135)99:0.0412567615,(((Douiniella_spinicaulis:0.0319143888,Chonecolea_schusteri:0.0223551728)39:0.0000023883,Cephaloziella_fragillima:0.0075640642)79:0.0057226408,Chonecolea_doellingeri:0.0364367354)87:0.0090227914)87:0.0067752532,Gymnocoleopsis_cylindriformis:0.0241795739)55:0.0024005785)53:0.0064057290,(Cephaloziella_elachista:0.0177293240,Cephaloziella_rubella:0.0062764802)97:0.0200205676)63:0.0033152956,Cephaloziella_verrucosa:0.0518371277)97:0.0131294486,(Cephaloziella_turneri:0.0305363370,Kymatocalyx_dominicensis:0.0233163204)99:0.0323344427)100:0.0709789451)100:0.0255327270,Odontoschisma_denudatum:0.1090474328)99:0.0227285353,Syzygiella_autumnalis:0.0708529318,Lepidozia_ulothrix:0.1533548200);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 17:55:49 2026
+Total CPU time used: 100.737362 seconds (0h:1m:40s)
+Total wall-clock time used: 102.9319742 seconds (0h:1m:42s)
+

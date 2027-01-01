@@ -1,0 +1,822 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 168 taxa with 3 partitions and 1790 total sites (41.7066% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	47	728	333	235	432	432	CAD.fasta
+   2	DNA	167	659	360	239	371	371	COI.fasta
+   3	DNA	77	403	242	145	198	198	WG.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2+F+I+G4:CAD.fasta,GTR+F+R5:COI.fasta,TN+F+I+G4:WG.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2+F+I+G4       -6333.183   12684.365 + 3.01e-314   12684.616 + 3.23e-314   12725.678 + 1.48e-323
+   2  GTR+F+R5         -16550.874   33135.749 + 3.01e-314   33136.704 + 3.23e-314   33212.091 + 1.48e-323
+   3  TN+F+I+G4         -5408.275   10832.550 + 3.01e-314   10832.916 + 3.23e-314   10864.542 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F+I+G4    1.0068  TIM2{3.02432,7.9702,19.7681}+F{0.317637,0.163627,0.225714,0.293022}+I{0.53096}+G4{1.31333}
+   2  GTR+F+R5       1.0635  GTR{4.96627,16.9492,27.0229,1.58905,100}+F{0.306371,0.149292,0.147048,0.397289}+R5{0.600394,0.0115939,0.14919,0.533789,0.125097,1.66516,0.089258,4.3042,0.036061,8.89914}
+   3  TN+F+I+G4      0.8840  TN{2.82362,6.05768}+F{0.212274,0.292645,0.326499,0.168582}+I{0.347482}+G4{0.622257}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -28156.4713 (s.e. 1085.7144)
+Unconstrained log-likelihood (without tree): -8581.6660
+Number of free parameters (#branches + #model parameters): 366
+Akaike information criterion (AIC) score: 57044.9427
+Corrected Akaike information criterion (AICc) score: 57233.7297
+Bayesian information criterion (BIC) score: 59054.2720
+
+Marginal log-likelihood of the tree: -29344.8397
+Marginal Akaike information criterion (mAIC) score: 59421.6794
+
+Total tree length (sum of branch lengths): 7.7981
+Sum of internal branch lengths: 2.1639 (27.7489% of tree length)
+
+WARNING: 2 near-zero internal branches (<0.0006) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Biston_betularia' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                    +--Aegilia_describens
+                                 +--| (93)
+                                 |  +--Aegilia_sundascribens
+                         +-------| (100)
+                         |       +---Aegilia_indescribens
+                      +--| (59)
+                      |  |       +--Stictoptera_aequisecta
+                      |  +-------| (100)
+                      |          +**Stictoptera_pammeces
+                   +--| (97)
+                   |  |              +-------Stictoptera_signifera
+                   |  |           +--| (48)
+                   |  |           |  +--Stictoptera_columba
+                   |  |        +--| (46)
+                   |  |        |  +-------Stictoptera_swinhoei
+                   |  |     +--| (47)
+                   |  |     |  +-------Stictoptera_trajiciens
+                   |  |  +--| (83)
+                   |  |  |  +-------Stictoptera_cucullioides
+                   |  +--| (85)
+                   |     |     +-----Stictoptera_conturbata
+                   |     |  +--| (98)
+                   |     |  |  |       +--Stictoptera_grisea
+                   |     |  |  |  +----| (100)
+                   |     |  |  |  |    +---Stictoptera_plagifera
+                   |     |  |  +--| (97)
+                   |     |  |     +---Stictoptera_macromma
+                   |     +--| (92)
+                   |        +-----Stictoptera_multistriata
+                +--| (48)
+                |  |      +--Gyrtona_pseudoquadratifera
+                |  |   +--| (98)
+                |  |   |  |  +---------Gyrtona_semicarbonalis
+                |  |   |  +--| (69)
+                |  |   |     |    +-----Gyrtona_obliqualis
+                |  |   |     +----| (99)
+                |  |   |          +-------Gyrtona_proximalis
+                |  +---| (99)
+                |      +-----Gyrtona_polionota
+             +--| (51)
+             |  |                          +--Lophoptera_anthyalus
+             |  |                       +--| (100)
+             |  |                       |  +**Lophoptera_parallelnotata
+             |  |                    +--| (99)
+             |  |                    |  +----Lophoptera_tripartita
+             |  |                 +--| (96)
+             |  |                 |  |       +--Lophoptera_arcuata
+             |  |                 |  +-------| (100)
+             |  |                 |          +**Lophoptera_chlorograpta
+             |  |              +--| (96)
+             |  |              |  +---Lophoptera_brunnistis
+             |  |           +--| (87)
+             |  |           |  |                 +--Lophoptera_coangulata
+             |  |           |  |              +--| (95)
+             |  |           |  |              |  +----Lophoptera_transpallida
+             |  |           |  |           +--| (65)
+             |  |           |  |           |  |  +-------Lophoptera_illucida
+             |  |           |  |           |  +--| (69)
+             |  |           |  |           |     |  +--Lophoptera_leucostriga
+             |  |           |  |           |     +--| (99)
+             |  |           |  |           |        +----Lophoptera_belli
+             |  |           |  |        +--| (55)
+             |  |           |  |        |  |  +--Lophoptera_nama
+             |  |           |  |        |  +--| (100)
+             |  |           |  |        |     +---Lophoptera_brunnama
+             |  |           |  |     +--| (59)
+             |  |           |  |     |  +-----Lophoptera_stipata
+             |  |           |  |  +--| (75)
+             |  |           |  |  |  |     +--Lophoptera_pallibasis
+             |  |           |  |  |  |  +--| (99)
+             |  |           |  |  |  |  |  +-----Lophoptera_purpuriridis
+             |  |           |  |  |  +--| (57)
+             |  |           |  |  |     |     +----Lophoptera_longipennis
+             |  |           |  |  |     |  +--| (48)
+             |  |           |  |  |     |  |  +---Lophoptera_punctapex
+             |  |           |  |  |     +--| (42)
+             |  |           |  |  |        |  +---Lophoptera_quadrinotata
+             |  |           |  |  |        +--| (69)
+             |  |           |  |  |           +----Lophoptera_tenuis
+             |  |           |  +--| (83)
+             |  |           |     |           +---Lophoptera_hemithyris
+             |  |           |     |        +--| (95)
+             |  |           |     |        |  +---Lophoptera_phaeobasis
+             |  |           |     |     +--| (98)
+             |  |           |     |     |  +------Lophoptera_abbreviata
+             |  |           |     |  +--| (64)
+             |  |           |     |  |  |  +----------------Lophoptera_flavina
+             |  |           |     |  |  +--| (64)
+             |  |           |     |  |     +-----Lophoptera_univalva
+             |  |           |     +--| (84)
+             |  |           |        |        +--Lophoptera_lineigera
+             |  |           |        |     +--| (100)
+             |  |           |        |     |  +--Lophoptera_squammigera
+             |  |           |        |  +--| (100)
+             |  |           |        |  |  +---Lophoptera_vittigera
+             |  |           |        +--| (100)
+             |  |           |           |  +---Lophoptera_squammilinea
+             |  |           |           +--| (100)
+             |  |           |              +--Lophoptera_melanesigera
+             |  |        +--| (88)
+             |  |        |  |     +----Lophoptera_acuda
+             |  |        |  |  +--| (73)
+             |  |        |  |  |  |   +--Lophoptera_chalybea
+             |  |        |  |  |  +---| (100)
+             |  |        |  |  |      +-----Lophoptera_khasiana
+             |  |        |  +--| (93)
+             |  |        |     +------Lophoptera_dialeuca
+             |  |     +**| (61)
+             |  |     |  +-------Diascoides_ferruginea
+             |  |  +--| (72)
+             |  |  |  +-----------Odontodes_pallidifimbria
+             |  +--| (84)
+             |     +-------Pellinentelia_huma
+          +--| (44)
+          |  |                    +-----Anigraea_deleta
+          |  |               +----| (60)
+          |  |               |    |  +----Marathyssa_harmonica
+          |  |               |    +--| (90)
+          |  |               |       +---------Marathyssa_incisa
+          |  |            +--| (57)
+          |  |            |  |                +----Anigraea_mediifascia
+          |  |            |  |             +--| (89)
+          |  |            |  |             |  |  +----Anigraea_rubida
+          |  |            |  |             |  +--| (99)
+          |  |            |  |             |     |  +--Anigraea_serratilinea
+          |  |            |  |             |     +--| (100)
+          |  |            |  |             |        +--Anigraea_homochroa
+          |  |            |  |          +--| (99)
+          |  |            |  |          |  |     +----Anigraea_albomaculata
+          |  |            |  |          |  |  +--| (98)
+          |  |            |  |          |  |  |  +------Anigraea_ochrobasis
+          |  |            |  |          |  +--| (99)
+          |  |            |  |          |     +-----Anigraea_phaeopera
+          |  |            |  |       +--| (99)
+          |  |            |  |       |  +------Anigraea_mediopunctata
+          |  |            |  |  +----| (90)
+          |  |            |  |  |    +------Anigraea_cinctipalpis
+          |  |            |  +--| (42)
+          |  |            |     |  +-------------Eutelia_chrysotermina
+          |  |            |     +--| (73)
+          |  |            |        +---Odontodes_aleuca
+          |  |         +--| (58)
+          |  |         |  |         +--Anuga_kobesi
+          |  |         |  |      +--| (100)
+          |  |         |  |      |  +--Anuga_insuffusa
+          |  |         |  |   +--| (100)
+          |  |         |  |   |  +---------Anuga_indigofera
+          |  |         |  +---| (100)
+          |  |         |      +---Anuga_constricta
+          |  |      +--| (49)
+          |  |      |  |     +---------------Caedesa_apicenigra
+          |  |      |  |  +--| (96)
+          |  |      |  |  |  +-----------Mimanuga_canescens
+          |  |      |  +--| (94)
+          |  |      |     |     +------------Pataeta_carbo
+          |  |      |     |  +--| (99)
+          |  |      |     |  |  |  +----------------Anigraea_particolor
+          |  |      |     |  |  +--| (100)
+          |  |      |     |  |     +------Targalla_plumbea
+          |  |      |     +--| (98)
+          |  |      |        |     +-------Targalla_atripars
+          |  |      |        |  +--| (96)
+          |  |      |        |  |  |           +--Targalla_subocellata
+          |  |      |        |  |  |        +--| (69)
+          |  |      |        |  |  |        |  |         +**Targalla_infida
+          |  |      |        |  |  |        |  |  +------| (100)
+          |  |      |        |  |  |        |  |  |      +--Targalla_palliatrix
+          |  |      |        |  |  |        |  +--| (74)
+          |  |      |        |  |  |        |     +--Targalla_silvicola
+          |  |      |        |  |  |     +--| (89)
+          |  |      |        |  |  |     |  +--Targalla_sugii
+          |  |      |        |  |  |  +--| (88)
+          |  |      |        |  |  |  |  +-------------Targalla_suffundens
+          |  |      |        |  |  +--| (77)
+          |  |      |        |  |     +-------Targalla_delatrix
+          |  |      |        +--| (99)
+          |  |      |           |   +------Targalla_duplicilinea
+          |  |      |           +---| (99)
+          |  |      |               +-----------Targalla_scelerata
+          |  |  +---| (60)
+          |  |  |   |                      +--Aplotelia_diplographa
+          |  |  |   |           +----------| (100)
+          |  |  |   |           |          +--Aplotelia_tripartita
+          |  |  |   |        +--| (34)
+          |  |  |   |        |  |                     +--Eutelia_adulatricoides
+          |  |  |   |        |  |                  +--| (100)
+          |  |  |   |        |  |                  |  +---Eutelia_adulatrix
+          |  |  |   |        |  |               +--| (100)
+          |  |  |   |        |  |               |  |  +------Eutelia_geyeri
+          |  |  |   |        |  |               |  +--| (97)
+          |  |  |   |        |  |               |     +---Eutelia_catephioides
+          |  |  |   |        |  |           +---| (100)
+          |  |  |   |        |  |           |   +---Eutelia_discitriga
+          |  |  |   |        |  |        +--| (88)
+          |  |  |   |        |  |        |  |      +------Eutelia_favillatrixoides
+          |  |  |   |        |  |        |  +------| (100)
+          |  |  |   |        |  |        |         +-----Marathyssa_cuneata
+          |  |  |   |        |  |     +--| (84)
+          |  |  |   |        |  |     |  |   +---------Targallodes_vittalba
+          |  |  |   |        |  |     |  +---| (99)
+          |  |  |   |        |  |     |      |  +------Targallodes_rufula
+          |  |  |   |        |  |     |      +--| (97)
+          |  |  |   |        |  |     |         +-------Targallodes_violescens
+          |  |  |   |        |  |  +--| (76)
+          |  |  |   |        |  |  |  |                     +--Penicillaria_simplex
+          |  |  |   |        |  |  |  |                  +--| (100)
+          |  |  |   |        |  |  |  |                  |  +--Penicillaria_meeki
+          |  |  |   |        |  |  |  |               +--| (81)
+          |  |  |   |        |  |  |  |               |  +-------Penicillaria_dorsipuncta
+          |  |  |   |        |  |  |  |            +--| (81)
+          |  |  |   |        |  |  |  |            |  +--Penicillaria_jocosatrix
+          |  |  |   |        |  |  |  |         +--| (95)
+          |  |  |   |        |  |  |  |         |  +---------------Penicillaria_plusioides
+          |  |  |   |        |  |  |  +---------| (100)
+          |  |  |   |        |  |  |            +--Penicillaria_maculata
+          |  |  |   |        |  +--| (90)
+          |  |  |   |        |     |              +--------Marathyssa_basalis
+          |  |  |   |        |     |           +--| (93)
+          |  |  |   |        |     |           |  +---Eutelia_ablatrix
+          |  |  |   |        |     |        +--| (85)
+          |  |  |   |        |     |        |  +-----Eutelia_albisecta
+          |  |  |   |        |     |     +--| (66)
+          |  |  |   |        |     |     |  |   +**Marathyssa_furcata
+          |  |  |   |        |     |     |  +---| (100)
+          |  |  |   |        |     |     |      +--Marathyssa_pyrastis
+          |  |  |   |        |     |  +--| (76)
+          |  |  |   |        |     |  |  |  +---------Eutelia_abscondens
+          |  |  |   |        |     |  |  +--| (84)
+          |  |  |   |        |     |  |     +-------Eutelia_auratrix
+          |  |  |   |        |     +--| (21)
+          |  |  |   |        |        |  +---------Marathyssa_inficita
+          |  |  |   |        |        +--| (34)
+          |  |  |   |        |           +-------Marathyssa_minus
+          |  |  |   |     +--| (44)
+          |  |  |   |     |  +--------Eutelia_diapera
+          |  |  |   |  +--| (74)
+          |  |  |   |  |  |                                +--Atacira_angulata
+          |  |  |   |  |  |                             +--| (89)
+          |  |  |   |  |  |                             |  +--Atacira_rubrirena
+          |  |  |   |  |  |                          +**| (65)
+          |  |  |   |  |  |                          |  |  +--Atacira_melanephra
+          |  |  |   |  |  |                          |  +--| (94)
+          |  |  |   |  |  |                          |     +--Atacira_chalybsoides
+          |  |  |   |  |  |                       +--| (69)
+          |  |  |   |  |  |                       |  |  +**Atacira_glauca
+          |  |  |   |  |  |                       |  +--| (100)
+          |  |  |   |  |  |                       |     +**Atacira_josephinae
+          |  |  |   |  |  |                    +--| (79)
+          |  |  |   |  |  |                    |  |  +--Atacira_dimidiata
+          |  |  |   |  |  |                    |  +--| (66)
+          |  |  |   |  |  |                    |     +--Atacira_silvetissima
+          |  |  |   |  |  |                 +--| (86)
+          |  |  |   |  |  |                 |  |  +--Atacira_approximata
+          |  |  |   |  |  |                 |  +--| (100)
+          |  |  |   |  |  |                 |     +--Atacira_caesia
+          |  |  |   |  |  |              +--| (94)
+          |  |  |   |  |  |              |  +--Atacira_barlowi
+          |  |  |   |  |  |  +-----------| (100)
+          |  |  |   |  |  |  |           +----Atacira_olivaceiplaga
+          |  |  |   |  |  +--| (84)
+          |  |  |   |  |     |  +-----------Niklastelia_apicifascia
+          |  |  |   |  |     +--| (68)
+          |  |  |   |  |        |             +--Paectes_gertae
+          |  |  |   |  |        |          +--| (100)
+          |  |  |   |  |        |          |  +--Paectes_poliotis
+          |  |  |   |  |        |       +--| (99)
+          |  |  |   |  |        |       |  |   +**Paectes_cristatrix
+          |  |  |   |  |        |       |  +---| (100)
+          |  |  |   |  |        |       |      +**Paectes_roseovincta
+          |  |  |   |  |        |    +--| (99)
+          |  |  |   |  |        |    |  |     +----Paectes_subapicalis
+          |  |  |   |  |        |    |  |  +--| (80)
+          |  |  |   |  |        |    |  |  |  +---Paectes_costistrigata
+          |  |  |   |  |        |    |  +--| (64)
+          |  |  |   |  |        |    |     +-----Paectes_cyanodes
+          |  |  |   |  |        +----| (100)
+          |  |  |   |  |             |                 +--Paectes_abrostolella
+          |  |  |   |  |             |              +--| (96)
+          |  |  |   |  |             |              |  +--Paectes_pygmaea
+          |  |  |   |  |             |           +--| (81)
+          |  |  |   |  |             |           |  |     +---Paectes_acutangula
+          |  |  |   |  |             |           |  |  +--| (98)
+          |  |  |   |  |             |           |  |  |  +----Paectes_oculatrix
+          |  |  |   |  |             |           |  +--| (96)
+          |  |  |   |  |             |           |     |  +--Paectes_declinata
+          |  |  |   |  |             |           |     +--| (95)
+          |  |  |   |  |             |           |        +-----Paectes_lunodes
+          |  |  |   |  |             |        +--| (84)
+          |  |  |   |  |             |        |  |  +---Paectes_abrostoloides
+          |  |  |   |  |             |        |  +--| (100)
+          |  |  |   |  |             |        |     +--Paectes_fuscescens
+          |  |  |   |  |             |     +--| (94)
+          |  |  |   |  |             |     |  +-----Paectes_canofusa
+          |  |  |   |  |             |  +--| (80)
+          |  |  |   |  |             |  |  |     +--Paectes_arcigera
+          |  |  |   |  |             |  |  |  +--| (100)
+          |  |  |   |  |             |  |  |  |  +--Paectes_asper
+          |  |  |   |  |             |  |  +--| (100)
+          |  |  |   |  |             |  |     |  +--Paectes_nana
+          |  |  |   |  |             |  |     +--| (100)
+          |  |  |   |  |             |  |        +--Paectes_obrotunda
+          |  |  |   |  |             +--| (99)
+          |  |  |   |  |                |  +--Paectes_devincta
+          |  |  |   |  |                +--| (100)
+          |  |  |   |  |                   +--Paectes_nubifera
+          |  |  |   +--| (77)
+          |  |  |      |               +**Chlumetia_transversa
+          |  |  |      |    +----------| (100)
+          |  |  |      |    |          +--Chlumetia_brevisigna
+          |  |  |      +----| (94)
+          |  |  |           |    +---Chlumetia_euthysticha
+          |  |  |           +----| (100)
+          |  |  |                +----Chlumetia_postrubra
+          |  +--| (75)
+          |     |     +------Lophoptera_divitalis
+          |     |  +--| (46)
+          |     |  |  +---------Phalga_sinuosa
+          |     +--| (88)
+          |        +-----Lophoptera_xista
+       +--| (84)
+       |  |        +--Nagara_clara
+       |  +--------| (100)
+       |           +--Nagara_vitrea
++------| (94)
+|      |          +---------------------------Lymantria_dispar
+|      |    +-----| (98)
+|      |    |     |    +--------------Thyriodes_flabellum
+|      |    |     +----| (99)
+|      |    |          +----------------------------------Meganola_minuscula
+|      +----| (95)
+|           +---------------------------Spodoptera_frugiperda
+|
++---------------------------------------------------------Biston_betularia
+|
++--------------------Hemiceras_nigrescens
+
+Tree in newick format:
+
+((((((((((Aegilia_describens:0.0158414224,Aegilia_sundascribens:0.0159690217)93:0.0154522061,Aegilia_indescribens:0.0226155821)100:0.0472575682,(Stictoptera_aequisecta:0.0013842041,Stictoptera_pammeces:0.0000023883)100:0.0484473156)59:0.0078999704,(((((Stictoptera_signifera:0.0487790047,Stictoptera_columba:0.0196402063)48:0.0054478646,Stictoptera_swinhoei:0.0464778030)46:0.0021032367,Stictoptera_trajiciens:0.0475844458)47:0.0019189117,Stictoptera_cucullioides:0.0461578643)83:0.0028872572,((Stictoptera_conturbata:0.0348118862,((Stictoptera_grisea:0.0168019902,Stictoptera_plagifera:0.0247612213)100:0.0282710535,Stictoptera_macromma:0.0224180100)97:0.0085098269)98:0.0049428162,Stictoptera_multistriata:0.0338000977)92:0.0069177706)85:0.0065716197)97:0.0159222452,((Gyrtona_pseudoquadratifera:0.0170143591,(Gyrtona_semicarbonalis:0.0549457795,(Gyrtona_obliqualis:0.0350767118,Gyrtona_proximalis:0.0442726108)99:0.0290440953)69:0.0029682093)98:0.0149428012,Gyrtona_polionota:0.0344108973)99:0.0267925794)48:0.0040691602,(((((((((Lophoptera_anthyalus:0.0027119953,Lophoptera_parallelnotata:0.0004958547)100:0.0138529814,Lophoptera_tripartita:0.0277801065)99:0.0138759436,(Lophoptera_arcuata:0.0025620630,Lophoptera_chlorograpta:0.0000020640)100:0.0462886505)96:0.0100558123,Lophoptera_brunnistis:0.0237533689)96:0.0068611155,((((((Lophoptera_coangulata:0.0165083941,Lophoptera_transpallida:0.0312100498)95:0.0146808086,(Lophoptera_illucida:0.0462920107,(Lophoptera_leucostriga:0.0191284942,Lophoptera_belli:0.0286189259)99:0.0069579733)69:0.0029379711)65:0.0020514730,(Lophoptera_nama:0.0144120654,Lophoptera_brunnama:0.0231868766)100:0.0199266314)55:0.0052218435,Lophoptera_stipata:0.0326813865)59:0.0018696182,((Lophoptera_pallibasis:0.0164278201,Lophoptera_purpuriridis:0.0349463842)99:0.0061226767,((Lophoptera_longipennis:0.0295535701,Lophoptera_punctapex:0.0238649766)48:0.0021840083,(Lophoptera_quadrinotata:0.0231446475,Lophoptera_tenuis:0.0325570387)69:0.0042509794)42:0.0022100658)57:0.0067669529)75:0.0014247680,((((Lophoptera_hemithyris:0.0244318527,Lophoptera_phaeobasis:0.0262772195)95:0.0048771533,Lophoptera_abbreviata:0.0423968791)98:0.0070065817,(Lophoptera_flavina:0.0957121134,Lophoptera_univalva:0.0333446759)64:0.0051770268)64:0.0015003628,(((Lophoptera_lineigera:0.0018834738,Lophoptera_squammigera:0.0018360541)100:0.0189200242,Lophoptera_vittigera:0.0224230311)100:0.0041813441,(Lophoptera_squammilinea:0.0243196779,Lophoptera_melanesigera:0.0191011985)100:0.0103905798)100:0.0087197853)84:0.0030957408)83:0.0063356619)87:0.0066702155,((Lophoptera_acuda:0.0322400755,(Lophoptera_chalybea:0.0168816978,Lophoptera_khasiana:0.0371121268)100:0.0269343981)73:0.0039101903,Lophoptera_dialeuca:0.0419692769)93:0.0065888843)88:0.0188985118,Diascoides_ferruginea:0.0447239012)61:0.0000022472,Odontodes_pallidifimbria:0.0660774571)72:0.0038127473,Pellinentelia_huma:0.0472712280)84:0.0107426220)51:0.0135300807,((((((Anigraea_deleta:0.0332402034,(Marathyssa_harmonica:0.0302087729,Marathyssa_incisa:0.0543890685)90:0.0183777897)60:0.0284268046,(((((Anigraea_mediifascia:0.0296668262,(Anigraea_rubida:0.0297796244,(Anigraea_serratilinea:0.0138551468,Anigraea_homochroa:0.0202614704)100:0.0151563927)99:0.0054295528)89:0.0036449990,((Anigraea_albomaculata:0.0277052659,Anigraea_ochrobasis:0.0396869198)98:0.0158646842,Anigraea_phaeopera:0.0372100834)99:0.0098606752)99:0.0096391870,Anigraea_mediopunctata:0.0399900684)99:0.0090589511,Anigraea_cinctipalpis:0.0428057640)90:0.0302381406,(Eutelia_chrysotermina:0.0806747090,Odontodes_aleuca:0.0244437783)73:0.0054415706)42:0.0031447666)57:0.0160966655,(((Anuga_kobesi:0.0131562419,Anuga_insuffusa:0.0089620784)100:0.0215281094,Anuga_indigofera:0.0593713299)100:0.0145812216,Anuga_constricta:0.0258975087)100:0.0247413968)58:0.0089075349,((Caedesa_apicenigra:0.0873548914,Mimanuga_canescens:0.0677344057)96:0.0119277906,((Pataeta_carbo:0.0736480398,(Anigraea_particolor:0.0944486137,Targalla_plumbea:0.0407739849)100:0.0084738324)99:0.0083707674,((Targalla_atripars:0.0470542425,((((Targalla_subocellata:0.0180078638,((Targalla_infida:0.0000020722,Targalla_palliatrix:0.0041169623)100:0.0418592304,Targalla_silvicola:0.0163231008)74:0.0056645696)69:0.0052812592,Targalla_sugii:0.0154994028)89:0.0156196262,Targalla_suffundens:0.0782253184)88:0.0157476323,Targalla_delatrix:0.0481260695)77:0.0055768830)96:0.0110297069,(Targalla_duplicilinea:0.0399020463,Targalla_scelerata:0.0694125837)99:0.0218599828)99:0.0211895482)98:0.0099201657)94:0.0070696249)49:0.0039973412,(((((Aplotelia_diplographa:0.0143014875,Aplotelia_tripartita:0.0153192446)100:0.0598104150,(((((((Eutelia_adulatricoides:0.0097142813,Eutelia_adulatrix:0.0217724833)100:0.0079275112,(Eutelia_geyeri:0.0425325992,Eutelia_catephioides:0.0244524640)97:0.0030730816)100:0.0068453282,Eutelia_discitriga:0.0257083337)100:0.0259757206,(Eutelia_favillatrixoides:0.0407937432,Marathyssa_cuneata:0.0357928198)100:0.0387800678)88:0.0118920764,(Targallodes_vittalba:0.0596930431,(Targallodes_rufula:0.0396560036,Targallodes_violescens:0.0447944562)97:0.0097268822)99:0.0261304688)84:0.0100870981,(((((Penicillaria_simplex:0.0057449863,Penicillaria_meeki:0.0112589551)100:0.0205101374,Penicillaria_dorsipuncta:0.0471259990)81:0.0043149250,Penicillaria_jocosatrix:0.0197593830)81:0.0110169679,Penicillaria_plusioides:0.0877795072)95:0.0128987959,Penicillaria_maculata:0.0150146414)100:0.0596195939)76:0.0106861247,(((((Marathyssa_basalis:0.0496321209,Eutelia_ablatrix:0.0228763508)93:0.0054489327,Eutelia_albisecta:0.0365489677)85:0.0133328979,(Marathyssa_furcata:0.0000029220,Marathyssa_pyrastis:0.0060126515)100:0.0267819665)66:0.0038766395,(Eutelia_abscondens:0.0547019988,Eutelia_auratrix:0.0446586665)84:0.0050415701)76:0.0077656165,(Marathyssa_inficita:0.0551819686,Marathyssa_minus:0.0445400186)34:0.0034392936)21:0.0031787202)90:0.0133221957)34:0.0051508554,Eutelia_diapera:0.0516467109)44:0.0015430439,((((((((Atacira_angulata:0.0105744230,Atacira_rubrirena:0.0031437284)89:0.0022578942,(Atacira_melanephra:0.0099681004,Atacira_chalybsoides:0.0115944040)94:0.0033941539)65:0.0000019871,(Atacira_glauca:0.0000010003,Atacira_josephinae:0.0000028270)100:0.0095699190)69:0.0011934398,(Atacira_dimidiata:0.0082167435,Atacira_silvetissima:0.0137163795)66:0.0007580422)79:0.0012878851,(Atacira_approximata:0.0054972758,Atacira_caesia:0.0034843508)100:0.0102619659)86:0.0033486093,Atacira_barlowi:0.0144348970)94:0.0104661182,Atacira_olivaceiplaga:0.0293813806)100:0.0693058730,(Niklastelia_apicifascia:0.0659736872,((((Paectes_gertae:0.0053183424,Paectes_poliotis:0.0018372067)100:0.0154390378,(Paectes_cristatrix:0.0000024169,Paectes_roseovincta:0.0000010003)100:0.0259959900)99:0.0081705984,((Paectes_subapicalis:0.0280717954,Paectes_costistrigata:0.0255107252)80:0.0026147778,Paectes_cyanodes:0.0373940139)64:0.0039834758)99:0.0126286511,((((((Paectes_abrostolella:0.0108345821,Paectes_pygmaea:0.0151888363)96:0.0107722859,((Paectes_acutangula:0.0228067064,Paectes_oculatrix:0.0305512916)98:0.0040824304,(Paectes_declinata:0.0185172753,Paectes_lunodes:0.0336004853)95:0.0015704003)96:0.0018028552)81:0.0014412752,(Paectes_abrostoloides:0.0265102576,Paectes_fuscescens:0.0161646927)100:0.0139501048)84:0.0051681983,Paectes_canofusa:0.0330643330)94:0.0092776862,((Paectes_arcigera:0.0131863253,Paectes_asper:0.0120459155)100:0.0035557294,(Paectes_nana:0.0015373699,Paectes_obrotunda:0.0030712299)100:0.0036273187)100:0.0210717820)80:0.0041014331,(Paectes_devincta:0.0130808534,Paectes_nubifera:0.0118563139)100:0.0179277490)99:0.0169254991)100:0.0283179368)68:0.0043922580)84:0.0115592019)74:0.0076851338,((Chlumetia_transversa:0.0000022148,Chlumetia_brevisigna:0.0014304832)100:0.0609446559,(Chlumetia_euthysticha:0.0231519585,Chlumetia_postrubra:0.0284623445)100:0.0311231939)94:0.0318932725)77:0.0048576738)60:0.0244683212,((Lophoptera_divitalis:0.0388601451,Phalga_sinuosa:0.0586300113)46:0.0024236581,Lophoptera_xista:0.0364978970)88:0.0107328652)75:0.0116354612)44:0.0159000582,(Nagara_clara:0.0096297315,Nagara_vitrea:0.0208523153)100:0.0534794132)84:0.0182393712,((Lymantria_dispar:0.1572201670,(Thyriodes_flabellum:0.0820072192,Meganola_minuscula:0.1911460036)99:0.0279256098)98:0.0365593807,Spodoptera_frugiperda:0.1548796598)95:0.0279736731)94:0.0422899654,Biston_betularia:0.3152946368,Hemiceras_nigrescens:0.1148977778);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -28158.174972
+Robinson-Foulds distance between ML tree and consensus tree: 12
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                    +--Aegilia_describens
+                                 +--| (93)
+                                 |  +--Aegilia_sundascribens
+                         +-------| (100)
+                         |       +---Aegilia_indescribens
+                      +--| (59)
+                      |  |       +--Stictoptera_aequisecta
+                      |  +-------| (100)
+                      |          +--Stictoptera_pammeces
+                   +--| (97)
+                   |  |              +------Stictoptera_signifera
+                   |  |           +--| (50)
+                   |  |           |  +-----Stictoptera_cucullioides
+                   |  |        +--| (41)
+                   |  |        |  +-------Stictoptera_swinhoei
+                   |  |     +--| (33)
+                   |  |     |  +---Stictoptera_columba
+                   |  |  +--| (83)
+                   |  |  |  +-------Stictoptera_trajiciens
+                   |  +--| (85)
+                   |     |     +-----Stictoptera_conturbata
+                   |     |  +--| (98)
+                   |     |  |  |       +--Stictoptera_grisea
+                   |     |  |  |  +----| (100)
+                   |     |  |  |  |    +---Stictoptera_plagifera
+                   |     |  |  +--| (97)
+                   |     |  |     +---Stictoptera_macromma
+                   |     +--| (92)
+                   |        +-----Stictoptera_multistriata
+                +--| (48)
+                |  |       +--Gyrtona_pseudoquadratifera
+                |  |    +--| (98)
+                |  |    |  |  +---------Gyrtona_semicarbonalis
+                |  |    |  +--| (69)
+                |  |    |     |    +-----Gyrtona_obliqualis
+                |  |    |     +----| (99)
+                |  |    |          +-------Gyrtona_proximalis
+                |  +----| (99)
+                |       +-----Gyrtona_polionota
+             +--| (51)
+             |  |                          +--Lophoptera_anthyalus
+             |  |                       +--| (100)
+             |  |                       |  +--Lophoptera_parallelnotata
+             |  |                    +--| (99)
+             |  |                    |  +----Lophoptera_tripartita
+             |  |                 +--| (96)
+             |  |                 |  |       +--Lophoptera_arcuata
+             |  |                 |  +-------| (100)
+             |  |                 |          +--Lophoptera_chlorograpta
+             |  |              +--| (96)
+             |  |              |  +---Lophoptera_brunnistis
+             |  |           +--| (87)
+             |  |           |  |                 +--Lophoptera_coangulata
+             |  |           |  |              +--| (95)
+             |  |           |  |              |  +----Lophoptera_transpallida
+             |  |           |  |           +--| (65)
+             |  |           |  |           |  |  +-------Lophoptera_illucida
+             |  |           |  |           |  +--| (69)
+             |  |           |  |           |     |  +--Lophoptera_leucostriga
+             |  |           |  |           |     +--| (99)
+             |  |           |  |           |        +----Lophoptera_belli
+             |  |           |  |        +--| (55)
+             |  |           |  |        |  |  +--Lophoptera_nama
+             |  |           |  |        |  +--| (100)
+             |  |           |  |        |     +---Lophoptera_brunnama
+             |  |           |  |     +--| (59)
+             |  |           |  |     |  +----Lophoptera_stipata
+             |  |           |  |  +--| (75)
+             |  |           |  |  |  |     +--Lophoptera_pallibasis
+             |  |           |  |  |  |  +--| (99)
+             |  |           |  |  |  |  |  +-----Lophoptera_purpuriridis
+             |  |           |  |  |  +--| (57)
+             |  |           |  |  |     |     +----Lophoptera_longipennis
+             |  |           |  |  |     |  +--| (48)
+             |  |           |  |  |     |  |  +---Lophoptera_punctapex
+             |  |           |  |  |     +--| (42)
+             |  |           |  |  |        |  +---Lophoptera_quadrinotata
+             |  |           |  |  |        +--| (69)
+             |  |           |  |  |           +----Lophoptera_tenuis
+             |  |           |  +--| (83)
+             |  |           |     |           +---Lophoptera_hemithyris
+             |  |           |     |        +--| (95)
+             |  |           |     |        |  +---Lophoptera_phaeobasis
+             |  |           |     |     +--| (98)
+             |  |           |     |     |  +------Lophoptera_abbreviata
+             |  |           |     |  +--| (64)
+             |  |           |     |  |  |  +----------------Lophoptera_flavina
+             |  |           |     |  |  +--| (64)
+             |  |           |     |  |     +-----Lophoptera_univalva
+             |  |           |     +--| (84)
+             |  |           |        |        +--Lophoptera_lineigera
+             |  |           |        |     +--| (100)
+             |  |           |        |     |  +--Lophoptera_squammigera
+             |  |           |        |  +--| (100)
+             |  |           |        |  |  +---Lophoptera_vittigera
+             |  |           |        +--| (100)
+             |  |           |           |  +---Lophoptera_squammilinea
+             |  |           |           +--| (100)
+             |  |           |              +--Lophoptera_melanesigera
+             |  |        +--| (88)
+             |  |        |  |     +----Lophoptera_acuda
+             |  |        |  |  +--| (73)
+             |  |        |  |  |  |   +--Lophoptera_chalybea
+             |  |        |  |  |  +---| (100)
+             |  |        |  |  |      +-----Lophoptera_khasiana
+             |  |        |  +--| (93)
+             |  |        |     +------Lophoptera_dialeuca
+             |  |     +--| (61)
+             |  |     |  +-------Diascoides_ferruginea
+             |  |  +--| (72)
+             |  |  |  +-----------Odontodes_pallidifimbria
+             |  +--| (84)
+             |     +-------Pellinentelia_huma
+          +--| (44)
+          |  |                    +-----Anigraea_deleta
+          |  |               +----| (60)
+          |  |               |    |  +----Marathyssa_harmonica
+          |  |               |    +--| (90)
+          |  |               |       +--------Marathyssa_incisa
+          |  |            +--| (57)
+          |  |            |  |                +----Anigraea_mediifascia
+          |  |            |  |             +--| (89)
+          |  |            |  |             |  |  +----Anigraea_rubida
+          |  |            |  |             |  +--| (99)
+          |  |            |  |             |     |  +--Anigraea_serratilinea
+          |  |            |  |             |     +--| (100)
+          |  |            |  |             |        +--Anigraea_homochroa
+          |  |            |  |          +--| (99)
+          |  |            |  |          |  |     +----Anigraea_albomaculata
+          |  |            |  |          |  |  +--| (98)
+          |  |            |  |          |  |  |  +------Anigraea_ochrobasis
+          |  |            |  |          |  +--| (99)
+          |  |            |  |          |     +-----Anigraea_phaeopera
+          |  |            |  |       +--| (99)
+          |  |            |  |       |  +------Anigraea_mediopunctata
+          |  |            |  |  +----| (90)
+          |  |            |  |  |    +------Anigraea_cinctipalpis
+          |  |            |  +--| (42)
+          |  |            |     |  +-------------Eutelia_chrysotermina
+          |  |            |     +--| (73)
+          |  |            |        +---Odontodes_aleuca
+          |  |         +--| (58)
+          |  |         |  |         +--Anuga_kobesi
+          |  |         |  |      +--| (100)
+          |  |         |  |      |  +--Anuga_insuffusa
+          |  |         |  |   +--| (100)
+          |  |         |  |   |  +---------Anuga_indigofera
+          |  |         |  +---| (100)
+          |  |         |      +---Anuga_constricta
+          |  |      +--| (49)
+          |  |      |  |     +---------------Caedesa_apicenigra
+          |  |      |  |  +--| (96)
+          |  |      |  |  |  +-----------Mimanuga_canescens
+          |  |      |  +--| (94)
+          |  |      |     |     +------------Pataeta_carbo
+          |  |      |     |  +--| (99)
+          |  |      |     |  |  |  +----------------Anigraea_particolor
+          |  |      |     |  |  +--| (100)
+          |  |      |     |  |     +------Targalla_plumbea
+          |  |      |     +--| (98)
+          |  |      |        |     +-------Targalla_atripars
+          |  |      |        |  +--| (96)
+          |  |      |        |  |  |           +--Targalla_subocellata
+          |  |      |        |  |  |        +--| (69)
+          |  |      |        |  |  |        |  |         +--Targalla_infida
+          |  |      |        |  |  |        |  |  +------| (100)
+          |  |      |        |  |  |        |  |  |      +--Targalla_palliatrix
+          |  |      |        |  |  |        |  +--| (74)
+          |  |      |        |  |  |        |     +--Targalla_silvicola
+          |  |      |        |  |  |     +--| (89)
+          |  |      |        |  |  |     |  +--Targalla_sugii
+          |  |      |        |  |  |  +--| (88)
+          |  |      |        |  |  |  |  +-------------Targalla_suffundens
+          |  |      |        |  |  +--| (77)
+          |  |      |        |  |     +-------Targalla_delatrix
+          |  |      |        +--| (99)
+          |  |      |           |   +------Targalla_duplicilinea
+          |  |      |           +---| (99)
+          |  |      |               +-----------Targalla_scelerata
+          |  |  +---| (60)
+          |  |  |   |                     +--Aplotelia_diplographa
+          |  |  |   |           +---------| (100)
+          |  |  |   |           |         +--Aplotelia_tripartita
+          |  |  |   |        +--| (52)
+          |  |  |   |        |  +-------Eutelia_diapera
+          |  |  |   |     +--| (44)
+          |  |  |   |     |  |                        +--Eutelia_adulatricoides
+          |  |  |   |     |  |                     +--| (100)
+          |  |  |   |     |  |                     |  +--Eutelia_adulatrix
+          |  |  |   |     |  |                  +--| (100)
+          |  |  |   |     |  |                  |  |  +------Eutelia_geyeri
+          |  |  |   |     |  |                  |  +--| (97)
+          |  |  |   |     |  |                  |     +---Eutelia_catephioides
+          |  |  |   |     |  |              +---| (100)
+          |  |  |   |     |  |              |   +---Eutelia_discitriga
+          |  |  |   |     |  |           +--| (88)
+          |  |  |   |     |  |           |  |      +------Eutelia_favillatrixoides
+          |  |  |   |     |  |           |  +------| (100)
+          |  |  |   |     |  |           |         +-----Marathyssa_cuneata
+          |  |  |   |     |  |        +--| (84)
+          |  |  |   |     |  |        |  |   +---------Targallodes_vittalba
+          |  |  |   |     |  |        |  +---| (99)
+          |  |  |   |     |  |        |      |  +------Targallodes_rufula
+          |  |  |   |     |  |        |      +--| (97)
+          |  |  |   |     |  |        |         +-------Targallodes_violescens
+          |  |  |   |     |  |     +--| (76)
+          |  |  |   |     |  |     |  |                      +--Penicillaria_simplex
+          |  |  |   |     |  |     |  |                   +--| (100)
+          |  |  |   |     |  |     |  |                   |  +--Penicillaria_meeki
+          |  |  |   |     |  |     |  |                +--| (81)
+          |  |  |   |     |  |     |  |                |  +-------Penicillaria_dorsipuncta
+          |  |  |   |     |  |     |  |             +--| (81)
+          |  |  |   |     |  |     |  |             |  +--Penicillaria_jocosatrix
+          |  |  |   |     |  |     |  |          +--| (95)
+          |  |  |   |     |  |     |  |          |  +---------------Penicillaria_plusioides
+          |  |  |   |     |  |     |  +----------| (100)
+          |  |  |   |     |  |     |             +--Penicillaria_maculata
+          |  |  |   |     |  |  +--| (56)
+          |  |  |   |     |  |  |  |  +---------Marathyssa_inficita
+          |  |  |   |     |  |  |  +--| (34)
+          |  |  |   |     |  |  |     +-------Marathyssa_minus
+          |  |  |   |     |  +--| (90)
+          |  |  |   |     |     |           +--------Marathyssa_basalis
+          |  |  |   |     |     |        +--| (93)
+          |  |  |   |     |     |        |  +---Eutelia_ablatrix
+          |  |  |   |     |     |     +--| (85)
+          |  |  |   |     |     |     |  +-----Eutelia_albisecta
+          |  |  |   |     |     |  +--| (66)
+          |  |  |   |     |     |  |  |   +--Marathyssa_furcata
+          |  |  |   |     |     |  |  +---| (100)
+          |  |  |   |     |     |  |      +--Marathyssa_pyrastis
+          |  |  |   |     |     +--| (76)
+          |  |  |   |     |        |  +--------Eutelia_abscondens
+          |  |  |   |     |        +--| (84)
+          |  |  |   |     |           +-------Eutelia_auratrix
+          |  |  |   |  +--| (74)
+          |  |  |   |  |  |                                +--Atacira_angulata
+          |  |  |   |  |  |                             +--| (89)
+          |  |  |   |  |  |                             |  +--Atacira_rubrirena
+          |  |  |   |  |  |                          +--| (65)
+          |  |  |   |  |  |                          |  |  +--Atacira_melanephra
+          |  |  |   |  |  |                          |  +--| (94)
+          |  |  |   |  |  |                          |     +--Atacira_chalybsoides
+          |  |  |   |  |  |                       +--| (69)
+          |  |  |   |  |  |                       |  |  +--Atacira_glauca
+          |  |  |   |  |  |                       |  +--| (100)
+          |  |  |   |  |  |                       |     +--Atacira_josephinae
+          |  |  |   |  |  |                    +--| (79)
+          |  |  |   |  |  |                    |  |  +--Atacira_dimidiata
+          |  |  |   |  |  |                    |  +--| (66)
+          |  |  |   |  |  |                    |     +--Atacira_silvetissima
+          |  |  |   |  |  |                 +--| (86)
+          |  |  |   |  |  |                 |  |  +--Atacira_approximata
+          |  |  |   |  |  |                 |  +--| (100)
+          |  |  |   |  |  |                 |     +--Atacira_caesia
+          |  |  |   |  |  |              +--| (94)
+          |  |  |   |  |  |              |  +--Atacira_barlowi
+          |  |  |   |  |  |  +-----------| (100)
+          |  |  |   |  |  |  |           +----Atacira_olivaceiplaga
+          |  |  |   |  |  +--| (84)
+          |  |  |   |  |     |  +-----------Niklastelia_apicifascia
+          |  |  |   |  |     +--| (68)
+          |  |  |   |  |        |             +--Paectes_gertae
+          |  |  |   |  |        |          +--| (100)
+          |  |  |   |  |        |          |  +--Paectes_poliotis
+          |  |  |   |  |        |       +--| (99)
+          |  |  |   |  |        |       |  |   +--Paectes_cristatrix
+          |  |  |   |  |        |       |  +---| (100)
+          |  |  |   |  |        |       |      +--Paectes_roseovincta
+          |  |  |   |  |        |    +--| (99)
+          |  |  |   |  |        |    |  |     +----Paectes_subapicalis
+          |  |  |   |  |        |    |  |  +--| (80)
+          |  |  |   |  |        |    |  |  |  +---Paectes_costistrigata
+          |  |  |   |  |        |    |  +--| (64)
+          |  |  |   |  |        |    |     +-----Paectes_cyanodes
+          |  |  |   |  |        +----| (100)
+          |  |  |   |  |             |                 +--Paectes_abrostolella
+          |  |  |   |  |             |              +--| (96)
+          |  |  |   |  |             |              |  +--Paectes_pygmaea
+          |  |  |   |  |             |           +--| (81)
+          |  |  |   |  |             |           |  |     +---Paectes_acutangula
+          |  |  |   |  |             |           |  |  +--| (98)
+          |  |  |   |  |             |           |  |  |  +----Paectes_oculatrix
+          |  |  |   |  |             |           |  +--| (96)
+          |  |  |   |  |             |           |     |  +--Paectes_declinata
+          |  |  |   |  |             |           |     +--| (95)
+          |  |  |   |  |             |           |        +-----Paectes_lunodes
+          |  |  |   |  |             |        +--| (84)
+          |  |  |   |  |             |        |  |  +---Paectes_abrostoloides
+          |  |  |   |  |             |        |  +--| (100)
+          |  |  |   |  |             |        |     +--Paectes_fuscescens
+          |  |  |   |  |             |     +--| (94)
+          |  |  |   |  |             |     |  +-----Paectes_canofusa
+          |  |  |   |  |             |  +--| (80)
+          |  |  |   |  |             |  |  |     +--Paectes_arcigera
+          |  |  |   |  |             |  |  |  +--| (100)
+          |  |  |   |  |             |  |  |  |  +--Paectes_asper
+          |  |  |   |  |             |  |  +--| (100)
+          |  |  |   |  |             |  |     |  +--Paectes_nana
+          |  |  |   |  |             |  |     +--| (100)
+          |  |  |   |  |             |  |        +--Paectes_obrotunda
+          |  |  |   |  |             +--| (99)
+          |  |  |   |  |                |  +--Paectes_devincta
+          |  |  |   |  |                +--| (100)
+          |  |  |   |  |                   +--Paectes_nubifera
+          |  |  |   +--| (77)
+          |  |  |      |               +--Chlumetia_transversa
+          |  |  |      |    +----------| (100)
+          |  |  |      |    |          +--Chlumetia_brevisigna
+          |  |  |      +----| (94)
+          |  |  |           |    +---Chlumetia_euthysticha
+          |  |  |           +----| (100)
+          |  |  |                +----Chlumetia_postrubra
+          |  +--| (75)
+          |     |     +------Lophoptera_divitalis
+          |     |  +--| (52)
+          |     |  |  +-----Lophoptera_xista
+          |     +--| (88)
+          |        +---------Phalga_sinuosa
+       +--| (84)
+       |  |         +--Nagara_clara
+       |  +---------| (100)
+       |            +--Nagara_vitrea
++------| (94)
+|      |          +---------------------------Lymantria_dispar
+|      |    +-----| (98)
+|      |    |     |    +-------------Thyriodes_flabellum
+|      |    |     +----| (99)
+|      |    |          +----------------------------------Meganola_minuscula
+|      +----| (95)
+|           +---------------------------Spodoptera_frugiperda
+|
++--------------------------------------------------------Biston_betularia
+|
++--------------------Hemiceras_nigrescens
+
+
+Consensus tree in newick format: 
+
+((((((((((Aegilia_describens:0.0157484685,Aegilia_sundascribens:0.0158908445)93:0.0154013062,Aegilia_indescribens:0.0224896195)100:0.0466101500,(Stictoptera_aequisecta:0.0013756838,Stictoptera_pammeces:0.0000024841)100:0.0484917179)59:0.0075675903,(((((Stictoptera_signifera:0.0413274907,Stictoptera_cucullioides:0.0372738980)50:0.0077821027,Stictoptera_swinhoei:0.0451947279)41:0.0040018038,Stictoptera_columba:0.0222005564)33:0.0025133261,Stictoptera_trajiciens:0.0448055145)83:0.0054239674,((Stictoptera_conturbata:0.0342177926,((Stictoptera_grisea:0.0167067668,Stictoptera_plagifera:0.0245408014)100:0.0281523107,Stictoptera_macromma:0.0222173648)97:0.0081312754)98:0.0052135618,Stictoptera_multistriata:0.0339285680)92:0.0057676431)85:0.0068840941)97:0.0165401318,((Gyrtona_pseudoquadratifera:0.0172131256,(Gyrtona_semicarbonalis:0.0542722213,(Gyrtona_obliqualis:0.0349431460,Gyrtona_proximalis:0.0440538335)99:0.0290166777)69:0.0031089689)98:0.0144060103,Gyrtona_polionota:0.0346675498)99:0.0270901225)48:0.0038286318,(((((((((Lophoptera_anthyalus:0.0026832049,Lophoptera_parallelnotata:0.0005058464)100:0.0137876162,Lophoptera_tripartita:0.0275498072)99:0.0137677781,(Lophoptera_arcuata:0.0025469085,Lophoptera_chlorograpta:0.0000024841)100:0.0459870977)96:0.0099557114,Lophoptera_brunnistis:0.0235820228)96:0.0068288505,((((((Lophoptera_coangulata:0.0164357821,Lophoptera_transpallida:0.0308768732)95:0.0145975319,(Lophoptera_illucida:0.0460461448,(Lophoptera_leucostriga:0.0190706685,Lophoptera_belli:0.0284777206)99:0.0068527358)69:0.0029417217)65:0.0020438912,(Lophoptera_nama:0.0143254650,Lophoptera_brunnama:0.0230455834)100:0.0198104386)55:0.0051925782,Lophoptera_stipata:0.0324410115)59:0.0018616165,((Lophoptera_pallibasis:0.0163507677,Lophoptera_purpuriridis:0.0347152610)99:0.0060866372,((Lophoptera_longipennis:0.0293299998,Lophoptera_punctapex:0.0237015794)48:0.0021717827,(Lophoptera_quadrinotata:0.0229427385,Lophoptera_tenuis:0.0322997416)69:0.0042510358)42:0.0021916797)57:0.0067280882)75:0.0014171903,((((Lophoptera_hemithyris:0.0242690347,Lophoptera_phaeobasis:0.0260921881)95:0.0048963966,Lophoptera_abbreviata:0.0420357021)98:0.0069651892,(Lophoptera_flavina:0.0949638975,Lophoptera_univalva:0.0330445317)64:0.0052371143)64:0.0014889971,(((Lophoptera_lineigera:0.0018730008,Lophoptera_squammigera:0.0018254064)100:0.0187969095,Lophoptera_vittigera:0.0222718285)100:0.0041795701,(Lophoptera_squammilinea:0.0241816257,Lophoptera_melanesigera:0.0190109328)100:0.0103096863)100:0.0086682771)84:0.0030787420)83:0.0063026299)87:0.0067023241,((Lophoptera_acuda:0.0320775984,(Lophoptera_chalybea:0.0167505608,Lophoptera_khasiana:0.0368390763)100:0.0267123198)73:0.0038083780,Lophoptera_dialeuca:0.0416977350)93:0.0065330293)88:0.0186628512,Diascoides_ferruginea:0.0445022006)61:0.0000022621,Odontodes_pallidifimbria:0.0657569270)72:0.0037976128,Pellinentelia_huma:0.0471155748)84:0.0108647960)51:0.0135304320,((((((Anigraea_deleta:0.0328394517,(Marathyssa_harmonica:0.0299378516,Marathyssa_incisa:0.0540813338)90:0.0184046870)60:0.0283739125,(((((Anigraea_mediifascia:0.0295002994,(Anigraea_rubida:0.0296283366,(Anigraea_serratilinea:0.0137810072,Anigraea_homochroa:0.0201056386)100:0.0150384052)99:0.0054537383)89:0.0035890807,((Anigraea_albomaculata:0.0275019646,Anigraea_ochrobasis:0.0392898946)98:0.0157623269,Anigraea_phaeopera:0.0369854283)99:0.0097866626)99:0.0095675515,Anigraea_mediopunctata:0.0396287911)99:0.0090743831,Anigraea_cinctipalpis:0.0424039909)90:0.0300184808,(Eutelia_chrysotermina:0.0795750783,Odontodes_aleuca:0.0241653997)73:0.0055086640)42:0.0030910571)57:0.0159782496,(((Anuga_kobesi:0.0130496293,Anuga_insuffusa:0.0088892363)100:0.0213084162,Anuga_indigofera:0.0589753762)100:0.0144678271,Anuga_constricta:0.0257677636)100:0.0247843410)58:0.0090396126,((Caedesa_apicenigra:0.0868768008,Mimanuga_canescens:0.0676998410)96:0.0121612790,((Pataeta_carbo:0.0734284135,(Anigraea_particolor:0.0931861309,Targalla_plumbea:0.0408729192)100:0.0082847512)99:0.0084058182,((Targalla_atripars:0.0467784527,((((Targalla_subocellata:0.0179093631,((Targalla_infida:0.0000024878,Targalla_palliatrix:0.0040925753)100:0.0415976810,Targalla_silvicola:0.0161831650)74:0.0056394174)69:0.0052368978,Targalla_sugii:0.0154255979)89:0.0153749273,Targalla_suffundens:0.0777077154)88:0.0157270863,Targalla_delatrix:0.0478972234)77:0.0056122944)96:0.0110544455,(Targalla_duplicilinea:0.0397724665,Targalla_scelerata:0.0692015161)99:0.0216930767)99:0.0205752545)98:0.0098428000)94:0.0069569493)49:0.0046108462,(((((Aplotelia_diplographa:0.0156188291,Aplotelia_tripartita:0.0146293382)100:0.0558964004,Eutelia_diapera:0.0456063418)52:0.0072237287,((((((((Eutelia_adulatricoides:0.0096778339,Eutelia_adulatrix:0.0216220893)100:0.0079525377,(Eutelia_geyeri:0.0424074328,Eutelia_catephioides:0.0239859438)97:0.0030162875)100:0.0071722184,Eutelia_discitriga:0.0253277131)100:0.0243127149,(Eutelia_favillatrixoides:0.0401829723,Marathyssa_cuneata:0.0356320357)100:0.0398404998)88:0.0116904377,(Targallodes_vittalba:0.0592177681,(Targallodes_rufula:0.0393709287,Targallodes_violescens:0.0442855193)97:0.0114043919)99:0.0261424166)84:0.0087744620,(((((Penicillaria_simplex:0.0057257305,Penicillaria_meeki:0.0111662278)100:0.0203320065,Penicillaria_dorsipuncta:0.0468389309)81:0.0044106977,Penicillaria_jocosatrix:0.0195868813)81:0.0092316700,Penicillaria_plusioides:0.0884258128)95:0.0121947625,Penicillaria_maculata:0.0160447416)100:0.0629880170)76:0.0095553295,(Marathyssa_inficita:0.0558975702,Marathyssa_minus:0.0435521675)34:0.0012548171)56:0.0044290317,((((Marathyssa_basalis:0.0491833694,Eutelia_ablatrix:0.0225692929)93:0.0054935863,Eutelia_albisecta:0.0364554829)85:0.0131520478,(Marathyssa_furcata:0.0000024841,Marathyssa_pyrastis:0.0060841771)100:0.0269244350)66:0.0043534516,(Eutelia_abscondens:0.0539612317,Eutelia_auratrix:0.0444163776)84:0.0049307326)76:0.0079912283)90:0.0159964079)44:0.0028640783,((((((((Atacira_angulata:0.0105094141,Atacira_rubrirena:0.0031147711)89:0.0022481852,(Atacira_melanephra:0.0099072434,Atacira_chalybsoides:0.0115164945)94:0.0033837255)65:0.0000028316,(Atacira_glauca:0.0000024945,Atacira_josephinae:0.0000028483)100:0.0095072894)69:0.0011823962,(Atacira_dimidiata:0.0081575496,Atacira_silvetissima:0.0136281354)66:0.0007563782)79:0.0012781103,(Atacira_approximata:0.0054627730,Atacira_caesia:0.0034634034)100:0.0101979579)86:0.0032758285,Atacira_barlowi:0.0143550278)94:0.0098736623,Atacira_olivaceiplaga:0.0295241579)100:0.0696361451,(Niklastelia_apicifascia:0.0649294349,((((Paectes_gertae:0.0052944940,Paectes_poliotis:0.0018219797)100:0.0153623745,(Paectes_cristatrix:0.0000026356,Paectes_roseovincta:0.0000024841)100:0.0258060249)99:0.0081605707,((Paectes_subapicalis:0.0278728431,Paectes_costistrigata:0.0252830132)80:0.0025832383,Paectes_cyanodes:0.0371239723)64:0.0039707446)99:0.0128031854,((((((Paectes_abrostolella:0.0107580225,Paectes_pygmaea:0.0150654322)96:0.0106893847,((Paectes_acutangula:0.0226246315,Paectes_oculatrix:0.0303727210)98:0.0040550858,(Paectes_declinata:0.0183722820,Paectes_lunodes:0.0333506619)95:0.0015773515)96:0.0017889004)81:0.0014283860,(Paectes_abrostoloides:0.0263036576,Paectes_fuscescens:0.0160488265)100:0.0138538225)84:0.0051619034,Paectes_canofusa:0.0328342245)94:0.0091632960,((Paectes_arcigera:0.0130886290,Paectes_asper:0.0119487557)100:0.0035248705,(Paectes_nana:0.0015270005,Paectes_obrotunda:0.0030496355)100:0.0036157905)100:0.0208926392)80:0.0041159757,(Paectes_devincta:0.0129735487,Paectes_nubifera:0.0117806843)100:0.0178236756)99:0.0164960545)100:0.0285413844)68:0.0039286605)84:0.0121685208)74:0.0070443413,((Chlumetia_transversa:0.0000025557,Chlumetia_brevisigna:0.0014260170)100:0.0606514523,(Chlumetia_euthysticha:0.0220743468,Chlumetia_postrubra:0.0291959692)100:0.0309282329)94:0.0308817885)77:0.0049753296)60:0.0239933375,((Lophoptera_divitalis:0.0397681927,Lophoptera_xista:0.0364892992)52:0.0013544816,Phalga_sinuosa:0.0588054044)88:0.0112407102)75:0.0107060793)44:0.0157173319,(Nagara_clara:0.0095498304,Nagara_vitrea:0.0206680711)100:0.0542017955)84:0.0178302041,((Lymantria_dispar:0.1561981014,(Thyriodes_flabellum:0.0809786849,Meganola_minuscula:0.1902923210)99:0.0280909504)98:0.0364665832,Spodoptera_frugiperda:0.1534921443)95:0.0278302619)94:0.0419277089,Biston_betularia:0.3130508479,Hemiceras_nigrescens:0.1142089466);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 18:51:27 2026
+Total CPU time used: 587.164744 seconds (0h:9m:47s)
+Total wall-clock time used: 597.4356041 seconds (0h:9m:57s)
+

@@ -1,0 +1,266 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 29 taxa with 3 partitions and 2469 total sites (32.966% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	15	474	318	165	120	120	16S.fasta
+   2	DNA	17	1414	177	57	1229	1229	28S.fasta
+   3	DNA	29	581	294	213	249	249	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM3u+F+R2:16S.fasta,TN+R3:28S.fasta,TIM+F+I+G4:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM3u+F+R2        -3069.002    6154.004 + 3.03e-314    6154.314 + 3.23e-314    6187.294 + 1.48e-323
+   2  TN+R3             -3323.712    6661.423 + 3.03e-314    6661.503 + 3.23e-314    6698.203 + 1.48e-323
+   3  TIM+F+I+G4        -4349.698    8717.396 + 3.03e-314    8717.712 + 3.23e-314    8756.679 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM3u+F+R2     1.6351  TPM3u{0.41778,2.07927}+F{0.333984,0.118349,0.224578,0.323089}+R2{0.721095,0.275028,0.278905,2.87438}
+   2  TN+F+R3        0.1686  TN{2.04365,6.85605}+F{0.249095,0.260328,0.292283,0.198293}+R3{0.70782,1.41635e-15,0.266235,1.28839,0.0259449,25.3223}
+   3  TIM+F+I+G4     2.5052  TIM{19.5375,3.33849,4.73353}+F{0.232229,0.155646,0.226306,0.38582}+I{0.25375}+G4{0.533146}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -10708.3985 (s.e. 227.1990)
+Unconstrained log-likelihood (without tree): -10441.1551
+Number of free parameters (#branches + #model parameters): 81
+Akaike information criterion (AIC) score: 21578.7969
+Corrected Akaike information criterion (AICc) score: 21584.3621
+Bayesian information criterion (BIC) score: 22049.5340
+
+Marginal log-likelihood of the tree: -12239.9593
+Marginal Akaike information criterion (mAIC) score: 24641.9186
+
+Total tree length (sum of branch lengths): 2.8771
+Sum of internal branch lengths: 0.2290 (7.9589% of tree length)
+
+WARNING: 3 near-zero internal branches (<0.0004) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Mytilus_galloprovincialis' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+   +--Batissa_violacea
++--| (92)
+|  |                             +--Corbicula_australis
+|  |                          +**| (20)
+|  |                          |  +--Corbicula_africana
+|  |                       +--| (37)
+|  |                       |  |     +--Corbicula_fluminalis
+|  |                       |  |  +--| (26)
+|  |                       |  |  |  |        +--Corbicula_loehensis
+|  |                       |  |  |  |     +--| (94)
+|  |                       |  |  |  |     |  +--Corbicula_lamarckiana
+|  |                       |  |  |  |  +--| (66)
+|  |                       |  |  |  |  |  |     +--Corbicula_matannensis
+|  |                       |  |  |  |  |  |  +--| (65)
+|  |                       |  |  |  |  |  |  |  |  +--Corbicula_possoensis
+|  |                       |  |  |  |  |  |  |  +--| (82)
+|  |                       |  |  |  |  |  |  |     +--Corbicula_anomioides
+|  |                       |  |  |  |  |  +--| (55)
+|  |                       |  |  |  |  |     +--Corbicula_sandai
+|  |                       |  |  |  +**| (57)
+|  |                       |  |  |     +--Corbicula_subnitens
+|  |                       |  +--| (26)
+|  |                       |     |     +--Corbicula_fluminea
+|  |                       |     |  +--| (94)
+|  |                       |     |  |  |     +--Corbicula_largillierti
+|  |                       |     |  |  |  +**| (63)
+|  |                       |     |  |  |  |  +--Corbicula_tobae
+|  |                       |     |  |  +--| (97)
+|  |                       |     |  |     +--Corbicula_javanica
+|  |                       |     +--| (92)
+|  |                       |        +--Corbicula_elatior
+|  |                    +--| (53)
+|  |                    |  +--Corbicula_blandiana
+|  |                 +--| (87)
+|  |                 |  |  +**Corbicula_leana
+|  |                 |  +--| (96)
+|  |                 |     +**Corbicula_subplanata
+|  |              +--| (100)
+|  |              |  +--Corbicula_moltkiana
+|  |           +--| (100)
+|  |           |  +--Corbicula_madagascariensis
+|  |        +--| (100)
+|  |        |  +--Corbicula_japonica
+|  |     +--| (98)
+|  |     |  +--Corbicula_avana
+|  |  +--| (73)
+|  |  |  +-----Polymesoda_caroliniana
+|  +--| (67)
+|     |  +--Villorita_cyprinoides
+|     +--| (63)
+|        +--Glauconome_rugosa
+|
+|  +----Dosinia_japonica
++--| (96)
+|  +-----------Spisula_solida
+|
++-----------------------------------------------------------Mytilus_galloprovincialis
+
+Tree in newick format:
+
+((Batissa_violacea:0.0513868810,((((((((((Corbicula_australis:0.0061746695,Corbicula_africana:0.0037159480)20:0.0000020742,((Corbicula_fluminalis:0.0031648550,(((Corbicula_loehensis:0.0020457754,Corbicula_lamarckiana:0.0038383752)94:0.0033619632,((Corbicula_matannensis:0.0025794060,(Corbicula_possoensis:0.0020886939,Corbicula_anomioides:0.0044775033)82:0.0020362815)65:0.0007773008,Corbicula_sandai:0.0048314718)55:0.0006543491)66:0.0006814171,Corbicula_subnitens:0.0037020405)57:0.0000020204)26:0.0005684994,((Corbicula_fluminea:0.0012913217,((Corbicula_largillierti:0.0025929939,Corbicula_tobae:0.0034246485)63:0.0000022230,Corbicula_javanica:0.0015142868)97:0.0035163909)94:0.0017840988,Corbicula_elatior:0.0007236544)92:0.0008893656)26:0.0009126501)37:0.0008872339,Corbicula_blandiana:0.0029899549)53:0.0005315053,(Corbicula_leana:0.0000010077,Corbicula_subplanata:0.0000010077)96:0.0017224310)87:0.0021567629,Corbicula_moltkiana:0.0088048059)100:0.0084249827,Corbicula_madagascariensis:0.0136655786)100:0.0188361819,Corbicula_japonica:0.0127454870)100:0.0227987474,Corbicula_avana:0.0266823687)98:0.0221470974,Polymesoda_caroliniana:0.1694600648)73:0.0051435309,(Villorita_cyprinoides:0.0531522024,Glauconome_rugosa:0.0931062228)63:0.0152180249)67:0.0220632194)92:0.0548617864,(Dosinia_japonica:0.1498003005,Spisula_solida:0.3420826083)96:0.0407258228,Mytilus_galloprovincialis:1.6763415964);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -10711.137170
+Robinson-Foulds distance between ML tree and consensus tree: 8
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+   +--Batissa_violacea
++--| (92)
+|  |                          +--Corbicula_australis
+|  |                       +--| (40)
+|  |                       |  +--Corbicula_blandiana
+|  |                    +--| (53)
+|  |                    |  |     +--Corbicula_fluminalis
+|  |                    |  |  +--| (29)
+|  |                    |  |  |  +--Corbicula_africana
+|  |                    |  +--| (22)
+|  |                    |     |        +--Corbicula_fluminea
+|  |                    |     |     +--| (94)
+|  |                    |     |     |  |     +--Corbicula_largillierti
+|  |                    |     |     |  |  +--| (63)
+|  |                    |     |     |  |  |  +--Corbicula_tobae
+|  |                    |     |     |  +--| (97)
+|  |                    |     |     |     +--Corbicula_javanica
+|  |                    |     |  +--| (92)
+|  |                    |     |  |  +--Corbicula_elatior
+|  |                    |     +--| (41)
+|  |                    |        |        +--Corbicula_loehensis
+|  |                    |        |     +--| (94)
+|  |                    |        |     |  +--Corbicula_lamarckiana
+|  |                    |        |  +--| (66)
+|  |                    |        |  |  |     +--Corbicula_matannensis
+|  |                    |        |  |  |  +--| (65)
+|  |                    |        |  |  |  |  |  +--Corbicula_possoensis
+|  |                    |        |  |  |  |  +--| (82)
+|  |                    |        |  |  |  |     +--Corbicula_anomioides
+|  |                    |        |  |  +--| (55)
+|  |                    |        |  |     +--Corbicula_sandai
+|  |                    |        +--| (57)
+|  |                    |           +--Corbicula_subnitens
+|  |                 +--| (87)
+|  |                 |  |  +--Corbicula_leana
+|  |                 |  +--| (96)
+|  |                 |     +--Corbicula_subplanata
+|  |              +--| (100)
+|  |              |  +--Corbicula_moltkiana
+|  |           +--| (100)
+|  |           |  +--Corbicula_madagascariensis
+|  |        +--| (100)
+|  |        |  +--Corbicula_japonica
+|  |     +--| (98)
+|  |     |  +--Corbicula_avana
+|  |  +--| (73)
+|  |  |  +-----Polymesoda_caroliniana
+|  +--| (67)
+|     |  +--Villorita_cyprinoides
+|     +--| (63)
+|        +--Glauconome_rugosa
+|
+|  +----Dosinia_japonica
++--| (96)
+|  +-----------Spisula_solida
+|
++-----------------------------------------------------------Mytilus_galloprovincialis
+
+
+Consensus tree in newick format: 
+
+((Batissa_violacea:0.0515048572,(((((((((Corbicula_australis:0.0052740611,Corbicula_blandiana:0.0038294996)40:0.0013793503,((Corbicula_fluminalis:0.0020537355,Corbicula_africana:0.0030376290)29:0.0012540438,(((Corbicula_fluminea:0.0012897868,((Corbicula_largillierti:0.0025971497,Corbicula_tobae:0.0034321717)63:0.0000029952,Corbicula_javanica:0.0015172668)97:0.0035261629)94:0.0017833227,Corbicula_elatior:0.0007237490)92:0.0008898814,(((Corbicula_loehensis:0.0020485146,Corbicula_lamarckiana:0.0038482831)94:0.0033670065,((Corbicula_matannensis:0.0025840730,(Corbicula_possoensis:0.0020942223,Corbicula_anomioides:0.0044887196)82:0.0020400700)65:0.0007826184,Corbicula_sandai:0.0048397340)55:0.0006542392)66:0.0006929427,Corbicula_subnitens:0.0037278616)57:0.0006474713)41:0.0004522353)22:0.0000023940)53:0.0016666627,(Corbicula_leana:0.0000025844,Corbicula_subplanata:0.0000026856)96:0.0009866266)87:0.0028803098,Corbicula_moltkiana:0.0089412922)100:0.0082604461,Corbicula_madagascariensis:0.0136734769)100:0.0187689485,Corbicula_japonica:0.0127074358)100:0.0228536808,Corbicula_avana:0.0267734769)98:0.0221995686,Polymesoda_caroliniana:0.1698114518)73:0.0051516066,(Villorita_cyprinoides:0.0532941704,Glauconome_rugosa:0.0933370036)63:0.0152347290)67:0.0222116796)92:0.0544140922,(Dosinia_japonica:0.1500774282,Spisula_solida:0.3425173276)96:0.0412233195,Mytilus_galloprovincialis:1.6778808187);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 18:09:25 2026
+Total CPU time used: 20.735816 seconds (0h:0m:20s)
+Total wall-clock time used: 21.33910394 seconds (0h:0m:21s)
+

@@ -1,0 +1,282 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 33 taxa with 3 partitions and 2651 total sites (36.2219% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	25	1691	518	195	1026	1026	18S.fasta
+   2	DNA	18	584	130	40	449	449	28S.fasta
+   3	DNA	8	376	168	98	119	119	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2+G4:18S.fasta,TPM3u+R2:28S.fasta,K3Pu+F+R2:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2+G4           -6985.258   13980.516 + 3.03e-314   13980.552 + 3.23e-314   14007.681 + 1.48e-323
+   2  TPM3u+R2          -1763.103    3536.205 + 3.03e-314    3536.309 + 3.23e-314    3558.055 + 1.48e-323
+   3  K3Pu+F+R2         -2099.405    4214.810 + 3.03e-314    4215.203 + 3.23e-314    4246.247 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F+G4      0.6639  TIM2{1.70345,2.42478,4.26028}+F{0.255711,0.224718,0.271367,0.248203}+G4{0.61583}
+   2  TPM3u+F+R2     0.7107  TPM3u{0.293594,2.66242}+F{0.266532,0.220201,0.299102,0.214164}+R2{0.870072,0.229899,0.129928,6.15702}
+   3  K3Pu+F+R2      2.9611  K3Pu{3.41073,2.1976}+F{0.219638,0.139274,0.203446,0.437642}+R2{0.812493,0.354203,0.187507,3.79833}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -10833.2697 (s.e. 176.1686)
+Unconstrained log-likelihood (without tree): -12017.9608
+Number of free parameters (#branches + #model parameters): 86
+Akaike information criterion (AIC) score: 21838.5394
+Corrected Akaike information criterion (AICc) score: 21844.3756
+Bayesian information criterion (BIC) score: 22344.4510
+
+Marginal log-likelihood of the tree: -12892.6309
+Marginal Akaike information criterion (mAIC) score: 25957.2618
+
+Total tree length (sum of branch lengths): 1.4040
+Sum of internal branch lengths: 0.1619 (11.5299% of tree length)
+
+WARNING: 9 near-zero internal branches (<0.0004) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Theristus_acer' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+             +--Anaplectus_grandepapillatus
+          +--| (64)
+          |  +--Anaplectus_porosus
+       +--| (88)
+       |  +--Pakira_orae
+   +---| (97)
+   |   |        +--Hemiplectus_muscorum
+   |   |     +--| (75)
+   |   |     |  |           +--Plectus_armatus
+   |   |     |  |        +--| (49)
+   |   |     |  |        |  |     +---Anaplectus_granulosus
+   |   |     |  |        |  |  +--| (89)
+   |   |     |  |        |  |  |  +--Ereptonema_arcticum
+   |   |     |  |        |  +--| (54)
+   |   |     |  |        |     +--Plectus_exinocaudatus
+   |   |     |  |     +**| (37)
+   |   |     |  |     |  +----Plectus_pusillus
+   |   |     |  |  +--| (55)
+   |   |     |  |  |  |  +**Plectus_parvus
+   |   |     |  |  |  +--| (80)
+   |   |     |  |  |     |     +--Tylocephalus_auriculatus
+   |   |     |  |  |     |  +**| (42)
+   |   |     |  |  |     |  |  +--Wilsonema_schuurmansstekhoveni
+   |   |     |  |  |     +--| (61)
+   |   |     |  |  |        +--Wilsonema_otophorum
+   |   |     |  +--| (84)
+   |   |     |     +**Plectus_minimus
+   |   |  +--| (40)
+   |   |  |  |              +--Plectus_acuminatus
+   |   |  |  |           +--| (82)
+   |   |  |  |           |  +--Plectus_aquatilis
+   |   |  |  |        +--| (59)
+   |   |  |  |        |  |  +**Plectus_longicaudatus
+   |   |  |  |        |  +**| (73)
+   |   |  |  |        |     +**Plectus_pusteri
+   |   |  |  |     +**| (22)
+   |   |  |  |     |  |  +**Plectus_andrassyi
+   |   |  |  |     |  +**| (17)
+   |   |  |  |     |     |        +**Plectus_antarcticus
+   |   |  |  |     |     |     +**| (68)
+   |   |  |  |     |     |     |  |  +**Plectus_belgicae
+   |   |  |  |     |     |     |  +--| (66)
+   |   |  |  |     |     |     |     +--Plectus_rhizophilus
+   |   |  |  |     |     |  +--| (66)
+   |   |  |  |     |     |  |  +**Plectus_murrayi
+   |   |  |  |     |     +**| (27)
+   |   |  |  |     |        +**Plectus_tenuis
+   |   |  |  |  +--| (43)
+   |   |  |  |  |  |     +--Plectus_parietinus
+   |   |  |  |  |  |  +--| (39)
+   |   |  |  |  |  |  |  |  +--Chiloplectus_andrassyi
+   |   |  |  |  |  |  |  +--| (83)
+   |   |  |  |  |  |  |     +---Plectus_opisthocirculus
+   |   |  |  |  |  +**| (34)
+   |   |  |  |  |     +**Plectus_infundibulifer
+   |   |  |  +**| (25)
+   |   |  |     +--Plectus_velox
+   |   +--| (80)
+   |      +-------Plectus_cirratus
++--| (80)
+|  +-------------------------------------------------------Oscheius_tipulae
+|
++-------------------Trypanoxyuris_minutus
+|
++-------------------Theristus_acer
+
+Tree in newick format:
+
+(((((Anaplectus_grandepapillatus:0.0124805181,Anaplectus_porosus:0.0049331876)64:0.0059637121,Pakira_orae:0.0307110567)88:0.0154578815,(((Hemiplectus_muscorum:0.0138496831,((((Plectus_armatus:0.0056857281,((Anaplectus_granulosus:0.0363723786,Ereptonema_arcticum:0.0160392268)89:0.0042165896,Plectus_exinocaudatus:0.0142823977)54:0.0059851626)49:0.0029306476,Plectus_pusillus:0.0451172870)37:0.0000023131,(Plectus_parvus:0.0000026323,((Tylocephalus_auriculatus:0.0145605455,Wilsonema_schuurmansstekhoveni:0.0044776530)42:0.0000024640,Wilsonema_otophorum:0.0052289228)61:0.0010799241)80:0.0020171707)55:0.0026872991,Plectus_minimus:0.0000010118)84:0.0070223836)75:0.0019951012,(((((Plectus_acuminatus:0.0131718209,Plectus_aquatilis:0.0006875938)82:0.0006857317,(Plectus_longicaudatus:0.0000010118,Plectus_pusteri:0.0000010118)73:0.0000010117)59:0.0007054881,(Plectus_andrassyi:0.0000010118,(((Plectus_antarcticus:0.0000010118,(Plectus_belgicae:0.0000021312,Plectus_rhizophilus:0.0051638258)66:0.0009450193)68:0.0000010147,Plectus_murrayi:0.0000010118)66:0.0028920129,Plectus_tenuis:0.0000010118)27:0.0000024058)17:0.0000020462)22:0.0000026613,((Plectus_parietinus:0.0225874792,(Chiloplectus_andrassyi:0.0297277613,Plectus_opisthocirculus:0.0402027140)83:0.0199517574)39:0.0055287178,Plectus_infundibulifer:0.0000010118)34:0.0000022182)43:0.0008581447,Plectus_velox:0.0020513070)25:0.0000022717)40:0.0032992482,Plectus_cirratus:0.0731635475)80:0.0096089200)97:0.0404512280,Oscheius_tipulae:0.4965589226)80:0.0275762177,Trypanoxyuris_minutus:0.1784275379,Theristus_acer:0.1765951326);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -10833.182559
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+             +--Anaplectus_grandepapillatus
+          +--| (64)
+          |  +--Anaplectus_porosus
+       +--| (88)
+       |  +--Pakira_orae
+   +---| (97)
+   |   |        +--Hemiplectus_muscorum
+   |   |     +--| (75)
+   |   |     |  |           +--Plectus_armatus
+   |   |     |  |        +--| (49)
+   |   |     |  |        |  |     +---Anaplectus_granulosus
+   |   |     |  |        |  |  +--| (89)
+   |   |     |  |        |  |  |  +--Ereptonema_arcticum
+   |   |     |  |        |  +--| (54)
+   |   |     |  |        |     +--Plectus_exinocaudatus
+   |   |     |  |     +--| (37)
+   |   |     |  |     |  +----Plectus_pusillus
+   |   |     |  |  +--| (55)
+   |   |     |  |  |  |  +--Plectus_parvus
+   |   |     |  |  |  +--| (80)
+   |   |     |  |  |     |     +--Tylocephalus_auriculatus
+   |   |     |  |  |     |  +--| (42)
+   |   |     |  |  |     |  |  +--Wilsonema_schuurmansstekhoveni
+   |   |     |  |  |     +--| (61)
+   |   |     |  |  |        +--Wilsonema_otophorum
+   |   |     |  +--| (84)
+   |   |     |     +--Plectus_minimus
+   |   |  +--| (40)
+   |   |  |  |              +--Plectus_acuminatus
+   |   |  |  |           +--| (82)
+   |   |  |  |           |  +--Plectus_aquatilis
+   |   |  |  |        +--| (59)
+   |   |  |  |        |  |  +--Plectus_longicaudatus
+   |   |  |  |        |  +--| (73)
+   |   |  |  |        |     +--Plectus_pusteri
+   |   |  |  |     +--| (22)
+   |   |  |  |     |  |  +--Plectus_andrassyi
+   |   |  |  |     |  +--| (17)
+   |   |  |  |     |     |        +--Plectus_antarcticus
+   |   |  |  |     |     |     +--| (68)
+   |   |  |  |     |     |     |  |  +--Plectus_belgicae
+   |   |  |  |     |     |     |  +**| (66)
+   |   |  |  |     |     |     |     +--Plectus_rhizophilus
+   |   |  |  |     |     |  +--| (66)
+   |   |  |  |     |     |  |  +--Plectus_murrayi
+   |   |  |  |     |     +--| (27)
+   |   |  |  |     |        +--Plectus_tenuis
+   |   |  |  |  +--| (43)
+   |   |  |  |  |  |     +--Plectus_parietinus
+   |   |  |  |  |  |  +--| (46)
+   |   |  |  |  |  |  |  +--Plectus_infundibulifer
+   |   |  |  |  |  +--| (34)
+   |   |  |  |  |     |  +--Chiloplectus_andrassyi
+   |   |  |  |  |     +--| (83)
+   |   |  |  |  |        +---Plectus_opisthocirculus
+   |   |  |  +--| (25)
+   |   |  |     +--Plectus_velox
+   |   +--| (80)
+   |      +-------Plectus_cirratus
++--| (80)
+|  +-------------------------------------------------------Oscheius_tipulae
+|
++-------------------Trypanoxyuris_minutus
+|
++-------------------Theristus_acer
+
+
+Consensus tree in newick format: 
+
+(((((Anaplectus_grandepapillatus:0.0124826151,Anaplectus_porosus:0.0049321653)64:0.0059638832,Pakira_orae:0.0307126443)88:0.0154618497,(((Hemiplectus_muscorum:0.0138501884,((((Plectus_armatus:0.0056897238,((Anaplectus_granulosus:0.0363800274,Ereptonema_arcticum:0.0160429124)89:0.0042142615,Plectus_exinocaudatus:0.0142848274)54:0.0059732455)49:0.0029286229,Plectus_pusillus:0.0451203372)37:0.0000024650,(Plectus_parvus:0.0000023703,((Tylocephalus_auriculatus:0.0145612778,Wilsonema_schuurmansstekhoveni:0.0044768101)42:0.0000021564,Wilsonema_otophorum:0.0052314611)61:0.0012821291)80:0.0018165099)55:0.0026933363,Plectus_minimus:0.0000021543)84:0.0070403701)75:0.0020032958,(((((Plectus_acuminatus:0.0131751064,Plectus_aquatilis:0.0006881503)82:0.0006870761,(Plectus_longicaudatus:0.0000026751,Plectus_pusteri:0.0000026751)73:0.0000026751)59:0.0006353626,(Plectus_andrassyi:0.0000021543,(((Plectus_antarcticus:0.0000027179,(Plectus_belgicae:0.0000022877,Plectus_rhizophilus:0.0051625707)66:0.0000016123)68:0.0009454887,Plectus_murrayi:0.0000027179)66:0.0008306540,Plectus_tenuis:0.0000021543)27:0.0010315340)17:0.0010315340)22:0.0000027469,((Plectus_parietinus:0.0000022351,Plectus_infundibulifer:0.0000026751)46:0.0226254200,(Chiloplectus_andrassyi:0.0297081806,Plectus_opisthocirculus:0.0402142664)83:0.0199856168)34:0.0055807879)43:0.0009383315,Plectus_velox:0.0020548331)25:0.0000023922)40:0.0032988643,Plectus_cirratus:0.0731577076)80:0.0096038549)97:0.0404726428,Oscheius_tipulae:0.4965628270)80:0.0275765981,Trypanoxyuris_minutus:0.1784332479,Theristus_acer:0.1765967478);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 23:40:05 2026
+Total CPU time used: 44.387705 seconds (0h:0m:44s)
+Total wall-clock time used: 45.06592417 seconds (0h:0m:45s)
+

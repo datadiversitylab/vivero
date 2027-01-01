@@ -1,0 +1,248 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 23 taxa with 6 partitions and 5863 total sites (42.0441% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	9	1819	44	10	1780	1780	18S.fasta
+   2	DNA	13	936	107	36	483	483	28S.fasta
+   3	DNA	18	757	490	293	296	296	ITS.fasta
+   4	DNA	12	1352	237	117	1130	1130	RBCL.fasta
+   5	DNA	23	642	194	79	454	454	RPS4.fasta
+   6	DNA	14	357	69	15	308	308	TRNLF.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TNe+I:18S.fasta,K2P:28S.fasta,TN+F+G4:ITS.fasta,TIM+F+I+G4:RBCL.fasta,TPM3u+F+R2:RPS4.fasta,TPM2u+F+G4:TRNLF.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TNe+I             -2849.948    5707.895 + 3.01e-314    5707.917 + 3.23e-314    5729.919 + 1.48e-323
+   2  K2P               -3183.025    6370.050 + 3.01e-314    6370.063 + 3.23e-314    6379.733 + 1.48e-323
+   3  TN+F+G4           -5933.411   11880.822 + 3.01e-314   11880.972 + 3.23e-314   11913.228 + 1.48e-323
+   4  TIM+F+I+G4        -3944.401    7906.803 + 3.01e-314    7906.937 + 3.23e-314    7953.687 + 1.48e-323
+   5  TPM3u+F+R2        -2591.724    5199.448 + 3.01e-314    5199.675 + 3.23e-314    5235.165 + 1.48e-323
+   6  TPM2u+F+G4         -882.458    1778.916 + 3.01e-314    1779.237 + 3.23e-314    1806.060 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TNe+I          0.0476  TNe{1.63803,15.0457}+FQ+I{0.879602}
+   2  K2P            1.0952  K2P{1.33915}+FQ
+   3  TN+F+G4        4.5321  TN{1.04907,2.0146}+F{0.183446,0.33985,0.301794,0.174911}+G4{0.400285}
+   4  TIM+F+I+G4     0.5739  TIM{3.34883,0.425685,9.76857}+F{0.289282,0.169333,0.218012,0.323373}+I{0.609792}+G4{0.471}
+   5  TPM3u+F+R2     0.6904  TPM3u{6.21367,21.8012}+F{0.396323,0.138048,0.146781,0.318848}+R2{0.806418,0.277992,0.193582,4.00772}
+   6  TPM2u+F+G4     0.2842  TPM2u{0.231152,6.44559}+F{0.27644,0.204736,0.170796,0.348029}+G4{0.119218}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -19384.7233 (s.e. 290.6089)
+Unconstrained log-likelihood (without tree): -18554.6775
+Number of free parameters (#branches + #model parameters): 79
+Akaike information criterion (AIC) score: 38927.4467
+Corrected Akaike information criterion (AICc) score: 38929.6324
+Bayesian information criterion (BIC) score: 39454.8836
+
+Marginal log-likelihood of the tree: -26190.5107
+Marginal Akaike information criterion (mAIC) score: 52539.0213
+
+Total tree length (sum of branch lengths): 0.9601
+Sum of internal branch lengths: 0.2017 (21.0127% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Aulacomnium_androgynum' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                  +---Arbusculohypopterygium_arbuscula
+               +--| (85)
+               |  |     +--Canalohypopterygium_tamariscinum
+               |  |  +--| (99)
+               |  |  |  +--Catharomnion_ciliatum
+               |  +--| (95)
+               |     |   +--Dendrocyathophorum_decolyi
+               |     +---| (100)
+               |         +---Cyathophorum_africanum
+            +--| (99)
+            |  |        +--Hypopterygium_didictyon
+            |  |     +--| (98)
+            |  |     |  |     +--Hypopterygium_discolor
+            |  |     |  |  +--| (94)
+            |  |     |  |  |  +--Hypopterygium_tamarisci
+            |  |     |  +--| (78)
+            |  |     |     |  +--Hypopterygium_flavolimbatum
+            |  |     |     +--| (98)
+            |  |     |        |  +--Hypopterygium_hookerianum
+            |  |     |        +--| (99)
+            |  |     |           +**Hypopterygium_parvifolium
+            |  |  +--| (71)
+            |  |  |  +--Dendrohypopterygium_filiculiforme
+            |  +--| (92)
+            |     |  +--Lopidium_concinnum
+            |     +--| (100)
+            |        +--Lopidium_struthiopteris
+         +--| (99)
+         |  |  +---Cyathophorum_bulbosum
+         |  +--| (96)
+         |     +-------Cyathophorum_adiantum
+      +--| (95)
+      |  |  +----------------------------------------------------Brachythecium_rutabulum
+      |  +--| (96)
+      |     +---Hypnum_cupressiforme
+   +--| (79)
+   |  |        +-----------Hypnodendron_vitiense
+   |  +--------| (100)
+   |           +-----Racopilum_cuspidigerum
++--| (64)
+|  +--------------Ptychomnion_aciculare
+|
++-------Aulacomnium_androgynum
+|
++---Orthorrhynchium_elegans
+
+Tree in newick format:
+
+(((((((Arbusculohypopterygium_arbuscula:0.0233920737,((Canalohypopterygium_tamariscinum:0.0154206738,Catharomnion_ciliatum:0.0076916094)99:0.0059342827,(Dendrocyathophorum_decolyi:0.0038528355,Cyathophorum_africanum:0.0231198637)100:0.0218852124)95:0.0052359803)85:0.0029921946,(((Hypopterygium_didictyon:0.0039373743,((Hypopterygium_discolor:0.0024370553,Hypopterygium_tamarisci:0.0035570230)94:0.0031359929,(Hypopterygium_flavolimbatum:0.0076140357,(Hypopterygium_hookerianum:0.0036227221,Hypopterygium_parvifolium:0.0000011593)99:0.0055757446)98:0.0032621443)78:0.0016728014)98:0.0082853700,Dendrohypopterygium_filiculiforme:0.0121585993)71:0.0026289687,(Lopidium_concinnum:0.0023315274,Lopidium_struthiopteris:0.0025163779)100:0.0121495352)92:0.0063759249)99:0.0087006455,(Cyathophorum_bulbosum:0.0268618194,Cyathophorum_adiantum:0.0484407470)96:0.0149392968)99:0.0123674095,(Brachythecium_rutabulum:0.2876359517,Hypnum_cupressiforme:0.0264401328)96:0.0099712974)95:0.0060700055,(Hypnodendron_vitiense:0.0653891754,Racopilum_cuspidigerum:0.0352577433)100:0.0495055208)79:0.0096267106,Ptychomnion_aciculare:0.0819318501)64:0.0114253727,Aulacomnium_androgynum:0.0484939314,Orthorrhynchium_elegans:0.0262444993);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -19384.723883
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                  +---Arbusculohypopterygium_arbuscula
+               +--| (85)
+               |  |     +--Canalohypopterygium_tamariscinum
+               |  |  +--| (99)
+               |  |  |  +--Catharomnion_ciliatum
+               |  +--| (95)
+               |     |   +--Dendrocyathophorum_decolyi
+               |     +---| (100)
+               |         +---Cyathophorum_africanum
+            +--| (99)
+            |  |        +--Hypopterygium_didictyon
+            |  |     +--| (98)
+            |  |     |  |     +--Hypopterygium_discolor
+            |  |     |  |  +--| (94)
+            |  |     |  |  |  +--Hypopterygium_tamarisci
+            |  |     |  +--| (78)
+            |  |     |     |  +--Hypopterygium_flavolimbatum
+            |  |     |     +--| (98)
+            |  |     |        |  +--Hypopterygium_hookerianum
+            |  |     |        +--| (99)
+            |  |     |           +--Hypopterygium_parvifolium
+            |  |  +--| (71)
+            |  |  |  +--Dendrohypopterygium_filiculiforme
+            |  +--| (92)
+            |     |  +--Lopidium_concinnum
+            |     +--| (100)
+            |        +--Lopidium_struthiopteris
+         +--| (99)
+         |  |  +---Cyathophorum_bulbosum
+         |  +--| (96)
+         |     +-------Cyathophorum_adiantum
+      +--| (95)
+      |  |  +----------------------------------------------------Brachythecium_rutabulum
+      |  +--| (96)
+      |     +---Hypnum_cupressiforme
+   +--| (79)
+   |  |        +-----------Hypnodendron_vitiense
+   |  +--------| (100)
+   |           +-----Racopilum_cuspidigerum
++--| (64)
+|  +--------------Ptychomnion_aciculare
+|
++-------Aulacomnium_androgynum
+|
++---Orthorrhynchium_elegans
+
+
+Consensus tree in newick format: 
+
+(((((((Arbusculohypopterygium_arbuscula:0.0233899163,((Canalohypopterygium_tamariscinum:0.0154195364,Catharomnion_ciliatum:0.0076894075)99:0.0059343998,(Dendrocyathophorum_decolyi:0.0038554134,Cyathophorum_africanum:0.0231172657)100:0.0218770226)95:0.0052368933)85:0.0029934654,(((Hypopterygium_didictyon:0.0039357662,((Hypopterygium_discolor:0.0024358797,Hypopterygium_tamarisci:0.0035563672)94:0.0031363035,(Hypopterygium_flavolimbatum:0.0076128871,(Hypopterygium_hookerianum:0.0036110120,Hypopterygium_parvifolium:0.0000025235)99:0.0055835759)98:0.0032610279)78:0.0016735664)98:0.0082827937,Dendrohypopterygium_filiculiforme:0.0121567649)71:0.0026296428,(Lopidium_concinnum:0.0023313639,Lopidium_struthiopteris:0.0025150690)100:0.0121484919)92:0.0063741580)99:0.0086985963,(Cyathophorum_bulbosum:0.0268566665,Cyathophorum_adiantum:0.0484334249)96:0.0149460405)99:0.0123700276,(Brachythecium_rutabulum:0.2876350167,Hypnum_cupressiforme:0.0264508940)96:0.0099546549)95:0.0060721419,(Hypnodendron_vitiense:0.0653818753,Racopilum_cuspidigerum:0.0352559753)100:0.0495100398)79:0.0096260464,Ptychomnion_aciculare:0.0819299563)64:0.0114273858,Aulacomnium_androgynum:0.0484912407,Orthorrhynchium_elegans:0.0262432379);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 19:40:47 2026
+Total CPU time used: 16.795793 seconds (0h:0m:16s)
+Total wall-clock time used: 17.02508593 seconds (0h:0m:17s)
+

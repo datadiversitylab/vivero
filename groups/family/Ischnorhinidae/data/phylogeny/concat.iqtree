@@ -1,0 +1,556 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 99 taxa with 6 partitions and 5684 total sites (16.2197% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	90	1820	220	32	1668	1668	18S.fasta
+   2	DNA	91	1888	480	145	1176	1176	28S.fasta
+   3	DNA	81	911	551	401	436	436	COI.fasta
+   4	DNA	55	373	230	164	173	173	COII.fasta
+   5	DNA	85	353	167	107	225	225	H3.fasta
+   6	DNA	34	339	159	97	202	202	WG.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM3+R3:18S.fasta,TIM3+F+R2:28S.fasta,GTR+F+I+G4:COI.fasta,TIM+F+I+G4:COII.fasta,GTR+F+I+G4:H3.fasta,HKY+F+I+G4:WG.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM3+R3           -4280.791    8577.582 + 3.01e-314    8577.661 + 3.23e-314    8621.634 + 1.48e-323
+   2  TIM3+F+R2         -8180.797   16379.593 + 3.01e-314   16379.689 + 3.23e-314   16429.483 + 1.48e-323
+   3  GTR+F+I+G4       -17469.085   34960.171 + 3.01e-314   34960.465 + 3.23e-314   35013.131 + 1.48e-323
+   4  TIM+F+I+G4        -5783.696   11585.392 + 3.01e-314   11585.888 + 3.23e-314   11620.686 + 1.48e-323
+   5  GTR+F+I+G4        -4837.945    9697.889 + 3.01e-314    9698.664 + 3.23e-314    9740.421 + 1.48e-323
+   6  HKY+F+I+G4        -2417.509    4849.017 + 3.01e-314    4849.355 + 3.23e-314    4875.799 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM3+F+R3      0.0265  TIM3{0.423961,0.993164,2.95125}+F{0.227715,0.248348,0.287986,0.235951}+R3{0.762786,4.14061e-15,0.210406,1.34644,0.0268075,26.735}
+   2  TIM3+F+R2      0.0951  TIM3{0.642476,1.05675,2.06017}+F{0.217489,0.253687,0.321712,0.207112}+R2{0.954241,0.509656,0.0457591,11.2254}
+   3  GTR+F+I+G4     4.3582  GTR{4.05846,8.1927,7.44313,3.55522,100}+F{0.316154,0.148508,0.160475,0.374863}+I{0.44591}+G4{0.505966}
+   4  TIM+F+I+G4     2.6249  TIM{7.49749,5.43866,41.9465}+F{0.369756,0.166028,0.135181,0.329035}+I{0.428086}+G4{0.620312}
+   5  GTR+F+I+G4     0.8230  GTR{1.90394,2.20859,1.06689,0.63006,4.50513}+F{0.24511,0.285492,0.309421,0.159977}+I{0.623653}+G4{0.921324}
+   6  HKY+F+I+G4     0.6380  HKY{3.72074}+F{0.231887,0.269346,0.314163,0.184603}+I{0.343644}+G4{0.422102}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -42921.5749 (s.e. 1003.5893)
+Unconstrained log-likelihood (without tree): -26092.6566
+Number of free parameters (#branches + #model parameters): 252
+Akaike information criterion (AIC) score: 86347.1498
+Corrected Akaike information criterion (AICc) score: 86370.6284
+Bayesian information criterion (BIC) score: 88021.7933
+
+Marginal log-likelihood of the tree: -48427.6509
+Marginal Akaike information criterion (mAIC) score: 97359.3018
+
+Total tree length (sum of branch lengths): 16.6547
+Sum of internal branch lengths: 1.8422 (11.0613% of tree length)
+
+WARNING: 2 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+WARNING: 1 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon 'Empoasca_fabae' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                                   +--Aeneolamia_albofasciata
+                                                +--| (100)
+                                                |  +--Aeneolamia_contigua
+                                             +--| (83)
+                                             |  +--Aeneolamia_reducta
+                                          +--| (97)
+                                          |  |  +--Aeneolamia_sanguiniplaga
+                                          |  +--| (100)
+                                          |     +--Aeneolamia_varia
+                                       +--| (99)
+                                       |  +--Isozulia_astralis
+                                    +--| (53)
+                                    |  |  +--Aracamunia_dimorpha
+                                    |  +--| (98)
+                                    |     +--Tropidorhinella_onorei
+                                 +--| (91)
+                                 |  |                    +--Carpentiera_insignis
+                                 |  |                 +--| (48)
+                                 |  |                 |  |     +**Kanaima_fluvialis
+                                 |  |                 |  |  +--| (99)
+                                 |  |                 |  |  |  +**Kanaima_katzensteinii
+                                 |  |                 |  +--| (60)
+                                 |  |                 |     |  +**Mahanarva_funebris
+                                 |  |                 |     +**| (79)
+                                 |  |                 |        +**Mahanarva_tibialis
+                                 |  |              +--| (66)
+                                 |  |              |  +--Mahanarva_tristis
+                                 |  |           +--| (57)
+                                 |  |           |  |  +--Mahanarva_costaricensis
+                                 |  |           |  +--| (100)
+                                 |  |           |     +--Mahanarva_insignita
+                                 |  |        +--| (67)
+                                 |  |        |  |     +--Mahanarva_dubia
+                                 |  |        |  |  +--| (88)
+                                 |  |        |  |  |  |     +--Mahanarva_liturata
+                                 |  |        |  |  |  |  +--| (98)
+                                 |  |        |  |  |  |  |  +--Mahanarva_spectabilis
+                                 |  |        |  |  |  +--| (99)
+                                 |  |        |  |  |     |  +--Mahanarva_diakantha
+                                 |  |        |  |  |     +--| (98)
+                                 |  |        |  |  |        +--Mahanarva_fimbriolata
+                                 |  |        |  +--| (70)
+                                 |  |        |     +--Mahanarva_posticata
+                                 |  |     +--| (77)
+                                 |  |     |  |  +--Mahanarva_integra
+                                 |  |     |  +--| (100)
+                                 |  |     |     +--Mahanarva_rubripennis
+                                 |  |  +--| (48)
+                                 |  |  |  |  +--Ferorhinella_balatra
+                                 |  |  |  +--| (97)
+                                 |  |  |     +--Ferorhinella_brevis
+                                 |  +--| (47)
+                                 |     |                       +--Deois_coerulea
+                                 |     |                    +--| (100)
+                                 |     |                    |  +**Deois_flexuosa
+                                 |     |                 +--| (52)
+                                 |     |                 |  +--Deois_schach
+                                 |     |              +--| (51)
+                                 |     |              |  +--Deois_flavopicta
+                                 |     |           +--| (91)
+                                 |     |           |  |  +**Deois_mourei
+                                 |     |           |  +--| (100)
+                                 |     |           |     +--Deois_terrea
+                                 |     |        +--| (68)
+                                 |     |        |  +--Deois_knoblauchii
+                                 |     |     +--| (86)
+                                 |     |     |  +--Notozulia_entreriana
+                                 |     |  +--| (56)
+                                 |     |  |  +--Zulia_pubescens
+                                 |     +--| (100)
+                                 |        |  +--Zulia_carbonaria
+                                 |        +--| (100)
+                                 |           +--Zulia_vilior
+                              +--| (82)
+                              |  |  +--Huaina_inca
+                              |  +--| (89)
+                              |     |     +--Iphirhina_limbata
+                              |     |  +--| (100)
+                              |     |  |  |  +--Iphirhina_perfecta
+                              |     |  |  +--| (100)
+                              |     |  |     +--Iphirhina_quota
+                              |     +--| (93)
+                              |        |           +**Prosapia_bicincta
+                              |        |        +--| (100)
+                              |        |        |  +--Prosapia_ignipecta
+                              |        |     +--| (99)
+                              |        |     |  +--Prosapia_simulans
+                              |        |  +--| (100)
+                              |        |  |  +--Prosapia_ignifera
+                              |        +--| (100)
+                              |           +--Prosapia_plagiata
+                           +--| (88)
+                           |  |              +--Catrimania_albifascia
+                           |  |           +--| (100)
+                           |  |           |  |  +--Catrimania_insignis
+                           |  |           |  +--| (99)
+                           |  |           |     +--Catrimania_livida
+                           |  |        +--| (90)
+                           |  |        |  |     +--Tunaima_brunneorubra
+                           |  |        |  |  +**| (52)
+                           |  |        |  |  |  +--Urubaxia_tricolor
+                           |  |        |  +--| (100)
+                           |  |        |     +--Tunaima_insignifica
+                           |  |     +--| (100)
+                           |  |     |  +--Catrimania_semivitrea
+                           |  |  +--| (99)
+                           |  |  |  |           +--Ocoaxo_assimilis
+                           |  |  |  |        +--| (99)
+                           |  |  |  |        |  |  +--Ocoaxo_lineatus
+                           |  |  |  |        |  +--| (100)
+                           |  |  |  |        |     +--Ocoaxo_ornatipennis
+                           |  |  |  |     +--| (96)
+                           |  |  |  |     |  +--Ocoaxo_panamensis
+                           |  |  |  |  +--| (100)
+                           |  |  |  |  |  +--Ocoaxo_tucurricae
+                           |  |  |  +--| (100)
+                           |  |  |     |        +--Sphenorhina_coronata
+                           |  |  |     |     +--| (100)
+                           |  |  |     |     |  +--Sphenorhina_parambae
+                           |  |  |     |  +--| (100)
+                           |  |  |     |  |  |  +--Sphenorhina_proserpina
+                           |  |  |     |  |  +--| (100)
+                           |  |  |     |  |     +--Sphenorhina_rubra
+                           |  |  |     +--| (100)
+                           |  |  |        |  +--Sphenorhina_distinguenda
+                           |  |  |        +--| (98)
+                           |  |  |           +--Sphenorhina_latifascia
+                           |  +--| (95)
+                           |     +--Hyboscarta_melichari
+                        +--| (87)
+                        |  |           +--Carachata_dimorphica
+                        |  |        +--| (99)
+                        |  |        |  +**Maxantonia_praeminiata
+                        |  |     +--| (90)
+                        |  |     |  |  +**Laccogrypota_grandis
+                        |  |     |  +--| (100)
+                        |  |     |     +**Maxantonia_mimica
+                        |  |  +--| (93)
+                        |  |  |  +--Maxantonia_mylabroides
+                        |  +--| (73)
+                        |     |     +--Maxantonia_diversa
+                        |     |  +--| (79)
+                        |     |  |  +--Neomonecphora_apicalis
+                        |     +--| (77)
+                        |        +--Maxantonia_quadriguttata
+                     +--| (72)
+                     |  +--Panabrus_dominicanus
+                  +--| (50)
+                  |  |  +--Monecphora_pallida
+                  |  +--| (64)
+                  |     +--Pachacanthocnemis_bella
+               +--| (73)
+               |  |     +--Monecphora_longitudinalis
+               |  |  +--| (62)
+               |  |  |  +--Monecphora_broomfieldi
+               |  +--| (73)
+               |     +--Monecphora_nigritarsis
+            +--| (85)
+            |  |           +**Baetkia_compressa
+            |  |        +--| (100)
+            |  |        |  +**Baetkia_maroniensis
+            |  |     +--| (99)
+            |  |     |  |  +--Laccogrypota_inca
+            |  |     |  +--| (97)
+            |  |     |     |  +**Laccogrypota_praelata
+            |  |     |     +--| (100)
+            |  |     |        +--Laccogrypota_valida
+            |  |  +--| (95)
+            |  |  |  +--Neosphenorhina_ocellata
+            |  +--| (100)
+            |     |  +--Homalogrypota_coccinea
+            |     +--| (100)
+            |        |  +--Homalogrypota_interrupta
+            |        +--| (99)
+            |           |     +--Ischnorhina_amazonica
+            |           |  +--| (100)
+            |           |  |  +--Ischnorhina_ephippium
+            |           +--| (100)
+            |              +--Ischnorhina_hamiltoni
+         +--| (96)
+         |  +--Tapaiuna_pehlkei
+      +--| (92)
+      |  +--Simorhina_sciodes
+   +--| (95)
+   |  |  +--Helioptera_tigrinum
+   |  +--| (100)
+   |     +--Zuata_carvalhoi
++--| (91)
+|  |  +--------------------------------------------------------Zuata_pecki
+|  +--| (90)
+|     |  +--Leptataspis_fuscipennis
+|     +--| (100)
+|        +--Philaenus_spumarius
+|
++--Cicadatra_atra
+|
++--Empoasca_fabae
+
+Tree in newick format:
+
+((((((((((((((((((Aeneolamia_albofasciata:0.0016917749,Aeneolamia_contigua:0.0091064845)100:0.0126886312,Aeneolamia_reducta:0.0208027353)83:0.0034552138,(Aeneolamia_sanguiniplaga:0.0033126675,Aeneolamia_varia:0.0078178101)100:0.0135205860)97:0.0044640223,Isozulia_astralis:0.0292794191)99:0.0197992836,(Aracamunia_dimorpha:0.0467059966,Tropidorhinella_onorei:0.0433949261)98:0.0147200591)53:0.0083395779,(((((((Carpentiera_insignis:0.0408712621,((Kanaima_fluvialis:0.0000023903,Kanaima_katzensteinii:0.0000010005)99:0.0335005945,(Mahanarva_funebris:0.0000024327,Mahanarva_tibialis:0.0000010005)79:0.0000028658)60:0.0237661489)48:0.0060083577,Mahanarva_tristis:0.0270536717)66:0.0089313918,(Mahanarva_costaricensis:0.0114837812,Mahanarva_insignita:0.0132421712)100:0.0199302157)57:0.0041497830,((Mahanarva_dubia:0.0193618454,((Mahanarva_liturata:0.0045486579,Mahanarva_spectabilis:0.0042894847)98:0.0035993042,(Mahanarva_diakantha:0.0071998422,Mahanarva_fimbriolata:0.0039710457)98:0.0011387587)99:0.0164161945)88:0.0058457088,Mahanarva_posticata:0.0080348861)70:0.0006666168)67:0.0046807171,(Mahanarva_integra:0.0010365472,Mahanarva_rubripennis:0.0009316639)100:0.0522719043)77:0.0099400089,(Ferorhinella_balatra:0.0295259817,Ferorhinella_brevis:0.2225519715)97:0.0279096845)48:0.0061208844,((((((((Deois_coerulea:0.0065325592,Deois_flexuosa:0.0000020716)100:0.0319942617,Deois_schach:0.0244586691)52:0.0024286206,Deois_flavopicta:0.0199999919)51:0.0019417384,(Deois_mourei:0.0000025734,Deois_terrea:0.0016091962)100:0.0184617450)91:0.0053799721,Deois_knoblauchii:0.0236706758)68:0.0022355697,Notozulia_entreriana:0.0252297406)86:0.0036686313,Zulia_pubescens:0.0494294764)56:0.0014269366,(Zulia_carbonaria:0.0043241501,Zulia_vilior:0.0051424690)100:0.0324141798)100:0.0166216527)47:0.0078609122)91:0.0093892243,(Huaina_inca:0.0638490989,((Iphirhina_limbata:0.0381971304,(Iphirhina_perfecta:0.0146602785,Iphirhina_quota:0.0130427086)100:0.0292207075)100:0.0146150424,((((Prosapia_bicincta:0.0000023292,Prosapia_ignipecta:0.0040782535)100:0.0240057715,Prosapia_simulans:0.0169353204)99:0.0032306879,Prosapia_ignifera:0.0284896058)100:0.0056890984,Prosapia_plagiata:0.0241880173)100:0.0273877706)93:0.0068185720)89:0.0083890010)82:0.0037462895,(((((Catrimania_albifascia:0.0368695738,(Catrimania_insignis:0.0120552175,Catrimania_livida:0.0144954840)99:0.0146729899)100:0.0162505188,((Tunaima_brunneorubra:0.0186181031,Urubaxia_tricolor:0.1054572220)52:0.0000021556,Tunaima_insignifica:0.0300454379)100:0.0206133432)90:0.0046234946,Catrimania_semivitrea:0.0353780997)100:0.0138627026,((((Ocoaxo_assimilis:0.0275315274,(Ocoaxo_lineatus:0.0268865434,Ocoaxo_ornatipennis:0.0156801987)100:0.0053674793)99:0.0025934845,Ocoaxo_panamensis:0.0472976675)96:0.0020954706,Ocoaxo_tucurricae:0.0302351633)100:0.0181592680,(((Sphenorhina_coronata:0.0261800827,Sphenorhina_parambae:0.0207655306)100:0.0082441846,(Sphenorhina_proserpina:0.0201402451,Sphenorhina_rubra:0.0145229620)100:0.0070882916)100:0.0032749742,(Sphenorhina_distinguenda:0.0126993169,Sphenorhina_latifascia:0.0149468044)98:0.0033884150)100:0.0496115662)100:0.0064575149)99:0.0039239505,Hyboscarta_melichari:0.0580255319)95:0.0046635625)88:0.0096119022,((((Carachata_dimorphica:0.0339814147,Maxantonia_praeminiata:0.0000023569)99:0.0509651331,(Laccogrypota_grandis:0.0000029029,Maxantonia_mimica:0.0000010005)100:0.0256030318)90:0.0054057739,Maxantonia_mylabroides:0.0435233543)93:0.0115498980,((Maxantonia_diversa:0.0300424242,Neomonecphora_apicalis:0.0768359154)79:0.0299306439,Maxantonia_quadriguttata:0.0475841311)77:0.0102628461)73:0.0056788590)87:0.0081079602,Panabrus_dominicanus:0.3470259670)72:0.0073653380,(Monecphora_pallida:0.0969573866,Pachacanthocnemis_bella:0.0524743997)64:0.0276768971)50:0.0047792515,((Monecphora_longitudinalis:0.0619511922,Monecphora_broomfieldi:0.0572561301)62:0.0007117540,Monecphora_nigritarsis:0.0727890364)73:0.0291293862)73:0.0092405301,((((Baetkia_compressa:0.0000023075,Baetkia_maroniensis:0.0000027683)100:0.0560909512,(Laccogrypota_inca:0.0812081351,(Laccogrypota_praelata:0.0000025458,Laccogrypota_valida:0.0088585305)100:0.0584159890)97:0.0074526827)99:0.0191041167,Neosphenorhina_ocellata:0.0610318875)95:0.0081233082,(Homalogrypota_coccinea:0.0510228854,(Homalogrypota_interrupta:0.0861609596,((Ischnorhina_amazonica:0.0116652934,Ischnorhina_ephippium:0.0094496384)100:0.0237887206,Ischnorhina_hamiltoni:0.0360959254)100:0.0085518476)99:0.0049063397)100:0.0095088764)100:0.0498786695)85:0.0126365172,Tapaiuna_pehlkei:0.0753238489)96:0.0174589463,Simorhina_sciodes:0.1467299089)92:0.0072064868,(Helioptera_tigrinum:0.0645546364,Zuata_carvalhoi:0.0259900472)100:0.1051658430)95:0.0383587173,(Zuata_pecki:10.0000000000,(Leptataspis_fuscipennis:0.1014910771,Philaenus_spumarius:0.2382990616)100:0.0257842905)90:0.0096711412)91:0.5156134242,Cicadatra_atra:0.6776500988,Empoasca_fabae:0.6133768198);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -42921.587286
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                                   +--Aeneolamia_albofasciata
+                                                +--| (100)
+                                                |  +--Aeneolamia_contigua
+                                             +--| (83)
+                                             |  +--Aeneolamia_reducta
+                                          +--| (97)
+                                          |  |  +--Aeneolamia_sanguiniplaga
+                                          |  +--| (100)
+                                          |     +--Aeneolamia_varia
+                                       +--| (99)
+                                       |  +--Isozulia_astralis
+                                    +--| (53)
+                                    |  |  +--Aracamunia_dimorpha
+                                    |  +--| (98)
+                                    |     +--Tropidorhinella_onorei
+                                 +--| (91)
+                                 |  |                    +--Carpentiera_insignis
+                                 |  |                 +--| (48)
+                                 |  |                 |  |     +--Kanaima_fluvialis
+                                 |  |                 |  |  +--| (99)
+                                 |  |                 |  |  |  +--Kanaima_katzensteinii
+                                 |  |                 |  +--| (60)
+                                 |  |                 |     |  +--Mahanarva_funebris
+                                 |  |                 |     +--| (79)
+                                 |  |                 |        +--Mahanarva_tibialis
+                                 |  |              +--| (66)
+                                 |  |              |  +--Mahanarva_tristis
+                                 |  |           +--| (57)
+                                 |  |           |  |  +--Mahanarva_costaricensis
+                                 |  |           |  +--| (100)
+                                 |  |           |     +--Mahanarva_insignita
+                                 |  |        +--| (67)
+                                 |  |        |  |     +--Mahanarva_dubia
+                                 |  |        |  |  +--| (88)
+                                 |  |        |  |  |  |     +--Mahanarva_liturata
+                                 |  |        |  |  |  |  +--| (98)
+                                 |  |        |  |  |  |  |  +--Mahanarva_spectabilis
+                                 |  |        |  |  |  +--| (99)
+                                 |  |        |  |  |     |  +--Mahanarva_diakantha
+                                 |  |        |  |  |     +--| (98)
+                                 |  |        |  |  |        +--Mahanarva_fimbriolata
+                                 |  |        |  +--| (70)
+                                 |  |        |     +--Mahanarva_posticata
+                                 |  |     +--| (77)
+                                 |  |     |  |  +--Mahanarva_integra
+                                 |  |     |  +--| (100)
+                                 |  |     |     +--Mahanarva_rubripennis
+                                 |  |  +--| (48)
+                                 |  |  |  |  +--Ferorhinella_balatra
+                                 |  |  |  +--| (97)
+                                 |  |  |     +--Ferorhinella_brevis
+                                 |  +--| (47)
+                                 |     |                       +--Deois_coerulea
+                                 |     |                    +--| (100)
+                                 |     |                    |  +--Deois_flexuosa
+                                 |     |                 +--| (52)
+                                 |     |                 |  +--Deois_schach
+                                 |     |              +--| (51)
+                                 |     |              |  +--Deois_flavopicta
+                                 |     |           +--| (91)
+                                 |     |           |  |  +--Deois_mourei
+                                 |     |           |  +--| (100)
+                                 |     |           |     +--Deois_terrea
+                                 |     |        +--| (68)
+                                 |     |        |  +--Deois_knoblauchii
+                                 |     |     +--| (86)
+                                 |     |     |  +--Notozulia_entreriana
+                                 |     |  +--| (56)
+                                 |     |  |  +--Zulia_pubescens
+                                 |     +--| (100)
+                                 |        |  +--Zulia_carbonaria
+                                 |        +--| (100)
+                                 |           +--Zulia_vilior
+                              +--| (82)
+                              |  |  +--Huaina_inca
+                              |  +--| (89)
+                              |     |     +--Iphirhina_limbata
+                              |     |  +--| (100)
+                              |     |  |  |  +--Iphirhina_perfecta
+                              |     |  |  +--| (100)
+                              |     |  |     +--Iphirhina_quota
+                              |     +--| (93)
+                              |        |           +--Prosapia_bicincta
+                              |        |        +--| (100)
+                              |        |        |  +--Prosapia_ignipecta
+                              |        |     +--| (99)
+                              |        |     |  +--Prosapia_simulans
+                              |        |  +--| (100)
+                              |        |  |  +--Prosapia_ignifera
+                              |        +--| (100)
+                              |           +--Prosapia_plagiata
+                           +--| (88)
+                           |  |              +--Catrimania_albifascia
+                           |  |           +--| (100)
+                           |  |           |  |  +--Catrimania_insignis
+                           |  |           |  +--| (99)
+                           |  |           |     +--Catrimania_livida
+                           |  |        +--| (90)
+                           |  |        |  |     +--Tunaima_brunneorubra
+                           |  |        |  |  +--| (52)
+                           |  |        |  |  |  +--Urubaxia_tricolor
+                           |  |        |  +--| (100)
+                           |  |        |     +--Tunaima_insignifica
+                           |  |     +--| (100)
+                           |  |     |  +--Catrimania_semivitrea
+                           |  |  +--| (99)
+                           |  |  |  |           +--Ocoaxo_assimilis
+                           |  |  |  |        +--| (99)
+                           |  |  |  |        |  |  +--Ocoaxo_lineatus
+                           |  |  |  |        |  +--| (100)
+                           |  |  |  |        |     +--Ocoaxo_ornatipennis
+                           |  |  |  |     +--| (96)
+                           |  |  |  |     |  +--Ocoaxo_panamensis
+                           |  |  |  |  +--| (100)
+                           |  |  |  |  |  +--Ocoaxo_tucurricae
+                           |  |  |  +--| (100)
+                           |  |  |     |        +--Sphenorhina_coronata
+                           |  |  |     |     +--| (100)
+                           |  |  |     |     |  +--Sphenorhina_parambae
+                           |  |  |     |  +--| (100)
+                           |  |  |     |  |  |  +--Sphenorhina_proserpina
+                           |  |  |     |  |  +--| (100)
+                           |  |  |     |  |     +--Sphenorhina_rubra
+                           |  |  |     +--| (100)
+                           |  |  |        |  +--Sphenorhina_distinguenda
+                           |  |  |        +--| (98)
+                           |  |  |           +--Sphenorhina_latifascia
+                           |  +--| (95)
+                           |     +--Hyboscarta_melichari
+                        +--| (87)
+                        |  |           +--Carachata_dimorphica
+                        |  |        +--| (99)
+                        |  |        |  +--Maxantonia_praeminiata
+                        |  |     +--| (90)
+                        |  |     |  |  +--Laccogrypota_grandis
+                        |  |     |  +--| (100)
+                        |  |     |     +--Maxantonia_mimica
+                        |  |  +--| (93)
+                        |  |  |  +--Maxantonia_mylabroides
+                        |  +--| (73)
+                        |     |     +--Maxantonia_diversa
+                        |     |  +--| (79)
+                        |     |  |  +--Neomonecphora_apicalis
+                        |     +--| (77)
+                        |        +--Maxantonia_quadriguttata
+                     +--| (72)
+                     |  +--Panabrus_dominicanus
+                  +--| (50)
+                  |  |  +--Monecphora_pallida
+                  |  +--| (64)
+                  |     +--Pachacanthocnemis_bella
+               +--| (73)
+               |  |     +--Monecphora_longitudinalis
+               |  |  +--| (62)
+               |  |  |  +--Monecphora_broomfieldi
+               |  +--| (73)
+               |     +--Monecphora_nigritarsis
+            +--| (85)
+            |  |           +--Baetkia_compressa
+            |  |        +--| (100)
+            |  |        |  +--Baetkia_maroniensis
+            |  |     +--| (99)
+            |  |     |  |  +--Laccogrypota_inca
+            |  |     |  +--| (97)
+            |  |     |     |  +--Laccogrypota_praelata
+            |  |     |     +--| (100)
+            |  |     |        +--Laccogrypota_valida
+            |  |  +--| (95)
+            |  |  |  +--Neosphenorhina_ocellata
+            |  +--| (100)
+            |     |  +--Homalogrypota_coccinea
+            |     +--| (100)
+            |        |  +--Homalogrypota_interrupta
+            |        +--| (99)
+            |           |     +--Ischnorhina_amazonica
+            |           |  +--| (100)
+            |           |  |  +--Ischnorhina_ephippium
+            |           +--| (100)
+            |              +--Ischnorhina_hamiltoni
+         +--| (96)
+         |  +--Tapaiuna_pehlkei
+      +--| (92)
+      |  +--Simorhina_sciodes
+   +--| (95)
+   |  |  +--Helioptera_tigrinum
+   |  +--| (100)
+   |     +--Zuata_carvalhoi
++--| (91)
+|  |  +--------------------------------------------------------Zuata_pecki
+|  +--| (90)
+|     |  +--Leptataspis_fuscipennis
+|     +--| (100)
+|        +--Philaenus_spumarius
+|
++--Cicadatra_atra
+|
++--Empoasca_fabae
+
+
+Consensus tree in newick format: 
+
+((((((((((((((((((Aeneolamia_albofasciata:0.0016921631,Aeneolamia_contigua:0.0091080424)100:0.0126904658,Aeneolamia_reducta:0.0208064851)83:0.0034571103,(Aeneolamia_sanguiniplaga:0.0033131884,Aeneolamia_varia:0.0078191836)100:0.0135213555)97:0.0044671651,Isozulia_astralis:0.0292811180)99:0.0197987948,(Aracamunia_dimorpha:0.0467123703,Tropidorhinella_onorei:0.0434005074)98:0.0147235488)53:0.0083380001,(((((((Carpentiera_insignis:0.0408938883,((Kanaima_fluvialis:0.0000022233,Kanaima_katzensteinii:0.0000020523)99:0.0334802017,(Mahanarva_funebris:0.0000025724,Mahanarva_tibialis:0.0000025724)79:0.0000023660)60:0.0238191628)48:0.0059944860,Mahanarva_tristis:0.0270478056)66:0.0089314585,(Mahanarva_costaricensis:0.0114862118,Mahanarva_insignita:0.0132467391)100:0.0199206010)57:0.0041231522,((Mahanarva_dubia:0.0193783803,((Mahanarva_liturata:0.0045483461,Mahanarva_spectabilis:0.0042900319)98:0.0036010346,(Mahanarva_diakantha:0.0072005968,Mahanarva_fimbriolata:0.0039714679)98:0.0011381805)99:0.0164006532)88:0.0057889184,Mahanarva_posticata:0.0080123652)70:0.0007830443)67:0.0046788554,(Mahanarva_integra:0.0010360634,Mahanarva_rubripennis:0.0009308532)100:0.0522788073)77:0.0099718341,(Ferorhinella_balatra:0.0295273836,Ferorhinella_brevis:0.2225643702)97:0.0279132161)48:0.0061026769,((((((((Deois_coerulea:0.0065334277,Deois_flexuosa:0.0000022396)100:0.0319995218,Deois_schach:0.0244614972)52:0.0024299989,Deois_flavopicta:0.0200019713)51:0.0019421685,(Deois_mourei:0.0000026409,Deois_terrea:0.0016096211)100:0.0184655490)91:0.0053811356,Deois_knoblauchii:0.0236735977)68:0.0022367777,Notozulia_entreriana:0.0252316797)86:0.0036702888,Zulia_pubescens:0.0494363017)56:0.0014197176,(Zulia_carbonaria:0.0043256028,Zulia_vilior:0.0051435003)100:0.0324247797)100:0.0166236593)47:0.0078606513)91:0.0093937635,(Huaina_inca:0.0638594291,((Iphirhina_limbata:0.0382032841,(Iphirhina_perfecta:0.0146634406,Iphirhina_quota:0.0130455579)100:0.0292246349)100:0.0146171399,((((Prosapia_bicincta:0.0000027021,Prosapia_ignipecta:0.0040791748)100:0.0240088142,Prosapia_simulans:0.0169373669)99:0.0032329883,Prosapia_ignifera:0.0284932581)100:0.0056902791,Prosapia_plagiata:0.0241906904)100:0.0273907111)93:0.0068188450)89:0.0083900205)82:0.0037480189,(((((Catrimania_albifascia:0.0368744526,(Catrimania_insignis:0.0120575812,Catrimania_livida:0.0144959290)99:0.0146787375)100:0.0162534441,((Tunaima_brunneorubra:0.0186194065,Urubaxia_tricolor:0.1054643914)52:0.0000025233,Tunaima_insignifica:0.0300499107)100:0.0206186093)90:0.0046240737,Catrimania_semivitrea:0.0353813813)100:0.0138667084,((((Ocoaxo_assimilis:0.0275358453,(Ocoaxo_lineatus:0.0268898716,Ocoaxo_ornatipennis:0.0156825605)100:0.0053684878)99:0.0025936072,Ocoaxo_panamensis:0.0473050364)96:0.0020974061,Ocoaxo_tucurricae:0.0302393950)100:0.0181601506,(((Sphenorhina_coronata:0.0261848585,Sphenorhina_parambae:0.0207683543)100:0.0082468673,(Sphenorhina_proserpina:0.0201431736,Sphenorhina_rubra:0.0145247419)100:0.0070906812)100:0.0032736534,(Sphenorhina_distinguenda:0.0127008264,Sphenorhina_latifascia:0.0149490598)98:0.0033913233)100:0.0496199478)100:0.0064575962)99:0.0039266839,Hyboscarta_melichari:0.0580336169)95:0.0046602789)88:0.0096163570,((((Carachata_dimorphica:0.0339844186,Maxantonia_praeminiata:0.0000021980)99:0.0509737840,(Laccogrypota_grandis:0.0000022335,Maxantonia_mimica:0.0000025724)100:0.0256069019)90:0.0054071052,Maxantonia_mylabroides:0.0435307261)93:0.0115412524,((Maxantonia_diversa:0.0280131126,Neomonecphora_apicalis:0.0768988444)79:0.0320977323,Maxantonia_quadriguttata:0.0475888855)77:0.0102557798)73:0.0056925386)87:0.0078624422,Panabrus_dominicanus:0.3471415993)72:0.0075703443,(Monecphora_pallida:0.0969794378,Pachacanthocnemis_bella:0.0524743822)64:0.0276855650)50:0.0047828560,((Monecphora_longitudinalis:0.0619623862,Monecphora_broomfieldi:0.0572654217)62:0.0007154624,Monecphora_nigritarsis:0.0727912079)73:0.0291335894)73:0.0092472182,((((Baetkia_compressa:0.0000026981,Baetkia_maroniensis:0.0000028233)100:0.0560972252,(Laccogrypota_inca:0.0812186246,(Laccogrypota_praelata:0.0000028956,Laccogrypota_valida:0.0088596230)100:0.0584244846)97:0.0074533460)99:0.0191053980,Neosphenorhina_ocellata:0.0610397467)95:0.0081235739,(Homalogrypota_coccinea:0.0510293077,(Homalogrypota_interrupta:0.0861731160,((Ischnorhina_amazonica:0.0116684763,Ischnorhina_ephippium:0.0094503204)100:0.0237934908,Ischnorhina_hamiltoni:0.0361015261)100:0.0085533025)99:0.0049064624)100:0.0095101657)100:0.0498823295)85:0.0126355499,Tapaiuna_pehlkei:0.0753324328)96:0.0174580192,Simorhina_sciodes:0.1467507617)92:0.0072069908,(Helioptera_tigrinum:0.0645629284,Zuata_carvalhoi:0.0259929371)100:0.1051783137)95:0.0383596280,(Zuata_pecki:9.9999981625,(Leptataspis_fuscipennis:0.1015049973,Philaenus_spumarius:0.2383227444)100:0.0257851819)90:0.0096723978)91:0.5157473995,Cicadatra_atra:0.6776752333,Empoasca_fabae:0.6133533127);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 19:50:13 2026
+Total CPU time used: 192.365024 seconds (0h:3m:12s)
+Total wall-clock time used: 196.422576 seconds (0h:3m:16s)
+

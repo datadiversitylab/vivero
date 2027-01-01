@@ -1,0 +1,231 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 18 taxa with 6 partitions and 4805 total sites (34.6676% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	11	520	161	110	359	359	16S.fasta
+   2	DNA	11	1789	109	41	1661	1661	28S.fasta
+   3	DNA	10	739	311	177	273	273	CAD.fasta
+   4	DNA	17	829	267	170	572	572	COI.fasta
+   5	DNA	13	318	218	142	60	60	ITS.fasta
+   6	DNA	9	610	159	145	360	360	ND2.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TVM+F+G4:16S.fasta,TPM3u+F+I:28S.fasta,TIM3+F+G4:CAD.fasta,GTR+F+R3:COI.fasta,TPM2u+F:ITS.fasta,TIM+F+I:ND2.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TVM+F+G4          -2009.444    4036.888 + 3.03e-314    4037.241 + 3.23e-314    4075.173 + 1.48e-323
+   2  TPM3u+F+I         -3408.499    6830.998 + 3.03e-314    6831.061 + 3.23e-314    6869.424 + 1.48e-323
+   3  TIM3+F+G4         -3821.776    7659.551 + 3.03e-314    7659.749 + 3.23e-314    7696.394 + 1.48e-323
+   4  GTR+F+R3          -4059.528    8145.056 + 3.03e-314    8145.503 + 3.23e-314    8206.419 + 1.48e-323
+   5  TPM2u+F           -2084.857    4181.713 + 3.03e-314    4181.983 + 3.23e-314    4204.286 + 1.48e-323
+   6  TIM+F+I           -2517.963    5051.926 + 3.03e-314    5052.165 + 3.23e-314    5087.233 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TVM+F+G4       0.6507  TVM{3.01646,9.97281,13.3189,0.346755}+F{0.368281,0.0865953,0.140936,0.404188}+G4{0.195675}
+   2  TPM3u+F+I      0.0602  TPM3u{0.206501,3.36389}+F{0.313206,0.172407,0.233599,0.280789}+I{0.823107}
+   3  TIM3+F+G4      1.1160  TIM3{1.72263,1.79276,4.47482}+F{0.301446,0.178795,0.226974,0.292786}+G4{1.77668}
+   4  GTR+F+R3       1.4131  GTR{0.0001,9.99977,19.4002,1.06696,50.8387}+F{0.319023,0.175783,0.208818,0.296376}+R3{0.718369,0.0339721,0.252407,1.52877,0.0292237,20.1796}
+   5  TPM2u+F        2.1051  TPM2u{1.83113,2.23045}+F{0.396712,0.0879816,0.144539,0.370768}
+   6  TIM+F+I        2.7760  TIM{8.8246,3.2257,26.0557}+F{0.332645,0.119818,0.0657499,0.481787}+I{0.513139}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -17900.6035 (s.e. 250.4148)
+Unconstrained log-likelihood (without tree): -17209.7819
+Number of free parameters (#branches + #model parameters): 83
+Akaike information criterion (AIC) score: 35967.2069
+Corrected Akaike information criterion (AICc) score: 35970.1605
+Bayesian information criterion (BIC) score: 36504.8321
+
+Marginal log-likelihood of the tree: -21414.9896
+Marginal Akaike information criterion (mAIC) score: 42995.9791
+
+Total tree length (sum of branch lengths): 2.0693
+Sum of internal branch lengths: 0.4643 (22.4363% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Coenia_palustris' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                         +---Glossina_austeni
+                      +--| (100)
+                      |  |     +--Glossina_morsitans
+                      |  |  +--| (98)
+                      |  |  |  +--Glossina_swynnertoni
+                      |  +--| (78)
+                      |     +--Glossina_pallidipes
+                 +----| (100)
+                 |    |     +--Glossina_fuscipes
+                 |    |  +--| (88)
+                 |    |  |  +--Glossina_palpalis
+                 |    +--| (100)
+                 |       |     +--Glossina_caliginea
+                 |       |  +--| (79)
+                 |       |  |  +---------Glossina_pallicera
+                 |       +--| (94)
+                 |          +--Glossina_tachinoides
+         +-------| (100)
+         |       |         +--Glossina_brevipalpis
+         |       |      +**| (27)
+         |       |      |  +------------Glossina_tabaniformis
+         |       +------| (99)
+         |              |  +--Glossina_medicorum
+         |              +--| (58)
+         |                 +--Glossina_longipennis
+    +----| (91)
+    |    +----------------------Melophagus_ovinus
++---| (71)
+|   |     +-----------------------------------------------Exorista_larvarum
+|   +-----| (81)
+|         +----Lucilia_sericata
+|
++--------------------------Liriomyza_trifolii
+|
++------------------------Coenia_palustris
+
+Tree in newick format:
+
+((((((Glossina_austeni:0.0390060914,((Glossina_morsitans:0.0144478896,Glossina_swynnertoni:0.0169465679)98:0.0108210072,Glossina_pallidipes:0.0237510936)78:0.0078379593)100:0.0225333972,((Glossina_fuscipes:0.0285596026,Glossina_palpalis:0.0141777358)88:0.0056309623,((Glossina_caliginea:0.0241180005,Glossina_pallicera:0.0914441592)79:0.0304755099,Glossina_tachinoides:0.0115984834)94:0.0106643220)100:0.0272389827)100:0.0450328907,((Glossina_brevipalpis:0.0326448478,Glossina_tabaniformis:0.1218337813)27:0.0001338266,(Glossina_medicorum:0.0227877819,Glossina_longipennis:0.0169206591)58:0.0095125411)99:0.0663118271)100:0.0780853119,Melophagus_ovinus:0.2096527039)91:0.0500816053,(Exorista_larvarum:0.4252069645,Lucilia_sericata:0.0516395874)81:0.0586374957)71:0.0412813958,Liriomyza_trifolii:0.2402149923,Coenia_palustris:0.2200862684);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -17900.605789
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                         +---Glossina_austeni
+                      +--| (100)
+                      |  |     +--Glossina_morsitans
+                      |  |  +--| (98)
+                      |  |  |  +--Glossina_swynnertoni
+                      |  +--| (78)
+                      |     +--Glossina_pallidipes
+                 +----| (100)
+                 |    |     +--Glossina_fuscipes
+                 |    |  +--| (88)
+                 |    |  |  +--Glossina_palpalis
+                 |    +--| (100)
+                 |       |     +--Glossina_caliginea
+                 |       |  +--| (79)
+                 |       |  |  +---------Glossina_pallicera
+                 |       +--| (94)
+                 |          +--Glossina_tachinoides
+         +-------| (100)
+         |       |      +--Glossina_brevipalpis
+         |       +------| (99)
+         |              |     +--Glossina_medicorum
+         |              |  +--| (58)
+         |              |  |  +--Glossina_longipennis
+         |              +--| (47)
+         |                 +------------Glossina_tabaniformis
+    +----| (91)
+    |    +----------------------Melophagus_ovinus
++---| (71)
+|   |     +-----------------------------------------------Exorista_larvarum
+|   +-----| (81)
+|         +----Lucilia_sericata
+|
++--------------------------Liriomyza_trifolii
+|
++------------------------Coenia_palustris
+
+
+Consensus tree in newick format: 
+
+((((((Glossina_austeni:0.0390015167,((Glossina_morsitans:0.0144499818,Glossina_swynnertoni:0.0169547634)98:0.0108350004,Glossina_pallidipes:0.0237495600)78:0.0078476690)100:0.0225417132,((Glossina_fuscipes:0.0285591761,Glossina_palpalis:0.0141904424)88:0.0056452224,((Glossina_caliginea:0.0238910057,Glossina_pallicera:0.0879953326)79:0.0341545502,Glossina_tachinoides:0.0114861353)94:0.0107693856)100:0.0272243134)100:0.0450453498,(Glossina_brevipalpis:0.0327865746,((Glossina_medicorum:0.0227931639,Glossina_longipennis:0.0169203083)58:0.0044276477,Glossina_tabaniformis:0.1167041881)47:0.0050801515)99:0.0663253297)100:0.0781134756,Melophagus_ovinus:0.2096846700)91:0.0500673796,(Exorista_larvarum:0.4252168442,Lucilia_sericata:0.0516262661)81:0.0586412823)71:0.0412629417,Liriomyza_trifolii:0.2402659094,Coenia_palustris:0.2201140096);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 19:03:41 2026
+Total CPU time used: 14.660702 seconds (0h:0m:14s)
+Total wall-clock time used: 15.01866102 seconds (0h:0m:15s)
+

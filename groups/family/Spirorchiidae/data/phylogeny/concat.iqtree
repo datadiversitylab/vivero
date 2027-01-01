@@ -1,0 +1,206 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 14 taxa with 3 partitions and 2927 total sites (28.6861% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	10	1630	154	64	1447	1447	18S.fasta
+   2	DNA	11	849	157	74	687	687	28S.fasta
+   3	DNA	8	448	177	77	188	188	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM3+I:18S.fasta,TPM3u+I:28S.fasta,TPM2u+F+G4:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM3+I            -3650.488    7308.975 + 3.03e-314    7309.000 + 3.23e-314    7330.561 + 1.48e-323
+   2  TPM3u+I           -2403.449    4814.898 + 3.03e-314    4814.945 + 3.23e-314    4833.874 + 1.48e-323
+   3  TPM2u+F+G4        -1887.443    3788.887 + 3.03e-314    3789.141 + 3.23e-314    3817.620 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM3+I         0.3129  TPM3{0.334119,2.55906}+FQ+I{0.812099}
+   2  TPM3u+F+I      0.5517  TPM3u{0.334764,3.57148}+F{0.252271,0.217499,0.306225,0.224005}+I{0.705753}
+   3  TPM2u+F+G4     4.3496  TPM2u{2.36338,3.73537}+F{0.198803,0.220966,0.259382,0.320849}+G4{0.968379}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -7937.8887 (s.e. 136.2718)
+Unconstrained log-likelihood (without tree): -9275.0846
+Number of free parameters (#branches + #model parameters): 42
+Akaike information criterion (AIC) score: 15959.7774
+Corrected Akaike information criterion (AICc) score: 15961.0299
+Bayesian information criterion (BIC) score: 16211.0102
+
+Marginal log-likelihood of the tree: -9618.3161
+Marginal Akaike information criterion (mAIC) score: 19320.6323
+
+Total tree length (sum of branch lengths): 0.6191
+Sum of internal branch lengths: 0.1148 (18.5369% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0003) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Steringophorus_margolisi' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                         +---Spirhapalum_polesianum
+                      +--| (60)
+                      |  |        +--Spirorchis_artericola
+                      |  |     +--| (69)
+                      |  |     |  +--Spirorchis_scripta
+                      |  |  +--| (27)
+                      |  |  |  |     +--Spirorchis_collinsi
+                      |  |  |  |  +--| (59)
+                      |  |  |  |  |  +--Spirorchis_paraminutus
+                      |  |  |  +--| (19)
+                      |  |  |     +--Spirorchis_picta
+                      |  +**| (20)
+                      |     +--Spirorchis_haematobium
+                  +---| (96)
+                  |   +----Spirhapalum_siamense
+         +--------| (100)
+         |        +------Vasotrema_robustum
++--------| (97)
+|        |   +------------------------Gigantobilharzia_huronensis
+|        +---| (92)
+|            +---------------------------------------------Psettarium_sinense
+|
+|       +---------------------Diplostomum_phoxini
++-------| (97)
+|       +-----------------Mesostephanus_microbursa
+|
++----------------------------------------Steringophorus_margolisi
+
+Tree in newick format:
+
+(((((Spirhapalum_polesianum:0.0129461855,(((Spirorchis_artericola:0.0010130066,Spirorchis_scripta:0.0010584510)69:0.0021095485,((Spirorchis_collinsi:0.0010590130,Spirorchis_paraminutus:0.0005178930)59:0.0023400836,Spirorchis_picta:0.0035149907)19:0.0005295273)27:0.0010786595,Spirorchis_haematobium:0.0015786128)20:0.0000024962)60:0.0034422450,Spirhapalum_siamense:0.0156739826)96:0.0128169947,Vasotrema_robustum:0.0220516740)100:0.0269444116,(Gigantobilharzia_huronensis:0.0744010609,Psettarium_sinense:0.1337450772)92:0.0134641665)97:0.0266544866,(Diplostomum_phoxini:0.0637700913,Mesostephanus_microbursa:0.0525744648)97:0.0253699221,Steringophorus_margolisi:0.1203936919);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -7937.890527
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                            +---Spirhapalum_polesianum
+                         +--| (23)
+                         |  |     +--Spirorchis_artericola
+                         |  |  +--| (69)
+                         |  |  |  +--Spirorchis_scripta
+                         |  +--| (27)
+                         |     |     +--Spirorchis_collinsi
+                         |     |  +--| (59)
+                         |     |  |  +--Spirorchis_paraminutus
+                         |     +--| (19)
+                         |        +--Spirorchis_picta
+                      +--| (60)
+                      |  +--Spirorchis_haematobium
+                  +---| (96)
+                  |   +----Spirhapalum_siamense
+         +--------| (100)
+         |        +------Vasotrema_robustum
++--------| (97)
+|        |   +------------------------Gigantobilharzia_huronensis
+|        +---| (92)
+|            +---------------------------------------------Psettarium_sinense
+|
+|       +---------------------Diplostomum_phoxini
++-------| (97)
+|       +-----------------Mesostephanus_microbursa
+|
++----------------------------------------Steringophorus_margolisi
+
+
+Consensus tree in newick format: 
+
+((((((Spirhapalum_polesianum:0.0129466507,((Spirorchis_artericola:0.0010120508,Spirorchis_scripta:0.0010599270)69:0.0021072496,((Spirorchis_collinsi:0.0010589620,Spirorchis_paraminutus:0.0005188376)59:0.0023396476,Spirorchis_picta:0.0035158527)19:0.0005285654)27:0.0010798857)23:0.0000021754,Spirorchis_haematobium:0.0015776989)60:0.0034441448,Spirhapalum_siamense:0.0156744495)96:0.0128164318,Vasotrema_robustum:0.0220537835)100:0.0269413066,(Gigantobilharzia_huronensis:0.0744075010,Psettarium_sinense:0.1337507292)92:0.0134608061)97:0.0266487594,(Diplostomum_phoxini:0.0637751468,Mesostephanus_microbursa:0.0525761408)97:0.0253633757,Steringophorus_margolisi:0.1203962576);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 01:15:43 2027
+Total CPU time used: 3.227006 seconds (0h:0m:3s)
+Total wall-clock time used: 3.305550098 seconds (0h:0m:3s)
+

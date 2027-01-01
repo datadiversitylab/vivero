@@ -1,0 +1,207 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 15 taxa with 3 partitions and 3127 total sites (34.9344% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	9	1579	112	40	1423	1423	18S.fasta
+   2	DNA	8	894	79	14	831	831	28S.fasta
+   3	DNA	14	654	408	290	236	236	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TNe+G4:18S.fasta,TN+F+I:28S.fasta,TIM2+F+G4:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TNe+G4            -3290.180    6588.360 + 3.03e-314    6588.386 + 3.23e-314    6609.819 + 1.48e-323
+   2  TN+F+I            -1700.185    3414.370 + 3.03e-314    3414.497 + 3.23e-314    3447.940 + 1.48e-323
+   3  TIM2+F+G4         -5655.950   11327.899 + 3.03e-314   11328.122 + 3.23e-314   11363.764 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TNe+G4         0.1045  TNe{2.25386,4.21988}+FQ+G4{0.0534893}
+   2  TN+F+I         0.0989  TN{1.39001,9.97333}+F{0.285904,0.232725,0.286243,0.195128}+I{0.848103}
+   3  TIM2+F+G4      4.3938  TIM2{0.536121,4.84512,2.02673}+F{0.230479,0.148279,0.217903,0.403338}+G4{0.356998}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -10642.5204 (s.e. 236.3033)
+Unconstrained log-likelihood (without tree): -10617.5082
+Number of free parameters (#branches + #model parameters): 45
+Akaike information criterion (AIC) score: 21375.0408
+Corrected Akaike information criterion (AICc) score: 21376.3845
+Bayesian information criterion (BIC) score: 21647.1931
+
+Marginal log-likelihood of the tree: -13069.4463
+Marginal Akaike information criterion (mAIC) score: 26228.8926
+
+Total tree length (sum of branch lengths): 1.5743
+Sum of internal branch lengths: 0.2937 (18.6558% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Mytilus_galloprovincialis' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                              +--Anapella_cycladea
+                           +--| (49)
+                           |  |  +--Coecella_chinensis
+                           |  +--| (43)
+                           |     +--Coecella_horsfieldii
+                        +--| (54)
+                        |  |     +--Paphies_subtriangulata
+                        |  |  +--| (79)
+                        |  |  |  +--Paphies_donacina
+                        |  +--| (97)
+                        |     +--Paphies_ventricosa
+                     +--| (51)
+                     |  |  +--Mesodesma_donacium
+                     |  +--| (99)
+                     |     +--Amarilladesma_mactroides
+                  +--| (57)
+                  |  +--------Spisula_solida
+               +--| (43)
+               |  +----------Atactodea_striata
+            +--| (60)
+            |  +---------Donacilla_cornea
++-----------| (63)
+|           |   +----Dosinia_japonica
+|           +---| (92)
+|               +--------Calyptogena_pacifica
+|
++-----------Paphies_australis
+|
++-----------------------------------------------------------Mytilus_galloprovincialis
+
+Tree in newick format:
+
+((((((((Anapella_cycladea:0.0331706967,(Coecella_chinensis:0.0320649156,Coecella_horsfieldii:0.0210161696)43:0.0022162450)49:0.0090201251,((Paphies_subtriangulata:0.0171657620,Paphies_donacina:0.0289688795)79:0.0078735818,Paphies_ventricosa:0.0111286279)97:0.0199726762)54:0.0096283209,(Mesodesma_donacium:0.0322877422,Amarilladesma_mactroides:0.0225841073)99:0.0322619499)51:0.0059822679,Spisula_solida:0.0911744988)57:0.0121218447,Atactodea_striata:0.1018128040)43:0.0031959063,Donacilla_cornea:0.0957127724)60:0.0360909000,(Dosinia_japonica:0.0484264390,Calyptogena_pacifica:0.0828600096)92:0.0422492820)63:0.1130879597,Paphies_australis:0.1141342659,Mytilus_galloprovincialis:0.5481096571);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -10642.523746
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                              +--Anapella_cycladea
+                           +--| (49)
+                           |  |  +--Coecella_chinensis
+                           |  +--| (43)
+                           |     +--Coecella_horsfieldii
+                        +--| (54)
+                        |  |     +--Paphies_subtriangulata
+                        |  |  +--| (79)
+                        |  |  |  +--Paphies_donacina
+                        |  +--| (97)
+                        |     +--Paphies_ventricosa
+                     +--| (51)
+                     |  |  +--Mesodesma_donacium
+                     |  +--| (99)
+                     |     +--Amarilladesma_mactroides
+                  +--| (57)
+                  |  +--------Spisula_solida
+               +--| (43)
+               |  +----------Atactodea_striata
+            +--| (60)
+            |  +---------Donacilla_cornea
++-----------| (63)
+|           |   +----Dosinia_japonica
+|           +---| (92)
+|               +--------Calyptogena_pacifica
+|
++-----------Paphies_australis
+|
++-----------------------------------------------------------Mytilus_galloprovincialis
+
+
+Consensus tree in newick format: 
+
+((((((((Anapella_cycladea:0.0326839591,(Coecella_chinensis:0.0321267367,Coecella_horsfieldii:0.0209788791)43:0.0014671017)49:0.0098447219,((Paphies_subtriangulata:0.0171645298,Paphies_donacina:0.0289688422)79:0.0078731195,Paphies_ventricosa:0.0111140101)97:0.0199520315)54:0.0095152487,(Mesodesma_donacium:0.0322615610,Amarilladesma_mactroides:0.0225924762)99:0.0323298156)51:0.0059581814,Spisula_solida:0.0912162647)57:0.0120041421,Atactodea_striata:0.1017586646)43:0.0032901027,Donacilla_cornea:0.0957331701)60:0.0360872353,(Dosinia_japonica:0.0484415388,Calyptogena_pacifica:0.0828315810)92:0.0422466665)63:0.1129438901,Paphies_australis:0.1141891053,Mytilus_galloprovincialis:0.5481720060);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 20:56:23 2026
+Total CPU time used: 6.984388 seconds (0h:0m:6s)
+Total wall-clock time used: 7.129109859 seconds (0h:0m:7s)
+

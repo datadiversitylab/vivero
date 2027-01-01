@@ -1,0 +1,332 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 44 taxa with 6 partitions and 5864 total sites (48.9822% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	12	813	107	57	651	651	12S.fasta
+   2	DNA	28	1065	237	97	847	847	16S.fasta
+   3	DNA	18	1751	94	49	1622	1622	18S.fasta
+   4	DNA	12	830	127	59	677	677	28S.fasta
+   5	DNA	36	753	279	127	517	517	COI.fasta
+   6	DNA	36	652	450	340	218	218	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM2+I:12S.fasta,TPM3u+I+R2:16S.fasta,HKY+F+R3:18S.fasta,TIM+R3:28S.fasta,HKY+F+I:COI.fasta,TN+I+G4:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM2+I            -2028.919    4065.839 + 3.02e-314    4065.888 + 3.23e-314    4084.642 + 1.48e-323
+   2  TPM3u+I+R2        -3170.223    6352.447 + 3.02e-314    6352.526 + 3.23e-314    6382.271 + 1.48e-323
+   3  HKY+F+R3          -3606.505    7231.010 + 3.02e-314    7231.113 + 3.23e-314    7280.221 + 1.48e-323
+   4  TIM+R3            -2348.116    4712.233 + 3.02e-314    4712.408 + 3.23e-314    4750.004 + 1.48e-323
+   5  HKY+F+I           -2909.417    5830.834 + 3.02e-314    5830.947 + 3.23e-314    5858.579 + 1.48e-323
+   6  TN+I+G4           -9401.142   18812.284 + 3.02e-314   18812.376 + 3.23e-314   18834.684 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM2+I         0.2070  TPM2{3.54115,7.89983}+FQ+I{0.436573}
+   2  TPM3u+F+I+R2   0.3960  TPM3u{0.513803,2.411}+F{0.280747,0.2274,0.271279,0.220575}+I{0.489905}+R2{0.488787,1.43155,0.0213085,14.0919}
+   3  HKY+F+R3       0.1297  HKY{5.20588}+F{0.268387,0.19665,0.258449,0.276514}+R3{0.624645,1.05719e-15,0.350121,0.865027,0.0252338,27.6271}
+   4  TIM+F+R3       0.4016  TIM{1.79842,0.432564,6.09362}+F{0.255515,0.232505,0.285614,0.226366}+R3{0.74988,0.0584992,0.236968,2.48197,0.0131523,27.9786}
+   5  HKY+F+I        0.3709  HKY{4.70788}+F{0.198149,0.227002,0.262592,0.312257}+I{0.607798}
+   6  TN+F+I+G4      6.8009  TN{1.52182,2.25417}+F{0.225236,0.237423,0.274675,0.262667}+I{0.258427}+G4{0.656526}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -23451.7561 (s.e. 456.6276)
+Unconstrained log-likelihood (without tree): -19839.3707
+Number of free parameters (#branches + #model parameters): 131
+Akaike information criterion (AIC) score: 47165.5122
+Corrected Akaike information criterion (AICc) score: 47171.5457
+Bayesian information criterion (BIC) score: 48040.1452
+
+Marginal log-likelihood of the tree: -30602.1256
+Marginal Akaike information criterion (mAIC) score: 61466.2512
+
+Total tree length (sum of branch lengths): 2.3426
+Sum of internal branch lengths: 0.6513 (27.8008% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Edwardsia_timida' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                              +--Bergia_catenularis
+                                           +--| (100)
+                                           |  +--Bergia_puertoricense
+                                        +--| (100)
+                                        |  +--Bergia_cutressi
+                                     +--| (46)
+                                     |  |           +--Parazoanthus_anguicomus
+                                     |  |        +--| (100)
+                                     |  |        |  +--Parazoanthus_axinellae
+                                     |  |     +--| (89)
+                                     |  |     |  |  +--Parazoanthus_swiftii
+                                     |  |     |  +--| (100)
+                                     |  |     |     +--Parazoanthus_darwini
+                                     |  |  +--| (96)
+                                     |  |  |  |        +--Umimayanthus_parasiticus
+                                     |  |  |  |     +--| (98)
+                                     |  |  |  |     |  |           +--Umimayanthus_chanpuru
+                                     |  |  |  |     |  |        +--| (67)
+                                     |  |  |  |     |  |        |  |     +--Umimayanthus_miyabi
+                                     |  |  |  |     |  |        |  |  +--| (100)
+                                     |  |  |  |     |  |        |  |  |  +--Umimayanthus_nakama
+                                     |  |  |  |     |  |        |  +--| (97)
+                                     |  |  |  |     |  |        |     |  +--Umimayanthus_jebarra
+                                     |  |  |  |     |  |        |     +--| (100)
+                                     |  |  |  |     |  |        |        +--Umimayanthus_wunanggu
+                                     |  |  |  |     |  |     +--| (40)
+                                     |  |  |  |     |  |     |  +--Umimayanthus_raksasa
+                                     |  |  |  |     |  |  +--| (69)
+                                     |  |  |  |     |  |  |  +--Umimayanthus_discolor
+                                     |  |  |  |     |  +--| (77)
+                                     |  |  |  |     |     +--Umimayanthus_lynherensis
+                                     |  |  |  |  +--| (66)
+                                     |  |  |  |  |  |  +--Parazoanthus_elongatus
+                                     |  |  |  |  |  +--| (100)
+                                     |  |  |  |  |     +--Parazoanthus_juan-fernandezii
+                                     |  |  |  +--| (57)
+                                     |  |  |     +--Parazoanthus_atlanticus
+                                     |  +--| (35)
+                                     |     +----------Terrazoanthus_patagonichus
+                                  +--| (19)
+                                  |  |  +--Churabana_kuroshioae
+                                  |  +--| (51)
+                                  |     |     +--Vitrumanthus_oligomyarius
+                                  |     |  +--| (88)
+                                  |     |  |  +--Vitrumanthus_vanderlandi
+                                  |     +--| (99)
+                                  |        +--Vitrumanthus_schrieri
+                               +--| (23)
+                               |  |              +**Savalia_savaglia
+                               |  |           +--| (100)
+                               |  |           |  +**Savalia_lucifica
+                               |  |        +--| (75)
+                               |  |        |  |        +--Bullagummizoanthus_emilyacadiaarum
+                               |  |        |  |     +--| (94)
+                               |  |        |  |     |  +--Hurlizoanthus_parrishi
+                               |  |        |  |  +--| (74)
+                               |  |        |  |  |  +--Kulamanamana_haumeaae
+                               |  |        |  +--| (79)
+                               |  |        |     +--Zibrowius_ammophilus
+                               |  |     +--| (86)
+                               |  |     |  +--Corallizoanthus_tsukaharai
+                               |  |  +--| (81)
+                               |  |  |  +--Kauluzoanthus_kerbyi
+                               |  +--| (42)
+                               |     |      +--Mesozoanthus_lilkweminensis
+                               |     +------| (100)
+                               |            +**Mesozoanthus_fossii
+               +---------------| (98)
+               |               |              +**Antipathozoanthus_cavernus
+               |               |           +--| (100)
+               |               |           |  +--Antipathozoanthus_hickmani
+               |               |        +--| (68)
+               |               |        |  +**Antipathozoanthus_remengesaui
+               |               |     +--| (81)
+               |               |     |  +--Antipathozoanthus_macaronesicus
+               |               |  +--| (98)
+               |               |  |  +--Antipathozoanthus_obscurus
+               |               +--| (100)
+               |                  +--Antipathozoanthus_tubus
+            +--| (89)
+            |  +-------Epizoanthus_scotinus
++-----------| (97)
+|           +-----Isozoanthus_giganteus
+|
++-------------------------------------------------Edwardsia_timida
+|
++-----------------------------------------------------------Isozoanthus_sulcatus
+
+Tree in newick format:
+
+(((((((((Bergia_catenularis:0.0021464717,Bergia_puertoricense:0.0019471760)100:0.0192697557,Bergia_cutressi:0.0153620506)100:0.0267263900,((((Parazoanthus_anguicomus:0.0080913410,Parazoanthus_axinellae:0.0041597487)100:0.0093997785,(Parazoanthus_swiftii:0.0068801125,Parazoanthus_darwini:0.0032061926)100:0.0218874991)89:0.0036672450,(((Umimayanthus_parasiticus:0.0237114505,((((Umimayanthus_chanpuru:0.0168249378,((Umimayanthus_miyabi:0.0017114881,Umimayanthus_nakama:0.0021602788)100:0.0057802660,(Umimayanthus_jebarra:0.0005864314,Umimayanthus_wunanggu:0.0016822984)100:0.0154504001)97:0.0035538422)67:0.0053840836,Umimayanthus_raksasa:0.0134027689)40:0.0011627503,Umimayanthus_discolor:0.0112480573)69:0.0080578475,Umimayanthus_lynherensis:0.0116533051)77:0.0059105213)98:0.0076353478,(Parazoanthus_elongatus:0.0009123018,Parazoanthus_juan-fernandezii:0.0004758767)100:0.0105826183)66:0.0024763736,Parazoanthus_atlanticus:0.0136447393)57:0.0016238766)96:0.0106496171,Terrazoanthus_patagonichus:0.1067257593)35:0.0024403192)46:0.0068078778,(Churabana_kuroshioae:0.0367238744,((Vitrumanthus_oligomyarius:0.0236759735,Vitrumanthus_vanderlandi:0.0040785680)88:0.0030840576,Vitrumanthus_schrieri:0.0233196716)99:0.0147844626)51:0.0026816153)19:0.0042387757,(((((Savalia_savaglia:0.0000024880,Savalia_lucifica:0.0000010141)100:0.0297217426,(((Bullagummizoanthus_emilyacadiaarum:0.0074549983,Hurlizoanthus_parrishi:0.0087150683)94:0.0047901834,Kulamanamana_haumeaae:0.0128418548)74:0.0004799335,Zibrowius_ammophilus:0.0208795335)79:0.0067623165)75:0.0011905327,Corallizoanthus_tsukaharai:0.0101839635)86:0.0011912653,Kauluzoanthus_kerbyi:0.0132589322)81:0.0019782569,(Mesozoanthus_lilkweminensis:0.0071147661,Mesozoanthus_fossii:0.0000022599)100:0.0767171642)42:0.0033419642)23:0.0048957281,(((((Antipathozoanthus_cavernus:0.0000010141,Antipathozoanthus_hickmani:0.0005929956)100:0.0008344117,Antipathozoanthus_remengesaui:0.0000020501)68:0.0019733829,Antipathozoanthus_macaronesicus:0.0014562756)81:0.0019878185,Antipathozoanthus_obscurus:0.0270304378)98:0.0086146165,Antipathozoanthus_tubus:0.0099913293)100:0.0327374164)98:0.1571031139,Epizoanthus_scotinus:0.0776081141)89:0.0307444192,Isozoanthus_giganteus:0.0617277452)97:0.1226727409,Edwardsia_timida:0.4878181267,Isozoanthus_sulcatus:0.5806284826);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -23453.463530
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                              +--Bergia_catenularis
+                                           +--| (100)
+                                           |  +--Bergia_puertoricense
+                                        +--| (100)
+                                        |  +--Bergia_cutressi
+                                     +--| (59)
+                                     |  |        +--Parazoanthus_anguicomus
+                                     |  |     +--| (100)
+                                     |  |     |  +--Parazoanthus_axinellae
+                                     |  |  +--| (89)
+                                     |  |  |  |  +--Parazoanthus_swiftii
+                                     |  |  |  +--| (100)
+                                     |  |  |     +--Parazoanthus_darwini
+                                     |  +--| (96)
+                                     |     |        +--Umimayanthus_parasiticus
+                                     |     |     +--| (98)
+                                     |     |     |  |           +--Umimayanthus_chanpuru
+                                     |     |     |  |        +--| (67)
+                                     |     |     |  |        |  |     +--Umimayanthus_miyabi
+                                     |     |     |  |        |  |  +--| (100)
+                                     |     |     |  |        |  |  |  +--Umimayanthus_nakama
+                                     |     |     |  |        |  +--| (97)
+                                     |     |     |  |        |     |  +--Umimayanthus_jebarra
+                                     |     |     |  |        |     +--| (100)
+                                     |     |     |  |        |        +--Umimayanthus_wunanggu
+                                     |     |     |  |     +--| (40)
+                                     |     |     |  |     |  +--Umimayanthus_raksasa
+                                     |     |     |  |  +--| (69)
+                                     |     |     |  |  |  +--Umimayanthus_discolor
+                                     |     |     |  +--| (77)
+                                     |     |     |     +--Umimayanthus_lynherensis
+                                     |     |  +--| (66)
+                                     |     |  |  |  +--Parazoanthus_elongatus
+                                     |     |  |  +--| (100)
+                                     |     |  |     +--Parazoanthus_juan-fernandezii
+                                     |     +--| (57)
+                                     |        +--Parazoanthus_atlanticus
+                                  +--| (46)
+                                  |  +----------Terrazoanthus_patagonichus
+                               +--| (28)
+                               |  |                 +--Savalia_savaglia
+                               |  |              +--| (100)
+                               |  |              |  +--Savalia_lucifica
+                               |  |           +--| (75)
+                               |  |           |  |        +--Bullagummizoanthus_emilyacadiaarum
+                               |  |           |  |     +--| (94)
+                               |  |           |  |     |  +--Hurlizoanthus_parrishi
+                               |  |           |  |  +--| (74)
+                               |  |           |  |  |  +--Kulamanamana_haumeaae
+                               |  |           |  +--| (79)
+                               |  |           |     +--Zibrowius_ammophilus
+                               |  |        +--| (86)
+                               |  |        |  +--Corallizoanthus_tsukaharai
+                               |  |     +--| (81)
+                               |  |     |  +--Kauluzoanthus_kerbyi
+                               |  |  +--| (42)
+                               |  |  |  |      +--Mesozoanthus_lilkweminensis
+                               |  |  |  +------| (100)
+                               |  |  |         +--Mesozoanthus_fossii
+                               |  +--| (23)
+                               |     |              +--Antipathozoanthus_cavernus
+                               |     |           +--| (100)
+                               |     |           |  +--Antipathozoanthus_hickmani
+                               |     |        +--| (68)
+                               |     |        |  +**Antipathozoanthus_remengesaui
+                               |     |     +--| (81)
+                               |     |     |  +--Antipathozoanthus_macaronesicus
+                               |     |  +--| (98)
+                               |     |  |  +--Antipathozoanthus_obscurus
+                               |     +--| (100)
+                               |        +--Antipathozoanthus_tubus
+               +---------------| (98)
+               |               |  +--Churabana_kuroshioae
+               |               +--| (51)
+               |                  |     +--Vitrumanthus_oligomyarius
+               |                  |  +--| (88)
+               |                  |  |  +--Vitrumanthus_vanderlandi
+               |                  +--| (99)
+               |                     +--Vitrumanthus_schrieri
+            +--| (89)
+            |  +------Epizoanthus_scotinus
++-----------| (97)
+|           +-----Isozoanthus_giganteus
+|
++-------------------------------------------------Edwardsia_timida
+|
++-----------------------------------------------------------Isozoanthus_sulcatus
+
+
+Consensus tree in newick format: 
+
+(((((((((Bergia_catenularis:0.0021463175,Bergia_puertoricense:0.0019484523)100:0.0192897034,Bergia_cutressi:0.0153810146)100:0.0267444944,(((Parazoanthus_anguicomus:0.0080929132,Parazoanthus_axinellae:0.0041601404)100:0.0093751728,(Parazoanthus_swiftii:0.0068593291,Parazoanthus_darwini:0.0032275040)100:0.0219252584)89:0.0036604247,(((Umimayanthus_parasiticus:0.0237220957,((((Umimayanthus_chanpuru:0.0168361789,((Umimayanthus_miyabi:0.0017129627,Umimayanthus_nakama:0.0021603349)100:0.0057799419,(Umimayanthus_jebarra:0.0005858732,Umimayanthus_wunanggu:0.0016837016)100:0.0154563567)97:0.0035594266)67:0.0053675126,Umimayanthus_raksasa:0.0133913836)40:0.0011640817,Umimayanthus_discolor:0.0112454526)69:0.0080541687,Umimayanthus_lynherensis:0.0116429463)77:0.0059021884)98:0.0076831830,(Parazoanthus_elongatus:0.0009103331,Parazoanthus_juan-fernandezii:0.0004777509)100:0.0105591948)66:0.0024144541,Parazoanthus_atlanticus:0.0137208362)57:0.0016000538)96:0.0123379106)59:0.0017783689,Terrazoanthus_patagonichus:0.1065419841)46:0.0062937876,((((((Savalia_savaglia:0.0000027082,Savalia_lucifica:0.0000021143)100:0.0295555408,(((Bullagummizoanthus_emilyacadiaarum:0.0074368734,Hurlizoanthus_parrishi:0.0086953660)94:0.0047851274,Kulamanamana_haumeaae:0.0128141982)74:0.0004558333,Zibrowius_ammophilus:0.0208522630)79:0.0067252825)75:0.0011817649,Corallizoanthus_tsukaharai:0.0101457677)86:0.0011833001,Kauluzoanthus_kerbyi:0.0132901013)81:0.0020017333,(Mesozoanthus_lilkweminensis:0.0071414576,Mesozoanthus_fossii:0.0000025387)100:0.0766778604)42:0.0030296557,(((((Antipathozoanthus_cavernus:0.0000029783,Antipathozoanthus_hickmani:0.0005934208)100:0.0008350707,Antipathozoanthus_remengesaui:0.0000018713)68:0.0019744146,Antipathozoanthus_macaronesicus:0.0014641374)81:0.0020214254,Antipathozoanthus_obscurus:0.0270324497)98:0.0087697565,Antipathozoanthus_tubus:0.0099274646)100:0.0373754478)23:0.0043959021)28:0.0029564059,(Churabana_kuroshioae:0.0363675407,((Vitrumanthus_oligomyarius:0.0237043406,Vitrumanthus_vanderlandi:0.0040856831)88:0.0030821776,Vitrumanthus_schrieri:0.0233585801)99:0.0148740555)51:0.0000026008)98:0.1600713648,Epizoanthus_scotinus:0.0772106560)89:0.0308745188,Isozoanthus_giganteus:0.0625645446)97:0.1229124296,Edwardsia_timida:0.4869614570,Isozoanthus_sulcatus:0.5794514088);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 22:46:37 2026
+Total CPU time used: 50.755317 seconds (0h:0m:50s)
+Total wall-clock time used: 54.15192604 seconds (0h:0m:54s)
+

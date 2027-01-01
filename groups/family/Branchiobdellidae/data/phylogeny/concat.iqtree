@@ -1,0 +1,397 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 60 taxa with 5 partitions and 3967 total sites (16.8015% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	48	344	120	90	204	204	16S.fasta
+   2	DNA	52	1769	263	139	1328	1328	18S.fasta
+   3	DNA	48	320	97	61	216	216	28S.fasta
+   4	DNA	59	573	359	270	239	239	COI.fasta
+   5	DNA	42	961	719	501	231	231	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2+F+I+R3:16S.fasta,TN+R3:18S.fasta,TN+I+R2:28S.fasta,TIM+F+I+G4:COI.fasta,GTR+F+R4:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2+F+I+R3       -2257.881    4539.763 + 3.04e-314    4540.705 + 3.23e-314    4585.851 + 1.48e-323
+   2  TN+R3             -6136.298   12286.596 + 3.04e-314   12286.660 + 3.23e-314   12324.943 + 1.48e-323
+   3  TN+I+R2           -1630.834    3273.669 + 3.04e-314    3273.937 + 3.23e-314    3296.279 + 1.48e-323
+   4  TIM+F+I+G4       -12475.475   24968.950 + 3.04e-314   24969.270 + 3.23e-314   25008.108 + 1.48e-323
+   5  GTR+F+R4         -11242.081   22514.163 + 3.04e-314   22514.671 + 3.23e-314   22587.183 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F+I+R3    0.2112  TIM2{12.9822,28.0963,65.9952}+F{0.314838,0.172967,0.204428,0.307767}+I{0.491048}+R3{0.365786,0.384021,0.109567,3.06924,0.0336,15.5727}
+   2  TN+F+R3        0.0331  TN{1.6166,4.65704}+F{0.254365,0.227174,0.268926,0.249535}+R3{0.841303,0.220951,0.148982,3.37213,0.00971528,32.0862}
+   3  TN+F+I+R2      0.0887  TN{1.35969,4.60364}+F{0.279282,0.221273,0.302382,0.197064}+I{0.55663}+R2{0.335706,0.694215,0.107664,7.12351}
+   4  TIM+F+I+G4     5.4005  TIM{6.79986,4.78539,58.6787}+F{0.292768,0.191165,0.166677,0.34939}+I{0.330822}+G4{0.294319}
+   5  GTR+F+R4       0.7418  GTR{0.965973,2.42088,2.21754,0.681404,3.13181}+F{0.207336,0.260092,0.307446,0.225126}+R4{0.26106,0.0492431,0.53204,0.674839,0.15905,2.10189,0.0478497,6.13999}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -33688.9765 (s.e. 805.4748)
+Unconstrained log-likelihood (without tree): -17363.7916
+Number of free parameters (#branches + #model parameters): 171
+Akaike information criterion (AIC) score: 67719.9531
+Corrected Akaike information criterion (AICc) score: 67735.4535
+Bayesian information criterion (BIC) score: 68794.8189
+
+Marginal log-likelihood of the tree: -36735.5417
+Marginal Akaike information criterion (mAIC) score: 73813.0835
+
+Total tree length (sum of branch lengths): 21.4359
+Sum of internal branch lengths: 3.1804 (14.8367% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0003) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+WARNING: 1 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon 'Capitella_capitata' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                +--Ankyrodrilus_koronaeus
+                             +--| (100)
+                             |  +--Ankyrodrilus_legaeus
+                          +--| (100)
+                          |  +--Xironodrilus_formosus
+                       +--| (82)
+                       |  |                 +--Cambarincola_bobbi
+                       |  |              +--| (99)
+                       |  |              |  |  +--Cambarincola_fallax
+                       |  |              |  +--| (99)
+                       |  |              |     +--Cambarincola_holostoma
+                       |  |           +--| (97)
+                       |  |           |  +--Cambarincola_holti
+                       |  |        +--| (97)
+                       |  |        |  +--Oedipodrilus_anisognathus
+                       |  |     +--| (92)
+                       |  |     |  |     +--Oedipodrilus_macbaini
+                       |  |     |  |  +--| (93)
+                       |  |     |  |  |  +--Pterodrilus_alcicornus
+                       |  |     |  +--| (100)
+                       |  |     |     |           +--Pterodrilus_cedrus
+                       |  |     |     |        +--| (100)
+                       |  |     |     |        |  +--Pterodrilus_robinae
+                       |  |     |     |     +--| (100)
+                       |  |     |     |     |  |  +--Pterodrilus_distichus
+                       |  |     |     |     |  +--| (100)
+                       |  |     |     |     |     +--Pterodrilus_annulatus
+                       |  |     |     |  +--| (99)
+                       |  |     |     |  |  +--Pterodrilus_hobbsi
+                       |  |     |     +--| (100)
+                       |  |     |        +--Pterodrilus_choritonamus
+                       |  |  +--| (90)
+                       |  |  |  |           +--Cambarincola_chirocephala
+                       |  |  |  |        +--| (57)
+                       |  |  |  |        |  +--Cambarincola_philadelphicus
+                       |  |  |  |     +--| (48)
+                       |  |  |  |     |  |     +--Cambarincola_floridanus
+                       |  |  |  |     |  |  +--| (100)
+                       |  |  |  |     |  |  |  |        +--Cambarincola_osceolai
+                       |  |  |  |     |  |  |  |     +--| (100)
+                       |  |  |  |     |  |  |  |     |  +--Cambarincola_vitreus
+                       |  |  |  |     |  |  |  |  +--| (98)
+                       |  |  |  |     |  |  |  |  |  +--Cambarincola_pamelae
+                       |  |  |  |     |  |  |  +--| (94)
+                       |  |  |  |     |  |  |     +--Cronodrilus_ogygius
+                       |  |  |  |     |  +--| (91)
+                       |  |  |  |     |     +--Cambarincola_mesochoreus
+                       |  |  |  |  +--| (71)
+                       |  |  |  |  |  +--Cambarincola_macrodontus
+                       |  |  |  +--| (86)
+                       |  |  |     |        +--Cambarincola_gracilis
+                       |  |  |     |     +--| (71)
+                       |  |  |     |     |  |  +--Cambarincola_serratus
+                       |  |  |     |     |  +--| (99)
+                       |  |  |     |     |     |  +--Ceratodrilus_ophiorhysis
+                       |  |  |     |     |     +--| (100)
+                       |  |  |     |     |        +--Sathodrilus_norbyi
+                       |  |  |     |  +--| (99)
+                       |  |  |     |  |  |        +--Cambarincola_okadai
+                       |  |  |     |  |  |     +--| (95)
+                       |  |  |     |  |  |     |  |  +--Sathodrilus_chehalisae
+                       |  |  |     |  |  |     |  +--| (100)
+                       |  |  |     |  |  |     |     +--Sathodrilus_lobatus
+                       |  |  |     |  |  |  +--| (79)
+                       |  |  |     |  |  |  |  +--Magmatodrilus_obscurus
+                       |  |  |     |  |  +--| (63)
+                       |  |  |     |  |     |  +--Cambarincola_shoshone
+                       |  |  |     |  |     +--| (89)
+                       |  |  |     |  |        |  +--Sathodrilus_attenuatus
+                       |  |  |     |  |        +--| (90)
+                       |  |  |     |  |           +--Sathodrilus_inversus
+                       |  |  |     +--| (85)
+                       |  |  |        |     +--Cambarincola_heterognathus
+                       |  |  |        |  +--| (67)
+                       |  |  |        |  |  +--Cambarincola_meyeri
+                       |  |  |        +--| (90)
+                       |  |  |           +--Cambarincola_ingens
+                       |  +--| (98)
+                       |     +--Uglukodrilus_hemophagus
+                    +--| (35)
+                    |  |        +---Branchiobdella_parasita
+                    |  |     +--| (59)
+                    |  |     |  +--Branchiobdella_balcanica
+                    |  |  +--| (63)
+                    |  |  |  +--Branchiobdella_astaci
+                    |  +--| (63)
+                    |     |     +--Branchiobdella_pentadonta
+                    |     |  +--| (100)
+                    |     |  |  +--Branchiobdella_italica
+                    |     +**| (42)
+                    |        +--Branchiobdella_hexadonta
+                 +--| (43)
+                 |  +--Holtodrilus_truncatus
+              +--| (58)
+              |  |  +--Cirrodrilus_homodontus
+              |  +--| (99)
+              |     |  +--Cirrodrilus_makinoi
+              |     +--| (100)
+              |        +--Cirrodrilus_tsugarensis
+           +--| (69)
+           |  +--Triannulata_magna
+        +--| (96)
+        |  +---Bdellodrilus_illuminatus
++-------| (100)
+|       |           +--Xironogiton_instabilius
+|       |        +--| (96)
+|       |        |  +--Xironogiton_kittitasi
+|       |     +--| (95)
+|       |     |  +--Xironogiton_occidentalis
+|       |  +--| (98)
+|       |  |  +---Xironogiton_victoriensis
+|       +--| (87)
+|          +--Cirrodrilus_sapporensis
+|
+|  +------Tubifex_tubifex
++--| (98)
+|  +----------Perionyx_excavatus
+|
++-----------------------------------------------------------Capitella_capitata
+
+Tree in newick format:
+
+((((((((((Ankyrodrilus_koronaeus:0.0039283207,Ankyrodrilus_legaeus:0.0033894943)100:0.0850554338,Xironodrilus_formosus:0.0479055522)100:0.0534999345,((((((Cambarincola_bobbi:0.0482447381,(Cambarincola_fallax:0.0370387804,Cambarincola_holostoma:0.0540172596)99:0.0183788188)99:0.0076466656,Cambarincola_holti:0.0747094287)97:0.0045770612,Oedipodrilus_anisognathus:0.0684156666)97:0.0065887295,((Oedipodrilus_macbaini:0.0869563543,Pterodrilus_alcicornus:0.0293331351)93:0.0095197879,((((Pterodrilus_cedrus:0.0202982459,Pterodrilus_robinae:0.0147006568)100:0.0132881690,(Pterodrilus_distichus:0.0244008984,Pterodrilus_annulatus:0.0478374938)100:0.0102875457)100:0.0166629709,Pterodrilus_hobbsi:0.0332275891)99:0.0067187961,Pterodrilus_choritonamus:0.0415116435)100:0.0162012098)100:0.0349434922)92:0.0064113491,((((Cambarincola_chirocephala:0.0504460862,Cambarincola_philadelphicus:0.0610455620)57:0.0117154656,((Cambarincola_floridanus:0.0474952591,(((Cambarincola_osceolai:0.0037158046,Cambarincola_vitreus:0.0032579216)100:0.0338041158,Cambarincola_pamelae:0.0408974769)98:0.0065575943,Cronodrilus_ogygius:0.0393060267)94:0.0120004571)100:0.0110904208,Cambarincola_mesochoreus:0.0613841961)91:0.0091377093)48:0.0058112573,Cambarincola_macrodontus:0.0651807200)71:0.0076333088,(((Cambarincola_gracilis:0.0482238054,(Cambarincola_serratus:0.0513272412,(Ceratodrilus_ophiorhysis:0.0539287151,Sathodrilus_norbyi:0.0371313462)100:0.0145358513)99:0.0083962214)71:0.0038790036,(((Cambarincola_okadai:0.0403771638,(Sathodrilus_chehalisae:0.0319668504,Sathodrilus_lobatus:0.0351450092)100:0.0256863469)95:0.0062784006,Magmatodrilus_obscurus:0.0663615787)79:0.0045633674,(Cambarincola_shoshone:0.0127711799,(Sathodrilus_attenuatus:0.0432077374,Sathodrilus_inversus:0.0350915245)90:0.0031112429)89:0.0058484928)63:0.0064129097)99:0.0134870973,((Cambarincola_heterognathus:0.0555466925,Cambarincola_meyeri:0.0549063778)67:0.0082641987,Cambarincola_ingens:0.0499253393)90:0.0084705287)85:0.0097343208)86:0.0082790715)90:0.0091119425,Uglukodrilus_hemophagus:0.1013485409)98:0.0261347821)82:0.0146874485,(((Branchiobdella_parasita:0.8156575013,Branchiobdella_balcanica:0.0285280867)59:0.0478597103,Branchiobdella_astaci:0.0716540962)63:0.0194527183,((Branchiobdella_pentadonta:0.0285344995,Branchiobdella_italica:0.0456137895)100:0.0578042086,Branchiobdella_hexadonta:0.0439298314)42:0.0000020164)63:0.0154477496)35:0.0002784955,Holtodrilus_truncatus:0.0743719094)43:0.0262153763,(Cirrodrilus_homodontus:0.0141841516,(Cirrodrilus_makinoi:0.0012571032,Cirrodrilus_tsugarensis:0.0033947777)100:0.0800869481)99:0.0261102663)58:0.0587075498,Triannulata_magna:0.2535979513)69:0.0274014255,Bdellodrilus_illuminatus:0.7257896311)96:0.0570093403,((((Xironogiton_instabilius:0.0468126394,Xironogiton_kittitasi:0.0470757588)96:0.0543627113,Xironogiton_occidentalis:0.1488104055)95:0.1284493629,Xironogiton_victoriensis:0.7745150197)98:0.0871928697,Cirrodrilus_sapporensis:0.2695269500)87:0.0203880402)100:1.3913676630,(Tubifex_tubifex:1.1776843417,Perionyx_excavatus:1.9586842329)98:0.5178289719,Capitella_capitata:9.9999980485);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -33690.213657
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                +--Ankyrodrilus_koronaeus
+                             +--| (100)
+                             |  +--Ankyrodrilus_legaeus
+                          +--| (100)
+                          |  +--Xironodrilus_formosus
+                       +--| (82)
+                       |  |                 +--Cambarincola_bobbi
+                       |  |              +--| (99)
+                       |  |              |  |  +--Cambarincola_fallax
+                       |  |              |  +--| (99)
+                       |  |              |     +--Cambarincola_holostoma
+                       |  |           +--| (97)
+                       |  |           |  +--Cambarincola_holti
+                       |  |        +--| (97)
+                       |  |        |  +--Oedipodrilus_anisognathus
+                       |  |     +--| (92)
+                       |  |     |  |     +--Oedipodrilus_macbaini
+                       |  |     |  |  +--| (93)
+                       |  |     |  |  |  +--Pterodrilus_alcicornus
+                       |  |     |  +--| (100)
+                       |  |     |     |           +--Pterodrilus_cedrus
+                       |  |     |     |        +--| (100)
+                       |  |     |     |        |  +--Pterodrilus_robinae
+                       |  |     |     |     +--| (100)
+                       |  |     |     |     |  |  +--Pterodrilus_distichus
+                       |  |     |     |     |  +--| (100)
+                       |  |     |     |     |     +--Pterodrilus_annulatus
+                       |  |     |     |  +--| (99)
+                       |  |     |     |  |  +--Pterodrilus_hobbsi
+                       |  |     |     +--| (100)
+                       |  |     |        +--Pterodrilus_choritonamus
+                       |  |  +--| (90)
+                       |  |  |  |           +--Cambarincola_chirocephala
+                       |  |  |  |        +--| (57)
+                       |  |  |  |        |  +--Cambarincola_philadelphicus
+                       |  |  |  |     +--| (48)
+                       |  |  |  |     |  |     +--Cambarincola_floridanus
+                       |  |  |  |     |  |  +--| (100)
+                       |  |  |  |     |  |  |  |        +--Cambarincola_osceolai
+                       |  |  |  |     |  |  |  |     +--| (100)
+                       |  |  |  |     |  |  |  |     |  +--Cambarincola_vitreus
+                       |  |  |  |     |  |  |  |  +--| (98)
+                       |  |  |  |     |  |  |  |  |  +--Cambarincola_pamelae
+                       |  |  |  |     |  |  |  +--| (94)
+                       |  |  |  |     |  |  |     +--Cronodrilus_ogygius
+                       |  |  |  |     |  +--| (91)
+                       |  |  |  |     |     +--Cambarincola_mesochoreus
+                       |  |  |  |  +--| (71)
+                       |  |  |  |  |  +--Cambarincola_macrodontus
+                       |  |  |  +--| (86)
+                       |  |  |     |        +--Cambarincola_gracilis
+                       |  |  |     |     +--| (71)
+                       |  |  |     |     |  |  +--Cambarincola_serratus
+                       |  |  |     |     |  +--| (99)
+                       |  |  |     |     |     |  +--Ceratodrilus_ophiorhysis
+                       |  |  |     |     |     +--| (100)
+                       |  |  |     |     |        +--Sathodrilus_norbyi
+                       |  |  |     |  +--| (99)
+                       |  |  |     |  |  |        +--Cambarincola_okadai
+                       |  |  |     |  |  |     +--| (95)
+                       |  |  |     |  |  |     |  |  +--Sathodrilus_chehalisae
+                       |  |  |     |  |  |     |  +--| (100)
+                       |  |  |     |  |  |     |     +--Sathodrilus_lobatus
+                       |  |  |     |  |  |  +--| (79)
+                       |  |  |     |  |  |  |  +--Magmatodrilus_obscurus
+                       |  |  |     |  |  +--| (63)
+                       |  |  |     |  |     |  +--Cambarincola_shoshone
+                       |  |  |     |  |     +--| (89)
+                       |  |  |     |  |        |  +--Sathodrilus_attenuatus
+                       |  |  |     |  |        +--| (90)
+                       |  |  |     |  |           +--Sathodrilus_inversus
+                       |  |  |     +--| (85)
+                       |  |  |        |     +--Cambarincola_heterognathus
+                       |  |  |        |  +--| (67)
+                       |  |  |        |  |  +--Cambarincola_meyeri
+                       |  |  |        +--| (90)
+                       |  |  |           +--Cambarincola_ingens
+                       |  +--| (98)
+                       |     +--Uglukodrilus_hemophagus
+                    +--| (35)
+                    |  |        +---Branchiobdella_parasita
+                    |  |     +--| (59)
+                    |  |     |  +--Branchiobdella_balcanica
+                    |  |  +--| (63)
+                    |  |  |  +--Branchiobdella_astaci
+                    |  +--| (63)
+                    |     |     +--Branchiobdella_pentadonta
+                    |     |  +--| (100)
+                    |     |  |  +--Branchiobdella_italica
+                    |     +--| (42)
+                    |        +--Branchiobdella_hexadonta
+                 +--| (45)
+                 |  |  +--Cirrodrilus_homodontus
+                 |  +--| (99)
+                 |     |  +--Cirrodrilus_makinoi
+                 |     +--| (100)
+                 |        +--Cirrodrilus_tsugarensis
+              +--| (58)
+              |  +--Holtodrilus_truncatus
+           +--| (69)
+           |  +--Triannulata_magna
+        +--| (96)
+        |  +---Bdellodrilus_illuminatus
++-------| (100)
+|       |           +--Xironogiton_instabilius
+|       |        +--| (96)
+|       |        |  +--Xironogiton_kittitasi
+|       |     +--| (95)
+|       |     |  +--Xironogiton_occidentalis
+|       |  +--| (98)
+|       |  |  +---Xironogiton_victoriensis
+|       +--| (87)
+|          +--Cirrodrilus_sapporensis
+|
+|  +------Tubifex_tubifex
++--| (98)
+|  +----------Perionyx_excavatus
+|
++-----------------------------------------------------------Capitella_capitata
+
+
+Consensus tree in newick format: 
+
+((((((((((Ankyrodrilus_koronaeus:0.0038720497,Ankyrodrilus_legaeus:0.0034588595)100:0.0854031697,Xironodrilus_formosus:0.0480839121)100:0.0547363132,((((((Cambarincola_bobbi:0.0483203404,(Cambarincola_fallax:0.0371252960,Cambarincola_holostoma:0.0540693784)99:0.0184072394)99:0.0076597430,Cambarincola_holti:0.0748874047)97:0.0045883321,Oedipodrilus_anisognathus:0.0684784033)97:0.0066058230,((Oedipodrilus_macbaini:0.0870728418,Pterodrilus_alcicornus:0.0293397423)93:0.0095340505,((((Pterodrilus_cedrus:0.0203190041,Pterodrilus_robinae:0.0147348342)100:0.0133009642,(Pterodrilus_distichus:0.0244282513,Pterodrilus_annulatus:0.0478590294)100:0.0102952588)100:0.0167058073,Pterodrilus_hobbsi:0.0332405067)99:0.0067398713,Pterodrilus_choritonamus:0.0415397368)100:0.0162101367)100:0.0349782909)92:0.0064343756,((((Cambarincola_chirocephala:0.0504883847,Cambarincola_philadelphicus:0.0610815831)57:0.0117362921,((Cambarincola_floridanus:0.0475423085,(((Cambarincola_osceolai:0.0037209832,Cambarincola_vitreus:0.0032702216)100:0.0338607234,Cambarincola_pamelae:0.0409190823)98:0.0065639581,Cronodrilus_ogygius:0.0393381224)94:0.0120284418)100:0.0111036609,Cambarincola_mesochoreus:0.0614248547)91:0.0091252097)48:0.0058378783,Cambarincola_macrodontus:0.0652363122)71:0.0076329113,(((Cambarincola_gracilis:0.0482709628,(Cambarincola_serratus:0.0513099033,(Ceratodrilus_ophiorhysis:0.0540571140,Sathodrilus_norbyi:0.0371715293)100:0.0144941725)99:0.0084918993)71:0.0038663786,(((Cambarincola_okadai:0.0404322252,(Sathodrilus_chehalisae:0.0319990943,Sathodrilus_lobatus:0.0351831109)100:0.0257256832)95:0.0062851226,Magmatodrilus_obscurus:0.0664306351)79:0.0045679920,(Cambarincola_shoshone:0.0127842279,(Sathodrilus_attenuatus:0.0432413564,Sathodrilus_inversus:0.0351442712)90:0.0031103378)89:0.0058469481)63:0.0064230287)99:0.0135094228,((Cambarincola_heterognathus:0.0556253143,Cambarincola_meyeri:0.0549714443)67:0.0082633489,Cambarincola_ingens:0.0500120544)90:0.0085022631)85:0.0097445793)86:0.0082322796)90:0.0094414348,Uglukodrilus_hemophagus:0.1011356191)98:0.0251619407)82:0.0152634653,(((Branchiobdella_parasita:0.8137442895,Branchiobdella_balcanica:0.0228580297)59:0.0555615773,Branchiobdella_astaci:0.0715685373)63:0.0181777754,((Branchiobdella_pentadonta:0.0281666527,Branchiobdella_italica:0.0460963348)100:0.0590278110,Branchiobdella_hexadonta:0.0437598851)42:0.0000026553)63:0.0158162413)35:0.0023960474,(Cirrodrilus_homodontus:0.0141030708,(Cirrodrilus_makinoi:0.0012599029,Cirrodrilus_tsugarensis:0.0034128662)100:0.0806414721)99:0.0435335754)45:0.0256652247,Holtodrilus_truncatus:0.0551446963)58:0.0576934365,Triannulata_magna:0.2511361100)69:0.0323289827,Bdellodrilus_illuminatus:0.7253174151)96:0.0586558376,((((Xironogiton_instabilius:0.0469872473,Xironogiton_kittitasi:0.0469975111)96:0.0541427595,Xironogiton_occidentalis:0.1492982082)95:0.1281556819,Xironogiton_victoriensis:0.7765997893)98:0.0846128101,Cirrodrilus_sapporensis:0.2692952971)87:0.0215248196)100:1.3980481685,(Tubifex_tubifex:1.1794082989,Perionyx_excavatus:1.9628793524)98:0.5197219340,Capitella_capitata:9.9999985640);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 17:43:10 2026
+Total CPU time used: 166.878731 seconds (0h:2m:46s)
+Total wall-clock time used: 170.2374101 seconds (0h:2m:50s)
+

@@ -1,0 +1,417 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 65 taxa with 5 partitions and 4369 total sites (30.235% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	50	351	198	101	87	87	16S.fasta
+   2	DNA	35	1609	254	90	1159	1159	18S.fasta
+   3	DNA	48	1438	423	195	873	873	28S.fasta
+   4	DNA	63	641	361	256	260	260	COI.fasta
+   5	DNA	45	330	130	104	206	206	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TVM+I+R2:16S.fasta,TIM2+I+R2:18S.fasta,TIM3+F+I+R3:28S.fasta,TVM+F+I+R3:COI.fasta,TIM2+F+I+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TVM+I+R2          -3328.072    6672.144 + 3.03e-314    6672.565 + 3.23e-314    6703.030 + 1.48e-323
+   2  TIM2+I+R2         -5007.260   10028.519 + 3.03e-314   10028.589 + 3.23e-314   10066.203 + 1.48e-323
+   3  TIM3+F+I+R3       -7430.931   14885.862 + 3.03e-314   14886.081 + 3.23e-314   14949.114 + 1.48e-323
+   4  TVM+F+I+R3       -13659.822   27345.644 + 3.03e-314   27346.225 + 3.23e-314   27403.664 + 1.48e-323
+   5  TIM2+F+I+G4       -3611.144    7240.287 + 3.03e-314    7240.850 + 3.23e-314    7274.479 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TVM+F+I+R2     0.7302  TVM{1.3099,6.74472,4.09652,0.809656}+F{0.309328,0.168109,0.248227,0.274336}+I{0.18806}+R2{0.698637,0.401804,0.113303,6.34833}
+   2  TIM2+F+I+R2    0.0702  TIM2{0.634415,1.1066,2.6917}+F{0.244933,0.232426,0.271341,0.2513}+I{0.469277}+R2{0.508341,0.767794,0.022382,27.2405}
+   3  TIM3+F+I+R3    0.2777  TIM3{0.562346,1.22579,4.82968}+F{0.217351,0.268675,0.331131,0.182843}+I{0.42712}+R3{0.481588,0.31355,0.065147,6.18901,0.0261457,17.0507}
+   4  TVM+F+I+R3     4.8356  TVM{0.0101962,16.1837,3.48147,1.18717}+F{0.244231,0.171006,0.209407,0.375356}+I{0.355553}+R3{0.307302,0.0504426,0.146958,1.44856,0.190188,4.05715}
+   5  TIM2+F+I+G4    1.5176  TIM2{1.66507,2.58628,9.85076}+F{0.250657,0.314309,0.267833,0.167201}+I{0.613849}+G4{0.709288}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -32940.8474 (s.e. 878.5310)
+Unconstrained log-likelihood (without tree): -19474.5356
+Number of free parameters (#branches + #model parameters): 181
+Akaike information criterion (AIC) score: 66243.6947
+Corrected Akaike information criterion (AICc) score: 66259.4301
+Bayesian information criterion (BIC) score: 67398.8891
+
+Marginal log-likelihood of the tree: -37687.6797
+Marginal Akaike information criterion (mAIC) score: 75737.3594
+
+Total tree length (sum of branch lengths): 16.2171
+Sum of internal branch lengths: 1.7889 (11.0308% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+WARNING: 1 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon 'Mytilus_galloprovincialis' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                         +--Aliculastrum_cylindricum
+                                      +--| (99)
+                                      |  |  +--Aliculastrum_debile
+                                      |  +--| (94)
+                                      |     +--Aliculastrum_parallelum
+                                   +**| (59)
+                                   |  +--Liloa_mongii
+                                +--| (91)
+                                |  |     +--Roxaniella_jeffreysi
+                                |  |  +--| (98)
+                                |  |  |  +--Roxaniella_pittmani
+                                |  +--| (100)
+                                |     +--Roxaniella_multistriata
+                             +--| (94)
+                             |  +--Liloa_porcellana
+                          +--| (25)
+                          |  |     +--Diniatys_dentifer
+                          |  |  +--| (100)
+                          |  |  |  +--Diniatys_monodonta
+                          |  +--| (96)
+                          |     |                 +--Phanerophthalmus_albocollaris
+                          |     |              +--| (99)
+                          |     |              |  |  +--Phanerophthalmus_cylindricus
+                          |     |              |  +--| (100)
+                          |     |              |     +--Phanerophthalmus_minikoiensis
+                          |     |           +--| (77)
+                          |     |           |  +--Phanerophthalmus_boucheti
+                          |     |        +--| (37)
+                          |     |        |  +--Phanerophthalmus_rudmani
+                          |     |     +--| (89)
+                          |     |     |  |           +--Phanerophthalmus_albotriangulatus
+                          |     |     |  |        +--| (100)
+                          |     |     |  |        |  +--Phanerophthalmus_olivaceus
+                          |     |     |  |     +--| (99)
+                          |     |     |  |     |  +--Phanerophthalmus_cerverai
+                          |     |     |  |  +--| (51)
+                          |     |     |  |  |  |  +--Phanerophthalmus_batangas
+                          |     |     |  |  |  +--| (99)
+                          |     |     |  |  |     +--Phanerophthalmus_tibiricae
+                          |     |     |  +--| (31)
+                          |     |     |     +--Phanerophthalmus_luteus
+                          |     |  +--| (99)
+                          |     |  |  |  +--Phanerophthalmus_engeli
+                          |     |  |  +--| (91)
+                          |     |  |     +--Phanerophthalmus_paulayi
+                          |     +--| (100)
+                          |        |     +--Phanerophthalmus_anettae
+                          |        |  +--| (100)
+                          |        |  |  +--Phanerophthalmus_purpura
+                          |        +--| (90)
+                          |           |  +--Phanerophthalmus_lentigines
+                          |           +--| (100)
+                          |              +--Phanerophthalmus_perpallidus
+                       +--| (22)
+                       |  |           +--Atys_kuhnsi
+                       |  |        +--| (100)
+                       |  |        |  +--Atys_naucum
+                       |  |     +--| (97)
+                       |  |     |  +--Atys_semistriatus
+                       |  |  +--| (60)
+                       |  |  |  +--Weinkauffia_turgidula
+                       |  +--| (78)
+                       |     +--Haminella_solitaria
+                    +--| (70)
+                    |  |  +--Vellicolla_amphorella
+                    |  +--| (94)
+                    |     |  +--Vellicolla_muscaria
+                    |     +--| (100)
+                    |        +--Vellicolla_tortuosa
+                 +--| (36)
+                 |  |           +--Lamprohaminoea_cymbalum
+                 |  |        +--| (100)
+                 |  |        |  +--Lamprohaminoea_ovalis
+                 |  |     +--| (83)
+                 |  |     |  +--Smaragdinella_calyculata
+                 |  |  +--| (39)
+                 |  |  |  |  +--Papawera_maugeansis
+                 |  |  |  +--| (100)
+                 |  |  |     +--Papawera_zelandiae
+                 |  +--| (43)
+                 |     |     +--Haloa_japonica
+                 |     |  +--| (85)
+                 |     |  |  |           +--Haloa_aptei
+                 |     |  |  |        +--| (99)
+                 |     |  |  |        |  +--Haloa_nigropunctata
+                 |     |  |  |     +--| (95)
+                 |     |  |  |     |  +--Haloa_crocata
+                 |     |  |  |  +--| (100)
+                 |     |  |  |  |  +--Haloa_musetta
+                 |     |  |  +--| (92)
+                 |     |  |     +--Haloa_pemphis
+                 |     +--| (83)
+                 |        |  +--Bakawan_fusca
+                 |        +--| (99)
+                 |           |  +--Bakawan_puti
+                 |           +--| (52)
+                 |              +--Bakawan_rotundata
+              +--| (83)
+              |  |           +--Haminoea_fusari
+              |  |        +--| (100)
+              |  |        |  +--Haminoea_hydatis
+              |  |     +--| (100)
+              |  |     |  +--Haminoea_navicula
+              |  |  +--| (95)
+              |  |  |  |  +--Haminoea_orteai
+              |  |  |  +--| (100)
+              |  |  |     +--Haminoea_vesicula
+              |  +--| (45)
+              |     +--Haminoea_elegans
+           +--| (94)
+           |  |     +--Haminoea_natalensis
+           |  |  +--| (100)
+           |  |  |  |  +--Haminoea_orbignyana
+           |  |  |  +--| (100)
+           |  |  |     +--Haminoea_antillarum
+           |  +--| (99)
+           |     +--Haminoea_virescens
+        +--| (92)
+        |  +--Bullacta_caurina
+     +--| (98)
+     |  |  +--Weinkauffia_macandrewii
+     |  +--| (100)
+     |     +--Weinkauffia_ukulele
++----| (98)
+|    +--Aplysia_parvula
+|
++-----------------------------------------------------------Lottia_gigantea
+|
++----------------Mytilus_galloprovincialis
+
+Tree in newick format:
+
+((((((((((((((Aliculastrum_cylindricum:0.0433585187,(Aliculastrum_debile:0.0406432977,Aliculastrum_parallelum:0.0409540980)94:0.0089025561)99:0.0123918700,Liloa_mongii:0.0649602671)59:0.0000024936,((Roxaniella_jeffreysi:0.0071293185,Roxaniella_pittmani:0.0089071899)98:0.0085104185,Roxaniella_multistriata:0.0352167296)100:0.0363869069)91:0.0092267258,Liloa_porcellana:0.0429522114)94:0.0114489397,((Diniatys_dentifer:0.0417762680,Diniatys_monodonta:0.0311666393)100:0.0380883904,((((((Phanerophthalmus_albocollaris:0.0114078823,(Phanerophthalmus_cylindricus:0.0130073155,Phanerophthalmus_minikoiensis:0.0060111171)100:0.0087850494)99:0.0107555005,Phanerophthalmus_boucheti:0.0249298240)77:0.0045234842,Phanerophthalmus_rudmani:0.0268683768)37:0.0023838815,((((Phanerophthalmus_albotriangulatus:0.0100411801,Phanerophthalmus_olivaceus:0.0143746223)100:0.0046471241,Phanerophthalmus_cerverai:0.0150131334)99:0.0088280647,(Phanerophthalmus_batangas:0.0160296151,Phanerophthalmus_tibiricae:0.0297212128)99:0.0066535487)51:0.0042178753,Phanerophthalmus_luteus:0.0224919373)31:0.0010878788)89:0.0068526455,(Phanerophthalmus_engeli:0.0156079054,Phanerophthalmus_paulayi:0.0288689627)91:0.0044978883)99:0.0090303074,((Phanerophthalmus_anettae:0.0169388079,Phanerophthalmus_purpura:0.0095939977)100:0.0202386587,(Phanerophthalmus_lentigines:0.0107949350,Phanerophthalmus_perpallidus:0.0160918607)100:0.0278130788)90:0.0087400117)100:0.0284421800)96:0.0102069327)25:0.0030674659,((((Atys_kuhnsi:0.0140486862,Atys_naucum:0.0165641007)100:0.0330743587,Atys_semistriatus:0.0653975701)97:0.0222200323,Weinkauffia_turgidula:0.0499265594)60:0.0036947565,Haminella_solitaria:0.0364193077)78:0.0111217372)22:0.0020325372,(Vellicolla_amphorella:0.0367049087,(Vellicolla_muscaria:0.0129880789,Vellicolla_tortuosa:0.0231558227)100:0.0232465335)94:0.0231374719)70:0.0049725332,((((Lamprohaminoea_cymbalum:0.0159750161,Lamprohaminoea_ovalis:0.0142897353)100:0.0199499031,Smaragdinella_calyculata:0.0405199189)83:0.0065255469,(Papawera_maugeansis:0.0118077087,Papawera_zelandiae:0.0249631857)100:0.0245017758)39:0.0010321719,((Haloa_japonica:0.0346851360,((((Haloa_aptei:0.0095059117,Haloa_nigropunctata:0.0146174896)99:0.0147351218,Haloa_crocata:0.0201490819)95:0.0060597264,Haloa_musetta:0.0208090910)100:0.0209087906,Haloa_pemphis:0.0304198604)92:0.0056832317)85:0.0084547792,(Bakawan_fusca:0.0045380916,(Bakawan_puti:0.0239679404,Bakawan_rotundata:0.0004412909)52:0.0033283893)99:0.0223054581)83:0.0107485387)43:0.0028603117)36:0.0035325183,((((Haminoea_fusari:0.0094978300,Haminoea_hydatis:0.0052741671)100:0.0140061127,Haminoea_navicula:0.0079345544)100:0.0169865599,(Haminoea_orteai:0.0080367666,Haminoea_vesicula:0.0163922843)100:0.0259362201)95:0.0124440201,Haminoea_elegans:0.0278301481)45:0.0055130226)83:0.0099750799,((Haminoea_natalensis:0.0186371442,(Haminoea_orbignyana:0.0017421576,Haminoea_antillarum:0.0075709867)100:0.0133254936)100:0.0106338431,Haminoea_virescens:0.0094042764)99:0.0195658659)94:0.0171470800,Bullacta_caurina:0.0506230404)92:0.0076674625,(Weinkauffia_macandrewii:0.0079009132,Weinkauffia_ukulele:0.0058225345)100:0.0720817527)98:0.1490985082,Aplysia_parvula:0.1606334918)98:0.8446447992,Lottia_gigantea:9.9999987884,Mytilus_galloprovincialis:2.9242116118);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -32944.176964
+Robinson-Foulds distance between ML tree and consensus tree: 8
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                      +--Aliculastrum_cylindricum
+                                   +--| (99)
+                                   |  |  +--Aliculastrum_debile
+                                   |  +--| (94)
+                                   |     +--Aliculastrum_parallelum
+                                +--| (59)
+                                |  +--Liloa_mongii
+                             +--| (91)
+                             |  |     +--Roxaniella_jeffreysi
+                             |  |  +--| (98)
+                             |  |  |  +--Roxaniella_pittmani
+                             |  +--| (100)
+                             |     +--Roxaniella_multistriata
+                          +--| (94)
+                          |  +--Liloa_porcellana
+                       +--| (31)
+                       |  |        +--Diniatys_dentifer
+                       |  |     +--| (100)
+                       |  |     |  +--Diniatys_monodonta
+                       |  |  +--| (96)
+                       |  |  |  |                    +--Phanerophthalmus_albocollaris
+                       |  |  |  |                 +--| (99)
+                       |  |  |  |                 |  |  +--Phanerophthalmus_cylindricus
+                       |  |  |  |                 |  +--| (100)
+                       |  |  |  |                 |     +--Phanerophthalmus_minikoiensis
+                       |  |  |  |              +--| (77)
+                       |  |  |  |              |  +--Phanerophthalmus_boucheti
+                       |  |  |  |           +--| (38)
+                       |  |  |  |           |  |        +--Phanerophthalmus_albotriangulatus
+                       |  |  |  |           |  |     +--| (100)
+                       |  |  |  |           |  |     |  +--Phanerophthalmus_olivaceus
+                       |  |  |  |           |  |  +--| (99)
+                       |  |  |  |           |  |  |  +--Phanerophthalmus_cerverai
+                       |  |  |  |           |  +--| (51)
+                       |  |  |  |           |     |  +--Phanerophthalmus_batangas
+                       |  |  |  |           |     +--| (99)
+                       |  |  |  |           |        +--Phanerophthalmus_tibiricae
+                       |  |  |  |        +--| (34)
+                       |  |  |  |        |  +--Phanerophthalmus_luteus
+                       |  |  |  |     +--| (89)
+                       |  |  |  |     |  +--Phanerophthalmus_rudmani
+                       |  |  |  |  +--| (99)
+                       |  |  |  |  |  |  +--Phanerophthalmus_engeli
+                       |  |  |  |  |  +--| (91)
+                       |  |  |  |  |     +--Phanerophthalmus_paulayi
+                       |  |  |  +--| (100)
+                       |  |  |     |     +--Phanerophthalmus_anettae
+                       |  |  |     |  +--| (100)
+                       |  |  |     |  |  +--Phanerophthalmus_purpura
+                       |  |  |     +--| (90)
+                       |  |  |        |  +--Phanerophthalmus_lentigines
+                       |  |  |        +--| (100)
+                       |  |  |           +--Phanerophthalmus_perpallidus
+                       |  +--| (62)
+                       |     |  +--Vellicolla_amphorella
+                       |     +--| (94)
+                       |        |  +--Vellicolla_muscaria
+                       |        +--| (100)
+                       |           +--Vellicolla_tortuosa
+                    +--| (70)
+                    |  |           +--Atys_kuhnsi
+                    |  |        +--| (100)
+                    |  |        |  +--Atys_naucum
+                    |  |     +--| (97)
+                    |  |     |  +--Atys_semistriatus
+                    |  |  +--| (60)
+                    |  |  |  +--Weinkauffia_turgidula
+                    |  +--| (78)
+                    |     +--Haminella_solitaria
+                 +--| (36)
+                 |  |           +--Lamprohaminoea_cymbalum
+                 |  |        +--| (100)
+                 |  |        |  +--Lamprohaminoea_ovalis
+                 |  |     +--| (83)
+                 |  |     |  +--Smaragdinella_calyculata
+                 |  |  +--| (39)
+                 |  |  |  |  +--Papawera_maugeansis
+                 |  |  |  +--| (100)
+                 |  |  |     +--Papawera_zelandiae
+                 |  +--| (43)
+                 |     |     +--Haloa_japonica
+                 |     |  +--| (85)
+                 |     |  |  |           +--Haloa_aptei
+                 |     |  |  |        +--| (99)
+                 |     |  |  |        |  +--Haloa_nigropunctata
+                 |     |  |  |     +--| (95)
+                 |     |  |  |     |  +--Haloa_crocata
+                 |     |  |  |  +--| (100)
+                 |     |  |  |  |  +--Haloa_musetta
+                 |     |  |  +--| (92)
+                 |     |  |     +--Haloa_pemphis
+                 |     +--| (83)
+                 |        |  +--Bakawan_fusca
+                 |        +--| (99)
+                 |           |  +--Bakawan_puti
+                 |           +--| (52)
+                 |              +--Bakawan_rotundata
+              +--| (83)
+              |  |           +--Haminoea_fusari
+              |  |        +--| (100)
+              |  |        |  +--Haminoea_hydatis
+              |  |     +--| (100)
+              |  |     |  +--Haminoea_navicula
+              |  |  +--| (95)
+              |  |  |  |  +--Haminoea_orteai
+              |  |  |  +--| (100)
+              |  |  |     +--Haminoea_vesicula
+              |  +--| (45)
+              |     +--Haminoea_elegans
+           +--| (94)
+           |  |     +--Haminoea_natalensis
+           |  |  +--| (100)
+           |  |  |  |  +--Haminoea_orbignyana
+           |  |  |  +--| (100)
+           |  |  |     +--Haminoea_antillarum
+           |  +--| (99)
+           |     +--Haminoea_virescens
+        +--| (92)
+        |  +--Bullacta_caurina
+     +--| (98)
+     |  |  +--Weinkauffia_macandrewii
+     |  +--| (100)
+     |     +--Weinkauffia_ukulele
++----| (98)
+|    +--Aplysia_parvula
+|
++-----------------------------------------------------------Lottia_gigantea
+|
++----------------Mytilus_galloprovincialis
+
+
+Consensus tree in newick format: 
+
+(((((((((((((Aliculastrum_cylindricum:0.0427454173,(Aliculastrum_debile:0.0408459391,Aliculastrum_parallelum:0.0409662687)94:0.0089313684)99:0.0123950516,Liloa_mongii:0.0650090866)59:0.0000022907,((Roxaniella_jeffreysi:0.0070273317,Roxaniella_pittmani:0.0088959264)98:0.0083101971,Roxaniella_multistriata:0.0354651395)100:0.0364351617)91:0.0091083741,Liloa_porcellana:0.0427397296)94:0.0121674073,(((Diniatys_dentifer:0.0418135883,Diniatys_monodonta:0.0306731951)100:0.0372467913,(((((((Phanerophthalmus_albocollaris:0.0111662770,(Phanerophthalmus_cylindricus:0.0130525413,Phanerophthalmus_minikoiensis:0.0060666959)100:0.0091151944)99:0.0088804736,Phanerophthalmus_boucheti:0.0253516372)77:0.0062651047,(((Phanerophthalmus_albotriangulatus:0.0102273612,Phanerophthalmus_olivaceus:0.0143445353)100:0.0050174680,Phanerophthalmus_cerverai:0.0147907042)99:0.0091308601,(Phanerophthalmus_batangas:0.0159069242,Phanerophthalmus_tibiricae:0.0296709643)99:0.0067382916)51:0.0028577929)38:0.0040260779,Phanerophthalmus_luteus:0.0218931847)34:0.0016438438,Phanerophthalmus_rudmani:0.0261913114)89:0.0060668787,(Phanerophthalmus_engeli:0.0155559636,Phanerophthalmus_paulayi:0.0285996080)91:0.0043707518)99:0.0093148851,((Phanerophthalmus_anettae:0.0169227093,Phanerophthalmus_purpura:0.0095942499)100:0.0195834678,(Phanerophthalmus_lentigines:0.0106975732,Phanerophthalmus_perpallidus:0.0161879960)100:0.0284446231)90:0.0088359095)100:0.0262418937)96:0.0082729784,(Vellicolla_amphorella:0.0376825767,(Vellicolla_muscaria:0.0131149467,Vellicolla_tortuosa:0.0215043826)100:0.0209956934)94:0.0216922736)62:0.0051675783)31:0.0026350670,((((Atys_kuhnsi:0.0142024500,Atys_naucum:0.0163775531)100:0.0333205483,Atys_semistriatus:0.0650104830)97:0.0215958013,Weinkauffia_turgidula:0.0503767006)60:0.0036707028,Haminella_solitaria:0.0360543176)78:0.0116139445)70:0.0055879669,((((Lamprohaminoea_cymbalum:0.0160395288,Lamprohaminoea_ovalis:0.0141675161)100:0.0201508090,Smaragdinella_calyculata:0.0402116100)83:0.0063062974,(Papawera_maugeansis:0.0117877830,Papawera_zelandiae:0.0249256089)100:0.0244733414)39:0.0008688132,((Haloa_japonica:0.0348577506,((((Haloa_aptei:0.0095004566,Haloa_nigropunctata:0.0145961674)99:0.0146876021,Haloa_crocata:0.0200987432)95:0.0060747851,Haloa_musetta:0.0207180353)100:0.0208061106,Haloa_pemphis:0.0304295629)92:0.0055604759)85:0.0082130077,(Bakawan_fusca:0.0045235212,(Bakawan_puti:0.0238634455,Bakawan_rotundata:0.0005549807)52:0.0032038312)99:0.0224320181)83:0.0109521641)43:0.0027513171)36:0.0037868882,((((Haminoea_fusari:0.0094817572,Haminoea_hydatis:0.0052641242)100:0.0140187543,Haminoea_navicula:0.0078756550)100:0.0165328443,(Haminoea_orteai:0.0080777606,Haminoea_vesicula:0.0163029029)100:0.0261983639)95:0.0123234369,Haminoea_elegans:0.0282814643)45:0.0049282569)83:0.0103458512,((Haminoea_natalensis:0.0184550149,(Haminoea_orbignyana:0.0017581589,Haminoea_antillarum:0.0075547166)100:0.0134455069)100:0.0102783106,Haminoea_virescens:0.0096652350)99:0.0191179001)94:0.0177630399,Bullacta_caurina:0.0507214540)92:0.0076118161,(Weinkauffia_macandrewii:0.0078700266,Weinkauffia_ukulele:0.0058380641)100:0.0726399113)98:0.1480362398,Aplysia_parvula:0.1591825724)98:0.8377880705,Lottia_gigantea:9.9999981754,Mytilus_galloprovincialis:2.9236894181);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 19:14:45 2026
+Total CPU time used: 111.115727 seconds (0h:1m:51s)
+Total wall-clock time used: 113.6985891 seconds (0h:1m:53s)
+

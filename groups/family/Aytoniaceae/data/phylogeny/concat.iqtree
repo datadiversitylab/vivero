@@ -1,0 +1,355 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 49 taxa with 6 partitions and 3914 total sites (32.42% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	36	1043	295	408	532	532	28S.fasta
+   2	DNA	17	374	103	37	282	282	MATK.fasta
+   3	DNA	25	226	76	23	163	163	PSBA.fasta
+   4	DNA	42	1418	365	168	1139	1139	RBCL.fasta
+   5	DNA	13	461	100	31	380	380	RPS4.fasta
+   6	DNA	37	392	156	62	277	277	TRNLF.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TN+F+I+R3:28S.fasta,K3Pu+F+G4:MATK.fasta,TPM3u+F+G4:PSBA.fasta,TN+F+I+R2:RBCL.fasta,TPM3u+F+R2:RPS4.fasta,HKY+F+I+R2:TRNLF.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TN+F+I+R3         -5371.486   10764.972 + 3.03e-314   10765.228 + 3.23e-314   10819.421 + 1.48e-323
+   2  K3Pu+F+G4         -1273.300    2560.601 + 3.03e-314    2560.907 + 3.23e-314    2588.070 + 1.48e-323
+   3  TPM3u+F+G4         -928.431    1870.863 + 3.03e-314    1871.376 + 3.23e-314    1894.806 + 1.48e-323
+   4  TN+F+I+R2         -5794.632   11607.264 + 3.03e-314   11607.392 + 3.23e-314   11654.577 + 1.48e-323
+   5  TPM3u+F+R2        -1308.757    2633.514 + 3.03e-314    2633.832 + 3.23e-314    2666.581 + 1.48e-323
+   6  HKY+F+I+R2        -1968.793    3953.585 + 3.03e-314    3953.961 + 3.23e-314    3985.355 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TN+F+I+R3      0.9519  TN{1.85978,4.48858}+F{0.237173,0.244175,0.333384,0.185268}+I{0.197275}+R3{0.693297,0.37391,0.0977759,5.38147,0.0116527,18.4155}
+   2  K3Pu+F+G4      1.1298  K3Pu{1.82437,0.366344}+F{0.32658,0.150269,0.16766,0.355491}+G4{0.506495}
+   3  TPM3u+F+G4     1.4739  TPM3u{3.68197,5.1899}+F{0.39811,0.135052,0.159139,0.307698}+G4{0.292097}
+   4  TN+F+I+R2      0.9364  TN{2.98346,5.18005}+F{0.292952,0.158581,0.219782,0.328685}+I{0.740303}+R2{0.210677,2.22289,0.0490198,10.8464}
+   5  TPM3u+F+R2     0.8407  TPM3u{2.85274,4.50236}+F{0.311113,0.158937,0.183902,0.346049}+R2{0.915469,0.399996,0.0845312,7.49801}
+   6  HKY+F+I+R2     1.1485  HKY{1.75255}+F{0.345826,0.161153,0.192358,0.300663}+I{0.569116}+R2{0.352209,1.29175,0.078675,6.92769}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -16630.3570 (s.e. 357.5197)
+Unconstrained log-likelihood (without tree): -15352.1104
+Number of free parameters (#branches + #model parameters): 144
+Akaike information criterion (AIC) score: 33548.7139
+Corrected Akaike information criterion (AICc) score: 33559.7938
+Bayesian information criterion (BIC) score: 34451.9273
+
+Marginal log-likelihood of the tree: -20899.1970
+Marginal Akaike information criterion (mAIC) score: 42086.3940
+
+Total tree length (sum of branch lengths): 9.7141
+Sum of internal branch lengths: 9.1257 (93.9432% of tree length)
+
+WARNING: 3 near-zero internal branches (<0.0003) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Neohodgsonia_mirabilis' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                          +--Asterella_africana
+                                       +--| (93)
+                                       |  +--Asterella_leptophylla
+                                    +--| (100)
+                                    |  |  +--Asterella_cruciata
+                                    |  +--| (99)
+                                    |     +--Asterella_khasyana
+                                 +--| (100)
+                                 |  +--Asterella_tenella
+                              +--| (100)
+                              |  +--Asterella_wallichiana
+                           +--| (88)
+                           |  |              +--Asterella_bolanderi
+                           |  |           +--| (99)
+                           |  |           |  +--Asterella_innovans
+                           |  |        +--| (60)
+                           |  |        |  |  +--Asterella_dominicensis
+                           |  |        |  +--| (93)
+                           |  |        |     +--Asterella_echinella
+                           |  |     +**| (33)
+                           |  |     |  |  +--Asterella_australis
+                           |  |     |  +--| (76)
+                           |  |     |     +--Asterella_syngenesica
+                           |  |  +--| (63)
+                           |  |  |  +--Asterella_macropoda
+                           |  +--| (87)
+                           |     |     +--Asterella_lateralis
+                           |     |  +--| (91)
+                           |     |  |  |  +--Asterella_multiflora
+                           |     |  |  +--| (98)
+                           |     |  |     +--Asterella_mussuriensis
+                           |     +--| (79)
+                           |        +--Asterella_saccata
+                        +--| (74)
+                        |  |     +--Plagiochasma_appendiculatum
+                        |  |  +--| (100)
+                        |  |  |  |                 +**Plagiochasma_japonicum
+                        |  |  |  |              +--| (100)
+                        |  |  |  |              |  +**Plagiochasma_landii
+                        |  |  |  |           +--| (90)
+                        |  |  |  |           |  +--Plagiochasma_pterospermum
+                        |  |  |  |        +--| (99)
+                        |  |  |  |        |  +--Plagiochasma_wrightii
+                        |  |  |  |     +--| (69)
+                        |  |  |  |     |  +--Plagiochasma_crenulatum
+                        |  |  |  |  +--| (40)
+                        |  |  |  |  |  +--Plagiochasma_rupestre
+                        |  |  |  +--| (41)
+                        |  |  |     +--Plagiochasma_intermedium
+                        |  +--| (87)
+                        |     +--Reboulia_hemisphaerica
+                     +--| (91)
+                     |  +--Asterella_lindenbergiana
+                  +--| (92)
+                  |  |        +--Mannia_androgyna
+                  |  |     +--| (36)
+                  |  |     |  +--Mannia_sibirica
+                  |  |  +--| (98)
+                  |  |  |  |     +--Mannia_californica
+                  |  |  |  |  +--| (58)
+                  |  |  |  |  |  +--Mannia_fragrans
+                  |  |  |  +--| (36)
+                  |  |  |     +--Mannia_controversa
+                  |  +--| (100)
+                  |     |        +--Mannia_gracilis
+                  |     |     +**| (55)
+                  |     |     |  +--Mannia_triandra
+                  |     |  +--| (100)
+                  |     |  |  +**Mannia_gradsteinii
+                  |     +--| (96)
+                  |        +--Mannia_pilosa
+               +--| (79)
+               |  +--Calasterella_californica
+            +--| (32)
+            |  |     +--Asterellopsis_grollei
+            |  |  +--| (95)
+            |  |  |  +--Asterellopsis_palmeri
+            |  +--| (40)
+            |     |  +--Cryptomitrium_himalayense
+            |     +--| (47)
+            |        +--Cryptomitrium_tenerum
+         +--| (24)
+         |  +--Conocephalum_conicum
+      +--| (27)
+      |  +--Riccia_fluitans
+   +**| (10)
+   |  +--Marchantia_paleacea
++--| (99)
+|  |                                                          +--Asterella_muscicola
+|  +----------------------------------------------------------| (100)
+|                                                             +**Cryptomitrium_oreades
+|
+|  +--Riella_helicophylla
++--| (99)
+|  +--Sphaerocarpos_texanus
+|
++--Neohodgsonia_mirabilis
+
+Tree in newick format:
+
+(((((((((((((((Asterella_africana:0.0034363358,Asterella_leptophylla:0.0035989838)93:0.0016596012,(Asterella_cruciata:0.0019994264,Asterella_khasyana:0.0047015222)99:0.0015051984)100:0.0038220624,Asterella_tenella:0.0067619372)100:0.0040166306,Asterella_wallichiana:0.0088932977)100:0.0028230966,(((((Asterella_bolanderi:0.0016223800,Asterella_innovans:0.0022190572)99:0.0039897710,(Asterella_dominicensis:0.0058106354,Asterella_echinella:0.0044265867)93:0.0058158598)60:0.0006780558,(Asterella_australis:0.0063491401,Asterella_syngenesica:0.0143391929)76:0.0020096762)33:0.0000020465,Asterella_macropoda:0.0044290196)63:0.0011533867,((Asterella_lateralis:0.0076925664,(Asterella_multiflora:0.0038419025,Asterella_mussuriensis:0.0059275993)98:0.0078210810)91:0.0020890812,Asterella_saccata:0.0168162334)79:0.0020463938)87:0.0013809006)88:0.0022742018,((Plagiochasma_appendiculatum:0.0061153676,((((((Plagiochasma_japonicum:0.0000023054,Plagiochasma_landii:0.0000010000)100:0.0056282448,Plagiochasma_pterospermum:0.0012592146)90:0.0022454840,Plagiochasma_wrightii:0.0060272078)99:0.0029346171,Plagiochasma_crenulatum:0.0042812487)69:0.0022772623,Plagiochasma_rupestre:0.0071136193)40:0.0008612994,Plagiochasma_intermedium:0.0052754601)41:0.0006874350)100:0.0075902841,Reboulia_hemisphaerica:0.0099589951)87:0.0026196436)74:0.0014109051,Asterella_lindenbergiana:0.0110576174)91:0.0027633515,(((Mannia_androgyna:0.0189000897,Mannia_sibirica:0.0040694023)36:0.0031407671,((Mannia_californica:0.0107246757,Mannia_fragrans:0.0043411870)58:0.0011619506,Mannia_controversa:0.0184124355)36:0.0012428758)98:0.0037425888,(((Mannia_gracilis:0.0052609165,Mannia_triandra:0.0062572560)55:0.0000021541,Mannia_gradsteinii:0.0000010000)100:0.0052700152,Mannia_pilosa:0.0129212560)96:0.0018767315)100:0.0049905325)92:0.0060647747,Calasterella_californica:0.0148197124)79:0.0020564004,((Asterellopsis_grollei:0.0162529547,Asterellopsis_palmeri:0.0142961106)95:0.0041604914,(Cryptomitrium_himalayense:0.0260511286,Cryptomitrium_tenerum:0.0025400486)47:0.0177021108)40:0.0040512969)32:0.0059578808,Conocephalum_conicum:0.0494081602)24:0.0040126917,Riccia_fluitans:0.0414646133)27:0.0099630438,Marchantia_paleacea:0.0259030546)10:0.0000028306,(Asterella_muscicola:0.0357125180,Cryptomitrium_oreades:0.0000024712)100:8.9495618440)99:0.0209608958,(Riella_helicophylla:0.0402866451,Sphaerocarpos_texanus:0.0471736280)99:0.0133053237,Neohodgsonia_mirabilis:0.0339742426);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -16630.497340
+Robinson-Foulds distance between ML tree and consensus tree: 14
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                       +--Asterella_africana
+                                    +--| (93)
+                                    |  +--Asterella_leptophylla
+                                 +--| (100)
+                                 |  |  +--Asterella_cruciata
+                                 |  +--| (99)
+                                 |     +--Asterella_khasyana
+                              +--| (100)
+                              |  +--Asterella_tenella
+                           +--| (100)
+                           |  +--Asterella_wallichiana
+                        +--| (88)
+                        |  |              +--Asterella_bolanderi
+                        |  |           +--| (99)
+                        |  |           |  +--Asterella_innovans
+                        |  |        +--| (60)
+                        |  |        |  |  +--Asterella_dominicensis
+                        |  |        |  +--| (93)
+                        |  |        |     +--Asterella_echinella
+                        |  |     +--| (33)
+                        |  |     |  |  +--Asterella_australis
+                        |  |     |  +--| (76)
+                        |  |     |     +--Asterella_syngenesica
+                        |  |  +--| (63)
+                        |  |  |  +--Asterella_macropoda
+                        |  +--| (87)
+                        |     |     +--Asterella_lateralis
+                        |     |  +--| (91)
+                        |     |  |  |  +--Asterella_multiflora
+                        |     |  |  +--| (98)
+                        |     |  |     +--Asterella_mussuriensis
+                        |     +--| (79)
+                        |        +--Asterella_saccata
+                     +--| (74)
+                     |  |     +--Plagiochasma_appendiculatum
+                     |  |  +--| (100)
+                     |  |  |  |                 +--Plagiochasma_japonicum
+                     |  |  |  |              +--| (100)
+                     |  |  |  |              |  +--Plagiochasma_landii
+                     |  |  |  |           +--| (90)
+                     |  |  |  |           |  +--Plagiochasma_pterospermum
+                     |  |  |  |        +--| (99)
+                     |  |  |  |        |  +--Plagiochasma_wrightii
+                     |  |  |  |     +--| (69)
+                     |  |  |  |     |  +--Plagiochasma_crenulatum
+                     |  |  |  |  +--| (40)
+                     |  |  |  |  |  +--Plagiochasma_rupestre
+                     |  |  |  +--| (41)
+                     |  |  |     +--Plagiochasma_intermedium
+                     |  +--| (87)
+                     |     +--Reboulia_hemisphaerica
+                  +--| (91)
+                  |  +--Asterella_lindenbergiana
+               +--| (92)
+               |  |        +--Mannia_androgyna
+               |  |     +--| (14)
+               |  |     |  |  +--Mannia_controversa
+               |  |     |  +--| (51)
+               |  |     |     +--Mannia_sibirica
+               |  |  +--| (98)
+               |  |  |  |  +--Mannia_californica
+               |  |  |  +--| (58)
+               |  |  |     +--Mannia_fragrans
+               |  +--| (100)
+               |     |        +--Mannia_gracilis
+               |     |     +--| (55)
+               |     |     |  +--Mannia_triandra
+               |     |  +--| (100)
+               |     |  |  +--Mannia_gradsteinii
+               |     +--| (96)
+               |        +--Mannia_pilosa
+            +--| (79)
+            |  +--Calasterella_californica
+         +--| (68)
+         |  |                                                                +--Asterella_muscicola
+         |  |     +----------------------------------------------------------| (100)
+         |  |     |                                                          +--Cryptomitrium_oreades
+         |  |  +--| (58)
+         |  |  |  |  +--Cryptomitrium_himalayense
+         |  |  |  +--| (47)
+         |  |  |     +--Cryptomitrium_tenerum
+         |  +--| (58)
+         |     |  +--Asterellopsis_grollei
+         |     +--| (95)
+         |        +--Asterellopsis_palmeri
+      +--| (68)
+      |  +--Conocephalum_conicum
+   +--| (80)
+   |  +--Riccia_fluitans
++--| (99)
+|  +--Marchantia_paleacea
+|
+|  +--Riella_helicophylla
++--| (99)
+|  +--Sphaerocarpos_texanus
+|
++--Neohodgsonia_mirabilis
+
+
+Consensus tree in newick format: 
+
+((((((((((((((Asterella_africana:0.0034414651,Asterella_leptophylla:0.0036031352)93:0.0016609046,(Asterella_cruciata:0.0020028577,Asterella_khasyana:0.0047042227)99:0.0015070073)100:0.0038277231,Asterella_tenella:0.0067708152)100:0.0040220114,Asterella_wallichiana:0.0089049935)100:0.0028239132,(((((Asterella_bolanderi:0.0016232732,Asterella_innovans:0.0022196663)99:0.0039947197,(Asterella_dominicensis:0.0058131167,Asterella_echinella:0.0044284600)93:0.0058203097)60:0.0006789357,(Asterella_australis:0.0063523467,Asterella_syngenesica:0.0143473885)76:0.0020114022)33:0.0000024888,Asterella_macropoda:0.0044360869)63:0.0011534719,((Asterella_lateralis:0.0077067360,(Asterella_multiflora:0.0038447264,Asterella_mussuriensis:0.0059314929)98:0.0078245750)91:0.0020901783,Asterella_saccata:0.0168479228)79:0.0020555295)87:0.0013845454)88:0.0022686312,((Plagiochasma_appendiculatum:0.0061221364,((((((Plagiochasma_japonicum:0.0000023528,Plagiochasma_landii:0.0000023768)100:0.0056435176,Plagiochasma_pterospermum:0.0012594002)90:0.0022473418,Plagiochasma_wrightii:0.0060360539)99:0.0029439165,Plagiochasma_crenulatum:0.0042822050)69:0.0022828271,Plagiochasma_rupestre:0.0071186825)40:0.0008626606,Plagiochasma_intermedium:0.0052767440)41:0.0006875058)100:0.0076008611,Reboulia_hemisphaerica:0.0099730145)87:0.0026279612)74:0.0013961254,Asterella_lindenbergiana:0.0110740517)91:0.0028488666,(((Mannia_androgyna:0.0190628985,(Mannia_controversa:0.0188715853,Mannia_sibirica:0.0033550438)51:0.0012654933)14:0.0032080816,(Mannia_californica:0.0111157438,Mannia_fragrans:0.0039500164)58:0.0024089561)98:0.0034278481,(((Mannia_gracilis:0.0052705466,Mannia_triandra:0.0062798948)55:0.0000021999,Mannia_gradsteinii:0.0000022495)100:0.0052835166,Mannia_pilosa:0.0129626196)96:0.0018332397)100:0.0050124137)92:0.0060067919,Calasterella_californica:0.0148281054)79:0.0020877785,(((Asterella_muscicola:0.0358323495,Cryptomitrium_oreades:0.0000028502)100:9.1794440180,(Cryptomitrium_himalayense:0.0260958264,Cryptomitrium_tenerum:0.0025403139)47:0.0096348610)58:0.0080924383,(Asterellopsis_grollei:0.0162954665,Asterellopsis_palmeri:0.0142983693)95:0.0041654809)58:0.0040572627)68:0.0059582386,Conocephalum_conicum:0.0494719451)68:0.0040620710,Riccia_fluitans:0.0415165007)80:0.0099732306,Marchantia_paleacea:0.0259399746)99:0.0209825488,(Riella_helicophylla:0.0403472859,Sphaerocarpos_texanus:0.0472321785)99:0.0133295329,Neohodgsonia_mirabilis:0.0340724802);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 17:33:55 2026
+Total CPU time used: 59.51746 seconds (0h:0m:59s)
+Total wall-clock time used: 60.73705292 seconds (0h:1m:0s)
+

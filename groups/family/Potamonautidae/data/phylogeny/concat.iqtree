@@ -1,0 +1,491 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 83 taxa with 6 partitions and 2742 total sites (45.4492% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	66	330	236	173	113	113	12S.fasta
+   2	DNA	65	475	346	223	139	139	16S.fasta
+   3	DNA	21	645	57	10	591	591	18S.fasta
+   4	DNA	64	655	421	249	246	246	COI.fasta
+   5	DNA	19	280	113	71	171	171	COII.fasta
+   6	DNA	30	357	136	76	249	249	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM3+F+I+G4:12S.fasta,GTR+F+R4:16S.fasta,K2P+I:18S.fasta,TIM2+F+R4:COI.fasta,TIM3+F+I+G4:COII.fasta,HKY+F+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM3+F+I+G4       -5573.668   11165.336 + 3.02e-314   11165.899 + 3.23e-314   11199.528 + 1.48e-323
+   2  GTR+F+R4          -8093.405   16216.811 + 3.02e-314   16217.857 + 3.23e-314   16279.261 + 1.48e-323
+   3  K2P+I             -1348.863    2703.726 + 3.02e-314    2703.764 + 3.23e-314    2717.134 + 1.48e-323
+   4  TIM2+F+R4        -10865.947   21757.894 + 3.02e-314   21758.461 + 3.23e-314   21816.194 + 1.48e-323
+   5  TIM3+F+I+G4       -1811.178    3640.355 + 3.02e-314    3641.022 + 3.23e-314    3673.068 + 1.48e-323
+   6  HKY+F+G4          -1970.704    3953.409 + 3.02e-314    3953.649 + 3.23e-314    3976.675 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM3+F+I+G4    1.4167  TIM3{0.211985,5.58792,3.83445}+F{0.365442,0.091835,0.171462,0.371261}+I{0.241378}+G4{0.638495}
+   2  GTR+F+R4       1.0973  GTR{0.869142,6.53063,1.9485,0.813907,3.25214}+F{0.359753,0.0893439,0.172049,0.378854}+R4{0.532817,0.0930743,0.272921,0.880487,0.132785,2.76145,0.061477,5.58625}
+   3  K2P+I          0.0315  K2P{2.92087}+FQ+I{0.832469}
+   4  TIM2+F+R4      1.7216  TIM2{3.17041,4.86452,23.0477}+F{0.296355,0.190985,0.16659,0.34607}+R4{0.608381,0.0581261,0.183238,1.03038,0.153884,2.66385,0.0544967,6.71433}
+   5  TIM3+F+I+G4    1.7032  TIM3{0.336029,12.0118,1.3629}+F{0.280939,0.172674,0.203654,0.342733}+I{0.464722}+G4{0.507442}
+   6  HKY+F+G4       0.3597  HKY{3.24645}+F{0.229951,0.303629,0.271719,0.1947}+G4{0.163966}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -29597.6078 (s.e. 757.8132)
+Unconstrained log-likelihood (without tree): -11656.0000
+Number of free parameters (#branches + #model parameters): 217
+Akaike information criterion (AIC) score: 59629.2156
+Corrected Akaike information criterion (AICc) score: 59666.7005
+Bayesian information criterion (BIC) score: 60913.0837
+
+Marginal log-likelihood of the tree: -32937.8335
+Marginal Akaike information criterion (mAIC) score: 66309.6671
+
+Total tree length (sum of branch lengths): 6.7987
+Sum of internal branch lengths: 1.6598 (24.4134% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0004) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Pinnixa_cylindrica' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                          +--Acanthothelphusa_lirrangensis
+                                       +--| (98)
+                                       |  +--Arcopotamonautes_suprasulcata
+                                    +--| (100)
+                                    |  +--Arcopotamonautes_montivagus
+                                 +--| (100)
+                                 |  +--Arcopotamonautes_platynotus
+                              +--| (57)
+                              |  |        +--Acanthothelphusa_niloticus
+                              |  |     +--| (91)
+                              |  |     |  +--Acanthothelphusa_stanleyensis
+                              |  |  +--| (76)
+                              |  |  |  +---Rotundopotamonautes_emini
+                              |  +--| (19)
+                              |     |                 +--Platythelphusa_armata
+                              |     |              +--| (99)
+                              |     |              |  |  +--Platythelphusa_denticulata
+                              |     |              |  +--| (100)
+                              |     |              |     +**Platythelphusa_maculata
+                              |     |           +--| (98)
+                              |     |           |  |     +--Platythelphusa_conculcata
+                              |     |           |  |  +--| (100)
+                              |     |           |  |  |  +--Platythelphusa_immaculata
+                              |     |           |  +--| (98)
+                              |     |           |     +--Platythelphusa_praelongata
+                              |     |        +**| (71)
+                              |     |        |  +--Platythelphusa_echinata
+                              |     |     +--| (100)
+                              |     |     |  +--Platythelphusa_tuberculata
+                              |     |  +--| (96)
+                              |     |  |  +--Platythelphusa_langi
+                              |     +--| (15)
+                              |        |     +--Platythelphusa_idjwiensis
+                              |        |  +--| (84)
+                              |        |  |  +--Rotundopotamonautes_subukia
+                              |        +--| (23)
+                              |           +----Rotundopotamonautes_kundudo
+                           +--| (29)
+                           |  |                    +--Potamonautes_anchietae
+                           |  |                 +--| (100)
+                           |  |                 |  +--Rotundopotamonautes_rukwanzi
+                           |  |              +--| (48)
+                           |  |              |  |                 +**Potamonautes_barbarai
+                           |  |              |  |              +--| (98)
+                           |  |              |  |              |  +**Potamonautes_barnardi
+                           |  |              |  |           +--| (82)
+                           |  |              |  |           |  +--Potamonautes_perlatus
+                           |  |              |  |        +--| (99)
+                           |  |              |  |        |  +--Potamonautes_granularis
+                           |  |              |  |     +--| (100)
+                           |  |              |  |     |  +--Potamonautes_karooensis
+                           |  |              |  |  +--| (88)
+                           |  |              |  |  |  |  +--Potamonautes_bayonianus
+                           |  |              |  |  |  +--| (100)
+                           |  |              |  |  |     |  +--Potamonautes_unispinus
+                           |  |              |  |  |     +--| (100)
+                           |  |              |  |  |        +--Potamonautes_warreni
+                           |  |              |  +--| (46)
+                           |  |              |     |  +--Potamonautes_sidneyi
+                           |  |              |     +--| (100)
+                           |  |              |        +--Potamonautes_danielsi
+                           |  |           +--| (92)
+                           |  |           |  |  +--Potamonautes_lividus
+                           |  |           |  +--| (81)
+                           |  |           |     +--Potamonautes_isimangaliso
+                           |  |        +--| (100)
+                           |  |        |  |  +--Potamonautes_dentatus
+                           |  |        |  +--| (95)
+                           |  |        |     |        +--Potamonautes_flavusjo
+                           |  |        |     |     +--| (95)
+                           |  |        |     |     |  |  +--Potamonautes_ngoyensis
+                           |  |        |     |     |  +--| (100)
+                           |  |        |     |     |     +--Potamonautes_ntendekaensis
+                           |  |        |     |  +--| (96)
+                           |  |        |     |  |  |  +--Potamonautes_mulanjeensis
+                           |  |        |     |  |  +--| (98)
+                           |  |        |     |  |     +--Potamonautes_mariepskoppie
+                           |  |        |     +--| (96)
+                           |  |        |        +--Potamonautes_mutareensis
+                           |  |     +--| (100)
+                           |  |     |  |     +--Potamonautes_brincki
+                           |  |     |  |  +--| (100)
+                           |  |     |  |  |  +--Potamonautes_tuerkayi
+                           |  |     |  +--| (97)
+                           |  |     |     |  +--Potamonautes_parvicorpus
+                           |  |     |     +--| (94)
+                           |  |     |        +--Potamonautes_parvispina
+                           |  |  +--| (100)
+                           |  |  |  |  +--Potamonautes_clarus
+                           |  |  |  +--| (99)
+                           |  |  |     +--Potamonautes_baziya
+                           |  +--| (81)
+                           |     +--Rotundopotamonautes_loveni
+                        +--| (54)
+                        |  +--Arcopotamonautes_bellarussus
+                     +--| (49)
+                     |  |     +--Erimetopus_brazzae
+                     |  |  +--| (100)
+                     |  |  |  +--Longipotamonautes_ballayi
+                     |  +--| (93)
+                     |     +----Occidensonautes_ecorssei
+                  +--| (68)
+                  |  |     +------Maritimonautes_calcaratus
+                  |  |  +--| (98)
+                  |  |  |  +--Maritimonautes_namuliensis
+                  |  +--| (100)
+                  |     |  +--Maritimonautes_obesus
+                  |     +--| (88)
+                  |        +--Maritimonautes_choloensis
+               +--| (93)
+               |  +--Nesonautes_margaritarius
+            +--| (98)
+            |  +--Potamonautes_principe
+         +--| (87)
+         |  |     +----Buea_asylos
+         |  |  +--| (96)
+         |  |  |  |        +--Magnaoras_floweri
+         |  |  |  |     +--| (98)
+         |  |  |  |     |  +--Magnaoras_monodi
+         |  |  |  |  +--| (99)
+         |  |  |  |  |  +--Magnaoras_tiko
+         |  |  |  +--| (100)
+         |  |  |     |  +--Sudanonautes_aubryi
+         |  |  |     +--| (100)
+         |  |  |        |     +--Sudanonautes_africanus
+         |  |  |        |  +--| (100)
+         |  |  |        |  |  +--Sudanonautes_chavanesii
+         |  |  |        +--| (100)
+         |  |  |           +--Sudanonautes_faradjensis
+         |  +--| (90)
+         |     |       +**Potamonemus_mambilorum
+         |     |    +--| (90)
+         |     |    |  +--------------------------------------------Gubernatoriana_gubernatoris
+         |     +----| (90)
+         |          +--Potamonemus_sachsi
+      +--| (78)
+      |  |           +--Liberonautes_chaperi
+      |  |        +--| (97)
+      |  |        |  +--Liberonautes_nanoides
+      |  |     +--| (100)
+      |  |     |  +--Liberonautes_latidactylus
+      |  |  +--| (100)
+      |  |  |  |     +--Supraguinea_lugbe
+      |  |  |  |  +--| (100)
+      |  |  |  |  |  +--Supraguinea_rubigimanus
+      |  |  |  +--| (89)
+      |  |  |     +--Supraguinea_nimba
+      |  +--| (94)
+      |     |     +--Louisea_edeaensis
+      |     |  +--| (97)
+      |     |  |  |     +--Louisea_cataracta
+      |     |  |  |  +--| (100)
+      |     |  |  |  |  +--Louisea_nkongsamba
+      |     |  |  +--| (84)
+      |     |  |     +--Louisea_yabassi
+      |     +--| (89)
+      |        +--Louisea_balssi
+   +--| (72)
+   |  +--------Nanhaipotamon_hongkongense
++--| (86)
+|  +----Hydrothelphusa_madagascariensis
+|
++--------------Hymenosoma_orbiculare
+|
++--------------Pinnixa_cylindrica
+
+Tree in newick format:
+
+(((((((((((((((Acanthothelphusa_lirrangensis:0.0109960584,Arcopotamonautes_suprasulcata:0.0089779946)98:0.0062260499,Arcopotamonautes_montivagus:0.0160339827)100:0.0305665801,Arcopotamonautes_platynotus:0.0759756955)100:0.0359621061,(((Acanthothelphusa_niloticus:0.0336322056,Acanthothelphusa_stanleyensis:0.0698371789)91:0.0098147033,Rotundopotamonautes_emini:0.1017229513)76:0.0107900036,((((((Platythelphusa_armata:0.0034738051,(Platythelphusa_denticulata:0.0011694244,Platythelphusa_maculata:0.0000010001)100:0.0023223234)99:0.0023086552,((Platythelphusa_conculcata:0.0023838438,Platythelphusa_immaculata:0.0098138117)100:0.0023688021,Platythelphusa_praelongata:0.0023999673)98:0.0011847473)98:0.0011689050,Platythelphusa_echinata:0.0110768831)71:0.0000024721,Platythelphusa_tuberculata:0.0059420627)100:0.0626506530,Platythelphusa_langi:0.0656803096)96:0.0230850733,((Platythelphusa_idjwiensis:0.0669021604,Rotundopotamonautes_subukia:0.0648757221)84:0.0037153918,Rotundopotamonautes_kundudo:0.1230592574)23:0.0096512789)15:0.0032941689)19:0.0086254934)57:0.0164039317,(((((((Potamonautes_anchietae:0.0286035420,Rotundopotamonautes_rukwanzi:0.0518457416)100:0.0257896252,((((((Potamonautes_barbarai:0.0000010001,Potamonautes_barnardi:0.0000010001)98:0.0006669665,Potamonautes_perlatus:0.0062637256)82:0.0011359015,Potamonautes_granularis:0.0178737413)99:0.0085258808,Potamonautes_karooensis:0.0043454482)100:0.0200862014,(Potamonautes_bayonianus:0.0232586010,(Potamonautes_unispinus:0.0099751625,Potamonautes_warreni:0.0085629780)100:0.0082302036)100:0.0141815114)88:0.0053949897,(Potamonautes_sidneyi:0.0023543688,Potamonautes_danielsi:0.0287815972)100:0.0327955672)46:0.0054523349)48:0.0097903496,(Potamonautes_lividus:0.0296343227,Potamonautes_isimangaliso:0.0269364155)81:0.0440922249)92:0.0042766051,(Potamonautes_dentatus:0.0295524344,(((Potamonautes_flavusjo:0.0376092487,(Potamonautes_ngoyensis:0.0112976572,Potamonautes_ntendekaensis:0.0308727554)100:0.0129630448)95:0.0069785798,(Potamonautes_mulanjeensis:0.0313639021,Potamonautes_mariepskoppie:0.0618305721)98:0.0043927072)96:0.0061866626,Potamonautes_mutareensis:0.0538681753)96:0.0118140190)95:0.0070850783)100:0.0303806817,((Potamonautes_brincki:0.0079220990,Potamonautes_tuerkayi:0.0138646915)100:0.0292153408,(Potamonautes_parvicorpus:0.0341631934,Potamonautes_parvispina:0.0442553923)94:0.0041226578)97:0.0111690494)100:0.0124297446,(Potamonautes_clarus:0.0452019887,Potamonautes_baziya:0.0273653648)99:0.0063250283)100:0.0185513753,Rotundopotamonautes_loveni:0.0809911526)81:0.0082543243)29:0.0037804178,Arcopotamonautes_bellarussus:0.0847713992)54:0.0036156432,((Erimetopus_brazzae:0.0263742320,Longipotamonautes_ballayi:0.0147566537)100:0.0736613024,Occidensonautes_ecorssei:0.1314852228)93:0.0302272298)49:0.0052025059,((Maritimonautes_calcaratus:0.1738941846,Maritimonautes_namuliensis:0.0451168404)98:0.0259674150,(Maritimonautes_obesus:0.0897469889,Maritimonautes_choloensis:0.0115346607)88:0.0036850206)100:0.0469910217)68:0.0100123093,Nesonautes_margaritarius:0.0847428829)93:0.0204531752,Potamonautes_principe:0.0563046554)98:0.0238511542,((Buea_asylos:0.1239186989,(((Magnaoras_floweri:0.0518060576,Magnaoras_monodi:0.0951207367)98:0.0104049769,Magnaoras_tiko:0.0934774529)99:0.0299986203,(Sudanonautes_aubryi:0.0656518837,((Sudanonautes_africanus:0.0037541153,Sudanonautes_chavanesii:0.0097051436)100:0.0045592205,Sudanonautes_faradjensis:0.0283119808)100:0.0427990691)100:0.0424270931)100:0.0313461295)96:0.0239824851,((Potamonemus_mambilorum:0.0000025790,Gubernatoriana_gubernatoris:1.0904780565)90:0.0570547127,Potamonemus_sachsi:0.0187157262)90:0.1406532431)90:0.0317581926)87:0.0161588641,((((Liberonautes_chaperi:0.0627100847,Liberonautes_nanoides:0.0190424505)97:0.0047061792,Liberonautes_latidactylus:0.0217171575)100:0.0550651758,((Supraguinea_lugbe:0.0042275268,Supraguinea_rubigimanus:0.0023892418)100:0.0648847473,Supraguinea_nimba:0.0708476883)89:0.0320748010)100:0.0602753148,((Louisea_edeaensis:0.0730063073,((Louisea_cataracta:0.0093157216,Louisea_nkongsamba:0.0048175225)100:0.0126923794,Louisea_yabassi:0.0108937127)84:0.0016705758)97:0.0198314809,Louisea_balssi:0.0406881858)89:0.0235899023)94:0.0259684586)78:0.0249565019,Nanhaipotamon_hongkongense:0.2164466135)72:0.0198110890,Hydrothelphusa_madagascariensis:0.1414920060)86:0.0559068717,Hymenosoma_orbiculare:0.3780973545,Pinnixa_cylindrica:0.3602961681);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -29597.852223
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                             +--Acanthothelphusa_lirrangensis
+                                          +--| (98)
+                                          |  +--Arcopotamonautes_suprasulcata
+                                       +--| (100)
+                                       |  +--Arcopotamonautes_montivagus
+                                    +--| (100)
+                                    |  +--Arcopotamonautes_platynotus
+                                 +--| (73)
+                                 |  |        +--Acanthothelphusa_niloticus
+                                 |  |     +--| (91)
+                                 |  |     |  +--Acanthothelphusa_stanleyensis
+                                 |  |  +--| (76)
+                                 |  |  |  +---Rotundopotamonautes_emini
+                                 |  +--| (63)
+                                 |     |                 +--Platythelphusa_armata
+                                 |     |              +--| (99)
+                                 |     |              |  |  +--Platythelphusa_denticulata
+                                 |     |              |  +--| (100)
+                                 |     |              |     +--Platythelphusa_maculata
+                                 |     |           +--| (98)
+                                 |     |           |  |     +--Platythelphusa_conculcata
+                                 |     |           |  |  +--| (100)
+                                 |     |           |  |  |  +--Platythelphusa_immaculata
+                                 |     |           |  +--| (98)
+                                 |     |           |     +--Platythelphusa_praelongata
+                                 |     |        +--| (71)
+                                 |     |        |  +--Platythelphusa_echinata
+                                 |     |     +--| (100)
+                                 |     |     |  +--Platythelphusa_tuberculata
+                                 |     |  +--| (96)
+                                 |     |  |  +--Platythelphusa_langi
+                                 |     +--| (47)
+                                 |        |  +--Platythelphusa_idjwiensis
+                                 |        +--| (84)
+                                 |           +--Rotundopotamonautes_subukia
+                              +--| (57)
+                              |  +----Rotundopotamonautes_kundudo
+                           +--| (29)
+                           |  |                    +--Potamonautes_anchietae
+                           |  |                 +--| (100)
+                           |  |                 |  +--Rotundopotamonautes_rukwanzi
+                           |  |              +--| (48)
+                           |  |              |  |                 +--Potamonautes_barbarai
+                           |  |              |  |              +--| (98)
+                           |  |              |  |              |  +--Potamonautes_barnardi
+                           |  |              |  |           +--| (82)
+                           |  |              |  |           |  +--Potamonautes_perlatus
+                           |  |              |  |        +--| (99)
+                           |  |              |  |        |  +--Potamonautes_granularis
+                           |  |              |  |     +--| (100)
+                           |  |              |  |     |  +--Potamonautes_karooensis
+                           |  |              |  |  +--| (88)
+                           |  |              |  |  |  |  +--Potamonautes_bayonianus
+                           |  |              |  |  |  +--| (100)
+                           |  |              |  |  |     |  +--Potamonautes_unispinus
+                           |  |              |  |  |     +--| (100)
+                           |  |              |  |  |        +--Potamonautes_warreni
+                           |  |              |  +--| (46)
+                           |  |              |     |  +--Potamonautes_sidneyi
+                           |  |              |     +--| (100)
+                           |  |              |        +--Potamonautes_danielsi
+                           |  |           +--| (92)
+                           |  |           |  |  +--Potamonautes_lividus
+                           |  |           |  +--| (81)
+                           |  |           |     +--Potamonautes_isimangaliso
+                           |  |        +--| (100)
+                           |  |        |  |  +--Potamonautes_dentatus
+                           |  |        |  +--| (95)
+                           |  |        |     |        +--Potamonautes_flavusjo
+                           |  |        |     |     +--| (95)
+                           |  |        |     |     |  |  +--Potamonautes_ngoyensis
+                           |  |        |     |     |  +--| (100)
+                           |  |        |     |     |     +--Potamonautes_ntendekaensis
+                           |  |        |     |  +--| (96)
+                           |  |        |     |  |  |  +--Potamonautes_mulanjeensis
+                           |  |        |     |  |  +--| (98)
+                           |  |        |     |  |     +--Potamonautes_mariepskoppie
+                           |  |        |     +--| (96)
+                           |  |        |        +--Potamonautes_mutareensis
+                           |  |     +--| (100)
+                           |  |     |  |     +--Potamonautes_brincki
+                           |  |     |  |  +--| (100)
+                           |  |     |  |  |  +--Potamonautes_tuerkayi
+                           |  |     |  +--| (97)
+                           |  |     |     |  +--Potamonautes_parvicorpus
+                           |  |     |     +--| (94)
+                           |  |     |        +--Potamonautes_parvispina
+                           |  |  +--| (100)
+                           |  |  |  |  +--Potamonautes_clarus
+                           |  |  |  +--| (99)
+                           |  |  |     +--Potamonautes_baziya
+                           |  +--| (81)
+                           |     +--Rotundopotamonautes_loveni
+                        +--| (54)
+                        |  +--Arcopotamonautes_bellarussus
+                     +--| (49)
+                     |  |     +--Erimetopus_brazzae
+                     |  |  +--| (100)
+                     |  |  |  +--Longipotamonautes_ballayi
+                     |  +--| (93)
+                     |     +----Occidensonautes_ecorssei
+                  +--| (68)
+                  |  |     +------Maritimonautes_calcaratus
+                  |  |  +--| (98)
+                  |  |  |  +--Maritimonautes_namuliensis
+                  |  +--| (100)
+                  |     |  +--Maritimonautes_obesus
+                  |     +--| (88)
+                  |        +--Maritimonautes_choloensis
+               +--| (93)
+               |  +--Nesonautes_margaritarius
+            +--| (98)
+            |  +--Potamonautes_principe
+         +--| (87)
+         |  |     +----Buea_asylos
+         |  |  +--| (96)
+         |  |  |  |        +--Magnaoras_floweri
+         |  |  |  |     +--| (98)
+         |  |  |  |     |  +--Magnaoras_monodi
+         |  |  |  |  +--| (99)
+         |  |  |  |  |  +--Magnaoras_tiko
+         |  |  |  +--| (100)
+         |  |  |     |  +--Sudanonautes_aubryi
+         |  |  |     +--| (100)
+         |  |  |        |     +--Sudanonautes_africanus
+         |  |  |        |  +--| (100)
+         |  |  |        |  |  +--Sudanonautes_chavanesii
+         |  |  |        +--| (100)
+         |  |  |           +--Sudanonautes_faradjensis
+         |  +--| (90)
+         |     |       +--Potamonemus_mambilorum
+         |     |    +--| (90)
+         |     |    |  +--------------------------------------------Gubernatoriana_gubernatoris
+         |     +----| (90)
+         |          +--Potamonemus_sachsi
+      +--| (78)
+      |  |           +--Liberonautes_chaperi
+      |  |        +--| (97)
+      |  |        |  +--Liberonautes_nanoides
+      |  |     +--| (100)
+      |  |     |  +--Liberonautes_latidactylus
+      |  |  +--| (100)
+      |  |  |  |     +--Supraguinea_lugbe
+      |  |  |  |  +--| (100)
+      |  |  |  |  |  +--Supraguinea_rubigimanus
+      |  |  |  +--| (89)
+      |  |  |     +--Supraguinea_nimba
+      |  +--| (94)
+      |     |     +--Louisea_edeaensis
+      |     |  +--| (97)
+      |     |  |  |     +--Louisea_cataracta
+      |     |  |  |  +--| (100)
+      |     |  |  |  |  +--Louisea_nkongsamba
+      |     |  |  +--| (84)
+      |     |  |     +--Louisea_yabassi
+      |     +--| (89)
+      |        +--Louisea_balssi
+   +--| (72)
+   |  +--------Nanhaipotamon_hongkongense
++--| (86)
+|  +----Hydrothelphusa_madagascariensis
+|
++--------------Hymenosoma_orbiculare
+|
++--------------Pinnixa_cylindrica
+
+
+Consensus tree in newick format: 
+
+((((((((((((((((Acanthothelphusa_lirrangensis:0.0110014796,Arcopotamonautes_suprasulcata:0.0090309182)98:0.0063884695,Arcopotamonautes_montivagus:0.0158930052)100:0.0302652048,Arcopotamonautes_platynotus:0.0764005698)100:0.0363322269,(((Acanthothelphusa_niloticus:0.0340660063,Acanthothelphusa_stanleyensis:0.0696827787)91:0.0094358963,Rotundopotamonautes_emini:0.1022318189)76:0.0105462412,((((((Platythelphusa_armata:0.0034763917,(Platythelphusa_denticulata:0.0011737062,Platythelphusa_maculata:0.0000022179)100:0.0023299325)99:0.0023108417,((Platythelphusa_conculcata:0.0023913924,Platythelphusa_immaculata:0.0098411230)100:0.0023762875,Platythelphusa_praelongata:0.0024072430)98:0.0011879775)98:0.0011702160,Platythelphusa_echinata:0.0111080283)71:0.0000022145,Platythelphusa_tuberculata:0.0059597381)100:0.0629438042,Platythelphusa_langi:0.0660166039)96:0.0223726328,(Platythelphusa_idjwiensis:0.0646087247,Rotundopotamonautes_subukia:0.0636688193)84:0.0147786650)47:0.0043969001)63:0.0080557000)73:0.0094554713,Rotundopotamonautes_kundudo:0.1251481955)57:0.0080534429,(((((((Potamonautes_anchietae:0.0286889591,Rotundopotamonautes_rukwanzi:0.0518116067)100:0.0258194062,((((((Potamonautes_barbarai:0.0000029896,Potamonautes_barnardi:0.0000029896)98:0.0006710997,Potamonautes_perlatus:0.0060194960)82:0.0013894613,Potamonautes_granularis:0.0179173041)99:0.0085260198,Potamonautes_karooensis:0.0043702479)100:0.0201234132,(Potamonautes_bayonianus:0.0232966976,(Potamonautes_unispinus:0.0099950056,Potamonautes_warreni:0.0085819647)100:0.0082467708)100:0.0141925930)88:0.0053958202,(Potamonautes_sidneyi:0.0023604468,Potamonautes_danielsi:0.0288624508)100:0.0328510468)46:0.0055073394)48:0.0099945661,(Potamonautes_lividus:0.0296666278,Potamonautes_isimangaliso:0.0269785273)81:0.0440173747)92:0.0042691899,(Potamonautes_dentatus:0.0294416958,(((Potamonautes_flavusjo:0.0377794105,(Potamonautes_ngoyensis:0.0113201710,Potamonautes_ntendekaensis:0.0309450846)100:0.0129861914)95:0.0067162610,(Potamonautes_mulanjeensis:0.0316970733,Potamonautes_mariepskoppie:0.0619937980)98:0.0043822371)96:0.0061257034,Potamonautes_mutareensis:0.0542576763)96:0.0118441662)95:0.0071043685)100:0.0303816006,((Potamonautes_brincki:0.0079594422,Potamonautes_tuerkayi:0.0139199188)100:0.0291541508,(Potamonautes_parvicorpus:0.0342072507,Potamonautes_parvispina:0.0443836025)94:0.0041471553)97:0.0114097513)100:0.0124506906,(Potamonautes_clarus:0.0451757765,Potamonautes_baziya:0.0273118270)99:0.0066282652)100:0.0178826934,Rotundopotamonautes_loveni:0.0812523254)81:0.0094427421)29:0.0036560221,Arcopotamonautes_bellarussus:0.0836053452)54:0.0045639731,((Erimetopus_brazzae:0.0268828166,Longipotamonautes_ballayi:0.0142618829)100:0.0741988126,Occidensonautes_ecorssei:0.1307886633)93:0.0305995087)49:0.0045892620,((Maritimonautes_calcaratus:0.1741998656,Maritimonautes_namuliensis:0.0447954230)98:0.0260853164,(Maritimonautes_obesus:0.0845075576,Maritimonautes_choloensis:0.0109655752)88:0.0098510825)100:0.0468263948)68:0.0109246723,Nesonautes_margaritarius:0.0852604529)93:0.0193697204,Potamonautes_principe:0.0563965377)98:0.0243790509,((Buea_asylos:0.1239784413,(((Magnaoras_floweri:0.0519118364,Magnaoras_monodi:0.0955463790)98:0.0104235584,Magnaoras_tiko:0.0934124717)99:0.0300279040,(Sudanonautes_aubryi:0.0656965532,((Sudanonautes_africanus:0.0037617029,Sudanonautes_chavanesii:0.0097534933)100:0.0045460192,Sudanonautes_faradjensis:0.0284611784)100:0.0430035595)100:0.0426154900)100:0.0312360542)96:0.0242814517,((Potamonemus_mambilorum:0.0000025357,Gubernatoriana_gubernatoris:1.0925289115)90:0.0571900798,Potamonemus_sachsi:0.0186870123)90:0.1404219255)90:0.0316842097)87:0.0160840500,((((Liberonautes_chaperi:0.0629191857,Liberonautes_nanoides:0.0191015109)97:0.0047604947,Liberonautes_latidactylus:0.0217375776)100:0.0551205198,((Supraguinea_lugbe:0.0042475447,Supraguinea_rubigimanus:0.0023875634)100:0.0649920735,Supraguinea_nimba:0.0709623584)89:0.0321949577)100:0.0603663411,((Louisea_edeaensis:0.0732194106,((Louisea_cataracta:0.0093461753,Louisea_nkongsamba:0.0048309412)100:0.0127520665,Louisea_yabassi:0.0109048957)84:0.0016283216)97:0.0199389994,Louisea_balssi:0.0407633556)89:0.0235598579)94:0.0259484799)78:0.0251626115,Nanhaipotamon_hongkongense:0.2165070276)72:0.0201607691,Hydrothelphusa_madagascariensis:0.1416765329)86:0.0558596323,Hymenosoma_orbiculare:0.3785492617,Pinnixa_cylindrica:0.3604423734);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 00:07:14 2027
+Total CPU time used: 215.368526 seconds (0h:3m:35s)
+Total wall-clock time used: 219.026547 seconds (0h:3m:39s)
+

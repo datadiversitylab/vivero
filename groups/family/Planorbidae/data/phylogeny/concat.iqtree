@@ -1,0 +1,653 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 125 taxa with 4 partitions and 3132 total sites (52.2416% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	61	296	177	88	132	132	16S.fasta
+   2	DNA	43	1666	462	236	1101	1101	28S.fasta
+   3	DNA	103	665	432	300	262	262	COI.fasta
+   4	DNA	57	505	441	325	100	100	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TVM+I+R2:16S.fasta,TIM3+F+I+R2:28S.fasta,TIM+F+I+G4:COI.fasta,TVM+F+I+R3:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TVM+I+R2          -2463.861    4943.722 + 3.05e-314    4944.223 + 3.23e-314    4973.244 + 1.48e-323
+   2  TIM3+F+I+R2       -7536.663   15093.326 + 3.05e-314   15093.459 + 3.23e-314   15147.508 + 1.48e-323
+   3  TIM+F+I+G4       -15143.456   30304.911 + 3.05e-314   30305.186 + 3.23e-314   30345.409 + 1.48e-323
+   4  TVM+F+I+R3        -8996.369   18018.738 + 3.05e-314   18019.479 + 3.23e-314   18073.657 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TVM+F+I+R2     0.4796  TVM{1.41918,3.96359,3.23968,1.13977}+F{0.302786,0.177247,0.229747,0.290219}+I{0.372056}+R2{0.525465,0.697313,0.102478,6.18264}
+   2  TIM3+F+I+R2    0.1935  TIM3{0.54508,1.21484,4.83193}+F{0.22216,0.260689,0.315774,0.201376}+I{0.447133}+R2{0.468967,0.836087,0.0839001,7.24556}
+   3  TIM+F+I+G4     2.2296  TIM{22.0063,9.13856,14.3016}+F{0.263738,0.134655,0.175263,0.426343}+I{0.314288}+G4{0.516712}
+   4  TVM+F+I+R3     2.3466  TVM{1.08137,1.82615,2.69617,0.841452}+F{0.168874,0.28254,0.295246,0.253339}+I{0.0781874}+R3{0.403441,0.149916,0.395606,1.03374,0.122766,4.32177}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -34099.0649 (s.e. 923.2152)
+Unconstrained log-likelihood (without tree): -16272.5855
+Number of free parameters (#branches + #model parameters): 289
+Akaike information criterion (AIC) score: 68776.1299
+Corrected Akaike information criterion (AICc) score: 68835.1095
+Bayesian information criterion (BIC) score: 70524.4143
+
+Marginal log-likelihood of the tree: -37610.7986
+Marginal Akaike information criterion (mAIC) score: 75799.5973
+
+Total tree length (sum of branch lengths): 10.8693
+Sum of internal branch lengths: 2.3971 (22.0536% of tree length)
+
+WARNING: 4 near-zero internal branches (<0.0003) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Mytilus_edulis' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+               +--Amerianna_carinata
+            +**| (24)
+            |  |              +--Ancylus_fluviatilis
+            |  |           +--| (100)
+            |  |           |  |        +--Ancylus_lapicidus
+            |  |           |  |     +--| (99)
+            |  |           |  |     |  +--Ancylus_scalariformis
+            |  |           |  |  +--| (100)
+            |  |           |  |  |  +--Ancylus_tapirulus
+            |  |           |  +--| (99)
+            |  |           |     |  +--Ancylus_benoitianus
+            |  |           |     +--| (100)
+            |  |           |        +--Ancylus_recurvus
+            |  |        +--| (52)
+            |  |        |  |     +--Ferrissia_californica
+            |  |        |  |  +--| (99)
+            |  |        |  |  |  |  +--Ferrissia_rivularis
+            |  |        |  |  |  +--| (98)
+            |  |        |  |  |     |  +--Rhodacmea_elatior
+            |  |        |  |  |     +--| (100)
+            |  |        |  |  |        +--Rhodacmea_filosa
+            |  |        |  +--| (54)
+            |  |        |     |  +--Laevapex_fuscus
+            |  |        |     +--| (99)
+            |  |        |        +--Hebetancylus_excentricus
+            |  |     +--| (53)
+            |  |     |  |     +--Uncancylus_bonariensis
+            |  |     |  |  +--| (100)
+            |  |     |  |  |  +--Uncancylus_concentricus
+            |  |     |  +--| (99)
+            |  |     |     +--Uncancylus_paulistanus
+            |  |  +--| (93)
+            |  |  |  +--Gundlachia_radiata
+            |  +--| (87)
+            |     |  +--Glyptophysa_gibbosa
+            |     +--| (100)
+            |        +--Glyptophysa_nasuta
+         +--| (64)
+         |  |                          +--Anisus_leucostoma
+         |  |                       +--| (100)
+         |  |                       |  +--Bathyomphalus_contortus
+         |  |                    +--| (100)
+         |  |                    |  +--Anisus_spirorbis
+         |  |                 +--| (98)
+         |  |                 |  +--Anisus_vortex
+         |  |              +--| (96)
+         |  |              |  |           +--Gyraulus_albus
+         |  |              |  |        +--| (96)
+         |  |              |  |        |  |  +--Gyraulus_acronicus
+         |  |              |  |        |  +--| (100)
+         |  |              |  |        |     +--Gyraulus_takhteevi
+         |  |              |  |     +--| (87)
+         |  |              |  |     |  |           +--Gyraulus_biwaensis
+         |  |              |  |     |  |        +--| (99)
+         |  |              |  |     |  |        |  +--Gyraulus_chinensis
+         |  |              |  |     |  |     +--| (97)
+         |  |              |  |     |  |     |  +--Gyraulus_huwaizahensis
+         |  |              |  |     |  |  +**| (87)
+         |  |              |  |     |  |  |  +--Gyraulus_luguhuensis
+         |  |              |  |     |  +--| (90)
+         |  |              |  |     |     +--Gyraulus_convexiusculus
+         |  |              |  |  +--| (86)
+         |  |              |  |  |  |  +--Gyraulus_costulatus
+         |  |              |  |  |  +--| (100)
+         |  |              |  |  |     +--Gyraulus_connollyi
+         |  |              |  +--| (92)
+         |  |              |     |     +**Gyraulus_parvus
+         |  |              |     |  +--| (82)
+         |  |              |     |  |  |  +--Gyraulus_deflectus
+         |  |              |     |  |  +--| (90)
+         |  |              |     |  |     +--Gyraulus_spirillus
+         |  |              |     +--| (84)
+         |  |              |        +--Gyraulus_circumstriatus
+         |  |           +--| (92)
+         |  |           |  |  +--Armiger_crista
+         |  |           |  +--| (86)
+         |  |           |     |  +--Gyraulus_rossmaessleri
+         |  |           |     +--| (85)
+         |  |           |        |  +--Afrogyrorbis_kigeziensis
+         |  |           |        +--| (85)
+         |  |           |           +--Gyraulus_riparius
+         |  |        +--| (100)
+         |  |        |  |        +--Choanomphalus_hyaliniiformis
+         |  |        |  |     +--| (100)
+         |  |        |  |     |  +--Choanomphalus_soritai
+         |  |        |  |  +--| (94)
+         |  |        |  |  |  |  +--Planorbis_planorbis
+         |  |        |  |  |  +--| (95)
+         |  |        |  |  |     +--Planorbis_carinatus
+         |  |        |  +--| (94)
+         |  |        |     |              +--Choanomphalus_maacki
+         |  |        |     |           +--| (93)
+         |  |        |     |           |  +--Choanomphalus_valvatoides
+         |  |        |     |        +--| (100)
+         |  |        |     |        |  +--Choanomphalus_incertus
+         |  |        |     |     +--| (39)
+         |  |        |     |     |  +--Choanomphalus_gerstfeldtianus
+         |  |        |     |  +--| (95)
+         |  |        |     |  |  +--Choanomphalus_microtrochus
+         |  |        |     +--| (95)
+         |  |        |        |     +--Choanomphalus_amauronius
+         |  |        |        |  +--| (53)
+         |  |        |        |  |  |        +--Choanomphalus_annuliformis
+         |  |        |        |  |  |     +--| (35)
+         |  |        |        |  |  |     |  +--Choanomphalus_anomphalus
+         |  |        |        |  |  |  +--| (53)
+         |  |        |        |  |  |  |  +--Choanomphalus_aorus
+         |  |        |        |  |  +--| (36)
+         |  |        |        |  |     +--Choanomphalus_korotnevi
+         |  |        |        +--| (96)
+         |  |        |           +--Choanomphalus_mongolicus
+         |  |     +--| (26)
+         |  |     |  |  +--Polypylis_hemisphaerula
+         |  |     |  +--| (100)
+         |  |     |     +--Segmentorbis_angustus
+         |  |  +--| (100)
+         |  |  |  |     +--Helicorbis_kozhovi
+         |  |  |  |  +--| (96)
+         |  |  |  |  |  +--Helicorbis_cantori
+         |  |  |  +--| (72)
+         |  |  |     |     +--Hippeutis_complanatus
+         |  |  |     |  +--| (100)
+         |  |  |     |  |  +--Segmentina_nitida
+         |  |  |     +--| (99)
+         |  |  |        +--Kolhymorbis_bogatovi
+         |  +--| (70)
+         |     |                                         +--Biomphalaria_alexandrina
+         |     |                                      +--| (99)
+         |     |                                      |  +--Biomphalaria_smithi
+         |     |                                   +--| (98)
+         |     |                                   |  |  +--Biomphalaria_choanomphala
+         |     |                                   |  +--| (100)
+         |     |                                   |     +--Biomphalaria_sudanica
+         |     |                                +--| (76)
+         |     |                                |  |  +**Biomphalaria_angulosa
+         |     |                                |  +--| (76)
+         |     |                                |     |  +--Biomphalaria_helophila
+         |     |                                |     +--| (83)
+         |     |                                |        +--Menetus_opercularis
+         |     |                             +--| (78)
+         |     |                             |  |  +--Biomphalaria_pfeifferi
+         |     |                             |  +--| (100)
+         |     |                             |     +--Biomphalaria_stanleyi
+         |     |                          +--| (78)
+         |     |                          |  +--Biomphalaria_camerunensis
+         |     |                       +--| (79)
+         |     |                       |  +--Biomphalaria_glabrata
+         |     |                    +--| (75)
+         |     |                    |  |              +**Biomphalaria_amazonica
+         |     |                    |  |           +--| (97)
+         |     |                    |  |           |  |  +--Biomphalaria_cousini
+         |     |                    |  |           |  +--| (96)
+         |     |                    |  |           |     +--Biomphalaria_orbignyi
+         |     |                    |  |        +--| (57)
+         |     |                    |  |        |  |  +--Biomphalaria_havanensis
+         |     |                    |  |        |  +--| (81)
+         |     |                    |  |        |     |  +**Biomphalaria_kuhniana
+         |     |                    |  |        |     +--| (99)
+         |     |                    |  |        |        +--Biomphalaria_straminea
+         |     |                    |  |     +--| (76)
+         |     |                    |  |     |  +--Biomphalaria_intermedia
+         |     |                    |  |  +--| (74)
+         |     |                    |  |  |  |  +--Biomphalaria_occidentalis
+         |     |                    |  |  |  +--| (97)
+         |     |                    |  |  |     +--Biomphalaria_tenagophila
+         |     |                    |  +--| (97)
+         |     |                    |     |  +--Biomphalaria_edisoni
+         |     |                    |     +--| (99)
+         |     |                    |        |  +--Biomphalaria_prona
+         |     |                    |        +--| (99)
+         |     |                    |           +--Biomphalaria_andecola
+         |     |                 +--| (86)
+         |     |                 |  |              +--Biomphalaria_aymara
+         |     |                 |  |           +--| (100)
+         |     |                 |  |           |  +**Biomphalaria_crequii
+         |     |                 |  |        +--| (100)
+         |     |                 |  |        |  +--Biomphalaria_costata
+         |     |                 |  |     +--| (100)
+         |     |                 |  |     |  +--Biomphalaria_oligoza
+         |     |                 |  |  +--| (100)
+         |     |                 |  |  |  +--Biomphalaria_peregrina
+         |     |                 |  +--| (72)
+         |     |                 |     +--Planorbula_armigera
+         |     |              +--| (92)
+         |     |              |  |  +--Biomphalaria_schrammi
+         |     |              |  +--| (82)
+         |     |              |     +--Helisoma_newberryi
+         |     |           +--| (97)
+         |     |           |  |  +--Helisoma_anceps
+         |     |           |  +--| (82)
+         |     |           |     |        +**Planorbella_duryi
+         |     |           |     |     +--| (100)
+         |     |           |     |     |  |  +--Pecosorbis_kansasensis
+         |     |           |     |     |  +**| (71)
+         |     |           |     |     |     +--Planorbella_tenuis
+         |     |           |     |  +--| (73)
+         |     |           |     |  |  +--Menetus_dilatatus
+         |     |           |     +--| (37)
+         |     |           |        |        +--Planorbella_trivolvis
+         |     |           |        |     +--| (100)
+         |     |           |        |     |  +--Planorbella_subcrenata
+         |     |           |        |  +--| (99)
+         |     |           |        |  |  |  +--Planorbella_campanulata
+         |     |           |        |  |  +--| (80)
+         |     |           |        |  |     |  +--Planorbella_oregonensis
+         |     |           |        |  |     +--| (100)
+         |     |           |        |  |        +--Planorbella_pilsbryi
+         |     |           |        +--| (56)
+         |     |           |           +--Promenetus_exacuous
+         |     |        +**| (48)
+         |     |        |  |  +--Acrorbis_petricola
+         |     |        |  +--| (97)
+         |     |        |     +--Antillorbis_nordestensis
+         |     |     +--| (54)
+         |     |     |  +--Bayardella_johni
+         |     |  +--| (40)
+         |     |  |  |  +--Planorbarius_corneus
+         |     |  |  +--| (100)
+         |     |  |     +--Planorbarius_metidjensis
+         |     +--| (66)
+         |        |     +--Kessneria_papillosa
+         |        |  +--| (91)
+         |        |  |  +--Leichhardtia_sisurnius
+         |        +--| (99)
+         |           |     +--Miratesta_celebensis
+         |           |  +--| (96)
+         |           |  |  +--Protancylus_adhaerens
+         |           +--| (99)
+         |              +--Protancylus_pileolus
+      +--| (92)
+      |  |  +--Camptoceras_hirasei
+      |  +--| (94)
+      |     +--Culmenella_prashadi
+   +--| (97)
+   |  |  +--Antillorbis_aeruginosus
+   |  +--| (98)
+   |     |     +--Drepanotrema_cimex
+   |     |  +--| (87)
+   |     |  |  +--Drepanotrema_lucidum
+   |     +--| (96)
+   |        |  +--Drepanotrema_depressissimum
+   |        +--| (100)
+   |           +--Drepanotrema_kermatoides
++--| (99)
+|  +--Aplysia_juliana
+|
++-----------------------------------------------------------Patelloida_pygmaea
+|
++------------------Mytilus_edulis
+
+Tree in newick format:
+
+((((((Amerianna_carinata:0.0725534039,(((((Ancylus_fluviatilis:0.0171308401,(((Ancylus_lapicidus:0.0028321912,Ancylus_scalariformis:0.0030208142)99:0.0016666369,Ancylus_tapirulus:0.0033170793)100:0.0104159859,(Ancylus_benoitianus:0.0041945884,Ancylus_recurvus:0.0271645752)100:0.0196929526)99:0.0021393737)100:0.0823009561,((Ferrissia_californica:0.0362072458,(Ferrissia_rivularis:0.0255981511,(Rhodacmea_elatior:0.0043891659,Rhodacmea_filosa:0.0053296211)100:0.0755383655)98:0.0127707671)99:0.0224247538,(Laevapex_fuscus:0.0578033622,Hebetancylus_excentricus:0.0365945402)99:0.0351487072)54:0.0268032687)52:0.0157491319,((Uncancylus_bonariensis:0.0035713119,Uncancylus_concentricus:0.0037536909)100:0.0088777128,Uncancylus_paulistanus:0.0171739684)99:0.0079557133)53:0.0234523664,Gundlachia_radiata:0.0154936888)93:0.0208668768,(Glyptophysa_gibbosa:0.0362555704,Glyptophysa_nasuta:0.0091063180)100:0.0618487680)87:0.0322595423)24:0.0000027632,(((((((((Anisus_leucostoma:0.0227596427,Bathyomphalus_contortus:0.0183697199)100:0.0160062658,Anisus_spirorbis:0.0410715961)100:0.0103396763,Anisus_vortex:0.0358951436)98:0.0139123001,((((Gyraulus_albus:0.0092421778,(Gyraulus_acronicus:0.0021286010,Gyraulus_takhteevi:0.0022946389)100:0.0234929737)96:0.0105556156,((((Gyraulus_biwaensis:0.0054810156,Gyraulus_chinensis:0.0046300680)99:0.0038540506,Gyraulus_huwaizahensis:0.0279026804)97:0.0031090198,Gyraulus_luguhuensis:0.0200718921)87:0.0002334335,Gyraulus_convexiusculus:0.0188053212)90:0.0112290978)87:0.0063480222,(Gyraulus_costulatus:0.0094269354,Gyraulus_connollyi:0.0114177501)100:0.0178213870)86:0.0144248933,((Gyraulus_parvus:0.0000028218,(Gyraulus_deflectus:0.0101721275,Gyraulus_spirillus:0.0396239211)90:0.0450663003)82:0.0090480401,Gyraulus_circumstriatus:0.0053749159)84:0.0339640697)92:0.0089010103)96:0.0201287213,(Armiger_crista:0.0478264214,(Gyraulus_rossmaessleri:0.0368394346,(Afrogyrorbis_kigeziensis:0.0788072025,Gyraulus_riparius:0.0511037706)85:0.0091704843)85:0.0147754746)86:0.0120652193)92:0.0251662506,(((Choanomphalus_hyaliniiformis:0.0089729471,Choanomphalus_soritai:0.0045841054)100:0.0209817509,(Planorbis_planorbis:0.0544646714,Planorbis_carinatus:0.0335843842)95:0.0305704929)94:0.0114673776,(((((Choanomphalus_maacki:0.0119918569,Choanomphalus_valvatoides:0.0354217282)93:0.0008191321,Choanomphalus_incertus:0.0196238222)100:0.0136360459,Choanomphalus_gerstfeldtianus:0.0203554761)39:0.0034053429,Choanomphalus_microtrochus:0.0230939628)95:0.0105546300,((Choanomphalus_amauronius:0.0109901248,(((Choanomphalus_annuliformis:0.0300579135,Choanomphalus_anomphalus:0.0103468485)35:0.0043735174,Choanomphalus_aorus:0.0133004070)53:0.0076355727,Choanomphalus_korotnevi:0.0183689085)36:0.0028383912)53:0.0072110581,Choanomphalus_mongolicus:0.0115779870)96:0.0136947850)95:0.0082890396)94:0.0232133383)100:0.0374747681,(Polypylis_hemisphaerula:0.0039965263,Segmentorbis_angustus:0.0104941710)100:0.0531496687)26:0.0009822722,((Helicorbis_kozhovi:0.0425394458,Helicorbis_cantori:0.0380736980)96:0.0153026208,((Hippeutis_complanatus:0.0097392529,Segmentina_nitida:0.0216004926)100:0.0326860552,Kolhymorbis_bogatovi:0.0425392137)99:0.0174702772)72:0.0138479965)100:0.0363136940,((((((((((((((Biomphalaria_alexandrina:0.0015263588,Biomphalaria_smithi:0.0005029903)99:0.0016176370,(Biomphalaria_choanomphala:0.0008608471,Biomphalaria_sudanica:0.0011341933)100:0.0016205289)98:0.0045466916,(Biomphalaria_angulosa:0.0000022751,(Biomphalaria_helophila:0.0684935655,Menetus_opercularis:0.0313368938)83:0.0160892909)76:0.0085032489)76:0.0039712641,(Biomphalaria_pfeifferi:0.0104028762,Biomphalaria_stanleyi:0.0039151856)100:0.0072066783)78:0.0040724367,Biomphalaria_camerunensis:0.0173843469)78:0.0036892920,Biomphalaria_glabrata:0.0153272711)79:0.0082367441,(((((Biomphalaria_amazonica:0.0000020550,(Biomphalaria_cousini:0.0007568932,Biomphalaria_orbignyi:0.0987663016)96:0.0052364114)97:0.0125529580,(Biomphalaria_havanensis:0.0325737014,(Biomphalaria_kuhniana:0.0000024545,Biomphalaria_straminea:0.0542326572)99:0.0027580282)81:0.0170160809)57:0.0018774861,Biomphalaria_intermedia:0.0203414783)76:0.0047596421,(Biomphalaria_occidentalis:0.0175275692,Biomphalaria_tenagophila:0.0009028169)97:0.0192894312)74:0.0023047470,(Biomphalaria_edisoni:0.0269526995,(Biomphalaria_prona:0.0188201987,Biomphalaria_andecola:0.0086368504)99:0.0176853909)99:0.0123122238)97:0.0038592784)75:0.0083936486,(((((Biomphalaria_aymara:0.0015668772,Biomphalaria_crequii:0.0000028054)100:0.0041437286,Biomphalaria_costata:0.0038036224)100:0.0034177761,Biomphalaria_oligoza:0.0112632184)100:0.0049483130,Biomphalaria_peregrina:0.0032453347)100:0.0250417371,Planorbula_armigera:0.0211192262)72:0.0053328360)86:0.0193568717,(Biomphalaria_schrammi:0.0301034645,Helisoma_newberryi:0.1037964255)82:0.0099682301)92:0.0079698522,(Helisoma_anceps:0.0340655032,(((Planorbella_duryi:0.0000023763,(Pecosorbis_kansasensis:0.0100400241,Planorbella_tenuis:0.0009022160)71:0.0000011852)100:0.0408718607,Menetus_dilatatus:0.0269125419)73:0.0070145891,(((Planorbella_trivolvis:0.0073020387,Planorbella_subcrenata:0.0031573653)100:0.0071916026,(Planorbella_campanulata:0.0130170205,(Planorbella_oregonensis:0.0022142860,Planorbella_pilsbryi:0.0054576832)100:0.0086611024)80:0.0026588313)99:0.0099119119,Promenetus_exacuous:0.0476200479)56:0.0080880586)37:0.0038024260)82:0.0154651640)97:0.0193963718,(Acrorbis_petricola:0.0666093109,Antillorbis_nordestensis:0.0646792095)97:0.0473802440)48:0.0000026109,Bayardella_johni:0.0493691257)54:0.0203925630,(Planorbarius_corneus:0.0122713727,Planorbarius_metidjensis:0.0548598838)100:0.0550876772)40:0.0085940612,((Kessneria_papillosa:0.0249393243,Leichhardtia_sisurnius:0.0434061574)91:0.0172043839,((Miratesta_celebensis:0.0328031955,Protancylus_adhaerens:0.0419352075)96:0.0090865916,Protancylus_pileolus:0.0265141145)99:0.0434836441)99:0.0736823376)66:0.0058286240)70:0.0150900035)64:0.0104731147,(Camptoceras_hirasei:0.0198553516,Culmenella_prashadi:0.0471198044)94:0.0133179129)92:0.0510155801,(Antillorbis_aeruginosus:0.0484773986,((Drepanotrema_cimex:0.0167526028,Drepanotrema_lucidum:0.0139190511)87:0.0007442789,(Drepanotrema_depressissimum:0.0055482694,Drepanotrema_kermatoides:0.0046902464)100:0.0517889916)96:0.0273128101)98:0.0588854248)97:0.1301838601,Aplysia_juliana:0.2174714305)99:0.2512211826,Patelloida_pygmaea:4.2135742984,Mytilus_edulis:1.3549650484);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -34099.523124
+Robinson-Foulds distance between ML tree and consensus tree: 8
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+            +--Amerianna_carinata
+         +--| (64)
+         |  |                 +--Ancylus_fluviatilis
+         |  |              +--| (100)
+         |  |              |  |        +--Ancylus_lapicidus
+         |  |              |  |     +--| (99)
+         |  |              |  |     |  +--Ancylus_scalariformis
+         |  |              |  |  +--| (100)
+         |  |              |  |  |  +--Ancylus_tapirulus
+         |  |              |  +--| (99)
+         |  |              |     |  +--Ancylus_benoitianus
+         |  |              |     +--| (100)
+         |  |              |        +--Ancylus_recurvus
+         |  |           +--| (52)
+         |  |           |  |     +--Ferrissia_californica
+         |  |           |  |  +--| (99)
+         |  |           |  |  |  |  +--Ferrissia_rivularis
+         |  |           |  |  |  +--| (98)
+         |  |           |  |  |     |  +--Rhodacmea_elatior
+         |  |           |  |  |     +--| (100)
+         |  |           |  |  |        +--Rhodacmea_filosa
+         |  |           |  +--| (54)
+         |  |           |     |  +--Laevapex_fuscus
+         |  |           |     +--| (99)
+         |  |           |        +--Hebetancylus_excentricus
+         |  |        +--| (53)
+         |  |        |  |     +--Uncancylus_bonariensis
+         |  |        |  |  +--| (100)
+         |  |        |  |  |  +--Uncancylus_concentricus
+         |  |        |  +--| (99)
+         |  |        |     +--Uncancylus_paulistanus
+         |  |     +--| (93)
+         |  |     |  +--Gundlachia_radiata
+         |  |  +--| (87)
+         |  |  |  |  +--Glyptophysa_gibbosa
+         |  |  |  +--| (100)
+         |  |  |     +--Glyptophysa_nasuta
+         |  +--| (29)
+         |     |                          +--Anisus_leucostoma
+         |     |                       +--| (100)
+         |     |                       |  +--Bathyomphalus_contortus
+         |     |                    +--| (100)
+         |     |                    |  +--Anisus_spirorbis
+         |     |                 +--| (98)
+         |     |                 |  +--Anisus_vortex
+         |     |              +--| (96)
+         |     |              |  |           +--Gyraulus_albus
+         |     |              |  |        +--| (96)
+         |     |              |  |        |  |  +--Gyraulus_acronicus
+         |     |              |  |        |  +--| (100)
+         |     |              |  |        |     +--Gyraulus_takhteevi
+         |     |              |  |     +--| (87)
+         |     |              |  |     |  |           +--Gyraulus_biwaensis
+         |     |              |  |     |  |        +--| (99)
+         |     |              |  |     |  |        |  +--Gyraulus_chinensis
+         |     |              |  |     |  |     +--| (97)
+         |     |              |  |     |  |     |  +--Gyraulus_huwaizahensis
+         |     |              |  |     |  |  +--| (87)
+         |     |              |  |     |  |  |  +--Gyraulus_luguhuensis
+         |     |              |  |     |  +--| (90)
+         |     |              |  |     |     +--Gyraulus_convexiusculus
+         |     |              |  |  +--| (86)
+         |     |              |  |  |  |  +--Gyraulus_costulatus
+         |     |              |  |  |  +--| (100)
+         |     |              |  |  |     +--Gyraulus_connollyi
+         |     |              |  +--| (92)
+         |     |              |     |     +--Gyraulus_parvus
+         |     |              |     |  +--| (82)
+         |     |              |     |  |  |  +--Gyraulus_deflectus
+         |     |              |     |  |  +--| (90)
+         |     |              |     |  |     +--Gyraulus_spirillus
+         |     |              |     +--| (84)
+         |     |              |        +--Gyraulus_circumstriatus
+         |     |           +--| (92)
+         |     |           |  |  +--Armiger_crista
+         |     |           |  +--| (86)
+         |     |           |     |  +--Gyraulus_rossmaessleri
+         |     |           |     +--| (85)
+         |     |           |        |  +--Afrogyrorbis_kigeziensis
+         |     |           |        +--| (85)
+         |     |           |           +--Gyraulus_riparius
+         |     |        +--| (100)
+         |     |        |  |        +--Choanomphalus_hyaliniiformis
+         |     |        |  |     +--| (100)
+         |     |        |  |     |  +--Choanomphalus_soritai
+         |     |        |  |  +--| (94)
+         |     |        |  |  |  |  +--Planorbis_planorbis
+         |     |        |  |  |  +--| (95)
+         |     |        |  |  |     +--Planorbis_carinatus
+         |     |        |  +--| (94)
+         |     |        |     |              +--Choanomphalus_maacki
+         |     |        |     |           +--| (93)
+         |     |        |     |           |  +--Choanomphalus_valvatoides
+         |     |        |     |        +--| (100)
+         |     |        |     |        |  +--Choanomphalus_incertus
+         |     |        |     |     +--| (54)
+         |     |        |     |     |  +--Choanomphalus_microtrochus
+         |     |        |     |  +--| (95)
+         |     |        |     |  |  +--Choanomphalus_gerstfeldtianus
+         |     |        |     +--| (95)
+         |     |        |        |     +--Choanomphalus_amauronius
+         |     |        |        |  +--| (53)
+         |     |        |        |  |  |     +--Choanomphalus_annuliformis
+         |     |        |        |  |  |  +--| (53)
+         |     |        |        |  |  |  |  |  +--Choanomphalus_anomphalus
+         |     |        |        |  |  |  |  +--| (65)
+         |     |        |        |  |  |  |     +--Choanomphalus_aorus
+         |     |        |        |  |  +--| (36)
+         |     |        |        |  |     +--Choanomphalus_korotnevi
+         |     |        |        +--| (96)
+         |     |        |           +--Choanomphalus_mongolicus
+         |     |     +--| (38)
+         |     |     |  |     +--Helicorbis_kozhovi
+         |     |     |  |  +--| (96)
+         |     |     |  |  |  +--Helicorbis_cantori
+         |     |     |  +--| (72)
+         |     |     |     |     +--Hippeutis_complanatus
+         |     |     |     |  +--| (100)
+         |     |     |     |  |  +--Segmentina_nitida
+         |     |     |     +--| (99)
+         |     |     |        +--Kolhymorbis_bogatovi
+         |     |  +--| (100)
+         |     |  |  |  +--Polypylis_hemisphaerula
+         |     |  |  +--| (100)
+         |     |  |     +--Segmentorbis_angustus
+         |     +--| (70)
+         |        |                                         +--Biomphalaria_alexandrina
+         |        |                                      +--| (99)
+         |        |                                      |  +--Biomphalaria_smithi
+         |        |                                   +--| (98)
+         |        |                                   |  |  +--Biomphalaria_choanomphala
+         |        |                                   |  +--| (100)
+         |        |                                   |     +--Biomphalaria_sudanica
+         |        |                                +--| (76)
+         |        |                                |  |  +--Biomphalaria_angulosa
+         |        |                                |  +--| (76)
+         |        |                                |     |  +--Biomphalaria_helophila
+         |        |                                |     +--| (83)
+         |        |                                |        +--Menetus_opercularis
+         |        |                             +--| (78)
+         |        |                             |  |  +--Biomphalaria_pfeifferi
+         |        |                             |  +--| (100)
+         |        |                             |     +--Biomphalaria_stanleyi
+         |        |                          +--| (78)
+         |        |                          |  +--Biomphalaria_camerunensis
+         |        |                       +--| (79)
+         |        |                       |  +--Biomphalaria_glabrata
+         |        |                    +--| (75)
+         |        |                    |  |              +--Biomphalaria_amazonica
+         |        |                    |  |           +--| (97)
+         |        |                    |  |           |  |  +--Biomphalaria_cousini
+         |        |                    |  |           |  +--| (96)
+         |        |                    |  |           |     +--Biomphalaria_orbignyi
+         |        |                    |  |        +--| (57)
+         |        |                    |  |        |  |  +--Biomphalaria_havanensis
+         |        |                    |  |        |  +--| (81)
+         |        |                    |  |        |     |  +--Biomphalaria_kuhniana
+         |        |                    |  |        |     +--| (99)
+         |        |                    |  |        |        +--Biomphalaria_straminea
+         |        |                    |  |     +--| (76)
+         |        |                    |  |     |  +--Biomphalaria_intermedia
+         |        |                    |  |  +--| (74)
+         |        |                    |  |  |  |  +--Biomphalaria_occidentalis
+         |        |                    |  |  |  +--| (97)
+         |        |                    |  |  |     +--Biomphalaria_tenagophila
+         |        |                    |  +--| (97)
+         |        |                    |     |  +--Biomphalaria_edisoni
+         |        |                    |     +--| (99)
+         |        |                    |        |  +--Biomphalaria_prona
+         |        |                    |        +--| (99)
+         |        |                    |           +--Biomphalaria_andecola
+         |        |                 +--| (86)
+         |        |                 |  |              +--Biomphalaria_aymara
+         |        |                 |  |           +--| (100)
+         |        |                 |  |           |  +--Biomphalaria_crequii
+         |        |                 |  |        +--| (100)
+         |        |                 |  |        |  +--Biomphalaria_costata
+         |        |                 |  |     +--| (100)
+         |        |                 |  |     |  +--Biomphalaria_oligoza
+         |        |                 |  |  +--| (100)
+         |        |                 |  |  |  +--Biomphalaria_peregrina
+         |        |                 |  +--| (72)
+         |        |                 |     +--Planorbula_armigera
+         |        |              +--| (92)
+         |        |              |  |  +--Biomphalaria_schrammi
+         |        |              |  +--| (82)
+         |        |              |     +--Helisoma_newberryi
+         |        |           +--| (97)
+         |        |           |  |  +--Helisoma_anceps
+         |        |           |  +--| (82)
+         |        |           |     |        +--Planorbella_duryi
+         |        |           |     |     +--| (100)
+         |        |           |     |     |  |  +--Pecosorbis_kansasensis
+         |        |           |     |     |  +--| (71)
+         |        |           |     |     |     +--Planorbella_tenuis
+         |        |           |     |  +--| (73)
+         |        |           |     |  |  +--Menetus_dilatatus
+         |        |           |     +--| (37)
+         |        |           |        |        +--Planorbella_trivolvis
+         |        |           |        |     +--| (100)
+         |        |           |        |     |  +--Planorbella_subcrenata
+         |        |           |        |  +--| (99)
+         |        |           |        |  |  |  +--Planorbella_campanulata
+         |        |           |        |  |  +--| (80)
+         |        |           |        |  |     |  +--Planorbella_oregonensis
+         |        |           |        |  |     +--| (100)
+         |        |           |        |  |        +--Planorbella_pilsbryi
+         |        |           |        +--| (56)
+         |        |           |           +--Promenetus_exacuous
+         |        |        +--| (48)
+         |        |        |  |  +--Acrorbis_petricola
+         |        |        |  +--| (97)
+         |        |        |     +--Antillorbis_nordestensis
+         |        |     +--| (54)
+         |        |     |  +--Bayardella_johni
+         |        |  +--| (40)
+         |        |  |  |  +--Planorbarius_corneus
+         |        |  |  +--| (100)
+         |        |  |     +--Planorbarius_metidjensis
+         |        +--| (66)
+         |           |     +--Kessneria_papillosa
+         |           |  +--| (91)
+         |           |  |  +--Leichhardtia_sisurnius
+         |           +--| (99)
+         |              |     +--Miratesta_celebensis
+         |              |  +--| (96)
+         |              |  |  +--Protancylus_adhaerens
+         |              +--| (99)
+         |                 +--Protancylus_pileolus
+      +--| (92)
+      |  |  +--Camptoceras_hirasei
+      |  +--| (94)
+      |     +--Culmenella_prashadi
+   +--| (97)
+   |  |  +--Antillorbis_aeruginosus
+   |  +--| (98)
+   |     |     +--Drepanotrema_cimex
+   |     |  +--| (87)
+   |     |  |  +--Drepanotrema_lucidum
+   |     +--| (96)
+   |        |  +--Drepanotrema_depressissimum
+   |        +--| (100)
+   |           +--Drepanotrema_kermatoides
++--| (99)
+|  +--Aplysia_juliana
+|
++-----------------------------------------------------------Patelloida_pygmaea
+|
++------------------Mytilus_edulis
+
+
+Consensus tree in newick format: 
+
+(((((Amerianna_carinata:0.0724969651,((((((Ancylus_fluviatilis:0.0172404580,(((Ancylus_lapicidus:0.0028247782,Ancylus_scalariformis:0.0030124292)99:0.0016600578,Ancylus_tapirulus:0.0033100388)100:0.0104133060,(Ancylus_benoitianus:0.0041794597,Ancylus_recurvus:0.0270144056)100:0.0195960401)99:0.0019812049)100:0.0820381471,((Ferrissia_californica:0.0361284029,(Ferrissia_rivularis:0.0255351786,(Rhodacmea_elatior:0.0044015292,Rhodacmea_filosa:0.0052894332)100:0.0752809247)98:0.0127307544)99:0.0223673764,(Laevapex_fuscus:0.0576301335,Hebetancylus_excentricus:0.0364732479)99:0.0350354041)54:0.0267360179)52:0.0157407838,((Uncancylus_bonariensis:0.0035603904,Uncancylus_concentricus:0.0037409765)100:0.0088582664,Uncancylus_paulistanus:0.0171041349)99:0.0079320268)53:0.0234394968,Gundlachia_radiata:0.0153811257)93:0.0206170228,(Glyptophysa_gibbosa:0.0362072781,Glyptophysa_nasuta:0.0090994282)100:0.0617999268)87:0.0322344051,(((((((((Anisus_leucostoma:0.0227253338,Bathyomphalus_contortus:0.0186120924)100:0.0156026882,Anisus_spirorbis:0.0409503450)100:0.0103495825,Anisus_vortex:0.0357523263)98:0.0138147675,((((Gyraulus_albus:0.0092238615,(Gyraulus_acronicus:0.0021241894,Gyraulus_takhteevi:0.0022851136)100:0.0234154320)96:0.0105252403,((((Gyraulus_biwaensis:0.0054633270,Gyraulus_chinensis:0.0046178505)99:0.0038437393,Gyraulus_huwaizahensis:0.0277966606)97:0.0031003025,Gyraulus_luguhuensis:0.0199998092)87:0.0002349955,Gyraulus_convexiusculus:0.0187568252)90:0.0111988113)87:0.0063715956,(Gyraulus_costulatus:0.0094068317,Gyraulus_connollyi:0.0113733690)100:0.0177016165)86:0.0144079718,((Gyraulus_parvus:0.0000028917,(Gyraulus_deflectus:0.0101572375,Gyraulus_spirillus:0.0395763301)90:0.0450101798)82:0.0090326767,Gyraulus_circumstriatus:0.0053585765)84:0.0338401254)92:0.0089014912)96:0.0200421234,(Armiger_crista:0.0477520414,(Gyraulus_rossmaessleri:0.0365940979,(Afrogyrorbis_kigeziensis:0.0785967800,Gyraulus_riparius:0.0508866748)85:0.0092259807)85:0.0147236523)86:0.0120394190)92:0.0249134219,(((Choanomphalus_hyaliniiformis:0.0088523059,Choanomphalus_soritai:0.0046612938)100:0.0208706946,(Planorbis_planorbis:0.0544296656,Planorbis_carinatus:0.0335285765)95:0.0309404411)94:0.0093090839,(((((Choanomphalus_maacki:0.0119759401,Choanomphalus_valvatoides:0.0350349255)93:0.0014891609,Choanomphalus_incertus:0.0186018237)100:0.0106871388,Choanomphalus_microtrochus:0.0209116430)54:0.0081301380,Choanomphalus_gerstfeldtianus:0.0183337818)95:0.0090326414,((Choanomphalus_amauronius:0.0116254280,((Choanomphalus_annuliformis:0.0294232579,(Choanomphalus_anomphalus:0.0130529672,Choanomphalus_aorus:0.0138030784)65:0.0033689901)53:0.0066616383,Choanomphalus_korotnevi:0.0185645055)36:0.0018200670)53:0.0062728121,Choanomphalus_mongolicus:0.0128428974)96:0.0118299707)95:0.0089876844)94:0.0245477263)100:0.0377029359,((Helicorbis_kozhovi:0.0425737516,Helicorbis_cantori:0.0379457972)96:0.0150815673,((Hippeutis_complanatus:0.0097136763,Segmentina_nitida:0.0215229433)100:0.0324170936,Kolhymorbis_bogatovi:0.0425192124)99:0.0173542463)72:0.0138765646)38:0.0001255152,(Polypylis_hemisphaerula:0.0039880280,Segmentorbis_angustus:0.0104806935)100:0.0530903768)100:0.0367591004,((((((((((((((Biomphalaria_alexandrina:0.0015218932,Biomphalaria_smithi:0.0005024375)99:0.0016147377,(Biomphalaria_choanomphala:0.0008588685,Biomphalaria_sudanica:0.0011309339)100:0.0016167661)98:0.0045348502,(Biomphalaria_angulosa:0.0000025664,(Biomphalaria_helophila:0.0683720054,Menetus_opercularis:0.0312983981)83:0.0160765068)76:0.0084717151)76:0.0039631640,(Biomphalaria_pfeifferi:0.0103780572,Biomphalaria_stanleyi:0.0039063335)100:0.0071898395)78:0.0040621784,Biomphalaria_camerunensis:0.0173400602)78:0.0036838064,Biomphalaria_glabrata:0.0152895107)79:0.0082141537,(((((Biomphalaria_amazonica:0.0000026487,(Biomphalaria_cousini:0.0007513725,Biomphalaria_orbignyi:0.0985628723)96:0.0052273051)97:0.0125200456,(Biomphalaria_havanensis:0.0325152887,(Biomphalaria_kuhniana:0.0000024683,Biomphalaria_straminea:0.0540843412)99:0.0027515119)81:0.0169734359)57:0.0018759976,Biomphalaria_intermedia:0.0202898205)76:0.0047448032,(Biomphalaria_occidentalis:0.0174812773,Biomphalaria_tenagophila:0.0009038198)97:0.0192425989)74:0.0022997522,(Biomphalaria_edisoni:0.0268990722,(Biomphalaria_prona:0.0187881194,Biomphalaria_andecola:0.0086231902)99:0.0176554631)99:0.0122954779)97:0.0038480745)75:0.0083735097,(((((Biomphalaria_aymara:0.0015638505,Biomphalaria_crequii:0.0038940750)100:0.0002035243,Biomphalaria_costata:0.0037859464)100:0.0034230355,Biomphalaria_oligoza:0.0112155446)100:0.0049349740,Biomphalaria_peregrina:0.0032428552)100:0.0249635116,Planorbula_armigera:0.0210471832)72:0.0053377705)86:0.0193146509,(Biomphalaria_schrammi:0.0299408915,Helisoma_newberryi:0.1034622197)82:0.0100068265)92:0.0079756617,(Helisoma_anceps:0.0339874592,(((Planorbella_duryi:0.0000021449,(Pecosorbis_kansasensis:0.0091336799,Planorbella_tenuis:0.0000050262)71:0.0008947022)100:0.0407924064,Menetus_dilatatus:0.0268360118)73:0.0069667102,(((Planorbella_trivolvis:0.0072841970,Planorbella_subcrenata:0.0031485046)100:0.0071800166,(Planorbella_campanulata:0.0129913576,(Planorbella_oregonensis:0.0022101412,Planorbella_pilsbryi:0.0054361206)100:0.0086316490)80:0.0026517908)99:0.0098798672,Promenetus_exacuous:0.0474504435)56:0.0080784037)37:0.0038072818)82:0.0154068551)97:0.0194721051,(Acrorbis_petricola:0.0661844100,Antillorbis_nordestensis:0.0645332971)97:0.0470023626)48:0.0000029428,Bayardella_johni:0.0490526860)54:0.0202292484,(Planorbarius_corneus:0.0122206633,Planorbarius_metidjensis:0.0548106434)100:0.0549473702)40:0.0085687545,((Kessneria_papillosa:0.0249000928,Leichhardtia_sisurnius:0.0432159676)91:0.0170705325,((Miratesta_celebensis:0.0326902391,Protancylus_adhaerens:0.0418192362)96:0.0090628058,Protancylus_pileolus:0.0264262994)99:0.0433860249)99:0.0734230576)66:0.0058524284)70:0.0150130613)29:0.0000027749)64:0.0103332794,(Camptoceras_hirasei:0.0198626888,Culmenella_prashadi:0.0468652218)94:0.0133471556)92:0.0510071899,(Antillorbis_aeruginosus:0.0484240743,((Drepanotrema_cimex:0.0167320172,Drepanotrema_lucidum:0.0139004537)87:0.0007430258,(Drepanotrema_depressissimum:0.0055412364,Drepanotrema_kermatoides:0.0046840444)100:0.0517235027)96:0.0272711659)98:0.0588799026)97:0.1298340760,Aplysia_juliana:0.2161004706)99:0.2503567383,Patelloida_pygmaea:4.2084055614,Mytilus_edulis:1.3533438867);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 23:44:19 2026
+Total CPU time used: 594.945408 seconds (0h:9m:54s)
+Total wall-clock time used: 604.9406419 seconds (0h:10m:4s)
+

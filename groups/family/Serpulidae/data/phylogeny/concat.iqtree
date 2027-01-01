@@ -1,0 +1,767 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 152 taxa with 6 partitions and 3803 total sites (44.6695% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	108	1536	799	557	791	791	18S.fasta
+   2	DNA	87	693	532	337	241	241	28S.fasta
+   3	DNA	51	381	306	284	77	77	COI.fasta
+   4	DNA	109	387	357	306	53	53	CYTB.fasta
+   5	DNA	43	371	198	134	226	226	H3.fasta
+   6	DNA	37	435	368	260	34	34	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: GTR+R4:18S.fasta,GTR+R3:28S.fasta,TPM2u+F+I+R4:COI.fasta,TPM3u+F+R6:CYTB.fasta,TIM2+F+I+G4:H3.fasta,TIM2+R3:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  GTR+R4           -18419.009   36862.017 + 3.01e-314   36862.222 + 3.23e-314   36926.060 + 1.48e-323
+   2  GTR+R3            -9106.516   18233.032 + 3.01e-314   18233.355 + 3.23e-314   18278.442 + 1.48e-323
+   3  TPM2u+F+I+R4     -10564.425   21154.851 + 3.01e-314   21155.842 + 3.23e-314   21206.107 + 1.48e-323
+   4  TPM3u+F+R6       -23822.466   47676.931 + 3.01e-314   47678.402 + 3.23e-314   47740.266 + 1.48e-323
+   5  TIM2+F+I+G4       -5008.464   10034.929 + 3.01e-314   10035.427 + 3.23e-314   10070.174 + 1.48e-323
+   6  TIM2+R3           -7437.266   14890.531 + 3.01e-314   14890.869 + 3.23e-314   14923.134 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  GTR+F+R4       0.0937  GTR{1.12583,2.07875,1.60736,0.76547,3.85859}+F{0.261591,0.215356,0.280191,0.242862}+R4{0.664925,0.119887,0.20791,1.55503,0.123875,4.46438,0.00329099,13.3559}
+   2  GTR+F+R3       0.1342  GTR{0.929737,1.65234,1.40642,0.561446,3.31709}+F{0.266323,0.227142,0.302755,0.20378}+R3{0.581784,0.254921,0.346245,1.46634,0.0719709,4.77941}
+   3  TPM2u+F+I+R4   3.3256  TPM2u{1.34243,7.29729}+F{0.204547,0.162943,0.268246,0.364264}+I{0.17144}+R4{0.32469,0.0818737,0.17915,0.429332,0.239023,1.84351,0.0856979,5.31941}
+   4  TPM3u+F+R6     3.0001  TPM3u{1.39273,5.34674}+F{0.198895,0.160971,0.232581,0.407554}+R6{0.210341,0.00863199,0.130555,0.092647,0.196922,0.318089,0.198125,0.851099,0.141418,1.80583,0.122638,4.07253}
+   5  TIM2+F+I+G4    0.3631  TIM2{3.81655,6.41314,13.0612}+F{0.259553,0.284905,0.27086,0.184682}+I{0.584332}+G4{1.07833}
+   6  TIM2+F+R3      2.3064  TIM2{1.29822,1.9394,1.54451}+F{0.268268,0.277431,0.236952,0.21735}+R3{0.580089,0.229129,0.280867,1.43699,0.139044,3.33335}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -74117.9107 (s.e. 1521.3501)
+Unconstrained log-likelihood (without tree): -21104.0265
+Number of free parameters (#branches + #model parameters): 377
+Akaike information criterion (AIC) score: 148989.8214
+Corrected Akaike information criterion (AICc) score: 149073.0366
+Bayesian information criterion (BIC) score: 151343.6380
+
+Marginal log-likelihood of the tree: -79328.5495
+Marginal Akaike information criterion (mAIC) score: 159411.0990
+
+Total tree length (sum of branch lengths): 30.5672
+Sum of internal branch lengths: 10.3478 (33.8525% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0003) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Capitella_teleta' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                             +----Amplicaria_spiculosa
+                          +--| (95)
+                          |  |      +----------------Eulaeospira_convexis
+                          |  |   +--| (99)
+                          |  |   |  +---Metalaeospira_tenuis
+                          |  +---| (100)
+                          |      |  +---Protolaeospira_capensis
+                          |      +--| (98)
+                          |         |  +--Protolaeospira_eximia
+                          |         +--| (100)
+                          |            +--Protula_pacifica
+                  +-------| (98)
+                  |       |                                +--Bushiella_abnormis
+                  |       |                             +--| (100)
+                  |       |                             |  +--Bushiella_quadrangularis
+                  |       |                          +--| (98)
+                  |       |                          |  |        +--Pileolaria_marginata
+                  |       |                          |  |     +--| (100)
+                  |       |                          |  |     |  +--Simplaria_potswaldi
+                  |       |                          |  |  +--| (100)
+                  |       |                          |  |  |  +---------Vinearia_koehleri
+                  |       |                          |  +--| (99)
+                  |       |                          |     +-------------Pileolaria_militaris
+                  |       |                       +--| (99)
+                  |       |                       |  +----Spirorbis_corallinae
+                  |       |                    +--| (100)
+                  |       |                    |  |  +--Spirorbis_rupestris
+                  |       |                    |  +--| (99)
+                  |       |                    |     +----Spirorbis_tridentatus
+                  |       |     +--------------| (100)
+                  |       |     |              |  +--Spirorbis_bifurcatus
+                  |       |     |              +--| (100)
+                  |       |     |                 +--Spirorbis_spirorbis
+                  |       |  +--| (97)
+                  |       |  |  |                      +----Circeis_armoricana
+                  |       |  |  +----------------------| (100)
+                  |       |  |                         |  +----Circeis_spirillum
+                  |       |  |                         +--| (94)
+                  |       |  |                            +-----Paradexiospira_vitrea
+                  |       +--| (91)
+                  |          |        +---Janua_heterostropha
+                  |          +--------| (100)
+                  |                   |     +--Neodexiospira_alveolata
+                  |                   |  +--| (100)
+                  |                   |  |  +--Neodexiospira_brasiliensis
+                  |                   +--| (99)
+                  |                      +------Neodexiospira_steueri
+               +--| (88)
+               |  |                    +--------Apomatus_globifer
+               |  |                 +--| (100)
+               |  |                 |  |  +--Apomatus_voightae
+               |  |                 |  +--| (100)
+               |  |                 |     +--Apomatus_nishii
+               |  |              +--| (83)
+               |  |              |  |        +---Paraprotis_dendrova
+               |  |              |  |     +--| (100)
+               |  |              |  |     |  +--Protula_bispiralis
+               |  |              |  |  +--| (100)
+               |  |              |  |  |  +----------Protula_tubularia
+               |  |              |  +--| (100)
+               |  |              |     +-------Turbocavus_secretus
+               |  |           +--| (81)
+               |  |           |  +--Bathyvermilia_eliasoni
+               |  |        +--| (96)
+               |  |        |  |  +--Chitinopoma_serrula
+               |  |        |  +--| (100)
+               |  |        |     +--Filogranula_stellata
+               |  |     +--| (92)
+               |  |     |  |  +---Josephella_marenzelleri
+               |  |     |  +--| (32)
+               |  |     |     +-----Paraprotis_pulchra
+               |  |  +--| (84)
+               |  |  |  |                 +--Filograna_implexa
+               |  |  |  |              +--| (100)
+               |  |  |  |              |  +--Protis_hydrothermica
+               |  |  |  |           +--| (94)
+               |  |  |  |           |  +--Protis_perneti
+               |  |  |  |        +--| (94)
+               |  |  |  |        |  +--Protis_melmackenzieae
+               |  |  |  |     +--| (83)
+               |  |  |  |     |  +--------Metavermilia_acanthophora
+               |  |  |  |  +--| (68)
+               |  |  |  |  |  |  +--Filogranella_elatensis
+               |  |  |  |  |  +--| (100)
+               |  |  |  |  |     |        +--Vermiliopsis_infundibulum
+               |  |  |  |  |     |     +--| (100)
+               |  |  |  |  |     |     |  +--Vermiliopsis_striaticeps
+               |  |  |  |  |     |  +--| (100)
+               |  |  |  |  |     |  |  +--Vermiliopsis_labiata
+               |  |  |  |  |     +--| (100)
+               |  |  |  |  |        +------Vermiliopsis_pygidialis
+               |  |  |  +--| (85)
+               |  |  |     |        +--Pseudovermilia_occidentalis
+               |  |  |     |     +--| (100)
+               |  |  |     |     |  +--Semivermilia_elliptica
+               |  |  |     |  +--| (95)
+               |  |  |     |  |  +--Rhodopsis_pusilla
+               |  |  |     +--| (74)
+               |  |  |        |  +----Janita_fimbriata
+               |  |  |        +--| (91)
+               |  |  |           +--Semivermilia_annehoggettae
+               |  +--| (91)
+               |     +-----Pomatostegus_stellatus
+            +--| (97)
+            |  |                                  +-------Protolaeospira_tricostalis
+            |  |                           +------| (100)
+            |  |                           |      +--Romanchella_quadricostalis
+            |  |                   +-------| (94)
+            |  |                   |       +-----Helicosiphon_biscoeensis
+            |  |                +--| (96)
+            |  |                |  |         +--------Protula_atypha
+            |  |                |  +---------| (100)
+            |  |                |            +--Protula_palliata
+            |  +----------------| (99)
+            |                   +---------------Sabella_spallanzanii
+         +--| (62)
+         |  +--Neovermilia_sphaeropomata
++--------| (100)
+|        |                              +--Crucigera_inconstans
+|        |                           +--| (89)
+|        |                           |  +--Floriprotis_sabiuraensis
+|        |                        +--| (88)
+|        |                        |  +--Serpula_concharum
+|        |                     +--| (97)
+|        |                     |  |     +--Crucigera_tricornis
+|        |                     |  |  +--| (93)
+|        |                     |  |  |  +--Serpula_vermicularis
+|        |                     |  +--| (80)
+|        |                     |     |  +--Serpula_jukesii
+|        |                     |     +--| (82)
+|        |                     |        +--Serpula_watsoni
+|        |                  +--| (73)
+|        |                  |  +--Crucigera_zygophora
+|        |               +--| (60)
+|        |               |  |  +--Serpula_columbiana
+|        |               |  +--| (95)
+|        |               |     +--Serpula_uschakovi
+|        |            +--| (83)
+|        |            |  +--Spiraserpula_iugoconvexa
+|        |         +--| (59)
+|        |         |  |                          +--Hydroides_amri
+|        |         |  |                       +--| (73)
+|        |         |  |                       |  |     +--Hydroides_brachyacantha
+|        |         |  |                       |  |  +--| (100)
+|        |         |  |                       |  |  |  +--Hydroides_deleoni
+|        |         |  |                       |  +--| (100)
+|        |         |  |                       |     |           +--Hydroides_dolabrus
+|        |         |  |                       |     |        +--| (100)
+|        |         |  |                       |     |        |  +--Hydroides_recurvispina
+|        |         |  |                       |     |     +--| (100)
+|        |         |  |                       |     |     |  +--Hydroides_panamensis
+|        |         |  |                       |     |  +--| (96)
+|        |         |  |                       |     |  |  |  +--Hydroides_sanctaecrucis
+|        |         |  |                       |     |  |  +--| (96)
+|        |         |  |                       |     |  |     +--Hydroides_dianthus
+|        |         |  |                       |     +--| (100)
+|        |         |  |                       |        +--Hydroides_gracilis
+|        |         |  |                    +--| (74)
+|        |         |  |                    |  |  +--Hydroides_crucigera
+|        |         |  |                    |  +--| (98)
+|        |         |  |                    |     +--Hydroides_dirampha
+|        |         |  |                 +--| (81)
+|        |         |  |                 |  +--Hydroides_parva
+|        |         |  |              +--| (100)
+|        |         |  |              |  |     +--Hydroides_basispinosa
+|        |         |  |              |  |  +--| (100)
+|        |         |  |              |  |  |  |  +--Hydroides_inornata
+|        |         |  |              |  |  |  +--| (100)
+|        |         |  |              |  |  |     +--Hydroides_operculata
+|        |         |  |              |  +--| (100)
+|        |         |  |              |     |  +--Hydroides_nigra
+|        |         |  |              |     +--| (100)
+|        |         |  |              |        +--Hydroides_pseudouncinata
+|        |         |  |           +--| (84)
+|        |         |  |           |  +--Hydroides_similis
+|        |         |  |        +--| (76)
+|        |         |  |        |  |                 +--Hydroides_minax
+|        |         |  |        |  |              +--| (96)
+|        |         |  |        |  |              |  +--Hydroides_recta
+|        |         |  |        |  |           +--| (97)
+|        |         |  |        |  |           |  |  +--Hydroides_trivesiculosa
+|        |         |  |        |  |           |  +--| (97)
+|        |         |  |        |  |           |     +--Hydroides_exaltata
+|        |         |  |        |  |        +--| (95)
+|        |         |  |        |  |        |  +--Hydroides_bulbosa
+|        |         |  |        |  |     +--| (95)
+|        |         |  |        |  |     |  +--Hydroides_bandaensis
+|        |         |  |        |  |  +--| (97)
+|        |         |  |        |  |  |  |     +--Hydroides_novaepommeraniae
+|        |         |  |        |  |  |  |  +--| (80)
+|        |         |  |        |  |  |  |  |  +--Hydroides_heterocera
+|        |         |  |        |  |  |  +--| (90)
+|        |         |  |        |  |  |     |  +--Hydroides_albiceps
+|        |         |  |        |  |  |     +**| (64)
+|        |         |  |        |  |  |        +--Hydroides_homoceros
+|        |         |  |        |  +--| (99)
+|        |         |  |        |     |     +--Hydroides_adamaformis
+|        |         |  |        |     |  +--| (100)
+|        |         |  |        |     |  |  +--Hydroides_ancorispina
+|        |         |  |        |     +--| (99)
+|        |         |  |        |        +--Hydroides_qiui
+|        |         |  |     +--| (70)
+|        |         |  |     |  |     +--Hydroides_ezoensis
+|        |         |  |     |  |  +--| (100)
+|        |         |  |     |  |  |  +--Hydroides_fusicola
+|        |         |  |     |  +--| (82)
+|        |         |  |     |     |  +--Hydroides_ochotereana
+|        |         |  |     |     +--| (99)
+|        |         |  |     |        +--Hydroides_trompi
+|        |         |  |  +--| (89)
+|        |         |  |  |  |  +--Hydroides_nikae
+|        |         |  |  |  +--| (87)
+|        |         |  |  |     |     +--Hydroides_tuberculata
+|        |         |  |  |     |  +--| (99)
+|        |         |  |  |     |  |  +--Hydroides_kimberleyensis
+|        |         |  |  |     +--| (92)
+|        |         |  |  |        |  +--Hydroides_externispina
+|        |         |  |  |        +--| (100)
+|        |         |  |  |           +--Hydroides_tambalagamensis
+|        |         |  +--| (69)
+|        |         |     |     +------Hydroides_elegans
+|        |         |     |  +--| (23)
+|        |         |     |  |  +-------Serpula_narconensis
+|        |         |     +--| (27)
+|        |         |        +--Hydroides_norvegica
+|        |     +---| (69)
+|        |     |   +--Serpula_vittata
+|        |  +--| (61)
+|        |  |  +--------Neovermilia_globula
+|        +--| (99)
+|           |          +--Ditrupa_arietina
+|           |       +--| (69)
+|           |       |  |  +----Pseudochitinopoma_occidentalis
+|           |       |  +--| (66)
+|           |       |     +----Pseudochitinopoma_pavimentata
+|           |    +--| (65)
+|           |    |  +---------Placostegus_tridentatus
+|           +----| (69)
+|                |             +--Ficopomatus_enigmaticus
+|                |        +----| (100)
+|                |        |    |  +-----Ficopomatus_miamiensis
+|                |        |    +--| (98)
+|                |        |       +------Marifugia_cavatica
+|                |     +--| (93)
+|                |     |  |        +**Galeolaria_caespitosa
+|                |     |  |    +---| (100)
+|                |     |  |    |   +**Galeolaria_gemineoa
+|                |     |  +----| (100)
+|                |     |       +--Galeolaria_hystrix
+|                |  +--| (83)
+|                |  |  |           +--Hyalopomatus_biformis
+|                |  |  |        +--| (100)
+|                |  |  |        |  +**Laminatubus_alvini
+|                |  |  |     +--| (100)
+|                |  |  |     |  |  +--Laminatubus_joycebrooksae
+|                |  |  |     |  +--| (100)
+|                |  |  |     |     +--Laminatubus_paulbrooksi
+|                |  |  |  +--| (87)
+|                |  |  |  |  |                    +--Spirobranchus_akitsushima
+|                |  |  |  |  |                 +--| (98)
+|                |  |  |  |  |                 |  |  +--Spirobranchus_kraussii
+|                |  |  |  |  |                 |  +--| (98)
+|                |  |  |  |  |                 |     +--Spirobranchus_sinuspersicus
+|                |  |  |  |  |              +--| (98)
+|                |  |  |  |  |              |  +--Spirobranchus_cariniferus
+|                |  |  |  |  |           +--| (98)
+|                |  |  |  |  |           |  +--Spirobranchus_coronatus
+|                |  |  |  |  |        +--| (72)
+|                |  |  |  |  |        |  |     +--Spirobranchus_lamarcki
+|                |  |  |  |  |        |  |  +--| (100)
+|                |  |  |  |  |        |  |  |  +--Spirobranchus_triqueter
+|                |  |  |  |  |        |  +--| (100)
+|                |  |  |  |  |        |     +--Spirobranchus_lima
+|                |  |  |  |  |     +--| (80)
+|                |  |  |  |  |     |  |     +--Spirobranchus_tetraceros
+|                |  |  |  |  |     |  |  +--| (97)
+|                |  |  |  |  |     |  |  |  +--Spirobranchus_dendropoma
+|                |  |  |  |  |     |  +--| (100)
+|                |  |  |  |  |     |     +--Spirobranchus_arabicus
+|                |  |  |  |  |  +--| (100)
+|                |  |  |  |  |  |  |  +--Spirobranchus_latiscapus
+|                |  |  |  |  |  |  +--| (97)
+|                |  |  |  |  |  |     +--Spirobranchus_taeniatus
+|                |  |  |  |  +--| (100)
+|                |  |  |  |     |  +--Spirobranchus_aloni
+|                |  |  |  |     +--| (100)
+|                |  |  |  |        |  +--Spirobranchus_corniculatus
+|                |  |  |  |        +--| (90)
+|                |  |  |  |           |     +--Spirobranchus_gardineri
+|                |  |  |  |           |  +--| (100)
+|                |  |  |  |           |  |  +--Spirobranchus_richardsmithi
+|                |  |  |  |           +--| (92)
+|                |  |  |  |              +--Spirobranchus_giganteus
+|                |  |  +--| (76)
+|                |  |     +--Pyrgopolon_ctenactis
+|                +--| (97)
+|                   |  +--Hyalopomatus_mironovi
+|                   +--| (100)
+|                      +---Hyalopomatus_nogueirai
+|
++-----------------------------Osedax_priapus
+|
++--------------------------------------Capitella_teleta
+
+Tree in newick format:
+
+(((((((Amplicaria_spiculosa:0.2220444661,((Eulaeospira_convexis:0.6627489702,Metalaeospira_tenuis:0.1523287353)99:0.0535688557,(Protolaeospira_capensis:0.1548310045,(Protolaeospira_eximia:0.0271402813,Protula_pacifica:0.0444741203)100:0.0682919950)98:0.0268969708)100:0.1632518334)95:0.0497939364,(((((((Bushiella_abnormis:0.1421083321,Bushiella_quadrangularis:0.0325013531)100:0.0607380138,(((Pileolaria_marginata:0.0502582844,Simplaria_potswaldi:0.0203227207)100:0.0509679227,Vinearia_koehleri:0.3895926106)100:0.0253777417,Pileolaria_militaris:0.5250036152)99:0.0730443130)98:0.0188056959,Spirorbis_corallinae:0.1936224418)99:0.1048005855,(Spirorbis_rupestris:0.0511106610,Spirorbis_tridentatus:0.2038534757)99:0.0129684756)100:0.0539087502,(Spirorbis_bifurcatus:0.0791150930,Spirorbis_spirorbis:0.1484261293)100:0.0585118031)100:0.5870361537,(Circeis_armoricana:0.2222691279,(Circeis_spirillum:0.2219945170,Paradexiospira_vitrea:0.2567065548)94:0.0572785400)100:0.8767832152)97:0.0843878396,(Janua_heterostropha:0.1859810957,((Neodexiospira_alveolata:0.0151466049,Neodexiospira_brasiliensis:0.0478360603)100:0.0398254679,Neodexiospira_steueri:0.2748667576)99:0.0623206864)100:0.3446552623)91:0.0331045389)98:0.3080367187,(((((((Apomatus_globifer:0.3558320234,(Apomatus_voightae:0.0877602428,Apomatus_nishii:0.0420595144)100:0.0641685751)100:0.1005199939,(((Paraprotis_dendrova:0.1581984139,Protula_bispiralis:0.0857186352)100:0.0901851733,Protula_tubularia:0.4124333887)100:0.0793352469,Turbocavus_secretus:0.3249127315)100:0.0373054831)83:0.0255529573,Bathyvermilia_eliasoni:0.0994885330)81:0.0185826375,(Chitinopoma_serrula:0.1070392682,Filogranula_stellata:0.0275075800)100:0.0762966968)96:0.0315379899,(Josephella_marenzelleri:0.1525355750,Paraprotis_pulchra:0.2305594949)32:0.0494889635)92:0.0311898351,((((((Filograna_implexa:0.0981432225,Protis_hydrothermica:0.1209024883)100:0.0953260864,Protis_perneti:0.1023085135)94:0.0442988461,Protis_melmackenzieae:0.0746918437)94:0.0240238514,Metavermilia_acanthophora:0.3609944929)83:0.0609861161,(Filogranella_elatensis:0.0919442494,(((Vermiliopsis_infundibulum:0.0379745531,Vermiliopsis_striaticeps:0.0779865448)100:0.0187755493,Vermiliopsis_labiata:0.0771815817)100:0.0258612453,Vermiliopsis_pygidialis:0.2739479816)100:0.0626036403)100:0.0629459016)68:0.0098724232,(((Pseudovermilia_occidentalis:0.0298630812,Semivermilia_elliptica:0.1335280863)100:0.0555301858,Rhodopsis_pusilla:0.1261965481)95:0.1422308608,(Janita_fimbriata:0.1944664373,Semivermilia_annehoggettae:0.1319161245)91:0.0556106873)74:0.0600561472)85:0.0264508590)84:0.0378982140,Pomatostegus_stellatus:0.2297094482)91:0.0379613818)88:0.0108237546,((((Protolaeospira_tricostalis:0.3068144492,Romanchella_quadricostalis:0.0613326726)100:0.2735092770,Helicosiphon_biscoeensis:0.2442996479)94:0.3146016617,(Protula_atypha:0.3614103945,Protula_palliata:0.1440136659)100:0.3805991393)96:0.0217054795,Sabella_spallanzanii:0.6172490383)99:0.6557372520)97:0.0735449966,Neovermilia_sphaeropomata:0.1319230030)62:0.0065577256,((((((((((Crucigera_inconstans:0.0724061803,Floriprotis_sabiuraensis:0.0352170870)89:0.0143504329,Serpula_concharum:0.0925498955)88:0.0211839024,((Crucigera_tricornis:0.0897870044,Serpula_vermicularis:0.0691975368)93:0.0204272578,(Serpula_jukesii:0.0661559289,Serpula_watsoni:0.0814435625)82:0.0120856420)80:0.0102399089)97:0.0276893480,Crucigera_zygophora:0.1107922045)73:0.0314879499,(Serpula_columbiana:0.0650672056,Serpula_uschakovi:0.0663180675)95:0.0326541505)60:0.0158951855,Spiraserpula_iugoconvexa:0.1130471169)83:0.0973200589,(((((((((Hydroides_amri:0.0575920532,((Hydroides_brachyacantha:0.0318022945,Hydroides_deleoni:0.0106618332)100:0.0226612482,((((Hydroides_dolabrus:0.0005580157,Hydroides_recurvispina:0.0015311909)100:0.0137144667,Hydroides_panamensis:0.0179584035)100:0.0151629045,(Hydroides_sanctaecrucis:0.0235099863,Hydroides_dianthus:0.0496500860)96:0.0108302647)96:0.0015746759,Hydroides_gracilis:0.0373144572)100:0.0200161907)100:0.0133640725)73:0.0033274471,(Hydroides_crucigera:0.0355174051,Hydroides_dirampha:0.0502828262)98:0.0328341421)74:0.0052786996,Hydroides_parva:0.0594434185)81:0.0112870309,((Hydroides_basispinosa:0.0254440396,(Hydroides_inornata:0.0042182340,Hydroides_operculata:0.0150074375)100:0.0173124525)100:0.0306864802,(Hydroides_nigra:0.0351093295,Hydroides_pseudouncinata:0.0343989927)100:0.0239951725)100:0.0213863189)100:0.0286252117,Hydroides_similis:0.1073288584)84:0.0113134009,((((((Hydroides_minax:0.0311145147,Hydroides_recta:0.0585183296)96:0.0070156067,(Hydroides_trivesiculosa:0.0561681566,Hydroides_exaltata:0.0483149137)97:0.0248548340)97:0.0098327835,Hydroides_bulbosa:0.0582040254)95:0.0037732838,Hydroides_bandaensis:0.0536660344)95:0.0108348987,((Hydroides_novaepommeraniae:0.0535875851,Hydroides_heterocera:0.0357087428)80:0.0064413217,(Hydroides_albiceps:0.0718018120,Hydroides_homoceros:0.1490015644)64:0.0000026603)90:0.0073628748)97:0.0093825085,((Hydroides_adamaformis:0.0244184856,Hydroides_ancorispina:0.0043459683)100:0.0145343583,Hydroides_qiui:0.0531026418)99:0.0174710081)99:0.0289836636)76:0.0116041531,((Hydroides_ezoensis:0.0093637721,Hydroides_fusicola:0.0399602844)100:0.0677695307,(Hydroides_ochotereana:0.1325320725,Hydroides_trompi:0.0438131322)99:0.0214830537)82:0.0122109100)70:0.0090569996,(Hydroides_nikae:0.0531801476,((Hydroides_tuberculata:0.0198289763,Hydroides_kimberleyensis:0.0327498818)99:0.0604403298,(Hydroides_externispina:0.0398351331,Hydroides_tambalagamensis:0.0420756987)100:0.0199343865)92:0.0096235329)87:0.0087429137)89:0.0276898710,((Hydroides_elegans:0.2661302126,Serpula_narconensis:0.3311316612)23:0.0200603384,Hydroides_norvegica:0.1336638356)27:0.0902970822)69:0.1403152724)59:0.0221980167,Serpula_vittata:0.1412451582)69:0.1498936473,Neovermilia_globula:0.3696036875)61:0.0567140583,(((Ditrupa_arietina:0.1385927230,(Pseudochitinopoma_occidentalis:0.2140643048,Pseudochitinopoma_pavimentata:0.1985549803)66:0.0478910928)69:0.0657776044,Placostegus_tridentatus:0.3826442595)65:0.0222127585,((((Ficopomatus_enigmaticus:0.1208328624,(Ficopomatus_miamiensis:0.2540007452,Marifugia_cavatica:0.2823820882)98:0.0605477088)100:0.2076918978,((Galeolaria_caespitosa:0.0000021496,Galeolaria_gemineoa:0.0000027834)100:0.1716161809,Galeolaria_hystrix:0.1425156475)100:0.2111895914)93:0.0603836954,((((Hyalopomatus_biformis:0.0300711392,Laminatubus_alvini:0.0000026211)100:0.0696411186,(Laminatubus_joycebrooksae:0.0073651673,Laminatubus_paulbrooksi:0.0157896387)100:0.0814935781)100:0.1468172360,(((((((Spirobranchus_akitsushima:0.0363709965,(Spirobranchus_kraussii:0.0585292714,Spirobranchus_sinuspersicus:0.0884832128)98:0.0237103358)98:0.0431435190,Spirobranchus_cariniferus:0.0659947987)98:0.0455262168,Spirobranchus_coronatus:0.1125041842)98:0.0471662485,((Spirobranchus_lamarcki:0.0277841520,Spirobranchus_triqueter:0.0045832726)100:0.0181315104,Spirobranchus_lima:0.0025096917)100:0.0847216208)72:0.0039077385,((Spirobranchus_tetraceros:0.0182612358,Spirobranchus_dendropoma:0.0802902990)97:0.0382423665,Spirobranchus_arabicus:0.0544118932)100:0.0583275866)80:0.0151532229,(Spirobranchus_latiscapus:0.0685407956,Spirobranchus_taeniatus:0.1197508661)97:0.0269161271)100:0.0445689803,(Spirobranchus_aloni:0.0707526817,(Spirobranchus_corniculatus:0.0443654277,((Spirobranchus_gardineri:0.0143220270,Spirobranchus_richardsmithi:0.0484969666)100:0.0220984769,Spirobranchus_giganteus:0.0544737340)92:0.0167028503)90:0.0047445894)100:0.0599857197)100:0.0613344745)87:0.0284099662,Pyrgopolon_ctenactis:0.1430966528)76:0.0100483318)83:0.0488508012,(Hyalopomatus_mironovi:0.1168561368,Hyalopomatus_nogueirai:0.1776974842)100:0.1426148401)97:0.0510990961)69:0.2189891649)99:0.0802880983)100:0.3681931350,Osedax_priapus:1.1365408945,Capitella_teleta:1.4669030658);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -74118.215272
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                             +----Amplicaria_spiculosa
+                          +--| (95)
+                          |  |      +----------------Eulaeospira_convexis
+                          |  |   +--| (99)
+                          |  |   |  +---Metalaeospira_tenuis
+                          |  +---| (100)
+                          |      |  +---Protolaeospira_capensis
+                          |      +--| (98)
+                          |         |  +--Protolaeospira_eximia
+                          |         +--| (100)
+                          |            +--Protula_pacifica
+                  +-------| (98)
+                  |       |                                +--Bushiella_abnormis
+                  |       |                             +--| (100)
+                  |       |                             |  +--Bushiella_quadrangularis
+                  |       |                          +--| (98)
+                  |       |                          |  |        +--Pileolaria_marginata
+                  |       |                          |  |     +--| (100)
+                  |       |                          |  |     |  +--Simplaria_potswaldi
+                  |       |                          |  |  +--| (100)
+                  |       |                          |  |  |  +---------Vinearia_koehleri
+                  |       |                          |  +--| (99)
+                  |       |                          |     +-------------Pileolaria_militaris
+                  |       |                       +--| (99)
+                  |       |                       |  +----Spirorbis_corallinae
+                  |       |                    +--| (100)
+                  |       |                    |  |  +--Spirorbis_rupestris
+                  |       |                    |  +--| (99)
+                  |       |                    |     +----Spirorbis_tridentatus
+                  |       |     +--------------| (100)
+                  |       |     |              |  +--Spirorbis_bifurcatus
+                  |       |     |              +--| (100)
+                  |       |     |                 +--Spirorbis_spirorbis
+                  |       |  +--| (97)
+                  |       |  |  |                      +----Circeis_armoricana
+                  |       |  |  +----------------------| (100)
+                  |       |  |                         |  +----Circeis_spirillum
+                  |       |  |                         +--| (94)
+                  |       |  |                            +-----Paradexiospira_vitrea
+                  |       +--| (91)
+                  |          |        +---Janua_heterostropha
+                  |          +--------| (100)
+                  |                   |     +--Neodexiospira_alveolata
+                  |                   |  +--| (100)
+                  |                   |  |  +--Neodexiospira_brasiliensis
+                  |                   +--| (99)
+                  |                      +------Neodexiospira_steueri
+               +--| (88)
+               |  |                       +--------Apomatus_globifer
+               |  |                    +--| (100)
+               |  |                    |  |  +--Apomatus_voightae
+               |  |                    |  +--| (100)
+               |  |                    |     +--Apomatus_nishii
+               |  |                 +--| (83)
+               |  |                 |  |        +---Paraprotis_dendrova
+               |  |                 |  |     +--| (100)
+               |  |                 |  |     |  +--Protula_bispiralis
+               |  |                 |  |  +--| (100)
+               |  |                 |  |  |  +---------Protula_tubularia
+               |  |                 |  +--| (100)
+               |  |                 |     +-------Turbocavus_secretus
+               |  |              +--| (81)
+               |  |              |  +--Bathyvermilia_eliasoni
+               |  |           +--| (96)
+               |  |           |  |  +--Chitinopoma_serrula
+               |  |           |  +--| (100)
+               |  |           |     +--Filogranula_stellata
+               |  |        +--| (62)
+               |  |        |  +-----Paraprotis_pulchra
+               |  |     +--| (92)
+               |  |     |  +----Josephella_marenzelleri
+               |  |  +--| (84)
+               |  |  |  |                 +--Filograna_implexa
+               |  |  |  |              +--| (100)
+               |  |  |  |              |  +--Protis_hydrothermica
+               |  |  |  |           +--| (94)
+               |  |  |  |           |  +--Protis_perneti
+               |  |  |  |        +--| (94)
+               |  |  |  |        |  +--Protis_melmackenzieae
+               |  |  |  |     +--| (83)
+               |  |  |  |     |  +--------Metavermilia_acanthophora
+               |  |  |  |  +--| (68)
+               |  |  |  |  |  |  +--Filogranella_elatensis
+               |  |  |  |  |  +--| (100)
+               |  |  |  |  |     |        +--Vermiliopsis_infundibulum
+               |  |  |  |  |     |     +--| (100)
+               |  |  |  |  |     |     |  +--Vermiliopsis_striaticeps
+               |  |  |  |  |     |  +--| (100)
+               |  |  |  |  |     |  |  +--Vermiliopsis_labiata
+               |  |  |  |  |     +--| (100)
+               |  |  |  |  |        +------Vermiliopsis_pygidialis
+               |  |  |  +--| (85)
+               |  |  |     |        +--Pseudovermilia_occidentalis
+               |  |  |     |     +--| (100)
+               |  |  |     |     |  +--Semivermilia_elliptica
+               |  |  |     |  +--| (95)
+               |  |  |     |  |  +--Rhodopsis_pusilla
+               |  |  |     +--| (74)
+               |  |  |        |  +----Janita_fimbriata
+               |  |  |        +--| (91)
+               |  |  |           +--Semivermilia_annehoggettae
+               |  +--| (91)
+               |     +-----Pomatostegus_stellatus
+            +--| (97)
+            |  |                                  +-------Protolaeospira_tricostalis
+            |  |                           +------| (100)
+            |  |                           |      +--Romanchella_quadricostalis
+            |  |                   +-------| (94)
+            |  |                   |       +-----Helicosiphon_biscoeensis
+            |  |                +--| (96)
+            |  |                |  |         +--------Protula_atypha
+            |  |                |  +---------| (100)
+            |  |                |            +--Protula_palliata
+            |  +----------------| (99)
+            |                   +---------------Sabella_spallanzanii
+         +--| (62)
+         |  +--Neovermilia_sphaeropomata
++--------| (100)
+|        |                             +--Crucigera_inconstans
+|        |                          +--| (89)
+|        |                          |  +--Floriprotis_sabiuraensis
+|        |                       +--| (88)
+|        |                       |  +--Serpula_concharum
+|        |                    +--| (97)
+|        |                    |  |     +--Crucigera_tricornis
+|        |                    |  |  +--| (93)
+|        |                    |  |  |  +--Serpula_vermicularis
+|        |                    |  +--| (80)
+|        |                    |     |  +--Serpula_jukesii
+|        |                    |     +--| (82)
+|        |                    |        +--Serpula_watsoni
+|        |                 +--| (73)
+|        |                 |  +--Crucigera_zygophora
+|        |              +--| (60)
+|        |              |  |  +--Serpula_columbiana
+|        |              |  +--| (95)
+|        |              |     +--Serpula_uschakovi
+|        |           +--| (83)
+|        |           |  +--Spiraserpula_iugoconvexa
+|        |        +--| (59)
+|        |        |  |                             +--Hydroides_amri
+|        |        |  |                          +--| (73)
+|        |        |  |                          |  |     +--Hydroides_brachyacantha
+|        |        |  |                          |  |  +--| (100)
+|        |        |  |                          |  |  |  +--Hydroides_deleoni
+|        |        |  |                          |  +--| (100)
+|        |        |  |                          |     |           +--Hydroides_dolabrus
+|        |        |  |                          |     |        +--| (100)
+|        |        |  |                          |     |        |  +--Hydroides_recurvispina
+|        |        |  |                          |     |     +--| (100)
+|        |        |  |                          |     |     |  +--Hydroides_panamensis
+|        |        |  |                          |     |  +--| (96)
+|        |        |  |                          |     |  |  |  +--Hydroides_sanctaecrucis
+|        |        |  |                          |     |  |  +--| (96)
+|        |        |  |                          |     |  |     +--Hydroides_dianthus
+|        |        |  |                          |     +--| (100)
+|        |        |  |                          |        +--Hydroides_gracilis
+|        |        |  |                       +--| (74)
+|        |        |  |                       |  |  +--Hydroides_crucigera
+|        |        |  |                       |  +--| (98)
+|        |        |  |                       |     +--Hydroides_dirampha
+|        |        |  |                    +--| (81)
+|        |        |  |                    |  +--Hydroides_parva
+|        |        |  |                 +--| (100)
+|        |        |  |                 |  |     +--Hydroides_basispinosa
+|        |        |  |                 |  |  +--| (100)
+|        |        |  |                 |  |  |  |  +--Hydroides_inornata
+|        |        |  |                 |  |  |  +--| (100)
+|        |        |  |                 |  |  |     +--Hydroides_operculata
+|        |        |  |                 |  +--| (100)
+|        |        |  |                 |     |  +--Hydroides_nigra
+|        |        |  |                 |     +--| (100)
+|        |        |  |                 |        +--Hydroides_pseudouncinata
+|        |        |  |              +--| (84)
+|        |        |  |              |  +--Hydroides_similis
+|        |        |  |           +--| (76)
+|        |        |  |           |  |                 +--Hydroides_minax
+|        |        |  |           |  |              +--| (96)
+|        |        |  |           |  |              |  +--Hydroides_recta
+|        |        |  |           |  |           +--| (97)
+|        |        |  |           |  |           |  |  +--Hydroides_trivesiculosa
+|        |        |  |           |  |           |  +--| (97)
+|        |        |  |           |  |           |     +--Hydroides_exaltata
+|        |        |  |           |  |        +--| (95)
+|        |        |  |           |  |        |  +--Hydroides_bulbosa
+|        |        |  |           |  |     +--| (95)
+|        |        |  |           |  |     |  +--Hydroides_bandaensis
+|        |        |  |           |  |  +--| (97)
+|        |        |  |           |  |  |  |     +--Hydroides_novaepommeraniae
+|        |        |  |           |  |  |  |  +--| (80)
+|        |        |  |           |  |  |  |  |  +--Hydroides_heterocera
+|        |        |  |           |  |  |  +--| (90)
+|        |        |  |           |  |  |     |  +--Hydroides_albiceps
+|        |        |  |           |  |  |     +--| (64)
+|        |        |  |           |  |  |        +--Hydroides_homoceros
+|        |        |  |           |  +--| (99)
+|        |        |  |           |     |     +--Hydroides_adamaformis
+|        |        |  |           |     |  +--| (100)
+|        |        |  |           |     |  |  +--Hydroides_ancorispina
+|        |        |  |           |     +--| (99)
+|        |        |  |           |        +--Hydroides_qiui
+|        |        |  |        +--| (70)
+|        |        |  |        |  |     +--Hydroides_ezoensis
+|        |        |  |        |  |  +--| (100)
+|        |        |  |        |  |  |  +--Hydroides_fusicola
+|        |        |  |        |  +--| (82)
+|        |        |  |        |     |  +--Hydroides_ochotereana
+|        |        |  |        |     +--| (99)
+|        |        |  |        |        +--Hydroides_trompi
+|        |        |  |     +--| (89)
+|        |        |  |     |  |  +--Hydroides_nikae
+|        |        |  |     |  +--| (87)
+|        |        |  |     |     |     +--Hydroides_tuberculata
+|        |        |  |     |     |  +--| (99)
+|        |        |  |     |     |  |  +--Hydroides_kimberleyensis
+|        |        |  |     |     +--| (92)
+|        |        |  |     |        |  +--Hydroides_externispina
+|        |        |  |     |        +--| (100)
+|        |        |  |     |           +--Hydroides_tambalagamensis
+|        |        |  |  +--| (68)
+|        |        |  |  |  |  +------Hydroides_elegans
+|        |        |  |  |  +--| (76)
+|        |        |  |  |     +--Hydroides_norvegica
+|        |        |  +--| (69)
+|        |        |     +--------Serpula_narconensis
+|        |     +--| (69)
+|        |     |  +--Serpula_vittata
+|        |  +--| (61)
+|        |  |  +--------Neovermilia_globula
+|        +--| (99)
+|           |          +--Ditrupa_arietina
+|           |       +--| (69)
+|           |       |  |  +----Pseudochitinopoma_occidentalis
+|           |       |  +--| (66)
+|           |       |     +----Pseudochitinopoma_pavimentata
+|           |    +--| (65)
+|           |    |  +---------Placostegus_tridentatus
+|           +----| (69)
+|                |             +--Ficopomatus_enigmaticus
+|                |        +----| (100)
+|                |        |    |  +-----Ficopomatus_miamiensis
+|                |        |    +--| (98)
+|                |        |       +------Marifugia_cavatica
+|                |     +--| (93)
+|                |     |  |        +--Galeolaria_caespitosa
+|                |     |  |    +---| (100)
+|                |     |  |    |   +--Galeolaria_gemineoa
+|                |     |  +----| (100)
+|                |     |       +--Galeolaria_hystrix
+|                |  +--| (83)
+|                |  |  |           +--Hyalopomatus_biformis
+|                |  |  |        +--| (100)
+|                |  |  |        |  +--Laminatubus_alvini
+|                |  |  |     +--| (100)
+|                |  |  |     |  |  +--Laminatubus_joycebrooksae
+|                |  |  |     |  +--| (100)
+|                |  |  |     |     +--Laminatubus_paulbrooksi
+|                |  |  |  +--| (87)
+|                |  |  |  |  |                    +--Spirobranchus_akitsushima
+|                |  |  |  |  |                 +--| (98)
+|                |  |  |  |  |                 |  |  +--Spirobranchus_kraussii
+|                |  |  |  |  |                 |  +--| (98)
+|                |  |  |  |  |                 |     +--Spirobranchus_sinuspersicus
+|                |  |  |  |  |              +--| (98)
+|                |  |  |  |  |              |  +--Spirobranchus_cariniferus
+|                |  |  |  |  |           +--| (98)
+|                |  |  |  |  |           |  +--Spirobranchus_coronatus
+|                |  |  |  |  |        +--| (72)
+|                |  |  |  |  |        |  |     +--Spirobranchus_lamarcki
+|                |  |  |  |  |        |  |  +--| (100)
+|                |  |  |  |  |        |  |  |  +--Spirobranchus_triqueter
+|                |  |  |  |  |        |  +--| (100)
+|                |  |  |  |  |        |     +--Spirobranchus_lima
+|                |  |  |  |  |     +--| (80)
+|                |  |  |  |  |     |  |     +--Spirobranchus_tetraceros
+|                |  |  |  |  |     |  |  +--| (97)
+|                |  |  |  |  |     |  |  |  +--Spirobranchus_dendropoma
+|                |  |  |  |  |     |  +--| (100)
+|                |  |  |  |  |     |     +--Spirobranchus_arabicus
+|                |  |  |  |  |  +--| (100)
+|                |  |  |  |  |  |  |  +--Spirobranchus_latiscapus
+|                |  |  |  |  |  |  +--| (97)
+|                |  |  |  |  |  |     +--Spirobranchus_taeniatus
+|                |  |  |  |  +--| (100)
+|                |  |  |  |     |  +--Spirobranchus_aloni
+|                |  |  |  |     +--| (100)
+|                |  |  |  |        |  +--Spirobranchus_corniculatus
+|                |  |  |  |        +--| (90)
+|                |  |  |  |           |     +--Spirobranchus_gardineri
+|                |  |  |  |           |  +--| (100)
+|                |  |  |  |           |  |  +--Spirobranchus_richardsmithi
+|                |  |  |  |           +--| (92)
+|                |  |  |  |              +--Spirobranchus_giganteus
+|                |  |  +--| (76)
+|                |  |     +--Pyrgopolon_ctenactis
+|                +--| (97)
+|                   |  +--Hyalopomatus_mironovi
+|                   +--| (100)
+|                      +---Hyalopomatus_nogueirai
+|
++-----------------------------Osedax_priapus
+|
++--------------------------------------Capitella_teleta
+
+
+Consensus tree in newick format: 
+
+(((((((Amplicaria_spiculosa:0.2220004332,((Eulaeospira_convexis:0.6624576866,Metalaeospira_tenuis:0.1522942859)99:0.0535667754,(Protolaeospira_capensis:0.1547780111,(Protolaeospira_eximia:0.0272720902,Protula_pacifica:0.0443402261)100:0.0680622346)98:0.0268652534)100:0.1631269139)95:0.0497588441,(((((((Bushiella_abnormis:0.1420587966,Bushiella_quadrangularis:0.0324907376)100:0.0607172598,(((Pileolaria_marginata:0.0502411542,Simplaria_potswaldi:0.0203155890)100:0.0509510487,Vinearia_koehleri:0.3894538188)100:0.0253717948,Pileolaria_militaris:0.5248131335)99:0.0730244530)98:0.0188029104,Spirorbis_corallinae:0.1935537290)99:0.1047709341,(Spirorbis_rupestris:0.0510929422,Spirorbis_tridentatus:0.2037194866)99:0.0129593464)100:0.0538841257,(Spirorbis_bifurcatus:0.0792100292,Spirorbis_spirorbis:0.1481016834)100:0.0584803515)100:0.5868737788,(Circeis_armoricana:0.2220923299,(Circeis_spirillum:0.2218128738,Paradexiospira_vitrea:0.2567538217)94:0.0572358193)100:0.8767273511)97:0.0844674040,(Janua_heterostropha:0.1859118471,((Neodexiospira_alveolata:0.0151406690,Neodexiospira_brasiliensis:0.0478196164)100:0.0398143004,Neodexiospira_steueri:0.2747640652)99:0.0622973136)100:0.3444839406)91:0.0331397566)98:0.3076886872,((((((((Apomatus_globifer:0.3569340231,(Apomatus_voightae:0.0870748688,Apomatus_nishii:0.0427098313)100:0.0640435679)100:0.1016645460,(((Paraprotis_dendrova:0.1577699971,Protula_bispiralis:0.0861867727)100:0.0908888718,Protula_tubularia:0.4114355238)100:0.0790301205,Turbocavus_secretus:0.3272347337)100:0.0366558524)83:0.0237828935,Bathyvermilia_eliasoni:0.0998908335)81:0.0174840764,(Chitinopoma_serrula:0.1074646994,Filogranula_stellata:0.0266804030)100:0.0772510698)96:0.0191564896,Paraprotis_pulchra:0.2518798009)62:0.0190564878,Josephella_marenzelleri:0.1982035787)92:0.0290275533,((((((Filograna_implexa:0.0979622310,Protis_hydrothermica:0.1210023567)100:0.0958142399,Protis_perneti:0.1022109333)94:0.0442243028,Protis_melmackenzieae:0.0749330874)94:0.0242396981,Metavermilia_acanthophora:0.3600820700)83:0.0610415580,(Filogranella_elatensis:0.0919405990,(((Vermiliopsis_infundibulum:0.0380186766,Vermiliopsis_striaticeps:0.0778962865)100:0.0187360355,Vermiliopsis_labiata:0.0772368014)100:0.0258564602,Vermiliopsis_pygidialis:0.2738610988)100:0.0625979190)100:0.0624829317)68:0.0103096172,(((Pseudovermilia_occidentalis:0.0296628321,Semivermilia_elliptica:0.1337464683)100:0.0555684172,Rhodopsis_pusilla:0.1261158097)95:0.1363566648,(Janita_fimbriata:0.1943638665,Semivermilia_annehoggettae:0.1320873404)91:0.0540090464)74:0.0664621233)85:0.0273630054)84:0.0380532994,Pomatostegus_stellatus:0.2301418868)91:0.0376557286)88:0.0111786512,((((Protolaeospira_tricostalis:0.3068714641,Romanchella_quadricostalis:0.0605963851)100:0.2810716011,Helicosiphon_biscoeensis:0.2402269115)94:0.3054055317,(Protula_atypha:0.3611496415,Protula_palliata:0.1440092238)100:0.3808271993)96:0.0217427733,Sabella_spallanzanii:0.6175888831)99:0.6549903905)97:0.0688729732,Neovermilia_sphaeropomata:0.1325739399)62:0.0109752604,((((((((((Crucigera_inconstans:0.0724172241,Floriprotis_sabiuraensis:0.0351907694)89:0.0143481615,Serpula_concharum:0.0925787996)88:0.0211819596,((Crucigera_tricornis:0.0897417731,Serpula_vermicularis:0.0692136735)93:0.0204182105,(Serpula_jukesii:0.0661341043,Serpula_watsoni:0.0814675600)82:0.0120708281)80:0.0102100040)97:0.0276922752,Crucigera_zygophora:0.1114313688)73:0.0317838704,(Serpula_columbiana:0.0651354076,Serpula_uschakovi:0.0662213767)95:0.0324272862)60:0.0182567777,Spiraserpula_iugoconvexa:0.1118004299)83:0.0953590483,((((((((((Hydroides_amri:0.0575768838,((Hydroides_brachyacantha:0.0317937656,Hydroides_deleoni:0.0106545814)100:0.0226731848,((((Hydroides_dolabrus:0.0005564975,Hydroides_recurvispina:0.0015292735)100:0.0137159082,Hydroides_panamensis:0.0179522049)100:0.0151598387,(Hydroides_sanctaecrucis:0.0235097367,Hydroides_dianthus:0.0496285421)96:0.0108264784)96:0.0015697748,Hydroides_gracilis:0.0373040165)100:0.0200099298)100:0.0133542712)73:0.0033289643,(Hydroides_crucigera:0.0355146405,Hydroides_dirampha:0.0502626473)98:0.0328237470)74:0.0052819291,Hydroides_parva:0.0594352690)81:0.0112795266,((Hydroides_basispinosa:0.0254384976,(Hydroides_inornata:0.0042181288,Hydroides_operculata:0.0150045590)100:0.0173110568)100:0.0306724574,(Hydroides_nigra:0.0351037724,Hydroides_pseudouncinata:0.0343858615)100:0.0239899036)100:0.0213752876)100:0.0285986526,Hydroides_similis:0.1072682659)84:0.0112883795,((((((Hydroides_minax:0.0311101538,Hydroides_recta:0.0584895921)96:0.0069925954,(Hydroides_trivesiculosa:0.0563757562,Hydroides_exaltata:0.0482136242)97:0.0249538113)97:0.0098682033,Hydroides_bulbosa:0.0581632918)95:0.0038041638,Hydroides_bandaensis:0.0536388368)95:0.0108663862,((Hydroides_novaepommeraniae:0.0535684068,Hydroides_heterocera:0.0357063174)80:0.0064373339,(Hydroides_albiceps:0.0717791623,Hydroides_homoceros:0.1489022061)64:0.0000027036)90:0.0073502472)97:0.0094124503,((Hydroides_adamaformis:0.0244032926,Hydroides_ancorispina:0.0043488546)100:0.0145495321,Hydroides_qiui:0.0530901556)99:0.0174166039)99:0.0290737129)76:0.0116339287,((Hydroides_ezoensis:0.0093636279,Hydroides_fusicola:0.0399647768)100:0.0677569941,(Hydroides_ochotereana:0.1324749753,Hydroides_trompi:0.0437970986)99:0.0214550520)82:0.0122141985)70:0.0091376431,(Hydroides_nikae:0.0531579118,((Hydroides_tuberculata:0.0198470285,Hydroides_kimberleyensis:0.0327260325)99:0.0604021014,(Hydroides_externispina:0.0398572469,Hydroides_tambalagamensis:0.0420415829)100:0.0199185252)92:0.0096188664)87:0.0087067886)89:0.0283779064,(Hydroides_elegans:0.2820859226,Hydroides_norvegica:0.1340742770)76:0.0881897533)68:0.0362007979,Serpula_narconensis:0.3393848977)69:0.1062774075)59:0.0218821035,Serpula_vittata:0.1416115767)69:0.1484679221,Neovermilia_globula:0.3700261034)61:0.0561700485,(((Ditrupa_arietina:0.1384316454,(Pseudochitinopoma_occidentalis:0.2139022430,Pseudochitinopoma_pavimentata:0.1981300484)66:0.0475776124)69:0.0655893160,Placostegus_tridentatus:0.3825393914)65:0.0224346545,((((Ficopomatus_enigmaticus:0.1207611940,(Ficopomatus_miamiensis:0.2538259120,Marifugia_cavatica:0.2821278151)98:0.0604871168)100:0.2073216101,((Galeolaria_caespitosa:0.0000029999,Galeolaria_gemineoa:0.0000021030)100:0.1714066183,Galeolaria_hystrix:0.1424677221)100:0.2109980698)93:0.0603994607,((((Hyalopomatus_biformis:0.0300563617,Laminatubus_alvini:0.0000026185)100:0.0696430976,(Laminatubus_joycebrooksae:0.0073735753,Laminatubus_paulbrooksi:0.0157782012)100:0.0813642119)100:0.1464887596,(((((((Spirobranchus_akitsushima:0.0364431447,(Spirobranchus_kraussii:0.0584917899,Spirobranchus_sinuspersicus:0.0885561373)98:0.0236232062)98:0.0431360973,Spirobranchus_cariniferus:0.0659018575)98:0.0455485250,Spirobranchus_coronatus:0.1123942434)98:0.0470984152,((Spirobranchus_lamarcki:0.0277727667,Spirobranchus_triqueter:0.0045788068)100:0.0181608078,Spirobranchus_lima:0.0024857435)100:0.0847066955)72:0.0039189114,((Spirobranchus_tetraceros:0.0183150131,Spirobranchus_dendropoma:0.0802444737)97:0.0381856387,Spirobranchus_arabicus:0.0544542412)100:0.0583092741)80:0.0152158735,(Spirobranchus_latiscapus:0.0684935031,Spirobranchus_taeniatus:0.1196415133)97:0.0269159779)100:0.0445944243,(Spirobranchus_aloni:0.0707586855,(Spirobranchus_corniculatus:0.0443721135,((Spirobranchus_gardineri:0.0143213678,Spirobranchus_richardsmithi:0.0485464334)100:0.0220265260,Spirobranchus_giganteus:0.0545655742)92:0.0167441221)90:0.0047565700)100:0.0599109144)100:0.0612484727)87:0.0281375588,Pyrgopolon_ctenactis:0.1425370795)76:0.0102290932)83:0.0493450769,(Hyalopomatus_mironovi:0.1167890343,Hyalopomatus_nogueirai:0.1775839533)100:0.1421731568)97:0.0502561734)69:0.2168316300)99:0.0805184769)100:0.3689176908,Osedax_priapus:1.1368277035,Capitella_teleta:1.4664211922);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 01:20:08 2027
+Total CPU time used: 1275.887036 seconds (0h:21m:15s)
+Total wall-clock time used: 1296.279777 seconds (0h:21m:36s)
+

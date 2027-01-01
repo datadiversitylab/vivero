@@ -1,0 +1,849 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 174 taxa with 5 partitions and 4752 total sites (35.4266% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	139	297	200	146	90	90	12S.fasta
+   2	DNA	47	385	214	114	187	187	16S.fasta
+   3	DNA	48	1424	190	78	1196	1196	18S.fasta
+   4	DNA	139	1446	529	320	967	967	28S.fasta
+   5	DNA	171	1200	578	477	671	671	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2+F+R5:12S.fasta,TIM2+F+R4:16S.fasta,HKY+I+R2:18S.fasta,GTR+F+I+R4:28S.fasta,TVM+F+I+R4:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2+F+R5         -6474.659   12979.319 + 3.04e-314   12981.027 + 3.23e-314   13034.725 + 1.48e-323
+   2  TIM2+F+R4         -3019.304    6064.607 + 3.04e-314    6065.588 + 3.23e-314    6115.999 + 1.48e-323
+   3  HKY+I+R2          -4319.235    8648.470 + 3.04e-314    8648.512 + 3.23e-314    8674.776 + 1.48e-323
+   4  GTR+F+I+R4       -14140.210   28312.421 + 3.04e-314   28312.802 + 3.23e-314   28396.846 + 1.48e-323
+   5  TVM+F+I+R4       -34535.512   69101.023 + 3.04e-314   69101.429 + 3.23e-314   69177.374 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F+R5      1.1050  TIM2{3.22251,11.0634,27.6352}+F{0.315238,0.189479,0.212494,0.282789}+R5{0.443274,0.0367463,0.311258,0.396555,0.117555,1.51494,0.102689,4.19235,0.0252248,9.97766}
+   2  TIM2+F+R4      0.5795  TIM2{2.27654,6.6233,14.3571}+F{0.299585,0.181459,0.238135,0.280821}+R4{0.611258,0.0702069,0.275348,0.859457,0.103705,4.27893,0.00968947,28.5559}
+   3  HKY+F+I+R2     0.0636  HKY{2.40274}+F{0.255588,0.231619,0.263626,0.249167}+I{0.679438}+R2{0.306504,1.687,0.0140579,34.3528}
+   4  GTR+F+I+R4     0.2858  GTR{0.640536,1.40574,1.57462,0.783043,5.41931}+F{0.223746,0.259503,0.32592,0.190831}+I{0.528014}+R4{0.285193,0.294618,0.10433,1.86706,0.0611164,6.96797,0.0213466,13.835}
+   5  TVM+F+I+R4     3.0808  TVM{1.30125,18.3672,2.2459,0.437191}+F{0.243209,0.188213,0.19835,0.370227}+I{0.531041}+R4{0.110506,0.144941,0.0546267,0.866991,0.157977,2.07648,0.145849,4.17272}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -62395.4522 (s.e. 1879.1426)
+Unconstrained log-likelihood (without tree): -21282.8662
+Number of free parameters (#branches + #model parameters): 411
+Akaike information criterion (AIC) score: 125612.9043
+Corrected Akaike information criterion (AICc) score: 125690.9375
+Bayesian information criterion (BIC) score: 128270.5622
+
+Marginal log-likelihood of the tree: -66902.5777
+Marginal Akaike information criterion (mAIC) score: 134627.1555
+
+Total tree length (sum of branch lengths): 12.2917
+Sum of internal branch lengths: 2.4176 (19.6682% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Aplysia_parvula' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                        +--Afrolittorina_acutispira
+                     +--| (100)
+                     |  +--Afrolittorina_praetermissa
+                  +--| (100)
+                  |  |  +--Afrolittorina_africana
+                  |  +--| (100)
+                  |     +--Afrolittorina_knysnaensis
+               +--| (97)
+               |  |                 +--Littorina_aleutica
+               |  |              +--| (100)
+               |  |              |  +--Littorina_natica
+               |  |           +--| (99)
+               |  |           |  |     +--Littorina_arcana
+               |  |           |  |  +--| (99)
+               |  |           |  |  |  |  +--Littorina_compressa
+               |  |           |  |  |  +--| (89)
+               |  |           |  |  |     +--Littorina_saxatilis
+               |  |           |  +--| (100)
+               |  |           |     |  +--Littorina_fabalis
+               |  |           |     +--| (100)
+               |  |           |        +--Littorina_obtusata
+               |  |        +--| (99)
+               |  |        |  +--Littorina_subrotundata
+               |  |     +--| (56)
+               |  |     |  |     +--Littorina_brevicula
+               |  |     |  |  +--| (100)
+               |  |     |  |  |  +--Littorina_mandshurica
+               |  |     |  +--| (86)
+               |  |     |     |  +--Littorina_kasatka
+               |  |     |     +--| (86)
+               |  |     |        |  +--Littorina_littorea
+               |  |     |        +--| (93)
+               |  |     |           +--Littorina_squalida
+               |  |  +--| (100)
+               |  |  |  |     +--Littorina_horikawai
+               |  |  |  |  +--| (100)
+               |  |  |  |  |  +--Littorina_sitkana
+               |  |  |  +--| (72)
+               |  |  |     |  +--Littorina_plena
+               |  |  |     +--| (100)
+               |  |  |        +--Littorina_scutulata
+               |  +--| (96)
+               |     +--Littorina_keenae
+            +--| (70)
+            |  |                                +--Bembicium_auratum
+            |  |                             +--| (100)
+            |  |                             |  +--Bembicium_flavescens
+            |  |                          +--| (100)
+            |  |                          |  +--Bembicium_vittatum
+            |  |                       +--| (98)
+            |  |                       |  +--Bembicium_melanostoma
+            |  |                    +--| (100)
+            |  |                    |  +--Bembicium_nanum
+            |  |                 +--| (54)
+            |  |                 |  |           +--Lacuna_pallidula
+            |  |                 |  |        +--| (92)
+            |  |                 |  |        |  |  +--Lacuna_vincta
+            |  |                 |  |        |  +--| (80)
+            |  |                 |  |        |     +--Lacuna_variegata
+            |  |                 |  |     +--| (100)
+            |  |                 |  |     |  +--Lacuna_carinifera
+            |  |                 |  |  +--| (84)
+            |  |                 |  |  |  +--Pellilitorina_setosa
+            |  |                 |  +--| (63)
+            |  |                 |     |  +--Pellilitorina_pellita
+            |  |                 |     +--| (83)
+            |  |                 |        +--Risellopsis_varia
+            |  |              +--| (77)
+            |  |              |  +--Melarhaphe_neritoides
+            |  |           +--| (42)
+            |  |           |  |  +--Coxiella_striata
+            |  |           |  +--| (69)
+            |  |           |     +--Echinolittorina_biangulata
+            |  |        +--| (96)
+            |  |        |  |                       +**Cremnoconchus_syhadrensis
+            |  |        |  |                    +--| (100)
+            |  |        |  |                    |  +**Cremnoconchus_dwarakii
+            |  |        |  |                 +--| (95)
+            |  |        |  |                 |  +--Cremnoconchus_cingulatus
+            |  |        |  |              +--| (95)
+            |  |        |  |              |  +--Cremnoconchus_globulus
+            |  |        |  |           +--| (97)
+            |  |        |  |           |  +--Cremnoconchus_agumbensis
+            |  |        |  |        +--| (99)
+            |  |        |  |        |  |  +--Cremnoconchus_castanea
+            |  |        |  |        |  +--| (98)
+            |  |        |  |        |     +--Cremnoconchus_hanumani
+            |  |        |  |     +--| (100)
+            |  |        |  |     |  |  +--Cremnoconchus_canaliculatus
+            |  |        |  |     |  +--| (99)
+            |  |        |  |     |     +--Cremnoconchus_conicus
+            |  |        |  |  +--| (95)
+            |  |        |  |  |  |     +----Parachondria_columna
+            |  |        |  |  |  |  +--| (100)
+            |  |        |  |  |  |  |  +---Tropidophora_unicarinata
+            |  |        |  |  |  +--| (95)
+            |  |        |  |  |     +----Calyptraea_yokoyamai
+            |  |        |  +--| (47)
+            |  |        |     |                    +--Laevilitorina_caliginosa
+            |  |        |     |                 +--| (100)
+            |  |        |     |                 |  +**Laevilitorina_magellanica
+            |  |        |     |              +--| (89)
+            |  |        |     |              |  +--Laevilitorina_fueguina
+            |  |        |     |           +--| (90)
+            |  |        |     |           |  +--Laevilitorina_pepita
+            |  |        |     |        +--| (91)
+            |  |        |     |        |  |     +--Laevilacunaria_antarctica
+            |  |        |     |        |  |  +--| (99)
+            |  |        |     |        |  |  |  +--Laevilitorina_claviformis
+            |  |        |     |        |  +--| (100)
+            |  |        |     |        |     +--Laevilitorina_umbilicata
+            |  |        |     |     +--| (100)
+            |  |        |     |     |  +--Laevilitorina_venusta
+            |  |        |     |  +--| (53)
+            |  |        |     |  |  +--Laevilacunaria_pumilio
+            |  |        |     +--| (74)
+            |  |        |        |  +--Laevilacunaria_bennetti
+            |  |        |        +--| (88)
+            |  |        |           |  +--Laevilitorina_hicana
+            |  |        |           +--| (97)
+            |  |        |              +--Laevilitorina_latior
+            |  |     +--| (86)
+            |  |     |  |           +--Peasiella_conoidalis
+            |  |     |  |        +--| (100)
+            |  |     |  |        |  +--Peasiella_tantilla
+            |  |     |  |     +--| (51)
+            |  |     |  |     |  |        +--Peasiella_fasciata
+            |  |     |  |     |  |     +--| (100)
+            |  |     |  |     |  |     |  |  +--Peasiella_habei
+            |  |     |  |     |  |     |  +--| (100)
+            |  |     |  |     |  |     |     +--Peasiella_lutulenta
+            |  |     |  |     |  |  +--| (98)
+            |  |     |  |     |  |  |  |  +--Peasiella_fuscopiperata
+            |  |     |  |     |  |  |  +--| (100)
+            |  |     |  |     |  |  |     +--Peasiella_infracostata
+            |  |     |  |     |  +--| (55)
+            |  |     |  |     |     +--Peasiella_patula
+            |  |     |  |  +--| (94)
+            |  |     |  |  |  +--Peasiella_roepstorffiana
+            |  |     |  +--| (100)
+            |  |     |     |  +--Peasiella_isseli
+            |  |     |     +--| (100)
+            |  |     |        +--Peasiella_mauritiana
+            |  |  +--| (77)
+            |  |  |  |  +----Mainwaringia_leithii
+            |  |  |  +--| (100)
+            |  |  |     +------------------------------------Mainwaringia_rhizophila
+            |  +--| (66)
+            |     |                       +--Echinolittorina_albicarinata
+            |     |                    +--| (93)
+            |     |                    |  |  +--Echinolittorina_atrata
+            |     |                    |  +--| (100)
+            |     |                    |     +--Echinolittorina_porcata
+            |     |                 +--| (99)
+            |     |                 |  |  +--Echinolittorina_fuscolineata
+            |     |                 |  +--| (100)
+            |     |                 |     +--Echinolittorina_parcipicta
+            |     |              +--| (99)
+            |     |              |  +--Echinolittorina_santelenae
+            |     |           +--| (99)
+            |     |           |  |              +--Echinolittorina_angustior
+            |     |           |  |           +--| (65)
+            |     |           |  |           |  +--Echinolittorina_penicillata
+            |     |           |  |        +--| (67)
+            |     |           |  |        |  |        +--Echinolittorina_aspera
+            |     |           |  |        |  |     +--| (99)
+            |     |           |  |        |  |     |  +--Echinolittorina_tenuistriata
+            |     |           |  |        |  |  +--| (97)
+            |     |           |  |        |  |  |  +--Echinolittorina_dubiosa
+            |     |           |  |        |  +--| (93)
+            |     |           |  |        |     +--Echinolittorina_interrupta
+            |     |           |  |     +--| (54)
+            |     |           |  |     |  |     +--Echinolittorina_apicina
+            |     |           |  |     |  |  +--| (100)
+            |     |           |  |     |  |  |  +--Echinolittorina_paytensis
+            |     |           |  |     |  +--| (89)
+            |     |           |  |     |     |     +--Echinolittorina_conspersa
+            |     |           |  |     |     |  +--| (100)
+            |     |           |  |     |     |  |  +--Echinolittorina_modesta
+            |     |           |  |     |     +--| (90)
+            |     |           |  |     |        +--Echinolittorina_ziczac
+            |     |           |  |  +--| (96)
+            |     |           |  |  |  |     +--Echinolittorina_pulchella
+            |     |           |  |  |  |  +--| (99)
+            |     |           |  |  |  |  |  +--Echinolittorina_punctata
+            |     |           |  |  |  +--| (53)
+            |     |           |  |  |     +--Echinolittorina_dilatata
+            |     |           |  +--| (98)
+            |     |           |     |  +--Echinolittorina_lineolata
+            |     |           |     +--| (100)
+            |     |           |        +--Echinolittorina_peruviana
+            |     |        +--| (84)
+            |     |        |  |        +--Echinolittorina_granosa
+            |     |        |  |     +--| (100)
+            |     |        |  |     |  |  +--Echinolittorina_helenae
+            |     |        |  |     |  +--| (100)
+            |     |        |  |     |     +--Echinolittorina_miliaris
+            |     |        |  |  +--| (100)
+            |     |        |  |  |  |  +--Echinolittorina_tuberculata
+            |     |        |  |  |  +--| (100)
+            |     |        |  |  |     +--Echinolittorina_vermeiji
+            |     |        |  +--| (99)
+            |     |        |     +--Echinolittorina_lemniscata
+            |     |     +--| (99)
+            |     |     |  |     +--Echinolittorina_meleagris
+            |     |     |  |  +--| (100)
+            |     |     |  |  |  +--Echinolittorina_peregrinator
+            |     |     |  +--| (100)
+            |     |     |     +--Echinolittorina_mespillum
+            |     |  +--| (99)
+            |     |  |  |           +--Echinolittorina_australis
+            |     |  |  |        +--| (100)
+            |     |  |  |        |  +--Echinolittorina_leucosticta
+            |     |  |  |     +--| (86)
+            |     |  |  |     |  |        +--Echinolittorina_cinerea
+            |     |  |  |     |  |     +--| (81)
+            |     |  |  |     |  |     |  |  +--Echinolittorina_hawaiiensis
+            |     |  |  |     |  |     |  +--| (100)
+            |     |  |  |     |  |     |     |  +--Echinolittorina_millegrana
+            |     |  |  |     |  |     |     +--| (100)
+            |     |  |  |     |  |     |        +--Echinolittorina_reticulata
+            |     |  |  |     |  |  +--| (80)
+            |     |  |  |     |  |  |  |  +--Echinolittorina_novaezelandiae
+            |     |  |  |     |  |  |  +--| (100)
+            |     |  |  |     |  |  |     +--Echinolittorina_vidua
+            |     |  |  |     |  +--| (100)
+            |     |  |  |     |     |  +--Echinolittorina_feejeensis
+            |     |  |  |     |     +--| (100)
+            |     |  |  |     |        |  +--Echinolittorina_melanacme
+            |     |  |  |     |        +--| (100)
+            |     |  |  |     |           +--Echinolittorina_tricincta
+            |     |  |  |  +--| (98)
+            |     |  |  |  |  +--Echinolittorina_radiata
+            |     |  |  +--| (99)
+            |     |  |     |     +--Echinolittorina_natalensis
+            |     |  |     |  +--| (100)
+            |     |  |     |  |  +--Echinolittorina_pascua
+            |     |  |     +--| (98)
+            |     |  |        +--Echinolittorina_sundaica
+            |     +--| (88)
+            |        |  +--Nodilittorina_pyramidalis
+            |        +--| (100)
+            |           +**Echinolittorina_malaccana
+         +--| (57)
+         |  |        +--Austrolittorina_antipodum
+         |  |     +--| (100)
+         |  |     |  +--Austrolittorina_cincta
+         |  |  +--| (100)
+         |  |  |  |  +--Austrolittorina_fernandezensis
+         |  |  |  +--| (100)
+         |  |  |     +--Austrolittorina_unifasciata
+         |  +--| (99)
+         |     +--Austrolittorina_araucana
+      +--| (67)
+      |  |  +--Cenchritis_muricatus
+      |  +--| (100)
+      |     |  +--Littoraria_aberrans
+      |     +--| (100)
+      |        |  +--Littoraria_albicans
+      |        +--| (99)
+      |           |                          +--Littoraria_angulifera
+      |           |                       +--| (99)
+      |           |                       |  |  +--Littoraria_bengalensis
+      |           |                       |  +--| (100)
+      |           |                       |     +--Littoraria_intermedia
+      |           |                    +--| (98)
+      |           |                    |  |  +--Littoraria_pallescens
+      |           |                    |  +--| (100)
+      |           |                    |     +--Littoraria_philippiana
+      |           |                 +--| (85)
+      |           |                 |  |  +--Littoraria_cingulata
+      |           |                 |  +--| (100)
+      |           |                 |     +--Littoraria_filosa
+      |           |              +--| (91)
+      |           |              |  +--Littoraria_ardouiniana
+      |           |           +--| (99)
+      |           |           |  |  +--Littoraria_lutea
+      |           |           |  +--| (100)
+      |           |           |     +--Littoraria_luteola
+      |           |        +--| (100)
+      |           |        |  +--Littoraria_subvittata
+      |           |     +--| (100)
+      |           |     |  |        +--Littoraria_coccinea
+      |           |     |  |     +--| (100)
+      |           |     |  |     |  +--Littoraria_undulata
+      |           |     |  |  +--| (100)
+      |           |     |  |  |  +--Littoraria_mauritiana
+      |           |     |  +--| (100)
+      |           |     |     +--Littoraria_pintado
+      |           |  +--| (96)
+      |           |  |  |     +--Littoraria_cingulifera
+      |           |  |  |  +--| (85)
+      |           |  |  |  |  |              +--Littoraria_irrorata
+      |           |  |  |  |  |           +--| (100)
+      |           |  |  |  |  |           |  +--Littoraria_variegata
+      |           |  |  |  |  |        +--| (100)
+      |           |  |  |  |  |        |  +--Littoraria_zebra
+      |           |  |  |  |  |     +--| (100)
+      |           |  |  |  |  |     |  +--Littoraria_varia
+      |           |  |  |  |  |  +--| (94)
+      |           |  |  |  |  |  |  +--Littoraria_nebulosa
+      |           |  |  |  |  +--| (84)
+      |           |  |  |  |     |  +--Littoraria_rosewateri
+      |           |  |  |  |     +--| (86)
+      |           |  |  |  |        +--Littoraria_tessellata
+      |           |  |  +--| (100)
+      |           |  |     +--Littoraria_flava
+      |           +--| (100)
+      |              |              +--Littoraria_articulata
+      |              |           +--| (98)
+      |              |           |  +--Littoraria_conica
+      |              |        +--| (98)
+      |              |        |  +--Littoraria_strigata
+      |              |     +--| (98)
+      |              |     |  |  +--Littoraria_carinifera
+      |              |     |  +--| (96)
+      |              |     |     +--Littoraria_sulculosa
+      |              |  +--| (99)
+      |              |  |  |        +--Littoraria_flammea
+      |              |  |  |     +--| (100)
+      |              |  |  |     |  +--Littoraria_melanostoma
+      |              |  |  |  +--| (97)
+      |              |  |  |  |  |  +--Littoraria_scabra
+      |              |  |  |  |  +--| (99)
+      |              |  |  |  |     +--Littoraria_sinensis
+      |              |  |  +--| (96)
+      |              |  |     +--Littoraria_ianthostoma
+      |              +--| (100)
+      |                 +--Littoraria_vespacea
+   +--| (53)
+   |  |     +--Tectarius_cumingii
+   |  |  +--| (100)
+   |  |  |  +--Tectarius_spinulosus
+   |  +--| (85)
+   |     +--Tectarius_striatus
++--| (60)
+|  +--Tectarius_antonii
+|
+|  +--Tectarius_grandinatus
++--| (99)
+|  |  +--Tectarius_tectumpersicum
+|  +--| (99)
+|     |  +--Tectarius_viviparus
+|     +--| (100)
+|        +--Tectarius_niuensis
+|
++-----------------------------------------------------------Aplysia_parvula
+
+Tree in newick format:
+
+(((((((((Afrolittorina_acutispira:0.0365779852,Afrolittorina_praetermissa:0.0147032171)100:0.0109621705,(Afrolittorina_africana:0.0218952557,Afrolittorina_knysnaensis:0.0150126812)100:0.0194235991)100:0.0312068365,((((((Littorina_aleutica:0.0025881978,Littorina_natica:0.0013684402)100:0.0049869850,((Littorina_arcana:0.0020218563,(Littorina_compressa:0.0020122654,Littorina_saxatilis:0.0022150584)89:0.0006922047)99:0.0039603983,(Littorina_fabalis:0.0021799441,Littorina_obtusata:0.0014231358)100:0.0041417934)100:0.0079449647)99:0.0051256855,Littorina_subrotundata:0.0098004812)99:0.0029238523,((Littorina_brevicula:0.0056289537,Littorina_mandshurica:0.0057300178)100:0.0121835831,(Littorina_kasatka:0.0145916175,(Littorina_littorea:0.0113507282,Littorina_squalida:0.0162995300)93:0.0066121741)86:0.0039082320)86:0.0057126551)56:0.0010340415,((Littorina_horikawai:0.0047797016,Littorina_sitkana:0.0049983460)100:0.0110142368,(Littorina_plena:0.0149583406,Littorina_scutulata:0.0136697620)100:0.0137189042)72:0.0017842673)100:0.0336942011,Littorina_keenae:0.1119353037)96:0.0157035201)97:0.0109405028,(((((((((((Bembicium_auratum:0.0021944945,Bembicium_flavescens:0.0040196059)100:0.0020625867,Bembicium_vittatum:0.0014517392)100:0.0076376420,Bembicium_melanostoma:0.0153311869)98:0.0070174522,Bembicium_nanum:0.0044943427)100:0.0388197621,((((Lacuna_pallidula:0.0213013892,(Lacuna_vincta:0.0143636823,Lacuna_variegata:0.0289744904)80:0.0011524129)92:0.0059680424,Lacuna_carinifera:0.0390596581)100:0.0341572913,Pellilitorina_setosa:0.0605203018)84:0.0299713176,(Pellilitorina_pellita:0.1378294730,Risellopsis_varia:0.0399400378)83:0.0165869832)63:0.0082766507)54:0.0112105179,Melarhaphe_neritoides:0.1056168207)77:0.0034702067,(Coxiella_striata:0.1718909854,Echinolittorina_biangulata:0.1490503908)69:0.0920502169)42:0.0053355096,((((((((Cremnoconchus_syhadrensis:0.0000020216,Cremnoconchus_dwarakii:0.0000010031)100:0.0256408954,Cremnoconchus_cingulatus:0.0374615960)95:0.0036560347,Cremnoconchus_globulus:0.0089852252)95:0.0054626553,Cremnoconchus_agumbensis:0.0328567456)97:0.0057191385,(Cremnoconchus_castanea:0.0213437085,Cremnoconchus_hanumani:0.0242953065)98:0.0127014708)99:0.0190636924,(Cremnoconchus_canaliculatus:0.0414601289,Cremnoconchus_conicus:0.0444446651)99:0.0183090440)100:0.0428790882,((Parachondria_columna:0.2719276081,Tropidophora_unicarinata:0.2003660612)100:0.1164565342,Calyptraea_yokoyamai:0.2651651322)95:0.0249392085)95:0.0134821919,(((((((Laevilitorina_caliginosa:0.0011615964,Laevilitorina_magellanica:0.0000020058)100:0.0188020534,Laevilitorina_fueguina:0.0147846948)89:0.0110342374,Laevilitorina_pepita:0.0074809461)90:0.0175663973,((Laevilacunaria_antarctica:0.0015725223,Laevilitorina_claviformis:0.0004932854)99:0.0010640799,Laevilitorina_umbilicata:0.0005123601)100:0.0356140615)91:0.0226095172,Laevilitorina_venusta:0.0040129789)100:0.0526429622,Laevilacunaria_pumilio:0.0499982401)53:0.0223743162,(Laevilacunaria_bennetti:0.0654906102,(Laevilitorina_hicana:0.0353415147,Laevilitorina_latior:0.0453253239)97:0.0185921241)88:0.0091106748)74:0.0108279202)47:0.0061517938)96:0.0253732800,((((Peasiella_conoidalis:0.0262698717,Peasiella_tantilla:0.0241828421)100:0.0217574272,(((Peasiella_fasciata:0.0412264152,(Peasiella_habei:0.0319562903,Peasiella_lutulenta:0.0288052548)100:0.0053746940)100:0.0285064925,(Peasiella_fuscopiperata:0.0496495375,Peasiella_infracostata:0.0396258980)100:0.0100563615)98:0.0080731642,Peasiella_patula:0.1080931952)55:0.0066421157)51:0.0052185162,Peasiella_roepstorffiana:0.0532321688)94:0.0088144267,(Peasiella_isseli:0.0347328650,Peasiella_mauritiana:0.0084862193)100:0.0759225104)100:0.0548713366)86:0.0160291554,(Mainwaringia_leithii:0.2695690726,Mainwaringia_rhizophila:1.8303210204)100:0.1694870979)77:0.0084668365,((((((((Echinolittorina_albicarinata:0.0222341695,(Echinolittorina_atrata:0.0135302664,Echinolittorina_porcata:0.0165352775)100:0.0102760691)93:0.0027307633,(Echinolittorina_fuscolineata:0.0012265358,Echinolittorina_parcipicta:0.0029359228)100:0.0274816431)99:0.0083508024,Echinolittorina_santelenae:0.0192643335)99:0.0141021230,(((((Echinolittorina_angustior:0.0233859660,Echinolittorina_penicillata:0.0227161724)65:0.0043851903,(((Echinolittorina_aspera:0.0010874455,Echinolittorina_tenuistriata:0.0007061886)99:0.0014040865,Echinolittorina_dubiosa:0.0021866309)97:0.0199996900,Echinolittorina_interrupta:0.0185571706)93:0.0043467665)67:0.0059912158,((Echinolittorina_apicina:0.0018109697,Echinolittorina_paytensis:0.0021291687)100:0.0306946527,((Echinolittorina_conspersa:0.0107374055,Echinolittorina_modesta:0.0209618656)100:0.0099445738,Echinolittorina_ziczac:0.0164995213)90:0.0117180926)89:0.0029497978)54:0.0068337155,((Echinolittorina_pulchella:0.0058151669,Echinolittorina_punctata:0.0103416612)99:0.0151394848,Echinolittorina_dilatata:0.0218188492)53:0.0119177956)96:0.0034372446,(Echinolittorina_lineolata:0.0477124306,Echinolittorina_peruviana:0.0301233952)100:0.0119706395)98:0.0038401674)99:0.0060859090,(((Echinolittorina_granosa:0.0202040401,(Echinolittorina_helenae:0.0072951208,Echinolittorina_miliaris:0.0064654731)100:0.0117925693)100:0.0100184197,(Echinolittorina_tuberculata:0.0302039643,Echinolittorina_vermeiji:0.0247395583)100:0.0141565182)100:0.0066066793,Echinolittorina_lemniscata:0.0369634986)99:0.0061501091)84:0.0044341635,((Echinolittorina_meleagris:0.0041243578,Echinolittorina_peregrinator:0.0082022579)100:0.0090064022,Echinolittorina_mespillum:0.0153379224)100:0.0456274063)99:0.0059120192,((((Echinolittorina_australis:0.0279626967,Echinolittorina_leucosticta:0.0126285954)100:0.0145878732,(((Echinolittorina_cinerea:0.0160797112,(Echinolittorina_hawaiiensis:0.0207991670,(Echinolittorina_millegrana:0.0015210533,Echinolittorina_reticulata:0.0023909684)100:0.0195793535)100:0.0071859008)81:0.0062875891,(Echinolittorina_novaezelandiae:0.0147030996,Echinolittorina_vidua:0.0176491926)100:0.0160599224)80:0.0017993830,(Echinolittorina_feejeensis:0.0106714247,(Echinolittorina_melanacme:0.0005228885,Echinolittorina_tricincta:0.0036662800)100:0.0121609908)100:0.0125192610)100:0.0102379234)86:0.0051165837,Echinolittorina_radiata:0.0428154648)98:0.0056746980,((Echinolittorina_natalensis:0.0348162176,Echinolittorina_pascua:0.0225069466)100:0.0077563316,Echinolittorina_sundaica:0.0579826864)98:0.0032808254)99:0.0042919210)99:0.0132479874,(Nodilittorina_pyramidalis:0.0038557889,Echinolittorina_malaccana:0.0000022874)100:0.0231322137)88:0.0101028925)66:0.0110080656)70:0.0090023252,(((Austrolittorina_antipodum:0.0150593438,Austrolittorina_cincta:0.0154039357)100:0.0139782983,(Austrolittorina_fernandezensis:0.0203429247,Austrolittorina_unifasciata:0.0265573010)100:0.0184052532)100:0.0234065656,Austrolittorina_araucana:0.0548475563)99:0.0201559723)57:0.0061943604,(Cenchritis_muricatus:0.0389221542,(Littoraria_aberrans:0.0627460787,(Littoraria_albicans:0.0438773440,(((((((((Littoraria_angulifera:0.0159236654,(Littoraria_bengalensis:0.0136168747,Littoraria_intermedia:0.0052973834)100:0.0043794934)99:0.0018181033,(Littoraria_pallescens:0.0210125985,Littoraria_philippiana:0.0211568509)100:0.0053359420)98:0.0032774706,(Littoraria_cingulata:0.0043353356,Littoraria_filosa:0.0064459676)100:0.0131047685)85:0.0030949847,Littoraria_ardouiniana:0.0189594384)91:0.0028148922,(Littoraria_lutea:0.0212567329,Littoraria_luteola:0.0241634287)100:0.0081098386)99:0.0033732808,Littoraria_subvittata:0.0268911087)100:0.0134675516,(((Littoraria_coccinea:0.0250990339,Littoraria_undulata:0.0208795506)100:0.0069177629,Littoraria_mauritiana:0.0213542602)100:0.0037795508,Littoraria_pintado:0.0317864256)100:0.0122459052)100:0.0103297568,((Littoraria_cingulifera:0.0363138030,(((((Littoraria_irrorata:0.0101629508,Littoraria_variegata:0.0101449148)100:0.0068574269,Littoraria_zebra:0.0138442229)100:0.0025972114,Littoraria_varia:0.0186106904)100:0.0089671975,Littoraria_nebulosa:0.0252909106)94:0.0055465852,(Littoraria_rosewateri:0.0330879606,Littoraria_tessellata:0.0294488036)86:0.0067142786)84:0.0025152741)85:0.0062501126,Littoraria_flava:0.0326957527)100:0.0124856637)96:0.0050120056,(((((Littoraria_articulata:0.0201986491,Littoraria_conica:0.0223823162)98:0.0029299783,Littoraria_strigata:0.0107888677)98:0.0022967258,(Littoraria_carinifera:0.0194369461,Littoraria_sulculosa:0.0300949792)96:0.0026278682)98:0.0021232274,(((Littoraria_flammea:0.0101138309,Littoraria_melanostoma:0.0222937432)100:0.0067012597,(Littoraria_scabra:0.0107121538,Littoraria_sinensis:0.0046432711)99:0.0116636106)97:0.0036399272,Littoraria_ianthostoma:0.0244549030)96:0.0027300621)99:0.0073189253,Littoraria_vespacea:0.0374872504)100:0.0113161831)100:0.0066109244)99:0.0070751582)100:0.0154958604)100:0.0175505628)67:0.0112050677,((Tectarius_cumingii:0.0234383995,Tectarius_spinulosus:0.0173672307)100:0.0296798174,Tectarius_striatus:0.0598334499)85:0.0109249055)53:0.0094309964,Tectarius_antonii:0.0571796395)60:0.0242289806,(Tectarius_grandinatus:0.0308900141,(Tectarius_tectumpersicum:0.0263533303,(Tectarius_viviparus:0.0269932893,Tectarius_niuensis:0.0970936629)100:0.0215001873)99:0.0230503470)99:0.0309546379,Aplysia_parvula:2.9424016357);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -62395.457871
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                        +--Afrolittorina_acutispira
+                     +--| (100)
+                     |  +--Afrolittorina_praetermissa
+                  +--| (100)
+                  |  |  +--Afrolittorina_africana
+                  |  +--| (100)
+                  |     +--Afrolittorina_knysnaensis
+               +--| (97)
+               |  |                 +--Littorina_aleutica
+               |  |              +--| (100)
+               |  |              |  +--Littorina_natica
+               |  |           +--| (99)
+               |  |           |  |     +--Littorina_arcana
+               |  |           |  |  +--| (99)
+               |  |           |  |  |  |  +--Littorina_compressa
+               |  |           |  |  |  +--| (89)
+               |  |           |  |  |     +--Littorina_saxatilis
+               |  |           |  +--| (100)
+               |  |           |     |  +--Littorina_fabalis
+               |  |           |     +--| (100)
+               |  |           |        +--Littorina_obtusata
+               |  |        +--| (99)
+               |  |        |  +--Littorina_subrotundata
+               |  |     +--| (56)
+               |  |     |  |     +--Littorina_brevicula
+               |  |     |  |  +--| (100)
+               |  |     |  |  |  +--Littorina_mandshurica
+               |  |     |  +--| (86)
+               |  |     |     |  +--Littorina_kasatka
+               |  |     |     +--| (86)
+               |  |     |        |  +--Littorina_littorea
+               |  |     |        +--| (93)
+               |  |     |           +--Littorina_squalida
+               |  |  +--| (100)
+               |  |  |  |     +--Littorina_horikawai
+               |  |  |  |  +--| (100)
+               |  |  |  |  |  +--Littorina_sitkana
+               |  |  |  +--| (72)
+               |  |  |     |  +--Littorina_plena
+               |  |  |     +--| (100)
+               |  |  |        +--Littorina_scutulata
+               |  +--| (96)
+               |     +--Littorina_keenae
+            +--| (70)
+            |  |                                +--Bembicium_auratum
+            |  |                             +--| (100)
+            |  |                             |  +--Bembicium_flavescens
+            |  |                          +--| (100)
+            |  |                          |  +--Bembicium_vittatum
+            |  |                       +--| (98)
+            |  |                       |  +--Bembicium_melanostoma
+            |  |                    +--| (100)
+            |  |                    |  +--Bembicium_nanum
+            |  |                 +--| (54)
+            |  |                 |  |           +--Lacuna_pallidula
+            |  |                 |  |        +--| (92)
+            |  |                 |  |        |  |  +--Lacuna_vincta
+            |  |                 |  |        |  +--| (80)
+            |  |                 |  |        |     +--Lacuna_variegata
+            |  |                 |  |     +--| (100)
+            |  |                 |  |     |  +--Lacuna_carinifera
+            |  |                 |  |  +--| (84)
+            |  |                 |  |  |  +--Pellilitorina_setosa
+            |  |                 |  +--| (63)
+            |  |                 |     |  +--Pellilitorina_pellita
+            |  |                 |     +--| (83)
+            |  |                 |        +--Risellopsis_varia
+            |  |              +--| (77)
+            |  |              |  +--Melarhaphe_neritoides
+            |  |           +--| (42)
+            |  |           |  |  +--Coxiella_striata
+            |  |           |  +--| (69)
+            |  |           |     +--Echinolittorina_biangulata
+            |  |        +--| (96)
+            |  |        |  |                       +--Cremnoconchus_syhadrensis
+            |  |        |  |                    +--| (100)
+            |  |        |  |                    |  +--Cremnoconchus_dwarakii
+            |  |        |  |                 +--| (95)
+            |  |        |  |                 |  +--Cremnoconchus_cingulatus
+            |  |        |  |              +--| (95)
+            |  |        |  |              |  +--Cremnoconchus_globulus
+            |  |        |  |           +--| (97)
+            |  |        |  |           |  +--Cremnoconchus_agumbensis
+            |  |        |  |        +--| (99)
+            |  |        |  |        |  |  +--Cremnoconchus_castanea
+            |  |        |  |        |  +--| (98)
+            |  |        |  |        |     +--Cremnoconchus_hanumani
+            |  |        |  |     +--| (100)
+            |  |        |  |     |  |  +--Cremnoconchus_canaliculatus
+            |  |        |  |     |  +--| (99)
+            |  |        |  |     |     +--Cremnoconchus_conicus
+            |  |        |  |  +--| (95)
+            |  |        |  |  |  |     +----Parachondria_columna
+            |  |        |  |  |  |  +--| (100)
+            |  |        |  |  |  |  |  +---Tropidophora_unicarinata
+            |  |        |  |  |  +--| (95)
+            |  |        |  |  |     +----Calyptraea_yokoyamai
+            |  |        |  +--| (47)
+            |  |        |     |                    +--Laevilitorina_caliginosa
+            |  |        |     |                 +--| (100)
+            |  |        |     |                 |  +--Laevilitorina_magellanica
+            |  |        |     |              +--| (89)
+            |  |        |     |              |  +--Laevilitorina_fueguina
+            |  |        |     |           +--| (90)
+            |  |        |     |           |  +--Laevilitorina_pepita
+            |  |        |     |        +--| (91)
+            |  |        |     |        |  |     +--Laevilacunaria_antarctica
+            |  |        |     |        |  |  +--| (99)
+            |  |        |     |        |  |  |  +--Laevilitorina_claviformis
+            |  |        |     |        |  +--| (100)
+            |  |        |     |        |     +--Laevilitorina_umbilicata
+            |  |        |     |     +--| (100)
+            |  |        |     |     |  +--Laevilitorina_venusta
+            |  |        |     |  +--| (53)
+            |  |        |     |  |  +--Laevilacunaria_pumilio
+            |  |        |     +--| (74)
+            |  |        |        |  +--Laevilacunaria_bennetti
+            |  |        |        +--| (88)
+            |  |        |           |  +--Laevilitorina_hicana
+            |  |        |           +--| (97)
+            |  |        |              +--Laevilitorina_latior
+            |  |     +--| (86)
+            |  |     |  |           +--Peasiella_conoidalis
+            |  |     |  |        +--| (100)
+            |  |     |  |        |  +--Peasiella_tantilla
+            |  |     |  |     +--| (51)
+            |  |     |  |     |  |        +--Peasiella_fasciata
+            |  |     |  |     |  |     +--| (100)
+            |  |     |  |     |  |     |  |  +--Peasiella_habei
+            |  |     |  |     |  |     |  +--| (100)
+            |  |     |  |     |  |     |     +--Peasiella_lutulenta
+            |  |     |  |     |  |  +--| (98)
+            |  |     |  |     |  |  |  |  +--Peasiella_fuscopiperata
+            |  |     |  |     |  |  |  +--| (100)
+            |  |     |  |     |  |  |     +--Peasiella_infracostata
+            |  |     |  |     |  +--| (55)
+            |  |     |  |     |     +--Peasiella_patula
+            |  |     |  |  +--| (94)
+            |  |     |  |  |  +--Peasiella_roepstorffiana
+            |  |     |  +--| (100)
+            |  |     |     |  +--Peasiella_isseli
+            |  |     |     +--| (100)
+            |  |     |        +--Peasiella_mauritiana
+            |  |  +--| (77)
+            |  |  |  |  +----Mainwaringia_leithii
+            |  |  |  +--| (100)
+            |  |  |     +------------------------------------Mainwaringia_rhizophila
+            |  +--| (66)
+            |     |                       +--Echinolittorina_albicarinata
+            |     |                    +--| (93)
+            |     |                    |  |  +--Echinolittorina_atrata
+            |     |                    |  +--| (100)
+            |     |                    |     +--Echinolittorina_porcata
+            |     |                 +--| (99)
+            |     |                 |  |  +--Echinolittorina_fuscolineata
+            |     |                 |  +--| (100)
+            |     |                 |     +--Echinolittorina_parcipicta
+            |     |              +--| (99)
+            |     |              |  +--Echinolittorina_santelenae
+            |     |           +--| (99)
+            |     |           |  |              +--Echinolittorina_angustior
+            |     |           |  |           +--| (65)
+            |     |           |  |           |  +--Echinolittorina_penicillata
+            |     |           |  |        +--| (67)
+            |     |           |  |        |  |        +--Echinolittorina_aspera
+            |     |           |  |        |  |     +--| (99)
+            |     |           |  |        |  |     |  +--Echinolittorina_tenuistriata
+            |     |           |  |        |  |  +--| (97)
+            |     |           |  |        |  |  |  +--Echinolittorina_dubiosa
+            |     |           |  |        |  +--| (93)
+            |     |           |  |        |     +--Echinolittorina_interrupta
+            |     |           |  |     +--| (54)
+            |     |           |  |     |  |     +--Echinolittorina_apicina
+            |     |           |  |     |  |  +--| (100)
+            |     |           |  |     |  |  |  +--Echinolittorina_paytensis
+            |     |           |  |     |  +--| (89)
+            |     |           |  |     |     |     +--Echinolittorina_conspersa
+            |     |           |  |     |     |  +--| (100)
+            |     |           |  |     |     |  |  +--Echinolittorina_modesta
+            |     |           |  |     |     +--| (90)
+            |     |           |  |     |        +--Echinolittorina_ziczac
+            |     |           |  |  +--| (96)
+            |     |           |  |  |  |     +--Echinolittorina_pulchella
+            |     |           |  |  |  |  +--| (99)
+            |     |           |  |  |  |  |  +--Echinolittorina_punctata
+            |     |           |  |  |  +--| (53)
+            |     |           |  |  |     +--Echinolittorina_dilatata
+            |     |           |  +--| (98)
+            |     |           |     |  +--Echinolittorina_lineolata
+            |     |           |     +--| (100)
+            |     |           |        +--Echinolittorina_peruviana
+            |     |        +--| (84)
+            |     |        |  |        +--Echinolittorina_granosa
+            |     |        |  |     +--| (100)
+            |     |        |  |     |  |  +--Echinolittorina_helenae
+            |     |        |  |     |  +--| (100)
+            |     |        |  |     |     +--Echinolittorina_miliaris
+            |     |        |  |  +--| (100)
+            |     |        |  |  |  |  +--Echinolittorina_tuberculata
+            |     |        |  |  |  +--| (100)
+            |     |        |  |  |     +--Echinolittorina_vermeiji
+            |     |        |  +--| (99)
+            |     |        |     +--Echinolittorina_lemniscata
+            |     |     +--| (99)
+            |     |     |  |     +--Echinolittorina_meleagris
+            |     |     |  |  +--| (100)
+            |     |     |  |  |  +--Echinolittorina_peregrinator
+            |     |     |  +--| (100)
+            |     |     |     +--Echinolittorina_mespillum
+            |     |  +--| (99)
+            |     |  |  |           +--Echinolittorina_australis
+            |     |  |  |        +--| (100)
+            |     |  |  |        |  +--Echinolittorina_leucosticta
+            |     |  |  |     +--| (86)
+            |     |  |  |     |  |        +--Echinolittorina_cinerea
+            |     |  |  |     |  |     +--| (81)
+            |     |  |  |     |  |     |  |  +--Echinolittorina_hawaiiensis
+            |     |  |  |     |  |     |  +--| (100)
+            |     |  |  |     |  |     |     |  +--Echinolittorina_millegrana
+            |     |  |  |     |  |     |     +--| (100)
+            |     |  |  |     |  |     |        +--Echinolittorina_reticulata
+            |     |  |  |     |  |  +--| (80)
+            |     |  |  |     |  |  |  |  +--Echinolittorina_novaezelandiae
+            |     |  |  |     |  |  |  +--| (100)
+            |     |  |  |     |  |  |     +--Echinolittorina_vidua
+            |     |  |  |     |  +--| (100)
+            |     |  |  |     |     |  +--Echinolittorina_feejeensis
+            |     |  |  |     |     +--| (100)
+            |     |  |  |     |        |  +--Echinolittorina_melanacme
+            |     |  |  |     |        +--| (100)
+            |     |  |  |     |           +--Echinolittorina_tricincta
+            |     |  |  |  +--| (98)
+            |     |  |  |  |  +--Echinolittorina_radiata
+            |     |  |  +--| (99)
+            |     |  |     |     +--Echinolittorina_natalensis
+            |     |  |     |  +--| (100)
+            |     |  |     |  |  +--Echinolittorina_pascua
+            |     |  |     +--| (98)
+            |     |  |        +--Echinolittorina_sundaica
+            |     +--| (88)
+            |        |  +--Nodilittorina_pyramidalis
+            |        +--| (100)
+            |           +--Echinolittorina_malaccana
+         +--| (57)
+         |  |        +--Austrolittorina_antipodum
+         |  |     +--| (100)
+         |  |     |  +--Austrolittorina_cincta
+         |  |  +--| (100)
+         |  |  |  |  +--Austrolittorina_fernandezensis
+         |  |  |  +--| (100)
+         |  |  |     +--Austrolittorina_unifasciata
+         |  +--| (99)
+         |     +--Austrolittorina_araucana
+      +--| (67)
+      |  |  +--Cenchritis_muricatus
+      |  +--| (100)
+      |     |  +--Littoraria_aberrans
+      |     +--| (100)
+      |        |  +--Littoraria_albicans
+      |        +--| (99)
+      |           |                          +--Littoraria_angulifera
+      |           |                       +--| (99)
+      |           |                       |  |  +--Littoraria_bengalensis
+      |           |                       |  +--| (100)
+      |           |                       |     +--Littoraria_intermedia
+      |           |                    +--| (98)
+      |           |                    |  |  +--Littoraria_pallescens
+      |           |                    |  +--| (100)
+      |           |                    |     +--Littoraria_philippiana
+      |           |                 +--| (85)
+      |           |                 |  |  +--Littoraria_cingulata
+      |           |                 |  +--| (100)
+      |           |                 |     +--Littoraria_filosa
+      |           |              +--| (91)
+      |           |              |  +--Littoraria_ardouiniana
+      |           |           +--| (99)
+      |           |           |  |  +--Littoraria_lutea
+      |           |           |  +--| (100)
+      |           |           |     +--Littoraria_luteola
+      |           |        +--| (100)
+      |           |        |  +--Littoraria_subvittata
+      |           |     +--| (100)
+      |           |     |  |        +--Littoraria_coccinea
+      |           |     |  |     +--| (100)
+      |           |     |  |     |  +--Littoraria_undulata
+      |           |     |  |  +--| (100)
+      |           |     |  |  |  +--Littoraria_mauritiana
+      |           |     |  +--| (100)
+      |           |     |     +--Littoraria_pintado
+      |           |  +--| (96)
+      |           |  |  |     +--Littoraria_cingulifera
+      |           |  |  |  +--| (85)
+      |           |  |  |  |  |              +--Littoraria_irrorata
+      |           |  |  |  |  |           +--| (100)
+      |           |  |  |  |  |           |  +--Littoraria_variegata
+      |           |  |  |  |  |        +--| (100)
+      |           |  |  |  |  |        |  +--Littoraria_zebra
+      |           |  |  |  |  |     +--| (100)
+      |           |  |  |  |  |     |  +--Littoraria_varia
+      |           |  |  |  |  |  +--| (94)
+      |           |  |  |  |  |  |  +--Littoraria_nebulosa
+      |           |  |  |  |  +--| (84)
+      |           |  |  |  |     |  +--Littoraria_rosewateri
+      |           |  |  |  |     +--| (86)
+      |           |  |  |  |        +--Littoraria_tessellata
+      |           |  |  +--| (100)
+      |           |  |     +--Littoraria_flava
+      |           +--| (100)
+      |              |              +--Littoraria_articulata
+      |              |           +--| (98)
+      |              |           |  +--Littoraria_conica
+      |              |        +--| (98)
+      |              |        |  +--Littoraria_strigata
+      |              |     +--| (98)
+      |              |     |  |  +--Littoraria_carinifera
+      |              |     |  +--| (96)
+      |              |     |     +--Littoraria_sulculosa
+      |              |  +--| (99)
+      |              |  |  |        +--Littoraria_flammea
+      |              |  |  |     +--| (100)
+      |              |  |  |     |  +--Littoraria_melanostoma
+      |              |  |  |  +--| (97)
+      |              |  |  |  |  |  +--Littoraria_scabra
+      |              |  |  |  |  +--| (99)
+      |              |  |  |  |     +--Littoraria_sinensis
+      |              |  |  +--| (96)
+      |              |  |     +--Littoraria_ianthostoma
+      |              +--| (100)
+      |                 +--Littoraria_vespacea
+   +--| (53)
+   |  |     +--Tectarius_cumingii
+   |  |  +--| (100)
+   |  |  |  +--Tectarius_spinulosus
+   |  +--| (85)
+   |     +--Tectarius_striatus
++--| (60)
+|  +--Tectarius_antonii
+|
+|  +--Tectarius_grandinatus
++--| (99)
+|  |  +--Tectarius_tectumpersicum
+|  +--| (99)
+|     |  +--Tectarius_viviparus
+|     +--| (100)
+|        +--Tectarius_niuensis
+|
++-----------------------------------------------------------Aplysia_parvula
+
+
+Consensus tree in newick format: 
+
+(((((((((Afrolittorina_acutispira:0.0365801812,Afrolittorina_praetermissa:0.0147042569)100:0.0109622637,(Afrolittorina_africana:0.0218964357,Afrolittorina_knysnaensis:0.0150133062)100:0.0194249295)100:0.0312099805,((((((Littorina_aleutica:0.0025895627,Littorina_natica:0.0013677045)100:0.0049876830,((Littorina_arcana:0.0020226027,(Littorina_compressa:0.0020118160,Littorina_saxatilis:0.0022163746)89:0.0006913070)99:0.0039603516,(Littorina_fabalis:0.0021803293,Littorina_obtusata:0.0014219583)100:0.0041418393)100:0.0079458692)99:0.0051264380,Littorina_subrotundata:0.0098020993)99:0.0029248078,((Littorina_brevicula:0.0056287770,Littorina_mandshurica:0.0057303972)100:0.0121853932,(Littorina_kasatka:0.0145928562,(Littorina_littorea:0.0113510419,Littorina_squalida:0.0163010138)93:0.0066134553)86:0.0039085898)86:0.0057129131)56:0.0010332024,((Littorina_horikawai:0.0047797919,Littorina_sitkana:0.0049990793)100:0.0110166727,(Littorina_plena:0.0149594432,Littorina_scutulata:0.0136716701)100:0.0137202315)72:0.0017846920)100:0.0336966069,Littorina_keenae:0.1119415302)96:0.0157037107)97:0.0109414040,(((((((((((Bembicium_auratum:0.0021943408,Bembicium_flavescens:0.0040193119)100:0.0020618085,Bembicium_vittatum:0.0014517464)100:0.0076372153,Bembicium_melanostoma:0.0153325058)98:0.0070154970,Bembicium_nanum:0.0044972213)100:0.0388319746,((((Lacuna_pallidula:0.0213025973,(Lacuna_vincta:0.0143642094,Lacuna_variegata:0.0289749988)80:0.0011534847)92:0.0059667202,Lacuna_carinifera:0.0390629771)100:0.0341736799,Pellilitorina_setosa:0.0605175113)84:0.0299666196,(Pellilitorina_pellita:0.1378297509,Risellopsis_varia:0.0399420678)83:0.0165889961)63:0.0082626654)54:0.0112117931,Melarhaphe_neritoides:0.1056175158)77:0.0034720367,(Coxiella_striata:0.1712343394,Echinolittorina_biangulata:0.1490890581)69:0.0928199829)42:0.0053329975,((((((((Cremnoconchus_syhadrensis:0.0000025574,Cremnoconchus_dwarakii:0.0000026275)100:0.0256439687,Cremnoconchus_cingulatus:0.0374613932)95:0.0036577454,Cremnoconchus_globulus:0.0089841570)95:0.0054641129,Cremnoconchus_agumbensis:0.0328567024)97:0.0057157552,(Cremnoconchus_castanea:0.0213450965,Cremnoconchus_hanumani:0.0242955811)98:0.0127049134)99:0.0190604632,(Cremnoconchus_canaliculatus:0.0414570374,Cremnoconchus_conicus:0.0444513677)99:0.0183137988)100:0.0428757992,((Parachondria_columna:0.2719439412,Tropidophora_unicarinata:0.2003785718)100:0.1164706448,Calyptraea_yokoyamai:0.2651855446)95:0.0249412260)95:0.0134851972,(((((((Laevilitorina_caliginosa:0.0011613569,Laevilitorina_magellanica:0.0000026275)100:0.0188024308,Laevilitorina_fueguina:0.0147857977)89:0.0110352089,Laevilitorina_pepita:0.0074821211)90:0.0175687484,((Laevilacunaria_antarctica:0.0015724285,Laevilitorina_claviformis:0.0004921852)99:0.0010669995,Laevilitorina_umbilicata:0.0005089568)100:0.0356159432)91:0.0226051282,Laevilitorina_venusta:0.0040143533)100:0.0526470381,Laevilacunaria_pumilio:0.0500009723)53:0.0223817047,(Laevilacunaria_bennetti:0.0655075636,(Laevilitorina_hicana:0.0353382681,Laevilitorina_latior:0.0453326669)97:0.0185837237)88:0.0091083349)74:0.0108273983)47:0.0061532464)96:0.0253748196,((((Peasiella_conoidalis:0.0262707858,Peasiella_tantilla:0.0241850462)100:0.0217591784,(((Peasiella_fasciata:0.0412298850,(Peasiella_habei:0.0319578463,Peasiella_lutulenta:0.0288064060)100:0.0053752070)100:0.0285075444,(Peasiella_fuscopiperata:0.0496523381,Peasiella_infracostata:0.0396289182)100:0.0100573028)98:0.0080729172,Peasiella_patula:0.1080989025)55:0.0066425849)51:0.0052176245,Peasiella_roepstorffiana:0.0532360445)94:0.0088091910,(Peasiella_isseli:0.0347357952,Peasiella_mauritiana:0.0084850242)100:0.0759334965)100:0.0548747280)86:0.0160407163,(Mainwaringia_leithii:0.2695928727,Mainwaringia_rhizophila:1.8304575499)100:0.1694956867)77:0.0084575075,((((((((Echinolittorina_albicarinata:0.0222359776,(Echinolittorina_atrata:0.0135317471,Echinolittorina_porcata:0.0165362450)100:0.0102766287)93:0.0027302208,(Echinolittorina_fuscolineata:0.0012271183,Echinolittorina_parcipicta:0.0029353370)100:0.0274829779)99:0.0083515739,Echinolittorina_santelenae:0.0192654565)99:0.0141027394,(((((Echinolittorina_angustior:0.0233876341,Echinolittorina_penicillata:0.0227181178)65:0.0043863985,(((Echinolittorina_aspera:0.0010877241,Echinolittorina_tenuistriata:0.0007056889)99:0.0014056836,Echinolittorina_dubiosa:0.0021847342)97:0.0200024365,Echinolittorina_interrupta:0.0185595610)93:0.0043439545)67:0.0059903950,((Echinolittorina_apicina:0.0018110819,Echinolittorina_paytensis:0.0021295463)100:0.0306977273,((Echinolittorina_conspersa:0.0107376956,Echinolittorina_modesta:0.0209634851)100:0.0099447131,Echinolittorina_ziczac:0.0165012893)90:0.0117196195)89:0.0029496233)54:0.0068323112,((Echinolittorina_pulchella:0.0058072835,Echinolittorina_punctata:0.0103538758)99:0.0149844926,Echinolittorina_dilatata:0.0218106096)53:0.0120963914)96:0.0034358956,(Echinolittorina_lineolata:0.0477157498,Echinolittorina_peruviana:0.0301245003)100:0.0119713218)98:0.0038400537)99:0.0060862838,(((Echinolittorina_granosa:0.0202053713,(Echinolittorina_helenae:0.0072953250,Echinolittorina_miliaris:0.0064668386)100:0.0117924488)100:0.0100182007,(Echinolittorina_tuberculata:0.0302052771,Echinolittorina_vermeiji:0.0247410189)100:0.0141575904)100:0.0066078590,Echinolittorina_lemniscata:0.0369644103)99:0.0061508564)84:0.0044360105,((Echinolittorina_meleagris:0.0041242354,Echinolittorina_peregrinator:0.0082033258)100:0.0090066570,Echinolittorina_mespillum:0.0153386046)100:0.0456290620)99:0.0059115663,((((Echinolittorina_australis:0.0279630014,Echinolittorina_leucosticta:0.0126314963)100:0.0145865944,(((Echinolittorina_cinerea:0.0160810942,(Echinolittorina_hawaiiensis:0.0208006611,(Echinolittorina_millegrana:0.0015210892,Echinolittorina_reticulata:0.0023902711)100:0.0195794897)100:0.0071863875)81:0.0062880404,(Echinolittorina_novaezelandiae:0.0147032530,Echinolittorina_vidua:0.0176502478)100:0.0160606389)80:0.0017983054,(Echinolittorina_feejeensis:0.0106723911,(Echinolittorina_melanacme:0.0005226121,Echinolittorina_tricincta:0.0036664480)100:0.0121612803)100:0.0125201597)100:0.0102393412)86:0.0051165940,Echinolittorina_radiata:0.0428182816)98:0.0056757551,((Echinolittorina_natalensis:0.0348188531,Echinolittorina_pascua:0.0225070718)100:0.0077570038,Echinolittorina_sundaica:0.0579859951)98:0.0032803280)99:0.0042923784)99:0.0132496166,(Nodilittorina_pyramidalis:0.0038561873,Echinolittorina_malaccana:0.0000027442)100:0.0231324502)88:0.0100996916)66:0.0110097270)70:0.0090053003,(((Austrolittorina_antipodum:0.0150611078,Austrolittorina_cincta:0.0154040623)100:0.0139811404,(Austrolittorina_fernandezensis:0.0203444310,Austrolittorina_unifasciata:0.0265584414)100:0.0184056636)100:0.0234076226,Austrolittorina_araucana:0.0548527541)99:0.0201580156)57:0.0061919103,(Cenchritis_muricatus:0.0389243506,(Littoraria_aberrans:0.0627495501,(Littoraria_albicans:0.0438798821,(((((((((Littoraria_angulifera:0.0159253488,(Littoraria_bengalensis:0.0136181707,Littoraria_intermedia:0.0052974257)100:0.0043810110)99:0.0018174773,(Littoraria_pallescens:0.0210145081,Littoraria_philippiana:0.0211569814)100:0.0053373282)98:0.0032781566,(Littoraria_cingulata:0.0043356157,Littoraria_filosa:0.0064462271)100:0.0131055336)85:0.0030946276,Littoraria_ardouiniana:0.0189608407)91:0.0028159764,(Littoraria_lutea:0.0212581994,Littoraria_luteola:0.0241646457)100:0.0081102139)99:0.0033724545,Littoraria_subvittata:0.0268931991)100:0.0134688630,(((Littoraria_coccinea:0.0250999861,Littoraria_undulata:0.0208804722)100:0.0069181959,Littoraria_mauritiana:0.0213560709)100:0.0037792343,Littoraria_pintado:0.0317879196)100:0.0122474196)100:0.0103309874,((Littoraria_cingulifera:0.0363148992,(((((Littoraria_irrorata:0.0101636638,Littoraria_variegata:0.0101446815)100:0.0068578477,Littoraria_zebra:0.0138448218)100:0.0025983433,Littoraria_varia:0.0186116589)100:0.0089673955,Littoraria_nebulosa:0.0252922984)94:0.0055465689,(Littoraria_rosewateri:0.0330900963,Littoraria_tessellata:0.0294511159)86:0.0067139865)84:0.0025146786)85:0.0062520398,Littoraria_flava:0.0326974861)100:0.0124858378)96:0.0050137249,(((((Littoraria_articulata:0.0202003168,Littoraria_conica:0.0223850942)98:0.0029296279,Littoraria_strigata:0.0107909209)98:0.0022964582,(Littoraria_carinifera:0.0194385721,Littoraria_sulculosa:0.0300975628)96:0.0026277317)98:0.0021233857,(((Littoraria_flammea:0.0101141150,Littoraria_melanostoma:0.0222955228)100:0.0067017685,(Littoraria_scabra:0.0107122690,Littoraria_sinensis:0.0046441491)99:0.0116649801)97:0.0036403271,Littoraria_ianthostoma:0.0244568380)96:0.0027292724)99:0.0073188255,Littoraria_vespacea:0.0374906886)100:0.0113158386)100:0.0066109009)99:0.0070752570)100:0.0154968820)100:0.0175526562)67:0.0112065654,((Tectarius_cumingii:0.0234397688,Tectarius_spinulosus:0.0173686292)100:0.0296815162,Tectarius_striatus:0.0598376252)85:0.0109260121)53:0.0094274819,Tectarius_antonii:0.0571832523)60:0.0247834102,(Tectarius_grandinatus:0.0309004645,(Tectarius_tectumpersicum:0.0263394745,(Tectarius_viviparus:0.0268052330,Tectarius_niuensis:0.0971250028)100:0.0217443571)99:0.0230256671)99:0.0304277444,Aplysia_parvula:2.9425600432);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 20:37:09 2026
+Total CPU time used: 751.561368 seconds (0h:12m:31s)
+Total wall-clock time used: 764.5941732 seconds (0h:12m:44s)
+

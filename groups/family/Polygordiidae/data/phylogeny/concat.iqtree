@@ -1,0 +1,210 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 15 taxa with 3 partitions and 1834 total sites (38.6732% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	9	873	436	337	350	350	16S.fasta
+   2	DNA	14	221	96	66	128	128	COI.fasta
+   3	DNA	8	740	342	200	275	275	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2+F+G4:16S.fasta,TN+I+G4:COI.fasta,TN+F+G4:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2+F+G4         -5079.332   10174.664 + 3.01e-314   10174.831 + 3.23e-314   10212.839 + 1.48e-323
+   2  TN+I+G4           -1420.540    2851.079 + 3.01e-314    2851.358 + 3.23e-314    2868.070 + 1.48e-323
+   3  TN+F+G4           -3737.089    7488.178 + 3.01e-314    7488.331 + 3.23e-314    7520.425 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F+G4      0.9534  TIM2{17.015,27.6514,81.7534}+F{0.319816,0.214316,0.189183,0.276685}+G4{0.28629}
+   2  TN+F+I+G4      3.7546  TN{2.08854,72.2818}+F{0.299704,0.211633,0.282944,0.205718}+I{0.17231}+G4{0.116995}
+   3  TN+F+G4        0.2323  TN{1.41902,2.33098}+F{0.158836,0.290282,0.304846,0.246036}+G4{1.07347}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -10230.2877 (s.e. 159.6243)
+Unconstrained log-likelihood (without tree): -8997.8503
+Number of free parameters (#branches + #model parameters): 49
+Akaike information criterion (AIC) score: 20558.5753
+Corrected Akaike information criterion (AICc) score: 20561.3220
+Bayesian information criterion (BIC) score: 20828.7738
+
+Marginal log-likelihood of the tree: -10924.2321
+Marginal Akaike information criterion (mAIC) score: 21946.4641
+
+Total tree length (sum of branch lengths): 15.7162
+Sum of internal branch lengths: 3.7680 (23.9754% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0005) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Tubifex_tubifex' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                  +--Polygordius_appendiculatus
+                               +--| (70)
+                               |  +--Polygordius_kurthcarolae
+                            +--| (55)
+                            |  |  +--Polygordius_lacteus
+                            |  +--| (76)
+                            |     +--Polygordius_neapolitanus
+                         +--| (68)
+                         |  +--Polygordius_pacificus
+                      +--| (54)
+                      |  +--Polygordius_jenniferae
+                 +----| (67)
+                 |    |      +--Polygordius_eschaturus
+                 |    |  +---| (65)
+                 |    |  |   |  +**Polygordius_kurthsusanae
+                 |    |  |   +--| (80)
+                 |    |  |      +--Polygordius_madrasensis
+                 |    +**| (31)
+                 |       +--Polygordius_erikae
++----------------| (97)
+|                |    +--Polygordius_jouinae
+|                +----| (99)
+|                     +--Polygordius_triestinus
+|
+|    +-----------------------------------------------------Capitella_capitata
++----| (80)
+|    +-------------------------------------------Alvinella_caudata
+|
++------------------------Tubifex_tubifex
+
+Tree in newick format:
+
+(((((((Polygordius_appendiculatus:0.0783671074,Polygordius_kurthcarolae:0.2926207461)70:0.0797564511,(Polygordius_lacteus:0.1149665496,Polygordius_neapolitanus:0.1674367341)76:0.0460497228)55:0.0942652694,Polygordius_pacificus:0.2136670460)68:0.0602363426,Polygordius_jenniferae:0.0887522243)54:0.1858937395,((Polygordius_eschaturus:0.1811270827,(Polygordius_kurthsusanae:0.0000010781,Polygordius_madrasensis:0.0202467127)80:0.2403603455)65:0.3368844466,Polygordius_erikae:0.0410293058)31:0.0000027465)67:0.4200687524,(Polygordius_jouinae:0.2584440609,Polygordius_triestinus:0.2517106443)99:0.4386039281)97:1.4115475080,(Capitella_capitata:4.4796002291,Alvinella_caudata:3.6347531553)80:0.4543548775,Tubifex_tubifex:2.1254620950);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -10230.288158
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                  +--Polygordius_appendiculatus
+                               +--| (70)
+                               |  +--Polygordius_kurthcarolae
+                            +--| (55)
+                            |  |  +--Polygordius_lacteus
+                            |  +--| (76)
+                            |     +--Polygordius_neapolitanus
+                         +--| (68)
+                         |  +--Polygordius_pacificus
+                      +--| (54)
+                      |  +--Polygordius_jenniferae
+                 +----| (67)
+                 |    |      +--Polygordius_eschaturus
+                 |    |  +---| (65)
+                 |    |  |   |  +--Polygordius_kurthsusanae
+                 |    |  |   +--| (80)
+                 |    |  |      +--Polygordius_madrasensis
+                 |    +--| (31)
+                 |       +--Polygordius_erikae
++----------------| (97)
+|                |    +--Polygordius_jouinae
+|                +----| (99)
+|                     +--Polygordius_triestinus
+|
+|    +-----------------------------------------------------Capitella_capitata
++----| (80)
+|    +-------------------------------------------Alvinella_caudata
+|
++------------------------Tubifex_tubifex
+
+
+Consensus tree in newick format: 
+
+(((((((Polygordius_appendiculatus:0.0793189732,Polygordius_kurthcarolae:0.2909017734)70:0.0789404826,(Polygordius_lacteus:0.1150660767,Polygordius_neapolitanus:0.1674250259)76:0.0461268507)55:0.0907588920,Polygordius_pacificus:0.2125329886)68:0.0631089872,Polygordius_jenniferae:0.0882328574)54:0.1865612348,((Polygordius_eschaturus:0.1792378937,(Polygordius_kurthsusanae:0.0000021373,Polygordius_madrasensis:0.0202327581)80:0.2406866914)65:0.3394269270,Polygordius_erikae:0.0404723283)31:0.0000026877)67:0.4200170999,(Polygordius_jouinae:0.2585715168,Polygordius_triestinus:0.2517743613)99:0.4388693159)97:1.4109208608,(Capitella_capitata:4.4846117419,Alvinella_caudata:3.6383784060)80:0.4495573962,Tubifex_tubifex:2.1266882053);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 23:53:19 2026
+Total CPU time used: 16.251445 seconds (0h:0m:16s)
+Total wall-clock time used: 16.49680209 seconds (0h:0m:16s)
+

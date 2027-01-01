@@ -1,0 +1,309 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 39 taxa with 4 partitions and 3137 total sites (39.5707% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	30	442	326	233	140	140	16S.fasta
+   2	DNA	17	1508	345	174	991	991	18S.fasta
+   3	DNA	35	753	422	327	267	267	28S.fasta
+   4	DNA	20	434	181	141	271	271	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: HKY+F+G4:16S.fasta,TNe+I:18S.fasta,TIM3+F+G4:28S.fasta,TN+F+I+G4:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  HKY+F+G4          -5771.417   11554.834 + 3.04e-314   11555.027 + 3.23e-314   11579.382 + 1.48e-323
+   2  TNe+I             -4913.920    9835.839 + 3.04e-314    9835.866 + 3.23e-314    9857.114 + 1.48e-323
+   3  TIM3+F+G4         -4429.960    8875.920 + 3.04e-314    8876.113 + 3.23e-314    8912.912 + 1.48e-323
+   4  TN+F+I+G4         -3455.569    6927.139 + 3.04e-314    6927.478 + 3.23e-314    6959.723 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  HKY+F+G4       0.8378  HKY{6.35371}+F{0.330606,0.107087,0.199938,0.362369}+G4{0.260726}
+   2  TNe+I          0.0339  TNe{1.57573,2.72479}+FQ+I{0.403154}
+   3  TIM3+F+G4      0.0847  TIM3{0.614105,1.1664,1.92294}+F{0.235344,0.253849,0.292336,0.218471}+G4{1.39426}
+   4  TN+F+I+G4      6.1102  TN{13.5811,91.9842}+F{0.260603,0.195537,0.218792,0.325068}+I{0.340965}+G4{0.114708}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -18540.4554 (s.e. 359.6295)
+Unconstrained log-likelihood (without tree): -15003.7108
+Number of free parameters (#branches + #model parameters): 100
+Akaike information criterion (AIC) score: 37280.9107
+Corrected Akaike information criterion (AICc) score: 37287.5642
+Bayesian information criterion (BIC) score: 37886.0130
+
+Marginal log-likelihood of the tree: -21318.7513
+Marginal Akaike information criterion (mAIC) score: 42837.5025
+
+Total tree length (sum of branch lengths): 26.4165
+Sum of internal branch lengths: 11.0978 (42.0111% of tree length)
+
+WARNING: 3 near-zero internal branches (<0.0003) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Palaemon_pugio' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                                          +---Anisogammarus_pugettensis
+                                                       +--| (96)
+                                                       |  +--Locustogammarus_locustoides
+                                                    +**| (62)
+                                                    |  +--Jesogammarus_jesoensis
+                    +-------------------------------| (100)
+                    |                               |  +--Eogammarus_possjeticus
+                    |                               +--| (98)
+                    |                                  +--Eogammarus_tiuschovi
+                 +--| (24)
+                 |  |        +--Eogammarus_confervicolus
+                 |  |     +--| (94)
+                 |  |     |  +**Eogammarus_oclairi
+                 |  |  +--| (60)
+                 |  |  |  +--Eogammarus_kygi
+                 |  +--| (52)
+                 |     +---Ramellogammarus_vancouverensis
+              +--| (40)
+              |  |              +--Jesogammarus_annandalei
+              |  |           +--| (96)
+              |  |           |  |     +--Jesogammarus_fluvialis
+              |  |           |  |  +--| (72)
+              |  |           |  |  |  |  +**Jesogammarus_naritai
+              |  |           |  |  |  +**| (46)
+              |  |           |  |  |     +--Jesogammarus_suwaensis
+              |  |           |  +**| (58)
+              |  |           |     +**Jesogammarus_koreaensis
+              |  |        +--| (64)
+              |  |        |  |  +--Eurypodogammarus_helobius
+              |  |        |  +--| (80)
+              |  |        |     |     +--Fuxigammarus_antespinosus
+              |  |        |     |  +--| (99)
+              |  |        |     |  |  +--Fuxigammarus_barbatus
+              |  |        |     +--| (82)
+              |  |        |        +--Fuxigammarus_cornutus
+              |  |     +--| (100)
+              |  |     |  +--Jesogammarus_debilis
+              |  |  +--| (78)
+              |  |  |  |        +--Jesogammarus_bousfieldi
+              |  |  |  |     +--| (99)
+              |  |  |  |     |  +--Jesogammarus_paucisetulosus
+              |  |  |  |  +--| (93)
+              |  |  |  |  |  |           +--Jesogammarus_fujinoi
+              |  |  |  |  |  |        +--| (99)
+              |  |  |  |  |  |        |  +--Jesogammarus_shonaiensis
+              |  |  |  |  |  |     +--| (91)
+              |  |  |  |  |  |     |  +--Jesogammarus_hokurikuensis
+              |  |  |  |  |  |  +--| (98)
+              |  |  |  |  |  |  |  +--Jesogammarus_mikadoi
+              |  |  |  |  |  +--| (94)
+              |  |  |  |  |     |  +--Jesogammarus_hinumensis
+              |  |  |  |  |     +--| (92)
+              |  |  |  |  |        +--Jesogammarus_ikiensis
+              |  |  |  +--| (98)
+              |  |  |     |  +--Jesogammarus_hebeiensis
+              |  |  |     +--| (99)
+              |  |  |        |  +**Jesogammarus_spinopalpus
+              |  |  |        +--| (87)
+              |  |  |           +--Jesogammarus_fontanus
+              |  +--| (99)
+              |     +--Jesogammarus_uchiyamaryui
+           +--| (50)
+           |  +--Spasskogammarus_spasskii
+       +---| (98)
+       |   |    +--Ramellogammarus_oregonensis
+       |   +----| (99)
+       |        +**Ramellogammarus_similimanus
++------| (98)
+|      |    +---Gammarus_locusta
+|      +----| (100)
+|           +---Eulimnogammarus_vittatus
+|
+|                +----Morinoia_japonica
++----------------| (100)
+|                +-------------------Hyalella_azteca
+|
++-----------------------------------------------------------Palaemon_pugio
+
+Tree in newick format:
+
+(((((((((Anisogammarus_pugettensis:0.5262758767,Locustogammarus_locustoides:0.4410211864)96:0.1199606497,Jesogammarus_jesoensis:0.1764385018)62:0.0000022906,(Eogammarus_possjeticus:0.2633442773,Eogammarus_tiuschovi:0.1399550488)98:0.2762193011)100:4.1108743670,(((Eogammarus_confervicolus:0.0016930367,Eogammarus_oclairi:0.0000021233)94:0.3488652615,Eogammarus_kygi:0.1219990254)60:0.0349909088,Ramellogammarus_vancouverensis:0.5964503710)52:0.0632744216)24:0.0165633999,(((((Jesogammarus_annandalei:0.0070355883,((Jesogammarus_fluvialis:0.0053310653,(Jesogammarus_naritai:0.0000023022,Jesogammarus_suwaensis:0.0026430106)46:0.0000010022)72:0.0013637286,Jesogammarus_koreaensis:0.0000010022)58:0.0000012051)96:0.1295674291,(Eurypodogammarus_helobius:0.0758713962,((Fuxigammarus_antespinosus:0.0147662927,Fuxigammarus_barbatus:0.0141147481)99:0.0346683037,Fuxigammarus_cornutus:0.0264313732)82:0.0193731729)80:0.0223197181)64:0.0050310634,Jesogammarus_debilis:0.0762155073)100:0.1237602761,(((Jesogammarus_bousfieldi:0.1079039360,Jesogammarus_paucisetulosus:0.1203101164)99:0.0411188192,((((Jesogammarus_fujinoi:0.0362226856,Jesogammarus_shonaiensis:0.0467926482)99:0.0298720641,Jesogammarus_hokurikuensis:0.0472676342)91:0.0425929743,Jesogammarus_mikadoi:0.0988746289)98:0.0382041895,(Jesogammarus_hinumensis:0.0632479596,Jesogammarus_ikiensis:0.0721390474)92:0.0453361998)94:0.0307061372)93:0.0200520764,(Jesogammarus_hebeiensis:0.0140881977,(Jesogammarus_spinopalpus:0.0000023401,Jesogammarus_fontanus:0.0022958394)87:0.0340876799)99:0.0549716646)98:0.0582943147)78:0.0068707890,Jesogammarus_uchiyamaryui:0.1206942781)99:0.1050521842)40:0.0363564297,Spasskogammarus_spasskii:0.3228721335)50:0.1224312610,(Ramellogammarus_oregonensis:0.0217296092,Ramellogammarus_similimanus:0.0000010022)99:0.7498495207)98:0.5030642967,(Gammarus_locusta:0.5167597185,Eulimnogammarus_vittatus:0.5045840823)100:0.7196540846)98:0.9649556176,(Morinoia_japonica:0.6631217168,Hyalella_azteca:2.5604595992)100:2.1875221050,Palaemon_pugio:7.5096630274);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -18540.456578
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                                          +---Anisogammarus_pugettensis
+                                                       +--| (96)
+                                                       |  +--Locustogammarus_locustoides
+                                                    +--| (62)
+                                                    |  +--Jesogammarus_jesoensis
+                    +-------------------------------| (100)
+                    |                               |  +--Eogammarus_possjeticus
+                    |                               +--| (98)
+                    |                                  +--Eogammarus_tiuschovi
+                 +--| (24)
+                 |  |        +--Eogammarus_confervicolus
+                 |  |     +--| (94)
+                 |  |     |  +--Eogammarus_oclairi
+                 |  |  +--| (60)
+                 |  |  |  +--Eogammarus_kygi
+                 |  +--| (52)
+                 |     +---Ramellogammarus_vancouverensis
+              +--| (40)
+              |  |              +--Jesogammarus_annandalei
+              |  |           +--| (96)
+              |  |           |  |     +--Jesogammarus_fluvialis
+              |  |           |  |  +--| (72)
+              |  |           |  |  |  |  +--Jesogammarus_naritai
+              |  |           |  |  |  +--| (46)
+              |  |           |  |  |     +--Jesogammarus_suwaensis
+              |  |           |  +--| (58)
+              |  |           |     +--Jesogammarus_koreaensis
+              |  |        +--| (64)
+              |  |        |  |  +--Eurypodogammarus_helobius
+              |  |        |  +--| (80)
+              |  |        |     |     +--Fuxigammarus_antespinosus
+              |  |        |     |  +--| (99)
+              |  |        |     |  |  +--Fuxigammarus_barbatus
+              |  |        |     +--| (82)
+              |  |        |        +--Fuxigammarus_cornutus
+              |  |     +--| (100)
+              |  |     |  +--Jesogammarus_debilis
+              |  |  +--| (78)
+              |  |  |  |        +--Jesogammarus_bousfieldi
+              |  |  |  |     +--| (99)
+              |  |  |  |     |  +--Jesogammarus_paucisetulosus
+              |  |  |  |  +--| (93)
+              |  |  |  |  |  |           +--Jesogammarus_fujinoi
+              |  |  |  |  |  |        +--| (99)
+              |  |  |  |  |  |        |  +--Jesogammarus_shonaiensis
+              |  |  |  |  |  |     +--| (91)
+              |  |  |  |  |  |     |  +--Jesogammarus_hokurikuensis
+              |  |  |  |  |  |  +--| (98)
+              |  |  |  |  |  |  |  +--Jesogammarus_mikadoi
+              |  |  |  |  |  +--| (94)
+              |  |  |  |  |     |  +--Jesogammarus_hinumensis
+              |  |  |  |  |     +--| (92)
+              |  |  |  |  |        +--Jesogammarus_ikiensis
+              |  |  |  +--| (98)
+              |  |  |     |  +--Jesogammarus_hebeiensis
+              |  |  |     +--| (99)
+              |  |  |        |  +--Jesogammarus_spinopalpus
+              |  |  |        +--| (87)
+              |  |  |           +--Jesogammarus_fontanus
+              |  +--| (99)
+              |     +--Jesogammarus_uchiyamaryui
+           +--| (50)
+           |  +--Spasskogammarus_spasskii
+       +---| (98)
+       |   |    +--Ramellogammarus_oregonensis
+       |   +----| (99)
+       |        +--Ramellogammarus_similimanus
++------| (98)
+|      |    +---Gammarus_locusta
+|      +----| (100)
+|           +---Eulimnogammarus_vittatus
+|
+|                +----Morinoia_japonica
++----------------| (100)
+|                +-------------------Hyalella_azteca
+|
++-----------------------------------------------------------Palaemon_pugio
+
+
+Consensus tree in newick format: 
+
+(((((((((Anisogammarus_pugettensis:0.5261907176,Locustogammarus_locustoides:0.4409257484)96:0.1199608836,Jesogammarus_jesoensis:0.1764224194)62:0.0000020318,(Eogammarus_possjeticus:0.2632905456,Eogammarus_tiuschovi:0.1399229480)98:0.2761842099)100:4.1102933845,(((Eogammarus_confervicolus:0.0016921494,Eogammarus_oclairi:0.0000028622)94:0.3488172286,Eogammarus_kygi:0.1219762730)60:0.0349288829,Ramellogammarus_vancouverensis:0.5963458635)52:0.0628730582)24:0.0171107689,(((((Jesogammarus_annandalei:0.0070333706,((Jesogammarus_fluvialis:0.0053289028,(Jesogammarus_naritai:0.0000026564,Jesogammarus_suwaensis:0.0026419440)46:0.0000026564)72:0.0007519317,Jesogammarus_koreaensis:0.0000022979)58:0.0006125972)96:0.1295135443,(Eurypodogammarus_helobius:0.0758577199,((Fuxigammarus_antespinosus:0.0147608201,Fuxigammarus_barbatus:0.0141120726)99:0.0346640427,Fuxigammarus_cornutus:0.0264258003)82:0.0193719605)80:0.0223231950)64:0.0050307270,Jesogammarus_debilis:0.0761920324)100:0.1237383585,(((Jesogammarus_bousfieldi:0.1078718076,Jesogammarus_paucisetulosus:0.1202645484)99:0.0411162317,((((Jesogammarus_fujinoi:0.0362227706,Jesogammarus_shonaiensis:0.0467796817)99:0.0298745782,Jesogammarus_hokurikuensis:0.0472716186)91:0.0425785045,Jesogammarus_mikadoi:0.0988536665)98:0.0382063042,(Jesogammarus_hinumensis:0.0632178734,Jesogammarus_ikiensis:0.0721194130)92:0.0453487996)94:0.0307197716)93:0.0200710887,(Jesogammarus_hebeiensis:0.0140923270,(Jesogammarus_spinopalpus:0.0000022388,Jesogammarus_fontanus:0.0023499817)87:0.0340230125)99:0.0549720492)98:0.0582956026)78:0.0068769235,Jesogammarus_uchiyamaryui:0.1206632437)99:0.1049918813)40:0.0363596231,Spasskogammarus_spasskii:0.3228114276)50:0.1224062963,(Ramellogammarus_oregonensis:0.0217278591,Ramellogammarus_similimanus:0.0000022979)99:0.7498267307)98:0.5030769966,(Gammarus_locusta:0.5165834878,Eulimnogammarus_vittatus:0.5045175866)100:0.7197962910)98:0.9655190259,(Morinoia_japonica:0.6631937813,Hyalella_azteca:2.5604211585)100:2.1869781338,Palaemon_pugio:7.5090961361);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 17:19:58 2026
+Total CPU time used: 52.268682 seconds (0h:0m:52s)
+Total wall-clock time used: 53.19075704 seconds (0h:0m:53s)
+

@@ -1,0 +1,352 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 49 taxa with 6 partitions and 4486 total sites (63.9218% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	11	348	186	131	124	124	12S.fasta
+   2	DNA	16	238	41	20	212	212	16S.fasta
+   3	DNA	12	1737	146	36	1555	1555	18S.fasta
+   4	DNA	10	1058	350	149	480	480	28S.fasta
+   5	DNA	49	549	322	221	268	268	COI.fasta
+   6	DNA	24	556	339	263	256	256	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM2u+F+G4:12S.fasta,TPM2u+F+I:16S.fasta,TIM2+F+I:18S.fasta,TIM2+F+G4:28S.fasta,GTR+F+I+R4:COI.fasta,GTR+F+I+G4:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM2u+F+G4        -2509.701    5033.402 + 3.04e-314    5033.731 + 3.23e-314    5060.367 + 1.48e-323
+   2  TPM2u+F+I          -628.254    1270.508 + 3.04e-314    1270.995 + 3.23e-314    1294.814 + 1.48e-323
+   3  TIM2+F+I          -3737.469    7490.937 + 3.04e-314    7491.020 + 3.23e-314    7534.616 + 1.48e-323
+   4  TIM2+F+G4         -4672.235    9360.470 + 3.04e-314    9360.608 + 3.23e-314    9400.184 + 1.48e-323
+   5  GTR+F+I+R4        -9353.891   18739.782 + 3.04e-314   18740.804 + 3.23e-314   18808.711 + 1.48e-323
+   6  GTR+F+I+G4        -6072.349   12166.698 + 3.04e-314   12167.183 + 3.23e-314   12214.226 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM2u+F+G4     2.5593  TPM2u{2.16491,4.35197}+F{0.301719,0.151619,0.178283,0.368379}+G4{0.629197}
+   2  TPM2u+F+I      0.2154  TPM2u{5.51144,13.2988}+F{0.308501,0.164031,0.222928,0.304539}+I{0.8754}
+   3  TIM2+F+I       0.0577  TIM2{2.17487,1.68194,5.25491}+F{0.262785,0.211104,0.262875,0.263236}+I{0.793927}
+   4  TIM2+F+G4      0.6684  TIM2{1.77621,2.85911,4.75347}+F{0.271114,0.210738,0.255869,0.262279}+G4{0.877174}
+   5  GTR+F+I+R4     3.1264  GTR{1.23076,19.6779,9.71972,2.55617,28.3836}+F{0.23406,0.172816,0.204313,0.388811}+I{0.365513}+R4{0.263742,0.0644775,0.0828118,0.629659,0.230109,1.7989,0.0578252,8.93916}
+   6  GTR+F+I+G4     1.8352  GTR{1.02303,1.33956,2.00428,0.939083,1.84279}+F{0.297897,0.174155,0.201249,0.326698}+I{0.335782}+G4{1.18955}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -26934.3016 (s.e. 632.2920)
+Unconstrained log-likelihood (without tree): -18085.3441
+Number of free parameters (#branches + #model parameters): 151
+Akaike information criterion (AIC) score: 54170.6031
+Corrected Akaike information criterion (AICc) score: 54181.1947
+Bayesian information criterion (BIC) score: 55138.3194
+
+Marginal log-likelihood of the tree: -30843.8164
+Marginal Akaike information criterion (mAIC) score: 61989.6327
+
+Total tree length (sum of branch lengths): 5.0002
+Sum of internal branch lengths: 0.7876 (15.7520% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Limnias_melicerta' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                             +--Brachionus_angularis
+                                          +--| (66)
+                                          |  +--Brachionus_diversicornis
+                                       +--| (62)
+                                       |  +--Brachionus_caudatus
+                                    +--| (50)
+                                    |  |     +--Brachionus_falcatus
+                                    |  |  +--| (86)
+                                    |  |  |  +--Brachionus_kostei
+                                    |  +--| (78)
+                                    |     |  +--Brachionus_forficula
+                                    |     +--| (80)
+                                    |        +--Brachionus_sericus
+                                 +--| (35)
+                                 |  +--Brachionus_budapestinensis
+                              +--| (61)
+                              |  +--Brachionus_variabilis
+                           +--| (66)
+                           |  +--Brachionus_leydigii
+                        +--| (54)
+                        |  +--Brachionus_havanaensis
+                     +--| (49)
+                     |  |  +--Brachionus_bidentatus
+                     |  +--| (81)
+                     |     +--Brachionus_urceus
+                  +--| (38)
+                  |  |  +--Brachionus_calyciflorus
+                  |  +--| (58)
+                  |     |  +--Brachionus_rubens
+                  |     +--| (86)
+                  |        +--Brachionus_sessilis
+               +--| (66)
+               |  |  +--Brachionus_quadridentatus
+               |  +--| (68)
+               |     +--Brachionus_urceolaris
+            +--| (47)
+            |  |     +--Brachionus_dorcas
+            |  |  +--| (29)
+            |  |  |  +--Brachionus_fernandoi
+            |  +--| (100)
+            |     +--Brachionus_elevatus
+         +--| (79)
+         |  |  +--Brachionus_dimidiatus
+         |  +--| (99)
+         |     |           +--Brachionus_ibericus
+         |     |        +--| (100)
+         |     |        |  +--Brachionus_koreanus
+         |     |     +--| (97)
+         |     |     |  +--Brachionus_rotundiformis
+         |     |  +--| (93)
+         |     |  |  +--Brachionus_manjavacas
+         |     +--| (87)
+         |        |     +--Brachionus_plicatilis
+         |        |  +--| (98)
+         |        |  |  +--Brachionus_paranguensis
+         |        +--| (99)
+         |           +--Brachionus_asplanchnoidis
+      +--| (56)
+      |  |  +--Plationus_patulus
+      |  +--| (47)
+      |     +--Platyias_quadricornis
+   +--| (95)
+   |  +-------------------------------------------------------Philodina_roseola
++--| (86)
+|  |     +--Keratella_quadrata
+|  |  +--| (95)
+|  |  |  |                 +--Keratella_cochlearis
+|  |  |  |              +--| (87)
+|  |  |  |              |  |  +--Notholca_acuminata
+|  |  |  |              |  +--| (91)
+|  |  |  |              |     +--Keratella_americana
+|  |  |  |           +--| (68)
+|  |  |  |           |  +--Kellicottia_bostoniensis
+|  |  |  |        +--| (62)
+|  |  |  |        |  |  +--Keratella_crassa
+|  |  |  |        |  +--| (64)
+|  |  |  |        |     +--Keratella_tecta
+|  |  |  |     +--| (51)
+|  |  |  |     |  +--Kellicottia_longispina
+|  |  |  |  +--| (44)
+|  |  |  |  |  |        +--Keratella_hiemalis
+|  |  |  |  |  |     +--| (98)
+|  |  |  |  |  |     |  +--Keratella_serrulata
+|  |  |  |  |  |  +--| (95)
+|  |  |  |  |  |  |  +--Keratella_valga
+|  |  |  |  |  +--| (72)
+|  |  |  |  |     |  +--Anuraeopsis_fissa
+|  |  |  |  |     +--| (46)
+|  |  |  |  |        +--Keratella_tropica
+|  |  |  +--| (26)
+|  |  |     +--Keratella_morenoi
+|  +--| (63)
+|     +---Encentrum_astridae
+|
++--Monommata_maculata
+|
++-------------Limnias_melicerta
+
+Tree in newick format:
+
+((((((((((((((((Brachionus_angularis:0.0822130406,Brachionus_diversicornis:0.0952753156)66:0.0155679239,Brachionus_caudatus:0.0532552781)62:0.0109002933,((Brachionus_falcatus:0.0273747747,Brachionus_kostei:0.0384915940)86:0.0127807270,(Brachionus_forficula:0.0239443110,Brachionus_sericus:0.0380887997)80:0.0110923325)78:0.0300221090)50:0.0058185642,Brachionus_budapestinensis:0.0665153637)35:0.0024159791,Brachionus_variabilis:0.0370667196)61:0.0114024656,Brachionus_leydigii:0.0516626531)66:0.0115017142,Brachionus_havanaensis:0.0372760879)54:0.0086324032,(Brachionus_bidentatus:0.0229572691,Brachionus_urceus:0.0147533095)81:0.0061251275)49:0.0157916249,(Brachionus_calyciflorus:0.0518451109,(Brachionus_rubens:0.0407560538,Brachionus_sessilis:0.0481805051)86:0.0142125127)58:0.0087551735)38:0.0097201511,(Brachionus_quadridentatus:0.0747612813,Brachionus_urceolaris:0.0521716627)68:0.0069707743)66:0.0162049809,((Brachionus_dorcas:0.0331700076,Brachionus_fernandoi:0.0326532663)29:0.0038140405,Brachionus_elevatus:0.0056276572)100:0.0667679869)47:0.0037334004,(Brachionus_dimidiatus:0.0511835528,((((Brachionus_ibericus:0.0076461754,Brachionus_koreanus:0.0733313392)100:0.0853043760,Brachionus_rotundiformis:0.0215331270)97:0.0249265893,Brachionus_manjavacas:0.0471220074)93:0.0178011441,((Brachionus_plicatilis:0.0262688927,Brachionus_paranguensis:0.0198120207)98:0.0081909708,Brachionus_asplanchnoidis:0.0216724622)99:0.0174362353)87:0.0101845280)99:0.0422867386)79:0.0131052659,(Plationus_patulus:0.0712378236,Platyias_quadricornis:0.0470189325)47:0.0052595367)56:0.0127791230,Philodina_roseola:1.5153330385)95:0.0316405581,((Keratella_quadrata:0.0589367207,((((((Keratella_cochlearis:0.0519654742,(Notholca_acuminata:0.0416836085,Keratella_americana:0.0814927231)91:0.0055176631)87:0.0121440570,Kellicottia_bostoniensis:0.0636316383)68:0.0016147303,(Keratella_crassa:0.0592036319,Keratella_tecta:0.0530154121)64:0.0099667558)62:0.0019768269,Kellicottia_longispina:0.0997511094)51:0.0075585185,(((Keratella_hiemalis:0.0471393676,Keratella_serrulata:0.0677354628)98:0.0116326309,Keratella_valga:0.0293400131)95:0.0098893232,(Anuraeopsis_fissa:0.0783914426,Keratella_tropica:0.0422049654)46:0.0041495291)72:0.0053430108)44:0.0270718820,Keratella_morenoi:0.0381667700)26:0.0182602397)95:0.0526927289,Encentrum_astridae:0.1177293512)63:0.0295757355)86:0.0491006880,Monommata_maculata:0.0610441346,Limnias_melicerta:0.3909683161);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -26935.555759
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                             +--Brachionus_angularis
+                                          +--| (66)
+                                          |  +--Brachionus_diversicornis
+                                       +--| (62)
+                                       |  +--Brachionus_caudatus
+                                    +--| (50)
+                                    |  |     +--Brachionus_falcatus
+                                    |  |  +--| (86)
+                                    |  |  |  +--Brachionus_kostei
+                                    |  +--| (78)
+                                    |     |  +--Brachionus_forficula
+                                    |     +--| (80)
+                                    |        +--Brachionus_sericus
+                                 +--| (35)
+                                 |  +--Brachionus_budapestinensis
+                              +--| (61)
+                              |  +--Brachionus_variabilis
+                           +--| (66)
+                           |  +--Brachionus_leydigii
+                        +--| (54)
+                        |  +--Brachionus_havanaensis
+                     +--| (49)
+                     |  |  +--Brachionus_bidentatus
+                     |  +--| (81)
+                     |     +--Brachionus_urceus
+                  +--| (38)
+                  |  |  +--Brachionus_calyciflorus
+                  |  +--| (58)
+                  |     |  +--Brachionus_rubens
+                  |     +--| (86)
+                  |        +--Brachionus_sessilis
+               +--| (66)
+               |  |  +--Brachionus_quadridentatus
+               |  +--| (68)
+               |     +--Brachionus_urceolaris
+            +--| (47)
+            |  |  +--Brachionus_dorcas
+            |  +--| (100)
+            |     |  +--Brachionus_elevatus
+            |     +--| (48)
+            |        +--Brachionus_fernandoi
+         +--| (79)
+         |  |  +--Brachionus_dimidiatus
+         |  +--| (99)
+         |     |           +--Brachionus_ibericus
+         |     |        +--| (100)
+         |     |        |  +--Brachionus_koreanus
+         |     |     +--| (97)
+         |     |     |  +--Brachionus_rotundiformis
+         |     |  +--| (93)
+         |     |  |  +--Brachionus_manjavacas
+         |     +--| (87)
+         |        |     +--Brachionus_plicatilis
+         |        |  +--| (98)
+         |        |  |  +--Brachionus_paranguensis
+         |        +--| (99)
+         |           +--Brachionus_asplanchnoidis
+      +--| (56)
+      |  |  +--Plationus_patulus
+      |  +--| (47)
+      |     +--Platyias_quadricornis
+   +--| (95)
+   |  +--------------------------------------------------------Philodina_roseola
++--| (86)
+|  |     +--Keratella_quadrata
+|  |  +--| (95)
+|  |  |  |              +--Keratella_cochlearis
+|  |  |  |           +--| (87)
+|  |  |  |           |  |  +--Notholca_acuminata
+|  |  |  |           |  +--| (91)
+|  |  |  |           |     +--Keratella_americana
+|  |  |  |        +--| (68)
+|  |  |  |        |  +--Kellicottia_bostoniensis
+|  |  |  |     +--| (62)
+|  |  |  |     |  |  +--Keratella_crassa
+|  |  |  |     |  +--| (64)
+|  |  |  |     |     +--Keratella_tecta
+|  |  |  |  +--| (51)
+|  |  |  |  |  +--Kellicottia_longispina
+|  |  |  +--| (26)
+|  |  |     |           +--Keratella_hiemalis
+|  |  |     |        +--| (98)
+|  |  |     |        |  +--Keratella_serrulata
+|  |  |     |     +--| (95)
+|  |  |     |     |  +--Keratella_valga
+|  |  |     |  +--| (72)
+|  |  |     |  |  |  +--Anuraeopsis_fissa
+|  |  |     |  |  +--| (46)
+|  |  |     |  |     +--Keratella_tropica
+|  |  |     +--| (46)
+|  |  |        +--Keratella_morenoi
+|  +--| (63)
+|     +---Encentrum_astridae
+|
++--Monommata_maculata
+|
++-------------Limnias_melicerta
+
+
+Consensus tree in newick format: 
+
+((((((((((((((((Brachionus_angularis:0.0821863581,Brachionus_diversicornis:0.0947737639)66:0.0155910843,Brachionus_caudatus:0.0529770805)62:0.0108924366,((Brachionus_falcatus:0.0272227753,Brachionus_kostei:0.0385223651)86:0.0127945246,(Brachionus_forficula:0.0238395513,Brachionus_sericus:0.0379756228)80:0.0111050507)78:0.0298953651)50:0.0057465275,Brachionus_budapestinensis:0.0659665234)35:0.0023532203,Brachionus_variabilis:0.0373604564)61:0.0117118787,Brachionus_leydigii:0.0514250444)66:0.0116564720,Brachionus_havanaensis:0.0371491903)54:0.0084695155,(Brachionus_bidentatus:0.0228944254,Brachionus_urceus:0.0147386747)81:0.0062177075)49:0.0154948556,(Brachionus_calyciflorus:0.0518186174,(Brachionus_rubens:0.0406512839,Brachionus_sessilis:0.0481228977)86:0.0141223263)58:0.0088257889)38:0.0093238023,(Brachionus_quadridentatus:0.0742444786,Brachionus_urceolaris:0.0521737105)68:0.0073255616)66:0.0161992105,(Brachionus_dorcas:0.0305925092,(Brachionus_elevatus:0.0077139877,Brachionus_fernandoi:0.0337268914)48:0.0043077311)100:0.0628414822)47:0.0038530723,(Brachionus_dimidiatus:0.0514314044,((((Brachionus_ibericus:0.0076108328,Brachionus_koreanus:0.0730565758)100:0.0853812205,Brachionus_rotundiformis:0.0213200563)97:0.0250127756,Brachionus_manjavacas:0.0475828278)93:0.0175464475,((Brachionus_plicatilis:0.0263151225,Brachionus_paranguensis:0.0197705348)98:0.0079886271,Brachionus_asplanchnoidis:0.0218098156)99:0.0172640721)87:0.0100559693)99:0.0419662333)79:0.0132581587,(Plationus_patulus:0.0712199309,Platyias_quadricornis:0.0466898290)47:0.0052244975)56:0.0134653569,Philodina_roseola:1.5107207430)95:0.0307817074,((Keratella_quadrata:0.0634270708,(((((Keratella_cochlearis:0.0523892407,(Notholca_acuminata:0.0423582585,Keratella_americana:0.0803779970)91:0.0053281538)87:0.0117780362,Kellicottia_bostoniensis:0.0641554058)68:0.0024146396,(Keratella_crassa:0.0592881688,Keratella_tecta:0.0530142251)64:0.0084390613)62:0.0019929701,Kellicottia_longispina:0.0990540119)51:0.0037532110,((((Keratella_hiemalis:0.0469577299,Keratella_serrulata:0.0694296253)98:0.0121252661,Keratella_valga:0.0282802940)95:0.0092824984,(Anuraeopsis_fissa:0.0779297436,Keratella_tropica:0.0424331748)46:0.0048026719)72:0.0031839505,Keratella_morenoi:0.0509421824)46:0.0079928808)26:0.0401899307)95:0.0462914718,Encentrum_astridae:0.1167432847)63:0.0299623437)86:0.0477831246,Monommata_maculata:0.0628530570,Limnias_melicerta:0.3871104749);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 17:38:42 2026
+Total CPU time used: 108.07575 seconds (0h:1m:48s)
+Total wall-clock time used: 109.82675 seconds (0h:1m:49s)
+

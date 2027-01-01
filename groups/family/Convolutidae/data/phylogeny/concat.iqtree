@@ -1,0 +1,267 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 30 taxa with 3 partitions and 3572 total sites (17.1967% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	26	1082	382	226	695	695	18S.fasta
+   2	DNA	25	2215	691	375	1489	1489	28S.fasta
+   3	DNA	19	275	121	86	161	161	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM2u+R3:18S.fasta,GTR+F+I+R2:28S.fasta,TVM+F+G4:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM2u+R3          -6032.542   12079.084 + 3.03e-314   12079.189 + 3.23e-314   12113.990 + 1.48e-323
+   2  GTR+F+I+R2       -10736.538   21497.075 + 3.03e-314   21497.217 + 3.23e-314   21565.511 + 1.48e-323
+   3  TVM+F+G4          -2225.341    4468.683 + 3.03e-314    4469.362 + 3.23e-314    4501.234 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM2u+F+R3     0.7148  TPM2u{1.52021,3.59575}+F{0.291564,0.202399,0.262025,0.244012}+R3{0.761351,0.180454,0.226333,3.13922,0.0123161,12.3498}
+   2  GTR+F+I+R2     0.7177  GTR{1.04116,2.7165,2.06192,0.736471,5.51359}+F{0.292334,0.197032,0.269798,0.240837}+I{0.536864}+R2{0.396848,1.33196,0.0662877,7.11163}
+   3  TVM+F+G4       4.3958  TVM{1.76683,16.9648,8.09565,2.19425}+F{0.252585,0.165759,0.283218,0.298437}+G4{0.167046}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -18980.9034 (s.e. 362.0569)
+Unconstrained log-likelihood (without tree): -16735.8224
+Number of free parameters (#branches + #model parameters): 87
+Akaike information criterion (AIC) score: 38135.8068
+Corrected Akaike information criterion (AICc) score: 38140.2018
+Bayesian information criterion (BIC) score: 38673.5435
+
+Marginal log-likelihood of the tree: -21527.2680
+Marginal Akaike information criterion (mAIC) score: 43228.5361
+
+Total tree length (sum of branch lengths): 1.6181
+Sum of internal branch lengths: 0.3597 (22.2311% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Kuma_albiventer' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                            +---------Amphiscolops_bermudensis
+                         +--| (89)
+                         |  |               +------Heterochaerus_australis
+                         |  |            +--| (93)
+                         |  |            |  +-----Heterochaerus_blumi
+                         |  +------------| (100)
+                         |               +--------------------Waminoa_brickneri
+                      +--| (98)
+                      |  |     +-------Amphiscolops_oni
+                      |  +-----| (100)
+                      |        +-------------------Amphiscolops_potocani
+                   +--| (80)
+                   |  |        +--------Conaperta_cirrata
+                   |  |     +--| (52)
+                   |  |     |  |     +-------Neochildia_fusca
+                   |  |     |  |  +--| (78)
+                   |  |     |  |  |  +---Thalassoanaperus_singularis
+                   |  |     |  +--| (86)
+                   |  |     |     +--Thalassoanaperus_biaculeatus
+                   |  |  +--| (69)
+                   |  |  |  +-----Oxyposthia_praedator
+                   |  +--| (84)
+                   |     |        +----------Convoluta_convoluta
+                   |     |     +--| (70)
+                   |     |     |  +-----------------------------Polychoerus_parvus
+                   |     |  +--| (25)
+                   |     |  |  |           +--Convolutriloba_hastifera
+                   |     |  |  |        +--| (53)
+                   |     |  |  |        |  |  +--Convolutriloba_longifissura
+                   |     |  |  |        |  +--| (62)
+                   |     |  |  |        |     +--Convolutriloba_macropyga
+                   |     |  |  |     +--| (95)
+                   |     |  |  |     |  +--Convolutriloba_retrogemma
+                   |     |  |  |  +--| (56)
+                   |     |  |  |  |  +--Symsagittifera_schultzei
+                   |     |  |  +--| (95)
+                   |     |  |     |   +--Symsagittifera_psammophila
+                   |     |  |     +---| (100)
+                   |     |  |         +--Symsagittifera_roscoffensis
+                   |     +--| (32)
+                   |        |     +----Convoluta_lacrimosa
+                   |        |  +--| (78)
+                   |        |  |  |   +--Convoluta_schuelii
+                   |        |  |  +---| (100)
+                   |        |  |      +--Stomatricha_hochbergi
+                   |        +--| (92)
+                   |           |     +--Convoluta_niphoni
+                   |           |  +--| (99)
+                   |           |  |  +----Praesagittifera_naikaiensis
+                   |           +--| (98)
+                   |              +---------Wulguru_cuspidata
+             +-----| (99)
+             |     +---Amphiscolops_hamus
++------------| (100)
+|            +------------Childia_macroposthium
+|
++----------------------------------------------------Xenoturbella_bocki
+|
++---------------Kuma_albiventer
+
+Tree in newick format:
+
+((((((Amphiscolops_bermudensis:0.0480151037,((Heterochaerus_australis:0.0360115975,Heterochaerus_blumi:0.0283844148)93:0.0043966902,Waminoa_brickneri:0.0961114529)100:0.0624642631)89:0.0057414782,(Amphiscolops_oni:0.0394342225,Amphiscolops_potocani:0.0905206590)100:0.0285825712)98:0.0127019423,(((Conaperta_cirrata:0.0412683962,((Neochildia_fusca:0.0377034558,Thalassoanaperus_singularis:0.0223552130)78:0.0050882022,Thalassoanaperus_biaculeatus:0.0046032019)86:0.0054729637)52:0.0034940197,Oxyposthia_praedator:0.0314086252)69:0.0051587942,(((Convoluta_convoluta:0.0524251156,Polychoerus_parvus:0.1370963718)70:0.0099980493,((((Convolutriloba_hastifera:0.0071467877,(Convolutriloba_longifissura:0.0072142572,Convolutriloba_macropyga:0.0063868765)62:0.0022219440)53:0.0006817134,Convolutriloba_retrogemma:0.0101518406)95:0.0095483892,Symsagittifera_schultzei:0.0087992344)56:0.0010956218,(Symsagittifera_psammophila:0.0161523710,Symsagittifera_roscoffensis:0.0087423112)100:0.0218361385)95:0.0118624090)25:0.0006824578,((Convoluta_lacrimosa:0.0256776139,(Convoluta_schuelii:0.0070794145,Stomatricha_hochbergi:0.0149856293)100:0.0195916165)78:0.0054166737,((Convoluta_niphoni:0.0132541109,Praesagittifera_naikaiensis:0.0240589231)99:0.0153494439,Wulguru_cuspidata:0.0453929705)98:0.0154022666)92:0.0067478162)32:0.0027060539)84:0.0096387947)80:0.0062965143,Amphiscolops_hamus:0.0193872135)99:0.0279561789,Childia_macroposthium:0.0620114096)100:0.0595933784,Xenoturbella_bocki:0.2401588702,Kuma_albiventer:0.0764585580);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -18980.903631
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                            +---------Amphiscolops_bermudensis
+                         +--| (89)
+                         |  |               +------Heterochaerus_australis
+                         |  |            +--| (93)
+                         |  |            |  +-----Heterochaerus_blumi
+                         |  +------------| (100)
+                         |               +--------------------Waminoa_brickneri
+                      +--| (98)
+                      |  |     +-------Amphiscolops_oni
+                      |  +-----| (100)
+                      |        +-------------------Amphiscolops_potocani
+                   +--| (80)
+                   |  |        +--------Conaperta_cirrata
+                   |  |     +--| (52)
+                   |  |     |  |     +-------Neochildia_fusca
+                   |  |     |  |  +--| (78)
+                   |  |     |  |  |  +---Thalassoanaperus_singularis
+                   |  |     |  +--| (86)
+                   |  |     |     +--Thalassoanaperus_biaculeatus
+                   |  |  +--| (69)
+                   |  |  |  +-----Oxyposthia_praedator
+                   |  +--| (84)
+                   |     |        +----------Convoluta_convoluta
+                   |     |     +--| (70)
+                   |     |     |  +-----------------------------Polychoerus_parvus
+                   |     |  +--| (25)
+                   |     |  |  |           +--Convolutriloba_hastifera
+                   |     |  |  |        +--| (53)
+                   |     |  |  |        |  |  +--Convolutriloba_longifissura
+                   |     |  |  |        |  +--| (62)
+                   |     |  |  |        |     +--Convolutriloba_macropyga
+                   |     |  |  |     +--| (95)
+                   |     |  |  |     |  +--Convolutriloba_retrogemma
+                   |     |  |  |  +--| (56)
+                   |     |  |  |  |  +--Symsagittifera_schultzei
+                   |     |  |  +--| (95)
+                   |     |  |     |   +--Symsagittifera_psammophila
+                   |     |  |     +---| (100)
+                   |     |  |         +--Symsagittifera_roscoffensis
+                   |     +--| (32)
+                   |        |     +----Convoluta_lacrimosa
+                   |        |  +--| (78)
+                   |        |  |  |   +--Convoluta_schuelii
+                   |        |  |  +---| (100)
+                   |        |  |      +--Stomatricha_hochbergi
+                   |        +--| (92)
+                   |           |     +--Convoluta_niphoni
+                   |           |  +--| (99)
+                   |           |  |  +----Praesagittifera_naikaiensis
+                   |           +--| (98)
+                   |              +---------Wulguru_cuspidata
+             +-----| (99)
+             |     +---Amphiscolops_hamus
++------------| (100)
+|            +------------Childia_macroposthium
+|
++----------------------------------------------------Xenoturbella_bocki
+|
++---------------Kuma_albiventer
+
+
+Consensus tree in newick format: 
+
+((((((Amphiscolops_bermudensis:0.0480173516,((Heterochaerus_australis:0.0360146342,Heterochaerus_blumi:0.0283725033)93:0.0044297005,Waminoa_brickneri:0.0961089401)100:0.0624274624)89:0.0057421038,(Amphiscolops_oni:0.0394372189,Amphiscolops_potocani:0.0905253473)100:0.0285827751)98:0.0127031707,(((Conaperta_cirrata:0.0412738353,((Neochildia_fusca:0.0377091421,Thalassoanaperus_singularis:0.0223561017)78:0.0050877874,Thalassoanaperus_biaculeatus:0.0046029840)86:0.0054728178)52:0.0034969999,Oxyposthia_praedator:0.0314120326)69:0.0051582338,(((Convoluta_convoluta:0.0524270400,Polychoerus_parvus:0.1371172728)70:0.0099965653,((((Convolutriloba_hastifera:0.0071493801,(Convolutriloba_longifissura:0.0072172246,Convolutriloba_macropyga:0.0063893118)62:0.0022199574)53:0.0006927767,Convolutriloba_retrogemma:0.0101452421)95:0.0094979334,Symsagittifera_schultzei:0.0087919155)56:0.0011272739,(Symsagittifera_psammophila:0.0161550672,Symsagittifera_roscoffensis:0.0087433837)100:0.0218364000)95:0.0118630047)25:0.0006842678,((Convoluta_lacrimosa:0.0256812478,(Convoluta_schuelii:0.0070797947,Stomatricha_hochbergi:0.0149868890)100:0.0195946609)78:0.0054165245,((Convoluta_niphoni:0.0132559890,Praesagittifera_naikaiensis:0.0240606449)99:0.0153473370,Wulguru_cuspidata:0.0453986954)98:0.0154044776)92:0.0067451611)32:0.0027062783)84:0.0096363601)80:0.0063903479,Amphiscolops_hamus:0.0193614572)99:0.0278686767,Childia_macroposthium:0.0620192468)100:0.0595960382,Xenoturbella_bocki:0.2401783962,Kuma_albiventer:0.0764708092);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 18:06:24 2026
+Total CPU time used: 29.158177 seconds (0h:0m:29s)
+Total wall-clock time used: 30.23611212 seconds (0h:0m:30s)
+

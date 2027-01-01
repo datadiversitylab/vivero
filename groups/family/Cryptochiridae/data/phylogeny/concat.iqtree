@@ -1,0 +1,318 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 42 taxa with 3 partitions and 1337 total sites (27.3302% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	23	375	115	51	272	272	16S.fasta
+   2	DNA	41	632	265	225	388	388	COI.fasta
+   3	DNA	19	330	95	49	252	252	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM+F+I+R2:16S.fasta,GTR+F+I+G4:COI.fasta,TPM2u+F+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM+F+I+R2        -1590.912    3201.824 + 3.02e-314    3202.428 + 3.23e-314    3241.093 + 1.48e-323
+   2  GTR+F+I+G4        -7438.122   14898.244 + 3.02e-314   14898.670 + 3.23e-314   14947.182 + 1.48e-323
+   3  TPM2u+F+G4        -1325.759    2665.517 + 3.02e-314    2665.865 + 3.23e-314    2692.111 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM+F+I+R2     0.2602  TIM{16.8779,3.17948,7.64979}+F{0.310103,0.149156,0.211397,0.329345}+I{0.606128}+R2{0.354443,1.61444,0.0394293,10.8491}
+   2  GTR+F+I+G4     1.7904  GTR{4.89278,24.8574,13.6244,0.910319,98.5611}+F{0.28244,0.193665,0.17654,0.347355}+I{0.601012}+G4{1.4068}
+   3  TPM2u+F+G4     0.3271  TPM2u{2.02337,4.92938}+F{0.217207,0.349753,0.278242,0.154798}+G4{0.109493}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -10345.3263 (s.e. 401.7636)
+Unconstrained log-likelihood (without tree): -5119.3961
+Number of free parameters (#branches + #model parameters): 108
+Akaike information criterion (AIC) score: 20906.6526
+Corrected Akaike information criterion (AICc) score: 20925.8253
+Bayesian information criterion (BIC) score: 21468.0565
+
+Marginal log-likelihood of the tree: -11382.6263
+Marginal Akaike information criterion (mAIC) score: 22981.2526
+
+Total tree length (sum of branch lengths): 3.6677
+Sum of internal branch lengths: 0.8566 (23.3547% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0007) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Pinnixa_cylindrica' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                                  +------Cryptochirus_coralliodytes
+                                               +--| (41)
+                                               |  +---Lithoscaptus_tri
+                                            +--| (36)
+                                            |  |  +--------------Dacryomaia_edmonsoni
+                                            |  +--| (85)
+                                            |     |  +----Mykescola_fagei
+                                            |     +--| (96)
+                                            |        +--Mykescola_syzygia
+                                         +--| (49)
+                                         |  |        +----Fungicola_utinomi
+                                         |  |     +--| (61)
+                                         |  |     |  |      +--Fizesereneia_heimi
+                                         |  |     |  |   +--| (94)
+                                         |  |     |  |   |  +--Fizesereneia_latisella
+                                         |  |     |  +---| (100)
+                                         |  |     |      +--Fizesereneia_panda
+                                         |  |  +--| (73)
+                                         |  |  |  |        +--Lithoscaptus_prionotus
+                                         |  |  |  |     +--| (100)
+                                         |  |  |  |     |  +--Xynomaia_sheni
+                                         |  |  |  |  +--| (91)
+                                         |  |  |  |  |  |  +--Lithoscaptus_paradoxus
+                                         |  |  |  |  |  +--| (75)
+                                         |  |  |  |  |     +--Lithoscaptus_scottae
+                                         |  |  |  +--| (100)
+                                         |  |  |     |  +--Lithoscaptus_doughnut
+                                         |  |  |     +**| (32)
+                                         |  |  |        +----Lithoscaptus_semperi
+                                         |  +--| (75)
+                                         |     |  +------Lithoscaptus_helleri
+                                         |     +--| (77)
+                                         |        +--Pelycomaia_minuta
+                                    +----| (92)
+                                    |    |  +------Dacryomaia_japonica
+                                    |    +--| (70)
+                                    |       +-------Hiroia_krempfi
+                              +-----| (93)
+                              |     +--Sphenomaia_pyriformis
+                           +--| (47)
+                           |  |  +------------------Hapalocarcinus_marsupialis
+                           |  +--| (49)
+                           |     |               +---Opecarcinus_cathyae
+                           |     |            +--| (72)
+                           |     |            |  +-------Pseudohapalocarcinus_ransoni
+                           |     |         +--| (74)
+                           |     |         |  |        +--Opecarcinus_crescentus
+                           |     |         |  |     +--| (100)
+                           |     |         |  |     |  +--Opecarcinus_peliops
+                           |     |         |  |  +--| (81)
+                           |     |         |  |  |  +--Opecarcinus_hypostegus
+                           |     |         |  +--| (99)
+                           |     |         |     +--Opecarcinus_sierra
+                           |     +---------| (100)
+                           |               |  +----Opecarcinus_lobifrons
+                           |               +--| (90)
+                           |                  +--Opecarcinus_pholeter
+                        +--| (49)
+                        |  |        +---------Neotroglocarcinus_dawydoffi
+                        |  |     +--| (90)
+                        |  |     |  +--------------Neotroglocarcinus_hongkongensis
+                        |  |  +--| (93)
+                        |  |  |  +--------------Pseudocryptochirus_viridis
+                        |  +--| (83)
+                        |     |        +----------Utinomiella_dimorpha
+                        |     +--------| (99)
+                        |              +---Detocarcinus_balssi
+                     +--| (56)
+                     |  +-----------------Kroppcarcinus_siderastreicola
+         +-----------| (100)
+         |           +-------Troglocarcinus_corallicola
+      +--| (88)
+      |  +-----------------------Parasesarma_bidens
+   +--| (86)
+   |  +---------------------------Xenograpsus_testudinatus
++--| (81)
+|  |   +---------------------Pachygrapsus_transversus
+|  +---| (83)
+|      +-------------------Hemigrapsus_sanguineus
+|
++------------------Percnon_gibbesi
+|
++--------------------------Pinnixa_cylindrica
+
+Tree in newick format:
+
+(((((((((((((Cryptochirus_coralliodytes:0.0586867770,Lithoscaptus_tri:0.0348964293)41:0.0028792113,(Dacryomaia_edmonsoni:0.1178661224,(Mykescola_fagei:0.0433749005,Mykescola_syzygia:0.0231299365)96:0.0233679742)85:0.0184491229)36:0.0056986948,(((Fungicola_utinomi:0.0433834970,((Fizesereneia_heimi:0.0159143202,Fizesereneia_latisella:0.0074449615)94:0.0039822000,Fizesereneia_panda:0.0071664953)100:0.0327432361)61:0.0013983695,(((Lithoscaptus_prionotus:0.0087141814,Xynomaia_sheni:0.0106638850)100:0.0193311657,(Lithoscaptus_paradoxus:0.0194371554,Lithoscaptus_scottae:0.0084956253)75:0.0043478239)91:0.0035271781,(Lithoscaptus_doughnut:0.0184695959,Lithoscaptus_semperi:0.0397530607)32:0.0007120766)100:0.0173549578)73:0.0038636680,(Lithoscaptus_helleri:0.0548515238,Pelycomaia_minuta:0.0054279598)77:0.0286994107)75:0.0054055718)49:0.0104551488,(Dacryomaia_japonica:0.0585161397,Hiroia_krempfi:0.0674889438)70:0.0088728371)92:0.0396761979,Sphenomaia_pyriformis:0.0177858061)93:0.0479614475,(Hapalocarcinus_marsupialis:0.1504495419,(((Opecarcinus_cathyae:0.0356370937,Pseudohapalocarcinus_ransoni:0.0680617962)72:0.0042518785,(((Opecarcinus_crescentus:0.0069997227,Opecarcinus_peliops:0.0154484258)100:0.0251645157,Opecarcinus_hypostegus:0.0288329596)81:0.0059123558,Opecarcinus_sierra:0.0272460752)99:0.0109581460)74:0.0045105131,(Opecarcinus_lobifrons:0.0388822875,Opecarcinus_pholeter:0.0204213852)90:0.0086570477)100:0.0823801198)49:0.0211289781)47:0.0173177551,(((Neotroglocarcinus_dawydoffi:0.0838171663,Neotroglocarcinus_hongkongensis:0.1190357190)90:0.0216473732,Pseudocryptochirus_viridis:0.1226304724)93:0.0303710796,(Utinomiella_dimorpha:0.0897024397,Detocarcinus_balssi:0.0376294067)99:0.0720372275)83:0.0309547129)49:0.0188679018,Kroppcarcinus_siderastreicola:0.1423081613)56:0.0158332252,Troglocarcinus_corallicola:0.0641555823)100:0.1003929286,Parasesarma_bidens:0.1885383366)88:0.0171645098,Xenograpsus_testudinatus:0.2204942381)86:0.0269040583,(Pachygrapsus_transversus:0.1729742358,Hemigrapsus_sanguineus:0.1555614869)83:0.0356118139)81:0.0277776026,Percnon_gibbesi:0.1505947175,Pinnixa_cylindrica:0.2102030871);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -10345.368170
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                                  +------Cryptochirus_coralliodytes
+                                               +--| (41)
+                                               |  +---Lithoscaptus_tri
+                                            +--| (36)
+                                            |  |  +--------------Dacryomaia_edmonsoni
+                                            |  +--| (85)
+                                            |     |  +----Mykescola_fagei
+                                            |     +--| (96)
+                                            |        +--Mykescola_syzygia
+                                         +--| (49)
+                                         |  |        +----Fungicola_utinomi
+                                         |  |     +--| (61)
+                                         |  |     |  |      +--Fizesereneia_heimi
+                                         |  |     |  |   +--| (94)
+                                         |  |     |  |   |  +--Fizesereneia_latisella
+                                         |  |     |  +---| (100)
+                                         |  |     |      +--Fizesereneia_panda
+                                         |  |  +--| (73)
+                                         |  |  |  |           +--Lithoscaptus_prionotus
+                                         |  |  |  |        +--| (100)
+                                         |  |  |  |        |  +--Xynomaia_sheni
+                                         |  |  |  |     +--| (91)
+                                         |  |  |  |     |  |  +--Lithoscaptus_paradoxus
+                                         |  |  |  |     |  +--| (75)
+                                         |  |  |  |     |     +--Lithoscaptus_scottae
+                                         |  |  |  |  +--| (37)
+                                         |  |  |  |  |  +----Lithoscaptus_semperi
+                                         |  |  |  +--| (100)
+                                         |  |  |     +--Lithoscaptus_doughnut
+                                         |  +--| (75)
+                                         |     |  +------Lithoscaptus_helleri
+                                         |     +--| (77)
+                                         |        +--Pelycomaia_minuta
+                                    +----| (92)
+                                    |    |  +------Dacryomaia_japonica
+                                    |    +--| (70)
+                                    |       +-------Hiroia_krempfi
+                              +-----| (93)
+                              |     +--Sphenomaia_pyriformis
+                           +--| (47)
+                           |  |  +------------------Hapalocarcinus_marsupialis
+                           |  +--| (49)
+                           |     |               +---Opecarcinus_cathyae
+                           |     |            +--| (72)
+                           |     |            |  +-------Pseudohapalocarcinus_ransoni
+                           |     |         +--| (74)
+                           |     |         |  |        +--Opecarcinus_crescentus
+                           |     |         |  |     +--| (100)
+                           |     |         |  |     |  +--Opecarcinus_peliops
+                           |     |         |  |  +--| (81)
+                           |     |         |  |  |  +--Opecarcinus_hypostegus
+                           |     |         |  +--| (99)
+                           |     |         |     +--Opecarcinus_sierra
+                           |     +---------| (100)
+                           |               |  +----Opecarcinus_lobifrons
+                           |               +--| (90)
+                           |                  +--Opecarcinus_pholeter
+                        +--| (49)
+                        |  |         +---------Neotroglocarcinus_dawydoffi
+                        |  |      +--| (90)
+                        |  |      |  +--------------Neotroglocarcinus_hongkongensis
+                        |  |   +--| (93)
+                        |  |   |  +--------------Pseudocryptochirus_viridis
+                        |  +---| (83)
+                        |      |        +----------Utinomiella_dimorpha
+                        |      +--------| (99)
+                        |               +---Detocarcinus_balssi
+                     +--| (56)
+                     |  +-----------------Kroppcarcinus_siderastreicola
+         +-----------| (100)
+         |           +-------Troglocarcinus_corallicola
+      +--| (88)
+      |  +-----------------------Parasesarma_bidens
+   +--| (86)
+   |  +---------------------------Xenograpsus_testudinatus
++--| (81)
+|  |   +---------------------Pachygrapsus_transversus
+|  +---| (83)
+|      +-------------------Hemigrapsus_sanguineus
+|
++------------------Percnon_gibbesi
+|
++--------------------------Pinnixa_cylindrica
+
+
+Consensus tree in newick format: 
+
+(((((((((((((Cryptochirus_coralliodytes:0.0586787770,Lithoscaptus_tri:0.0348478046)41:0.0029329359,(Dacryomaia_edmonsoni:0.1178518391,(Mykescola_fagei:0.0433435557,Mykescola_syzygia:0.0231172688)96:0.0233478424)85:0.0184818602)36:0.0055355593,(((Fungicola_utinomi:0.0433949943,((Fizesereneia_heimi:0.0159300530,Fizesereneia_latisella:0.0074159840)94:0.0039816909,Fizesereneia_panda:0.0071815888)100:0.0327193912)61:0.0014497722,((((Lithoscaptus_prionotus:0.0087115547,Xynomaia_sheni:0.0106586531)100:0.0193063289,(Lithoscaptus_paradoxus:0.0194326866,Lithoscaptus_scottae:0.0084907662)75:0.0043583093)91:0.0036497926,Lithoscaptus_semperi:0.0401777686)37:0.0001349892,Lithoscaptus_doughnut:0.0189010892)100:0.0172629687)73:0.0038639252,(Lithoscaptus_helleri:0.0547880352,Pelycomaia_minuta:0.0055210825)77:0.0286669371)75:0.0054126224)49:0.0104502182,(Dacryomaia_japonica:0.0584893411,Hiroia_krempfi:0.0675162127)70:0.0088687000)92:0.0396336465,Sphenomaia_pyriformis:0.0179163620)93:0.0477930881,(Hapalocarcinus_marsupialis:0.1503906083,(((Opecarcinus_cathyae:0.0356075264,Pseudohapalocarcinus_ransoni:0.0680224164)72:0.0042600587,(((Opecarcinus_crescentus:0.0069966256,Opecarcinus_peliops:0.0154401348)100:0.0251485454,Opecarcinus_hypostegus:0.0288181551)81:0.0059104676,Opecarcinus_sierra:0.0272309671)99:0.0109515518)74:0.0044999789,(Opecarcinus_lobifrons:0.0388534294,Opecarcinus_pholeter:0.0204154098)90:0.0086700511)100:0.0823147536)49:0.0211564247)47:0.0173279184,(((Neotroglocarcinus_dawydoffi:0.0837734159,Neotroglocarcinus_hongkongensis:0.1189851915)90:0.0216287848,Pseudocryptochirus_viridis:0.1225936377)93:0.0303606455,(Utinomiella_dimorpha:0.0896577952,Detocarcinus_balssi:0.0376485326)99:0.0720412580)83:0.0309506250)49:0.0188142169,Kroppcarcinus_siderastreicola:0.1422290244)56:0.0158339416,Troglocarcinus_corallicola:0.0641050643)100:0.1003626237,Parasesarma_bidens:0.1885030238)88:0.0171613656,Xenograpsus_testudinatus:0.2204163289)86:0.0268956280,(Pachygrapsus_transversus:0.1729839226,Hemigrapsus_sanguineus:0.1553981714)83:0.0356273024)81:0.0277996781,Percnon_gibbesi:0.1504439776,Pinnixa_cylindrica:0.2101678133);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 18:08:35 2026
+Total CPU time used: 21.4711 seconds (0h:0m:21s)
+Total wall-clock time used: 21.87298083 seconds (0h:0m:21s)
+

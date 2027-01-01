@@ -1,0 +1,1529 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 343 taxa with 5 partitions and 2796 total sites (31.619% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	238	853	527	341	277	277	28S.fasta
+   2	DNA	158	341	216	169	156	156	CAD.fasta
+   3	DNA	323	683	421	321	328	328	COI.fasta
+   4	DNA	204	591	340	278	273	273	COII.fasta
+   5	DNA	176	328	144	132	191	191	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: GTR+R4:28S.fasta,TIM2+F+I+G4:CAD.fasta,GTR+F+I+R6:COI.fasta,GTR+F+I+R6:COII.fasta,TVM+F+I+R5:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  GTR+R4           -18649.020   37322.040 + 3.01e-314   37322.412 + 3.23e-314   37379.025 + 1.48e-323
+   2  TIM2+F+I+G4      -16450.516   32919.032 + 3.01e-314   32919.575 + 3.23e-314   32953.518 + 1.48e-323
+   3  GTR+F+I+R6       -42705.080   85450.160 + 3.01e-314   85451.429 + 3.23e-314   85540.690 + 1.48e-323
+   4  GTR+F+I+R6       -22295.935   44631.871 + 3.01e-314   44633.344 + 3.23e-314   44719.507 + 1.48e-323
+   5  TVM+F+I+R5       -13448.413   26930.827 + 3.01e-314   26932.801 + 3.23e-314   26995.308 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  GTR+F+R4       0.2757  GTR{0.86895,2.10637,1.85345,0.326008,4.32458}+F{0.187504,0.284295,0.331059,0.197143}+R4{0.58957,0.120742,0.191176,0.786886,0.157246,2.58001,0.0620084,6.01023}
+   2  TIM2+F+I+G4    1.2794  TIM2{2.46619,5.39913,12.805}+F{0.300046,0.161781,0.222904,0.315269}+I{0.445706}+G4{0.643169}
+   3  GTR+F+I+R6     1.1642  GTR{1.22966,11.5357,11.9442,2.02222,44.7349}+F{0.311391,0.148119,0.152169,0.388321}+I{0.46284}+R6{0.158034,0.176759,0.0966042,0.521308,0.116892,1.25742,0.049147,2.62627,0.0684933,4.25698,0.0479896,7.37818}
+   4  GTR+F+I+R6     1.5819  GTR{2.9303,13.6707,7.73836,6.06303,100}+F{0.368909,0.116195,0.116101,0.398794}+I{0.413384}+R6{0.117862,0.0476926,0.180515,0.328292,0.151291,1.0303,0.0724802,2.57515,0.040661,5.9411,0.0238076,14.7442}
+   5  TVM+F+I+R5     1.2025  TVM{1.28797,5.0263,2.19429,0.797932}+F{0.237264,0.313998,0.26763,0.181108}+I{0.579223}+R5{0.0793048,0.2133,0.0635497,0.81993,0.149585,1.90072,0.108406,4.35723,0.0199316,8.74545}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -113185.7760 (s.e. 3252.5166)
+Unconstrained log-likelihood (without tree): -14101.0820
+Number of free parameters (#branches + #model parameters): 763
+Akaike information criterion (AIC) score: 227897.5519
+Corrected Akaike information criterion (AICc) score: 228471.3039
+Bayesian information criterion (BIC) score: 232426.6780
+
+Marginal log-likelihood of the tree: -117054.6471
+Marginal Akaike information criterion (mAIC) score: 235635.2942
+
+Total tree length (sum of branch lengths): 33.5011
+Sum of internal branch lengths: 5.2065 (15.5413% of tree length)
+
+WARNING: 2 near-zero internal branches (<0.0004) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+WARNING: 1 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon 'Eriocrania_semipurpurella' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                    +--Acalyptris_bicornutus
+                                 +--| (100)
+                                 |  +--Acalyptris_bipinnatellus
+                              +--| (97)
+                              |  +--Acalyptris_tenuijuxtus
+                           +--| (55)
+                           |  |           +--Acalyptris_clinomochla
+                           |  |        +--| (95)
+                           |  |        |  |     +--Acalyptris_gielisi
+                           |  |        |  |  +--| (93)
+                           |  |        |  |  |  +--Acalyptris_fuscofascia
+                           |  |        |  +--| (95)
+                           |  |        |     |     +--Acalyptris_minimella
+                           |  |        |     |  +--| (91)
+                           |  |        |     |  |  +--Acalyptris_pistaciae
+                           |  |        |     +--| (73)
+                           |  |        |        +--Acalyptris_platani
+                           |  |     +--| (100)
+                           |  |     |  +--Acalyptris_loranthella
+                           |  |  +--| (99)
+                           |  |  |  |  +--Acalyptris_psammophricta
+                           |  |  |  +--| (99)
+                           |  |  |     |  +--Acalyptris_galinae
+                           |  |  |     +--| (77)
+                           |  |  |        +--Acalyptris_repeteki
+                           |  +--| (88)
+                           |     |           +--Acalyptris_lesbia
+                           |     |        +--| (100)
+                           |     |        |  +--Acalyptris_limonii
+                           |     |     +--| (100)
+                           |     |     |  +--Acalyptris_maritima
+                           |     |  +--| (99)
+                           |     |  |  +--Acalyptris_staticis
+                           |     +--| (99)
+                           |        +--Acalyptris_pyrenaica
+                        +--| (55)
+                        |  |                    +--Parafomoria_cistivora
+                        |  |                 +--| (100)
+                        |  |                 |  +--Parafomoria_pseudocistivora
+                        |  |              +--| (96)
+                        |  |              |  +--Parafomoria_helianthemella
+                        |  |           +--| (99)
+                        |  |           |  +--Parafomoria_halimivora
+                        |  |        +--| (99)
+                        |  |        |  +--Parafomoria_fumanae
+                        |  |     +--| (99)
+                        |  |     |  |     +--Parafomoria_ladaniphila
+                        |  |     |  |  +--| (100)
+                        |  |     |  |  |  +--Parafomoria_liguricella
+                        |  |     |  +--| (100)
+                        |  |     |     +--Parafomoria_tingitella
+                        |  |  +--| (92)
+                        |  |  |  +--Muhabbetana_grandinosa
+                        |  +--| (62)
+                        |     +--Muhabbetana_crispae
+                     +--| (70)
+                     |  |                             +--Ectoedemia_agrimoniae
+                     |  |                          +--| (58)
+                     |  |                          |  |     +--Ectoedemia_nyssaefoliella
+                     |  |                          |  |  +--| (98)
+                     |  |                          |  |  |  +--Ectoedemia_jacutica
+                     |  |                          |  +--| (100)
+                     |  |                          |     +--Ectoedemia_spiraeae
+                     |  |                       +--| (96)
+                     |  |                       |  |  +--Ectoedemia_rosae
+                     |  |                       |  +--| (90)
+                     |  |                       |     +--Ectoedemia_marmaropa
+                     |  |                    +--| (88)
+                     |  |                    |  |                       +--Ectoedemia_andalusiae
+                     |  |                    |  |                    +--| (97)
+                     |  |                    |  |                    |  +--Ectoedemia_suberis
+                     |  |                    |  |                 +--| (95)
+                     |  |                    |  |                 |  +--Ectoedemia_hendrikseni
+                     |  |                    |  |              +--| (95)
+                     |  |                    |  |              |  +--Ectoedemia_phaeolepis
+                     |  |                    |  |           +--| (99)
+                     |  |                    |  |           |  +--Ectoedemia_heckfordi
+                     |  |                    |  |        +--| (81)
+                     |  |                    |  |        |  |  +--Ectoedemia_chasanella
+                     |  |                    |  |        |  +--| (79)
+                     |  |                    |  |        |     +--Ectoedemia_aegilopidella
+                     |  |                    |  |     +--| (95)
+                     |  |                    |  |     |  +--Ectoedemia_caradjai
+                     |  |                    |  |  +--| (85)
+                     |  |                    |  |  |  |  +--Ectoedemia_ivinskisi
+                     |  |                    |  |  |  +--| (66)
+                     |  |                    |  |  |     |  +--Ectoedemia_olvina
+                     |  |                    |  |  |     +--| (88)
+                     |  |                    |  |  |        |  +--Ectoedemia_ornatella
+                     |  |                    |  |  |        +--| (90)
+                     |  |                    |  |  |           +--Ectoedemia_ortiva
+                     |  |                    |  +--| (95)
+                     |  |                    |     |        +--Ectoedemia_angulifasciella
+                     |  |                    |     |     +--| (100)
+                     |  |                    |     |     |  |  +--Ectoedemia_arcuatella
+                     |  |                    |     |     |  +--| (100)
+                     |  |                    |     |     |     |  +**Ectoedemia_atricollis
+                     |  |                    |     |     |     +--| (100)
+                     |  |                    |     |     |        +--Ectoedemia_rubivora
+                     |  |                    |     |  +--| (93)
+                     |  |                    |     |  |  |  +--Ectoedemia_minimella
+                     |  |                    |     |  |  +--| (100)
+                     |  |                    |     |  |     +--Ectoedemia_occultella
+                     |  |                    |     +--| (75)
+                     |  |                    |        +--Ectoedemia_pilosae
+                     |  |                 +--| (83)
+                     |  |                 |  |        +--Ectoedemia_erythrogenella
+                     |  |                 |  |     +--| (99)
+                     |  |                 |  |     |  +--Ectoedemia_rubifoliella
+                     |  |                 |  |  +--| (99)
+                     |  |                 |  |  |  +--Ectoedemia_ulmella
+                     |  |                 |  +--| (90)
+                     |  |                 |     |  +--Ectoedemia_mahalebella
+                     |  |                 |     +--| (100)
+                     |  |                 |        +--Ectoedemia_spinosella
+                     |  |              +--| (99)
+                     |  |              |  |           +--Ectoedemia_clemensella
+                     |  |              |  |        +--| (100)
+                     |  |              |  |        |  +--Ectoedemia_platanella
+                     |  |              |  |     +--| (100)
+                     |  |              |  |     |  +--Ectoedemia_virgulae
+                     |  |              |  |  +--| (100)
+                     |  |              |  |  |  +--Ectoedemia_similella
+                     |  |              |  +--| (98)
+                     |  |              |     +--Ectoedemia_picturata
+                     |  |           +--| (88)
+                     |  |           |  |  +--Ectoedemia_expeditionis
+                     |  |           |  +--| (87)
+                     |  |           |     +--Ectoedemia_terebinthivora
+                     |  |        +--| (88)
+                     |  |        |  |                          +--Ectoedemia_albifasciella
+                     |  |        |  |                       +--| (81)
+                     |  |        |  |                       |  |  +--Ectoedemia_cerris
+                     |  |        |  |                       |  +--| (81)
+                     |  |        |  |                       |     +--Ectoedemia_contorta
+                     |  |        |  |                    +--| (100)
+                     |  |        |  |                    |  +--Ectoedemia_pubescivora
+                     |  |        |  |                 +--| (100)
+                     |  |        |  |                 |  +--Ectoedemia_rufifrontella
+                     |  |        |  |              +--| (100)
+                     |  |        |  |              |  +--Ectoedemia_alnifoliae
+                     |  |        |  |           +--| (100)
+                     |  |        |  |           |  +--Ectoedemia_cerviparadisicola
+                     |  |        |  |        +--| (100)
+                     |  |        |  |        |  |        +--Ectoedemia_heringi
+                     |  |        |  |        |  |     +--| (90)
+                     |  |        |  |        |  |     |  +--Ectoedemia_subbimaculella
+                     |  |        |  |        |  |  +--| (88)
+                     |  |        |  |        |  |  |  +--Ectoedemia_liechtensteini
+                     |  |        |  |        |  +--| (100)
+                     |  |        |  |        |     +**Ectoedemia_phyllotomella
+                     |  |        |  |     +--| (100)
+                     |  |        |  |     |  |     +--Ectoedemia_algeriensis
+                     |  |        |  |     |  |  +--| (100)
+                     |  |        |  |     |  |  |  |     +--Ectoedemia_coscoja
+                     |  |        |  |     |  |  |  |  +--| (100)
+                     |  |        |  |     |  |  |  |  |  +--Ectoedemia_quinquella
+                     |  |        |  |     |  |  |  +--| (100)
+                     |  |        |  |     |  |  |     +--Ectoedemia_gilvipennella
+                     |  |        |  |     |  +--| (99)
+                     |  |        |  |     |     |        +--Ectoedemia_haraldi
+                     |  |        |  |     |     |     +--| (99)
+                     |  |        |  |     |     |     |  |  +--Ectoedemia_heringella
+                     |  |        |  |     |     |     |  +--| (100)
+                     |  |        |  |     |     |     |     +--Ectoedemia_ilicis
+                     |  |        |  |     |     |  +--| (97)
+                     |  |        |  |     |     |  |  +--Ectoedemia_leucothorax
+                     |  |        |  |     |     +--| (100)
+                     |  |        |  |     |        +--Ectoedemia_pseudoilicis
+                     |  |        |  |  +--| (100)
+                     |  |        |  |  |  |        +--Ectoedemia_christopheri
+                     |  |        |  |  |  |     +--| (100)
+                     |  |        |  |  |  |     |  +--Ectoedemia_arisi
+                     |  |        |  |  |  |  +--| (100)
+                     |  |        |  |  |  |  |  +--Ectoedemia_trinotata
+                     |  |        |  |  |  +--| (97)
+                     |  |        |  |  |     |  +--Ectoedemia_preisseckeri
+                     |  |        |  |  |     +--| (97)
+                     |  |        |  |  |        +--Ectoedemia_quadrinotata
+                     |  |        |  +--| (100)
+                     |  |        |     |                 +--Ectoedemia_argyropeza
+                     |  |        |     |              +--| (100)
+                     |  |        |     |              |  +--Ectoedemia_klimeschi
+                     |  |        |     |           +--| (100)
+                     |  |        |     |           |  +--Ectoedemia_turbidella
+                     |  |        |     |        +--| (100)
+                     |  |        |     |        |  +--Ectoedemia_canutus
+                     |  |        |     |     +--| (100)
+                     |  |        |     |     |  +--Ectoedemia_hannoverella
+                     |  |        |     |  +--| (100)
+                     |  |        |     |  |  +--Ectoedemia_populella
+                     |  |        |     +--| (100)
+                     |  |        |        +--Ectoedemia_intimella
+                     |  |     +--| (80)
+                     |  |     |  |     +--Ectoedemia_tersiusi
+                     |  |     |  |  +--| (92)
+                     |  |     |  |  |  +--Trifurcula_barbertonensis
+                     |  |     |  +--| (90)
+                     |  |     |     +--Muhabbetana_insulata
+                     |  |  +--| (53)
+                     |  |  |  |                          +--Fomoria_degeeri
+                     |  |  |  |                       +--| (99)
+                     |  |  |  |                       |  +--Fomoria_eriki
+                     |  |  |  |                    +--| (100)
+                     |  |  |  |                    |  |  +--Fomoria_septembrella
+                     |  |  |  |                    |  +--| (100)
+                     |  |  |  |                    |     +--Fomoria_weaveri
+                     |  |  |  |                 +--| (82)
+                     |  |  |  |                 |  +--Fomoria_variicapitella
+                     |  |  |  |              +--| (94)
+                     |  |  |  |              |  +--Fomoria_hypericella
+                     |  |  |  |           +--| (94)
+                     |  |  |  |           |  +--Fomoria_pteliaeella
+                     |  |  |  |        +--| (77)
+                     |  |  |  |        |  |  +--Fomoria_groschkei
+                     |  |  |  |        |  +--| (82)
+                     |  |  |  |        |     |     +--Fomoria_viridissimella
+                     |  |  |  |        |     |  +--| (100)
+                     |  |  |  |        |     |  |  +--Acalyptris_yucatani
+                     |  |  |  |        |     +--| (89)
+                     |  |  |  |        |        +--Fomoria_vannifera
+                     |  |  |  |     +--| (93)
+                     |  |  |  |     |  |           +--Zimmermannia_amani
+                     |  |  |  |     |  |        +--| (95)
+                     |  |  |  |     |  |        |  +--Zimmermannia_vivesi
+                     |  |  |  |     |  |     +--| (91)
+                     |  |  |  |     |  |     |  |           +--Zimmermannia_atrifrontella
+                     |  |  |  |     |  |     |  |        +--| (100)
+                     |  |  |  |     |  |     |  |        |  +--Zimmermannia_admiranda
+                     |  |  |  |     |  |     |  |     +--| (99)
+                     |  |  |  |     |  |     |  |     |  +--Zimmermannia_sivickisi
+                     |  |  |  |     |  |     |  |  +--| (100)
+                     |  |  |  |     |  |     |  |  |  |  +--Zimmermannia_liebwerdella
+                     |  |  |  |     |  |     |  |  |  +--| (99)
+                     |  |  |  |     |  |     |  |  |     +--Zimmermannia_longicaudella
+                     |  |  |  |     |  |     |  +--| (96)
+                     |  |  |  |     |  |     |     |  +--Zimmermannia_grandisella
+                     |  |  |  |     |  |     |     +--| (100)
+                     |  |  |  |     |  |     |        |  +--Zimmermannia_obrutella
+                     |  |  |  |     |  |     |        +--| (100)
+                     |  |  |  |     |  |     |           +--Zimmermannia_bosquella
+                     |  |  |  |     |  |  +--| (96)
+                     |  |  |  |     |  |  |  +--Zimmermannia_reichli
+                     |  |  |  |     |  +--| (95)
+                     |  |  |  |     |     +--Zimmermannia_mesoloba
+                     |  |  |  |  +--| (41)
+                     |  |  |  |  |  +--Acalyptris_lascuevella
+                     |  |  |  +--| (56)
+                     |  |  |     |        +--Muhabbetana_euphorbiella
+                     |  |  |     |     +--| (100)
+                     |  |  |     |     |  +--Muhabbetana_jubae
+                     |  |  |     |  +--| (84)
+                     |  |  |     |  |  |  +--Muhabbetana_nigrifasciata
+                     |  |  |     |  |  +--| (93)
+                     |  |  |     |  |     +--Acalyptris_scirpi
+                     |  |  |     +--| (87)
+                     |  |  |        +--Fomoria_portensis
+                     |  +--| (65)
+                     |     |              +--Etainia_albibimaculella
+                     |     |           +--| (100)
+                     |     |           |  +--Etainia_capesella
+                     |     |        +--| (99)
+                     |     |        |  |     +--Etainia_ochrefasciella
+                     |     |        |  |  +--| (99)
+                     |     |        |  |  |  +--Etainia_peterseni
+                     |     |        |  +--| (99)
+                     |     |        |     |           +--Etainia_sericopeza
+                     |     |        |     |        +--| (100)
+                     |     |        |     |        |  +--Etainia_louisella
+                     |     |        |     |     +--| (100)
+                     |     |        |     |     |  +--Etainia_sabina
+                     |     |        |     |  +--| (96)
+                     |     |        |     |  |  +--Etainia_trifasciata
+                     |     |        |     +--| (99)
+                     |     |        |        |  +--Etainia_decentella
+                     |     |        |        +--| (99)
+                     |     |        |           +--Etainia_obtusa
+                     |     |     +--| (96)
+                     |     |     |  +--Etainia_zimbabwiensis
+                     |     |  +--| (99)
+                     |     |  |  +--Etainia_crypsixantha
+                     |     +--| (89)
+                     |        +--Etainia_nigricapitella
+                  +--| (52)
+                  |  |                                      +--Glaucolepis_alypella
+                  |  |                                   +--| (100)
+                  |  |                                   |  +**Glaucolepis_salicinae
+                  |  |                                +--| (100)
+                  |  |                                |  +--Glaucolepis_thymi
+                  |  |                             +--| (84)
+                  |  |                             |  +--Glaucolepis_teucriella
+                  |  |                          +--| (82)
+                  |  |                          |  |        +--Glaucolepis_megaphallus
+                  |  |                          |  |     +--| (100)
+                  |  |                          |  |     |  +--Glaucolepis_chretieni
+                  |  |                          |  |  +--| (91)
+                  |  |                          |  |  |  +--Glaucolepis_kalavritana
+                  |  |                          |  +--| (86)
+                  |  |                          |     +--Glaucolepis_stoechadella
+                  |  |                       +--| (83)
+                  |  |                       |  |        +--Glaucolepis_headleyella
+                  |  |                       |  |     +--| (99)
+                  |  |                       |  |     |  +--Glaucolepis_magna
+                  |  |                       |  |  +--| (89)
+                  |  |                       |  |  |  |  +--Glaucolepis_hamirella
+                  |  |                       |  |  |  +--| (99)
+                  |  |                       |  |  |     +--Glaucolepis_saturejae
+                  |  |                       |  +--| (90)
+                  |  |                       |     |  +--Glaucolepis_helladica
+                  |  |                       |     +--| (87)
+                  |  |                       |        +--Glaucolepis_sanctaecrucis
+                  |  |                    +--| (92)
+                  |  |                    |  +--Glaucolepis_lituanica
+                  |  |                 +--| (98)
+                  |  |                 |  |  +--Glaucolepis_rosmarinella
+                  |  |                 |  +--| (95)
+                  |  |                 |     +--Glaucolepis_trilobella
+                  |  |              +--| (100)
+                  |  |              |  +--Glaucolepis_montana
+                  |  |           +--| (99)
+                  |  |           |  +--Glaucolepis_saccharella
+                  |  |        +--| (100)
+                  |  |        |  |  +--Glaucolepis_melanoptera
+                  |  |        |  +--| (100)
+                  |  |        |     +--Glaucolepis_oishiella
+                  |  |     +--| (100)
+                  |  |     |  |        +--Trifurcula_anthyllidella
+                  |  |     |  |     +--| (100)
+                  |  |     |  |     |  |        +--Trifurcula_cryptella
+                  |  |     |  |     |  |     +--| (100)
+                  |  |     |  |     |  |     |  +--Trifurcula_eurema
+                  |  |     |  |     |  |  +--| (100)
+                  |  |     |  |     |  |  |  +--Trifurcula_manygoza
+                  |  |     |  |     |  +--| (100)
+                  |  |     |  |     |     +--Trifurcula_ortneri
+                  |  |     |  |  +--| (94)
+                  |  |     |  |  |  |        +--Trifurcula_aurella
+                  |  |     |  |  |  |     +--| (100)
+                  |  |     |  |  |  |     |  |        +--Trifurcula_corothamni
+                  |  |     |  |  |  |     |  |     +--| (96)
+                  |  |     |  |  |  |     |  |     |  +--Trifurcula_moravica
+                  |  |     |  |  |  |     |  |  +--| (96)
+                  |  |     |  |  |  |     |  |  |  +--Trifurcula_immundella
+                  |  |     |  |  |  |     |  +--| (100)
+                  |  |     |  |  |  |     |     |  +**Trifurcula_pallidella
+                  |  |     |  |  |  |     |     +--| (96)
+                  |  |     |  |  |  |     |        +--Trifurcula_serotinella
+                  |  |     |  |  |  |  +--| (95)
+                  |  |     |  |  |  |  |  |  +--Trifurcula_beirnei
+                  |  |     |  |  |  |  |  +--| (100)
+                  |  |     |  |  |  |  |     +--Trifurcula_squamatella
+                  |  |     |  |  |  +--| (94)
+                  |  |     |  |  |     |     +--Trifurcula_coronillae
+                  |  |     |  |  |     |  +--| (100)
+                  |  |     |  |  |     |  |  +--Trifurcula_silviae
+                  |  |     |  |  |     +--| (100)
+                  |  |     |  |  |        +--Trifurcula_subnitidella
+                  |  |     |  +--| (99)
+                  |  |     |     +--Trifurcula_orientella
+                  |  |  +--| (56)
+                  |  |  |  +--Neotrifurcula_gielisorum
+                  |  +--| (92)
+                  |     +--Hesperolyra_saopaulensis
+               +--| (39)
+               |  |     +--Bohemannia_auriciliella
+               |  |  +--| (100)
+               |  |  |  |  +--Bohemannia_quadrimaculella
+               |  |  |  +--| (100)
+               |  |  |     +--Bohemannia_manschurella
+               |  +--| (100)
+               |     +--Bohemannia_pulverosella
+            +--| (29)
+            |  |           +--Casanovula_minotaurus
+            |  |        +--| (99)
+            |  |        |  |  +--Pectinivalva_caenodora
+            |  |        |  +--| (100)
+            |  |        |     +--Pectinivalva_mystaconota
+            |  |     +--| (99)
+            |  |     |  |        +--Menurella_acmenae
+            |  |     |  |     +--| (99)
+            |  |     |  |     |  +--Menurella_xenadelpha
+            |  |     |  |  +--| (100)
+            |  |     |  |  |  +--Menurella_quintiniae
+            |  |     |  +--| (100)
+            |  |     |     |  +--Menurella_scotodes
+            |  |     |     +--| (100)
+            |  |     |        +--Menurella_tribulatrix
+            |  |  +--| (85)
+            |  |  |  |  +--Roscidotoga_callicomae
+            |  |  |  +--| (100)
+            |  |  |     +--Roscidotoga_lamingtonia
+            |  +--| (44)
+            |     +--Stigmella_pruinosa
+         +**| (27)
+         |  |           +--Simplimorpha_lanceifoliella
+         |  |        +--| (100)
+         |  |        |  +--Simplimorpha_promissa
+         |  |     +--| (37)
+         |  |     |  +--Stigmella_schinivora
+         |  |  +--| (36)
+         |  |  |  +--Stigmella_regiella
+         |  +--| (29)
+         |     |                    +--Stigmella_aceris
+         |     |                 +--| (100)
+         |     |                 |  +--Stigmella_ultima
+         |     |              +--| (94)
+         |     |              |  |        +--Stigmella_prunetorum
+         |     |              |  |     +--| (94)
+         |     |              |  |     |  +--Stigmella_prunifoliella
+         |     |              |  |  +--| (100)
+         |     |              |  |  |  +--Stigmella_ceanothi
+         |     |              |  +--| (100)
+         |     |              |     |  +--Stigmella_rhoifoliella
+         |     |              |     +--| (100)
+         |     |              |        +--Stigmella_intermedia
+         |     |           +--| (55)
+         |     |           |  +--Stigmella_freyella
+         |     |        +--| (57)
+         |     |        |  |                                   +--Stigmella_alnetella
+         |     |        |  |                                +--| (98)
+         |     |        |  |                                |  +--Stigmella_glutinosae
+         |     |        |  |                             +--| (80)
+         |     |        |  |                             |  |  +--Stigmella_betulicola
+         |     |        |  |                             |  +--| (80)
+         |     |        |  |                             |     +--Stigmella_corylifoliella
+         |     |        |  |                          +--| (82)
+         |     |        |  |                          |  |  +--Stigmella_sakhalinella
+         |     |        |  |                          |  +--| (89)
+         |     |        |  |                          |     +--Stigmella_nivenburgensis
+         |     |        |  |                       +--| (93)
+         |     |        |  |                       |  |     +--Stigmella_myricafoliella
+         |     |        |  |                       |  |  +--| (100)
+         |     |        |  |                       |  |  |  +--Stigmella_caryaefoliella
+         |     |        |  |                       |  +--| (88)
+         |     |        |  |                       |     +--Stigmella_luteella
+         |     |        |  |                    +--| (92)
+         |     |        |  |                    |  +--Stigmella_longisacca
+         |     |        |  |                 +--| (98)
+         |     |        |  |                 |  +--Stigmella_microtheriella
+         |     |        |  |              +--| (97)
+         |     |        |  |              |  |  +--Stigmella_sashai
+         |     |        |  |              |  +--| (100)
+         |     |        |  |              |     +--Stigmella_tiliae
+         |     |        |  |           +--| (100)
+         |     |        |  |           |  +--Stigmella_juglandifoliella
+         |     |        |  |        +--| (96)
+         |     |        |  |        |  |  +--Stigmella_xystodes
+         |     |        |  |        |  +--| (97)
+         |     |        |  |        |     +--Stigmella_mespilicola
+         |     |        |  |     +--| (92)
+         |     |        |  |     |  |     +--Stigmella_birgittae
+         |     |        |  |     |  |  +--| (96)
+         |     |        |  |     |  |  |  +--Stigmella_isochalca
+         |     |        |  |     |  +--| (85)
+         |     |        |  |     |     +--Stigmella_ebbenielseni
+         |     |        |  |  +--| (93)
+         |     |        |  |  |  |                 +--Stigmella_castaneaefoliella
+         |     |        |  |  |  |              +--| (100)
+         |     |        |  |  |  |              |  +--Stigmella_flavipedella
+         |     |        |  |  |  |           +--| (100)
+         |     |        |  |  |  |           |  +--Stigmella_saginella
+         |     |        |  |  |  |        +--| (100)
+         |     |        |  |  |  |        |  |  +--Stigmella_nigriverticella
+         |     |        |  |  |  |        |  +--| (99)
+         |     |        |  |  |  |        |     +--Stigmella_macrocarpae
+         |     |        |  |  |  |     +--| (86)
+         |     |        |  |  |  |     |  |  +--Stigmella_ulmiphaga
+         |     |        |  |  |  |     |  +--| (86)
+         |     |        |  |  |  |     |     +--Stigmella_naturnella
+         |     |        |  |  |  |  +--| (80)
+         |     |        |  |  |  |  |  +--Stigmella_unifasciella
+         |     |        |  |  |  +--| (100)
+         |     |        |  |  |     |  +--Stigmella_ulmivora
+         |     |        |  |  |     +--| (89)
+         |     |        |  |  |        +--Stigmella_multispicata
+         |     |        |  +--| (93)
+         |     |        |     +--Ozadelpha_guajavae
+         |     |     +--| (66)
+         |     |     |  +--Stigmella_diniensis
+         |     |  +--| (67)
+         |     |  |  +--Stigmella_gallicola
+         |     +--| (86)
+         |        |                             +--Stigmella_aeneofasciella
+         |        |                          +--| (97)
+         |        |                          |  |        +--Stigmella_auromarginella
+         |        |                          |  |     +--| (100)
+         |        |                          |  |     |  +--Stigmella_villosella
+         |        |                          |  |  +--| (99)
+         |        |                          |  |  |  |           +--Stigmella_filipendulae
+         |        |                          |  |  |  |        +--| (100)
+         |        |                          |  |  |  |        |  +--Stigmella_poterii
+         |        |                          |  |  |  |     +--| (97)
+         |        |                          |  |  |  |     |  +--Stigmella_pretiosa
+         |        |                          |  |  |  |  +--| (97)
+         |        |                          |  |  |  |  |  +--Stigmella_splendidissimella
+         |        |                          |  |  |  +--| (71)
+         |        |                          |  |  |     +--Stigmella_dryadella
+         |        |                          |  +--| (95)
+         |        |                          |     +--Stigmella_tormentillella
+         |        |                       +--| (95)
+         |        |                       |  +--Stigmella_lediella
+         |        |                    +--| (92)
+         |        |                    |  |  +--Stigmella_apicialbella
+         |        |                    |  +--| (100)
+         |        |                    |     +--Stigmella_sorbi
+         |        |                 +--| (75)
+         |        |                 |  |     +--Stigmella_continuella
+         |        |                 |  |  +--| (100)
+         |        |                 |  |  |  +--Stigmella_lemniscella
+         |        |                 |  +--| (100)
+         |        |                 |     +--Stigmella_zelkoviella
+         |        |              +--| (71)
+         |        |              |  |  +--Stigmella_egonokii
+         |        |              |  +--| (70)
+         |        |              |     +--Stigmella_speciosa
+         |        |           +--| (70)
+         |        |           |  |        +--Stigmella_floslactella
+         |        |           |  |     +--| (100)
+         |        |           |  |     |  +--Stigmella_johanssonella
+         |        |           |  |  +--| (100)
+         |        |           |  |  |  +--Stigmella_tityrella
+         |        |           |  +--| (59)
+         |        |           |     +--Stigmella_hemargyrella
+         |        |        +--| (46)
+         |        |        |  |                    +--Stigmella_aladina
+         |        |        |  |                 +--| (94)
+         |        |        |  |                 |  +--Stigmella_szoecsiella
+         |        |        |  |              +--| (100)
+         |        |        |  |              |  |        +--Stigmella_atricapitella
+         |        |        |  |              |  |     +--| (100)
+         |        |        |  |              |  |     |  +--Stigmella_ruficapitella
+         |        |        |  |              |  |  +--| (78)
+         |        |        |  |              |  |  |  |     +--Stigmella_eberhardi
+         |        |        |  |              |  |  |  |  +--| (82)
+         |        |        |  |              |  |  |  |  |  +--Stigmella_roborella
+         |        |        |  |              |  |  |  +--| (100)
+         |        |        |  |              |  |  |     +--Stigmella_samiatella
+         |        |        |  |              |  +--| (76)
+         |        |        |  |              |     |     +--Stigmella_dorsiguttella
+         |        |        |  |              |     |  +--| (100)
+         |        |        |  |              |     |  |  +--Stigmella_zangherii
+         |        |        |  |              |     +--| (95)
+         |        |        |  |              |        +--Stigmella_tristis
+         |        |        |  |           +--| (100)
+         |        |        |  |           |  +--Stigmella_basiguttella
+         |        |        |  |        +--| (66)
+         |        |        |  |        |  |     +--Stigmella_suberivora
+         |        |        |  |        |  |  +--| (100)
+         |        |        |  |        |  |  |  +--Stigmella_ilicifoliella
+         |        |        |  |        |  +--| (82)
+         |        |        |  |        |     +--Stigmella_omelkoi
+         |        |        |  |     +--| (74)
+         |        |        |  |     |  +--Stigmella_fumida
+         |        |        |  |  +--| (63)
+         |        |        |  |  |  +--Stigmella_plagicolella
+         |        |        |  +--| (28)
+         |        |        |     |  +--Stigmella_amygdali
+         |        |        |     +--| (42)
+         |        |        |        |  +--Stigmella_lonicerarum
+         |        |        |        +--| (74)
+         |        |        |           +--Stigmella_procrastinella
+         |        |     +--| (44)
+         |        |     |  |     +--Stigmella_anomalella
+         |        |     |  |  +--| (100)
+         |        |     |  |  |  +--Stigmella_centifoliella
+         |        |     |  +--| (39)
+         |        |     |     |                    +--Stigmella_crataegella
+         |        |     |     |                 +--| (87)
+         |        |     |     |                 |  +--Stigmella_magdalenae
+         |        |     |     |              +--| (84)
+         |        |     |     |              |  |     +--Stigmella_nylandriella
+         |        |     |     |              |  |  +--| (99)
+         |        |     |     |              |  |  |  +--Stigmella_oxyacanthella
+         |        |     |     |              |  +--| (100)
+         |        |     |     |              |     |  +--Stigmella_desperatella
+         |        |     |     |              |     +--| (100)
+         |        |     |     |              |        +--Stigmella_pyri
+         |        |     |     |           +--| (83)
+         |        |     |     |           |  +--Stigmella_crataegifoliella
+         |        |     |     |        +--| (99)
+         |        |     |     |        |  |     +--Stigmella_hahniella
+         |        |     |     |        |  |  +**| (63)
+         |        |     |     |        |  |  |  +--Stigmella_stettinensis
+         |        |     |     |        |  +--| (84)
+         |        |     |     |        |     +--Stigmella_minusculella
+         |        |     |     |     +--| (96)
+         |        |     |     |     |  |  +--Stigmella_irregularis
+         |        |     |     |     |  +--| (95)
+         |        |     |     |     |     |  +--Stigmella_aurora
+         |        |     |     |     |     +--| (100)
+         |        |     |     |     |        +--Stigmella_torminalis
+         |        |     |     |  +--| (95)
+         |        |     |     |  |  |     +--Stigmella_hybnerella
+         |        |     |     |  |  |  +--| (100)
+         |        |     |     |  |  |  |  |     +--Stigmella_inopinata
+         |        |     |     |  |  |  |  |  +--| (100)
+         |        |     |     |  |  |  |  |  |  +--Stigmella_taeniola
+         |        |     |     |  |  |  |  +--| (100)
+         |        |     |     |  |  |  |     +--Stigmella_paradoxa
+         |        |     |     |  |  +--| (94)
+         |        |     |     |  |     |     +--Stigmella_perpygmaeella
+         |        |     |     |  |     |  +--| (98)
+         |        |     |     |  |     |  |  +--Stigmella_incognitella
+         |        |     |     |  |     +--| (100)
+         |        |     |     |  |        +--Stigmella_azaroli
+         |        |     |     +--| (48)
+         |        |     |        |        +--Stigmella_kao
+         |        |     |        |     +--| (99)
+         |        |     |        |     |  +--Stigmella_aurella
+         |        |     |        |  +--| (78)
+         |        |     |        |  |  +--Stigmella_argentifasciella
+         |        |     |        +--| (44)
+         |        |     |           +--Stigmella_quercipulchella
+         |        |  +--| (45)
+         |        |  |  |     +--Stigmella_epicosma
+         |        |  |  |  +--| (96)
+         |        |  |  |  |  |  +--Stigmella_molinensis
+         |        |  |  |  |  +--| (100)
+         |        |  |  |  |     |                    +**Stigmella_myrtillella
+         |        |  |  |  |     |                 +--| (100)
+         |        |  |  |  |     |                 |  +--Stigmella_fuscotibiella
+         |        |  |  |  |     |              +--| (100)
+         |        |  |  |  |     |              |  +--Stigmella_zelleriella
+         |        |  |  |  |     |           +--| (100)
+         |        |  |  |  |     |           |  |        +--Stigmella_obliquella
+         |        |  |  |  |     |           |  |     +--| (100)
+         |        |  |  |  |     |           |  |     |  +--Stigmella_vimineticola
+         |        |  |  |  |     |           |  |  +--| (99)
+         |        |  |  |  |     |           |  |  |  +--Stigmella_arbusculae
+         |        |  |  |  |     |           |  +--| (98)
+         |        |  |  |  |     |           |     +--Stigmella_salicis
+         |        |  |  |  |     |        +--| (78)
+         |        |  |  |  |     |        |  +--Stigmella_populetorum
+         |        |  |  |  |     |     +--| (47)
+         |        |  |  |  |     |     |  +--Stigmella_trimaculella
+         |        |  |  |  |     |  +--| (68)
+         |        |  |  |  |     |  |  +--Stigmella_assimilella
+         |        |  |  |  |     +--| (99)
+         |        |  |  |  |        +--Stigmella_benanderella
+         |        |  |  +--| (100)
+         |        |  |     |  +--Stigmella_hoheriae
+         |        |  |     +--| (100)
+         |        |  |        |  +--Stigmella_ilsea
+         |        |  |        +--| (100)
+         |        |  |           +--Stigmella_hakekeae
+         |        +--| (94)
+         |           |        +--Stigmella_boehmeriae
+         |           |     +--| (81)
+         |           |     |  |        +--Stigmella_confusella
+         |           |     |  |     +--| (100)
+         |           |     |  |     |  +--Stigmella_lapponica
+         |           |     |  |  +--| (94)
+         |           |     |  |  |  +--Stigmella_intronia
+         |           |     |  +--| (60)
+         |           |     |     +--Stigmella_rhamnicola
+         |           |  +--| (97)
+         |           |  |  |           +--Stigmella_muricatella
+         |           |  |  |        +--| (100)
+         |           |  |  |        |  +--Stigmella_rosaefoliella
+         |           |  |  |     +--| (94)
+         |           |  |  |     |  |  +--Stigmella_rolandi
+         |           |  |  |     |  +--| (94)
+         |           |  |  |     |     +--Stigmella_slingerlandella
+         |           |  |  |  +--| (88)
+         |           |  |  |  |  +--Stigmella_malella
+         |           |  |  +--| (57)
+         |           |  |     +--Stigmella_catharticella
+         |           +--| (51)
+         |              |  +--Stigmella_sanguisorbae
+         |              +--| (100)
+         |                 +--Stigmella_thuringiaca
+      +--| (72)
+      |  +---------------------------------------------------------Papilio_xuthus
+   +--| (100)
+   |  |  +--Enteucha_acetosae
+   |  +--| (100)
+   |     |  +--Enteucha_basidactyla
+   |     +--| (100)
+   |        +--Enteucha_gilvafascia
++--| (100)
+|  +--Opostega_salaciella
+|
++--Danaus_plexippus
+|
++--Eriocrania_semipurpurella
+
+Tree in newick format:
+
+(((((((((((((Acalyptris_bicornutus:0.0688464057,Acalyptris_bipinnatellus:0.1084971860)100:0.0314088877,Acalyptris_tenuijuxtus:0.1194995381)97:0.0349512958,((((Acalyptris_clinomochla:0.1429141877,((Acalyptris_gielisi:0.0952121681,Acalyptris_fuscofascia:0.0554594718)93:0.0197277639,((Acalyptris_minimella:0.0339701966,Acalyptris_pistaciae:0.0519633046)91:0.0163144950,Acalyptris_platani:0.0326060412)73:0.0081855612)95:0.0198516430)95:0.0103841131,Acalyptris_loranthella:0.0833462386)100:0.0351014908,(Acalyptris_psammophricta:0.0970499123,(Acalyptris_galinae:0.0634762043,Acalyptris_repeteki:0.0638689884)77:0.0170441012)99:0.0133707189)99:0.0228606181,((((Acalyptris_lesbia:0.0360591517,Acalyptris_limonii:0.0074807240)100:0.0307921268,Acalyptris_maritima:0.0637147200)100:0.0425807967,Acalyptris_staticis:0.0975189513)99:0.0162600061,Acalyptris_pyrenaica:0.0992601167)99:0.0518809513)88:0.0276674902)55:0.0107570183,(((((((Parafomoria_cistivora:0.0303306724,Parafomoria_pseudocistivora:0.0195270024)100:0.0127237532,Parafomoria_helianthemella:0.0796990166)96:0.0115070209,Parafomoria_halimivora:0.0823940676)99:0.0159082896,Parafomoria_fumanae:0.0588875497)99:0.0208651115,((Parafomoria_ladaniphila:0.1017116547,Parafomoria_liguricella:0.0572628947)100:0.0190154637,Parafomoria_tingitella:0.0993135295)100:0.0430092217)99:0.0105567048,Muhabbetana_grandinosa:0.0865687697)92:0.0158064492,Muhabbetana_crispae:0.1084992158)62:0.0208401269)55:0.0159441547,((((((((((Ectoedemia_agrimoniae:0.0319288211,((Ectoedemia_nyssaefoliella:0.0354626080,Ectoedemia_jacutica:0.0582867568)98:0.0032352263,Ectoedemia_spiraeae:0.0277006353)100:0.0078154598)58:0.0071964085,(Ectoedemia_rosae:0.0333783143,Ectoedemia_marmaropa:0.0397982339)90:0.0119291763)96:0.0114068873,((((((((Ectoedemia_andalusiae:0.0184747717,Ectoedemia_suberis:0.0373589807)97:0.0064084008,Ectoedemia_hendrikseni:0.0181384115)95:0.0031589113,Ectoedemia_phaeolepis:0.0384511539)95:0.0031606095,Ectoedemia_heckfordi:0.0269068700)99:0.0122444622,(Ectoedemia_chasanella:0.0310501681,Ectoedemia_aegilopidella:0.0265529333)79:0.0020750872)81:0.0051437173,Ectoedemia_caradjai:0.0404621703)95:0.0108887615,(Ectoedemia_ivinskisi:0.0400201274,(Ectoedemia_olvina:0.0591053622,(Ectoedemia_ornatella:0.0428433297,Ectoedemia_ortiva:0.0768669817)90:0.0019901438)88:0.0131581178)66:0.0027590587)85:0.0051931513,(((Ectoedemia_angulifasciella:0.0367091498,(Ectoedemia_arcuatella:0.0025565880,(Ectoedemia_atricollis:0.0000029781,Ectoedemia_rubivora:0.0015674981)100:0.0006846201)100:0.0216331225)100:0.0251304339,(Ectoedemia_minimella:0.0358175019,Ectoedemia_occultella:0.0319168751)100:0.0098458407)93:0.0030500753,Ectoedemia_pilosae:0.0507464057)75:0.0046858185)95:0.0062416765)88:0.0041396674,(((Ectoedemia_erythrogenella:0.0615523061,Ectoedemia_rubifoliella:0.0688629046)99:0.0130587884,Ectoedemia_ulmella:0.0530788113)99:0.0119313403,(Ectoedemia_mahalebella:0.0402222658,Ectoedemia_spinosella:0.0365790629)100:0.0179099572)90:0.0060640086)83:0.0029020234,((((Ectoedemia_clemensella:0.0266749674,Ectoedemia_platanella:0.0164044205)100:0.0092398750,Ectoedemia_virgulae:0.0451631710)100:0.0087000671,Ectoedemia_similella:0.0320509971)100:0.0142387298,Ectoedemia_picturata:0.0739294462)98:0.0126036671)99:0.0085449178,(Ectoedemia_expeditionis:0.0587812916,Ectoedemia_terebinthivora:0.0453460240)87:0.0094976693)88:0.0133171634,(((((((((Ectoedemia_albifasciella:0.0051887904,(Ectoedemia_cerris:0.0071644864,Ectoedemia_contorta:0.0087719215)81:0.0012018962)81:0.0021233834,Ectoedemia_pubescivora:0.0063143173)100:0.0144612442,Ectoedemia_rufifrontella:0.0255489846)100:0.0032580923,Ectoedemia_alnifoliae:0.0255024043)100:0.0045840637,Ectoedemia_cerviparadisicola:0.0066180109)100:0.0037622848,(((Ectoedemia_heringi:0.0069695186,Ectoedemia_subbimaculella:0.0100204050)90:0.0022261200,Ectoedemia_liechtensteini:0.0029217726)88:0.0015030360,Ectoedemia_phyllotomella:0.0000029121)100:0.0131358071)100:0.0080542086,((Ectoedemia_algeriensis:0.0155490589,((Ectoedemia_coscoja:0.0169677525,Ectoedemia_quinquella:0.0158218171)100:0.0018347685,Ectoedemia_gilvipennella:0.0168533718)100:0.0028400913)100:0.0102597048,(((Ectoedemia_haraldi:0.0277355672,(Ectoedemia_heringella:0.0116214611,Ectoedemia_ilicis:0.0164918094)100:0.0073066162)99:0.0050885019,Ectoedemia_leucothorax:0.0376590564)97:0.0039604875,Ectoedemia_pseudoilicis:0.0207712932)100:0.0072394662)99:0.0061153951)100:0.0083984721,(((Ectoedemia_christopheri:0.0347817031,Ectoedemia_arisi:0.0335416938)100:0.0183731447,Ectoedemia_trinotata:0.0301724672)100:0.0146994329,(Ectoedemia_preisseckeri:0.0503039594,Ectoedemia_quadrinotata:0.0552509950)97:0.0043297480)97:0.0022831770)100:0.0142295234,((((((Ectoedemia_argyropeza:0.0101913747,Ectoedemia_klimeschi:0.0063384097)100:0.0077543454,Ectoedemia_turbidella:0.0171539077)100:0.0061760404,Ectoedemia_canutus:0.0227165673)100:0.0037556102,Ectoedemia_hannoverella:0.0208932530)100:0.0088200348,Ectoedemia_populella:0.0511935284)100:0.0076088642,Ectoedemia_intimella:0.0480816706)100:0.0143780500)100:0.0186650879)88:0.0151967545,((Ectoedemia_tersiusi:0.0542250515,Trifurcula_barbertonensis:0.1296151440)92:0.0176027181,Muhabbetana_insulata:0.0777659129)90:0.0123271499)80:0.0330521737,(((((((((Fomoria_degeeri:0.0638461872,Fomoria_eriki:0.0567915489)99:0.0049739369,(Fomoria_septembrella:0.0700852570,Fomoria_weaveri:0.0861404566)100:0.0220606554)100:0.0364569495,Fomoria_variicapitella:0.0744065873)82:0.0144624582,Fomoria_hypericella:0.0837856215)94:0.0150841404,Fomoria_pteliaeella:0.1320391997)94:0.0239018034,(Fomoria_groschkei:0.0949803082,((Fomoria_viridissimella:0.1189630950,Acalyptris_yucatani:0.0921675896)100:0.0097935023,Fomoria_vannifera:0.1096662733)89:0.0155679318)82:0.0063872889)77:0.0086096209,((((Zimmermannia_amani:0.0458123413,Zimmermannia_vivesi:0.0463157807)95:0.0164920962,((((Zimmermannia_atrifrontella:0.0261276551,Zimmermannia_admiranda:0.0320980157)100:0.0110684808,Zimmermannia_sivickisi:0.0284701612)99:0.0042553727,(Zimmermannia_liebwerdella:0.0195918516,Zimmermannia_longicaudella:0.0174290030)99:0.0067376347)100:0.0151243454,(Zimmermannia_grandisella:0.0534885994,(Zimmermannia_obrutella:0.0282151019,Zimmermannia_bosquella:0.0457062623)100:0.0114299216)100:0.0240302120)96:0.0054358638)91:0.0096145075,Zimmermannia_reichli:0.0467282402)96:0.0239584959,Zimmermannia_mesoloba:0.0491880438)95:0.0194858401)93:0.0130938438,Acalyptris_lascuevella:0.1117849981)41:0.0018178088,(((Muhabbetana_euphorbiella:0.0690906448,Muhabbetana_jubae:0.0328319193)100:0.0698173255,(Muhabbetana_nigrifasciata:0.1568388259,Acalyptris_scirpi:0.0625410050)93:0.0103723689)84:0.0112430676,Fomoria_portensis:0.0640463859)87:0.0235920596)56:0.0077555817)53:0.0045405886,(((((Etainia_albibimaculella:0.0314103692,Etainia_capesella:0.0334279735)100:0.0062964982,((Etainia_ochrefasciella:0.0275111453,Etainia_peterseni:0.0412365017)99:0.0083527226,((((Etainia_sericopeza:0.0084512800,Etainia_louisella:0.0162943324)100:0.0100102774,Etainia_sabina:0.0196466280)100:0.0064941208,Etainia_trifasciata:0.0221351683)96:0.0016003053,(Etainia_decentella:0.0129800638,Etainia_obtusa:0.0153542975)99:0.0062554029)99:0.0049313857)99:0.0047110482)99:0.0282231344,Etainia_zimbabwiensis:0.0884059243)96:0.0044440134,Etainia_crypsixantha:0.0717490764)99:0.0179685275,Etainia_nigricapitella:0.0758806729)89:0.0262313332)65:0.0064172923)70:0.0142790799,(((((((((((((Glaucolepis_alypella:0.0051746660,Glaucolepis_salicinae:0.0000011485)100:0.0150464230,Glaucolepis_thymi:0.0475559329)100:0.0157235883,Glaucolepis_teucriella:0.1120105154)84:0.0098262874,(((Glaucolepis_megaphallus:0.0307935733,Glaucolepis_chretieni:0.0613747375)100:0.0162155261,Glaucolepis_kalavritana:0.0891336464)91:0.0073692157,Glaucolepis_stoechadella:0.0109367703)86:0.0078589732)82:0.0083337682,(((Glaucolepis_headleyella:0.0463771137,Glaucolepis_magna:0.0738889218)99:0.0066602970,(Glaucolepis_hamirella:0.0380730621,Glaucolepis_saturejae:0.0911054331)99:0.0523067142)89:0.0024390930,(Glaucolepis_helladica:0.0722041938,Glaucolepis_sanctaecrucis:0.0752528939)87:0.0135802248)90:0.0078893091)83:0.0101160502,Glaucolepis_lituanica:0.0893533516)92:0.0089167454,(Glaucolepis_rosmarinella:0.0681815303,Glaucolepis_trilobella:0.0434548558)95:0.0204089162)98:0.0097058754,Glaucolepis_montana:0.0167764009)100:0.0113081634,Glaucolepis_saccharella:0.1096253435)99:0.0131393226,(Glaucolepis_melanoptera:0.0879379077,Glaucolepis_oishiella:0.1479168386)100:0.0603507647)100:0.0301731128,(((Trifurcula_anthyllidella:0.0628720159,(((Trifurcula_cryptella:0.0278980305,Trifurcula_eurema:0.0481438916)100:0.0055436842,Trifurcula_manygoza:0.0532278875)100:0.0138849648,Trifurcula_ortneri:0.0222494106)100:0.0072138913)100:0.0355076384,(((Trifurcula_aurella:0.0432302489,(((Trifurcula_corothamni:0.0413393798,Trifurcula_moravica:0.0372845573)96:0.0096364472,Trifurcula_immundella:0.0408495533)96:0.0112937634,(Trifurcula_pallidella:0.0000025930,Trifurcula_serotinella:0.0347709912)96:0.0319797558)100:0.0182763186)100:0.0220801120,(Trifurcula_beirnei:0.0245804369,Trifurcula_squamatella:0.0437460817)100:0.0296542574)95:0.0139250131,((Trifurcula_coronillae:0.0436856281,Trifurcula_silviae:0.0374038795)100:0.0093788238,Trifurcula_subnitidella:0.0639492543)100:0.0313524837)94:0.0153827207)94:0.0210164167,Trifurcula_orientella:0.0938428352)99:0.0397549962)100:0.0251252717,Neotrifurcula_gielisorum:0.2693969812)56:0.0049240979,Hesperolyra_saopaulensis:0.2221625468)92:0.0113539301)52:0.0087506304,((Bohemannia_auriciliella:0.0823295906,(Bohemannia_quadrimaculella:0.0370505378,Bohemannia_manschurella:0.1019942583)100:0.0453743010)100:0.0337967847,Bohemannia_pulverosella:0.1215844902)100:0.0495768887)39:0.0092637266,((((Casanovula_minotaurus:0.1238168156,(Pectinivalva_caenodora:0.1001685429,Pectinivalva_mystaconota:0.0568416592)100:0.0337762726)99:0.0232608132,(((Menurella_acmenae:0.1265688039,Menurella_xenadelpha:0.1641961459)99:0.0131433211,Menurella_quintiniae:0.1066856954)100:0.0116399029,(Menurella_scotodes:0.0624803370,Menurella_tribulatrix:0.1456015775)100:0.0486466693)100:0.0107100173)99:0.0288377410,(Roscidotoga_callicomae:0.0556665306,Roscidotoga_lamingtonia:0.0349660237)100:0.1063916777)85:0.0056225066,Stigmella_pruinosa:0.1085126010)44:0.0205772954)29:0.0068490178,((((Simplimorpha_lanceifoliella:0.1193169526,Simplimorpha_promissa:0.0780831781)100:0.1008084977,Stigmella_schinivora:0.1086350261)37:0.0280712980,Stigmella_regiella:0.0752721826)36:0.0154203620,(((((((Stigmella_aceris:0.0733857990,Stigmella_ultima:0.0298743335)100:0.0575378900,(((Stigmella_prunetorum:0.0570378626,Stigmella_prunifoliella:0.0525869300)94:0.0108651373,Stigmella_ceanothi:0.0338068076)100:0.0130023605,(Stigmella_rhoifoliella:0.0664688168,Stigmella_intermedia:0.0332131774)100:0.0116286302)100:0.0337017945)94:0.0127394991,Stigmella_freyella:0.0909849561)55:0.0117072790,((((((((((((Stigmella_alnetella:0.0276570400,Stigmella_glutinosae:0.0229148206)98:0.0051240983,(Stigmella_betulicola:0.0395315529,Stigmella_corylifoliella:0.0260343009)80:0.0044208039)80:0.0028284619,(Stigmella_sakhalinella:0.0286769899,Stigmella_nivenburgensis:0.0359022141)89:0.0045165827)82:0.0024078100,((Stigmella_myricafoliella:0.0385609747,Stigmella_caryaefoliella:0.0213423287)100:0.0187816048,Stigmella_luteella:0.0296462764)88:0.0083564905)93:0.0080958236,Stigmella_longisacca:0.0342626072)92:0.0058101631,Stigmella_microtheriella:0.0911006227)98:0.0098066632,(Stigmella_sashai:0.0394101477,Stigmella_tiliae:0.0394575975)100:0.0295010013)97:0.0042990579,Stigmella_juglandifoliella:0.0526609165)100:0.0081840440,(Stigmella_xystodes:0.0634482737,Stigmella_mespilicola:0.0266550305)97:0.0374274455)96:0.0119087680,((Stigmella_birgittae:0.0939585802,Stigmella_isochalca:0.0980918503)96:0.0137070532,Stigmella_ebbenielseni:0.0697885849)85:0.0117553315)92:0.0099035966,((((((Stigmella_castaneaefoliella:0.0413612814,Stigmella_flavipedella:0.0335345538)100:0.0059603435,Stigmella_saginella:0.0356996631)100:0.0064019202,(Stigmella_nigriverticella:0.0286051728,Stigmella_macrocarpae:0.0181487346)99:0.0060890819)100:0.0189374951,(Stigmella_ulmiphaga:0.0553665597,Stigmella_naturnella:0.0575585867)86:0.0074066800)86:0.0057961175,Stigmella_unifasciella:0.0758202719)80:0.0048230252,(Stigmella_ulmivora:0.0409026946,Stigmella_multispicata:0.0378277181)89:0.0082290939)100:0.0163671309)93:0.0239642586,Ozadelpha_guajavae:0.0857212524)93:0.0173730285)57:0.0101329015,Stigmella_diniensis:0.1110414663)66:0.0068268342,Stigmella_gallicola:0.0959052700)67:0.0078297346,((((((((((Stigmella_aeneofasciella:0.0396660769,(((Stigmella_auromarginella:0.0411596273,Stigmella_villosella:0.0428455875)100:0.0134158532,((((Stigmella_filipendulae:0.0130199808,Stigmella_poterii:0.0439057017)100:0.0367167382,Stigmella_pretiosa:0.0676229075)97:0.0065744114,Stigmella_splendidissimella:0.0399323280)97:0.0050194141,Stigmella_dryadella:0.0585938442)71:0.0010838592)99:0.0074759646,Stigmella_tormentillella:0.0269371469)95:0.0036096051)97:0.0044730204,Stigmella_lediella:0.0628112950)95:0.0068331313,(Stigmella_apicialbella:0.0759362843,Stigmella_sorbi:0.0531216888)100:0.0149109035)92:0.0049480042,((Stigmella_continuella:0.0187407326,Stigmella_lemniscella:0.0214745289)100:0.0215006452,Stigmella_zelkoviella:0.0359151440)100:0.0223856483)75:0.0041022965,(Stigmella_egonokii:0.0734598101,Stigmella_speciosa:0.0543723559)70:0.0050070071)71:0.0054484886,(((Stigmella_floslactella:0.0193431088,Stigmella_johanssonella:0.0454297642)100:0.0108121540,Stigmella_tityrella:0.0264519305)100:0.0128894974,Stigmella_hemargyrella:0.0445419523)59:0.0019740370)70:0.0053588072,(((((((Stigmella_aladina:0.0202634747,Stigmella_szoecsiella:0.0387737006)94:0.0060309161,(((Stigmella_atricapitella:0.0085079339,Stigmella_ruficapitella:0.0181813264)100:0.0159636330,((Stigmella_eberhardi:0.0212642528,Stigmella_roborella:0.0718014978)82:0.0044101454,Stigmella_samiatella:0.0248076641)100:0.0135908773)78:0.0044686939,((Stigmella_dorsiguttella:0.0082465056,Stigmella_zangherii:0.0172171160)100:0.0115898112,Stigmella_tristis:0.0318975930)95:0.0068950323)76:0.0032109112)100:0.0060131527,Stigmella_basiguttella:0.0237818421)100:0.0168355713,((Stigmella_suberivora:0.0110840270,Stigmella_ilicifoliella:0.0132444696)100:0.0278581690,Stigmella_omelkoi:0.0489822780)82:0.0138832117)66:0.0029234167,Stigmella_fumida:0.0351967061)74:0.0045315443,Stigmella_plagicolella:0.0641315330)63:0.0053089485,(Stigmella_amygdali:0.0823531383,(Stigmella_lonicerarum:0.0559412131,Stigmella_procrastinella:0.0399154999)74:0.0076081142)42:0.0091696437)28:0.0009528335)46:0.0116562533,((Stigmella_anomalella:0.0257522150,Stigmella_centifoliella:0.0306936827)100:0.0300519102,(((((((Stigmella_crataegella:0.0299057307,Stigmella_magdalenae:0.0462936036)87:0.0202660797,((Stigmella_nylandriella:0.0216098547,Stigmella_oxyacanthella:0.0430746974)99:0.0104444160,(Stigmella_desperatella:0.0423356472,Stigmella_pyri:0.0451961034)100:0.0064211001)100:0.0203292640)84:0.0047378445,Stigmella_crataegifoliella:0.0660201682)83:0.0022542027,((Stigmella_hahniella:0.0558001507,Stigmella_stettinensis:0.0441898714)63:0.0001989887,Stigmella_minusculella:0.0799467668)84:0.0106763108)99:0.0116341198,(Stigmella_irregularis:0.1264719515,(Stigmella_aurora:0.0220557795,Stigmella_torminalis:0.0246597715)100:0.0259757345)95:0.0223231353)96:0.0133276051,((Stigmella_hybnerella:0.0366414972,((Stigmella_inopinata:0.0355408228,Stigmella_taeniola:0.0262545445)100:0.0121657110,Stigmella_paradoxa:0.0202526832)100:0.0091558662)100:0.0126661949,((Stigmella_perpygmaeella:0.0158394459,Stigmella_incognitella:0.0262062752)98:0.0029553803,Stigmella_azaroli:0.0316521559)100:0.0504866755)94:0.0043639378)95:0.0073299366,(((Stigmella_kao:0.0797658870,Stigmella_aurella:0.0418060306)99:0.0122353554,Stigmella_argentifasciella:0.0601515050)78:0.0145009061,Stigmella_quercipulchella:0.0664066334)44:0.0030227817)48:0.0055686105)39:0.0026423957)44:0.0076359688,((Stigmella_epicosma:0.0784288680,(Stigmella_molinensis:0.0480688315,(((((((Stigmella_myrtillella:0.0000020806,Stigmella_fuscotibiella:0.0174793031)100:0.0337691887,Stigmella_zelleriella:0.0381472766)100:0.0145149847,(((Stigmella_obliquella:0.0224321063,Stigmella_vimineticola:0.0282554525)100:0.0013323945,Stigmella_arbusculae:0.0269284879)99:0.0023606063,Stigmella_salicis:0.0168510564)98:0.0042016102)100:0.0119676276,Stigmella_populetorum:0.0298164643)78:0.0024538248,Stigmella_trimaculella:0.0287509512)47:0.0023897469,Stigmella_assimilella:0.0376530814)68:0.0023768790,Stigmella_benanderella:0.0416214749)99:0.0089248830)100:0.0188848963)96:0.0112594052,(Stigmella_hoheriae:0.0447359212,(Stigmella_ilsea:0.0546059145,Stigmella_hakekeae:0.0597360862)100:0.0141255061)100:0.0510102734)100:0.0125902005)45:0.0057953117,(((Stigmella_boehmeriae:0.0987031616,(((Stigmella_confusella:0.0282387657,Stigmella_lapponica:0.0190196691)100:0.0214229137,Stigmella_intronia:0.1125618271)94:0.0063261028,Stigmella_rhamnicola:0.0742085541)60:0.0084569001)81:0.0115450495,((((Stigmella_muricatella:0.0324706264,Stigmella_rosaefoliella:0.0401100704)100:0.0162945830,(Stigmella_rolandi:0.0348094560,Stigmella_slingerlandella:0.0556985974)94:0.0116051989)94:0.0079970455,Stigmella_malella:0.0759564337)88:0.0076609589,Stigmella_catharticella:0.0936231002)57:0.0115246042)97:0.0094257106,(Stigmella_sanguisorbae:0.0476196420,Stigmella_thuringiaca:0.0434698489)100:0.0247592461)51:0.0128573365)94:0.0436823677)86:0.0466268968)29:0.0195470427)27:0.0000023926,Papilio_xuthus:10.0390391004)72:0.0392707599,(Enteucha_acetosae:0.1224954207,(Enteucha_basidactyla:0.0618621473,Enteucha_gilvafascia:0.0920719032)100:0.0403971944)100:0.1215088011)100:0.1666368180,Opostega_salaciella:0.2069849145)100:0.1043857263,Danaus_plexippus:0.4618943669,Eriocrania_semipurpurella:0.1673216197);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -113187.183774
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                    +--Acalyptris_bicornutus
+                                 +--| (100)
+                                 |  +--Acalyptris_bipinnatellus
+                              +--| (97)
+                              |  +--Acalyptris_tenuijuxtus
+                           +--| (55)
+                           |  |           +--Acalyptris_clinomochla
+                           |  |        +--| (95)
+                           |  |        |  |     +--Acalyptris_gielisi
+                           |  |        |  |  +--| (93)
+                           |  |        |  |  |  +--Acalyptris_fuscofascia
+                           |  |        |  +--| (95)
+                           |  |        |     |     +--Acalyptris_minimella
+                           |  |        |     |  +--| (91)
+                           |  |        |     |  |  +--Acalyptris_pistaciae
+                           |  |        |     +--| (73)
+                           |  |        |        +--Acalyptris_platani
+                           |  |     +--| (100)
+                           |  |     |  +--Acalyptris_loranthella
+                           |  |  +--| (99)
+                           |  |  |  |  +--Acalyptris_psammophricta
+                           |  |  |  +--| (99)
+                           |  |  |     |  +--Acalyptris_galinae
+                           |  |  |     +--| (77)
+                           |  |  |        +--Acalyptris_repeteki
+                           |  +--| (88)
+                           |     |           +--Acalyptris_lesbia
+                           |     |        +--| (100)
+                           |     |        |  +--Acalyptris_limonii
+                           |     |     +--| (100)
+                           |     |     |  +--Acalyptris_maritima
+                           |     |  +--| (99)
+                           |     |  |  +--Acalyptris_staticis
+                           |     +--| (99)
+                           |        +--Acalyptris_pyrenaica
+                        +--| (55)
+                        |  |                    +--Parafomoria_cistivora
+                        |  |                 +--| (100)
+                        |  |                 |  +--Parafomoria_pseudocistivora
+                        |  |              +--| (96)
+                        |  |              |  +--Parafomoria_helianthemella
+                        |  |           +--| (99)
+                        |  |           |  +--Parafomoria_halimivora
+                        |  |        +--| (99)
+                        |  |        |  +--Parafomoria_fumanae
+                        |  |     +--| (99)
+                        |  |     |  |     +--Parafomoria_ladaniphila
+                        |  |     |  |  +--| (100)
+                        |  |     |  |  |  +--Parafomoria_liguricella
+                        |  |     |  +--| (100)
+                        |  |     |     +--Parafomoria_tingitella
+                        |  |  +--| (92)
+                        |  |  |  +--Muhabbetana_grandinosa
+                        |  +--| (62)
+                        |     +--Muhabbetana_crispae
+                     +--| (70)
+                     |  |                             +--Ectoedemia_agrimoniae
+                     |  |                          +--| (58)
+                     |  |                          |  |     +--Ectoedemia_nyssaefoliella
+                     |  |                          |  |  +--| (98)
+                     |  |                          |  |  |  +--Ectoedemia_jacutica
+                     |  |                          |  +--| (100)
+                     |  |                          |     +--Ectoedemia_spiraeae
+                     |  |                       +--| (96)
+                     |  |                       |  |  +--Ectoedemia_rosae
+                     |  |                       |  +--| (90)
+                     |  |                       |     +--Ectoedemia_marmaropa
+                     |  |                    +--| (88)
+                     |  |                    |  |                       +--Ectoedemia_andalusiae
+                     |  |                    |  |                    +--| (97)
+                     |  |                    |  |                    |  +--Ectoedemia_suberis
+                     |  |                    |  |                 +--| (95)
+                     |  |                    |  |                 |  +--Ectoedemia_hendrikseni
+                     |  |                    |  |              +--| (95)
+                     |  |                    |  |              |  +--Ectoedemia_phaeolepis
+                     |  |                    |  |           +--| (99)
+                     |  |                    |  |           |  +--Ectoedemia_heckfordi
+                     |  |                    |  |        +--| (81)
+                     |  |                    |  |        |  |  +--Ectoedemia_chasanella
+                     |  |                    |  |        |  +--| (79)
+                     |  |                    |  |        |     +--Ectoedemia_aegilopidella
+                     |  |                    |  |     +--| (95)
+                     |  |                    |  |     |  +--Ectoedemia_caradjai
+                     |  |                    |  |  +--| (85)
+                     |  |                    |  |  |  |  +--Ectoedemia_ivinskisi
+                     |  |                    |  |  |  +--| (66)
+                     |  |                    |  |  |     |  +--Ectoedemia_olvina
+                     |  |                    |  |  |     +--| (88)
+                     |  |                    |  |  |        |  +--Ectoedemia_ornatella
+                     |  |                    |  |  |        +--| (90)
+                     |  |                    |  |  |           +--Ectoedemia_ortiva
+                     |  |                    |  +--| (95)
+                     |  |                    |     |        +--Ectoedemia_angulifasciella
+                     |  |                    |     |     +--| (100)
+                     |  |                    |     |     |  |  +--Ectoedemia_arcuatella
+                     |  |                    |     |     |  +--| (100)
+                     |  |                    |     |     |     |  +--Ectoedemia_atricollis
+                     |  |                    |     |     |     +--| (100)
+                     |  |                    |     |     |        +--Ectoedemia_rubivora
+                     |  |                    |     |  +--| (93)
+                     |  |                    |     |  |  |  +--Ectoedemia_minimella
+                     |  |                    |     |  |  +--| (100)
+                     |  |                    |     |  |     +--Ectoedemia_occultella
+                     |  |                    |     +--| (75)
+                     |  |                    |        +--Ectoedemia_pilosae
+                     |  |                 +--| (83)
+                     |  |                 |  |        +--Ectoedemia_erythrogenella
+                     |  |                 |  |     +--| (99)
+                     |  |                 |  |     |  +--Ectoedemia_rubifoliella
+                     |  |                 |  |  +--| (99)
+                     |  |                 |  |  |  +--Ectoedemia_ulmella
+                     |  |                 |  +--| (90)
+                     |  |                 |     |  +--Ectoedemia_mahalebella
+                     |  |                 |     +--| (100)
+                     |  |                 |        +--Ectoedemia_spinosella
+                     |  |              +--| (99)
+                     |  |              |  |           +--Ectoedemia_clemensella
+                     |  |              |  |        +--| (100)
+                     |  |              |  |        |  +--Ectoedemia_platanella
+                     |  |              |  |     +--| (100)
+                     |  |              |  |     |  +--Ectoedemia_virgulae
+                     |  |              |  |  +--| (100)
+                     |  |              |  |  |  +--Ectoedemia_similella
+                     |  |              |  +--| (98)
+                     |  |              |     +--Ectoedemia_picturata
+                     |  |           +--| (88)
+                     |  |           |  |  +--Ectoedemia_expeditionis
+                     |  |           |  +--| (87)
+                     |  |           |     +--Ectoedemia_terebinthivora
+                     |  |        +--| (88)
+                     |  |        |  |                          +--Ectoedemia_albifasciella
+                     |  |        |  |                       +--| (81)
+                     |  |        |  |                       |  |  +--Ectoedemia_cerris
+                     |  |        |  |                       |  +--| (81)
+                     |  |        |  |                       |     +--Ectoedemia_contorta
+                     |  |        |  |                    +--| (100)
+                     |  |        |  |                    |  +--Ectoedemia_pubescivora
+                     |  |        |  |                 +--| (100)
+                     |  |        |  |                 |  +--Ectoedemia_rufifrontella
+                     |  |        |  |              +--| (100)
+                     |  |        |  |              |  +--Ectoedemia_alnifoliae
+                     |  |        |  |           +--| (100)
+                     |  |        |  |           |  +--Ectoedemia_cerviparadisicola
+                     |  |        |  |        +--| (100)
+                     |  |        |  |        |  |        +--Ectoedemia_heringi
+                     |  |        |  |        |  |     +--| (90)
+                     |  |        |  |        |  |     |  +--Ectoedemia_subbimaculella
+                     |  |        |  |        |  |  +--| (88)
+                     |  |        |  |        |  |  |  +--Ectoedemia_liechtensteini
+                     |  |        |  |        |  +--| (100)
+                     |  |        |  |        |     +--Ectoedemia_phyllotomella
+                     |  |        |  |     +--| (100)
+                     |  |        |  |     |  |     +--Ectoedemia_algeriensis
+                     |  |        |  |     |  |  +--| (100)
+                     |  |        |  |     |  |  |  |     +--Ectoedemia_coscoja
+                     |  |        |  |     |  |  |  |  +--| (100)
+                     |  |        |  |     |  |  |  |  |  +--Ectoedemia_quinquella
+                     |  |        |  |     |  |  |  +--| (100)
+                     |  |        |  |     |  |  |     +--Ectoedemia_gilvipennella
+                     |  |        |  |     |  +--| (99)
+                     |  |        |  |     |     |        +--Ectoedemia_haraldi
+                     |  |        |  |     |     |     +--| (99)
+                     |  |        |  |     |     |     |  |  +--Ectoedemia_heringella
+                     |  |        |  |     |     |     |  +--| (100)
+                     |  |        |  |     |     |     |     +--Ectoedemia_ilicis
+                     |  |        |  |     |     |  +--| (97)
+                     |  |        |  |     |     |  |  +--Ectoedemia_leucothorax
+                     |  |        |  |     |     +--| (100)
+                     |  |        |  |     |        +--Ectoedemia_pseudoilicis
+                     |  |        |  |  +--| (100)
+                     |  |        |  |  |  |        +--Ectoedemia_christopheri
+                     |  |        |  |  |  |     +--| (100)
+                     |  |        |  |  |  |     |  +--Ectoedemia_arisi
+                     |  |        |  |  |  |  +--| (100)
+                     |  |        |  |  |  |  |  +--Ectoedemia_trinotata
+                     |  |        |  |  |  +--| (97)
+                     |  |        |  |  |     |  +--Ectoedemia_preisseckeri
+                     |  |        |  |  |     +--| (97)
+                     |  |        |  |  |        +--Ectoedemia_quadrinotata
+                     |  |        |  +--| (100)
+                     |  |        |     |                 +--Ectoedemia_argyropeza
+                     |  |        |     |              +--| (100)
+                     |  |        |     |              |  +--Ectoedemia_klimeschi
+                     |  |        |     |           +--| (100)
+                     |  |        |     |           |  +--Ectoedemia_turbidella
+                     |  |        |     |        +--| (100)
+                     |  |        |     |        |  +--Ectoedemia_canutus
+                     |  |        |     |     +--| (100)
+                     |  |        |     |     |  +--Ectoedemia_hannoverella
+                     |  |        |     |  +--| (100)
+                     |  |        |     |  |  +--Ectoedemia_populella
+                     |  |        |     +--| (100)
+                     |  |        |        +--Ectoedemia_intimella
+                     |  |     +--| (80)
+                     |  |     |  |     +--Ectoedemia_tersiusi
+                     |  |     |  |  +--| (92)
+                     |  |     |  |  |  +--Trifurcula_barbertonensis
+                     |  |     |  +--| (90)
+                     |  |     |     +--Muhabbetana_insulata
+                     |  |  +--| (53)
+                     |  |  |  |                          +--Fomoria_degeeri
+                     |  |  |  |                       +--| (99)
+                     |  |  |  |                       |  +--Fomoria_eriki
+                     |  |  |  |                    +--| (100)
+                     |  |  |  |                    |  |  +--Fomoria_septembrella
+                     |  |  |  |                    |  +--| (100)
+                     |  |  |  |                    |     +--Fomoria_weaveri
+                     |  |  |  |                 +--| (82)
+                     |  |  |  |                 |  +--Fomoria_variicapitella
+                     |  |  |  |              +--| (94)
+                     |  |  |  |              |  +--Fomoria_hypericella
+                     |  |  |  |           +--| (94)
+                     |  |  |  |           |  +--Fomoria_pteliaeella
+                     |  |  |  |        +--| (77)
+                     |  |  |  |        |  |  +--Fomoria_groschkei
+                     |  |  |  |        |  +--| (82)
+                     |  |  |  |        |     |     +--Fomoria_viridissimella
+                     |  |  |  |        |     |  +--| (100)
+                     |  |  |  |        |     |  |  +--Acalyptris_yucatani
+                     |  |  |  |        |     +--| (89)
+                     |  |  |  |        |        +--Fomoria_vannifera
+                     |  |  |  |     +--| (93)
+                     |  |  |  |     |  |           +--Zimmermannia_amani
+                     |  |  |  |     |  |        +--| (95)
+                     |  |  |  |     |  |        |  +--Zimmermannia_vivesi
+                     |  |  |  |     |  |     +--| (91)
+                     |  |  |  |     |  |     |  |           +--Zimmermannia_atrifrontella
+                     |  |  |  |     |  |     |  |        +--| (100)
+                     |  |  |  |     |  |     |  |        |  +--Zimmermannia_admiranda
+                     |  |  |  |     |  |     |  |     +--| (99)
+                     |  |  |  |     |  |     |  |     |  +--Zimmermannia_sivickisi
+                     |  |  |  |     |  |     |  |  +--| (100)
+                     |  |  |  |     |  |     |  |  |  |  +--Zimmermannia_liebwerdella
+                     |  |  |  |     |  |     |  |  |  +--| (99)
+                     |  |  |  |     |  |     |  |  |     +--Zimmermannia_longicaudella
+                     |  |  |  |     |  |     |  +--| (96)
+                     |  |  |  |     |  |     |     |  +--Zimmermannia_grandisella
+                     |  |  |  |     |  |     |     +--| (100)
+                     |  |  |  |     |  |     |        |  +--Zimmermannia_obrutella
+                     |  |  |  |     |  |     |        +--| (100)
+                     |  |  |  |     |  |     |           +--Zimmermannia_bosquella
+                     |  |  |  |     |  |  +--| (96)
+                     |  |  |  |     |  |  |  +--Zimmermannia_reichli
+                     |  |  |  |     |  +--| (95)
+                     |  |  |  |     |     +--Zimmermannia_mesoloba
+                     |  |  |  |  +--| (41)
+                     |  |  |  |  |  +--Acalyptris_lascuevella
+                     |  |  |  +--| (56)
+                     |  |  |     |        +--Muhabbetana_euphorbiella
+                     |  |  |     |     +--| (100)
+                     |  |  |     |     |  +--Muhabbetana_jubae
+                     |  |  |     |  +--| (84)
+                     |  |  |     |  |  |  +--Muhabbetana_nigrifasciata
+                     |  |  |     |  |  +--| (93)
+                     |  |  |     |  |     +--Acalyptris_scirpi
+                     |  |  |     +--| (87)
+                     |  |  |        +--Fomoria_portensis
+                     |  +--| (65)
+                     |     |              +--Etainia_albibimaculella
+                     |     |           +--| (100)
+                     |     |           |  +--Etainia_capesella
+                     |     |        +--| (99)
+                     |     |        |  |     +--Etainia_ochrefasciella
+                     |     |        |  |  +--| (99)
+                     |     |        |  |  |  +--Etainia_peterseni
+                     |     |        |  +--| (99)
+                     |     |        |     |           +--Etainia_sericopeza
+                     |     |        |     |        +--| (100)
+                     |     |        |     |        |  +--Etainia_louisella
+                     |     |        |     |     +--| (100)
+                     |     |        |     |     |  +--Etainia_sabina
+                     |     |        |     |  +--| (96)
+                     |     |        |     |  |  +--Etainia_trifasciata
+                     |     |        |     +--| (99)
+                     |     |        |        |  +--Etainia_decentella
+                     |     |        |        +--| (99)
+                     |     |        |           +--Etainia_obtusa
+                     |     |     +--| (96)
+                     |     |     |  +--Etainia_zimbabwiensis
+                     |     |  +--| (99)
+                     |     |  |  +--Etainia_crypsixantha
+                     |     +--| (89)
+                     |        +--Etainia_nigricapitella
+                  +--| (52)
+                  |  |                                      +--Glaucolepis_alypella
+                  |  |                                   +--| (100)
+                  |  |                                   |  +--Glaucolepis_salicinae
+                  |  |                                +--| (100)
+                  |  |                                |  +--Glaucolepis_thymi
+                  |  |                             +--| (84)
+                  |  |                             |  +--Glaucolepis_teucriella
+                  |  |                          +--| (82)
+                  |  |                          |  |        +--Glaucolepis_megaphallus
+                  |  |                          |  |     +--| (100)
+                  |  |                          |  |     |  +--Glaucolepis_chretieni
+                  |  |                          |  |  +--| (91)
+                  |  |                          |  |  |  +--Glaucolepis_kalavritana
+                  |  |                          |  +--| (86)
+                  |  |                          |     +--Glaucolepis_stoechadella
+                  |  |                       +--| (83)
+                  |  |                       |  |        +--Glaucolepis_headleyella
+                  |  |                       |  |     +--| (99)
+                  |  |                       |  |     |  +--Glaucolepis_magna
+                  |  |                       |  |  +--| (89)
+                  |  |                       |  |  |  |  +--Glaucolepis_hamirella
+                  |  |                       |  |  |  +--| (99)
+                  |  |                       |  |  |     +--Glaucolepis_saturejae
+                  |  |                       |  +--| (90)
+                  |  |                       |     |  +--Glaucolepis_helladica
+                  |  |                       |     +--| (87)
+                  |  |                       |        +--Glaucolepis_sanctaecrucis
+                  |  |                    +--| (92)
+                  |  |                    |  +--Glaucolepis_lituanica
+                  |  |                 +--| (98)
+                  |  |                 |  |  +--Glaucolepis_rosmarinella
+                  |  |                 |  +--| (95)
+                  |  |                 |     +--Glaucolepis_trilobella
+                  |  |              +--| (100)
+                  |  |              |  +--Glaucolepis_montana
+                  |  |           +--| (99)
+                  |  |           |  +--Glaucolepis_saccharella
+                  |  |        +--| (100)
+                  |  |        |  |  +--Glaucolepis_melanoptera
+                  |  |        |  +--| (100)
+                  |  |        |     +--Glaucolepis_oishiella
+                  |  |     +--| (100)
+                  |  |     |  |        +--Trifurcula_anthyllidella
+                  |  |     |  |     +--| (100)
+                  |  |     |  |     |  |        +--Trifurcula_cryptella
+                  |  |     |  |     |  |     +--| (100)
+                  |  |     |  |     |  |     |  +--Trifurcula_eurema
+                  |  |     |  |     |  |  +--| (100)
+                  |  |     |  |     |  |  |  +--Trifurcula_manygoza
+                  |  |     |  |     |  +--| (100)
+                  |  |     |  |     |     +--Trifurcula_ortneri
+                  |  |     |  |  +--| (94)
+                  |  |     |  |  |  |        +--Trifurcula_aurella
+                  |  |     |  |  |  |     +--| (100)
+                  |  |     |  |  |  |     |  |        +--Trifurcula_corothamni
+                  |  |     |  |  |  |     |  |     +--| (96)
+                  |  |     |  |  |  |     |  |     |  +--Trifurcula_moravica
+                  |  |     |  |  |  |     |  |  +--| (96)
+                  |  |     |  |  |  |     |  |  |  +--Trifurcula_immundella
+                  |  |     |  |  |  |     |  +--| (100)
+                  |  |     |  |  |  |     |     |  +--Trifurcula_pallidella
+                  |  |     |  |  |  |     |     +--| (96)
+                  |  |     |  |  |  |     |        +--Trifurcula_serotinella
+                  |  |     |  |  |  |  +--| (95)
+                  |  |     |  |  |  |  |  |  +--Trifurcula_beirnei
+                  |  |     |  |  |  |  |  +--| (100)
+                  |  |     |  |  |  |  |     +--Trifurcula_squamatella
+                  |  |     |  |  |  +--| (94)
+                  |  |     |  |  |     |     +--Trifurcula_coronillae
+                  |  |     |  |  |     |  +--| (100)
+                  |  |     |  |  |     |  |  +--Trifurcula_silviae
+                  |  |     |  |  |     +--| (100)
+                  |  |     |  |  |        +--Trifurcula_subnitidella
+                  |  |     |  +--| (99)
+                  |  |     |     +--Trifurcula_orientella
+                  |  |  +--| (56)
+                  |  |  |  +--Neotrifurcula_gielisorum
+                  |  +--| (92)
+                  |     +--Hesperolyra_saopaulensis
+               +--| (39)
+               |  |     +--Bohemannia_auriciliella
+               |  |  +--| (100)
+               |  |  |  |  +--Bohemannia_quadrimaculella
+               |  |  |  +--| (100)
+               |  |  |     +--Bohemannia_manschurella
+               |  +--| (100)
+               |     +--Bohemannia_pulverosella
+            +--| (29)
+            |  |           +--Casanovula_minotaurus
+            |  |        +--| (99)
+            |  |        |  |  +--Pectinivalva_caenodora
+            |  |        |  +--| (100)
+            |  |        |     +--Pectinivalva_mystaconota
+            |  |     +--| (99)
+            |  |     |  |        +--Menurella_acmenae
+            |  |     |  |     +--| (99)
+            |  |     |  |     |  +--Menurella_xenadelpha
+            |  |     |  |  +--| (100)
+            |  |     |  |  |  +--Menurella_quintiniae
+            |  |     |  +--| (100)
+            |  |     |     |  +--Menurella_scotodes
+            |  |     |     +--| (100)
+            |  |     |        +--Menurella_tribulatrix
+            |  |  +--| (85)
+            |  |  |  |  +--Roscidotoga_callicomae
+            |  |  |  +--| (100)
+            |  |  |     +--Roscidotoga_lamingtonia
+            |  +--| (44)
+            |     +--Stigmella_pruinosa
+         +--| (27)
+         |  |        +--Simplimorpha_lanceifoliella
+         |  |     +--| (100)
+         |  |     |  +--Simplimorpha_promissa
+         |  |  +--| (45)
+         |  |  |  |                    +--Stigmella_aceris
+         |  |  |  |                 +--| (100)
+         |  |  |  |                 |  +--Stigmella_ultima
+         |  |  |  |              +--| (94)
+         |  |  |  |              |  |        +--Stigmella_prunetorum
+         |  |  |  |              |  |     +--| (94)
+         |  |  |  |              |  |     |  +--Stigmella_prunifoliella
+         |  |  |  |              |  |  +--| (100)
+         |  |  |  |              |  |  |  +--Stigmella_ceanothi
+         |  |  |  |              |  +--| (100)
+         |  |  |  |              |     |  +--Stigmella_rhoifoliella
+         |  |  |  |              |     +--| (100)
+         |  |  |  |              |        +--Stigmella_intermedia
+         |  |  |  |           +--| (55)
+         |  |  |  |           |  +--Stigmella_freyella
+         |  |  |  |        +--| (57)
+         |  |  |  |        |  |                                   +--Stigmella_alnetella
+         |  |  |  |        |  |                                +--| (98)
+         |  |  |  |        |  |                                |  +--Stigmella_glutinosae
+         |  |  |  |        |  |                             +--| (80)
+         |  |  |  |        |  |                             |  |  +--Stigmella_betulicola
+         |  |  |  |        |  |                             |  +--| (80)
+         |  |  |  |        |  |                             |     +--Stigmella_corylifoliella
+         |  |  |  |        |  |                          +--| (82)
+         |  |  |  |        |  |                          |  |  +--Stigmella_sakhalinella
+         |  |  |  |        |  |                          |  +--| (89)
+         |  |  |  |        |  |                          |     +--Stigmella_nivenburgensis
+         |  |  |  |        |  |                       +--| (93)
+         |  |  |  |        |  |                       |  |     +--Stigmella_myricafoliella
+         |  |  |  |        |  |                       |  |  +--| (100)
+         |  |  |  |        |  |                       |  |  |  +--Stigmella_caryaefoliella
+         |  |  |  |        |  |                       |  +--| (88)
+         |  |  |  |        |  |                       |     +--Stigmella_luteella
+         |  |  |  |        |  |                    +--| (92)
+         |  |  |  |        |  |                    |  +--Stigmella_longisacca
+         |  |  |  |        |  |                 +--| (98)
+         |  |  |  |        |  |                 |  +--Stigmella_microtheriella
+         |  |  |  |        |  |              +--| (97)
+         |  |  |  |        |  |              |  |  +--Stigmella_sashai
+         |  |  |  |        |  |              |  +--| (100)
+         |  |  |  |        |  |              |     +--Stigmella_tiliae
+         |  |  |  |        |  |           +--| (100)
+         |  |  |  |        |  |           |  +--Stigmella_juglandifoliella
+         |  |  |  |        |  |        +--| (96)
+         |  |  |  |        |  |        |  |  +--Stigmella_xystodes
+         |  |  |  |        |  |        |  +--| (97)
+         |  |  |  |        |  |        |     +--Stigmella_mespilicola
+         |  |  |  |        |  |     +--| (92)
+         |  |  |  |        |  |     |  |     +--Stigmella_birgittae
+         |  |  |  |        |  |     |  |  +--| (96)
+         |  |  |  |        |  |     |  |  |  +--Stigmella_isochalca
+         |  |  |  |        |  |     |  +--| (85)
+         |  |  |  |        |  |     |     +--Stigmella_ebbenielseni
+         |  |  |  |        |  |  +--| (93)
+         |  |  |  |        |  |  |  |                 +--Stigmella_castaneaefoliella
+         |  |  |  |        |  |  |  |              +--| (100)
+         |  |  |  |        |  |  |  |              |  +--Stigmella_flavipedella
+         |  |  |  |        |  |  |  |           +--| (100)
+         |  |  |  |        |  |  |  |           |  +--Stigmella_saginella
+         |  |  |  |        |  |  |  |        +--| (100)
+         |  |  |  |        |  |  |  |        |  |  +--Stigmella_nigriverticella
+         |  |  |  |        |  |  |  |        |  +--| (99)
+         |  |  |  |        |  |  |  |        |     +--Stigmella_macrocarpae
+         |  |  |  |        |  |  |  |     +--| (86)
+         |  |  |  |        |  |  |  |     |  |  +--Stigmella_ulmiphaga
+         |  |  |  |        |  |  |  |     |  +--| (86)
+         |  |  |  |        |  |  |  |     |     +--Stigmella_naturnella
+         |  |  |  |        |  |  |  |  +--| (80)
+         |  |  |  |        |  |  |  |  |  +--Stigmella_unifasciella
+         |  |  |  |        |  |  |  +--| (100)
+         |  |  |  |        |  |  |     |  +--Stigmella_ulmivora
+         |  |  |  |        |  |  |     +--| (89)
+         |  |  |  |        |  |  |        +--Stigmella_multispicata
+         |  |  |  |        |  +--| (93)
+         |  |  |  |        |     +--Ozadelpha_guajavae
+         |  |  |  |     +--| (66)
+         |  |  |  |     |  +--Stigmella_diniensis
+         |  |  |  |  +--| (67)
+         |  |  |  |  |  +--Stigmella_gallicola
+         |  |  |  +--| (86)
+         |  |  |     |                             +--Stigmella_aeneofasciella
+         |  |  |     |                          +--| (97)
+         |  |  |     |                          |  |        +--Stigmella_auromarginella
+         |  |  |     |                          |  |     +--| (100)
+         |  |  |     |                          |  |     |  +--Stigmella_villosella
+         |  |  |     |                          |  |  +--| (99)
+         |  |  |     |                          |  |  |  |           +--Stigmella_filipendulae
+         |  |  |     |                          |  |  |  |        +--| (100)
+         |  |  |     |                          |  |  |  |        |  +--Stigmella_poterii
+         |  |  |     |                          |  |  |  |     +--| (97)
+         |  |  |     |                          |  |  |  |     |  +--Stigmella_pretiosa
+         |  |  |     |                          |  |  |  |  +--| (97)
+         |  |  |     |                          |  |  |  |  |  +--Stigmella_splendidissimella
+         |  |  |     |                          |  |  |  +--| (71)
+         |  |  |     |                          |  |  |     +--Stigmella_dryadella
+         |  |  |     |                          |  +--| (95)
+         |  |  |     |                          |     +--Stigmella_tormentillella
+         |  |  |     |                       +--| (95)
+         |  |  |     |                       |  +--Stigmella_lediella
+         |  |  |     |                    +--| (92)
+         |  |  |     |                    |  |  +--Stigmella_apicialbella
+         |  |  |     |                    |  +--| (100)
+         |  |  |     |                    |     +--Stigmella_sorbi
+         |  |  |     |                 +--| (75)
+         |  |  |     |                 |  |     +--Stigmella_continuella
+         |  |  |     |                 |  |  +--| (100)
+         |  |  |     |                 |  |  |  +--Stigmella_lemniscella
+         |  |  |     |                 |  +--| (100)
+         |  |  |     |                 |     +--Stigmella_zelkoviella
+         |  |  |     |              +--| (71)
+         |  |  |     |              |  |  +--Stigmella_egonokii
+         |  |  |     |              |  +--| (70)
+         |  |  |     |              |     +--Stigmella_speciosa
+         |  |  |     |           +--| (70)
+         |  |  |     |           |  |        +--Stigmella_floslactella
+         |  |  |     |           |  |     +--| (100)
+         |  |  |     |           |  |     |  +--Stigmella_johanssonella
+         |  |  |     |           |  |  +--| (100)
+         |  |  |     |           |  |  |  +--Stigmella_tityrella
+         |  |  |     |           |  +--| (59)
+         |  |  |     |           |     +--Stigmella_hemargyrella
+         |  |  |     |        +--| (46)
+         |  |  |     |        |  |                    +--Stigmella_aladina
+         |  |  |     |        |  |                 +--| (94)
+         |  |  |     |        |  |                 |  +--Stigmella_szoecsiella
+         |  |  |     |        |  |              +--| (100)
+         |  |  |     |        |  |              |  |        +--Stigmella_atricapitella
+         |  |  |     |        |  |              |  |     +--| (100)
+         |  |  |     |        |  |              |  |     |  +--Stigmella_ruficapitella
+         |  |  |     |        |  |              |  |  +--| (78)
+         |  |  |     |        |  |              |  |  |  |     +--Stigmella_eberhardi
+         |  |  |     |        |  |              |  |  |  |  +--| (82)
+         |  |  |     |        |  |              |  |  |  |  |  +--Stigmella_roborella
+         |  |  |     |        |  |              |  |  |  +--| (100)
+         |  |  |     |        |  |              |  |  |     +--Stigmella_samiatella
+         |  |  |     |        |  |              |  +--| (76)
+         |  |  |     |        |  |              |     |     +--Stigmella_dorsiguttella
+         |  |  |     |        |  |              |     |  +--| (100)
+         |  |  |     |        |  |              |     |  |  +--Stigmella_zangherii
+         |  |  |     |        |  |              |     +--| (95)
+         |  |  |     |        |  |              |        +--Stigmella_tristis
+         |  |  |     |        |  |           +--| (100)
+         |  |  |     |        |  |           |  +--Stigmella_basiguttella
+         |  |  |     |        |  |        +--| (66)
+         |  |  |     |        |  |        |  |     +--Stigmella_suberivora
+         |  |  |     |        |  |        |  |  +--| (100)
+         |  |  |     |        |  |        |  |  |  +--Stigmella_ilicifoliella
+         |  |  |     |        |  |        |  +--| (82)
+         |  |  |     |        |  |        |     +--Stigmella_omelkoi
+         |  |  |     |        |  |     +--| (74)
+         |  |  |     |        |  |     |  +--Stigmella_fumida
+         |  |  |     |        |  |  +--| (63)
+         |  |  |     |        |  |  |  +--Stigmella_plagicolella
+         |  |  |     |        |  +--| (28)
+         |  |  |     |        |     |  +--Stigmella_amygdali
+         |  |  |     |        |     +--| (42)
+         |  |  |     |        |        |  +--Stigmella_lonicerarum
+         |  |  |     |        |        +--| (74)
+         |  |  |     |        |           +--Stigmella_procrastinella
+         |  |  |     |     +--| (44)
+         |  |  |     |     |  |     +--Stigmella_anomalella
+         |  |  |     |     |  |  +--| (100)
+         |  |  |     |     |  |  |  +--Stigmella_centifoliella
+         |  |  |     |     |  +--| (39)
+         |  |  |     |     |     |                    +--Stigmella_crataegella
+         |  |  |     |     |     |                 +--| (87)
+         |  |  |     |     |     |                 |  +--Stigmella_magdalenae
+         |  |  |     |     |     |              +--| (84)
+         |  |  |     |     |     |              |  |     +--Stigmella_nylandriella
+         |  |  |     |     |     |              |  |  +--| (99)
+         |  |  |     |     |     |              |  |  |  +--Stigmella_oxyacanthella
+         |  |  |     |     |     |              |  +--| (100)
+         |  |  |     |     |     |              |     |  +--Stigmella_desperatella
+         |  |  |     |     |     |              |     +--| (100)
+         |  |  |     |     |     |              |        +--Stigmella_pyri
+         |  |  |     |     |     |           +--| (83)
+         |  |  |     |     |     |           |  +--Stigmella_crataegifoliella
+         |  |  |     |     |     |        +--| (99)
+         |  |  |     |     |     |        |  |     +--Stigmella_hahniella
+         |  |  |     |     |     |        |  |  +--| (63)
+         |  |  |     |     |     |        |  |  |  +--Stigmella_stettinensis
+         |  |  |     |     |     |        |  +--| (84)
+         |  |  |     |     |     |        |     +--Stigmella_minusculella
+         |  |  |     |     |     |     +--| (96)
+         |  |  |     |     |     |     |  |  +--Stigmella_irregularis
+         |  |  |     |     |     |     |  +--| (95)
+         |  |  |     |     |     |     |     |  +--Stigmella_aurora
+         |  |  |     |     |     |     |     +--| (100)
+         |  |  |     |     |     |     |        +--Stigmella_torminalis
+         |  |  |     |     |     |  +--| (95)
+         |  |  |     |     |     |  |  |     +--Stigmella_hybnerella
+         |  |  |     |     |     |  |  |  +--| (100)
+         |  |  |     |     |     |  |  |  |  |     +--Stigmella_inopinata
+         |  |  |     |     |     |  |  |  |  |  +--| (100)
+         |  |  |     |     |     |  |  |  |  |  |  +--Stigmella_taeniola
+         |  |  |     |     |     |  |  |  |  +--| (100)
+         |  |  |     |     |     |  |  |  |     +--Stigmella_paradoxa
+         |  |  |     |     |     |  |  +--| (94)
+         |  |  |     |     |     |  |     |     +--Stigmella_perpygmaeella
+         |  |  |     |     |     |  |     |  +--| (98)
+         |  |  |     |     |     |  |     |  |  +--Stigmella_incognitella
+         |  |  |     |     |     |  |     +--| (100)
+         |  |  |     |     |     |  |        +--Stigmella_azaroli
+         |  |  |     |     |     +--| (48)
+         |  |  |     |     |        |        +--Stigmella_kao
+         |  |  |     |     |        |     +--| (99)
+         |  |  |     |     |        |     |  +--Stigmella_aurella
+         |  |  |     |     |        |  +--| (78)
+         |  |  |     |     |        |  |  +--Stigmella_argentifasciella
+         |  |  |     |     |        +--| (44)
+         |  |  |     |     |           +--Stigmella_quercipulchella
+         |  |  |     |  +--| (45)
+         |  |  |     |  |  |     +--Stigmella_epicosma
+         |  |  |     |  |  |  +--| (96)
+         |  |  |     |  |  |  |  |  +--Stigmella_molinensis
+         |  |  |     |  |  |  |  +--| (100)
+         |  |  |     |  |  |  |     |                    +--Stigmella_myrtillella
+         |  |  |     |  |  |  |     |                 +--| (100)
+         |  |  |     |  |  |  |     |                 |  +--Stigmella_fuscotibiella
+         |  |  |     |  |  |  |     |              +--| (100)
+         |  |  |     |  |  |  |     |              |  +--Stigmella_zelleriella
+         |  |  |     |  |  |  |     |           +--| (100)
+         |  |  |     |  |  |  |     |           |  |        +--Stigmella_obliquella
+         |  |  |     |  |  |  |     |           |  |     +--| (100)
+         |  |  |     |  |  |  |     |           |  |     |  +--Stigmella_vimineticola
+         |  |  |     |  |  |  |     |           |  |  +--| (99)
+         |  |  |     |  |  |  |     |           |  |  |  +--Stigmella_arbusculae
+         |  |  |     |  |  |  |     |           |  +--| (98)
+         |  |  |     |  |  |  |     |           |     +--Stigmella_salicis
+         |  |  |     |  |  |  |     |        +--| (78)
+         |  |  |     |  |  |  |     |        |  +--Stigmella_populetorum
+         |  |  |     |  |  |  |     |     +--| (47)
+         |  |  |     |  |  |  |     |     |  +--Stigmella_trimaculella
+         |  |  |     |  |  |  |     |  +--| (68)
+         |  |  |     |  |  |  |     |  |  +--Stigmella_assimilella
+         |  |  |     |  |  |  |     +--| (99)
+         |  |  |     |  |  |  |        +--Stigmella_benanderella
+         |  |  |     |  |  +--| (100)
+         |  |  |     |  |     |  +--Stigmella_hoheriae
+         |  |  |     |  |     +--| (100)
+         |  |  |     |  |        |  +--Stigmella_ilsea
+         |  |  |     |  |        +--| (100)
+         |  |  |     |  |           +--Stigmella_hakekeae
+         |  |  |     +--| (94)
+         |  |  |        |        +--Stigmella_boehmeriae
+         |  |  |        |     +--| (81)
+         |  |  |        |     |  |        +--Stigmella_confusella
+         |  |  |        |     |  |     +--| (100)
+         |  |  |        |     |  |     |  +--Stigmella_lapponica
+         |  |  |        |     |  |  +--| (94)
+         |  |  |        |     |  |  |  +--Stigmella_intronia
+         |  |  |        |     |  +--| (60)
+         |  |  |        |     |     +--Stigmella_rhamnicola
+         |  |  |        |  +--| (97)
+         |  |  |        |  |  |           +--Stigmella_muricatella
+         |  |  |        |  |  |        +--| (100)
+         |  |  |        |  |  |        |  +--Stigmella_rosaefoliella
+         |  |  |        |  |  |     +--| (94)
+         |  |  |        |  |  |     |  |  +--Stigmella_rolandi
+         |  |  |        |  |  |     |  +--| (94)
+         |  |  |        |  |  |     |     +--Stigmella_slingerlandella
+         |  |  |        |  |  |  +--| (88)
+         |  |  |        |  |  |  |  +--Stigmella_malella
+         |  |  |        |  |  +--| (57)
+         |  |  |        |  |     +--Stigmella_catharticella
+         |  |  |        +--| (51)
+         |  |  |           |  +--Stigmella_sanguisorbae
+         |  |  |           +--| (100)
+         |  |  |              +--Stigmella_thuringiaca
+         |  +--| (29)
+         |     |  +--Stigmella_regiella
+         |     +--| (27)
+         |        +--Stigmella_schinivora
+      +--| (72)
+      |  +---------------------------------------------------------Papilio_xuthus
+   +--| (100)
+   |  |  +--Enteucha_acetosae
+   |  +--| (100)
+   |     |  +--Enteucha_basidactyla
+   |     +--| (100)
+   |        +--Enteucha_gilvafascia
++--| (100)
+|  +--Opostega_salaciella
+|
++--Danaus_plexippus
+|
++--Eriocrania_semipurpurella
+
+
+Consensus tree in newick format: 
+
+(((((((((((((Acalyptris_bicornutus:0.0684981528,Acalyptris_bipinnatellus:0.1079705506)100:0.0312560986,Acalyptris_tenuijuxtus:0.1189486336)97:0.0347916065,((((Acalyptris_clinomochla:0.1421771684,((Acalyptris_gielisi:0.0946997979,Acalyptris_fuscofascia:0.0551641690)93:0.0196157465,((Acalyptris_minimella:0.0337819605,Acalyptris_pistaciae:0.0516805564)91:0.0162387645,Acalyptris_platani:0.0323992572)73:0.0081475939)95:0.0197535474)95:0.0103284403,Acalyptris_loranthella:0.0828818270)100:0.0349451084,(Acalyptris_psammophricta:0.0965627590,(Acalyptris_galinae:0.0631013896,Acalyptris_repeteki:0.0635009025)77:0.0169720223)99:0.0133317224)99:0.0227623708,((((Acalyptris_lesbia:0.0358388693,Acalyptris_limonii:0.0074579834)100:0.0305821229,Acalyptris_maritima:0.0634361139)100:0.0424320445,Acalyptris_staticis:0.0969866246)99:0.0162443447,Acalyptris_pyrenaica:0.0986901046)99:0.0516121749)88:0.0275160154)55:0.0107047275,(((((((Parafomoria_cistivora:0.0301756395,Parafomoria_pseudocistivora:0.0194328285)100:0.0126806583,Parafomoria_helianthemella:0.0792750724)96:0.0114444132,Parafomoria_halimivora:0.0819650167)99:0.0158299578,Parafomoria_fumanae:0.0585704764)99:0.0207767382,((Parafomoria_ladaniphila:0.1012196678,Parafomoria_liguricella:0.0569583066)100:0.0189274313,Parafomoria_tingitella:0.0988416399)100:0.0427818162)99:0.0105150335,Muhabbetana_grandinosa:0.0860836115)92:0.0157659127,Muhabbetana_crispae:0.1078276429)62:0.0205907590)55:0.0158814726,((((((((((Ectoedemia_agrimoniae:0.0317618130,((Ectoedemia_nyssaefoliella:0.0352859265,Ectoedemia_jacutica:0.0579519830)98:0.0032199411,Ectoedemia_spiraeae:0.0275606250)100:0.0077735510)58:0.0071660374,(Ectoedemia_rosae:0.0332165171,Ectoedemia_marmaropa:0.0395497729)90:0.0118663457)96:0.0113497045,((((((((Ectoedemia_andalusiae:0.0183796268,Ectoedemia_suberis:0.0371642368)97:0.0063738900,Ectoedemia_hendrikseni:0.0180403759)95:0.0031427988,Ectoedemia_phaeolepis:0.0382515348)95:0.0031462657,Ectoedemia_heckfordi:0.0267602484)99:0.0121746565,(Ectoedemia_chasanella:0.0308871371,Ectoedemia_aegilopidella:0.0264172138)79:0.0020670105)81:0.0051162596,Ectoedemia_caradjai:0.0402573406)95:0.0108362264,(Ectoedemia_ivinskisi:0.0398213428,(Ectoedemia_olvina:0.0587825473,(Ectoedemia_ornatella:0.0426251508,Ectoedemia_ortiva:0.0764761064)90:0.0019901507)88:0.0130980743)66:0.0027451013)85:0.0051660989,(((Ectoedemia_angulifasciella:0.0365289701,(Ectoedemia_arcuatella:0.0025413734,(Ectoedemia_atricollis:0.0000023949,Ectoedemia_rubivora:0.0015575609)100:0.0006798104)100:0.0215103616)100:0.0250148293,(Ectoedemia_minimella:0.0356286479,Ectoedemia_occultella:0.0317588655)100:0.0097991267)93:0.0030366152,Ectoedemia_pilosae:0.0504871223)75:0.0046640358)95:0.0062101791)88:0.0041181204,(((Ectoedemia_erythrogenella:0.0612437305,Ectoedemia_rubifoliella:0.0685238826)99:0.0129858102,Ectoedemia_ulmella:0.0528108876)99:0.0118724519,(Ectoedemia_mahalebella:0.0400157524,Ectoedemia_spinosella:0.0363835138)100:0.0178266399)90:0.0060337332)83:0.0028870678,((((Ectoedemia_clemensella:0.0265318794,Ectoedemia_platanella:0.0163194092)100:0.0091905568,Ectoedemia_virgulae:0.0449319178)100:0.0086567683,Ectoedemia_similella:0.0318928757)100:0.0141618207,Ectoedemia_picturata:0.0735521942)98:0.0125546086)99:0.0084904987,(Ectoedemia_expeditionis:0.0584915356,Ectoedemia_terebinthivora:0.0451198618)87:0.0094595926)88:0.0132576881,(((((((((Ectoedemia_albifasciella:0.0051594850,(Ectoedemia_cerris:0.0071206218,Ectoedemia_contorta:0.0087231638)81:0.0011977493)81:0.0021137037,Ectoedemia_pubescivora:0.0062739281)100:0.0143837895,Ectoedemia_rufifrontella:0.0254149873)100:0.0032428945,Ectoedemia_alnifoliae:0.0253703831)100:0.0045589836,Ectoedemia_cerviparadisicola:0.0065861113)100:0.0037411245,(((Ectoedemia_heringi:0.0069300964,Ectoedemia_subbimaculella:0.0099654220)90:0.0022128395,Ectoedemia_liechtensteini:0.0029038771)88:0.0014945466,Ectoedemia_phyllotomella:0.0000022729)100:0.0130712324)100:0.0080152976,((Ectoedemia_algeriensis:0.0154689222,((Ectoedemia_coscoja:0.0168764261,Ectoedemia_quinquella:0.0157361522)100:0.0018256373,Ectoedemia_gilvipennella:0.0167663845)100:0.0028250582)100:0.0102097848,(((Ectoedemia_haraldi:0.0275892630,(Ectoedemia_heringella:0.0115581432,Ectoedemia_ilicis:0.0164017306)100:0.0072671781)99:0.0050610943,Ectoedemia_leucothorax:0.0374560209)97:0.0039407009,Ectoedemia_pseudoilicis:0.0206555040)100:0.0071986109)99:0.0060832907)100:0.0083599834,(((Ectoedemia_christopheri:0.0346083110,Ectoedemia_arisi:0.0333609527)100:0.0182975882,Ectoedemia_trinotata:0.0300125335)100:0.0146308190,(Ectoedemia_preisseckeri:0.0500605680,Ectoedemia_quadrinotata:0.0549800747)97:0.0042889738)97:0.0022710521)100:0.0141553773,((((((Ectoedemia_argyropeza:0.0101317786,Ectoedemia_klimeschi:0.0063040003)100:0.0077159233,Ectoedemia_turbidella:0.0170568981)100:0.0061454347,Ectoedemia_canutus:0.0225962375)100:0.0037373988,Ectoedemia_hannoverella:0.0207795892)100:0.0087722793,Ectoedemia_populella:0.0509434537)100:0.0075781811,Ectoedemia_intimella:0.0478117110)100:0.0143042543)100:0.0185642814)88:0.0151325340,((Ectoedemia_tersiusi:0.0539872476,Trifurcula_barbertonensis:0.1288634199)92:0.0175109100,Muhabbetana_insulata:0.0772552528)90:0.0122658543)80:0.0328779244,(((((((((Fomoria_degeeri:0.0635167295,Fomoria_eriki:0.0565058698)99:0.0049513437,(Fomoria_septembrella:0.0697215031,Fomoria_weaveri:0.0856942417)100:0.0219307280)100:0.0362931513,Fomoria_variicapitella:0.0740192827)82:0.0144061751,Fomoria_hypericella:0.0833283052)94:0.0150043670,Fomoria_pteliaeella:0.1313956313)94:0.0237699879,(Fomoria_groschkei:0.0945424391,((Fomoria_viridissimella:0.1183614178,Acalyptris_yucatani:0.0916326863)100:0.0097673318,Fomoria_vannifera:0.1091038531)89:0.0154538454)82:0.0063455133)77:0.0085623232,((((Zimmermannia_amani:0.0455747613,Zimmermannia_vivesi:0.0460537669)95:0.0164071750,((((Zimmermannia_atrifrontella:0.0259873224,Zimmermannia_admiranda:0.0319102958)100:0.0110165031,Zimmermannia_sivickisi:0.0283261856)99:0.0042345943,(Zimmermannia_liebwerdella:0.0194913794,Zimmermannia_longicaudella:0.0173376196)99:0.0067062708)100:0.0150456913,(Zimmermannia_grandisella:0.0531986987,(Zimmermannia_obrutella:0.0280648041,Zimmermannia_bosquella:0.0454517675)100:0.0113750169)100:0.0239186113)96:0.0054134459)91:0.0095725187,Zimmermannia_reichli:0.0464791482)96:0.0238348636,Zimmermannia_mesoloba:0.0489129789)95:0.0194156146)93:0.0130005154,Acalyptris_lascuevella:0.1112269623)41:0.0018389988,(((Muhabbetana_euphorbiella:0.0687346062,Muhabbetana_jubae:0.0326711672)100:0.0694848623,(Muhabbetana_nigrifasciata:0.1560703835,Acalyptris_scirpi:0.0623028888)93:0.0102539465)84:0.0111905241,Fomoria_portensis:0.0637233319)87:0.0234472132)56:0.0077075784)53:0.0045384696,(((((Etainia_albibimaculella:0.0312463700,Etainia_capesella:0.0332724759)100:0.0062683486,((Etainia_ochrefasciella:0.0273721811,Etainia_peterseni:0.0409906364)99:0.0083117482,((((Etainia_sericopeza:0.0084066935,Etainia_louisella:0.0162134522)100:0.0099601278,Etainia_sabina:0.0195244200)100:0.0064670577,Etainia_trifasciata:0.0220020063)96:0.0015907060,(Etainia_decentella:0.0129074344,Etainia_obtusa:0.0152554448)99:0.0062127354)99:0.0049072984)99:0.0046843193)99:0.0281072528,Etainia_zimbabwiensis:0.0879311363)96:0.0043965746,Etainia_crypsixantha:0.0713647649)99:0.0178612324,Etainia_nigricapitella:0.0755243090)89:0.0261305022)65:0.0063839493)70:0.0142350656,(((((((((((((Glaucolepis_alypella:0.0051488286,Glaucolepis_salicinae:0.0000021457)100:0.0149685334,Glaucolepis_thymi:0.0472980771)100:0.0156617868,Glaucolepis_teucriella:0.1114529491)84:0.0097676063,(((Glaucolepis_megaphallus:0.0306399307,Glaucolepis_chretieni:0.0610414153)100:0.0161186828,Glaucolepis_kalavritana:0.0886500120)91:0.0073280298,Glaucolepis_stoechadella:0.0108843826)86:0.0078171211)82:0.0082864967,(((Glaucolepis_headleyella:0.0461081194,Glaucolepis_magna:0.0734778324)99:0.0066502488,(Glaucolepis_hamirella:0.0378577745,Glaucolepis_saturejae:0.0905963091)99:0.0520300513)89:0.0024128569,(Glaucolepis_helladica:0.0718174448,Glaucolepis_sanctaecrucis:0.0748395359)87:0.0135113499)90:0.0078902917)83:0.0100289676,Glaucolepis_lituanica:0.0888990384)92:0.0088806806,(Glaucolepis_rosmarinella:0.0678287040,Glaucolepis_trilobella:0.0432418507)95:0.0203072726)98:0.0096639870,Glaucolepis_montana:0.0166924480)100:0.0112739018,Glaucolepis_saccharella:0.1090339690)99:0.0130146443,(Glaucolepis_melanoptera:0.0874625461,Glaucolepis_oishiella:0.1471748647)100:0.0601273796)100:0.0300307416,(((Trifurcula_anthyllidella:0.0625365045,(((Trifurcula_cryptella:0.0277547060,Trifurcula_eurema:0.0479018252)100:0.0055102203,Trifurcula_manygoza:0.0529648019)100:0.0138260830,Trifurcula_ortneri:0.0221385401)100:0.0071859469)100:0.0353807553,(((Trifurcula_aurella:0.0430125120,(((Trifurcula_corothamni:0.0411320303,Trifurcula_moravica:0.0370792652)96:0.0095921460,Trifurcula_immundella:0.0406064897)96:0.0112449158,(Trifurcula_pallidella:0.0000026076,Trifurcula_serotinella:0.0345437322)96:0.0318450804)100:0.0181708709)100:0.0219546502,(Trifurcula_beirnei:0.0244421640,Trifurcula_squamatella:0.0434781732)100:0.0295226535)95:0.0138672842,((Trifurcula_coronillae:0.0434740667,Trifurcula_silviae:0.0372144353)100:0.0093304331,Trifurcula_subnitidella:0.0636198625)100:0.0311875990)94:0.0152281821)94:0.0208911238,Trifurcula_orientella:0.0933617159)99:0.0395941560)100:0.0250040525,Neotrifurcula_gielisorum:0.2681078625)56:0.0049009768,Hesperolyra_saopaulensis:0.2211215174)92:0.0112888131)52:0.0088032936,((Bohemannia_auriciliella:0.0818563895,(Bohemannia_quadrimaculella:0.0367969426,Bohemannia_manschurella:0.1015421996)100:0.0452141847)100:0.0336182120,Bohemannia_pulverosella:0.1210607524)100:0.0493966687)39:0.0093331496,((((Casanovula_minotaurus:0.1230745018,(Pectinivalva_caenodora:0.0996247517,Pectinivalva_mystaconota:0.0567882361)100:0.0337051822)99:0.0230745219,(((Menurella_acmenae:0.1258854943,Menurella_xenadelpha:0.1634323316)99:0.0130636568,Menurella_quintiniae:0.1063108172)100:0.0116633690,(Menurella_scotodes:0.0622099553,Menurella_tribulatrix:0.1448868188)100:0.0482535782)100:0.0106325349)99:0.0285287873,(Roscidotoga_callicomae:0.0552671092,Roscidotoga_lamingtonia:0.0349136307)100:0.1057636914)85:0.0128577316,Stigmella_pruinosa:0.1080096607)44:0.0126845013)29:0.0071338183,(((Simplimorpha_lanceifoliella:0.1169482965,Simplimorpha_promissa:0.0787847529)100:0.1354961033,(((((((Stigmella_aceris:0.0729911700,Stigmella_ultima:0.0297478426)100:0.0573120719,(((Stigmella_prunetorum:0.0567251541,Stigmella_prunifoliella:0.0523402110)94:0.0108050241,Stigmella_ceanothi:0.0335620661)100:0.0129818510,(Stigmella_rhoifoliella:0.0662117670,Stigmella_intermedia:0.0330269722)100:0.0114670548)100:0.0334248532)94:0.0127069602,Stigmella_freyella:0.0904954100)55:0.0115587767,((((((((((((Stigmella_alnetella:0.0275134172,Stigmella_glutinosae:0.0227961780)98:0.0050990531,(Stigmella_betulicola:0.0393331920,Stigmella_corylifoliella:0.0259014801)80:0.0043924199)80:0.0028086526,(Stigmella_sakhalinella:0.0285116118,Stigmella_nivenburgensis:0.0356706527)89:0.0045269666)82:0.0023789851,((Stigmella_myricafoliella:0.0383785685,Stigmella_caryaefoliella:0.0212098810)100:0.0186839198,Stigmella_luteella:0.0294796547)88:0.0083194084)93:0.0081572324,Stigmella_longisacca:0.0340550770)92:0.0056103805,Stigmella_microtheriella:0.0907487145)98:0.0098107475,(Stigmella_sashai:0.0392038974,Stigmella_tiliae:0.0392628368)100:0.0293815509)97:0.0042642485,Stigmella_juglandifoliella:0.0523654042)100:0.0081544033,(Stigmella_xystodes:0.0632008186,Stigmella_mespilicola:0.0264895815)97:0.0371506557)96:0.0118499096,((Stigmella_birgittae:0.0934694440,Stigmella_isochalca:0.0976196700)96:0.0136502196,Stigmella_ebbenielseni:0.0694292475)85:0.0116771666)92:0.0098877478,((((((Stigmella_castaneaefoliella:0.0411523013,Stigmella_flavipedella:0.0333636546)100:0.0059257643,Stigmella_saginella:0.0355241721)100:0.0063769923,(Stigmella_nigriverticella:0.0284495333,Stigmella_macrocarpae:0.0180286113)99:0.0060408796)100:0.0188458850,(Stigmella_ulmiphaga:0.0550835683,Stigmella_naturnella:0.0572417302)86:0.0073593178)86:0.0057758885,Stigmella_unifasciella:0.0754354959)80:0.0048039806,(Stigmella_ulmivora:0.0406983154,Stigmella_multispicata:0.0375465573)89:0.0081994939)100:0.0162428114)93:0.0234520415,Ozadelpha_guajavae:0.0851509206)93:0.0178711916)57:0.0100552733,Stigmella_diniensis:0.1104763208)66:0.0069562627,Stigmella_gallicola:0.0954422257)67:0.0079362082,((((((((((Stigmella_aeneofasciella:0.0394714570,(((Stigmella_auromarginella:0.0409537267,Stigmella_villosella:0.0426298312)100:0.0133472821,((((Stigmella_filipendulae:0.0129690190,Stigmella_poterii:0.0436462797)100:0.0364921138,Stigmella_pretiosa:0.0672330144)97:0.0065731269,Stigmella_splendidissimella:0.0396727807)97:0.0049878210,Stigmella_dryadella:0.0582303230)71:0.0010867284)99:0.0074635685,Stigmella_tormentillella:0.0267777641)95:0.0035528058)97:0.0044504694,Stigmella_lediella:0.0625019396)95:0.0068090956,(Stigmella_apicialbella:0.0755469308,Stigmella_sorbi:0.0528309005)100:0.0148489924)92:0.0049160100,((Stigmella_continuella:0.0186456626,Stigmella_lemniscella:0.0213653050)100:0.0214025165,Stigmella_zelkoviella:0.0357252165)100:0.0222738369)75:0.0040885397,(Stigmella_egonokii:0.0730968736,Stigmella_speciosa:0.0541036219)70:0.0049777452)71:0.0054297776,(((Stigmella_floslactella:0.0192382683,Stigmella_johanssonella:0.0451992528)100:0.0107565939,Stigmella_tityrella:0.0263188751)100:0.0128245059,Stigmella_hemargyrella:0.0443154373)59:0.0019551052)70:0.0053343337,(((((((Stigmella_aladina:0.0201572601,Stigmella_szoecsiella:0.0385720347)94:0.0060024470,(((Stigmella_atricapitella:0.0084656909,Stigmella_ruficapitella:0.0180840516)100:0.0158803899,((Stigmella_eberhardi:0.0211391651,Stigmella_roborella:0.0714362398)82:0.0044000758,Stigmella_samiatella:0.0246760169)100:0.0135199751)78:0.0044445139,((Stigmella_dorsiguttella:0.0081995777,Stigmella_zangherii:0.0171290423)100:0.0115244140,Stigmella_tristis:0.0317083378)95:0.0068654072)76:0.0031950755)100:0.0059826063,Stigmella_basiguttella:0.0236605763)100:0.0167478577,((Stigmella_suberivora:0.0110235035,Stigmella_ilicifoliella:0.0131621302)100:0.0277345175,Stigmella_omelkoi:0.0486715449)82:0.0138011926)66:0.0028907468,Stigmella_fumida:0.0349669670)74:0.0045273645,Stigmella_plagicolella:0.0637767434)63:0.0052914255,(Stigmella_amygdali:0.0819499015,(Stigmella_lonicerarum:0.0556467831,Stigmella_procrastinella:0.0396997362)74:0.0075803237)42:0.0091169888)28:0.0009434477)46:0.0116045200,((Stigmella_anomalella:0.0256100179,Stigmella_centifoliella:0.0305481026)100:0.0299143562,(((((((Stigmella_crataegella:0.0297526654,Stigmella_magdalenae:0.0460553871)87:0.0201681987,((Stigmella_nylandriella:0.0215026028,Stigmella_oxyacanthella:0.0428601902)99:0.0103785491,(Stigmella_desperatella:0.0420925773,Stigmella_pyri:0.0449288439)100:0.0063864349)100:0.0202389221)84:0.0047162716,Stigmella_crataegifoliella:0.0655985046)83:0.0022497717,((Stigmella_hahniella:0.0554794083,Stigmella_stettinensis:0.0439576613)63:0.0001914500,Stigmella_minusculella:0.0795208382)84:0.0106441496)99:0.0115707591,(Stigmella_irregularis:0.1259504466,(Stigmella_aurora:0.0219039201,Stigmella_torminalis:0.0245392466)100:0.0258734970)95:0.0220885748)96:0.0132559889,((Stigmella_hybnerella:0.0364530986,((Stigmella_inopinata:0.0353919898,Stigmella_taeniola:0.0261017438)100:0.0120753968,Stigmella_paradoxa:0.0201273806)100:0.0091178431)100:0.0125835978,((Stigmella_perpygmaeella:0.0157614251,Stigmella_incognitella:0.0260773006)98:0.0029667421,Stigmella_azaroli:0.0314031298)100:0.0501595888)94:0.0043583554)95:0.0072925476,(((Stigmella_kao:0.0793547892,Stigmella_aurella:0.0415519680)99:0.0121946641,Stigmella_argentifasciella:0.0598591087)78:0.0144102468,Stigmella_quercipulchella:0.0660867075)44:0.0030066546)48:0.0055299160)39:0.0026242119)44:0.0077356706,((Stigmella_epicosma:0.0780522499,(Stigmella_molinensis:0.0478232073,(((((((Stigmella_myrtillella:0.0000021723,Stigmella_fuscotibiella:0.0173776014)100:0.0335959398,Stigmella_zelleriella:0.0379557608)100:0.0144416905,(((Stigmella_obliquella:0.0223175539,Stigmella_vimineticola:0.0281115671)100:0.0013254638,Stigmella_arbusculae:0.0267646989)99:0.0023476447,Stigmella_salicis:0.0167690994)98:0.0041825513)100:0.0118749724,Stigmella_populetorum:0.0296557643)78:0.0024657348,Stigmella_trimaculella:0.0285682048)47:0.0023754072,Stigmella_assimilella:0.0374245626)68:0.0023977717,Stigmella_benanderella:0.0413294821)99:0.0088696344)100:0.0187596293)96:0.0112336272,(Stigmella_hoheriae:0.0444962640,(Stigmella_ilsea:0.0543309198,Stigmella_hakekeae:0.0594439364)100:0.0140618657)100:0.0507626002)100:0.0124053616)45:0.0057571972,(((Stigmella_boehmeriae:0.0981939294,(((Stigmella_confusella:0.0281471815,Stigmella_lapponica:0.0189046355)100:0.0212200682,Stigmella_intronia:0.1120217052)94:0.0064817385,Stigmella_rhamnicola:0.0738693998)60:0.0082393179)81:0.0115231681,((((Stigmella_muricatella:0.0322871345,Stigmella_rosaefoliella:0.0399188828)100:0.0162477353,(Stigmella_rolandi:0.0345951305,Stigmella_slingerlandella:0.0553932884)94:0.0115690082)94:0.0078778415,Stigmella_malella:0.0755982518)88:0.0077019997,Stigmella_catharticella:0.0931502299)57:0.0114241978)97:0.0091031133,(Stigmella_sanguisorbae:0.0473362240,Stigmella_thuringiaca:0.0431562305)100:0.0249403499)51:0.0129941805)94:0.0429960082)86:0.0455971796)45:0.0057937314,(Stigmella_regiella:0.0715937765,Stigmella_schinivora:0.1221765498)27:0.0144597618)29:0.0150894240)27:0.0037642821,Papilio_xuthus:9.9999983801)72:0.0352871213,(Enteucha_acetosae:0.1217234704,(Enteucha_basidactyla:0.0616381059,Enteucha_gilvafascia:0.0915894846)100:0.0403090395)100:0.1207952524)100:0.1662519736,Opostega_salaciella:0.2064305005)100:0.1039402540,Danaus_plexippus:0.4591813871,Eriocrania_semipurpurella:0.1668135454);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 23:10:36 2026
+Total CPU time used: 5787.406298 seconds (1h:36m:27s)
+Total wall-clock time used: 5915.083832 seconds (1h:38m:35s)
+

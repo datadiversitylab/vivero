@@ -1,0 +1,262 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 28 taxa with 4 partitions and 2982 total sites (24.2131% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	20	1586	252	100	1271	1271	18S.fasta
+   2	DNA	18	477	190	59	241	241	28S.fasta
+   3	DNA	27	551	256	193	274	274	COI.fasta
+   4	DNA	22	368	296	250	46	46	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TNe+G4:18S.fasta,TIM2+G4:28S.fasta,TIM+F+I+R3:COI.fasta,TNe+I:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TNe+G4            -4338.106    8684.212 + 3.04e-314    8684.237 + 3.23e-314    8705.687 + 1.48e-323
+   2  TIM2+G4           -2030.357    4070.715 + 3.04e-314    4070.842 + 3.23e-314    4091.552 + 1.48e-323
+   3  TIM+F+I+R3        -6034.137   12092.274 + 3.04e-314   12092.854 + 3.23e-314   12144.015 + 1.48e-323
+   4  TNe+I             -2580.607    5169.215 + 3.04e-314    5169.325 + 3.23e-314    5184.847 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TNe+G4         0.0206  TNe{2.36644,4.20794}+FQ+G4{0.186835}
+   2  TIM2+F+G4      0.0740  TIM2{0.615712,1.09834,2.77172}+F{0.233452,0.240293,0.301181,0.225074}+G4{1.49103}
+   3  TIM+F+I+R3     4.9113  TIM{9.09763,2.24579,27.9991}+F{0.269067,0.162652,0.232595,0.335686}+I{0.435335}+R3{0.267007,0.024453,0.182501,1.02611,0.115157,7.0009}
+   4  TNe+I          0.5652  TNe{1.2136,1.94677}+FQ+I{0.0483942}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -14959.3052 (s.e. 353.8222)
+Unconstrained log-likelihood (without tree): -12852.3318
+Number of free parameters (#branches + #model parameters): 80
+Akaike information criterion (AIC) score: 30078.6104
+Corrected Akaike information criterion (AICc) score: 30083.0778
+Bayesian information criterion (BIC) score: 30558.6383
+
+Marginal log-likelihood of the tree: -17511.8143
+Marginal Akaike information criterion (mAIC) score: 35183.6286
+
+Total tree length (sum of branch lengths): 18.6987
+Sum of internal branch lengths: 2.9838 (15.9574% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Apis_mellifera' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                  +--Clausocalanus_arcuicornis
+               +--| (94)
+               |  +--Clausocalanus_furcatus
+            +--| (74)
+            |  |                +--Clausocalanus_farrani
+            |  |             +--| (100)
+            |  |             |  +--Clausocalanus_jobei
+            |  |          +--| (40)
+            |  |          |  +--Clausocalanus_paululus
+            |  |       +--| (37)
+            |  |       |  |     +--Clausocalanus_ingens
+            |  |       |  |  +--| (67)
+            |  |       |  |  |  +--Clausocalanus_lividus
+            |  |       |  +--| (16)
+            |  |       |     |  +--Clausocalanus_pergens
+            |  |       |     +--| (30)
+            |  |       |        |  +--Clausocalanus_brevipes
+            |  |       |        +--| (68)
+            |  |       |           +--Clausocalanus_laticeps
+            |  |    +--| (30)
+            |  |    |  |  +--Clausocalanus_mastigophorus
+            |  |    |  +--| (37)
+            |  |    |     +--Clausocalanus_parapergens
+            |  +----| (88)
+            |       |  +--Clausocalanus_minor
+            |       +--| (44)
+            |          |     +--Ctenocalanus_citer
+            |          |  +--| (93)
+            |          |  |  +--Drepanopus_forcipatus
+            |          +--| (97)
+            |             +--Ctenocalanus_vanus
+         +--| (63)
+         |  |  +--Microcalanus_pygmaeus
+         |  +--| (81)
+         |     |        +--Pseudocalanus_elongatus
+         |     |     +--| (98)
+         |     |     |  |  +--Pseudocalanus_minutus
+         |     |     |  +--| (68)
+         |     |     |     |     +--Pseudocalanus_newmani
+         |     |     |     |  +--| (98)
+         |     |     |     |  |  +--Pseudocalanus_acuspes
+         |     |     |     +--| (98)
+         |     |     |        +--Pseudocalanus_mimus
+         |     |  +--| (83)
+         |     |  |  +--Pseudocalanus_moultoni
+         |     +--| (93)
+         |        +--Drepanopus_bispinosus
+      +--| (98)
+      |  +**Microcalanus_pusillus
++-----| (100)
+|     +------------------Eurytemora_affinis
+|
++----------Paralaophonte_congenera
+|
++-----------------------------------------------------------Apis_mellifera
+
+Tree in newick format:
+
+((((((Clausocalanus_arcuicornis:0.0482988032,Clausocalanus_furcatus:0.0914177311)94:0.0620314884,(((((Clausocalanus_farrani:0.0011954460,Clausocalanus_jobei:0.0023266350)100:0.0378303601,Clausocalanus_paululus:0.0502384852)40:0.0044143693,((Clausocalanus_ingens:0.0708921451,Clausocalanus_lividus:0.0187083833)67:0.0145654842,(Clausocalanus_pergens:0.0468410620,(Clausocalanus_brevipes:0.0244567513,Clausocalanus_laticeps:0.0387194608)68:0.0122809208)30:0.0070301550)16:0.0032195781)37:0.0104404705,(Clausocalanus_mastigophorus:0.0570878926,Clausocalanus_parapergens:0.0146920644)37:0.0046788523)30:0.0042216657,(Clausocalanus_minor:0.0277945765,((Ctenocalanus_citer:0.0688746886,Drepanopus_forcipatus:0.1685718061)93:0.0108568501,Ctenocalanus_vanus:0.0848574128)97:0.0961767155)44:0.0042022073)88:0.8433494235)74:0.1419462297,(Microcalanus_pygmaeus:0.1354853928,(((Pseudocalanus_elongatus:0.0304416954,(Pseudocalanus_minutus:0.0360614214,((Pseudocalanus_newmani:0.0360389809,Pseudocalanus_acuspes:0.0242200589)98:0.0118866242,Pseudocalanus_mimus:0.0132509528)98:0.0135906694)68:0.0202694347)98:0.0184546844,Pseudocalanus_moultoni:0.0115977258)83:0.0181686379,Drepanopus_bispinosus:0.2484412953)93:0.0739947139)81:0.0669264664)63:0.0695967966,Microcalanus_pusillus:0.0000019926)98:0.4070799066,Eurytemora_affinis:3.1238756515)100:1.0266148560,Paralaophonte_congenera:1.8430755859,Apis_mellifera:9.3974057559);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -14959.304702
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                  +--Clausocalanus_arcuicornis
+               +--| (94)
+               |  +--Clausocalanus_furcatus
+            +--| (74)
+            |  |                +--Clausocalanus_farrani
+            |  |             +--| (100)
+            |  |             |  +--Clausocalanus_jobei
+            |  |          +--| (40)
+            |  |          |  +--Clausocalanus_paululus
+            |  |       +--| (37)
+            |  |       |  |     +--Clausocalanus_ingens
+            |  |       |  |  +--| (67)
+            |  |       |  |  |  +--Clausocalanus_lividus
+            |  |       |  +--| (16)
+            |  |       |     |  +--Clausocalanus_pergens
+            |  |       |     +--| (30)
+            |  |       |        |  +--Clausocalanus_brevipes
+            |  |       |        +--| (68)
+            |  |       |           +--Clausocalanus_laticeps
+            |  |    +--| (30)
+            |  |    |  |  +--Clausocalanus_mastigophorus
+            |  |    |  +--| (37)
+            |  |    |     +--Clausocalanus_parapergens
+            |  +----| (88)
+            |       |  +--Clausocalanus_minor
+            |       +--| (44)
+            |          |     +--Ctenocalanus_citer
+            |          |  +--| (93)
+            |          |  |  +--Drepanopus_forcipatus
+            |          +--| (97)
+            |             +--Ctenocalanus_vanus
+         +--| (63)
+         |  |  +--Microcalanus_pygmaeus
+         |  +--| (81)
+         |     |        +--Pseudocalanus_elongatus
+         |     |     +--| (98)
+         |     |     |  |  +--Pseudocalanus_minutus
+         |     |     |  +--| (68)
+         |     |     |     |     +--Pseudocalanus_newmani
+         |     |     |     |  +--| (98)
+         |     |     |     |  |  +--Pseudocalanus_acuspes
+         |     |     |     +--| (98)
+         |     |     |        +--Pseudocalanus_mimus
+         |     |  +--| (83)
+         |     |  |  +--Pseudocalanus_moultoni
+         |     +--| (93)
+         |        +--Drepanopus_bispinosus
+      +--| (98)
+      |  +--Microcalanus_pusillus
++-----| (100)
+|     +------------------Eurytemora_affinis
+|
++----------Paralaophonte_congenera
+|
++-----------------------------------------------------------Apis_mellifera
+
+
+Consensus tree in newick format: 
+
+((((((Clausocalanus_arcuicornis:0.0481451722,Clausocalanus_furcatus:0.0915968458)94:0.0617176165,(((((Clausocalanus_farrani:0.0011956706,Clausocalanus_jobei:0.0023291825)100:0.0378788173,Clausocalanus_paululus:0.0502745368)40:0.0044028924,((Clausocalanus_ingens:0.0709679680,Clausocalanus_lividus:0.0187482410)67:0.0145534881,(Clausocalanus_pergens:0.0468860743,(Clausocalanus_brevipes:0.0244762745,Clausocalanus_laticeps:0.0387567168)68:0.0122885473)30:0.0070271811)16:0.0032131792)37:0.0104560310,(Clausocalanus_mastigophorus:0.0571260024,Clausocalanus_parapergens:0.0147144363)37:0.0046503629)30:0.0041813056,(Clausocalanus_minor:0.0278562989,((Ctenocalanus_citer:0.0689507962,Drepanopus_forcipatus:0.1686941855)93:0.0107655174,Ctenocalanus_vanus:0.0849417207)97:0.0961412112)44:0.0042055450)88:0.8439110861)74:0.1419595452,(Microcalanus_pygmaeus:0.1355144432,(((Pseudocalanus_elongatus:0.0305027616,(Pseudocalanus_minutus:0.0360657082,((Pseudocalanus_newmani:0.0360568017,Pseudocalanus_acuspes:0.0242201140)98:0.0118753234,Pseudocalanus_mimus:0.0132594139)98:0.0135688910)68:0.0202599314)98:0.0183647760,Pseudocalanus_moultoni:0.0116045538)83:0.0185323090,Drepanopus_bispinosus:0.2484280305)93:0.0736959698)81:0.0670646780)63:0.0693487893,Microcalanus_pusillus:0.0000021118)98:0.4059549891,Eurytemora_affinis:3.1270450342)100:1.0240810992,Paralaophonte_congenera:1.8463828721,Apis_mellifera:9.3995145260);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 18:02:22 2026
+Total CPU time used: 24.573331 seconds (0h:0m:24s)
+Total wall-clock time used: 24.90729189 seconds (0h:0m:24s)
+

@@ -1,0 +1,735 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 146 taxa with 3 partitions and 2547 total sites (20.7195% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	100	404	250	128	115	115	16S.fasta
+   2	DNA	132	645	416	294	233	233	COI.fasta
+   3	DNA	113	1498	579	274	961	961	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TVM+F+I+R3:16S.fasta,GTR+F+I+G4:COI.fasta,TN+F+I+R2:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TVM+F+I+R3        -5531.646   11089.293 + 3.01e-314   11090.226 + 3.23e-314   11141.311 + 1.48e-323
+   2  GTR+F+I+G4       -26696.086   53414.173 + 3.01e-314   53414.590 + 3.23e-314   53463.335 + 1.48e-323
+   3  TN+F+I+R2         -8923.262   17864.524 + 3.01e-314   17864.645 + 3.23e-314   17912.331 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TVM+F+I+R3     0.3547  TVM{1.21495,4.45263,1.5421,0.191606}+F{0.319863,0.174657,0.2337,0.271779}+I{0.186146}+R3{0.623999,0.209723,0.116921,2.3069,0.0729342,8.21848}
+   2  GTR+F+I+G4     3.4938  GTR{0.913271,14.9223,1.89515,3.76061,19.1965}+F{0.245135,0.161799,0.2056,0.387466}+I{0.332753}+G4{0.372105}
+   3  TN+F+I+R2      0.1003  TN{1.16025,3.18146}+F{0.190883,0.302226,0.323782,0.183108}+I{0.328425}+R2{0.572195,0.676896,0.0993796,6.16508}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -41003.5540 (s.e. 1598.8476)
+Unconstrained log-likelihood (without tree): -13913.1309
+Number of free parameters (#branches + #model parameters): 321
+Akaike information criterion (AIC) score: 82649.1080
+Corrected Akaike information criterion (AICc) score: 82742.0177
+Bayesian information criterion (BIC) score: 84524.6056
+
+Marginal log-likelihood of the tree: -43275.8953
+Marginal Akaike information criterion (mAIC) score: 87193.7905
+
+Total tree length (sum of branch lengths): 37.7557
+Sum of internal branch lengths: 9.8975 (26.2145% of tree length)
+
+WARNING: 2 near-zero internal branches (<0.0004) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+WARNING: 1 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon 'Mytilus_trossulus' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                                 +--Actinella_lentiginosa
+                                              +--| (99)
+                                              |  +--Actinella_fausta
+                                           +--| (100)
+                                           |  +--Actinella_armitageana
+                                        +--| (58)
+                                        |  |        +--Geomitra_coronula
+                                        |  |     +--| (100)
+                                        |  |     |  +--Geomitra_watsoni
+                                        |  |  +--| (74)
+                                        |  |  |  +--Helicomela_punctulata
+                                        |  +--| (60)
+                                        |     +--Pseudocampylaea_portosanctanae
+                                     +--| (55)
+                                     |  |           +--Cochlicella_acuta
+                                     |  |        +--| (100)
+                                     |  |        |  |  +--Cochlicella_barbara
+                                     |  |        |  +--| (100)
+                                     |  |        |     +--Cochlicella_conoidea
+                                     |  |     +--| (91)
+                                     |  |     |  +--Monilearia_monilifera
+                                     |  |  +--| (100)
+                                     |  |  |  +--Obelus_despreauxii
+                                     |  +--| (57)
+                                     |     |                       +--Callina_bulverii
+                                     |     |                    +--| (100)
+                                     |     |                    |  +--Callina_rotula
+                                     |     |                 +--| (63)
+                                     |     |                 |  +--Hystricella_bicarinata
+                                     |     |              +--| (58)
+                                     |     |              |  +--Testudodiscula_testudinalis
+                                     |     |           +--| (59)
+                                     |     |           |  |     +**Wollastonaria_klausgrohi
+                                     |     |           |  |  +--| (100)
+                                     |     |           |  |  |  +--Wollastonaria_oxytropis
+                                     |     |           |  +--| (75)
+                                     |     |           |     +--Wollastonaria_leacockiana
+                                     |     |        +--| (71)
+                                     |     |        |  |  +--Hystricella_echinulata
+                                     |     |        |  +**| (44)
+                                     |     |        |     +--Wollastonaria_jessicae
+                                     |     |     +--| (89)
+                                     |     |     |  +--Wollastonaria_turricula
+                                     |     |  +--| (98)
+                                     |     |  |  +--Lemniscia_michaudi
+                                     |     +--| (96)
+                                     |        |                    +--Caseolus_hartungi
+                                     |        |                 +--| (100)
+                                     |        |                 |  +--Caseolus_innominatus
+                                     |        |              +--| (50)
+                                     |        |              |  |  +--Discula_discina
+                                     |        |              |  +--| (100)
+                                     |        |              |     +--Discula_tabellata
+                                     |        |           +--| (49)
+                                     |        |           |  |  +--Discula_calcigena
+                                     |        |           |  +--| (100)
+                                     |        |           |     +--Discula_pulvinata
+                                     |        |        +--| (83)
+                                     |        |        |  +--Discula_attrita
+                                     |        |     +--| (82)
+                                     |        |     |  +--Discula_tectiformis
+                                     |        |  +--| (73)
+                                     |        |  |  |  +--Spirorbula_obtecta
+                                     |        |  |  +--| (96)
+                                     |        |  |     +--Steenbergia_paupercula
+                                     |        +--| (73)
+                                     |           +--Disculella_madeirensis
+                                  +--| (47)
+                                  |  |  +--Domunculifex_littorinella
+                                  |  +--| (85)
+                                  |     +--Robertcameronia_juliformis
+                               +--| (53)
+                               |  |                                +--Backeljaia_camporroblensis
+                               |  |                             +--| (100)
+                               |  |                             |  +--Backeljaia_najerensis
+                               |  |                          +--| (100)
+                               |  |                          |  +--Backeljaia_corbellai
+                               |  |                       +--| (80)
+                               |  |                       |  |        +--Backeljaia_gigaxii
+                               |  |                       |  |     +--| (79)
+                               |  |                       |  |     |  |        +--Helicella_iberica
+                               |  |                       |  |     |  |     +--| (31)
+                               |  |                       |  |     |  |     |  +--Helicella_orzai
+                               |  |                       |  |     |  |  +--| (47)
+                               |  |                       |  |     |  |  |  +--Helicella_ordunensis
+                               |  |                       |  |     |  +--| (96)
+                               |  |                       |  |     |     +--Helicella_itala
+                               |  |                       |  |  +--| (80)
+                               |  |                       |  |  |  |        +--Xeroplexa_arrabidensis
+                               |  |                       |  |  |  |     +--| (100)
+                               |  |                       |  |  |  |     |  +--Xeroplexa_ponsulensis
+                               |  |                       |  |  |  |  +--| (100)
+                               |  |                       |  |  |  |  |  |        +--Xeroplexa_belemensis
+                               |  |                       |  |  |  |  |  |     +--| (99)
+                               |  |                       |  |  |  |  |  |     |  +--Xeroplexa_coudensis
+                               |  |                       |  |  |  |  |  |  +--| (99)
+                               |  |                       |  |  |  |  |  |  |  +--Xeroplexa_intersecta
+                               |  |                       |  |  |  |  |  +--| (100)
+                               |  |                       |  |  |  |  |     +--Xeroplexa_scabiosula
+                               |  |                       |  |  |  +--| (100)
+                               |  |                       |  |  |     +--Xeroplexa_setubalensis
+                               |  |                       |  +--| (23)
+                               |  |                       |     |     +--Xerotricha_gonzalezi
+                               |  |                       |     |  +--| (76)
+                               |  |                       |     |  |  +--Xerotricha_vatonniana
+                               |  |                       |     +--| (51)
+                               |  |                       |        |  +--Zarateana_arganica
+                               |  |                       |        +--| (100)
+                               |  |                       |           +--Zarateana_rocandioi
+                               |  |                    +--| (87)
+                               |  |                    |  |        +--Helicella_stiparum
+                               |  |                    |  |     +--| (67)
+                               |  |                    |  |     |  |  +--Orexana_ultima
+                               |  |                    |  |     |  +--| (100)
+                               |  |                    |  |     |     +--Orexana_lemoinei
+                               |  |                    |  |  +--| (36)
+                               |  |                    |  |  |  +--Microxeromagna_lowei
+                               |  |                    |  +--| (75)
+                               |  |                    |     |     +--Xerocrassa_jimenensis
+                               |  |                    |     |  +--| (87)
+                               |  |                    |     |  |  +--Xerotricha_conspurcata
+                               |  |                    |     +--| (83)
+                               |  |                    |        +--Xerotricha_apicina
+                               |  |                 +--| (87)
+                               |  |                 |  |                    +--Trochoidea_trochoides
+                               |  |                 |  |                 +--| (93)
+                               |  |                 |  |                 |  |        +--Xerocrassa_geyeri
+                               |  |                 |  |                 |  |     +--| (100)
+                               |  |                 |  |                 |  |     |  +--Xerocrassa_turolensis
+                               |  |                 |  |                 |  |  +--| (80)
+                               |  |                 |  |                 |  |  |  +--Xerocrassa_roblesi
+                               |  |                 |  |                 |  +--| (75)
+                               |  |                 |  |                 |     +--Xeroplexa_olisippensis
+                               |  |                 |  |              +--| (89)
+                               |  |                 |  |              |  |  +--Xeropicta_derbentina
+                               |  |                 |  |              |  +--| (95)
+                               |  |                 |  |              |     +--Xeropicta_candaharica
+                               |  |                 |  |           +--| (89)
+                               |  |                 |  |           |  +--Xerolenta_obvia
+                               |  |                 |  |        +--| (89)
+                               |  |                 |  |        |  +**Xerocrassa_derogata
+                               |  |                 |  |     +--| (76)
+                               |  |                 |  |     |  |        +--Xerocrassa_cisternasi
+                               |  |                 |  |     |  |     +--| (87)
+                               |  |                 |  |     |  |     |  |  +--Xerocrassa_ebusitana
+                               |  |                 |  |     |  |     |  +--| (83)
+                               |  |                 |  |     |  |     |     +--Xerocrassa_molinae
+                               |  |                 |  |     |  |  +--| (94)
+                               |  |                 |  |     |  |  |  |     +--Xerocrassa_claudinae
+                               |  |                 |  |     |  |  |  |  +--| (100)
+                               |  |                 |  |     |  |  |  |  |  +--Xerocrassa_nyeli
+                               |  |                 |  |     |  |  |  +--| (100)
+                               |  |                 |  |     |  |  |     +--Xerocrassa_homeyeri
+                               |  |                 |  |     |  +--| (99)
+                               |  |                 |  |     |     |  +--Xerocrassa_frater
+                               |  |                 |  |     |     +--| (99)
+                               |  |                 |  |     |        +--Xerocrassa_newka
+                               |  |                 |  |  +--| (89)
+                               |  |                 |  |  |  |     +--Xerocrassa_barceloi
+                               |  |                 |  |  |  |  +--| (88)
+                               |  |                 |  |  |  |  |  |  +--Xerocrassa_penchinati
+                               |  |                 |  |  |  |  |  +--| (88)
+                               |  |                 |  |  |  |  |     +--Xeromunda_durieui
+                               |  |                 |  |  |  +--| (78)
+                               |  |                 |  |  |     |  +--Xerocrassa_grata
+                               |  |                 |  |  |     +--| (99)
+                               |  |                 |  |  |        +**Xerocrassa_subrogata
+                               |  |                 |  +--| (72)
+                               |  |                 |     |     +--Xerocrassa_chiae
+                               |  |                 |     |  +--| (100)
+                               |  |                 |     |  |  +--Xerocrassa_montserratensis
+                               |  |                 |     +--| (94)
+                               |  |                 |        +--Xerocrassa_ripacurcica
+                               |  |              +--| (63)
+                               |  |              |  |           +--Helicopsis_filimargo
+                               |  |              |  |        +--| (87)
+                               |  |              |  |        |  |  +--Helicopsis_striata
+                               |  |              |  |        |  +--| (98)
+                               |  |              |  |        |     |  +--Helicopsis_austriaca
+                               |  |              |  |        |     +--| (100)
+                               |  |              |  |        |        +--Helicopsis_hungarica
+                               |  |              |  |     +--| (71)
+                               |  |              |  |     |  +--Helicopsis_lunulata
+                               |  |              |  |  +--| (96)
+                               |  |              |  |  |  +--Xeropicta_krynickii
+                               |  |              |  +--| (55)
+                               |  |              |     |              +--Trochoidea_elegans
+                               |  |              |     |           +--| (100)
+                               |  |              |     |           |  +--Trochoidea_spratti
+                               |  |              |     |        +--| (96)
+                               |  |              |     |        |  |  +--Trochoidea_pyramidata
+                               |  |              |     |        |  +--| (75)
+                               |  |              |     |        |     +--Cernuella_amanda
+                               |  |              |     |     +--| (79)
+                               |  |              |     |     |  |  +--Xerocrassa_latastei
+                               |  |              |     |     |  +--| (100)
+                               |  |              |     |     |     +--Xerocrassa_latasteopsis
+                               |  |              |     |  +--| (90)
+                               |  |              |     |  |  +--Xerocrassa_cretica
+                               |  |              |     +--| (70)
+                               |  |              |        |                 +--Xerocrassa_amphiconus
+                               |  |              |        |              +**| (50)
+                               |  |              |        |              |  +--Xerocrassa_heraklea
+                               |  |              |        |           +--| (79)
+                               |  |              |        |           |  +--Xerocrassa_kydonia
+                               |  |              |        |        +--| (94)
+                               |  |              |        |        |  |        +--Xerocrassa_franciscoi
+                               |  |              |        |        |  |     +--| (80)
+                               |  |              |        |        |  |     |  +--Xerocrassa_mesostena
+                               |  |              |        |        |  |  +--| (76)
+                               |  |              |        |        |  |  |  +--Xerocrassa_siderensis
+                               |  |              |        |        |  +--| (72)
+                               |  |              |        |        |     +--Xerocrassa_rhithymna
+                               |  |              |        |     +--| (100)
+                               |  |              |        |     |  +--Xerocrassa_lasithiensis
+                               |  |              |        |  +--| (94)
+                               |  |              |        |  |  +--Xerocrassa_meda
+                               |  |              |        +--| (87)
+                               |  |              |           |     +--Xerocrassa_grabusana
+                               |  |              |           |  +--| (100)
+                               |  |              |           |  |  +--Xerocrassa_subvariegata
+                               |  |              |           +--| (88)
+                               |  |              |              +--Xerotricha_madritensis
+                               |  |           +--| (64)
+                               |  |           |  |                    +--Cernuella_cisalpina
+                               |  |           |  |                 +--| (99)
+                               |  |           |  |                 |  |  +--Cernuella_virgata
+                               |  |           |  |                 |  +--| (99)
+                               |  |           |  |                 |     +--Cernuella_aginnica
+                               |  |           |  |              +--| (100)
+                               |  |           |  |              |  +--Cernuella_neglecta
+                               |  |           |  |           +--| (99)
+                               |  |           |  |           |  +--Cernuella_caruanae
+                               |  |           |  |        +--| (88)
+                               |  |           |  |        |  |  +--Xeroplana_doumeti
+                               |  |           |  |        |  +--| (100)
+                               |  |           |  |        |     |  +--Xeroplana_enica
+                               |  |           |  |        |     +--| (100)
+                               |  |           |  |        |        +--Xeroplana_idia
+                               |  |           |  |     +--| (88)
+                               |  |           |  |     |  |        +--Cernuellopsis_ghisottii
+                               |  |           |  |     |  |     +--| (97)
+                               |  |           |  |     |  |     |  +--Sabessebia_zitanica
+                               |  |           |  |     |  |  +--| (69)
+                               |  |           |  |     |  |  |  +--Candidula_codia
+                               |  |           |  |     |  +--| (84)
+                               |  |           |  |     |     +--Xerosecta_contermina
+                               |  |           |  |  +--| (86)
+                               |  |           |  |  |  +--Xerosecta_dohrni
+                               |  |           |  +--| (82)
+                               |  |           |     |     +--Xerosecta_adolfi
+                               |  |           |     |  +--| (79)
+                               |  |           |     |  |  |  +--Xerosecta_promissa
+                               |  |           |     |  |  +--| (89)
+                               |  |           |     |  |     +--Xerosecta_reboudiana
+                               |  |           |     +--| (94)
+                               |  |           |        |     +--Xerosecta_arigonis
+                               |  |           |        |  +--| (100)
+                               |  |           |        |  |  +--Xerosecta_cespitum
+                               |  |           |        +--| (91)
+                               |  |           |           +--Xerosecta_explanata
+                               |  |        +--| (69)
+                               |  |        |  |     +--Xerogyra_fiorii
+                               |  |        |  |  +--| (98)
+                               |  |        |  |  |  +--Xerogyra_grovesiana
+                               |  |        |  +--| (100)
+                               |  |        |     |  +--Xerogyra_spadae
+                               |  |        |     +--| (100)
+                               |  |        |        +--Xerogyra_hallgassi
+                               |  |     +--| (89)
+                               |  |     |  |  +--Candidula_cavannae
+                               |  |     |  +--| (100)
+                               |  |     |     |     +--Candidula_conglomeratica
+                               |  |     |     |  +--| (74)
+                               |  |     |     |  |  +--Candidula_unifasciata
+                               |  |     |     +--| (100)
+                               |  |     |        +--Candidula_rugosiuscula
+                               |  |  +--| (96)
+                               |  |  |  +--Plentuisa_vendia
+                               |  +--| (95)
+                               |     +--Ponentina_revelata
+                      +--------| (98)
+                      |        |  +--Plebecula_giramica
+                      |        +--| (96)
+                      |           +--Plebecula_nitidiuscula
++---------------------| (100)
+|                     +------Aplysia_punctata
+|
++-----------------------------------------------Notoacmea_elongata
+|
++-----------------------------------------------------------Mytilus_trossulus
+
+Tree in newick format:
+
+(((((((((Actinella_lentiginosa:0.0594251054,Actinella_fausta:0.0908991201)99:0.0110255129,Actinella_armitageana:0.0616786463)100:0.0287153053,(((Geomitra_coronula:0.0682951114,Geomitra_watsoni:0.0253025576)100:0.0368608343,Helicomela_punctulata:0.0866237899)74:0.0208552348,Pseudocampylaea_portosanctanae:0.1025519765)60:0.0070464134)58:0.0104352149,((((Cochlicella_acuta:0.1582725289,(Cochlicella_barbara:0.0070355463,Cochlicella_conoidea:0.0007837845)100:0.0646181692)100:0.1079161234,Monilearia_monilifera:0.1132205442)91:0.0520321741,Obelus_despreauxii:0.1019562602)100:0.0878518049,((((((((Callina_bulverii:0.0026184185,Callina_rotula:0.0062984835)100:0.0239009113,Hystricella_bicarinata:0.0314174626)63:0.0164509346,Testudodiscula_testudinalis:0.0510418324)58:0.0143322009,((Wollastonaria_klausgrohi:0.0000028073,Wollastonaria_oxytropis:0.0056225014)100:0.0143901340,Wollastonaria_leacockiana:0.0212284791)75:0.0013599248)59:0.0129969179,(Hystricella_echinulata:0.0438443602,Wollastonaria_jessicae:0.0216897006)44:0.0000022955)71:0.0065009485,Wollastonaria_turricula:0.0229058287)89:0.0202081932,Lemniscia_michaudi:0.0310807002)98:0.0280504749,(((((((Caseolus_hartungi:0.0188358788,Caseolus_innominatus:0.0212612408)100:0.0914268643,(Discula_discina:0.0138848231,Discula_tabellata:0.0130806313)100:0.0043816652)50:0.0039977117,(Discula_calcigena:0.0004988387,Discula_pulvinata:0.0005000529)100:0.0211364374)49:0.0036101160,Discula_attrita:0.0268015361)83:0.0322428637,Discula_tectiformis:0.0295526465)82:0.0133643490,(Spirorbula_obtecta:0.1186626636,Steenbergia_paupercula:0.1193121685)96:0.0454587448)73:0.0186920216,Disculella_madeirensis:0.0509480828)73:0.0182001625)96:0.0145992739)57:0.0242303006)55:0.0087309471,(Domunculifex_littorinella:0.0811452859,Robertcameronia_juliformis:0.0799326387)85:0.0275117411)47:0.0052716505,(((((((((((Backeljaia_camporroblensis:0.0647386207,Backeljaia_najerensis:0.0345629430)100:0.0232950064,Backeljaia_corbellai:0.0679454388)100:0.0475247227,(((Backeljaia_gigaxii:0.1441455470,(((Helicella_iberica:0.0746212396,Helicella_orzai:0.0235464246)31:0.0095510692,Helicella_ordunensis:0.0273288006)47:0.0162499509,Helicella_itala:0.0730900183)96:0.0473672187)79:0.0124122383,(((Xeroplexa_arrabidensis:0.0413565733,Xeroplexa_ponsulensis:0.0502546842)100:0.0131761676,(((Xeroplexa_belemensis:0.0245168754,Xeroplexa_coudensis:0.0115063795)99:0.0186974802,Xeroplexa_intersecta:0.0377554121)99:0.0095339767,Xeroplexa_scabiosula:0.0500332297)100:0.0064177033)100:0.0179859758,Xeroplexa_setubalensis:0.0649918301)100:0.0389306185)80:0.0274764370,((Xerotricha_gonzalezi:0.0577892721,Xerotricha_vatonniana:0.1939834022)76:0.0142977089,(Zarateana_arganica:0.1031918554,Zarateana_rocandioi:0.0561158793)100:0.0783813860)51:0.0182828055)23:0.0042600082)80:0.0104754872,(((Helicella_stiparum:0.0798328956,(Orexana_ultima:0.0633988475,Orexana_lemoinei:0.0768270428)100:0.0123470721)67:0.0290781353,Microxeromagna_lowei:0.0844072381)36:0.0105318774,((Xerocrassa_jimenensis:0.1746701802,Xerotricha_conspurcata:0.0705961140)87:0.0165067149,Xerotricha_apicina:0.0799220423)83:0.0415786718)75:0.0047594893)87:0.0198016150,(((((((Trochoidea_trochoides:0.2385346247,(((Xerocrassa_geyeri:0.0539900555,Xerocrassa_turolensis:0.0293179050)100:0.0532331100,Xerocrassa_roblesi:0.0665018567)80:0.0332778681,Xeroplexa_olisippensis:0.4705621524)75:0.0301849794)93:0.0356973496,(Xeropicta_derbentina:0.0248264926,Xeropicta_candaharica:0.2745767542)95:0.1717567097)89:0.1162946934,Xerolenta_obvia:0.0806501417)89:0.3980777193,Xerocrassa_derogata:0.0000020728)89:0.1561931623,(((Xerocrassa_cisternasi:0.0741431461,(Xerocrassa_ebusitana:0.0057579428,Xerocrassa_molinae:0.0174217444)83:0.0203862521)87:0.0656152534,((Xerocrassa_claudinae:0.0175550768,Xerocrassa_nyeli:0.0444875547)100:0.0059528388,Xerocrassa_homeyeri:0.0099949704)100:0.1381066391)94:0.0210750793,(Xerocrassa_frater:0.0051215109,Xerocrassa_newka:0.0095228575)99:0.0670333658)99:0.0444647171)76:0.0086116281,((Xerocrassa_barceloi:0.0332752830,(Xerocrassa_penchinati:0.0337264541,Xeromunda_durieui:0.1293914727)88:0.0490277982)88:0.0173333742,(Xerocrassa_grata:0.0319807414,Xerocrassa_subrogata:0.0000027838)99:0.0438729789)78:0.0224447436)89:0.0388505325,((Xerocrassa_chiae:0.0760286314,Xerocrassa_montserratensis:0.0458956292)100:0.0338481710,Xerocrassa_ripacurcica:0.0751260928)94:0.0547467758)72:0.0131436770)87:0.0181174599,((((Helicopsis_filimargo:0.0765864396,(Helicopsis_striata:0.0150034959,(Helicopsis_austriaca:0.0178700751,Helicopsis_hungarica:0.0319277815)100:0.0127038573)98:0.0237997509)87:0.0169979211,Helicopsis_lunulata:0.0682306123)71:0.0168927049,Xeropicta_krynickii:0.2203067241)96:0.0729807965,(((((Trochoidea_elegans:0.0834237980,Trochoidea_spratti:0.1230525400)100:0.0753407844,(Trochoidea_pyramidata:0.0768350542,Cernuella_amanda:0.1530375499)75:0.0211099130)96:0.0465935500,(Xerocrassa_latastei:0.0850284101,Xerocrassa_latasteopsis:0.0887469045)100:0.0678472223)79:0.0064264338,Xerocrassa_cretica:0.1080512881)90:0.0151317128,((((((Xerocrassa_amphiconus:0.0314814529,Xerocrassa_heraklea:0.0319839673)50:0.0001517893,Xerocrassa_kydonia:0.0222071988)79:0.0028483870,(((Xerocrassa_franciscoi:0.0405850497,Xerocrassa_mesostena:0.0303147710)80:0.0034050296,Xerocrassa_siderensis:0.0354152522)76:0.0054350602,Xerocrassa_rhithymna:0.0276812129)72:0.0012167737)94:0.0221355579,Xerocrassa_lasithiensis:0.0361633364)100:0.0515987403,Xerocrassa_meda:0.0546222858)94:0.0123290688,((Xerocrassa_grabusana:0.0224144204,Xerocrassa_subvariegata:0.0186533176)100:0.0293273301,Xerotricha_madritensis:0.1236336280)88:0.0333319888)87:0.0243458177)70:0.0182703677)55:0.0056340040)63:0.0139223926,(((((((Cernuella_cisalpina:0.0237295168,(Cernuella_virgata:0.0135153303,Cernuella_aginnica:0.0160954448)99:0.0074274680)99:0.0081825105,Cernuella_neglecta:0.0243148144)100:0.0161853843,Cernuella_caruanae:0.0726719848)99:0.0152864113,(Xeroplana_doumeti:0.0010980361,(Xeroplana_enica:0.0062653301,Xeroplana_idia:0.0160733945)100:0.0038710873)100:0.0987175079)88:0.0182207059,(((Cernuellopsis_ghisottii:0.0605619530,Sabessebia_zitanica:0.0867757986)97:0.0148053272,Candidula_codia:0.0873100487)69:0.0020641446,Xerosecta_contermina:0.0645765851)84:0.0146144875)88:0.0228803436,Xerosecta_dohrni:0.0999847091)86:0.0151185081,((Xerosecta_adolfi:0.0036250017,(Xerosecta_promissa:0.0053273259,Xerosecta_reboudiana:0.0315660386)89:0.0095749945)79:0.0143349760,((Xerosecta_arigonis:0.0107350267,Xerosecta_cespitum:0.0018050858)100:0.0914989279,Xerosecta_explanata:0.0260582305)91:0.0197051351)94:0.0837945562)82:0.0226444214)64:0.0051719903,((Xerogyra_fiorii:0.0155050752,Xerogyra_grovesiana:0.0429759546)98:0.0084152695,(Xerogyra_spadae:0.0323340118,Xerogyra_hallgassi:0.0405279667)100:0.0075739397)100:0.0775940000)69:0.0199839764,(Candidula_cavannae:0.0667483915,((Candidula_conglomeratica:0.0584284029,Candidula_unifasciata:0.0026330446)74:0.0026092511,Candidula_rugosiuscula:0.0073331696)100:0.0698449076)100:0.0360644486)89:0.0471390377,Plentuisa_vendia:0.2181361063)96:0.0897249967,Ponentina_revelata:0.2223641249)95:0.0886223467)53:0.0190298625,(Plebecula_giramica:0.0187991269,Plebecula_nitidiuscula:0.0286803420)96:0.0214415012)98:1.5037757350,Aplysia_punctata:1.3026710817)100:3.7171058800,Notoacmea_elongata:8.1579811364,Mytilus_trossulus:10.0000000000);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -41003.709378
+Robinson-Foulds distance between ML tree and consensus tree: 8
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                                 +--Actinella_lentiginosa
+                                              +--| (99)
+                                              |  +--Actinella_fausta
+                                           +--| (100)
+                                           |  +--Actinella_armitageana
+                                        +--| (58)
+                                        |  |        +--Geomitra_coronula
+                                        |  |     +--| (100)
+                                        |  |     |  +--Geomitra_watsoni
+                                        |  |  +--| (74)
+                                        |  |  |  +--Helicomela_punctulata
+                                        |  +--| (60)
+                                        |     +--Pseudocampylaea_portosanctanae
+                                     +--| (55)
+                                     |  |           +--Cochlicella_acuta
+                                     |  |        +--| (100)
+                                     |  |        |  |  +--Cochlicella_barbara
+                                     |  |        |  +--| (100)
+                                     |  |        |     +--Cochlicella_conoidea
+                                     |  |     +--| (91)
+                                     |  |     |  +--Monilearia_monilifera
+                                     |  |  +--| (100)
+                                     |  |  |  +--Obelus_despreauxii
+                                     |  +--| (57)
+                                     |     |                       +--Callina_bulverii
+                                     |     |                    +--| (100)
+                                     |     |                    |  +--Callina_rotula
+                                     |     |                 +--| (63)
+                                     |     |                 |  +--Hystricella_bicarinata
+                                     |     |              +--| (58)
+                                     |     |              |  +--Testudodiscula_testudinalis
+                                     |     |           +--| (59)
+                                     |     |           |  |     +--Wollastonaria_klausgrohi
+                                     |     |           |  |  +--| (100)
+                                     |     |           |  |  |  +--Wollastonaria_oxytropis
+                                     |     |           |  +--| (75)
+                                     |     |           |     +--Wollastonaria_leacockiana
+                                     |     |        +--| (71)
+                                     |     |        |  |  +--Hystricella_echinulata
+                                     |     |        |  +--| (44)
+                                     |     |        |     +--Wollastonaria_jessicae
+                                     |     |     +--| (89)
+                                     |     |     |  +--Wollastonaria_turricula
+                                     |     |  +--| (98)
+                                     |     |  |  +--Lemniscia_michaudi
+                                     |     +--| (96)
+                                     |        |              +--Caseolus_hartungi
+                                     |        |           +--| (100)
+                                     |        |           |  +--Caseolus_innominatus
+                                     |        |        +--| (83)
+                                     |        |        |  |     +--Discula_attrita
+                                     |        |        |  |  +--| (49)
+                                     |        |        |  |  |  |  +--Discula_calcigena
+                                     |        |        |  |  |  +--| (100)
+                                     |        |        |  |  |     +--Discula_pulvinata
+                                     |        |        |  +--| (50)
+                                     |        |        |     |  +--Discula_discina
+                                     |        |        |     +--| (100)
+                                     |        |        |        +--Discula_tabellata
+                                     |        |     +--| (82)
+                                     |        |     |  +--Discula_tectiformis
+                                     |        |  +--| (73)
+                                     |        |  |  |  +--Spirorbula_obtecta
+                                     |        |  |  +--| (96)
+                                     |        |  |     +--Steenbergia_paupercula
+                                     |        +--| (73)
+                                     |           +--Disculella_madeirensis
+                                  +--| (47)
+                                  |  |  +--Domunculifex_littorinella
+                                  |  +--| (85)
+                                  |     +--Robertcameronia_juliformis
+                               +--| (53)
+                               |  |                                +--Backeljaia_camporroblensis
+                               |  |                             +--| (100)
+                               |  |                             |  +--Backeljaia_najerensis
+                               |  |                          +--| (100)
+                               |  |                          |  +--Backeljaia_corbellai
+                               |  |                       +--| (80)
+                               |  |                       |  |        +--Backeljaia_gigaxii
+                               |  |                       |  |     +--| (79)
+                               |  |                       |  |     |  |     +--Helicella_iberica
+                               |  |                       |  |     |  |  +--| (65)
+                               |  |                       |  |     |  |  |  +--Helicella_ordunensis
+                               |  |                       |  |     |  +--| (96)
+                               |  |                       |  |     |     |  +--Helicella_itala
+                               |  |                       |  |     |     +--| (52)
+                               |  |                       |  |     |        +--Helicella_orzai
+                               |  |                       |  |  +--| (80)
+                               |  |                       |  |  |  |        +--Xeroplexa_arrabidensis
+                               |  |                       |  |  |  |     +--| (100)
+                               |  |                       |  |  |  |     |  +--Xeroplexa_ponsulensis
+                               |  |                       |  |  |  |  +--| (100)
+                               |  |                       |  |  |  |  |  |        +--Xeroplexa_belemensis
+                               |  |                       |  |  |  |  |  |     +--| (99)
+                               |  |                       |  |  |  |  |  |     |  +--Xeroplexa_coudensis
+                               |  |                       |  |  |  |  |  |  +--| (99)
+                               |  |                       |  |  |  |  |  |  |  +--Xeroplexa_intersecta
+                               |  |                       |  |  |  |  |  +--| (100)
+                               |  |                       |  |  |  |  |     +--Xeroplexa_scabiosula
+                               |  |                       |  |  |  +--| (100)
+                               |  |                       |  |  |     +--Xeroplexa_setubalensis
+                               |  |                       |  +--| (23)
+                               |  |                       |     |     +--Xerotricha_gonzalezi
+                               |  |                       |     |  +--| (76)
+                               |  |                       |     |  |  +--Xerotricha_vatonniana
+                               |  |                       |     +--| (51)
+                               |  |                       |        |  +--Zarateana_arganica
+                               |  |                       |        +--| (100)
+                               |  |                       |           +--Zarateana_rocandioi
+                               |  |                    +--| (87)
+                               |  |                    |  |        +--Helicella_stiparum
+                               |  |                    |  |     +--| (67)
+                               |  |                    |  |     |  |  +--Orexana_ultima
+                               |  |                    |  |     |  +--| (100)
+                               |  |                    |  |     |     +--Orexana_lemoinei
+                               |  |                    |  |  +--| (36)
+                               |  |                    |  |  |  +--Microxeromagna_lowei
+                               |  |                    |  +--| (75)
+                               |  |                    |     |     +--Xerocrassa_jimenensis
+                               |  |                    |     |  +--| (87)
+                               |  |                    |     |  |  +--Xerotricha_conspurcata
+                               |  |                    |     +--| (83)
+                               |  |                    |        +--Xerotricha_apicina
+                               |  |                 +--| (87)
+                               |  |                 |  |                    +--Trochoidea_trochoides
+                               |  |                 |  |                 +--| (93)
+                               |  |                 |  |                 |  |        +--Xerocrassa_geyeri
+                               |  |                 |  |                 |  |     +--| (100)
+                               |  |                 |  |                 |  |     |  +--Xerocrassa_turolensis
+                               |  |                 |  |                 |  |  +--| (80)
+                               |  |                 |  |                 |  |  |  +--Xerocrassa_roblesi
+                               |  |                 |  |                 |  +--| (75)
+                               |  |                 |  |                 |     +--Xeroplexa_olisippensis
+                               |  |                 |  |              +--| (89)
+                               |  |                 |  |              |  |  +--Xeropicta_derbentina
+                               |  |                 |  |              |  +--| (95)
+                               |  |                 |  |              |     +--Xeropicta_candaharica
+                               |  |                 |  |           +--| (89)
+                               |  |                 |  |           |  +--Xerolenta_obvia
+                               |  |                 |  |        +--| (89)
+                               |  |                 |  |        |  +--Xerocrassa_derogata
+                               |  |                 |  |     +--| (76)
+                               |  |                 |  |     |  |        +--Xerocrassa_cisternasi
+                               |  |                 |  |     |  |     +--| (87)
+                               |  |                 |  |     |  |     |  |  +--Xerocrassa_ebusitana
+                               |  |                 |  |     |  |     |  +--| (83)
+                               |  |                 |  |     |  |     |     +--Xerocrassa_molinae
+                               |  |                 |  |     |  |  +--| (94)
+                               |  |                 |  |     |  |  |  |     +--Xerocrassa_claudinae
+                               |  |                 |  |     |  |  |  |  +--| (100)
+                               |  |                 |  |     |  |  |  |  |  +--Xerocrassa_nyeli
+                               |  |                 |  |     |  |  |  +--| (100)
+                               |  |                 |  |     |  |  |     +--Xerocrassa_homeyeri
+                               |  |                 |  |     |  +--| (99)
+                               |  |                 |  |     |     |  +--Xerocrassa_frater
+                               |  |                 |  |     |     +--| (99)
+                               |  |                 |  |     |        +--Xerocrassa_newka
+                               |  |                 |  |  +--| (89)
+                               |  |                 |  |  |  |     +--Xerocrassa_barceloi
+                               |  |                 |  |  |  |  +--| (88)
+                               |  |                 |  |  |  |  |  |  +--Xerocrassa_penchinati
+                               |  |                 |  |  |  |  |  +--| (88)
+                               |  |                 |  |  |  |  |     +--Xeromunda_durieui
+                               |  |                 |  |  |  +--| (78)
+                               |  |                 |  |  |     |  +--Xerocrassa_grata
+                               |  |                 |  |  |     +--| (99)
+                               |  |                 |  |  |        +--Xerocrassa_subrogata
+                               |  |                 |  +--| (72)
+                               |  |                 |     |     +--Xerocrassa_chiae
+                               |  |                 |     |  +--| (100)
+                               |  |                 |     |  |  +--Xerocrassa_montserratensis
+                               |  |                 |     +--| (94)
+                               |  |                 |        +--Xerocrassa_ripacurcica
+                               |  |              +--| (63)
+                               |  |              |  |           +--Helicopsis_filimargo
+                               |  |              |  |        +--| (87)
+                               |  |              |  |        |  |  +--Helicopsis_striata
+                               |  |              |  |        |  +--| (98)
+                               |  |              |  |        |     |  +--Helicopsis_austriaca
+                               |  |              |  |        |     +--| (100)
+                               |  |              |  |        |        +--Helicopsis_hungarica
+                               |  |              |  |     +--| (71)
+                               |  |              |  |     |  +--Helicopsis_lunulata
+                               |  |              |  |  +--| (96)
+                               |  |              |  |  |  +--Xeropicta_krynickii
+                               |  |              |  +--| (55)
+                               |  |              |     |              +--Trochoidea_elegans
+                               |  |              |     |           +--| (100)
+                               |  |              |     |           |  +--Trochoidea_spratti
+                               |  |              |     |        +--| (96)
+                               |  |              |     |        |  |  +--Trochoidea_pyramidata
+                               |  |              |     |        |  +--| (75)
+                               |  |              |     |        |     +--Cernuella_amanda
+                               |  |              |     |     +--| (79)
+                               |  |              |     |     |  |  +--Xerocrassa_latastei
+                               |  |              |     |     |  +--| (100)
+                               |  |              |     |     |     +--Xerocrassa_latasteopsis
+                               |  |              |     |  +--| (90)
+                               |  |              |     |  |  +--Xerocrassa_cretica
+                               |  |              |     +--| (70)
+                               |  |              |        |                 +--Xerocrassa_amphiconus
+                               |  |              |        |              +--| (50)
+                               |  |              |        |              |  +--Xerocrassa_heraklea
+                               |  |              |        |           +--| (79)
+                               |  |              |        |           |  +--Xerocrassa_kydonia
+                               |  |              |        |        +--| (94)
+                               |  |              |        |        |  |        +--Xerocrassa_franciscoi
+                               |  |              |        |        |  |     +--| (80)
+                               |  |              |        |        |  |     |  +--Xerocrassa_mesostena
+                               |  |              |        |        |  |  +--| (76)
+                               |  |              |        |        |  |  |  +--Xerocrassa_siderensis
+                               |  |              |        |        |  +--| (72)
+                               |  |              |        |        |     +--Xerocrassa_rhithymna
+                               |  |              |        |     +--| (100)
+                               |  |              |        |     |  +--Xerocrassa_lasithiensis
+                               |  |              |        |  +--| (94)
+                               |  |              |        |  |  +--Xerocrassa_meda
+                               |  |              |        +--| (87)
+                               |  |              |           |     +--Xerocrassa_grabusana
+                               |  |              |           |  +--| (100)
+                               |  |              |           |  |  +--Xerocrassa_subvariegata
+                               |  |              |           +--| (88)
+                               |  |              |              +--Xerotricha_madritensis
+                               |  |           +--| (64)
+                               |  |           |  |                    +--Cernuella_cisalpina
+                               |  |           |  |                 +--| (99)
+                               |  |           |  |                 |  |  +--Cernuella_virgata
+                               |  |           |  |                 |  +--| (99)
+                               |  |           |  |                 |     +--Cernuella_aginnica
+                               |  |           |  |              +--| (100)
+                               |  |           |  |              |  +--Cernuella_neglecta
+                               |  |           |  |           +--| (99)
+                               |  |           |  |           |  +--Cernuella_caruanae
+                               |  |           |  |        +--| (88)
+                               |  |           |  |        |  |  +--Xeroplana_doumeti
+                               |  |           |  |        |  +--| (100)
+                               |  |           |  |        |     |  +--Xeroplana_enica
+                               |  |           |  |        |     +--| (100)
+                               |  |           |  |        |        +--Xeroplana_idia
+                               |  |           |  |     +--| (88)
+                               |  |           |  |     |  |        +--Cernuellopsis_ghisottii
+                               |  |           |  |     |  |     +--| (97)
+                               |  |           |  |     |  |     |  +--Sabessebia_zitanica
+                               |  |           |  |     |  |  +--| (69)
+                               |  |           |  |     |  |  |  +--Candidula_codia
+                               |  |           |  |     |  +--| (84)
+                               |  |           |  |     |     +--Xerosecta_contermina
+                               |  |           |  |  +--| (86)
+                               |  |           |  |  |  +--Xerosecta_dohrni
+                               |  |           |  +--| (82)
+                               |  |           |     |     +--Xerosecta_adolfi
+                               |  |           |     |  +--| (79)
+                               |  |           |     |  |  |  +--Xerosecta_promissa
+                               |  |           |     |  |  +--| (89)
+                               |  |           |     |  |     +--Xerosecta_reboudiana
+                               |  |           |     +--| (94)
+                               |  |           |        |     +--Xerosecta_arigonis
+                               |  |           |        |  +--| (100)
+                               |  |           |        |  |  +--Xerosecta_cespitum
+                               |  |           |        +--| (91)
+                               |  |           |           +--Xerosecta_explanata
+                               |  |        +--| (69)
+                               |  |        |  |     +--Xerogyra_fiorii
+                               |  |        |  |  +--| (98)
+                               |  |        |  |  |  +--Xerogyra_grovesiana
+                               |  |        |  +--| (100)
+                               |  |        |     |  +--Xerogyra_spadae
+                               |  |        |     +--| (100)
+                               |  |        |        +--Xerogyra_hallgassi
+                               |  |     +--| (89)
+                               |  |     |  |  +--Candidula_cavannae
+                               |  |     |  +--| (100)
+                               |  |     |     |     +--Candidula_conglomeratica
+                               |  |     |     |  +--| (74)
+                               |  |     |     |  |  +--Candidula_unifasciata
+                               |  |     |     +--| (100)
+                               |  |     |        +--Candidula_rugosiuscula
+                               |  |  +--| (96)
+                               |  |  |  +--Plentuisa_vendia
+                               |  +--| (95)
+                               |     +--Ponentina_revelata
+                      +--------| (98)
+                      |        |  +--Plebecula_giramica
+                      |        +--| (96)
+                      |           +--Plebecula_nitidiuscula
++---------------------| (100)
+|                     +------Aplysia_punctata
+|
++-----------------------------------------------Notoacmea_elongata
+|
++-----------------------------------------------------------Mytilus_trossulus
+
+
+Consensus tree in newick format: 
+
+(((((((((Actinella_lentiginosa:0.0593468149,Actinella_fausta:0.0909733809)99:0.0112090511,Actinella_armitageana:0.0612700460)100:0.0282668952,(((Geomitra_coronula:0.0685463609,Geomitra_watsoni:0.0250204146)100:0.0368936414,Helicomela_punctulata:0.0868597017)74:0.0209537050,Pseudocampylaea_portosanctanae:0.1021260701)60:0.0076982978)58:0.0100578675,((((Cochlicella_acuta:0.1580189094,(Cochlicella_barbara:0.0070274728,Cochlicella_conoidea:0.0007858005)100:0.0645151115)100:0.1076004328,Monilearia_monilifera:0.1127227687)91:0.0516887425,Obelus_despreauxii:0.1025839131)100:0.0874105052,((((((((Callina_bulverii:0.0026202364,Callina_rotula:0.0062947472)100:0.0238953348,Hystricella_bicarinata:0.0314034473)63:0.0164678501,Testudodiscula_testudinalis:0.0510240636)58:0.0143480428,((Wollastonaria_klausgrohi:0.0000021536,Wollastonaria_oxytropis:0.0056219290)100:0.0143792468,Wollastonaria_leacockiana:0.0212292093)75:0.0013290661)59:0.0130114976,(Hystricella_echinulata:0.0438563226,Wollastonaria_jessicae:0.0216910848)44:0.0000026038)71:0.0065348822,Wollastonaria_turricula:0.0228234181)89:0.0205097477,Lemniscia_michaudi:0.0308502153)98:0.0287272869,(((((Caseolus_hartungi:0.0186363445,Caseolus_innominatus:0.0214606561)100:0.0826059114,((Discula_attrita:0.0274596698,(Discula_calcigena:0.0004993940,Discula_pulvinata:0.0005004698)100:0.0190156402)49:0.0071877556,(Discula_discina:0.0135517452,Discula_tabellata:0.0133762639)100:0.0041778391)50:0.0072146121)83:0.0297446474,Discula_tectiformis:0.0299665477)82:0.0114497719,(Spirorbula_obtecta:0.1185454724,Steenbergia_paupercula:0.1196020534)96:0.0449394951)73:0.0190255897,Disculella_madeirensis:0.0525633520)73:0.0168166532)96:0.0139408460)57:0.0240544048)55:0.0087035044,(Domunculifex_littorinella:0.0812011233,Robertcameronia_juliformis:0.0795769277)85:0.0268354152)47:0.0053054874,(((((((((((Backeljaia_camporroblensis:0.0647085394,Backeljaia_najerensis:0.0344313556)100:0.0232689955,Backeljaia_corbellai:0.0678528928)100:0.0478821356,(((Backeljaia_gigaxii:0.1439927264,((Helicella_iberica:0.0803178212,Helicella_ordunensis:0.0339894224)65:0.0062658117,(Helicella_itala:0.0643410689,Helicella_orzai:0.0250384668)52:0.0153515172)96:0.0500239436)79:0.0112312987,(((Xeroplexa_arrabidensis:0.0412936276,Xeroplexa_ponsulensis:0.0501873817)100:0.0130840731,(((Xeroplexa_belemensis:0.0245137121,Xeroplexa_coudensis:0.0114470850)99:0.0186573582,Xeroplexa_intersecta:0.0377181585)99:0.0095088248,Xeroplexa_scabiosula:0.0499690672)100:0.0064717489)100:0.0178394292,Xeroplexa_setubalensis:0.0650218571)100:0.0391565535)80:0.0270601547,((Xerotricha_gonzalezi:0.0569703013,Xerotricha_vatonniana:0.1927933730)76:0.0151613353,(Zarateana_arganica:0.1026386532,Zarateana_rocandioi:0.0564079605)100:0.0780483308)51:0.0183550708)23:0.0043389357)80:0.0099415641,(((Helicella_stiparum:0.0788735333,(Orexana_ultima:0.0633302461,Orexana_lemoinei:0.0767145531)100:0.0126349898)67:0.0287157999,Microxeromagna_lowei:0.0843302952)36:0.0104893767,((Xerocrassa_jimenensis:0.1747331487,Xerotricha_conspurcata:0.0703137041)87:0.0166808924,Xerotricha_apicina:0.0794378467)83:0.0414752640)75:0.0047519318)87:0.0199303931,(((((((Trochoidea_trochoides:0.2380033045,(((Xerocrassa_geyeri:0.0538923069,Xerocrassa_turolensis:0.0293281356)100:0.0530891604,Xerocrassa_roblesi:0.0664783874)80:0.0334863650,Xeroplexa_olisippensis:0.4702991812)75:0.0301700255)93:0.0356487539,(Xeropicta_derbentina:0.0246842860,Xeropicta_candaharica:0.2745548996)95:0.1710776666)89:0.1160596814,Xerolenta_obvia:0.0806252437)89:0.3948317455,Xerocrassa_derogata:0.0000027127)89:0.1564837015,(((Xerocrassa_cisternasi:0.0740857746,(Xerocrassa_ebusitana:0.0057509625,Xerocrassa_molinae:0.0174093107)83:0.0203433081)87:0.0655050447,((Xerocrassa_claudinae:0.0175391490,Xerocrassa_nyeli:0.0444364073)100:0.0059420751,Xerocrassa_homeyeri:0.0099878587)100:0.1377960787)94:0.0210215475,(Xerocrassa_frater:0.0051167668,Xerocrassa_newka:0.0095165152)99:0.0669025515)99:0.0444399395)76:0.0085718921,((Xerocrassa_barceloi:0.0331830923,(Xerocrassa_penchinati:0.0333050667,Xeromunda_durieui:0.1276212918)88:0.0494220012)88:0.0173394557,(Xerocrassa_grata:0.0316243007,Xerocrassa_subrogata:0.0000020763)99:0.0438343893)78:0.0224127003)89:0.0388151756,((Xerocrassa_chiae:0.0759027688,Xerocrassa_montserratensis:0.0458434502)100:0.0338894577,Xerocrassa_ripacurcica:0.0749832830)94:0.0545684052)72:0.0132006561)87:0.0180637906,((((Helicopsis_filimargo:0.0765841973,(Helicopsis_striata:0.0150237349,(Helicopsis_austriaca:0.0178673864,Helicopsis_hungarica:0.0319506111)100:0.0126847030)98:0.0237860156)87:0.0168312144,Helicopsis_lunulata:0.0683638672)71:0.0168730300,Xeropicta_krynickii:0.2202142890)96:0.0728691009,(((((Trochoidea_elegans:0.0832836095,Trochoidea_spratti:0.1227821781)100:0.0750963495,(Trochoidea_pyramidata:0.0766334053,Cernuella_amanda:0.1531109661)75:0.0210639519)96:0.0465103168,(Xerocrassa_latastei:0.0846789427,Xerocrassa_latasteopsis:0.0887702255)100:0.0677287308)79:0.0064074245,Xerocrassa_cretica:0.1079276168)90:0.0150977369,((((((Xerocrassa_amphiconus:0.0314484821,Xerocrassa_heraklea:0.0319456219)50:0.0001551209,Xerocrassa_kydonia:0.0221879813)79:0.0028449167,(((Xerocrassa_franciscoi:0.0405350082,Xerocrassa_mesostena:0.0302930824)80:0.0033850592,Xerocrassa_siderensis:0.0353781289)76:0.0054360767,Xerocrassa_rhithymna:0.0276427445)72:0.0012143535)94:0.0221123742,Xerocrassa_lasithiensis:0.0361279270)100:0.0514649038,Xerocrassa_meda:0.0545662390)94:0.0123307667,((Xerocrassa_grabusana:0.0223975463,Xerocrassa_subvariegata:0.0186333632)100:0.0291963564,Xerotricha_madritensis:0.1237312636)88:0.0333259976)87:0.0242372526)70:0.0182443157)55:0.0056250480)63:0.0139161132,(((((((Cernuella_cisalpina:0.0236828047,(Cernuella_virgata:0.0135089307,Cernuella_aginnica:0.0160859594)99:0.0074264798)99:0.0081668456,Cernuella_neglecta:0.0243014995)100:0.0161665167,Cernuella_caruanae:0.0726386306)99:0.0152759329,(Xeroplana_doumeti:0.0011016490,(Xeroplana_enica:0.0062637974,Xeroplana_idia:0.0160693364)100:0.0038669109)100:0.0987307619)88:0.0181952319,(((Cernuellopsis_ghisottii:0.0603960793,Sabessebia_zitanica:0.0868506110)97:0.0147285487,Candidula_codia:0.0873177963)69:0.0058343654,Xerosecta_contermina:0.0656218057)84:0.0107548991)88:0.0229196728,Xerosecta_dohrni:0.0998581796)86:0.0150861857,((Xerosecta_adolfi:0.0036251183,(Xerosecta_promissa:0.0052961434,Xerosecta_reboudiana:0.0313828637)89:0.0095069670)79:0.0143132440,((Xerosecta_arigonis:0.0107271741,Xerosecta_cespitum:0.0018046897)100:0.0913448821,Xerosecta_explanata:0.0259988970)91:0.0197062462)94:0.0835969425)82:0.0225898054)64:0.0051558657,((Xerogyra_fiorii:0.0154828156,Xerogyra_grovesiana:0.0429221429)98:0.0084025021,(Xerogyra_spadae:0.0322761404,Xerogyra_hallgassi:0.0405148109)100:0.0075700597)100:0.0774352551)69:0.0200314910,(Candidula_cavannae:0.0666468351,((Candidula_conglomeratica:0.0583429526,Candidula_unifasciata:0.0026334011)74:0.0026111274,Candidula_rugosiuscula:0.0073208376)100:0.0697478477)100:0.0360077458)89:0.0464418087,Plentuisa_vendia:0.2180028647)96:0.0896280409,Ponentina_revelata:0.2214283093)95:0.0884261269)53:0.0189930332,(Plebecula_giramica:0.0185584408,Plebecula_nitidiuscula:0.0286019817)96:0.0221534752)98:1.5004737825,Aplysia_punctata:1.3032423576)100:3.7236792278,Notoacmea_elongata:8.1563158274,Mytilus_trossulus:9.9999984452);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 18:56:28 2026
+Total CPU time used: 265.658961 seconds (0h:4m:25s)
+Total wall-clock time used: 270.1152029 seconds (0h:4m:30s)
+

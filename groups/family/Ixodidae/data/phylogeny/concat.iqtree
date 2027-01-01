@@ -1,0 +1,1595 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 357 taxa with 8 partitions and 7923 total sites (64.7914% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	150	346	326	284	32	32	12S.fasta
+   2	DNA	231	435	407	294	67	67	16S.fasta
+   3	DNA	75	1799	653	218	1191	1191	18S.fasta
+   4	DNA	68	2213	722	340	1210	1210	28S.fasta
+   5	DNA	292	1434	985	627	616	616	COI.fasta
+   6	DNA	32	315	186	108	153	153	COII.fasta
+   7	DNA	26	628	448	312	181	181	CYTB.fasta
+   8	DNA	150	753	753	738	1	1	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: K3Pu+F+R5:12S.fasta,TVM+F+R7:16S.fasta,TIM3+R4:18S.fasta,TIM2+F+I+R2:28S.fasta,GTR+F+I+R8:COI.fasta,TIM+F+I+G4:COII.fasta,TIM+F+G4:CYTB.fasta,GTR+F+G4:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  K3Pu+F+R5        -16163.004   32354.007 + 3.05e-314   32355.276 + 3.23e-314   32407.857 + 1.48e-323
+   2  TVM+F+R7         -25631.186   51302.373 + 3.05e-314   51304.402 + 3.23e-314   51383.880 + 1.48e-323
+   3  TIM3+R4           -9850.092   19720.184 + 3.05e-314   19720.307 + 3.23e-314   19775.134 + 1.48e-323
+   4  TIM2+F+I+R2      -10628.069   21276.137 + 3.05e-314   21276.237 + 3.23e-314   21333.158 + 1.48e-323
+   5  GTR+F+I+R8       -60769.998  121587.996 + 3.05e-314  121588.848 + 3.23e-314  121714.434 + 1.48e-323
+   6  TIM+F+I+G4        -3104.967    6227.933 + 3.05e-314    6228.523 + 3.23e-314    6261.706 + 1.48e-323
+   7  TIM+F+G4          -7311.183   14638.365 + 3.05e-314   14638.598 + 3.23e-314   14673.906 + 1.48e-323
+   8  GTR+F+G4         -35411.334   70842.668 + 3.05e-314   70842.965 + 3.23e-314   70888.909 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  K3Pu+F+R5      1.5950  K3Pu{3.98866,1.98675}+F{0.4103,0.0888346,0.135387,0.365478}+R5{0.473671,0.110957,0.247161,0.58257,0.154607,1.64021,0.0925137,3.7682,0.032047,6.28003}
+   2  TVM+F+R7       1.4660  TVM{1.89848,6.57102,4.65671,1.61407}+F{0.390894,0.0856849,0.15257,0.370851}+R7{0.353183,0.0355915,0.231802,0.152975,0.0885536,0.441239,0.106109,0.880072,0.0729277,1.69347,0.0714304,3.26157,0.0759949,6.09301}
+   3  TIM3+F+R4      0.0902  TIM3{0.780883,1.56984,2.33745}+F{0.251875,0.229196,0.2687,0.250229}+R4{0.687811,0.251009,0.256842,1.627,0.0541357,6.86914,0.00121137,31.044}
+   4  TIM2+F+I+R2    0.2133  TIM2{1.22764,1.42183,1.69943}+F{0.250511,0.244889,0.267834,0.236766}+I{0.000102946}+R2{0.989976,0.924886,0.00992616,8.50123}
+   5  GTR+F+I+R8     2.4947  GTR{1.75937,8.66521,5.42775,2.6677,42.7325}+F{0.298503,0.174798,0.153866,0.372833}+I{0.287212}+R8{0.257114,0.0303142,0.0903761,0.197237,0.0671369,0.495698,0.090044,0.916693,0.0687661,1.61043,0.0485279,2.83133,0.0646822,5.16579,0.0261402,10.5692}
+   6  TIM+F+I+G4     1.2768  TIM{5.73613,4.9749,16.3483}+F{0.29756,0.211858,0.197101,0.293481}+I{0.261636}+G4{0.440958}
+   7  TIM+F+G4       1.6037  TIM{4.23131,4.02896,10.6186}+F{0.269554,0.212074,0.198307,0.320064}+G4{0.511187}
+   8  GTR+F+G4       1.4772  GTR{0.895766,1.45314,1.36667,0.633102,1.93102}+F{0.187913,0.280353,0.343444,0.188291}+G4{2.35912}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+
+**NOTE**: Consensus tree has higher likelihood than ML tree found! Please use consensus tree below.
+Log-likelihood of the tree: -168505.3345 (s.e. 3699.4108)
+Unconstrained log-likelihood (without tree): -45796.5734
+Number of free parameters (#branches + #model parameters): 818
+Akaike information criterion (AIC) score: 338646.6690
+Corrected Akaike information criterion (AICc) score: 338835.2788
+Bayesian information criterion (BIC) score: 344354.2846
+
+Marginal log-likelihood of the tree: -181027.8467
+Marginal Akaike information criterion (mAIC) score: 363691.6933
+
+Total tree length (sum of branch lengths): 24.1438
+Sum of internal branch lengths: 6.9720 (28.8768% of tree length)
+
+WARNING: 3 near-zero internal branches (<0.0001) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Anyphops_barbertonensis' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                                              +--Amblyomma_americanum
+                                                           +--| (76)
+                                                           |  +----Amblyomma_tapirellum
+                                                        +--| (93)
+                                                        |  +--Amblyomma_imitator
+                                                     +--| (96)
+                                                     |  +--Amblyomma_oblongoguttatum
+                                                  +--| (97)
+                                                  |  +--Amblyomma_cajennense
+                                               +--| (100)
+                                               |  +--Amblyomma_pecarium
+                                            +--| (69)
+                                            |  |            +--Amblyomma_auricularium
+                                            |  |         +--| (91)
+                                            |  |         |  +--Amblyomma_inornatum
+                                            |  |      +--| (91)
+                                            |  |      |  +--Amblyomma_parvum
+                                            |  |   +--| (100)
+                                            |  |   |  +--Amblyomma_pseudoparvum
+                                            |  +---| (100)
+                                            |      +--Amblyomma_pseudoconcolor
+                                         +--| (99)
+                                         |  |                                   +--Amblyomma_antillorum
+                                         |  |                                +--| (100)
+                                         |  |                                |  +--Amblyomma_quadricavum
+                                         |  |                             +--| (100)
+                                         |  |                             |  +--Amblyomma_albopictum
+                                         |  |                          +--| (48)
+                                         |  |                          |  |     +--Amblyomma_humerale
+                                         |  |                          |  |  +--| (100)
+                                         |  |                          |  |  |  +--Amblyomma_sabanerae
+                                         |  |                          |  +--| (93)
+                                         |  |                          |     |  +--Amblyomma_cruciferum
+                                         |  |                          |     +--| (97)
+                                         |  |                          |        +--Amblyomma_torrei
+                                         |  |                       +--| (63)
+                                         |  |                       |  |     +--Amblyomma_dissimile
+                                         |  |                       |  |  +--| (100)
+                                         |  |                       |  |  |  |  +--Amblyomma_rotundatum
+                                         |  |                       |  |  |  +--| (93)
+                                         |  |                       |  |  |     +--Amblyomma_scutatum
+                                         |  |                       |  +--| (83)
+                                         |  |                       |     +---Amblyomma_argentinae
+                                         |  |                    +--| (81)
+                                         |  |                    |  |  +-----Amblyomma_crassum
+                                         |  |                    |  +--| (74)
+                                         |  |                    |     |     +--Amblyomma_extraoculatum
+                                         |  |                    |     |  +--| (94)
+                                         |  |                    |     |  |  +--Amblyomma_multipunctum
+                                         |  |                    |     +--| (92)
+                                         |  |                    |        +---Amblyomma_compressum
+                                         |  |                 +--| (57)
+                                         |  |                 |  +--Amblyomma_pilosum
+                                         |  |              +--| (53)
+                                         |  |              |  |                 +--Amblyomma_astrion
+                                         |  |              |  |              +--| (100)
+                                         |  |              |  |              |  +--Amblyomma_cohaerens
+                                         |  |              |  |           +--| (100)
+                                         |  |              |  |           |  |  +--Amblyomma_variegatum
+                                         |  |              |  |           |  +--| (100)
+                                         |  |              |  |           |     +--Amblyomma_pomposum
+                                         |  |              |  |        +--| (100)
+                                         |  |              |  |        |  |        +--Amblyomma_gemma
+                                         |  |              |  |        |  |     +--| (100)
+                                         |  |              |  |        |  |     |  +--Amblyomma_hebraeum
+                                         |  |              |  |        |  |  +--| (100)
+                                         |  |              |  |        |  |  |  +--Amblyomma_eburneum
+                                         |  |              |  |        |  +--| (100)
+                                         |  |              |  |        |     +--Amblyomma_lepidum
+                                         |  |              |  |     +--| (100)
+                                         |  |              |  |     |  +--Amblyomma_tholloni
+                                         |  |              |  |  +--| (100)
+                                         |  |              |  |  |  |  +--Amblyomma_sparsum
+                                         |  |              |  |  |  +--| (100)
+                                         |  |              |  |  |     +--Amblyomma_marmoreum
+                                         |  |              |  +--| (90)
+                                         |  |              |     |           +--Amblyomma_rhinocerotis
+                                         |  |              |     |        +--| (85)
+                                         |  |              |     |        |  +--Amblyomma_clypeolatum
+                                         |  |              |     |     +--| (77)
+                                         |  |              |     |     |  |  +--Amblyomma_integrum
+                                         |  |              |     |     |  +--| (85)
+                                         |  |              |     |     |     |  +--Amblyomma_testudinarium
+                                         |  |              |     |     |     +--| (100)
+                                         |  |              |     |     |        +--Amblyomma_pattoni
+                                         |  |              |     |  +--| (27)
+                                         |  |              |     |  |  |     +----Amblyomma_exornatum
+                                         |  |              |     |  |  |  +--| (65)
+                                         |  |              |     |  |  |  |  +--Amblyomma_javanense
+                                         |  |              |     |  |  +--| (63)
+                                         |  |              |     |  |     |        +--Amblyomma_gervaisi
+                                         |  |              |     |  |     |     +--| (99)
+                                         |  |              |     |  |     |     |  +---Amblyomma_cordiferum
+                                         |  |              |     |  |     |  +--| (100)
+                                         |  |              |     |  |     |  |  +---Amblyomma_varanense
+                                         |  |              |     |  |     +--| (100)
+                                         |  |              |     |  |        +--Amblyomma_helvolum
+                                         |  |              |     +--| (92)
+                                         |  |              |        +---Amblyomma_geoemydae
+                                         |  |           +--| (90)
+                                         |  |           |  +--Amblyomma_tuberculatum
+                                         |  |        +--| (93)
+                                         |  |        |  |              +--Amblyomma_calcaratum
+                                         |  |        |  |           +--| (100)
+                                         |  |        |  |           |  |  +--Amblyomma_coelebs
+                                         |  |        |  |           |  +--| (100)
+                                         |  |        |  |           |     +--Amblyomma_dubitatum
+                                         |  |        |  |        +--| (99)
+                                         |  |        |  |        |  +--Amblyomma_nodosum
+                                         |  |        |  |     +--| (99)
+                                         |  |        |  |     |  +--Amblyomma_pacae
+                                         |  |        |  |  +--| (95)
+                                         |  |        |  |  |  +-----Amblyomma_goeldii
+                                         |  |        |  +--| (89)
+                                         |  |        |     +--Amblyomma_fuscum
+                                         |  |     +--| (57)
+                                         |  |     |  +---Amblyomma_scalpturatum
+                                         |  |  +--| (68)
+                                         |  |  |  |           +---Amblyomma_aureolatum
+                                         |  |  |  |        +--| (100)
+                                         |  |  |  |        |  +---Amblyomma_ovale
+                                         |  |  |  |     +--| (94)
+                                         |  |  |  |     |  |     +--Amblyomma_geayi
+                                         |  |  |  |     |  |  +--| (100)
+                                         |  |  |  |     |  |  |  +--Amblyomma_longirostre
+                                         |  |  |  |     |  +--| (100)
+                                         |  |  |  |     |     +---Amblyomma_parkeri
+                                         |  |  |  |  +--| (74)
+                                         |  |  |  |  |  +---Amblyomma_varium
+                                         |  |  |  +--| (63)
+                                         |  |  |     |        +--Amblyomma_darwini
+                                         |  |  |     |     +--| (98)
+                                         |  |  |     |     |  +--Amblyomma_williamsi
+                                         |  |  |     |  +--| (68)
+                                         |  |  |     |  |  |  +--Amblyomma_naponense
+                                         |  |  |     |  |  +--| (91)
+                                         |  |  |     |  |     +----Amblyomma_sylvaticum
+                                         |  |  |     +--| (54)
+                                         |  |  |        |     +--Amblyomma_brasiliense
+                                         |  |  |        |  +--| (97)
+                                         |  |  |        |  |  +--Amblyomma_incisum
+                                         |  |  |        +--| (76)
+                                         |  |  |           |  +-------Amblyomma_fimbriatum
+                                         |  |  |           +--| (94)
+                                         |  |  |              +---------Amblyomma_latum
+                                         |  +--| (68)
+                                         |     |    +--Amblyomma_maculatum
+                                         |     +----| (100)
+                                         |          |           +--Amblyomma_neumanni
+                                         |          |     +-----| (100)
+                                         |          |     |     +--Amblyomma_parvitarsum
+                                         |          |  +--| (96)
+                                         |          |  |  +--Amblyomma_tigrinum
+                                         |          +--| (100)
+                                         |             +--Amblyomma_triste
+                                      +--| (100)
+                                      |  |           +--Amblyomma_glauerti
+                                      |  |     +-----| (100)
+                                      |  |     |     +**Amblyomma_vikirri
+                                      |  |  +--| (100)
+                                      |  |  |  +--Amblyomma_triguttatum
+                                      |  +--| (99)
+                                      |     +--Amblyomma_limbatum
+                                   +--| (74)
+                                   |  |                          +--Dermacentor_albipictus
+                                   |  |                       +--| (100)
+                                   |  |                       |  +---------Dermacentor_variabilis
+                                   |  |                    +--| (100)
+                                   |  |                    |  +--Dermacentor_nitens
+                                   |  |                 +--| (84)
+                                   |  |                 |  |  +--Dermacentor_andersoni
+                                   |  |                 |  +--| (86)
+                                   |  |                 |     |  +--Dermacentor_occidentalis
+                                   |  |                 |     +--| (86)
+                                   |  |                 |        +--Dermacentor_parumapertus
+                                   |  |              +--| (99)
+                                   |  |              |  |  +--Dermacentor_halli
+                                   |  |              |  +--| (95)
+                                   |  |              |     +--Dermacentor_hunteri
+                                   |  |           +--| (99)
+                                   |  |           |  +--Dermacentor_imitans
+                                   |  |        +--| (97)
+                                   |  |        |  |                 +--Dermacentor_marginatus
+                                   |  |        |  |              +--| (100)
+                                   |  |        |  |              |  |        +--Dermacentor_nuttalli
+                                   |  |        |  |              |  |     +--| (100)
+                                   |  |        |  |              |  |     |  +--Dermacentor_silvarum
+                                   |  |        |  |              |  |  +--| (100)
+                                   |  |        |  |              |  |  |  +--Dermacentor_sinicus
+                                   |  |        |  |              |  +--| (100)
+                                   |  |        |  |              |     +--Dermacentor_everestianus
+                                   |  |        |  |           +--| (72)
+                                   |  |        |  |           |  +--Dermacentor_niveus
+                                   |  |        |  |        +--| (71)
+                                   |  |        |  |        |  +--Dermacentor_raskemensis
+                                   |  |        |  |     +--| (100)
+                                   |  |        |  |     |  |  +--Dermacentor_montanus
+                                   |  |        |  |     |  +--| (100)
+                                   |  |        |  |     |     +**Dermacentor_pavlovskyi
+                                   |  |        |  |  +--| (100)
+                                   |  |        |  |  |  +--Dermacentor_reticulatus
+                                   |  |        |  +--| (95)
+                                   |  |        |     |     +--Dermacentor_atrosignatus
+                                   |  |        |     |  +--| (100)
+                                   |  |        |     |  |  |     +----Dermacentor_auratus
+                                   |  |        |     |  |  |  +--| (100)
+                                   |  |        |     |  |  |  |  +--Dermacentor_taiwanensis
+                                   |  |        |     |  |  +--| (100)
+                                   |  |        |     |  |     +--Dermacentor_steini
+                                   |  |        |     +--| (95)
+                                   |  |        |        +--Dermacentor_compactus
+                                   |  |     +--| (100)
+                                   |  |     |  +----Dermacentor_rhinocerinus
+                                   |  |  +--| (100)
+                                   |  |  |  |                    +--Hyalomma_aegyptium
+                                   |  |  |  |                 +--| (97)
+                                   |  |  |  |                 |  |  +--Hyalomma_dromedarii
+                                   |  |  |  |                 |  +--| (100)
+                                   |  |  |  |                 |     +--Hyalomma_erythraeum
+                                   |  |  |  |              +--| (91)
+                                   |  |  |  |              |  |     +--Hyalomma_hussaini
+                                   |  |  |  |              |  |  +--| (100)
+                                   |  |  |  |              |  |  |  +--Hyalomma_kumari
+                                   |  |  |  |              |  +--| (99)
+                                   |  |  |  |              |     |           +--Hyalomma_truncatum
+                                   |  |  |  |              |     |        +--| (100)
+                                   |  |  |  |              |     |        |  +--Hyalomma_nitidum
+                                   |  |  |  |              |     |     +--| (100)
+                                   |  |  |  |              |     |     |  +--Hyalomma_albiparmatum
+                                   |  |  |  |              |     |  +--| (100)
+                                   |  |  |  |              |     |  |  +--Hyalomma_turanicum
+                                   |  |  |  |              |     +--| (100)
+                                   |  |  |  |              |        +--Hyalomma_lusitanicum
+                                   |  |  |  |           +--| (97)
+                                   |  |  |  |           |  |     +--Hyalomma_impeltatum
+                                   |  |  |  |           |  |  +--| (99)
+                                   |  |  |  |           |  |  |  +--Hyalomma_punt
+                                   |  |  |  |           |  +--| (93)
+                                   |  |  |  |           |     +----Hyalomma_schulzei
+                                   |  |  |  |        +--| (92)
+                                   |  |  |  |        |  |  +--Hyalomma_arabica
+                                   |  |  |  |        |  +--| (91)
+                                   |  |  |  |        |     +--Hyalomma_rhipicephaloides
+                                   |  |  |  |     +--| (100)
+                                   |  |  |  |     |  +----Rhipicentor_bicornis
+                                   |  |  |  |  +--| (85)
+                                   |  |  |  |  |  |  +--Nosomma_monstrosum
+                                   |  |  |  |  |  +--| (100)
+                                   |  |  |  |  |     +-----Rhipicentor_nuttalli
+                                   |  |  |  +--| (96)
+                                   |  |  |     |                       +--Rhipicephalus_annulatus
+                                   |  |  |     |                    +--| (100)
+                                   |  |  |     |                    |  |  +--Rhipicephalus_microplus
+                                   |  |  |     |                    |  +--| (100)
+                                   |  |  |     |                    |     +--Haemaphysalis_minuta
+                                   |  |  |     |                 +--| (100)
+                                   |  |  |     |                 |  |     +--Haemaphysalis_cornigera
+                                   |  |  |     |                 |  |  +--| (89)
+                                   |  |  |     |                 |  |  |  +--Haemaphysalis_turturis
+                                   |  |  |     |                 |  +--| (100)
+                                   |  |  |     |                 |     +--Haemaphysalis_aculeata
+                                   |  |  |     |              +--| (97)
+                                   |  |  |     |              |  +--Rhipicephalus_decoloratus
+                                   |  |  |     |           +--| (97)
+                                   |  |  |     |           |  +--Rhipicephalus_kohlsi
+                                   |  |  |     |        +--| (99)
+                                   |  |  |     |        |  +--Rhipicephalus_geigyi
+                                   |  |  |     |     +--| (100)
+                                   |  |  |     |     |  |     +--Rhipicephalus_bursa
+                                   |  |  |     |     |  |  +--| (100)
+                                   |  |  |     |     |  |  |  +--Rhipicephalus_glabroscutatum
+                                   |  |  |     |     |  +--| (98)
+                                   |  |  |     |     |     |     +--Rhipicephalus_duttoni
+                                   |  |  |     |     |     |  +--| (97)
+                                   |  |  |     |     |     |  |  |  +--Rhipicephalus_kochi
+                                   |  |  |     |     |     |  |  +--| (96)
+                                   |  |  |     |     |     |  |     |  +--Rhipicephalus_pravus
+                                   |  |  |     |     |     |  |     +--| (100)
+                                   |  |  |     |     |     |  |        |  +--Rhipicephalus_punctatus
+                                   |  |  |     |     |     |  |        +--| (100)
+                                   |  |  |     |     |     |  |           +**Rhipicephalus_warburtoni
+                                   |  |  |     |     |     +--| (98)
+                                   |  |  |     |     |        +--Rhipicephalus_exophthalmos
+                                   |  |  |     |  +--| (97)
+                                   |  |  |     |  |  |        +--Rhipicephalus_appendiculatus
+                                   |  |  |     |  |  |     +--| (100)
+                                   |  |  |     |  |  |     |  |  +--Rhipicephalus_zambeziensis
+                                   |  |  |     |  |  |     |  +--| (94)
+                                   |  |  |     |  |  |     |     +--Rhipicephalus_carnivoralis
+                                   |  |  |     |  |  |  +--| (100)
+                                   |  |  |     |  |  |  |  +--Rhipicephalus_muehlensi
+                                   |  |  |     |  |  +--| (96)
+                                   |  |  |     |  |     |     +--Rhipicephalus_maculatus
+                                   |  |  |     |  |     |  +--| (99)
+                                   |  |  |     |  |     |  |  +--Rhipicephalus_pulchellus
+                                   |  |  |     |  |     +--| (100)
+                                   |  |  |     |  |        +--Rhipicephalus_sculptus
+                                   |  |  |     +--| (100)
+                                   |  |  |        |                    +--Rhipicephalus_bergeoni
+                                   |  |  |        |                 +**| (70)
+                                   |  |  |        |                 |  +--Rhipicephalus_capensis
+                                   |  |  |        |              +--| (93)
+                                   |  |  |        |              |  |  +--Rhipicephalus_lunulatus
+                                   |  |  |        |              |  +--| (74)
+                                   |  |  |        |              |     +--Rhipicephalus_longiceps
+                                   |  |  |        |           +--| (95)
+                                   |  |  |        |           |  |  +--Rhipicephalus_compositus
+                                   |  |  |        |           |  +--| (95)
+                                   |  |  |        |           |     |           +--Rhipicephalus_muhsamae
+                                   |  |  |        |           |     |        +--| (100)
+                                   |  |  |        |           |     |        |  +--Hyalomma_impressum
+                                   |  |  |        |           |     |     +--| (86)
+                                   |  |  |        |           |     |     |  |     +--Rhipicephalus_praetextatus
+                                   |  |  |        |           |     |     |  |  +--| (99)
+                                   |  |  |        |           |     |     |  |  |  +--Rhipicephalus_simus
+                                   |  |  |        |           |     |     |  +--| (100)
+                                   |  |  |        |           |     |     |     +--Rhipicephalus_simpsoni
+                                   |  |  |        |           |     |  +--| (94)
+                                   |  |  |        |           |     |  |  |     +--Rhipicephalus_gertrudae
+                                   |  |  |        |           |     |  |  |  +--| (100)
+                                   |  |  |        |           |     |  |  |  |  +**Rhipicephalus_follis
+                                   |  |  |        |           |     |  |  +--| (85)
+                                   |  |  |        |           |     |  |     +--Rhipicephalus_jeanneli
+                                   |  |  |        |           |     +--| (81)
+                                   |  |  |        |           |        +--Rhipicephalus_zumpti
+                                   |  |  |        |        +--| (94)
+                                   |  |  |        |        |  |  +--Rhipicephalus_senegalensis
+                                   |  |  |        |        |  +--| (100)
+                                   |  |  |        |        |     +--Rhipicephalus_longus
+                                   |  |  |        |     +--| (66)
+                                   |  |  |        |     |  |  +--Rhipicephalus_haemaphysaloides
+                                   |  |  |        |     |  +--| (66)
+                                   |  |  |        |     |     +--Rhipicephalus_complanatus
+                                   |  |  |        |  +--| (92)
+                                   |  |  |        |  |  |              +--Rhipicephalus_camicasi
+                                   |  |  |        |  |  |           +--| (100)
+                                   |  |  |        |  |  |           |  +--Rhipicephalus_leporis
+                                   |  |  |        |  |  |        +--| (100)
+                                   |  |  |        |  |  |        |  +--Rhipicephalus_guilhoni
+                                   |  |  |        |  |  |     +--| (99)
+                                   |  |  |        |  |  |     |  +--Rhipicephalus_sulcatus
+                                   |  |  |        |  |  |  +--| (96)
+                                   |  |  |        |  |  |  |  +--Rhipicephalus_sanguineus
+                                   |  |  |        |  |  +--| (99)
+                                   |  |  |        |  |     |     +--Rhipicephalus_pumilio
+                                   |  |  |        |  |     |  +--| (100)
+                                   |  |  |        |  |     |  |  +--Rhipicephalus_rossicus
+                                   |  |  |        |  |     +--| (96)
+                                   |  |  |        |  |        |  +--Rhipicephalus_pusillus
+                                   |  |  |        |  |        +--| (96)
+                                   |  |  |        |  |           +--Rhipicephalus_turanicus
+                                   |  |  |        +--| (86)
+                                   |  |  |           +----Margaropus_winthemi
+                                   |  +--| (92)
+                                   |     +------Amblyomma_nitidum
+                                +--| (72)
+                                |  |     +--Bothriocroton_concolor
+                                |  |  +--| (100)
+                                |  |  |  |        +----Bothriocroton_glebopalma
+                                |  |  |  |     +--| (100)
+                                |  |  |  |     |  +--Bothriocroton_undatum
+                                |  |  |  |  +--| (99)
+                                |  |  |  |  |  +---Bothriocroton_auruginans
+                                |  |  |  +--| (100)
+                                |  |  |     +--Bothriocroton_hydrosauri
+                                |  +--| (90)
+                                |     +--Amblyomma_sphenodonti
+                             +--| (86)
+                             |  |                                            +--Haemaphysalis_doenitzi
+                             |  |                                         +--| (100)
+                             |  |                                         |  +--Haemaphysalis_phasiana
+                             |  |                                      +--| (97)
+                             |  |                                      |  +--Haemaphysalis_petrogalis
+                             |  |                                   +--| (100)
+                             |  |                                   |  +--Haemaphysalis_bancrofti
+                             |  |                                +--| (85)
+                             |  |                                |  +--Haemaphysalis_lagostrophi
+                             |  |                             +--| (84)
+                             |  |                             |  +--Haemaphysalis_hoodi
+                             |  |                          +--| (100)
+                             |  |                          |  |  +--Haemaphysalis_humerosa
+                             |  |                          |  +--| (83)
+                             |  |                          |     +--Haemaphysalis_aciculifer
+                             |  |                       +--| (1)
+                             |  |                       |  |  +--Haemaphysalis_longicornis
+                             |  |                       |  +--| (98)
+                             |  |                       |     |  +--Haemaphysalis_hystricis
+                             |  |                       |     +--| (100)
+                             |  |                       |        +--Haemaphysalis_nadchatrami
+                             |  |                    +--| (22)
+                             |  |                    |  |        +--Haemaphysalis_obesa
+                             |  |                    |  |     +--| (100)
+                             |  |                    |  |     |  +--Haemaphysalis_shimoga
+                             |  |                    |  |  +--| (34)
+                             |  |                    |  |  |  +--Haemaphysalis_spinigera
+                             |  |                    |  +--| (27)
+                             |  |                    |     |  +--Haemaphysalis_pentalagi
+                             |  |                    |     +--| (54)
+                             |  |                    |        +--Haemaphysalis_yeni
+                             |  |                 +--| (92)
+                             |  |                 |  |                 +--Haemaphysalis_bispinosa
+                             |  |                 |  |              +--| (100)
+                             |  |                 |  |              |  +--Haemaphysalis_cuspidata
+                             |  |                 |  |           +--| (97)
+                             |  |                 |  |           |  +--Haemaphysalis_lagrangei
+                             |  |                 |  |        +--| (96)
+                             |  |                 |  |        |  +--Haemaphysalis_mageshimaensis
+                             |  |                 |  |     +--| (94)
+                             |  |                 |  |     |  +--Haemaphysalis_semermis
+                             |  |                 |  |  +--| (75)
+                             |  |                 |  |  |  +---Haemaphysalis_canestrinii
+                             |  |                 |  +--| (77)
+                             |  |                 |     +--Haemaphysalis_intermedia
+                             |  |              +--| (34)
+                             |  |              |  |     +--Haemaphysalis_elongata
+                             |  |              |  |  +--| (100)
+                             |  |              |  |  |  +--Haemaphysalis_lemuris
+                             |  |              |  +--| (35)
+                             |  |              |     +----Haemaphysalis_kopetdaghica
+                             |  |           +--| (94)
+                             |  |           |  |           +--Haemaphysalis_elliptica
+                             |  |           |  |        +--| (100)
+                             |  |           |  |        |  +--Haemaphysalis_muhsamae
+                             |  |           |  |     +--| (100)
+                             |  |           |  |     |  +--Haemaphysalis_leachi
+                             |  |           |  |  +--| (47)
+                             |  |           |  |  |  +--Haemaphysalis_adleri
+                             |  |           |  +--| (43)
+                             |  |           |     |  +--Haemaphysalis_spinulosa
+                             |  |           |     +--| (98)
+                             |  |           |        |  +--Haemaphysalis_sulcata
+                             |  |           |        +--| (99)
+                             |  |           |           +--Haemaphysalis_kashmirensis
+                             |  |        +--| (95)
+                             |  |        |  |        +--Haemaphysalis_flava
+                             |  |        |  |     +--| (100)
+                             |  |        |  |     |  +--Haemaphysalis_megaspinosa
+                             |  |        |  |  +--| (100)
+                             |  |        |  |  |  |     +**Haemaphysalis_aborensis
+                             |  |        |  |  |  |  +--| (100)
+                             |  |        |  |  |  |  |  +--Haemaphysalis_formosensis
+                             |  |        |  |  |  +--| (100)
+                             |  |        |  |  |     +--Haemaphysalis_concinna
+                             |  |        |  +--| (100)
+                             |  |        |     |  +--Haemaphysalis_juxtakochi
+                             |  |        |     +--| (100)
+                             |  |        |        +--Haemaphysalis_leporispalustris
+                             |  |     +--| (92)
+                             |  |     |  |          +---Haemaphysalis_indica
+                             |  |     |  |     +----| (100)
+                             |  |     |  |     |    +--Haemaphysalis_montgomeryi
+                             |  |     |  |  +--| (100)
+                             |  |     |  |  |  |     +--Haemaphysalis_punctata
+                             |  |     |  |  |  |  +--| (100)
+                             |  |     |  |  |  |  |  +--Haemaphysalis_chordeilis
+                             |  |     |  |  |  +--| (100)
+                             |  |     |  |  |     +--Haemaphysalis_cornupunctata
+                             |  |     |  +--| (100)
+                             |  |     |     +-----Haemaphysalis_qinghaiensis
+                             |  |  +--| (96)
+                             |  |  |  |                 +--Haemaphysalis_inermis
+                             |  |  |  |              +--| (100)
+                             |  |  |  |              |  |  +--Haemaphysalis_kitaokai
+                             |  |  |  |              |  +--| (100)
+                             |  |  |  |              |     +--Haemaphysalis_colasbelcouri
+                             |  |  |  |           +--| (92)
+                             |  |  |  |           |  |  +--Haemaphysalis_danieli
+                             |  |  |  |           |  +--| (95)
+                             |  |  |  |           |     +--Haemaphysalis_tibetensis
+                             |  |  |  |        +--| (95)
+                             |  |  |  |        |  +----Haemaphysalis_parva
+                             |  |  |  |     +--| (81)
+                             |  |  |  |     |  +--Haemaphysalis_wellingtoni
+                             |  |  |  |  +--| (78)
+                             |  |  |  |  |  |  +--Haemaphysalis_asiatica
+                             |  |  |  |  |  +--| (83)
+                             |  |  |  |  |     |  +--Haemaphysalis_campanulata
+                             |  |  |  |  |     +--| (100)
+                             |  |  |  |  |        +**Haemaphysalis_verticalis
+                             |  |  |  +--| (95)
+                             |  |  |     +--Haemaphysalis_hispanica
+                             |  +--| (92)
+                             |     +--Amblyomma_elaphense
+                          +--| (100)
+                          |  +---------Amblyomma_transversale
+                       +--| (89)
+                       |  |                +----Ixodes_anatis
+                       |  +----------------| (100)
+                       |                   |     +--Ixodes_dendrolagi
+                       |                   |  +--| (94)
+                       |                   |  |  +--Ixodes_trichosuri
+                       |                   +--| (98)
+                       |                      +--Ixodes_hirsti
+                 +-----| (99)
+                 |     |                                                     +-----------Ixodes_acutitarsus
+                 |     |                                                  +--| (100)
+                 |     |                                                  |  +--Ixodes_boliviensis
+                 |     |                                               +--| (98)
+                 |     |                                               |  +---Ixodes_fecialis
+                 |     |                                            +--| (99)
+                 |     |                                            |  +--Ixodes_tanuki
+                 |     |                                         +--| (98)
+                 |     |                                         |  |  +--Ixodes_monospinosus
+                 |     |                                         |  +--| (98)
+                 |     |                                         |     +--Ixodes_nuttallianus
+                 |     |                                      +--| (93)
+                 |     |                                      |  |     +--Ixodes_ventalloi
+                 |     |                                      |  |  +--| (100)
+                 |     |                                      |  |  |  +--Ixodes_festai
+                 |     |                                      |  +--| (100)
+                 |     |                                      |     +--Ixodes_eldaricus
+                 |     |                                   +--| (52)
+                 |     |                                   |  +--Ixodes_gibbosus
+                 |     |                                +--| (48)
+                 |     |                                |  +---Ixodes_persulcatus
+                 |     |                             +--| (64)
+                 |     |                             |  |  +**Ixodes_asanumai
+                 |     |                             |  +--| (96)
+                 |     |                             |     +--Ixodes_sinensis
+                 |     |                          +--| (49)
+                 |     |                          |  +--Ixodes_nipponensis
+                 |     |                       +--| (100)
+                 |     |                       |  +--Ixodes_pavlovskyi
+                 |     |                    +--| (92)
+                 |     |                    |  +--Ixodes_ricinus
+                 |     |                 +--| (81)
+                 |     |                 |  |     +--Ixodes_acuminatus
+                 |     |                 |  |  +--| (100)
+                 |     |                 |  |  |  +--Ixodes_redikorzevi
+                 |     |                 |  +--| (74)
+                 |     |                 |     +--Ixodes_laguri
+                 |     |              +--| (73)
+                 |     |              |  |           +--Ixodes_affinis
+                 |     |              |  |        +--| (100)
+                 |     |              |  |        |  +--Ixodes_aragaoi
+                 |     |              |  |     +--| (100)
+                 |     |              |  |     |  +--Ixodes_pararicinus
+                 |     |              |  |  +--| (98)
+                 |     |              |  |  |  +--Ixodes_fuscipes
+                 |     |              |  +--| (70)
+                 |     |              |     |        +--Ixodes_jellisoni
+                 |     |              |     |     +--| (96)
+                 |     |              |     |     |  +--Ixodes_spinipalpis
+                 |     |              |     |  +--| (92)
+                 |     |              |     |  |  |  +--Ixodes_pacificus
+                 |     |              |     |  |  +--| (97)
+                 |     |              |     |  |     +----Ixodes_scapularis
+                 |     |              |     +--| (77)
+                 |     |              |        |        +--Ixodes_kazakstani
+                 |     |              |        |     +--| (100)
+                 |     |              |        |     |  +--Ixodes_kashimiricus
+                 |     |              |        |  +--| (100)
+                 |     |              |        |  |  +--Ixodes_apronophorus
+                 |     |              |        +--| (94)
+                 |     |              |           +--Ixodes_muris
+                 |     |           +--| (96)
+                 |     |           |  |  +--Ixodes_tovari
+                 |     |           |  +--| (91)
+                 |     |           |     |  +--Ixodes_minor
+                 |     |           |     +--| (100)
+                 |     |           |        +--Ixodes_dentatus
+                 |     |        +--| (99)
+                 |     |        |  +------Ixodes_granulatus
+                 |     |     +--| (82)
+                 |     |     |  |                 +--Ixodes_arboricola
+                 |     |     |  |              +--| (100)
+                 |     |     |  |              |  +--Ixodes_lividus
+                 |     |     |  |           +--| (100)
+                 |     |     |  |           |  |  +--Ixodes_canisuga
+                 |     |     |  |           |  +--| (100)
+                 |     |     |  |           |     +--Ixodes_crenulatus
+                 |     |     |  |        +--| (98)
+                 |     |     |  |        |  |  +--Ixodes_simplex
+                 |     |     |  |        |  +--| (100)
+                 |     |     |  |        |     +--Ixodes_vespertilionis
+                 |     |     |  |     +--| (96)
+                 |     |     |  |     |  +--Ixodes_chilensis
+                 |     |     |  |  +--| (96)
+                 |     |     |  |  |  |           +--Ixodes_banksi
+                 |     |     |  |  |  |        +--| (99)
+                 |     |     |  |  |  |        |  +--Ixodes_cookei
+                 |     |     |  |  |  |     +--| (100)
+                 |     |     |  |  |  |     |  |  +--Ixodes_sculptus
+                 |     |     |  |  |  |     |  +--| (97)
+                 |     |     |  |  |  |     |     |     +--Ixodes_dampfi
+                 |     |     |  |  |  |     |     |  +--| (43)
+                 |     |     |  |  |  |     |     |  |  +--Ixodes_woodi
+                 |     |     |  |  |  |     |     +--| (44)
+                 |     |     |  |  |  |     |        +--Ixodes_kingi
+                 |     |     |  |  |  |  +--| (98)
+                 |     |     |  |  |  |  |  |        +--Ixodes_hexagonus
+                 |     |     |  |  |  |  |  |     +--| (60)
+                 |     |     |  |  |  |  |  |     |  +----Ixodes_soricis
+                 |     |     |  |  |  |  |  |  +--| (75)
+                 |     |     |  |  |  |  |  |  |  +--Ixodes_kaiseri
+                 |     |     |  |  |  |  |  +--| (60)
+                 |     |     |  |  |  |  |     |  +--Ixodes_gregsoni
+                 |     |     |  |  |  |  |     +--| (100)
+                 |     |     |  |  |  |  |        +--Ixodes_rugosus
+                 |     |     |  |  |  +--| (100)
+                 |     |     |  |  |     +--Ixodes_angustus
+                 |     |     |  +--| (78)
+                 |     |     |     |  +--Ixodes_marxi
+                 |     |     |     +--| (95)
+                 |     |     |        +--Ixodes_rugicollis
+                 |     |  +--| (100)
+                 |     |  |  |                                +--Ixodes_brunneus
+                 |     |  |  |                             +--| (76)
+                 |     |  |  |                             |  |  +--Ixodes_frontalis
+                 |     |  |  |                             |  +--| (77)
+                 |     |  |  |                             |     +--Ixodes_turdus
+                 |     |  |  |                          +--| (84)
+                 |     |  |  |                          |  +--Ixodes_domerguei
+                 |     |  |  |                       +--| (100)
+                 |     |  |  |                       |  +--Ixodes_daveyi
+                 |     |  |  |                    +--| (98)
+                 |     |  |  |                    |  |  +--Ixodes_bakeri
+                 |     |  |  |                    |  +--| (100)
+                 |     |  |  |                    |     +--Ixodes_rhabdomysae
+                 |     |  |  |                 +--| (88)
+                 |     |  |  |                 |  |     +--Ixodes_corwini
+                 |     |  |  |                 |  |  +--| (77)
+                 |     |  |  |                 |  |  |  +--Ixodes_pilosus
+                 |     |  |  |                 |  +--| (100)
+                 |     |  |  |                 |     +---Ixodes_rubicundus
+                 |     |  |  |              +--| (91)
+                 |     |  |  |              |  +---Ixodes_lasallei
+                 |     |  |  |           +--| (98)
+                 |     |  |  |           |  |     +----Ixodes_aulacodi
+                 |     |  |  |           |  |  +--| (87)
+                 |     |  |  |           |  |  |  |        +--Ixodes_rasus
+                 |     |  |  |           |  |  |  |     +--| (100)
+                 |     |  |  |           |  |  |  |     |  +--Ixodes_rageaui
+                 |     |  |  |           |  |  |  |  +--| (87)
+                 |     |  |  |           |  |  |  |  |  +--Ixodes_ugandanus
+                 |     |  |  |           |  |  |  +--| (87)
+                 |     |  |  |           |  |  |     +--Ixodes_cumulatimpunctatus
+                 |     |  |  |           |  +--| (100)
+                 |     |  |  |           |     |  +---Ixodes_colasbelcouri
+                 |     |  |  |           |     +--| (100)
+                 |     |  |  |           |        +--Ixodes_lemuris
+                 |     |  |  |        +--| (95)
+                 |     |  |  |        |  |  +-----Ixodes_longiscutatus
+                 |     |  |  |        |  +--| (99)
+                 |     |  |  |        |     +-----Ixodes_trianguliceps
+                 |     |  |  |     +--| (93)
+                 |     |  |  |     |  |                 +--Ixodes_loricatus
+                 |     |  |  |     |  |              +--| (100)
+                 |     |  |  |     |  |              |  +--Ixodes_luciae
+                 |     |  |  |     |  |           +--| (100)
+                 |     |  |  |     |  |           |  +--Ixodes_schulzei
+                 |     |  |  |     |  |        +--| (100)
+                 |     |  |  |     |  |        |  +--Ixodes_amarali
+                 |     |  |  |     |  |     +--| (100)
+                 |     |  |  |     |  |     |  |           +--Ixodes_abrocomae
+                 |     |  |  |     |  |     |  |        +**| (96)
+                 |     |  |  |     |  |     |  |        |  +--Ixodes_stilesi
+                 |     |  |  |     |  |     |  |     +--| (97)
+                 |     |  |  |     |  |     |  |     |  +--Ixodes_sigelos
+                 |     |  |  |     |  |     |  |  +--| (99)
+                 |     |  |  |     |  |     |  |  |  +--Ixodes_nuttalli
+                 |     |  |  |     |  |     |  +--| (100)
+                 |     |  |  |     |  |     |     +--Ixodes_neuquenensis
+                 |     |  |  |     |  |  +--| (100)
+                 |     |  |  |     |  |  |  +--Ixodes_taglei
+                 |     |  |  |     |  +--| (99)
+                 |     |  |  |     |     +----Ixodes_columnae
+                 |     |  |  |  +--| (82)
+                 |     |  |  |  |  |     +----Ixodes_ovatus
+                 |     |  |  |  |  |  +--| (94)
+                 |     |  |  |  |  |  |  +----Ixodes_philipi
+                 |     |  |  |  |  +--| (84)
+                 |     |  |  |  |     |           +--Ixodes_auritulus
+                 |     |  |  |  |     |        +--| (100)
+                 |     |  |  |  |     |        |  +--Ixodes_downsi
+                 |     |  |  |  |     |     +--| (68)
+                 |     |  |  |  |     |     |  |  +--Ixodes_montoyanus
+                 |     |  |  |  |     |     |  +--| (100)
+                 |     |  |  |  |     |     |     +--Ixodes_tropicalis
+                 |     |  |  |  |     |  +--| (50)
+                 |     |  |  |  |     |  |  |  +--Ixodes_caledonicus
+                 |     |  |  |  |     |  |  +--| (85)
+                 |     |  |  |  |     |  |     +--Ixodes_kohlsi
+                 |     |  |  |  |     +--| (64)
+                 |     |  |  |  |        +--Ixodes_signatus
+                 |     |  |  +--| (22)
+                 |     |  |     +------Ixodes_kopsteini
+                 |     +--| (88)
+                 |        |        +---Ixodes_tasmani
+                 |        |     +--| (99)
+                 |        |     |  |           +--Ixodes_uriae
+                 |        |     |  |        +--| (100)
+                 |        |     |  |        |  |     +--Ixodes_holocyclus
+                 |        |     |  |        |  |  +--| (11)
+                 |        |     |  |        |  |  |  +--Ixodes_cornuatus
+                 |        |     |  |        |  +--| (100)
+                 |        |     |  |        |     +--Ixodes_myrmecobii
+                 |        |     |  |     +--| (100)
+                 |        |     |  |     |  +-------Ixodes_antechini
+                 |        |     |  |  +--| (99)
+                 |        |     |  |  |  +--Ixodes_andinus
+                 |        |     |  +--| (87)
+                 |        |     |     +----Ixodes_ornithorhynchi
+                 |        |  +**| (35)
+                 |        |  |  +----------------------Argas_persicus
+                 |        +--| (76)
+                 |           +---Ixodes_texanus
++----------------| (100)
+|                +---------------------------------------Nuttalliella_namaqua
+|
++----------Aphonopelma_hentzi
+|
++--------------------Anyphops_barbertonensis
+
+Tree in newick format:
+
+((((((((((((((((Amblyomma_americanum:0.0594480398,Amblyomma_tapirellum:0.0929958463)76:0.0143958398,Amblyomma_imitator:0.0335023976)93:0.0066161436,Amblyomma_oblongoguttatum:0.0553654737)96:0.0128660676,Amblyomma_cajennense:0.0517636043)97:0.0068968338,Amblyomma_pecarium:0.0689789866)100:0.0129045744,((((Amblyomma_auricularium:0.0302905385,Amblyomma_inornatum:0.0277161136)91:0.0063094210,Amblyomma_parvum:0.0387440609)91:0.0083751890,Amblyomma_pseudoparvum:0.0441491780)100:0.0124931483,Amblyomma_pseudoconcolor:0.0426127716)100:0.0763641357)69:0.0102054680,((((((((((((Amblyomma_antillorum:0.0261999314,Amblyomma_quadricavum:0.0191657066)100:0.0159405384,Amblyomma_albopictum:0.0346044636)100:0.0488858056,((Amblyomma_humerale:0.0348311083,Amblyomma_sabanerae:0.0249232222)100:0.0437115323,(Amblyomma_cruciferum:0.0310286209,Amblyomma_torrei:0.0581316357)97:0.0192325624)93:0.0117804022)48:0.0022658289,((Amblyomma_dissimile:0.0252767875,(Amblyomma_rotundatum:0.0366391130,Amblyomma_scutatum:0.0253960444)93:0.0042305681)100:0.0298860561,Amblyomma_argentinae:0.0846490998)83:0.0168012933)63:0.0020077897,(Amblyomma_crassum:0.1093942340,((Amblyomma_extraoculatum:0.0595392651,Amblyomma_multipunctum:0.0429273255)94:0.0076071182,Amblyomma_compressum:0.0880287525)92:0.0136840764)74:0.0039996954)81:0.0041971782,Amblyomma_pilosum:0.0706302193)57:0.0023375952,((((((Amblyomma_astrion:0.0220902411,Amblyomma_cohaerens:0.0115300644)100:0.0183865271,(Amblyomma_variegatum:0.0076095281,Amblyomma_pomposum:0.0144646489)100:0.0195233900)100:0.0091096459,(((Amblyomma_gemma:0.0286410258,Amblyomma_hebraeum:0.0417784829)100:0.0075810263,Amblyomma_eburneum:0.0224502701)100:0.0107055819,Amblyomma_lepidum:0.0456926064)100:0.0126918459)100:0.0156285528,Amblyomma_tholloni:0.0586957183)100:0.0077832242,(Amblyomma_sparsum:0.0076364147,Amblyomma_marmoreum:0.0179840613)100:0.0459882126)100:0.0131374036,((((Amblyomma_rhinocerotis:0.0632873532,Amblyomma_clypeolatum:0.0711319359)85:0.0089307074,(Amblyomma_integrum:0.0521095368,(Amblyomma_testudinarium:0.0004847919,Amblyomma_pattoni:0.0075085067)100:0.0365331522)85:0.0261510968)77:0.0226473641,((Amblyomma_exornatum:0.1070192375,Amblyomma_javanense:0.0589426565)65:0.0128457243,(((Amblyomma_gervaisi:0.0586680957,Amblyomma_cordiferum:0.0823533669)99:0.0066994086,Amblyomma_varanense:0.0833108892)100:0.0084735389,Amblyomma_helvolum:0.0643176294)100:0.0186348389)63:0.0029751561)27:0.0022057223,Amblyomma_geoemydae:0.0842306759)92:0.0072598857)90:0.0044473180)53:0.0015684246,Amblyomma_tuberculatum:0.0718004047)90:0.0061473087,(((((Amblyomma_calcaratum:0.0350791485,(Amblyomma_coelebs:0.0322232613,Amblyomma_dubitatum:0.0265151070)100:0.0209656406)100:0.0098726124,Amblyomma_nodosum:0.0508016177)99:0.0091911804,Amblyomma_pacae:0.0625972281)99:0.0119308964,Amblyomma_goeldii:0.1161727113)95:0.0113723900,Amblyomma_fuscum:0.0656043303)89:0.0019275242)93:0.0062513033,Amblyomma_scalpturatum:0.0836905090)57:0.0094060019,((((Amblyomma_aureolatum:0.0730390840,Amblyomma_ovale:0.0743860953)100:0.0117235605,((Amblyomma_geayi:0.0627158364,Amblyomma_longirostre:0.0568988198)100:0.0179056375,Amblyomma_parkeri:0.0792086607)100:0.0181910162)94:0.0122024647,Amblyomma_varium:0.0760016875)74:0.0080025675,(((Amblyomma_darwini:0.0232510146,Amblyomma_williamsi:0.0308493624)98:0.0251458213,(Amblyomma_naponense:0.0550258211,Amblyomma_sylvaticum:0.0985056223)91:0.0131300623)68:0.0167006040,((Amblyomma_brasiliense:0.0515404703,Amblyomma_incisum:0.0272832873)97:0.0270561900,(Amblyomma_fimbriatum:0.1613097868,Amblyomma_latum:0.1954558136)94:0.0174971256)76:0.0009473175)54:0.0042135137)63:0.0045333977)68:0.0053707258,(Amblyomma_maculatum:0.0061448915,(((Amblyomma_neumanni:0.0661632603,Amblyomma_parvitarsum:0.0321873137)100:0.1154650370,Amblyomma_tigrinum:0.0154563355)96:0.0062156798,Amblyomma_triste:0.0092765117)100:0.0685516533)100:0.0921658967)68:0.0023768107)99:0.0143605977,(((Amblyomma_glauerti:0.0601069747,Amblyomma_vikirri:0.0000027017)100:0.1100551151,Amblyomma_triguttatum:0.0234734220)100:0.0602974483,Amblyomma_limbatum:0.0399295383)99:0.0543341428)100:0.0383830573,(((((((((Dermacentor_albipictus:0.0035857329,Dermacentor_variabilis:0.1941848712)100:0.0461369420,Dermacentor_nitens:0.0130506138)100:0.0402717708,(Dermacentor_andersoni:0.0126260665,(Dermacentor_occidentalis:0.0165150793,Dermacentor_parumapertus:0.0166090111)86:0.0068622264)86:0.0077594210)84:0.0106588917,(Dermacentor_halli:0.0306659061,Dermacentor_hunteri:0.0287051118)95:0.0079837933)99:0.0133189634,Dermacentor_imitans:0.0269032984)99:0.0392805358,((((((Dermacentor_marginatus:0.0068029615,(((Dermacentor_nuttalli:0.0073771021,Dermacentor_silvarum:0.0006789540)100:0.0046274352,Dermacentor_sinicus:0.0081632375)100:0.0158243554,Dermacentor_everestianus:0.0322509538)100:0.0171837633)100:0.0102509767,Dermacentor_niveus:0.0108790382)72:0.0118212619,Dermacentor_raskemensis:0.0143674022)71:0.0037415275,(Dermacentor_montanus:0.0041514684,Dermacentor_pavlovskyi:0.0000027362)100:0.0129817775)100:0.0246909446,Dermacentor_reticulatus:0.0388124278)100:0.0122785312,((Dermacentor_atrosignatus:0.0346274622,((Dermacentor_auratus:0.0907966163,Dermacentor_taiwanensis:0.0368879943)100:0.0326907836,Dermacentor_steini:0.0296400032)100:0.0243523181)100:0.0463355972,Dermacentor_compactus:0.0701126111)95:0.0147247756)95:0.0042274499)97:0.0178827261,Dermacentor_rhinocerinus:0.1071081379)100:0.0389904761,(((((((Hyalomma_aegyptium:0.0498151750,(Hyalomma_dromedarii:0.0338636815,Hyalomma_erythraeum:0.0223998816)100:0.0288397927)97:0.0199266003,((Hyalomma_hussaini:0.0205354388,Hyalomma_kumari:0.0549854981)100:0.0338553330,((((Hyalomma_truncatum:0.0048363366,Hyalomma_nitidum:0.0036703090)100:0.0159049782,Hyalomma_albiparmatum:0.0357012783)100:0.0194960890,Hyalomma_turanicum:0.0537942241)100:0.0019210969,Hyalomma_lusitanicum:0.0267402287)100:0.0275320711)99:0.0187815131)91:0.0111744210,((Hyalomma_impeltatum:0.0363055046,Hyalomma_punt:0.0242325971)99:0.0104243975,Hyalomma_schulzei:0.0910062981)93:0.0390241458)97:0.0095429327,(Hyalomma_arabica:0.0220054325,Hyalomma_rhipicephaloides:0.0347903851)91:0.0111025664)92:0.0279867454,Rhipicentor_bicornis:0.0939767645)100:0.0140850947,(Nosomma_monstrosum:0.0687924405,Rhipicentor_nuttalli:0.1096033905)100:0.0313172365)85:0.0079269564,((((((((Rhipicephalus_annulatus:0.0187251128,(Rhipicephalus_microplus:0.0008703936,Haemaphysalis_minuta:0.0057469099)100:0.0309799442)100:0.0038209249,((Haemaphysalis_cornigera:0.0501907654,Haemaphysalis_turturis:0.0417838167)89:0.0040698461,Haemaphysalis_aculeata:0.0673638047)100:0.0448840956)100:0.0222079156,Rhipicephalus_decoloratus:0.0359592226)97:0.0027074898,Rhipicephalus_kohlsi:0.0359707803)97:0.0050559169,Rhipicephalus_geigyi:0.0355122801)99:0.0115685426,((Rhipicephalus_bursa:0.0238049974,Rhipicephalus_glabroscutatum:0.0183202450)100:0.0156551817,((Rhipicephalus_duttoni:0.0637027702,(Rhipicephalus_kochi:0.0445322367,(Rhipicephalus_pravus:0.0266271442,(Rhipicephalus_punctatus:0.0007973623,Rhipicephalus_warburtoni:0.0000010050)100:0.0136407439)100:0.0166175299)96:0.0018027680)97:0.0021060670,Rhipicephalus_exophthalmos:0.0531902497)98:0.0017514907)98:0.0063321325)100:0.0153081125,(((Rhipicephalus_appendiculatus:0.0228275952,(Rhipicephalus_zambeziensis:0.0139367113,Rhipicephalus_carnivoralis:0.0342757842)94:0.0029929910)100:0.0208669704,Rhipicephalus_muehlensi:0.0348529555)100:0.0098037750,((Rhipicephalus_maculatus:0.0264228081,Rhipicephalus_pulchellus:0.0380797903)99:0.0083772042,Rhipicephalus_sculptus:0.0616202325)100:0.0131499280)96:0.0056001138)97:0.0035864092,(((((((Rhipicephalus_bergeoni:0.0431876848,Rhipicephalus_capensis:0.0224301702)70:0.0000026140,(Rhipicephalus_lunulatus:0.0488123418,Rhipicephalus_longiceps:0.0436753326)74:0.0047101599)93:0.0048078478,(Rhipicephalus_compositus:0.0230805586,((((Rhipicephalus_muhsamae:0.0044070198,Hyalomma_impressum:0.0302880237)100:0.0160608852,((Rhipicephalus_praetextatus:0.0048988793,Rhipicephalus_simus:0.0075020380)99:0.0007282908,Rhipicephalus_simpsoni:0.0044821838)100:0.0074736455)86:0.0037713814,((Rhipicephalus_gertrudae:0.0033805546,Rhipicephalus_follis:0.0000020589)100:0.0222363970,Rhipicephalus_jeanneli:0.0239882188)85:0.0041601977)94:0.0028735822,Rhipicephalus_zumpti:0.0077475693)81:0.0001899443)95:0.0063508067)95:0.0063715554,(Rhipicephalus_senegalensis:0.0345048381,Rhipicephalus_longus:0.0225746936)100:0.0093100105)94:0.0025821263,(Rhipicephalus_haemaphysaloides:0.0345299560,Rhipicephalus_complanatus:0.0609538605)66:0.0125655468)66:0.0027997001,(((((Rhipicephalus_camicasi:0.0127322947,Rhipicephalus_leporis:0.0208163522)100:0.0068159706,Rhipicephalus_guilhoni:0.0047242400)100:0.0093467302,Rhipicephalus_sulcatus:0.0691515905)99:0.0040340911,Rhipicephalus_sanguineus:0.0247089988)96:0.0039734882,((Rhipicephalus_pumilio:0.0048744069,Rhipicephalus_rossicus:0.0071918435)100:0.0176457183,(Rhipicephalus_pusillus:0.0369056352,Rhipicephalus_turanicus:0.0262984946)96:0.0032979454)96:0.0058873982)99:0.0070036310)92:0.0121613157,Margaropus_winthemi:0.1054299124)86:0.0058564674)100:0.0346305493)96:0.0118940333)100:0.0421012994,Amblyomma_nitidum:0.1449513337)92:0.0116204667)74:0.0090860835,((Bothriocroton_concolor:0.0458784060,(((Bothriocroton_glebopalma:0.0907178299,Bothriocroton_undatum:0.0389076695)100:0.0198454713,Bothriocroton_auruginans:0.0830155047)99:0.0002914978,Bothriocroton_hydrosauri:0.0704991963)100:0.0135847538)100:0.0439311704,Amblyomma_sphenodonti:0.0673587178)90:0.0105164770)72:0.0042529975,(((((((((((((((Haemaphysalis_doenitzi:0.0106315114,Haemaphysalis_phasiana:0.0071462574)100:0.0176844212,Haemaphysalis_petrogalis:0.0498037855)97:0.0024514807,Haemaphysalis_bancrofti:0.0327450171)100:0.0081720673,Haemaphysalis_lagostrophi:0.0325168611)85:0.0060239033,Haemaphysalis_hoodi:0.0235503355)84:0.0030029310,(Haemaphysalis_humerosa:0.0525657984,Haemaphysalis_aciculifer:0.0210324131)83:0.0033825568)100:0.0145642787,(Haemaphysalis_longicornis:0.0462324157,(Haemaphysalis_hystricis:0.0143392012,Haemaphysalis_nadchatrami:0.0181286374)100:0.0236323275)98:0.0098104270)1:0.0022156521,(((Haemaphysalis_obesa:0.0431298341,Haemaphysalis_shimoga:0.0445116788)100:0.0364688558,Haemaphysalis_spinigera:0.0493958982)34:0.0136701951,(Haemaphysalis_pentalagi:0.0472871985,Haemaphysalis_yeni:0.0519735113)54:0.0168047574)27:0.0055703353)22:0.0035398184,((((((Haemaphysalis_bispinosa:0.0319780912,Haemaphysalis_cuspidata:0.0312684608)100:0.0523888095,Haemaphysalis_lagrangei:0.0224285895)97:0.0332731161,Haemaphysalis_mageshimaensis:0.0417661634)96:0.0430999866,Haemaphysalis_semermis:0.0286962883)94:0.0282124382,Haemaphysalis_canestrinii:0.0845795412)75:0.0244999755,Haemaphysalis_intermedia:0.0580754730)77:0.0251610791)92:0.0149390808,((Haemaphysalis_elongata:0.0330786055,Haemaphysalis_lemuris:0.0444936791)100:0.0272883723,Haemaphysalis_kopetdaghica:0.0971127284)35:0.0066376567)34:0.0031902431,((((Haemaphysalis_elliptica:0.0244653128,Haemaphysalis_muhsamae:0.0532387720)100:0.0197068840,Haemaphysalis_leachi:0.0361889354)100:0.0234925491,Haemaphysalis_adleri:0.0429478920)47:0.0168596225,(Haemaphysalis_spinulosa:0.0541086751,(Haemaphysalis_sulcata:0.0443185102,Haemaphysalis_kashmirensis:0.0361838852)99:0.0204557691)98:0.0076148995)43:0.0116101290)94:0.0130938020,(((Haemaphysalis_flava:0.0045849296,Haemaphysalis_megaspinosa:0.0077420601)100:0.0419177818,((Haemaphysalis_aborensis:0.0000029214,Haemaphysalis_formosensis:0.0036287539)100:0.0236209708,Haemaphysalis_concinna:0.0411739520)100:0.0061429464)100:0.0118440842,(Haemaphysalis_juxtakochi:0.0685161030,Haemaphysalis_leporispalustris:0.0542251106)100:0.0246293713)100:0.0077872871)95:0.0289878861,(((Haemaphysalis_indica:0.0769924711,Haemaphysalis_montgomeryi:0.0496081278)100:0.1045366104,((Haemaphysalis_punctata:0.0366978926,Haemaphysalis_chordeilis:0.0141589525)100:0.0372719883,Haemaphysalis_cornupunctata:0.0407930303)100:0.0219424307)100:0.0435064688,Haemaphysalis_qinghaiensis:0.1221996512)100:0.0665441697)92:0.0118381804,((((((Haemaphysalis_inermis:0.0299423683,(Haemaphysalis_kitaokai:0.0483640697,Haemaphysalis_colasbelcouri:0.0393528808)100:0.0113896001)100:0.0308447303,(Haemaphysalis_danieli:0.0495002942,Haemaphysalis_tibetensis:0.0496050504)95:0.0240987501)92:0.0035668466,Haemaphysalis_parva:0.0973783702)95:0.0105760607,Haemaphysalis_wellingtoni:0.0628140528)81:0.0092040383,(Haemaphysalis_asiatica:0.0584641694,(Haemaphysalis_campanulata:0.0046849409,Haemaphysalis_verticalis:0.0000023294)100:0.0718444314)83:0.0467559125)78:0.0119516383,Haemaphysalis_hispanica:0.0441819123)95:0.0294775485)96:0.0207744952,Amblyomma_elaphense:0.0494234151)92:0.0096403026)86:0.0152477834,Amblyomma_transversale:0.1871319220)100:0.0423938477,(Ixodes_anatis:0.1021611804,((Ixodes_dendrolagi:0.0717755321,Ixodes_trichosuri:0.0167717482)94:0.0065440869,Ixodes_hirsti:0.0335161032)98:0.0454113137)100:0.3158472829)89:0.0408132755,((((((((((((((((((Ixodes_acutitarsus:0.2336485091,Ixodes_boliviensis:0.0394272339)100:0.0493703424,Ixodes_fecialis:0.0831665031)98:0.0195695838,Ixodes_tanuki:0.0412260119)99:0.0348530389,(Ixodes_monospinosus:0.0708297009,Ixodes_nuttallianus:0.0604149108)98:0.0280821231)98:0.0144542517,((Ixodes_ventalloi:0.0166156374,Ixodes_festai:0.0116210369)100:0.0060186017,Ixodes_eldaricus:0.0059158448)100:0.0451645130)93:0.0143181053,Ixodes_gibbosus:0.0390250688)52:0.0048991191,Ixodes_persulcatus:0.0746421955)48:0.0160826643,(Ixodes_asanumai:0.0000026458,Ixodes_sinensis:0.0012952561)96:0.0175670464)64:0.0263526455,Ixodes_nipponensis:0.0231207375)49:0.0212117214,Ixodes_pavlovskyi:0.0230584728)100:0.0441782329,Ixodes_ricinus:0.0375891997)92:0.0235858910,((Ixodes_acuminatus:0.0033442019,Ixodes_redikorzevi:0.0009806837)100:0.0274501163,Ixodes_laguri:0.0230484080)74:0.0042891782)81:0.0112263185,((((Ixodes_affinis:0.0117088029,Ixodes_aragaoi:0.0370662753)100:0.0108201946,Ixodes_pararicinus:0.0111886283)100:0.0095626560,Ixodes_fuscipes:0.0468174676)98:0.0209021409,(((Ixodes_jellisoni:0.0475159901,Ixodes_spinipalpis:0.0248929258)96:0.0134601830,(Ixodes_pacificus:0.0336648477,Ixodes_scapularis:0.0946531950)97:0.0175471801)92:0.0198490268,(((Ixodes_kazakstani:0.0039157680,Ixodes_kashimiricus:0.0127359653)100:0.0314912781,Ixodes_apronophorus:0.0386251113)100:0.0151824563,Ixodes_muris:0.0320200533)94:0.0059850488)77:0.0089591613)70:0.0055843057)73:0.0037224216,(Ixodes_tovari:0.0310777849,(Ixodes_minor:0.0375414304,Ixodes_dentatus:0.0211853262)100:0.0096557421)91:0.0044801043)96:0.0277285333,Ixodes_granulatus:0.1349206462)99:0.0202967360,((((((Ixodes_arboricola:0.0338949842,Ixodes_lividus:0.0238640935)100:0.0052107524,(Ixodes_canisuga:0.0064092339,Ixodes_crenulatus:0.0075665891)100:0.0155718954)100:0.0188141275,(Ixodes_simplex:0.0585200017,Ixodes_vespertilionis:0.0493581577)100:0.0185763752)98:0.0226474323,Ixodes_chilensis:0.0401328757)96:0.0129849044,((((Ixodes_banksi:0.0212630229,Ixodes_cookei:0.0255456869)99:0.0095689821,(Ixodes_sculptus:0.0124093748,((Ixodes_dampfi:0.0239364442,Ixodes_woodi:0.0182337306)43:0.0150561873,Ixodes_kingi:0.0107245241)44:0.0016734005)97:0.0048454738)100:0.0249539754,(((Ixodes_hexagonus:0.0266322795,Ixodes_soricis:0.0951645638)60:0.0049282563,Ixodes_kaiseri:0.0420772151)75:0.0115548943,(Ixodes_gregsoni:0.0270823785,Ixodes_rugosus:0.0146405552)100:0.0274630137)60:0.0042828039)98:0.0049777033,Ixodes_angustus:0.0348648934)100:0.0125976885)96:0.0206569158,(Ixodes_marxi:0.0663598365,Ixodes_rugicollis:0.0675852148)95:0.0341220109)78:0.0046132271)82:0.0095570142,(((((((((((Ixodes_brunneus:0.0191595924,(Ixodes_frontalis:0.0198139721,Ixodes_turdus:0.0203444880)77:0.0062097991)76:0.0081953298,Ixodes_domerguei:0.0293738585)84:0.0065933263,Ixodes_daveyi:0.0324914848)100:0.0544120701,(Ixodes_bakeri:0.0185004657,Ixodes_rhabdomysae:0.0328321620)100:0.0435689149)98:0.0090489476,((Ixodes_corwini:0.0398040793,Ixodes_pilosus:0.0356510108)77:0.0009106670,Ixodes_rubicundus:0.0804732249)100:0.0320141172)88:0.0020009172,Ixodes_lasallei:0.0903646745)91:0.0110325558,((Ixodes_aulacodi:0.0920055640,(((Ixodes_rasus:0.0085758832,Ixodes_rageaui:0.0040984070)100:0.0673417118,Ixodes_ugandanus:0.0510378414)87:0.0038255959,Ixodes_cumulatimpunctatus:0.0638323727)87:0.0079409580)87:0.0110766609,(Ixodes_colasbelcouri:0.0852763672,Ixodes_lemuris:0.0528640600)100:0.0186977646)100:0.0283612188)98:0.0172606703,(Ixodes_longiscutatus:0.1099453406,Ixodes_trianguliceps:0.1232547078)99:0.0371200946)95:0.0053841783,((((((Ixodes_loricatus:0.0071901233,Ixodes_luciae:0.0400526193)100:0.0142375820,Ixodes_schulzei:0.0049899915)100:0.0100730330,Ixodes_amarali:0.0451672285)100:0.0136270819,((((Ixodes_abrocomae:0.0108950595,Ixodes_stilesi:0.0185532045)96:0.0000029126,Ixodes_sigelos:0.0476410337)97:0.0089194078,Ixodes_nuttalli:0.0242662443)99:0.0163699731,Ixodes_neuquenensis:0.0656371734)100:0.0214431336)100:0.0112354734,Ixodes_taglei:0.0463835277)100:0.0086501120,Ixodes_columnae:0.0948032391)99:0.0076882090)93:0.0057845223,((Ixodes_ovatus:0.1021435487,Ixodes_philipi:0.0942163375)94:0.0400178906,((((Ixodes_auritulus:0.0218980222,Ixodes_downsi:0.0002676375)100:0.0369022567,(Ixodes_montoyanus:0.0187975837,Ixodes_tropicalis:0.0319252003)100:0.0600783364)68:0.0049591146,(Ixodes_caledonicus:0.0612761542,Ixodes_kohlsi:0.0620164065)85:0.0188542382)50:0.0011157344,Ixodes_signatus:0.0503740793)64:0.0030909244)84:0.0092698644)82:0.0106479091,Ixodes_kopsteini:0.1398459973)22:0.0090575961)100:0.0518487459,(((Ixodes_tasmani:0.0855281721,((((Ixodes_uriae:0.0715775906,((Ixodes_holocyclus:0.0444911876,Ixodes_cornuatus:0.0497479365)11:0.0064975396,Ixodes_myrmecobii:0.0463685866)100:0.0172859513)100:0.0155009959,Ixodes_antechini:0.1611631236)100:0.0209498609,Ixodes_andinus:0.0435357966)99:0.0152046394,Ixodes_ornithorhynchi:0.1047627438)87:0.0171279697)99:0.0536633197,Argas_persicus:0.4227129577)35:0.0000028455,Ixodes_texanus:0.0799122442)76:0.0085465063)88:0.0279232499)99:0.1188922311,Nuttalliella_namaqua:0.7345332087)100:0.3143114137,Aphonopelma_hentzi:0.2135958302,Anyphops_barbertonensis:0.3819658977);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -168504.779272
+Robinson-Foulds distance between ML tree and consensus tree: 26
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                                              +--Amblyomma_americanum
+                                                           +--| (76)
+                                                           |  +----Amblyomma_tapirellum
+                                                        +--| (93)
+                                                        |  +--Amblyomma_imitator
+                                                     +--| (96)
+                                                     |  +--Amblyomma_oblongoguttatum
+                                                  +--| (97)
+                                                  |  +--Amblyomma_cajennense
+                                               +--| (100)
+                                               |  +--Amblyomma_pecarium
+                                            +--| (69)
+                                            |  |            +--Amblyomma_auricularium
+                                            |  |         +--| (91)
+                                            |  |         |  +--Amblyomma_inornatum
+                                            |  |      +--| (91)
+                                            |  |      |  +--Amblyomma_parvum
+                                            |  |   +--| (100)
+                                            |  |   |  +--Amblyomma_pseudoparvum
+                                            |  +---| (100)
+                                            |      +--Amblyomma_pseudoconcolor
+                                         +--| (99)
+                                         |  |                                   +--Amblyomma_antillorum
+                                         |  |                                +--| (100)
+                                         |  |                                |  +--Amblyomma_quadricavum
+                                         |  |                             +--| (100)
+                                         |  |                             |  +--Amblyomma_albopictum
+                                         |  |                          +--| (48)
+                                         |  |                          |  |     +--Amblyomma_humerale
+                                         |  |                          |  |  +--| (100)
+                                         |  |                          |  |  |  +--Amblyomma_sabanerae
+                                         |  |                          |  +--| (93)
+                                         |  |                          |     |  +--Amblyomma_cruciferum
+                                         |  |                          |     +--| (97)
+                                         |  |                          |        +--Amblyomma_torrei
+                                         |  |                       +--| (63)
+                                         |  |                       |  |     +--Amblyomma_dissimile
+                                         |  |                       |  |  +--| (100)
+                                         |  |                       |  |  |  |  +--Amblyomma_rotundatum
+                                         |  |                       |  |  |  +--| (93)
+                                         |  |                       |  |  |     +--Amblyomma_scutatum
+                                         |  |                       |  +--| (83)
+                                         |  |                       |     +---Amblyomma_argentinae
+                                         |  |                    +--| (81)
+                                         |  |                    |  |  +-----Amblyomma_crassum
+                                         |  |                    |  +--| (74)
+                                         |  |                    |     |     +--Amblyomma_extraoculatum
+                                         |  |                    |     |  +--| (94)
+                                         |  |                    |     |  |  +--Amblyomma_multipunctum
+                                         |  |                    |     +--| (92)
+                                         |  |                    |        +---Amblyomma_compressum
+                                         |  |                 +--| (57)
+                                         |  |                 |  +--Amblyomma_pilosum
+                                         |  |              +--| (53)
+                                         |  |              |  |                 +--Amblyomma_astrion
+                                         |  |              |  |              +--| (100)
+                                         |  |              |  |              |  +--Amblyomma_cohaerens
+                                         |  |              |  |           +--| (100)
+                                         |  |              |  |           |  |  +--Amblyomma_variegatum
+                                         |  |              |  |           |  +--| (100)
+                                         |  |              |  |           |     +--Amblyomma_pomposum
+                                         |  |              |  |        +--| (100)
+                                         |  |              |  |        |  |        +--Amblyomma_gemma
+                                         |  |              |  |        |  |     +--| (100)
+                                         |  |              |  |        |  |     |  +--Amblyomma_hebraeum
+                                         |  |              |  |        |  |  +--| (100)
+                                         |  |              |  |        |  |  |  +--Amblyomma_eburneum
+                                         |  |              |  |        |  +--| (100)
+                                         |  |              |  |        |     +--Amblyomma_lepidum
+                                         |  |              |  |     +--| (100)
+                                         |  |              |  |     |  +--Amblyomma_tholloni
+                                         |  |              |  |  +--| (100)
+                                         |  |              |  |  |  |  +--Amblyomma_sparsum
+                                         |  |              |  |  |  +--| (100)
+                                         |  |              |  |  |     +--Amblyomma_marmoreum
+                                         |  |              |  +--| (90)
+                                         |  |              |     |           +--Amblyomma_rhinocerotis
+                                         |  |              |     |        +--| (85)
+                                         |  |              |     |        |  +--Amblyomma_clypeolatum
+                                         |  |              |     |     +--| (77)
+                                         |  |              |     |     |  |  +--Amblyomma_integrum
+                                         |  |              |     |     |  +--| (85)
+                                         |  |              |     |     |     |  +--Amblyomma_testudinarium
+                                         |  |              |     |     |     +--| (100)
+                                         |  |              |     |     |        +--Amblyomma_pattoni
+                                         |  |              |     |  +--| (27)
+                                         |  |              |     |  |  |     +----Amblyomma_exornatum
+                                         |  |              |     |  |  |  +--| (65)
+                                         |  |              |     |  |  |  |  +--Amblyomma_javanense
+                                         |  |              |     |  |  +--| (63)
+                                         |  |              |     |  |     |        +--Amblyomma_gervaisi
+                                         |  |              |     |  |     |     +--| (99)
+                                         |  |              |     |  |     |     |  +---Amblyomma_cordiferum
+                                         |  |              |     |  |     |  +--| (100)
+                                         |  |              |     |  |     |  |  +---Amblyomma_varanense
+                                         |  |              |     |  |     +--| (100)
+                                         |  |              |     |  |        +--Amblyomma_helvolum
+                                         |  |              |     +--| (92)
+                                         |  |              |        +---Amblyomma_geoemydae
+                                         |  |           +--| (90)
+                                         |  |           |  +--Amblyomma_tuberculatum
+                                         |  |        +--| (93)
+                                         |  |        |  |              +--Amblyomma_calcaratum
+                                         |  |        |  |           +--| (100)
+                                         |  |        |  |           |  |  +--Amblyomma_coelebs
+                                         |  |        |  |           |  +--| (100)
+                                         |  |        |  |           |     +--Amblyomma_dubitatum
+                                         |  |        |  |        +--| (99)
+                                         |  |        |  |        |  +--Amblyomma_nodosum
+                                         |  |        |  |     +--| (99)
+                                         |  |        |  |     |  +--Amblyomma_pacae
+                                         |  |        |  |  +--| (95)
+                                         |  |        |  |  |  +-----Amblyomma_goeldii
+                                         |  |        |  +--| (89)
+                                         |  |        |     +--Amblyomma_fuscum
+                                         |  |     +--| (57)
+                                         |  |     |  +---Amblyomma_scalpturatum
+                                         |  |  +--| (68)
+                                         |  |  |  |           +---Amblyomma_aureolatum
+                                         |  |  |  |        +--| (100)
+                                         |  |  |  |        |  +---Amblyomma_ovale
+                                         |  |  |  |     +--| (94)
+                                         |  |  |  |     |  |     +--Amblyomma_geayi
+                                         |  |  |  |     |  |  +--| (100)
+                                         |  |  |  |     |  |  |  +--Amblyomma_longirostre
+                                         |  |  |  |     |  +--| (100)
+                                         |  |  |  |     |     +---Amblyomma_parkeri
+                                         |  |  |  |  +--| (74)
+                                         |  |  |  |  |  +---Amblyomma_varium
+                                         |  |  |  +--| (63)
+                                         |  |  |     |        +--Amblyomma_darwini
+                                         |  |  |     |     +--| (98)
+                                         |  |  |     |     |  +--Amblyomma_williamsi
+                                         |  |  |     |  +--| (68)
+                                         |  |  |     |  |  |  +--Amblyomma_naponense
+                                         |  |  |     |  |  +--| (91)
+                                         |  |  |     |  |     +----Amblyomma_sylvaticum
+                                         |  |  |     +--| (54)
+                                         |  |  |        |     +--Amblyomma_brasiliense
+                                         |  |  |        |  +--| (97)
+                                         |  |  |        |  |  +--Amblyomma_incisum
+                                         |  |  |        +--| (76)
+                                         |  |  |           |  +-------Amblyomma_fimbriatum
+                                         |  |  |           +--| (94)
+                                         |  |  |              +---------Amblyomma_latum
+                                         |  +--| (68)
+                                         |     |    +--Amblyomma_maculatum
+                                         |     +----| (100)
+                                         |          |           +--Amblyomma_neumanni
+                                         |          |     +-----| (100)
+                                         |          |     |     +--Amblyomma_parvitarsum
+                                         |          |  +--| (96)
+                                         |          |  |  +--Amblyomma_tigrinum
+                                         |          +--| (100)
+                                         |             +--Amblyomma_triste
+                                      +--| (100)
+                                      |  |           +--Amblyomma_glauerti
+                                      |  |     +-----| (100)
+                                      |  |     |     +--Amblyomma_vikirri
+                                      |  |  +--| (100)
+                                      |  |  |  +--Amblyomma_triguttatum
+                                      |  +--| (99)
+                                      |     +--Amblyomma_limbatum
+                                   +--| (74)
+                                   |  |                          +--Dermacentor_albipictus
+                                   |  |                       +--| (100)
+                                   |  |                       |  +---------Dermacentor_variabilis
+                                   |  |                    +--| (100)
+                                   |  |                    |  +--Dermacentor_nitens
+                                   |  |                 +--| (84)
+                                   |  |                 |  |  +--Dermacentor_andersoni
+                                   |  |                 |  +--| (86)
+                                   |  |                 |     |  +--Dermacentor_occidentalis
+                                   |  |                 |     +--| (86)
+                                   |  |                 |        +--Dermacentor_parumapertus
+                                   |  |              +--| (99)
+                                   |  |              |  |  +--Dermacentor_halli
+                                   |  |              |  +--| (95)
+                                   |  |              |     +--Dermacentor_hunteri
+                                   |  |           +--| (99)
+                                   |  |           |  +--Dermacentor_imitans
+                                   |  |        +--| (97)
+                                   |  |        |  |                 +--Dermacentor_marginatus
+                                   |  |        |  |              +--| (100)
+                                   |  |        |  |              |  |        +--Dermacentor_nuttalli
+                                   |  |        |  |              |  |     +--| (100)
+                                   |  |        |  |              |  |     |  +--Dermacentor_silvarum
+                                   |  |        |  |              |  |  +--| (100)
+                                   |  |        |  |              |  |  |  +--Dermacentor_sinicus
+                                   |  |        |  |              |  +--| (100)
+                                   |  |        |  |              |     +--Dermacentor_everestianus
+                                   |  |        |  |           +--| (72)
+                                   |  |        |  |           |  +--Dermacentor_niveus
+                                   |  |        |  |        +--| (71)
+                                   |  |        |  |        |  +--Dermacentor_raskemensis
+                                   |  |        |  |     +--| (100)
+                                   |  |        |  |     |  |  +--Dermacentor_montanus
+                                   |  |        |  |     |  +--| (100)
+                                   |  |        |  |     |     +--Dermacentor_pavlovskyi
+                                   |  |        |  |  +--| (100)
+                                   |  |        |  |  |  +--Dermacentor_reticulatus
+                                   |  |        |  +--| (95)
+                                   |  |        |     |     +--Dermacentor_atrosignatus
+                                   |  |        |     |  +--| (100)
+                                   |  |        |     |  |  |     +---Dermacentor_auratus
+                                   |  |        |     |  |  |  +--| (100)
+                                   |  |        |     |  |  |  |  +--Dermacentor_taiwanensis
+                                   |  |        |     |  |  +--| (100)
+                                   |  |        |     |  |     +--Dermacentor_steini
+                                   |  |        |     +--| (95)
+                                   |  |        |        +--Dermacentor_compactus
+                                   |  |     +--| (100)
+                                   |  |     |  +----Dermacentor_rhinocerinus
+                                   |  |  +--| (100)
+                                   |  |  |  |                    +--Hyalomma_aegyptium
+                                   |  |  |  |                 +--| (97)
+                                   |  |  |  |                 |  |  +--Hyalomma_dromedarii
+                                   |  |  |  |                 |  +--| (100)
+                                   |  |  |  |                 |     +--Hyalomma_erythraeum
+                                   |  |  |  |              +--| (91)
+                                   |  |  |  |              |  |     +--Hyalomma_hussaini
+                                   |  |  |  |              |  |  +--| (100)
+                                   |  |  |  |              |  |  |  +--Hyalomma_kumari
+                                   |  |  |  |              |  +--| (99)
+                                   |  |  |  |              |     |           +--Hyalomma_truncatum
+                                   |  |  |  |              |     |        +--| (100)
+                                   |  |  |  |              |     |        |  +--Hyalomma_nitidum
+                                   |  |  |  |              |     |     +--| (100)
+                                   |  |  |  |              |     |     |  +--Hyalomma_albiparmatum
+                                   |  |  |  |              |     |  +--| (100)
+                                   |  |  |  |              |     |  |  +--Hyalomma_turanicum
+                                   |  |  |  |              |     +--| (100)
+                                   |  |  |  |              |        +--Hyalomma_lusitanicum
+                                   |  |  |  |           +--| (97)
+                                   |  |  |  |           |  |     +--Hyalomma_impeltatum
+                                   |  |  |  |           |  |  +--| (99)
+                                   |  |  |  |           |  |  |  +--Hyalomma_punt
+                                   |  |  |  |           |  +--| (93)
+                                   |  |  |  |           |     +----Hyalomma_schulzei
+                                   |  |  |  |        +--| (92)
+                                   |  |  |  |        |  |  +--Hyalomma_arabica
+                                   |  |  |  |        |  +--| (91)
+                                   |  |  |  |        |     +--Hyalomma_rhipicephaloides
+                                   |  |  |  |     +--| (100)
+                                   |  |  |  |     |  +----Rhipicentor_bicornis
+                                   |  |  |  |  +--| (85)
+                                   |  |  |  |  |  |  +--Nosomma_monstrosum
+                                   |  |  |  |  |  +--| (100)
+                                   |  |  |  |  |     +-----Rhipicentor_nuttalli
+                                   |  |  |  +--| (96)
+                                   |  |  |     |                       +--Rhipicephalus_annulatus
+                                   |  |  |     |                    +--| (100)
+                                   |  |  |     |                    |  |  +--Rhipicephalus_microplus
+                                   |  |  |     |                    |  +--| (100)
+                                   |  |  |     |                    |     +--Haemaphysalis_minuta
+                                   |  |  |     |                 +--| (100)
+                                   |  |  |     |                 |  |     +--Haemaphysalis_cornigera
+                                   |  |  |     |                 |  |  +--| (89)
+                                   |  |  |     |                 |  |  |  +--Haemaphysalis_turturis
+                                   |  |  |     |                 |  +--| (100)
+                                   |  |  |     |                 |     +--Haemaphysalis_aculeata
+                                   |  |  |     |              +--| (97)
+                                   |  |  |     |              |  +--Rhipicephalus_decoloratus
+                                   |  |  |     |           +--| (97)
+                                   |  |  |     |           |  +--Rhipicephalus_kohlsi
+                                   |  |  |     |        +--| (99)
+                                   |  |  |     |        |  +--Rhipicephalus_geigyi
+                                   |  |  |     |     +--| (100)
+                                   |  |  |     |     |  |     +--Rhipicephalus_bursa
+                                   |  |  |     |     |  |  +--| (100)
+                                   |  |  |     |     |  |  |  +--Rhipicephalus_glabroscutatum
+                                   |  |  |     |     |  +--| (98)
+                                   |  |  |     |     |     |     +--Rhipicephalus_duttoni
+                                   |  |  |     |     |     |  +--| (97)
+                                   |  |  |     |     |     |  |  |  +--Rhipicephalus_kochi
+                                   |  |  |     |     |     |  |  +--| (96)
+                                   |  |  |     |     |     |  |     |  +--Rhipicephalus_pravus
+                                   |  |  |     |     |     |  |     +--| (100)
+                                   |  |  |     |     |     |  |        |  +--Rhipicephalus_punctatus
+                                   |  |  |     |     |     |  |        +--| (100)
+                                   |  |  |     |     |     |  |           +--Rhipicephalus_warburtoni
+                                   |  |  |     |     |     +--| (98)
+                                   |  |  |     |     |        +--Rhipicephalus_exophthalmos
+                                   |  |  |     |  +--| (97)
+                                   |  |  |     |  |  |        +--Rhipicephalus_appendiculatus
+                                   |  |  |     |  |  |     +--| (100)
+                                   |  |  |     |  |  |     |  |  +--Rhipicephalus_zambeziensis
+                                   |  |  |     |  |  |     |  +--| (94)
+                                   |  |  |     |  |  |     |     +--Rhipicephalus_carnivoralis
+                                   |  |  |     |  |  |  +--| (100)
+                                   |  |  |     |  |  |  |  +--Rhipicephalus_muehlensi
+                                   |  |  |     |  |  +--| (96)
+                                   |  |  |     |  |     |     +--Rhipicephalus_maculatus
+                                   |  |  |     |  |     |  +--| (99)
+                                   |  |  |     |  |     |  |  +--Rhipicephalus_pulchellus
+                                   |  |  |     |  |     +--| (100)
+                                   |  |  |     |  |        +--Rhipicephalus_sculptus
+                                   |  |  |     +--| (100)
+                                   |  |  |        |                    +--Rhipicephalus_bergeoni
+                                   |  |  |        |                 +--| (70)
+                                   |  |  |        |                 |  +--Rhipicephalus_capensis
+                                   |  |  |        |              +--| (93)
+                                   |  |  |        |              |  |  +--Rhipicephalus_lunulatus
+                                   |  |  |        |              |  +--| (74)
+                                   |  |  |        |              |     +--Rhipicephalus_longiceps
+                                   |  |  |        |           +--| (95)
+                                   |  |  |        |           |  |  +--Rhipicephalus_compositus
+                                   |  |  |        |           |  +--| (95)
+                                   |  |  |        |           |     |           +--Rhipicephalus_muhsamae
+                                   |  |  |        |           |     |        +--| (100)
+                                   |  |  |        |           |     |        |  +--Hyalomma_impressum
+                                   |  |  |        |           |     |     +--| (86)
+                                   |  |  |        |           |     |     |  |     +--Rhipicephalus_praetextatus
+                                   |  |  |        |           |     |     |  |  +--| (99)
+                                   |  |  |        |           |     |     |  |  |  +--Rhipicephalus_simus
+                                   |  |  |        |           |     |     |  +--| (100)
+                                   |  |  |        |           |     |     |     +--Rhipicephalus_simpsoni
+                                   |  |  |        |           |     |  +--| (94)
+                                   |  |  |        |           |     |  |  |     +--Rhipicephalus_gertrudae
+                                   |  |  |        |           |     |  |  |  +--| (100)
+                                   |  |  |        |           |     |  |  |  |  +--Rhipicephalus_follis
+                                   |  |  |        |           |     |  |  +--| (85)
+                                   |  |  |        |           |     |  |     +--Rhipicephalus_jeanneli
+                                   |  |  |        |           |     +--| (81)
+                                   |  |  |        |           |        +--Rhipicephalus_zumpti
+                                   |  |  |        |        +--| (94)
+                                   |  |  |        |        |  |  +--Rhipicephalus_senegalensis
+                                   |  |  |        |        |  +--| (100)
+                                   |  |  |        |        |     +--Rhipicephalus_longus
+                                   |  |  |        |     +--| (66)
+                                   |  |  |        |     |  |  +--Rhipicephalus_haemaphysaloides
+                                   |  |  |        |     |  +--| (66)
+                                   |  |  |        |     |     +--Rhipicephalus_complanatus
+                                   |  |  |        |  +--| (92)
+                                   |  |  |        |  |  |              +--Rhipicephalus_camicasi
+                                   |  |  |        |  |  |           +--| (100)
+                                   |  |  |        |  |  |           |  +--Rhipicephalus_leporis
+                                   |  |  |        |  |  |        +--| (100)
+                                   |  |  |        |  |  |        |  +--Rhipicephalus_guilhoni
+                                   |  |  |        |  |  |     +--| (99)
+                                   |  |  |        |  |  |     |  +--Rhipicephalus_sulcatus
+                                   |  |  |        |  |  |  +--| (96)
+                                   |  |  |        |  |  |  |  +--Rhipicephalus_sanguineus
+                                   |  |  |        |  |  +--| (99)
+                                   |  |  |        |  |     |     +--Rhipicephalus_pumilio
+                                   |  |  |        |  |     |  +--| (100)
+                                   |  |  |        |  |     |  |  +--Rhipicephalus_rossicus
+                                   |  |  |        |  |     +--| (96)
+                                   |  |  |        |  |        |  +--Rhipicephalus_pusillus
+                                   |  |  |        |  |        +--| (96)
+                                   |  |  |        |  |           +--Rhipicephalus_turanicus
+                                   |  |  |        +--| (86)
+                                   |  |  |           +----Margaropus_winthemi
+                                   |  +--| (92)
+                                   |     +------Amblyomma_nitidum
+                                +--| (72)
+                                |  |     +--Bothriocroton_concolor
+                                |  |  +--| (100)
+                                |  |  |  |        +---Bothriocroton_glebopalma
+                                |  |  |  |     +--| (100)
+                                |  |  |  |     |  +--Bothriocroton_undatum
+                                |  |  |  |  +--| (99)
+                                |  |  |  |  |  +---Bothriocroton_auruginans
+                                |  |  |  +--| (100)
+                                |  |  |     +--Bothriocroton_hydrosauri
+                                |  +--| (90)
+                                |     +--Amblyomma_sphenodonti
+                             +--| (86)
+                             |  |                                            +--Haemaphysalis_doenitzi
+                             |  |                                         +--| (100)
+                             |  |                                         |  +--Haemaphysalis_phasiana
+                             |  |                                      +--| (97)
+                             |  |                                      |  +--Haemaphysalis_petrogalis
+                             |  |                                   +--| (100)
+                             |  |                                   |  +--Haemaphysalis_bancrofti
+                             |  |                                +--| (85)
+                             |  |                                |  +--Haemaphysalis_lagostrophi
+                             |  |                             +--| (84)
+                             |  |                             |  +--Haemaphysalis_hoodi
+                             |  |                          +--| (100)
+                             |  |                          |  |  +--Haemaphysalis_humerosa
+                             |  |                          |  +--| (83)
+                             |  |                          |     +--Haemaphysalis_aciculifer
+                             |  |                       +--| (51)
+                             |  |                       |  +--Haemaphysalis_spinigera
+                             |  |                    +--| (34)
+                             |  |                    |  |     +--Haemaphysalis_longicornis
+                             |  |                    |  |  +--| (98)
+                             |  |                    |  |  |  |  +--Haemaphysalis_hystricis
+                             |  |                    |  |  |  +--| (100)
+                             |  |                    |  |  |     +--Haemaphysalis_nadchatrami
+                             |  |                    |  +--| (52)
+                             |  |                    |     |                 +--Haemaphysalis_bispinosa
+                             |  |                    |     |              +--| (100)
+                             |  |                    |     |              |  +--Haemaphysalis_cuspidata
+                             |  |                    |     |           +--| (97)
+                             |  |                    |     |           |  +--Haemaphysalis_lagrangei
+                             |  |                    |     |        +--| (96)
+                             |  |                    |     |        |  +--Haemaphysalis_mageshimaensis
+                             |  |                    |     |     +--| (94)
+                             |  |                    |     |     |  +--Haemaphysalis_semermis
+                             |  |                    |     |  +--| (75)
+                             |  |                    |     |  |  +---Haemaphysalis_canestrinii
+                             |  |                    |     +--| (77)
+                             |  |                    |        +--Haemaphysalis_intermedia
+                             |  |                 +--| (92)
+                             |  |                 |  |     +--Haemaphysalis_obesa
+                             |  |                 |  |  +--| (100)
+                             |  |                 |  |  |  +--Haemaphysalis_shimoga
+                             |  |                 |  +--| (58)
+                             |  |                 |     |  +--Haemaphysalis_pentalagi
+                             |  |                 |     +--| (54)
+                             |  |                 |        +--Haemaphysalis_yeni
+                             |  |              +--| (39)
+                             |  |              |  |  +--Haemaphysalis_elongata
+                             |  |              |  +--| (100)
+                             |  |              |     +--Haemaphysalis_lemuris
+                             |  |           +--| (94)
+                             |  |           |  |              +--Haemaphysalis_elliptica
+                             |  |           |  |           +--| (100)
+                             |  |           |  |           |  +--Haemaphysalis_muhsamae
+                             |  |           |  |        +--| (100)
+                             |  |           |  |        |  +--Haemaphysalis_leachi
+                             |  |           |  |     +--| (53)
+                             |  |           |  |     |  +----Haemaphysalis_kopetdaghica
+                             |  |           |  |  +--| (54)
+                             |  |           |  |  |  +--Haemaphysalis_adleri
+                             |  |           |  +--| (31)
+                             |  |           |     |  +--Haemaphysalis_spinulosa
+                             |  |           |     +--| (98)
+                             |  |           |        |  +--Haemaphysalis_sulcata
+                             |  |           |        +--| (99)
+                             |  |           |           +--Haemaphysalis_kashmirensis
+                             |  |        +--| (95)
+                             |  |        |  |        +--Haemaphysalis_flava
+                             |  |        |  |     +--| (100)
+                             |  |        |  |     |  +--Haemaphysalis_megaspinosa
+                             |  |        |  |  +--| (100)
+                             |  |        |  |  |  |     +--Haemaphysalis_aborensis
+                             |  |        |  |  |  |  +--| (100)
+                             |  |        |  |  |  |  |  +--Haemaphysalis_formosensis
+                             |  |        |  |  |  +--| (100)
+                             |  |        |  |  |     +--Haemaphysalis_concinna
+                             |  |        |  +--| (100)
+                             |  |        |     |  +--Haemaphysalis_juxtakochi
+                             |  |        |     +--| (100)
+                             |  |        |        +--Haemaphysalis_leporispalustris
+                             |  |     +--| (92)
+                             |  |     |  |          +---Haemaphysalis_indica
+                             |  |     |  |     +----| (100)
+                             |  |     |  |     |    +--Haemaphysalis_montgomeryi
+                             |  |     |  |  +--| (100)
+                             |  |     |  |  |  |     +--Haemaphysalis_punctata
+                             |  |     |  |  |  |  +--| (100)
+                             |  |     |  |  |  |  |  +--Haemaphysalis_chordeilis
+                             |  |     |  |  |  +--| (100)
+                             |  |     |  |  |     +--Haemaphysalis_cornupunctata
+                             |  |     |  +--| (100)
+                             |  |     |     +-----Haemaphysalis_qinghaiensis
+                             |  |  +--| (96)
+                             |  |  |  |                 +--Haemaphysalis_inermis
+                             |  |  |  |              +--| (100)
+                             |  |  |  |              |  |  +--Haemaphysalis_kitaokai
+                             |  |  |  |              |  +--| (100)
+                             |  |  |  |              |     +--Haemaphysalis_colasbelcouri
+                             |  |  |  |           +--| (92)
+                             |  |  |  |           |  |  +--Haemaphysalis_danieli
+                             |  |  |  |           |  +--| (95)
+                             |  |  |  |           |     +--Haemaphysalis_tibetensis
+                             |  |  |  |        +--| (95)
+                             |  |  |  |        |  +----Haemaphysalis_parva
+                             |  |  |  |     +--| (81)
+                             |  |  |  |     |  +--Haemaphysalis_wellingtoni
+                             |  |  |  |  +--| (78)
+                             |  |  |  |  |  |  +--Haemaphysalis_asiatica
+                             |  |  |  |  |  +--| (83)
+                             |  |  |  |  |     |  +--Haemaphysalis_campanulata
+                             |  |  |  |  |     +--| (100)
+                             |  |  |  |  |        +--Haemaphysalis_verticalis
+                             |  |  |  +--| (95)
+                             |  |  |     +--Haemaphysalis_hispanica
+                             |  +--| (92)
+                             |     +--Amblyomma_elaphense
+                          +--| (100)
+                          |  +---------Amblyomma_transversale
+                       +--| (89)
+                       |  |                +----Ixodes_anatis
+                       |  +----------------| (100)
+                       |                   |     +--Ixodes_dendrolagi
+                       |                   |  +--| (94)
+                       |                   |  |  +--Ixodes_trichosuri
+                       |                   +--| (98)
+                       |                      +--Ixodes_hirsti
+                 +-----| (99)
+                 |     |                                                        +-----------Ixodes_acutitarsus
+                 |     |                                                     +--| (100)
+                 |     |                                                     |  +--Ixodes_boliviensis
+                 |     |                                                  +--| (98)
+                 |     |                                                  |  +---Ixodes_fecialis
+                 |     |                                               +--| (99)
+                 |     |                                               |  +--Ixodes_tanuki
+                 |     |                                            +--| (98)
+                 |     |                                            |  |  +--Ixodes_monospinosus
+                 |     |                                            |  +--| (98)
+                 |     |                                            |     +--Ixodes_nuttallianus
+                 |     |                                         +--| (93)
+                 |     |                                         |  |     +--Ixodes_ventalloi
+                 |     |                                         |  |  +--| (100)
+                 |     |                                         |  |  |  +--Ixodes_festai
+                 |     |                                         |  +--| (100)
+                 |     |                                         |     +--Ixodes_eldaricus
+                 |     |                                      +--| (52)
+                 |     |                                      |  +--Ixodes_gibbosus
+                 |     |                                   +--| (48)
+                 |     |                                   |  +---Ixodes_persulcatus
+                 |     |                                +--| (64)
+                 |     |                                |  |  +--Ixodes_asanumai
+                 |     |                                |  +--| (96)
+                 |     |                                |     +--Ixodes_sinensis
+                 |     |                             +--| (49)
+                 |     |                             |  +--Ixodes_nipponensis
+                 |     |                          +--| (100)
+                 |     |                          |  +--Ixodes_pavlovskyi
+                 |     |                       +--| (92)
+                 |     |                       |  +--Ixodes_ricinus
+                 |     |                    +--| (81)
+                 |     |                    |  |     +--Ixodes_acuminatus
+                 |     |                    |  |  +--| (100)
+                 |     |                    |  |  |  +--Ixodes_redikorzevi
+                 |     |                    |  +--| (74)
+                 |     |                    |     +--Ixodes_laguri
+                 |     |                 +--| (73)
+                 |     |                 |  |           +--Ixodes_affinis
+                 |     |                 |  |        +--| (100)
+                 |     |                 |  |        |  +--Ixodes_aragaoi
+                 |     |                 |  |     +--| (100)
+                 |     |                 |  |     |  +--Ixodes_pararicinus
+                 |     |                 |  |  +--| (98)
+                 |     |                 |  |  |  +--Ixodes_fuscipes
+                 |     |                 |  +--| (70)
+                 |     |                 |     |        +--Ixodes_jellisoni
+                 |     |                 |     |     +--| (96)
+                 |     |                 |     |     |  +--Ixodes_spinipalpis
+                 |     |                 |     |  +--| (92)
+                 |     |                 |     |  |  |  +--Ixodes_pacificus
+                 |     |                 |     |  |  +--| (97)
+                 |     |                 |     |  |     +----Ixodes_scapularis
+                 |     |                 |     +--| (77)
+                 |     |                 |        |        +--Ixodes_kazakstani
+                 |     |                 |        |     +--| (100)
+                 |     |                 |        |     |  +--Ixodes_kashimiricus
+                 |     |                 |        |  +--| (100)
+                 |     |                 |        |  |  +--Ixodes_apronophorus
+                 |     |                 |        +--| (94)
+                 |     |                 |           +--Ixodes_muris
+                 |     |              +--| (96)
+                 |     |              |  |  +--Ixodes_tovari
+                 |     |              |  +--| (91)
+                 |     |              |     |  +--Ixodes_minor
+                 |     |              |     +--| (100)
+                 |     |              |        +--Ixodes_dentatus
+                 |     |           +--| (99)
+                 |     |           |  +------Ixodes_granulatus
+                 |     |        +--| (82)
+                 |     |        |  |                 +--Ixodes_arboricola
+                 |     |        |  |              +--| (100)
+                 |     |        |  |              |  +--Ixodes_lividus
+                 |     |        |  |           +--| (100)
+                 |     |        |  |           |  |  +--Ixodes_canisuga
+                 |     |        |  |           |  +--| (100)
+                 |     |        |  |           |     +--Ixodes_crenulatus
+                 |     |        |  |        +--| (98)
+                 |     |        |  |        |  |  +--Ixodes_simplex
+                 |     |        |  |        |  +--| (100)
+                 |     |        |  |        |     +--Ixodes_vespertilionis
+                 |     |        |  |     +--| (96)
+                 |     |        |  |     |  +--Ixodes_chilensis
+                 |     |        |  |  +--| (96)
+                 |     |        |  |  |  |           +--Ixodes_banksi
+                 |     |        |  |  |  |        +--| (99)
+                 |     |        |  |  |  |        |  +--Ixodes_cookei
+                 |     |        |  |  |  |     +--| (100)
+                 |     |        |  |  |  |     |  |     +--Ixodes_sculptus
+                 |     |        |  |  |  |     |  |  +--| (56)
+                 |     |        |  |  |  |     |  |  |  +--Ixodes_woodi
+                 |     |        |  |  |  |     |  +--| (97)
+                 |     |        |  |  |  |     |     |  +--Ixodes_dampfi
+                 |     |        |  |  |  |     |     +--| (57)
+                 |     |        |  |  |  |     |        +--Ixodes_kingi
+                 |     |        |  |  |  |  +--| (98)
+                 |     |        |  |  |  |  |  |        +--Ixodes_hexagonus
+                 |     |        |  |  |  |  |  |     +--| (60)
+                 |     |        |  |  |  |  |  |     |  +----Ixodes_soricis
+                 |     |        |  |  |  |  |  |  +--| (75)
+                 |     |        |  |  |  |  |  |  |  +--Ixodes_kaiseri
+                 |     |        |  |  |  |  |  +--| (60)
+                 |     |        |  |  |  |  |     |  +--Ixodes_gregsoni
+                 |     |        |  |  |  |  |     +--| (100)
+                 |     |        |  |  |  |  |        +--Ixodes_rugosus
+                 |     |        |  |  |  +--| (100)
+                 |     |        |  |  |     +--Ixodes_angustus
+                 |     |        |  +--| (78)
+                 |     |        |     |  +--Ixodes_marxi
+                 |     |        |     +--| (95)
+                 |     |        |        +--Ixodes_rugicollis
+                 |     |     +--| (65)
+                 |     |     |  |                             +--Ixodes_brunneus
+                 |     |     |  |                          +--| (76)
+                 |     |     |  |                          |  |  +--Ixodes_frontalis
+                 |     |     |  |                          |  +--| (77)
+                 |     |     |  |                          |     +--Ixodes_turdus
+                 |     |     |  |                       +--| (84)
+                 |     |     |  |                       |  +--Ixodes_domerguei
+                 |     |     |  |                    +--| (100)
+                 |     |     |  |                    |  +--Ixodes_daveyi
+                 |     |     |  |                 +--| (98)
+                 |     |     |  |                 |  |  +--Ixodes_bakeri
+                 |     |     |  |                 |  +--| (100)
+                 |     |     |  |                 |     +--Ixodes_rhabdomysae
+                 |     |     |  |              +--| (88)
+                 |     |     |  |              |  |     +--Ixodes_corwini
+                 |     |     |  |              |  |  +--| (77)
+                 |     |     |  |              |  |  |  +--Ixodes_pilosus
+                 |     |     |  |              |  +--| (100)
+                 |     |     |  |              |     +---Ixodes_rubicundus
+                 |     |     |  |           +--| (91)
+                 |     |     |  |           |  +----Ixodes_lasallei
+                 |     |     |  |        +--| (98)
+                 |     |     |  |        |  |     +----Ixodes_aulacodi
+                 |     |     |  |        |  |  +--| (87)
+                 |     |     |  |        |  |  |  |        +--Ixodes_rasus
+                 |     |     |  |        |  |  |  |     +--| (100)
+                 |     |     |  |        |  |  |  |     |  +--Ixodes_rageaui
+                 |     |     |  |        |  |  |  |  +--| (87)
+                 |     |     |  |        |  |  |  |  |  +--Ixodes_ugandanus
+                 |     |     |  |        |  |  |  +--| (87)
+                 |     |     |  |        |  |  |     +--Ixodes_cumulatimpunctatus
+                 |     |     |  |        |  +--| (100)
+                 |     |     |  |        |     |  +---Ixodes_colasbelcouri
+                 |     |     |  |        |     +--| (100)
+                 |     |     |  |        |        +--Ixodes_lemuris
+                 |     |     |  |     +--| (95)
+                 |     |     |  |     |  |  +-----Ixodes_longiscutatus
+                 |     |     |  |     |  +--| (99)
+                 |     |     |  |     |     +-----Ixodes_trianguliceps
+                 |     |     |  |  +--| (93)
+                 |     |     |  |  |  |                 +--Ixodes_loricatus
+                 |     |     |  |  |  |              +--| (100)
+                 |     |     |  |  |  |              |  +--Ixodes_luciae
+                 |     |     |  |  |  |           +--| (100)
+                 |     |     |  |  |  |           |  +--Ixodes_schulzei
+                 |     |     |  |  |  |        +--| (100)
+                 |     |     |  |  |  |        |  +--Ixodes_amarali
+                 |     |     |  |  |  |     +--| (100)
+                 |     |     |  |  |  |     |  |           +--Ixodes_abrocomae
+                 |     |     |  |  |  |     |  |        +--| (96)
+                 |     |     |  |  |  |     |  |        |  +--Ixodes_stilesi
+                 |     |     |  |  |  |     |  |     +--| (97)
+                 |     |     |  |  |  |     |  |     |  +--Ixodes_sigelos
+                 |     |     |  |  |  |     |  |  +--| (99)
+                 |     |     |  |  |  |     |  |  |  +--Ixodes_nuttalli
+                 |     |     |  |  |  |     |  +--| (100)
+                 |     |     |  |  |  |     |     +--Ixodes_neuquenensis
+                 |     |     |  |  |  |  +--| (100)
+                 |     |     |  |  |  |  |  +--Ixodes_taglei
+                 |     |     |  |  |  +--| (99)
+                 |     |     |  |  |     +----Ixodes_columnae
+                 |     |     |  +--| (82)
+                 |     |     |     |     +----Ixodes_ovatus
+                 |     |     |     |  +--| (94)
+                 |     |     |     |  |  +----Ixodes_philipi
+                 |     |     |     +--| (84)
+                 |     |     |        |           +--Ixodes_auritulus
+                 |     |     |        |        +--| (100)
+                 |     |     |        |        |  +--Ixodes_downsi
+                 |     |     |        |     +--| (68)
+                 |     |     |        |     |  |  +--Ixodes_montoyanus
+                 |     |     |        |     |  +--| (100)
+                 |     |     |        |     |     +--Ixodes_tropicalis
+                 |     |     |        |  +--| (50)
+                 |     |     |        |  |  |  +--Ixodes_caledonicus
+                 |     |     |        |  |  +--| (85)
+                 |     |     |        |  |     +--Ixodes_kohlsi
+                 |     |     |        +--| (64)
+                 |     |     |           +--Ixodes_signatus
+                 |     |  +--| (100)
+                 |     |  |  +------Ixodes_kopsteini
+                 |     +--| (88)
+                 |        |     +---Ixodes_tasmani
+                 |        |  +--| (99)
+                 |        |  |  |           +--Ixodes_uriae
+                 |        |  |  |        +--| (100)
+                 |        |  |  |        |  |  +--Ixodes_holocyclus
+                 |        |  |  |        |  +--| (100)
+                 |        |  |  |        |     |  +--Ixodes_cornuatus
+                 |        |  |  |        |     +--| (89)
+                 |        |  |  |        |        +--Ixodes_myrmecobii
+                 |        |  |  |     +--| (100)
+                 |        |  |  |     |  +-------Ixodes_antechini
+                 |        |  |  |  +--| (99)
+                 |        |  |  |  |  +--Ixodes_andinus
+                 |        |  |  +--| (87)
+                 |        |  |     +----Ixodes_ornithorhynchi
+                 |        +--| (76)
+                 |           |  +----------------------Argas_persicus
+                 |           +--| (43)
+                 |              +---Ixodes_texanus
++----------------| (100)
+|                +---------------------------------------Nuttalliella_namaqua
+|
++----------Aphonopelma_hentzi
+|
++--------------------Anyphops_barbertonensis
+
+
+Consensus tree in newick format: 
+
+((((((((((((((((Amblyomma_americanum:0.0595482333,Amblyomma_tapirellum:0.0930366284)76:0.0143535105,Amblyomma_imitator:0.0335245096)93:0.0066124833,Amblyomma_oblongoguttatum:0.0553785905)96:0.0129113297,Amblyomma_cajennense:0.0517696792)97:0.0068843195,Amblyomma_pecarium:0.0689932312)100:0.0129104871,((((Amblyomma_auricularium:0.0303061391,Amblyomma_inornatum:0.0277321192)91:0.0063162013,Amblyomma_parvum:0.0387282427)91:0.0083841209,Amblyomma_pseudoparvum:0.0441616686)100:0.0125344269,Amblyomma_pseudoconcolor:0.0425328925)100:0.0764180499)69:0.0101983505,((((((((((((Amblyomma_antillorum:0.0262187418,Amblyomma_quadricavum:0.0191837424)100:0.0159490360,Amblyomma_albopictum:0.0346062982)100:0.0488830944,((Amblyomma_humerale:0.0348426433,Amblyomma_sabanerae:0.0249217427)100:0.0436393343,(Amblyomma_cruciferum:0.0310188435,Amblyomma_torrei:0.0581097358)97:0.0192526157)93:0.0117678288)48:0.0022966331,((Amblyomma_dissimile:0.0252963515,(Amblyomma_rotundatum:0.0366361215,Amblyomma_scutatum:0.0253702174)93:0.0042196493)100:0.0289629547,Amblyomma_argentinae:0.0848467109)83:0.0178756376)63:0.0020008264,(Amblyomma_crassum:0.1092377964,((Amblyomma_extraoculatum:0.0594354572,Amblyomma_multipunctum:0.0428577831)94:0.0077778504,Amblyomma_compressum:0.0879632767)92:0.0132476391)74:0.0043994178)81:0.0041686092,Amblyomma_pilosum:0.0706661691)57:0.0023502924,((((((Amblyomma_astrion:0.0220926598,Amblyomma_cohaerens:0.0115341578)100:0.0184105895,(Amblyomma_variegatum:0.0076108878,Amblyomma_pomposum:0.0144582299)100:0.0195215373)100:0.0090986615,(((Amblyomma_gemma:0.0286536352,Amblyomma_hebraeum:0.0417996409)100:0.0075903581,Amblyomma_eburneum:0.0224637647)100:0.0106836324,Amblyomma_lepidum:0.0457142382)100:0.0127337997)100:0.0156394100,Amblyomma_tholloni:0.0587217089)100:0.0077885916,(Amblyomma_sparsum:0.0076463889,Amblyomma_marmoreum:0.0179585861)100:0.0460407327)100:0.0131487432,((((Amblyomma_rhinocerotis:0.0633331670,Amblyomma_clypeolatum:0.0712798116)85:0.0086345467,(Amblyomma_integrum:0.0521178724,(Amblyomma_testudinarium:0.0004853968,Amblyomma_pattoni:0.0075019082)100:0.0365320460)85:0.0261541718)77:0.0227442559,((Amblyomma_exornatum:0.1070856378,Amblyomma_javanense:0.0589440619)65:0.0128763690,(((Amblyomma_gervaisi:0.0587102730,Amblyomma_cordiferum:0.0822975398)99:0.0066958118,Amblyomma_varanense:0.0833630734)100:0.0084645112,Amblyomma_helvolum:0.0643444381)100:0.0186496132)63:0.0029391711)27:0.0022411509,Amblyomma_geoemydae:0.0842716566)92:0.0072341806)90:0.0044500264)53:0.0015554907,Amblyomma_tuberculatum:0.0718133049)90:0.0061358359,(((((Amblyomma_calcaratum:0.0350747910,(Amblyomma_coelebs:0.0322269352,Amblyomma_dubitatum:0.0265120088)100:0.0209426573)100:0.0098763794,Amblyomma_nodosum:0.0507681801)99:0.0092002317,Amblyomma_pacae:0.0626015639)99:0.0119339463,Amblyomma_goeldii:0.1160506903)95:0.0113731572,Amblyomma_fuscum:0.0656123935)89:0.0019135711)93:0.0062640614,Amblyomma_scalpturatum:0.0837286520)57:0.0094009678,((((Amblyomma_aureolatum:0.0729424037,Amblyomma_ovale:0.0744132390)100:0.0117052026,((Amblyomma_geayi:0.0627004961,Amblyomma_longirostre:0.0568834976)100:0.0178944949,Amblyomma_parkeri:0.0791029148)100:0.0182466359)94:0.0122054962,Amblyomma_varium:0.0759407894)74:0.0080187622,(((Amblyomma_darwini:0.0232620739,Amblyomma_williamsi:0.0308305978)98:0.0251691683,(Amblyomma_naponense:0.0550880682,Amblyomma_sylvaticum:0.0986535419)91:0.0130462697)68:0.0165870681,((Amblyomma_brasiliense:0.0515334879,Amblyomma_incisum:0.0274151245)97:0.0272624492,(Amblyomma_fimbriatum:0.1614544756,Amblyomma_latum:0.1956213471)94:0.0176906854)76:0.0006200015)54:0.0043060948)63:0.0045266959)68:0.0053745527,(Amblyomma_maculatum:0.0061424668,(((Amblyomma_neumanni:0.0662191150,Amblyomma_parvitarsum:0.0322050128)100:0.1155384324,Amblyomma_tigrinum:0.0154523508)96:0.0062375723,Amblyomma_triste:0.0092612080)100:0.0685592332)100:0.0921693580)68:0.0023990136)99:0.0144351421,(((Amblyomma_glauerti:0.0600848037,Amblyomma_vikirri:0.0000022012)100:0.1102232869,Amblyomma_triguttatum:0.0233850546)100:0.0604261104,Amblyomma_limbatum:0.0399694930)99:0.0540771680)100:0.0382361886,(((((((((Dermacentor_albipictus:0.0035886795,Dermacentor_variabilis:0.1943503595)100:0.0461154563,Dermacentor_nitens:0.0130483904)100:0.0402584197,(Dermacentor_andersoni:0.0126335376,(Dermacentor_occidentalis:0.0165150797,Dermacentor_parumapertus:0.0166137759)86:0.0068687955)86:0.0077626268)84:0.0106280128,(Dermacentor_halli:0.0306940730,Dermacentor_hunteri:0.0286577997)95:0.0080005192)99:0.0132801051,Dermacentor_imitans:0.0269077123)99:0.0394114121,((((((Dermacentor_marginatus:0.0068029682,(((Dermacentor_nuttalli:0.0073832914,Dermacentor_silvarum:0.0006753822)100:0.0046276825,Dermacentor_sinicus:0.0081678927)100:0.0158342651,Dermacentor_everestianus:0.0322625450)100:0.0171984671)100:0.0102566261,Dermacentor_niveus:0.0108818496)72:0.0118313118,Dermacentor_raskemensis:0.0143739013)71:0.0037374037,(Dermacentor_montanus:0.0041509880,Dermacentor_pavlovskyi:0.0000021261)100:0.0129866719)100:0.0247089883,Dermacentor_reticulatus:0.0388328075)100:0.0122550177,((Dermacentor_atrosignatus:0.0346315359,((Dermacentor_auratus:0.0907518263,Dermacentor_taiwanensis:0.0368053652)100:0.0327681177,Dermacentor_steini:0.0296289417)100:0.0243651744)100:0.0463411487,Dermacentor_compactus:0.0701184727)95:0.0147736757)95:0.0042190068)97:0.0179378994,Dermacentor_rhinocerinus:0.1071104602)100:0.0390896172,(((((((Hyalomma_aegyptium:0.0498638628,(Hyalomma_dromedarii:0.0338930605,Hyalomma_erythraeum:0.0223483674)100:0.0288515005)97:0.0199119969,((Hyalomma_hussaini:0.0205327359,Hyalomma_kumari:0.0550209261)100:0.0339100593,((((Hyalomma_truncatum:0.0048399911,Hyalomma_nitidum:0.0036689455)100:0.0159346177,Hyalomma_albiparmatum:0.0357049374)100:0.0194689009,Hyalomma_turanicum:0.0538204391)100:0.0019237293,Hyalomma_lusitanicum:0.0267730635)100:0.0275112609)99:0.0188077485)91:0.0111911327,((Hyalomma_impeltatum:0.0363319319,Hyalomma_punt:0.0241757787)99:0.0104251871,Hyalomma_schulzei:0.0909556360)93:0.0390628352)97:0.0095579504,(Hyalomma_arabica:0.0219789863,Hyalomma_rhipicephaloides:0.0347706032)91:0.0110284958)92:0.0280279186,Rhipicentor_bicornis:0.0939046442)100:0.0140582843,(Nosomma_monstrosum:0.0688817028,Rhipicentor_nuttalli:0.1097075917)100:0.0313673596)85:0.0079398662,((((((((Rhipicephalus_annulatus:0.0187261911,(Rhipicephalus_microplus:0.0008679845,Haemaphysalis_minuta:0.0057514406)100:0.0309962000)100:0.0038476480,((Haemaphysalis_cornigera:0.0501945938,Haemaphysalis_turturis:0.0418476531)89:0.0040698972,Haemaphysalis_aculeata:0.0673988481)100:0.0448964078)100:0.0222062385,Rhipicephalus_decoloratus:0.0359740566)97:0.0027123236,Rhipicephalus_kohlsi:0.0359991831)97:0.0050527905,Rhipicephalus_geigyi:0.0355114176)99:0.0115597577,((Rhipicephalus_bursa:0.0238368797,Rhipicephalus_glabroscutatum:0.0183141644)100:0.0156324072,((Rhipicephalus_duttoni:0.0636989762,(Rhipicephalus_kochi:0.0445358692,(Rhipicephalus_pravus:0.0266481583,(Rhipicephalus_punctatus:0.0007976160,Rhipicephalus_warburtoni:0.0000023614)100:0.0136500791)100:0.0166664960)96:0.0018113463)97:0.0021015417,Rhipicephalus_exophthalmos:0.0531637388)98:0.0017553648)98:0.0063373768)100:0.0153201397,(((Rhipicephalus_appendiculatus:0.0228368163,(Rhipicephalus_zambeziensis:0.0139644623,Rhipicephalus_carnivoralis:0.0342820626)94:0.0029843178)100:0.0208816808,Rhipicephalus_muehlensi:0.0348587482)100:0.0098065929,((Rhipicephalus_maculatus:0.0264304229,Rhipicephalus_pulchellus:0.0380733913)99:0.0083873427,Rhipicephalus_sculptus:0.0616317473)100:0.0131587140)96:0.0056104482)97:0.0035790666,(((((((Rhipicephalus_bergeoni:0.0431721087,Rhipicephalus_capensis:0.0224384100)70:0.0000022119,(Rhipicephalus_lunulatus:0.0487812584,Rhipicephalus_longiceps:0.0437548744)74:0.0047047306)93:0.0048070553,(Rhipicephalus_compositus:0.0230978335,((((Rhipicephalus_muhsamae:0.0044159833,Hyalomma_impressum:0.0302947855)100:0.0160573157,((Rhipicephalus_praetextatus:0.0048964356,Rhipicephalus_simus:0.0075082744)99:0.0007299864,Rhipicephalus_simpsoni:0.0044815413)100:0.0074827819)86:0.0037920744,((Rhipicephalus_gertrudae:0.0033794107,Rhipicephalus_follis:0.0000021207)100:0.0222550083,Rhipicephalus_jeanneli:0.0239660850)85:0.0041582514)94:0.0028590761,Rhipicephalus_zumpti:0.0077461485)81:0.0001730490)95:0.0063605164)95:0.0063739594,(Rhipicephalus_senegalensis:0.0345352007,Rhipicephalus_longus:0.0225353732)100:0.0092948642)94:0.0025764150,(Rhipicephalus_haemaphysaloides:0.0345258715,Rhipicephalus_complanatus:0.0609385886)66:0.0125842391)66:0.0027968353,(((((Rhipicephalus_camicasi:0.0127339235,Rhipicephalus_leporis:0.0208170348)100:0.0068067826,Rhipicephalus_guilhoni:0.0047281289)100:0.0093490961,Rhipicephalus_sulcatus:0.0691646250)99:0.0040363482,Rhipicephalus_sanguineus:0.0247207250)96:0.0039760113,((Rhipicephalus_pumilio:0.0048755057,Rhipicephalus_rossicus:0.0071843959)100:0.0176558136,(Rhipicephalus_pusillus:0.0369284275,Rhipicephalus_turanicus:0.0263341707)96:0.0032580238)96:0.0058966489)99:0.0070072929)92:0.0121571849,Margaropus_winthemi:0.1055758561)86:0.0058657890)100:0.0346460843)96:0.0118494712)100:0.0415790684,Amblyomma_nitidum:0.1443840043)92:0.0122659574)74:0.0090456870,((Bothriocroton_concolor:0.0458586132,(((Bothriocroton_glebopalma:0.0905959607,Bothriocroton_undatum:0.0389633671)100:0.0198599418,Bothriocroton_auruginans:0.0829296563)99:0.0002947816,Bothriocroton_hydrosauri:0.0705263041)100:0.0135846422)100:0.0438447409,Amblyomma_sphenodonti:0.0676206487)90:0.0105360873)72:0.0042164441,(((((((((((((((Haemaphysalis_doenitzi:0.0102206905,Haemaphysalis_phasiana:0.0073435019)100:0.0177807070,Haemaphysalis_petrogalis:0.0502896423)97:0.0023719983,Haemaphysalis_bancrofti:0.0331945701)100:0.0082965162,Haemaphysalis_lagostrophi:0.0319365294)85:0.0060834624,Haemaphysalis_hoodi:0.0236751866)84:0.0033439160,(Haemaphysalis_humerosa:0.0525856850,Haemaphysalis_aciculifer:0.0203093083)83:0.0030293889)100:0.0111093273,Haemaphysalis_spinigera:0.0584455276)51:0.0046926307,((Haemaphysalis_longicornis:0.0466147547,(Haemaphysalis_hystricis:0.0145990398,Haemaphysalis_nadchatrami:0.0177983490)100:0.0238500447)98:0.0084755126,((((((Haemaphysalis_bispinosa:0.0319043635,Haemaphysalis_cuspidata:0.0312796351)100:0.0514532779,Haemaphysalis_lagrangei:0.0230545617)97:0.0297312776,Haemaphysalis_mageshimaensis:0.0432103376)96:0.0429628408,Haemaphysalis_semermis:0.0285830114)94:0.0309510196,Haemaphysalis_canestrinii:0.0833938780)75:0.0236920909,Haemaphysalis_intermedia:0.0574334583)77:0.0292860791)52:0.0023444802)34:0.0035595134,((Haemaphysalis_obesa:0.0401357510,Haemaphysalis_shimoga:0.0470649002)100:0.0428455703,(Haemaphysalis_pentalagi:0.0472488315,Haemaphysalis_yeni:0.0528502967)54:0.0090878224)58:0.0130414487)92:0.0147172785,(Haemaphysalis_elongata:0.0339512207,Haemaphysalis_lemuris:0.0454686393)100:0.0326660423)39:0.0039663375,(((((Haemaphysalis_elliptica:0.0242268365,Haemaphysalis_muhsamae:0.0533211895)100:0.0213133247,Haemaphysalis_leachi:0.0349246730)100:0.0215810734,Haemaphysalis_kopetdaghica:0.0966016016)53:0.0030877783,Haemaphysalis_adleri:0.0429692541)54:0.0165974561,(Haemaphysalis_spinulosa:0.0536093897,(Haemaphysalis_sulcata:0.0433528117,Haemaphysalis_kashmirensis:0.0373756847)99:0.0217498687)98:0.0077535500)31:0.0107256056)94:0.0127155583,(((Haemaphysalis_flava:0.0044802908,Haemaphysalis_megaspinosa:0.0078582386)100:0.0416102292,((Haemaphysalis_aborensis:0.0000021299,Haemaphysalis_formosensis:0.0036835959)100:0.0234836216,Haemaphysalis_concinna:0.0410313159)100:0.0061988868)100:0.0121047041,(Haemaphysalis_juxtakochi:0.0691791496,Haemaphysalis_leporispalustris:0.0538161525)100:0.0244596756)100:0.0078198223)95:0.0288311721,(((Haemaphysalis_indica:0.0769802117,Haemaphysalis_montgomeryi:0.0496133684)100:0.1046688856,((Haemaphysalis_punctata:0.0366475034,Haemaphysalis_chordeilis:0.0141826790)100:0.0371179480,Haemaphysalis_cornupunctata:0.0408618232)100:0.0220870129)100:0.0428097514,Haemaphysalis_qinghaiensis:0.1228227064)100:0.0664819698)92:0.0119801676,((((((Haemaphysalis_inermis:0.0299039063,(Haemaphysalis_kitaokai:0.0484536210,Haemaphysalis_colasbelcouri:0.0393198768)100:0.0113539212)100:0.0309022626,(Haemaphysalis_danieli:0.0495492880,Haemaphysalis_tibetensis:0.0495561628)95:0.0239682865)92:0.0034983234,Haemaphysalis_parva:0.0973390298)95:0.0106191675,Haemaphysalis_wellingtoni:0.0630389905)81:0.0092878306,(Haemaphysalis_asiatica:0.0584025158,(Haemaphysalis_campanulata:0.0046899689,Haemaphysalis_verticalis:0.0000023668)100:0.0716922805)83:0.0471226832)78:0.0119709456,Haemaphysalis_hispanica:0.0440332092)95:0.0291599516)96:0.0211744632,Amblyomma_elaphense:0.0494703177)92:0.0095091848)86:0.0153726833,Amblyomma_transversale:0.1875330408)100:0.0422795450,(Ixodes_anatis:0.1024220812,((Ixodes_dendrolagi:0.0718394383,Ixodes_trichosuri:0.0167829555)94:0.0065784838,Ixodes_hirsti:0.0334929402)98:0.0453357763)100:0.3156320852)89:0.0412438642,(((((((((((((((((((Ixodes_acutitarsus:0.2335265634,Ixodes_boliviensis:0.0394458777)100:0.0500079447,Ixodes_fecialis:0.0834318437)98:0.0188291451,Ixodes_tanuki:0.0410499659)99:0.0352144460,(Ixodes_monospinosus:0.0709102037,Ixodes_nuttallianus:0.0604380083)98:0.0280233345)98:0.0144890694,((Ixodes_ventalloi:0.0166074202,Ixodes_festai:0.0116219769)100:0.0059968645,Ixodes_eldaricus:0.0059498884)100:0.0452441983)93:0.0143105119,Ixodes_gibbosus:0.0389819810)52:0.0049309766,Ixodes_persulcatus:0.0746791656)48:0.0160701036,(Ixodes_asanumai:0.0000021801,Ixodes_sinensis:0.0012940780)96:0.0175916677)64:0.0263733392,Ixodes_nipponensis:0.0231760381)49:0.0211972304,Ixodes_pavlovskyi:0.0230685366)100:0.0441674243,Ixodes_ricinus:0.0376070601)92:0.0236372145,((Ixodes_acuminatus:0.0033419452,Ixodes_redikorzevi:0.0009798193)100:0.0274513664,Ixodes_laguri:0.0230567362)74:0.0042998455)81:0.0111920691,((((Ixodes_affinis:0.0117072396,Ixodes_aragaoi:0.0370262983)100:0.0108307985,Ixodes_pararicinus:0.0111553368)100:0.0095860584,Ixodes_fuscipes:0.0468107681)98:0.0209103315,(((Ixodes_jellisoni:0.0475569531,Ixodes_spinipalpis:0.0248817266)96:0.0134693627,(Ixodes_pacificus:0.0336853052,Ixodes_scapularis:0.0946750564)97:0.0175558600)92:0.0198350140,(((Ixodes_kazakstani:0.0039136206,Ixodes_kashimiricus:0.0127469692)100:0.0314938146,Ixodes_apronophorus:0.0386327491)100:0.0151530781,Ixodes_muris:0.0320333308)94:0.0060107931)77:0.0089470000)70:0.0055871422)73:0.0037007902,(Ixodes_tovari:0.0309853237,(Ixodes_minor:0.0375553319,Ixodes_dentatus:0.0211822049)100:0.0095878231)91:0.0046607394)96:0.0276627569,Ixodes_granulatus:0.1352583217)99:0.0204501671,((((((Ixodes_arboricola:0.0338983525,Ixodes_lividus:0.0238399956)100:0.0051908994,(Ixodes_canisuga:0.0064185241,Ixodes_crenulatus:0.0075552369)100:0.0156016374)100:0.0187014586,(Ixodes_simplex:0.0585415996,Ixodes_vespertilionis:0.0492736508)100:0.0186467299)98:0.0225172865,Ixodes_chilensis:0.0402665477)96:0.0129876435,((((Ixodes_banksi:0.0211760719,Ixodes_cookei:0.0256491807)99:0.0087303874,((Ixodes_sculptus:0.0110577625,Ixodes_woodi:0.0239185887)56:0.0025555350,(Ixodes_dampfi:0.0295547853,Ixodes_kingi:0.0078250959)57:0.0045120476)97:0.0061289975)100:0.0255491743,(((Ixodes_hexagonus:0.0265543518,Ixodes_soricis:0.0952300573)60:0.0049161246,Ixodes_kaiseri:0.0421816796)75:0.0114414064,(Ixodes_gregsoni:0.0271288011,Ixodes_rugosus:0.0145868837)100:0.0275048959)60:0.0042170651)98:0.0052079945,Ixodes_angustus:0.0353306623)100:0.0125776238)96:0.0206760531,(Ixodes_marxi:0.0667831669,Ixodes_rugicollis:0.0673329565)95:0.0335082300)78:0.0047296557)82:0.0107961692,((((((((((Ixodes_brunneus:0.0191879661,(Ixodes_frontalis:0.0197467073,Ixodes_turdus:0.0204094552)77:0.0061827028)76:0.0082867941,Ixodes_domerguei:0.0293207438)84:0.0066623311,Ixodes_daveyi:0.0324005732)100:0.0540497799,(Ixodes_bakeri:0.0184577394,Ixodes_rhabdomysae:0.0328505171)100:0.0438906743)98:0.0094454434,((Ixodes_corwini:0.0396943446,Ixodes_pilosus:0.0359965007)77:0.0005215718,Ixodes_rubicundus:0.0804667301)100:0.0318562991)88:0.0018788898,Ixodes_lasallei:0.0909669168)91:0.0110251296,((Ixodes_aulacodi:0.0919476172,(((Ixodes_rasus:0.0085601071,Ixodes_rageaui:0.0040868045)100:0.0671908144,Ixodes_ugandanus:0.0510196749)87:0.0039241322,Ixodes_cumulatimpunctatus:0.0638044896)87:0.0078369043)87:0.0111204030,(Ixodes_colasbelcouri:0.0849832023,Ixodes_lemuris:0.0531233885)100:0.0186760065)100:0.0284249506)98:0.0168622466,(Ixodes_longiscutatus:0.1096233445,Ixodes_trianguliceps:0.1238651903)99:0.0372928688)95:0.0054624797,((((((Ixodes_loricatus:0.0068529353,Ixodes_luciae:0.0403483482)100:0.0145846465,Ixodes_schulzei:0.0048148941)100:0.0101676999,Ixodes_amarali:0.0451963174)100:0.0136905485,((((Ixodes_abrocomae:0.0108790653,Ixodes_stilesi:0.0185421590)96:0.0000020112,Ixodes_sigelos:0.0477115937)97:0.0088082791,Ixodes_nuttalli:0.0243730400)99:0.0163505562,Ixodes_neuquenensis:0.0655545157)100:0.0214840777)100:0.0114676649,Ixodes_taglei:0.0463045725)100:0.0085760225,Ixodes_columnae:0.0948778836)99:0.0076941145)93:0.0058890323,((Ixodes_ovatus:0.1031298617,Ixodes_philipi:0.0939434876)94:0.0399650220,((((Ixodes_auritulus:0.0219111475,Ixodes_downsi:0.0003113870)100:0.0370501151,(Ixodes_montoyanus:0.0189969276,Ixodes_tropicalis:0.0317479806)100:0.0602949804)68:0.0049421563,(Ixodes_caledonicus:0.0613181960,Ixodes_kohlsi:0.0624705720)85:0.0191464315)50:0.0010257701,Ixodes_signatus:0.0501751994)64:0.0033715012)84:0.0094996679)82:0.0165605919)65:0.0051295643,Ixodes_kopsteini:0.1385895572)100:0.0473683383,((Ixodes_tasmani:0.0858741639,((((Ixodes_uriae:0.0723861984,(Ixodes_holocyclus:0.0456878492,(Ixodes_cornuatus:0.0505613944,Ixodes_myrmecobii:0.0465736732)89:0.0061197555)100:0.0179644485)100:0.0143484454,Ixodes_antechini:0.1615489407)100:0.0207747949,Ixodes_andinus:0.0427140948)99:0.0153223651,Ixodes_ornithorhynchi:0.1048934133)87:0.0171292924)99:0.0544589016,(Argas_persicus:0.4202409794,Ixodes_texanus:0.0807212247)43:0.0000021909)76:0.0092009283)88:0.0274674024)99:0.1187652378,Nuttalliella_namaqua:0.7346507219)100:0.3147649058,Aphonopelma_hentzi:0.2136367023,Anyphops_barbertonensis:0.3817591167);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 21:59:00 2026
+Total CPU time used: 7272.88408 seconds (2h:1m:12s)
+Total wall-clock time used: 7402.578122 seconds (2h:3m:22s)
+

@@ -1,0 +1,900 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 186 taxa with 6 partitions and 5698 total sites (54.6712% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	104	468	425	345	40	40	16S.fasta
+   2	DNA	59	1785	502	337	1266	1266	18S.fasta
+   3	DNA	73	1923	800	365	1164	1164	28S.fasta
+   4	DNA	176	658	561	446	148	148	COI.fasta
+   5	DNA	135	365	177	121	227	227	H3.fasta
+   6	DNA	42	499	467	381	67	67	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TVM+F+R5:16S.fasta,TN+I+R3:18S.fasta,TIM3+F+I+R3:28S.fasta,GTR+F+I+R7:COI.fasta,TIM2+I+R4:H3.fasta,TIM2+F+R3:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TVM+F+R5         -19682.088   39396.176 + 3.02e-314   39397.382 + 3.23e-314   39462.551 + 1.48e-323
+   2  TN+I+R3           -8554.270   17124.540 + 3.02e-314   17124.621 + 3.23e-314   17168.437 + 1.48e-323
+   3  TIM3+F+I+R3      -12644.071   25312.143 + 3.02e-314   25312.306 + 3.23e-314   25378.882 + 1.48e-323
+   4  GTR+F+I+R7       -46156.713   92357.426 + 3.02e-314   92359.020 + 3.23e-314   92456.188 + 1.48e-323
+   5  TIM2+I+R4         -7657.235   15336.469 + 3.02e-314   15337.217 + 3.23e-314   15379.368 + 1.48e-323
+   6  TIM2+F+R3        -11828.911   23679.822 + 3.02e-314   23680.364 + 3.23e-314   23726.160 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TVM+F+R5       2.1328  TVM{0.617427,4.40343,1.73821,0.641541}+F{0.31861,0.124899,0.234526,0.321964}+R5{0.303013,0.0629345,0.241967,0.36185,0.217428,0.96631,0.172199,2.21548,0.0653926,4.61469}
+   2  TN+F+I+R3      0.0990  TN{1.84308,3.19761}+F{0.245134,0.240939,0.2735,0.240427}+I{0.497433}+R3{0.43506,1.12217,0.0634019,6.29951,0.00410599,27.372}
+   3  TIM3+F+I+R3    0.2116  TIM3{0.753143,1.2983,3.89972}+F{0.235271,0.262623,0.307397,0.194709}+I{0.256428}+R3{0.599803,0.566276,0.114636,3.26759,0.0291332,9.80879}
+   4  GTR+F+I+R7     3.4892  GTR{1.00347,13.3415,2.18473,4.04703,8.88555}+F{0.218431,0.143593,0.216181,0.421795}+I{0.151559}+R7{0.238382,0.0258725,0.0830152,0.140146,0.110149,0.366741,0.0988889,0.76732,0.149545,1.38637,0.0773816,2.50933,0.0910794,5.09908}
+   5  TIM2+F+I+R4    0.5469  TIM2{3.53237,6.82087,14.5393}+F{0.277006,0.280096,0.24643,0.196468}+I{0.583184}+R4{0.135326,0.249515,0.149429,1.51484,0.1144,4.59093,0.0176605,12.1554}
+   6  TIM2+F+R3      3.2480  TIM2{1.26684,1.36646,1.65973}+F{0.201708,0.283418,0.3121,0.202773}+R3{0.260326,0.0574889,0.336242,0.701393,0.403432,1.85706}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -106328.6070 (s.e. 2536.8778)
+Unconstrained log-likelihood (without tree): -30515.3617
+Number of free parameters (#branches + #model parameters): 454
+Akaike information criterion (AIC) score: 213565.2140
+Corrected Akaike information criterion (AICc) score: 213644.0124
+Bayesian information criterion (BIC) score: 216583.3472
+
+Marginal log-likelihood of the tree: -113985.8551
+Marginal Akaike information criterion (mAIC) score: 228879.7102
+
+Total tree length (sum of branch lengths): 14.7067
+Sum of internal branch lengths: 4.7951 (32.6047% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Mytilus_edulis' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                        +--Ameghinomya_antiqua
+                     +--| (77)
+                     |  |              +--Anomalodiscus_squamosus
+                     |  |           +--| (99)
+                     |  |           |  +--Timoclea_subnodulosa
+                     |  |        +--| (92)
+                     |  |        |  |  +--Timoclea_scabra
+                     |  |        |  +--| (100)
+                     |  |        |     +**Timoclea_micra
+                     |  |     +--| (94)
+                     |  |     |  |  +--Timoclea_marica
+                     |  |     |  +--| (88)
+                     |  |     |     +--Timoclea_ovata
+                     |  |  +--| (86)
+                     |  |  |  |     +--Retrotapes_lenticularis
+                     |  |  |  |  +--| (100)
+                     |  |  |  |  |  +--Tawera_spissa
+                     |  |  |  +--| (93)
+                     |  |  |     |  +----Timoclea_levukensis
+                     |  |  |     +--| (95)
+                     |  |  |        |               +--Irus_cumingii
+                     |  |  |        +---------------| (100)
+                     |  |  |                        +**Irus_crenatus
+                     |  +--| (92)
+                     |     |  +---Antigona_chemnitzii
+                     |     +--| (94)
+                     |        +--Antigona_lamellaris
+                  +--| (86)
+                  |  |        +--Anomalocardia_flexuosa
+                  |  |     +--| (99)
+                  |  |     |  +--Anomalocardia_puella
+                  |  |  +--| (100)
+                  |  |  |  |                       +--Callithaca_tenerrima
+                  |  |  |  |                    +--| (98)
+                  |  |  |  |                    |  +--Protocallithaca_adamsii
+                  |  |  |  |                 +--| (100)
+                  |  |  |  |                 |  +--Leukoma_staminea
+                  |  |  |  |              +--| (100)
+                  |  |  |  |              |  |  +---Leukoma_asperrima
+                  |  |  |  |              |  +--| (100)
+                  |  |  |  |              |     |  +--Leukoma_columbiensis
+                  |  |  |  |              |     +--| (100)
+                  |  |  |  |              |        +--Leukoma_grata
+                  |  |  |  |           +--| (100)
+                  |  |  |  |           |  +--Leukoma_jedoensis
+                  |  |  |  |        +--| (99)
+                  |  |  |  |        |  +--Chionista_fluctifraga
+                  |  |  |  |     +--| (98)
+                  |  |  |  |     |  |        +--Chione_cancellata
+                  |  |  |  |     |  |     +--| (98)
+                  |  |  |  |     |  |     |  +--Chione_elevata
+                  |  |  |  |     |  |  +--| (100)
+                  |  |  |  |     |  |  |  +--Chione_subimbricata
+                  |  |  |  |     |  +--| (66)
+                  |  |  |  |     |     +--Leukoma_thaca
+                  |  |  |  |  +--| (81)
+                  |  |  |  |  |  |  +--Lirophora_mariae
+                  |  |  |  |  |  +--| (100)
+                  |  |  |  |  |     +--Lirophora_paphia
+                  |  |  |  +--| (97)
+                  |  |  |     |        +--Chionopsis_intapurpurea
+                  |  |  |     |     +--| (88)
+                  |  |  |     |     |  +--Mercenaria_stimpsoni
+                  |  |  |     |  +--| (99)
+                  |  |  |     |  |  +--Humilaria_kennerleyi
+                  |  |  |     +--| (89)
+                  |  |  |        |  +--Mercenaria_campechiensis
+                  |  |  |        +--| (100)
+                  |  |  |           +--Mercenaria_mercenaria
+                  |  +--| (70)
+                  |     |                 +--Chamelea_gallina
+                  |     |              +--| (100)
+                  |     |              |  +--Chamelea_striatula
+                  |     |           +--| (100)
+                  |     |           |  +--Venus_verrucosa
+                  |     |        +--| (100)
+                  |     |        |  |     +--Clausinella_fasciata
+                  |     |        |  |  +--| (100)
+                  |     |        |  |  |  |  +--Clausinella_punctigera
+                  |     |        |  |  |  +--| (86)
+                  |     |        |  |  |     +--Venus_crebrisulca
+                  |     |        |  +--| (98)
+                  |     |        |     +--Venus_casina
+                  |     |     +--| (100)
+                  |     |     |  |  +--Globivenus_isocardia
+                  |     |     |  +--| (95)
+                  |     |     |     |  +--Globivenus_toreuma
+                  |     |     |     +--| (99)
+                  |     |     |        +--Venus_cassinaeformis
+                  |     |  +--| (80)
+                  |     |  |  +--Dosina_mactracea
+                  |     +--| (64)
+                  |        |     +--Periglypta_corbis
+                  |        |  +--| (94)
+                  |        |  |  |  +--Periglypta_puerpera
+                  |        |  |  +--| (100)
+                  |        |  |     +--Periglypta_exclathrata
+                  |        +--| (100)
+                  |           |     +--Periglypta_listeri
+                  |           |  +--| (91)
+                  |           |  |  +--Periglypta_reticulata
+                  |           +--| (91)
+                  |              +--Periglypta_multicostata
+               +--| (84)
+               |  |                          +**Dosinia_biscocta
+               |  |                       +--| (100)
+               |  |                       |  +**Dosinia_fibula
+               |  |                    +--| (100)
+               |  |                    |  +--Dosinia_troscheli
+               |  |                 +--| (53)
+               |  |                 |  |  +--Dosinia_japonica
+               |  |                 |  +--| (75)
+               |  |                 |     +--Petricola_japonica
+               |  |              +--| (51)
+               |  |              |  |  +--Dosinia_exoleta
+               |  |              |  +--| (100)
+               |  |              |     +--Dosinia_lupinus
+               |  |           +--| (22)
+               |  |           |  +---Dosinia_subrosea
+               |  |        +--| (51)
+               |  |        |  |  +--Dosinia_corrugata
+               |  |        |  +--| (99)
+               |  |        |     +--Dosinia_angulosa
+               |  |     +--| (58)
+               |  |     |  |  +---Dosinia_nedigna
+               |  |     |  +--| (68)
+               |  |     |     |     +--Dosinia_amphidesmoides
+               |  |     |     |  +--| (100)
+               |  |     |     |  |  +**Dosinia_orbiculata
+               |  |     |     +--| (100)
+               |  |     |        +--Dosinia_caerulea
+               |  |  +--| (65)
+               |  |  |  |     +--Dosinia_victoriae
+               |  |  |  |  +--| (100)
+               |  |  |  |  |  +--Dosinia_histrio
+               |  |  |  +--| (72)
+               |  |  |     +--Dosinia_anus
+               |  +--| (97)
+               |     +--Dosinia_alta
+            +--| (53)
+            |  |     +--Placamen_flindersi
+            |  |  +--| (95)
+            |  |  |  |  +--Placamen_isabellina
+            |  |  |  +--| (95)
+            |  |  |     +--Placamen_foliaceum
+            |  +--| (100)
+            |     +--Placamen_lamellatum
+         +--| (56)
+         |  |           +--Cryptonema_producta
+         |  |        +--| (100)
+         |  |        |  |     +--Macridiscus_aequilatera
+         |  |        |  |  +--| (100)
+         |  |        |  |  |  +--Macridiscus_donacinus
+         |  |        |  +--| (100)
+         |  |        |     +--Macridiscus_multifarius
+         |  |     +--| (94)
+         |  |     |  |     +--Ruditapes_aspera
+         |  |     |  |  +--| (100)
+         |  |     |  |  |  +--Ruditapes_bruguieri
+         |  |     |  +--| (76)
+         |  |     |     +--Ruditapes_philippinarum
+         |  |  +--| (98)
+         |  |  |  |        +--Katelysia_peronii
+         |  |  |  |     +--| (100)
+         |  |  |  |     |  +--Katelysia_rhytiphora
+         |  |  |  |  +--| (100)
+         |  |  |  |  |  +--Katelysia_scalarina
+         |  |  |  +--| (72)
+         |  |  |     |                 +--Marcia_hiantina
+         |  |  |     |              +--| (100)
+         |  |  |     |              |  +--Marcia_japonica
+         |  |  |     |           +--| (97)
+         |  |  |     |           |  |     +--Marcia_recens
+         |  |  |     |           |  |  +--| (100)
+         |  |  |     |           |  |  |  +--Tapes_belcheri
+         |  |  |     |           |  +--| (99)
+         |  |  |     |           |     +--Marcia_opima
+         |  |  |     |        +--| (98)
+         |  |  |     |        |  |  +--Tapes_conspersus
+         |  |  |     |        |  +--| (100)
+         |  |  |     |        |     |  +--Tapes_literatus
+         |  |  |     |        |     +--| (100)
+         |  |  |     |        |        |  +--Tapes_araneosus
+         |  |  |     |        |        +--| (99)
+         |  |  |     |        |           +--Tapes_platyptycha
+         |  |  |     |     +--| (45)
+         |  |  |     |     |  +---Polititapes_rhomboides
+         |  |  |     |  +--| (51)
+         |  |  |     |  |  |           +--Paphia_amabilis
+         |  |  |     |  |  |        +--| (100)
+         |  |  |     |  |  |        |  |     +--Paphia_rotundata
+         |  |  |     |  |  |        |  |  +--| (76)
+         |  |  |     |  |  |        |  |  |  |  +--Paphia_semirugata
+         |  |  |     |  |  |        |  |  |  +--| (100)
+         |  |  |     |  |  |        |  |  |     +--Paphia_euglypta
+         |  |  |     |  |  |        |  +--| (98)
+         |  |  |     |  |  |        |     +--Paphia_vernicosa
+         |  |  |     |  |  |     +--| (100)
+         |  |  |     |  |  |     |  |     +--Paphia_philippiana
+         |  |  |     |  |  |     |  |  +--| (99)
+         |  |  |     |  |  |     |  |  |  |  +--Protapes_gallus
+         |  |  |     |  |  |     |  |  |  +--| (99)
+         |  |  |     |  |  |     |  |  |     +--Protapes_motsei
+         |  |  |     |  |  |     |  +--| (100)
+         |  |  |     |  |  |     |     +--Protapes_ziczac
+         |  |  |     |  |  |  +--| (100)
+         |  |  |     |  |  |  |  |     +--Paphia_undulata
+         |  |  |     |  |  |  |  |  +--| (100)
+         |  |  |     |  |  |  |  |  |  +--Paratapes_undulatus
+         |  |  |     |  |  |  |  +--| (100)
+         |  |  |     |  |  |  |     +--Paratapes_textile
+         |  |  |     |  |  +--| (92)
+         |  |  |     |  |     |  +--Polititapes_aureus
+         |  |  |     |  |     +--| (100)
+         |  |  |     |  |        |  +--Ruditapes_decussatus
+         |  |  |     |  |        +--| (86)
+         |  |  |     |  |           +--Venerupis_corrugata
+         |  |  |     +--| (98)
+         |  |  |        +---Polititapes_durus
+         |  +--| (98)
+         |     +--Irus_mitis
+      +--| (90)
+      |  |        +--Austrovenus_stutchburyi
+      |  |     +--| (98)
+      |  |     |  +--Irus_ishibashianus
+      |  |  +--| (97)
+      |  |  |  |  +**Irus_irus
+      |  |  |  +--| (100)
+      |  |  |     +--Irus_macrophylla
+      |  +--| (100)
+      |     +---Venerupis_galactites
+   +--| (77)
+   |  |                                      +--Aphrodora_kurodai
+   |  |                                   +--| (100)
+   |  |                                   |  +--Pitar_sulfureus
+   |  |                                +--| (98)
+   |  |                                |  |  +---Pitar_citrinus
+   |  |                                |  +--| (83)
+   |  |                                |     +---Pitar_striatus
+   |  |                             +--| (97)
+   |  |                             |  +--Jasypitar_fulminatus
+   |  |                          +--| (99)
+   |  |                          |  |  +--Pitar_rudis
+   |  |                          |  +--| (99)
+   |  |                          |     +-----Costellipitar_chordatus
+   |  |                       +--| (94)
+   |  |                       |  +----Pitar_simpsoni
+   |  |                    +--| (100)
+   |  |                    |  |             +--Petricola_lapicida
+   |  |                    |  |          +--| (100)
+   |  |                    |  |          |  +--Mysia_undata
+   |  |                    |  |       +--| (100)
+   |  |                    |  |       |  +---Petricola_divergens
+   |  |                    |  +-------| (100)
+   |  |                    |          |  +--Petricolaria_pholadiformis
+   |  |                    |          +--| (89)
+   |  |                    |             +--Petricola_fabagella
+   |  |                 +--| (99)
+   |  |                 |  |            +--Meretrix_lamarckii
+   |  |                 |  |         +--| (100)
+   |  |                 |  |         |  |     +--Meretrix_lusoria
+   |  |                 |  |         |  |  +--| (100)
+   |  |                 |  |         |  |  |  +--Meretrix_taiwanica
+   |  |                 |  |         |  +--| (100)
+   |  |                 |  |         |     |  +--Meretrix_meretrix
+   |  |                 |  |         |     +--| (85)
+   |  |                 |  |         |        +--Meretrix_petechialis
+   |  |                 |  |      +--| (99)
+   |  |                 |  |      |  |     +--Meretrix_lyrata
+   |  |                 |  |      |  |  +--| (100)
+   |  |                 |  |      |  |  |  +--Meretrix_planisulcata
+   |  |                 |  |      |  +--| (99)
+   |  |                 |  |      |     +----Meretrix_astricta
+   |  |                 |  +------| (100)
+   |  |                 |         +----Meretrix_casta
+   |  |              +--| (52)
+   |  |              |  |               +--Gemma_gemma
+   |  |              |  |            +--| (100)
+   |  |              |  |            |  +--Parastarte_triquetra
+   |  |              |  |     +------| (100)
+   |  |              |  |     |      +----Nutricola_tantilla
+   |  |              |  |  +--| (62)
+   |  |              |  |  |  +--Megapitaria_squalida
+   |  |              |  +--| (60)
+   |  |              |     |     +--Sunetta_concinna
+   |  |              |     |  +--| (100)
+   |  |              |     |  |  |  +--Sunetta_scripta
+   |  |              |     |  |  +--| (90)
+   |  |              |     |  |     +--Sunetta_solanderii
+   |  |              |     +--| (100)
+   |  |              |        +--Sunetta_menstrualis
+   |  |           +--| (76)
+   |  |           |  |  +----Cyclina_sinensis
+   |  |           |  +--| (60)
+   |  |           |     |  +--Ezocallista_brevisiphonata
+   |  |           |     +--| (100)
+   |  |           |        |  +--Saxidomus_nuttalli
+   |  |           |        +--| (100)
+   |  |           |           |  +--Saxidomus_purpurata
+   |  |           |           +--| (100)
+   |  |           |              +--Saxidomus_gigantea
+   |  |        +--| (59)
+   |  |        |  |           +**Callista_chione
+   |  |        |  |        +--| (61)
+   |  |        |  |        |  +----Dosinia_discus
+   |  |        |  |     +--| (65)
+   |  |        |  |     |  |        +--Costacallista_erycina
+   |  |        |  |     |  |     +--| (100)
+   |  |        |  |     |  |     |  +--Costacallista_spuma
+   |  |        |  |     |  |  +--| (100)
+   |  |        |  |     |  |  |  +--Notocallista_impar
+   |  |        |  |     |  +--| (100)
+   |  |        |  |     |     +--Callista_chinensis
+   |  |        |  |  +--| (66)
+   |  |        |  |  |  +--Macrocallista_nimbosa
+   |  |        |  +--| (55)
+   |  |        |     |           +---Clementia_papyracea
+   |  |        |     |        +--| (92)
+   |  |        |     |        |  +--Tivela_mactroides
+   |  |        |     |     +--| (63)
+   |  |        |     |     |  |  +----------Turtonia_minuta
+   |  |        |     |     |  +--| (93)
+   |  |        |     |     |     +--Gomphina_undulosa
+   |  |        |     |  +--| (52)
+   |  |        |     |  |  |  +--Compsomyax_subdiaphana
+   |  |        |     |  |  +--| (93)
+   |  |        |     |  |     +---Cyclinella_tenuis
+   |  |        |     +--| (55)
+   |  |        |        +--Tivela_stultorum
+   |  |     +--| (69)
+   |  |     |  +--Notocallista_disrupta
+   |  |  +--| (88)
+   |  |  |  |    +**Dosinia_isocardia
+   |  |  |  +----| (100)
+   |  |  |       +**Pelecyora_trigona
+   |  +--| (68)
+   |     |                    +--Circe_scripta
+   |     |                 +--| (100)
+   |     |                 |  +**Circe_undatina
+   |     |              +--| (100)
+   |     |              |  +--Circe_plicatina
+   |     |           +--| (99)
+   |     |           |  +--Gafrarium_numulinum
+   |     |        +--| (100)
+   |     |        |  |  +--Gafrarium_dispar
+   |     |        |  +--| (62)
+   |     |        |     +--Gafrarium_divaricatum
+   |     |     +--| (99)
+   |     |     |  |     +--Gafrarium_pectinatum
+   |     |     |  |  +--| (100)
+   |     |     |  |  |  +--Gafrarium_tumidum
+   |     |     |  +--| (99)
+   |     |     |     |    +**Circenita_callipyga
+   |     |     |     +----| (100)
+   |     |     |          +--Circenita_varia
+   |     |  +--| (71)
+   |     |  |  +----------------Dosinia_hepatica
+   |     +--| (77)
+   |        |  +-----Circe_rivularis
+   |        +--| (77)
+   |           |      +--Hyphantosoma_caperi
+   |           +------| (100)
+   |                  |  +--Lioconcha_ornata
+   |                  +--| (100)
+   |                     +--Lioconcha_annettae
++--| (77)
+|  +---Calyptogena_pacifica
+|
++--------Spisula_solida
+|
++----------------------------------------------------------Mytilus_edulis
+
+Tree in newick format:
+
+(((((((((Ameghinomya_antiqua:0.0817681129,(((((Anomalodiscus_squamosus:0.0614081282,Timoclea_subnodulosa:0.0591160476)99:0.0090123166,(Timoclea_scabra:0.0005207727,Timoclea_micra:0.0000023943)100:0.0846465295)92:0.0161438879,(Timoclea_marica:0.0714866202,Timoclea_ovata:0.0662168922)88:0.0126379369)94:0.0159228402,((Retrotapes_lenticularis:0.0169267292,Tawera_spissa:0.0084216006)100:0.0360874668,(Timoclea_levukensis:0.1133476905,(Irus_cumingii:0.0544037738,Irus_crenatus:0.0000028763)100:0.3428210218)95:0.0453041892)93:0.0152755608)86:0.0106361320,(Antigona_chemnitzii:0.0923158995,Antigona_lamellaris:0.0508429608)94:0.0131410722)92:0.0081699904)77:0.0072347854,(((Anomalocardia_flexuosa:0.0530470319,Anomalocardia_puella:0.0556179412)99:0.0299913429,((((((((Callithaca_tenerrima:0.0296046326,Protocallithaca_adamsii:0.0087476301)98:0.0073929213,Leukoma_staminea:0.0062836406)100:0.0106612002,(Leukoma_asperrima:0.0996674184,(Leukoma_columbiensis:0.0728953218,Leukoma_grata:0.0549193175)100:0.0371889068)100:0.0308365801)100:0.0157929284,Leukoma_jedoensis:0.0455455996)100:0.0133766208,Chionista_fluctifraga:0.0678945680)99:0.0240260956,(((Chione_cancellata:0.0048240802,Chione_elevata:0.0063205807)98:0.0094965398,Chione_subimbricata:0.0068608643)100:0.0299977198,Leukoma_thaca:0.0522320883)66:0.0060608156)98:0.0090147827,(Lirophora_mariae:0.0397054625,Lirophora_paphia:0.0309877849)100:0.0406477073)81:0.0055979458,(((Chionopsis_intapurpurea:0.0645950062,Mercenaria_stimpsoni:0.0120206645)88:0.0062184077,Humilaria_kennerleyi:0.0268786885)99:0.0160859518,(Mercenaria_campechiensis:0.0174832159,Mercenaria_mercenaria:0.0017800262)100:0.0283105050)89:0.0100611837)97:0.0120485834)100:0.0243374445,((((((Chamelea_gallina:0.0050542955,Chamelea_striatula:0.0164682513)100:0.0337596062,Venus_verrucosa:0.0153488530)100:0.0063192796,((Clausinella_fasciata:0.0665454282,(Clausinella_punctigera:0.0280174757,Venus_crebrisulca:0.0331867650)86:0.0143732725)100:0.0148883327,Venus_casina:0.0328442218)98:0.0066813602)100:0.0080728607,(Globivenus_isocardia:0.0487407124,(Globivenus_toreuma:0.0320504056,Venus_cassinaeformis:0.0345529609)99:0.0068021900)95:0.0048315754)100:0.0098152821,Dosina_mactracea:0.0432601296)80:0.0079405315,((Periglypta_corbis:0.0239379086,(Periglypta_puerpera:0.0191723132,Periglypta_exclathrata:0.0158670703)100:0.0056842374)94:0.0156975166,((Periglypta_listeri:0.0693714699,Periglypta_reticulata:0.0156002351)91:0.0227473665,Periglypta_multicostata:0.0436938438)91:0.0147673359)100:0.0310840597)64:0.0052005912)70:0.0045182356)86:0.0066193273,(((((((((Dosinia_biscocta:0.0000029354,Dosinia_fibula:0.0000010137)100:0.0263214801,Dosinia_troscheli:0.0156434144)100:0.0200186449,(Dosinia_japonica:0.0163293761,Petricola_japonica:0.0746604467)75:0.0089548194)53:0.0050262185,(Dosinia_exoleta:0.0148326155,Dosinia_lupinus:0.0198877385)100:0.0342409438)51:0.0049984071,Dosinia_subrosea:0.0890213296)22:0.0016302819,(Dosinia_corrugata:0.0257704294,Dosinia_angulosa:0.0322039037)99:0.0170605712)51:0.0075408843,(Dosinia_nedigna:0.0969460555,((Dosinia_amphidesmoides:0.0036698003,Dosinia_orbiculata:0.0000027196)100:0.0286122177,Dosinia_caerulea:0.0842766156)100:0.0480114735)68:0.0080307263)58:0.0046756248,((Dosinia_victoriae:0.0061752539,Dosinia_histrio:0.0079612657)100:0.0480639281,Dosinia_anus:0.0558619392)72:0.0114937961)65:0.0073223948,Dosinia_alta:0.0591692204)97:0.0101802617)84:0.0055573199,((Placamen_flindersi:0.0360624458,(Placamen_isabellina:0.0305755248,Placamen_foliaceum:0.0249940439)95:0.0066896847)95:0.0092328756,Placamen_lamellatum:0.0300722406)100:0.0562510610)53:0.0033603986,((((Cryptonema_producta:0.0613292008,((Macridiscus_aequilatera:0.0033473847,Macridiscus_donacinus:0.0010927714)100:0.0098488355,Macridiscus_multifarius:0.0252255519)100:0.0570729367)100:0.0280668494,((Ruditapes_aspera:0.0023854857,Ruditapes_bruguieri:0.0042330073)100:0.0540358985,Ruditapes_philippinarum:0.0234408205)76:0.0350874278)94:0.0341744064,(((Katelysia_peronii:0.0444317592,Katelysia_rhytiphora:0.0203845299)100:0.0174007889,Katelysia_scalarina:0.0464197085)100:0.0434838431,((((((Marcia_hiantina:0.0265011685,Marcia_japonica:0.0706539387)100:0.0237774653,((Marcia_recens:0.0217589790,Tapes_belcheri:0.0406952750)100:0.0141712338,Marcia_opima:0.0579054857)99:0.0204618154)97:0.0115251184,(Tapes_conspersus:0.0374724439,(Tapes_literatus:0.0549124732,(Tapes_araneosus:0.0548884707,Tapes_platyptycha:0.0830330897)99:0.0160503153)100:0.0250956519)100:0.0089300038)98:0.0223995782,Polititapes_rhomboides:0.0961408143)45:0.0060287299,((((Paphia_amabilis:0.0286129153,((Paphia_rotundata:0.0164688427,(Paphia_semirugata:0.0139746443,Paphia_euglypta:0.0627276885)100:0.0348797322)76:0.0034470404,Paphia_vernicosa:0.0598601057)98:0.0089005734)100:0.0467323964,((Paphia_philippiana:0.0010121799,(Protapes_gallus:0.0025767525,Protapes_motsei:0.0003502055)99:0.0011392987)99:0.0333628501,Protapes_ziczac:0.0699986927)100:0.0744978008)100:0.0102018136,((Paphia_undulata:0.0002905987,Paratapes_undulatus:0.0358745604)100:0.0192397819,Paratapes_textile:0.0158216878)100:0.0419507281)100:0.0148453328,(Polititapes_aureus:0.0839337865,(Ruditapes_decussatus:0.0286141665,Venerupis_corrugata:0.0381788062)86:0.0179392452)100:0.0167840731)92:0.0062947275)51:0.0067275169,Polititapes_durus:0.0914773748)98:0.0378220041)72:0.0095378866)98:0.0256248415,Irus_mitis:0.0782437580)98:0.0287850296)56:0.0042321352,(((Austrovenus_stutchburyi:0.0415607028,Irus_ishibashianus:0.0531690616)98:0.0071292020,(Irus_irus:0.0000029033,Irus_macrophylla:0.0060115710)100:0.0830273849)97:0.0040259462,Venerupis_galactites:0.1039908494)100:0.0150826158)90:0.0260837296,(((((((((((((Aphrodora_kurodai:0.0593978189,Pitar_sulfureus:0.0408293405)100:0.0353795287,(Pitar_citrinus:0.0956214867,Pitar_striatus:0.0857420527)83:0.0131419793)98:0.0284524582,Jasypitar_fulminatus:0.0778464528)97:0.0160139677,(Pitar_rudis:0.0696207395,Costellipitar_chordatus:0.1319585965)99:0.0306725275)99:0.0227195063,Pitar_simpsoni:0.1090051442)94:0.0124448485,(((Petricola_lapicida:0.0561689758,Mysia_undata:0.0558619244)100:0.0070385961,Petricola_divergens:0.0907299514)100:0.0345073456,(Petricolaria_pholadiformis:0.0604360146,Petricola_fabagella:0.0585313821)89:0.0127358022)100:0.1781958904)100:0.0220246886,(((Meretrix_lamarckii:0.0356255009,((Meretrix_lusoria:0.0009573023,Meretrix_taiwanica:0.0011044035)100:0.0069604925,(Meretrix_meretrix:0.0138224537,Meretrix_petechialis:0.0072233337)85:0.0053005664)100:0.0277799344)100:0.0122279770,((Meretrix_lyrata:0.0161660378,Meretrix_planisulcata:0.0229675277)100:0.0149570462,Meretrix_astricta:0.1172562156)99:0.0077182996)99:0.0130854288,Meretrix_casta:0.1270882721)100:0.1603419343)99:0.0338149653,((((Gemma_gemma:0.0152186449,Parastarte_triquetra:0.0416401445)100:0.0436890602,Nutricola_tantilla:0.1218899413)100:0.1531185544,Megapitaria_squalida:0.0609416150)62:0.0624335209,((Sunetta_concinna:0.0495081437,(Sunetta_scripta:0.0291452150,Sunetta_solanderii:0.0262172000)90:0.0066567344)100:0.0518520377,Sunetta_menstrualis:0.0793891286)100:0.0770705877)60:0.0235913011)52:0.0092254813,(Cyclina_sinensis:0.1228882468,(Ezocallista_brevisiphonata:0.0400398276,(Saxidomus_nuttalli:0.0527823129,(Saxidomus_purpurata:0.0084958434,Saxidomus_gigantea:0.0168366853)100:0.0074956078)100:0.0156189454)100:0.0510527459)60:0.0153585395)76:0.0029927854,((((Callista_chione:0.0000027957,Dosinia_discus:0.1208778389)61:0.0551136097,(((Costacallista_erycina:0.0152295750,Costacallista_spuma:0.0159041694)100:0.0160088687,Notocallista_impar:0.0277409881)100:0.0119206631,Callista_chinensis:0.0425858994)100:0.0097241590)65:0.0268852712,Macrocallista_nimbosa:0.0510993208)66:0.0309056857,((((Clementia_papyracea:0.1033795868,Tivela_mactroides:0.0753117394)92:0.0210781230,(Turtonia_minuta:0.2494077296,Gomphina_undulosa:0.0688409197)93:0.0193550002)63:0.0105717787,(Compsomyax_subdiaphana:0.0344239899,Cyclinella_tenuis:0.0889098905)93:0.0256965529)52:0.0048829766,Tivela_stultorum:0.0692627050)55:0.0065152684)55:0.0087435469)59:0.0185158011,Notocallista_disrupta:0.0430241285)69:0.0004984971,(Dosinia_isocardia:0.0000023956,Pelecyora_trigona:0.0000024138)100:0.1165239837)88:0.0189815990,(((((((Circe_scripta:0.0015520768,Circe_undatina:0.0000010137)100:0.0179014264,Circe_plicatina:0.0327847851)100:0.0130114828,Gafrarium_numulinum:0.0515777136)99:0.0157956534,(Gafrarium_dispar:0.0428243077,Gafrarium_divaricatum:0.0541843751)62:0.0138720638)100:0.0455907191,((Gafrarium_pectinatum:0.0518438376,Gafrarium_tumidum:0.0511378909)100:0.0204583178,(Circenita_callipyga:0.0000026360,Circenita_varia:0.0009557852)100:0.1163261172)99:0.0200172958)99:0.0215317761,Dosinia_hepatica:0.3765215623)71:0.0299226763,(Circe_rivularis:0.1386651086,(Hyphantosoma_caperi:0.0491286849,(Lioconcha_ornata:0.0111356692,Lioconcha_annettae:0.0083624290)100:0.0598941093)100:0.1576629444)77:0.0266765747)77:0.0463734120)68:0.0145300200)77:0.0549353952,Calyptogena_pacifica:0.1023847656)77:0.0626852385,Spisula_solida:0.2019476541,Mytilus_edulis:1.2772971502);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -106328.561188
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                        +--Ameghinomya_antiqua
+                     +--| (77)
+                     |  |              +--Anomalodiscus_squamosus
+                     |  |           +--| (99)
+                     |  |           |  +--Timoclea_subnodulosa
+                     |  |        +--| (92)
+                     |  |        |  |  +--Timoclea_scabra
+                     |  |        |  +--| (100)
+                     |  |        |     +--Timoclea_micra
+                     |  |     +--| (94)
+                     |  |     |  |  +--Timoclea_marica
+                     |  |     |  +--| (88)
+                     |  |     |     +--Timoclea_ovata
+                     |  |  +--| (86)
+                     |  |  |  |     +--Retrotapes_lenticularis
+                     |  |  |  |  +--| (100)
+                     |  |  |  |  |  +--Tawera_spissa
+                     |  |  |  +--| (93)
+                     |  |  |     |  +----Timoclea_levukensis
+                     |  |  |     +--| (95)
+                     |  |  |        |               +--Irus_cumingii
+                     |  |  |        +---------------| (100)
+                     |  |  |                        +--Irus_crenatus
+                     |  +--| (92)
+                     |     |  +---Antigona_chemnitzii
+                     |     +--| (94)
+                     |        +--Antigona_lamellaris
+                  +--| (86)
+                  |  |        +--Anomalocardia_flexuosa
+                  |  |     +--| (99)
+                  |  |     |  +--Anomalocardia_puella
+                  |  |  +--| (100)
+                  |  |  |  |                       +--Callithaca_tenerrima
+                  |  |  |  |                    +--| (98)
+                  |  |  |  |                    |  +--Protocallithaca_adamsii
+                  |  |  |  |                 +--| (100)
+                  |  |  |  |                 |  +--Leukoma_staminea
+                  |  |  |  |              +--| (100)
+                  |  |  |  |              |  |  +---Leukoma_asperrima
+                  |  |  |  |              |  +--| (100)
+                  |  |  |  |              |     |  +--Leukoma_columbiensis
+                  |  |  |  |              |     +--| (100)
+                  |  |  |  |              |        +--Leukoma_grata
+                  |  |  |  |           +--| (100)
+                  |  |  |  |           |  +--Leukoma_jedoensis
+                  |  |  |  |        +--| (99)
+                  |  |  |  |        |  +--Chionista_fluctifraga
+                  |  |  |  |     +--| (98)
+                  |  |  |  |     |  |        +--Chione_cancellata
+                  |  |  |  |     |  |     +--| (98)
+                  |  |  |  |     |  |     |  +--Chione_elevata
+                  |  |  |  |     |  |  +--| (100)
+                  |  |  |  |     |  |  |  +--Chione_subimbricata
+                  |  |  |  |     |  +--| (66)
+                  |  |  |  |     |     +--Leukoma_thaca
+                  |  |  |  |  +--| (81)
+                  |  |  |  |  |  |  +--Lirophora_mariae
+                  |  |  |  |  |  +--| (100)
+                  |  |  |  |  |     +--Lirophora_paphia
+                  |  |  |  +--| (97)
+                  |  |  |     |        +--Chionopsis_intapurpurea
+                  |  |  |     |     +--| (88)
+                  |  |  |     |     |  +--Mercenaria_stimpsoni
+                  |  |  |     |  +--| (99)
+                  |  |  |     |  |  +--Humilaria_kennerleyi
+                  |  |  |     +--| (89)
+                  |  |  |        |  +--Mercenaria_campechiensis
+                  |  |  |        +--| (100)
+                  |  |  |           +--Mercenaria_mercenaria
+                  |  +--| (70)
+                  |     |                 +--Chamelea_gallina
+                  |     |              +--| (100)
+                  |     |              |  +--Chamelea_striatula
+                  |     |           +--| (100)
+                  |     |           |  +--Venus_verrucosa
+                  |     |        +--| (100)
+                  |     |        |  |     +--Clausinella_fasciata
+                  |     |        |  |  +--| (100)
+                  |     |        |  |  |  |  +--Clausinella_punctigera
+                  |     |        |  |  |  +--| (86)
+                  |     |        |  |  |     +--Venus_crebrisulca
+                  |     |        |  +--| (98)
+                  |     |        |     +--Venus_casina
+                  |     |     +--| (100)
+                  |     |     |  |  +--Globivenus_isocardia
+                  |     |     |  +--| (95)
+                  |     |     |     |  +--Globivenus_toreuma
+                  |     |     |     +--| (99)
+                  |     |     |        +--Venus_cassinaeformis
+                  |     |  +--| (80)
+                  |     |  |  +--Dosina_mactracea
+                  |     +--| (64)
+                  |        |     +--Periglypta_corbis
+                  |        |  +--| (94)
+                  |        |  |  |  +--Periglypta_puerpera
+                  |        |  |  +--| (100)
+                  |        |  |     +--Periglypta_exclathrata
+                  |        +--| (100)
+                  |           |     +--Periglypta_listeri
+                  |           |  +--| (91)
+                  |           |  |  +--Periglypta_reticulata
+                  |           +--| (91)
+                  |              +--Periglypta_multicostata
+               +--| (84)
+               |  |                       +--Dosinia_biscocta
+               |  |                    +--| (100)
+               |  |                    |  +--Dosinia_fibula
+               |  |                 +--| (100)
+               |  |                 |  +--Dosinia_troscheli
+               |  |              +--| (53)
+               |  |              |  |  +--Dosinia_japonica
+               |  |              |  +--| (75)
+               |  |              |     +--Petricola_japonica
+               |  |           +--| (51)
+               |  |           |  |  +--Dosinia_exoleta
+               |  |           |  +--| (100)
+               |  |           |     +--Dosinia_lupinus
+               |  |        +--| (51)
+               |  |        |  |     +--Dosinia_corrugata
+               |  |        |  |  +--| (99)
+               |  |        |  |  |  +--Dosinia_angulosa
+               |  |        |  +--| (38)
+               |  |        |     +---Dosinia_subrosea
+               |  |     +--| (58)
+               |  |     |  |  +---Dosinia_nedigna
+               |  |     |  +--| (68)
+               |  |     |     |     +--Dosinia_amphidesmoides
+               |  |     |     |  +--| (100)
+               |  |     |     |  |  +--Dosinia_orbiculata
+               |  |     |     +--| (100)
+               |  |     |        +--Dosinia_caerulea
+               |  |  +--| (65)
+               |  |  |  |     +--Dosinia_victoriae
+               |  |  |  |  +--| (100)
+               |  |  |  |  |  +--Dosinia_histrio
+               |  |  |  +--| (72)
+               |  |  |     +--Dosinia_anus
+               |  +--| (97)
+               |     +--Dosinia_alta
+            +--| (53)
+            |  |     +--Placamen_flindersi
+            |  |  +--| (95)
+            |  |  |  |  +--Placamen_isabellina
+            |  |  |  +--| (95)
+            |  |  |     +--Placamen_foliaceum
+            |  +--| (100)
+            |     +--Placamen_lamellatum
+         +--| (56)
+         |  |           +--Cryptonema_producta
+         |  |        +--| (100)
+         |  |        |  |     +--Macridiscus_aequilatera
+         |  |        |  |  +--| (100)
+         |  |        |  |  |  +--Macridiscus_donacinus
+         |  |        |  +--| (100)
+         |  |        |     +--Macridiscus_multifarius
+         |  |     +--| (94)
+         |  |     |  |     +--Ruditapes_aspera
+         |  |     |  |  +--| (100)
+         |  |     |  |  |  +--Ruditapes_bruguieri
+         |  |     |  +--| (76)
+         |  |     |     +--Ruditapes_philippinarum
+         |  |  +--| (98)
+         |  |  |  |        +--Katelysia_peronii
+         |  |  |  |     +--| (100)
+         |  |  |  |     |  +--Katelysia_rhytiphora
+         |  |  |  |  +--| (100)
+         |  |  |  |  |  +--Katelysia_scalarina
+         |  |  |  +--| (72)
+         |  |  |     |                 +--Marcia_hiantina
+         |  |  |     |              +--| (100)
+         |  |  |     |              |  +--Marcia_japonica
+         |  |  |     |           +--| (97)
+         |  |  |     |           |  |     +--Marcia_recens
+         |  |  |     |           |  |  +--| (100)
+         |  |  |     |           |  |  |  +--Tapes_belcheri
+         |  |  |     |           |  +--| (99)
+         |  |  |     |           |     +--Marcia_opima
+         |  |  |     |        +--| (98)
+         |  |  |     |        |  |  +--Tapes_conspersus
+         |  |  |     |        |  +--| (100)
+         |  |  |     |        |     |  +--Tapes_literatus
+         |  |  |     |        |     +--| (100)
+         |  |  |     |        |        |  +--Tapes_araneosus
+         |  |  |     |        |        +--| (99)
+         |  |  |     |        |           +--Tapes_platyptycha
+         |  |  |     |     +--| (45)
+         |  |  |     |     |  +---Polititapes_rhomboides
+         |  |  |     |  +--| (51)
+         |  |  |     |  |  |           +--Paphia_amabilis
+         |  |  |     |  |  |        +--| (100)
+         |  |  |     |  |  |        |  |     +--Paphia_rotundata
+         |  |  |     |  |  |        |  |  +--| (76)
+         |  |  |     |  |  |        |  |  |  |  +--Paphia_semirugata
+         |  |  |     |  |  |        |  |  |  +--| (100)
+         |  |  |     |  |  |        |  |  |     +--Paphia_euglypta
+         |  |  |     |  |  |        |  +--| (98)
+         |  |  |     |  |  |        |     +--Paphia_vernicosa
+         |  |  |     |  |  |     +--| (100)
+         |  |  |     |  |  |     |  |     +--Paphia_philippiana
+         |  |  |     |  |  |     |  |  +--| (99)
+         |  |  |     |  |  |     |  |  |  |  +--Protapes_gallus
+         |  |  |     |  |  |     |  |  |  +--| (99)
+         |  |  |     |  |  |     |  |  |     +--Protapes_motsei
+         |  |  |     |  |  |     |  +--| (100)
+         |  |  |     |  |  |     |     +--Protapes_ziczac
+         |  |  |     |  |  |  +--| (100)
+         |  |  |     |  |  |  |  |     +--Paphia_undulata
+         |  |  |     |  |  |  |  |  +--| (100)
+         |  |  |     |  |  |  |  |  |  +--Paratapes_undulatus
+         |  |  |     |  |  |  |  +--| (100)
+         |  |  |     |  |  |  |     +--Paratapes_textile
+         |  |  |     |  |  +--| (92)
+         |  |  |     |  |     |  +--Polititapes_aureus
+         |  |  |     |  |     +--| (100)
+         |  |  |     |  |        |  +--Ruditapes_decussatus
+         |  |  |     |  |        +--| (86)
+         |  |  |     |  |           +--Venerupis_corrugata
+         |  |  |     +--| (98)
+         |  |  |        +---Polititapes_durus
+         |  +--| (98)
+         |     +--Irus_mitis
+      +--| (90)
+      |  |        +--Austrovenus_stutchburyi
+      |  |     +--| (98)
+      |  |     |  +--Irus_ishibashianus
+      |  |  +--| (97)
+      |  |  |  |  +--Irus_irus
+      |  |  |  +--| (100)
+      |  |  |     +--Irus_macrophylla
+      |  +--| (100)
+      |     +---Venerupis_galactites
+   +--| (77)
+   |  |                                      +--Aphrodora_kurodai
+   |  |                                   +--| (100)
+   |  |                                   |  +--Pitar_sulfureus
+   |  |                                +--| (98)
+   |  |                                |  |  +---Pitar_citrinus
+   |  |                                |  +--| (83)
+   |  |                                |     +---Pitar_striatus
+   |  |                             +--| (97)
+   |  |                             |  +--Jasypitar_fulminatus
+   |  |                          +--| (99)
+   |  |                          |  |  +--Pitar_rudis
+   |  |                          |  +--| (99)
+   |  |                          |     +-----Costellipitar_chordatus
+   |  |                       +--| (94)
+   |  |                       |  +----Pitar_simpsoni
+   |  |                    +--| (100)
+   |  |                    |  |             +--Petricola_lapicida
+   |  |                    |  |          +--| (100)
+   |  |                    |  |          |  +--Mysia_undata
+   |  |                    |  |       +--| (100)
+   |  |                    |  |       |  +---Petricola_divergens
+   |  |                    |  +-------| (100)
+   |  |                    |          |  +--Petricolaria_pholadiformis
+   |  |                    |          +--| (89)
+   |  |                    |             +--Petricola_fabagella
+   |  |                 +--| (99)
+   |  |                 |  |            +--Meretrix_lamarckii
+   |  |                 |  |         +--| (100)
+   |  |                 |  |         |  |     +--Meretrix_lusoria
+   |  |                 |  |         |  |  +--| (100)
+   |  |                 |  |         |  |  |  +--Meretrix_taiwanica
+   |  |                 |  |         |  +--| (100)
+   |  |                 |  |         |     |  +--Meretrix_meretrix
+   |  |                 |  |         |     +--| (85)
+   |  |                 |  |         |        +--Meretrix_petechialis
+   |  |                 |  |      +--| (99)
+   |  |                 |  |      |  |     +--Meretrix_lyrata
+   |  |                 |  |      |  |  +--| (100)
+   |  |                 |  |      |  |  |  +--Meretrix_planisulcata
+   |  |                 |  |      |  +--| (99)
+   |  |                 |  |      |     +----Meretrix_astricta
+   |  |                 |  +------| (100)
+   |  |                 |         +----Meretrix_casta
+   |  |              +--| (52)
+   |  |              |  |               +--Gemma_gemma
+   |  |              |  |            +--| (100)
+   |  |              |  |            |  +--Parastarte_triquetra
+   |  |              |  |     +------| (100)
+   |  |              |  |     |      +----Nutricola_tantilla
+   |  |              |  |  +--| (62)
+   |  |              |  |  |  +--Megapitaria_squalida
+   |  |              |  +--| (60)
+   |  |              |     |     +--Sunetta_concinna
+   |  |              |     |  +--| (100)
+   |  |              |     |  |  |  +--Sunetta_scripta
+   |  |              |     |  |  +--| (90)
+   |  |              |     |  |     +--Sunetta_solanderii
+   |  |              |     +--| (100)
+   |  |              |        +--Sunetta_menstrualis
+   |  |           +--| (76)
+   |  |           |  |  +----Cyclina_sinensis
+   |  |           |  +--| (60)
+   |  |           |     |  +--Ezocallista_brevisiphonata
+   |  |           |     +--| (100)
+   |  |           |        |  +--Saxidomus_nuttalli
+   |  |           |        +--| (100)
+   |  |           |           |  +--Saxidomus_purpurata
+   |  |           |           +--| (100)
+   |  |           |              +--Saxidomus_gigantea
+   |  |        +--| (59)
+   |  |        |  |           +--Callista_chione
+   |  |        |  |        +--| (61)
+   |  |        |  |        |  +----Dosinia_discus
+   |  |        |  |     +--| (65)
+   |  |        |  |     |  |        +--Costacallista_erycina
+   |  |        |  |     |  |     +--| (100)
+   |  |        |  |     |  |     |  +--Costacallista_spuma
+   |  |        |  |     |  |  +--| (100)
+   |  |        |  |     |  |  |  +--Notocallista_impar
+   |  |        |  |     |  +--| (100)
+   |  |        |  |     |     +--Callista_chinensis
+   |  |        |  |  +--| (66)
+   |  |        |  |  |  +--Macrocallista_nimbosa
+   |  |        |  +--| (55)
+   |  |        |     |           +---Clementia_papyracea
+   |  |        |     |        +--| (92)
+   |  |        |     |        |  +--Tivela_mactroides
+   |  |        |     |     +--| (63)
+   |  |        |     |     |  |  +----------Turtonia_minuta
+   |  |        |     |     |  +--| (93)
+   |  |        |     |     |     +--Gomphina_undulosa
+   |  |        |     |  +--| (52)
+   |  |        |     |  |  |  +--Compsomyax_subdiaphana
+   |  |        |     |  |  +--| (93)
+   |  |        |     |  |     +---Cyclinella_tenuis
+   |  |        |     +--| (55)
+   |  |        |        +--Tivela_stultorum
+   |  |     +--| (69)
+   |  |     |  +--Notocallista_disrupta
+   |  |  +--| (88)
+   |  |  |  |    +--Dosinia_isocardia
+   |  |  |  +----| (100)
+   |  |  |       +--Pelecyora_trigona
+   |  +--| (68)
+   |     |                    +--Circe_scripta
+   |     |                 +--| (100)
+   |     |                 |  +--Circe_undatina
+   |     |              +--| (100)
+   |     |              |  +--Circe_plicatina
+   |     |           +--| (99)
+   |     |           |  +--Gafrarium_numulinum
+   |     |        +--| (100)
+   |     |        |  |  +--Gafrarium_dispar
+   |     |        |  +--| (62)
+   |     |        |     +--Gafrarium_divaricatum
+   |     |     +--| (99)
+   |     |     |  |     +--Gafrarium_pectinatum
+   |     |     |  |  +--| (100)
+   |     |     |  |  |  +--Gafrarium_tumidum
+   |     |     |  +--| (99)
+   |     |     |     |    +--Circenita_callipyga
+   |     |     |     +----| (100)
+   |     |     |          +--Circenita_varia
+   |     |  +--| (71)
+   |     |  |  +----------------Dosinia_hepatica
+   |     +--| (77)
+   |        |  +-----Circe_rivularis
+   |        +--| (77)
+   |           |      +--Hyphantosoma_caperi
+   |           +------| (100)
+   |                  |  +--Lioconcha_ornata
+   |                  +--| (100)
+   |                     +--Lioconcha_annettae
++--| (77)
+|  +---Calyptogena_pacifica
+|
++--------Spisula_solida
+|
++-----------------------------------------------------------Mytilus_edulis
+
+
+Consensus tree in newick format: 
+
+(((((((((Ameghinomya_antiqua:0.0817017072,(((((Anomalodiscus_squamosus:0.0614009795,Timoclea_subnodulosa:0.0591006695)99:0.0089692370,(Timoclea_scabra:0.0005203746,Timoclea_micra:0.0000029079)100:0.0845980872)92:0.0161615345,(Timoclea_marica:0.0714493505,Timoclea_ovata:0.0661842382)88:0.0126346027)94:0.0159140527,((Retrotapes_lenticularis:0.0169198635,Tawera_spissa:0.0084175463)100:0.0360619701,(Timoclea_levukensis:0.1132733477,(Irus_cumingii:0.0543718278,Irus_crenatus:0.0000025957)100:0.3426616270)95:0.0453438978)93:0.0152687555)86:0.0106399140,(Antigona_chemnitzii:0.0922652946,Antigona_lamellaris:0.0508217326)94:0.0131330419)92:0.0081768352)77:0.0072172415,(((Anomalocardia_flexuosa:0.0530303694,Anomalocardia_puella:0.0555985678)99:0.0299446167,((((((((Callithaca_tenerrima:0.0295907377,Protocallithaca_adamsii:0.0087416948)98:0.0073901710,Leukoma_staminea:0.0062811465)100:0.0106587790,(Leukoma_asperrima:0.0996215421,(Leukoma_columbiensis:0.0728719171,Leukoma_grata:0.0548900859)100:0.0371731774)100:0.0308314714)100:0.0157853941,Leukoma_jedoensis:0.0455288698)100:0.0133816743,Chionista_fluctifraga:0.0678659416)99:0.0240093574,(((Chione_cancellata:0.0048225402,Chione_elevata:0.0063187343)98:0.0094937848,Chione_subimbricata:0.0068571028)100:0.0299773276,Leukoma_thaca:0.0522175389)66:0.0060623000)98:0.0090103322,(Lirophora_mariae:0.0396909206,Lirophora_paphia:0.0309759355)100:0.0406326974)81:0.0055959518,(((Chionopsis_intapurpurea:0.0645693078,Mercenaria_stimpsoni:0.0120160579)88:0.0062162486,Humilaria_kennerleyi:0.0268671590)99:0.0160749961,(Mercenaria_campechiensis:0.0174874114,Mercenaria_mercenaria:0.0017749921)100:0.0283109896)89:0.0100566553)97:0.0120670189)100:0.0243265998,((((((Chamelea_gallina:0.0050517385,Chamelea_striatula:0.0164618784)100:0.0337475606,Venus_verrucosa:0.0153419013)100:0.0063163355,((Clausinella_fasciata:0.0665167001,(Clausinella_punctigera:0.0280060642,Venus_crebrisulca:0.0331733647)86:0.0143687669)100:0.0148809334,Venus_casina:0.0328271477)98:0.0066784599)100:0.0080727598,(Globivenus_isocardia:0.0487195583,(Globivenus_toreuma:0.0320365043,Venus_cassinaeformis:0.0345350931)99:0.0067988131)95:0.0048254914)100:0.0098069584,Dosina_mactracea:0.0432470179)80:0.0079366966,((Periglypta_corbis:0.0239331072,(Periglypta_puerpera:0.0191673144,Periglypta_exclathrata:0.0158620296)100:0.0056694553)94:0.0156949668,((Periglypta_listeri:0.0693635710,Periglypta_reticulata:0.0155973177)91:0.0227145664,Periglypta_multicostata:0.0436772244)91:0.0147679375)100:0.0310777185)64:0.0051937454)70:0.0045247566)86:0.0066190479,((((((((Dosinia_biscocta:0.0000026971,Dosinia_fibula:0.0000024864)100:0.0263453881,Dosinia_troscheli:0.0156016470)100:0.0200071374,(Dosinia_japonica:0.0162897427,Petricola_japonica:0.0747050694)75:0.0089707783)53:0.0050597037,(Dosinia_exoleta:0.0148423586,Dosinia_lupinus:0.0198625612)100:0.0342526658)51:0.0063933583,((Dosinia_corrugata:0.0256538689,Dosinia_angulosa:0.0322795893)99:0.0150657584,Dosinia_subrosea:0.0883395576)38:0.0021890533)51:0.0075726289,(Dosinia_nedigna:0.0969289638,((Dosinia_amphidesmoides:0.0036688837,Dosinia_orbiculata:0.0000020901)100:0.0286179312,Dosinia_caerulea:0.0842012666)100:0.0478117960)68:0.0080081462)58:0.0046743075,((Dosinia_victoriae:0.0061477027,Dosinia_histrio:0.0079804971)100:0.0480538978,Dosinia_anus:0.0557309656)72:0.0116167848)65:0.0073423707,Dosinia_alta:0.0592938252)97:0.0101116392)84:0.0055443436,((Placamen_flindersi:0.0360469726,(Placamen_isabellina:0.0305636403,Placamen_foliaceum:0.0249794701)95:0.0066857964)95:0.0092365705,Placamen_lamellatum:0.0300528754)100:0.0562438416)53:0.0033692814,((((Cryptonema_producta:0.0612875424,((Macridiscus_aequilatera:0.0033449811,Macridiscus_donacinus:0.0010926061)100:0.0098519379,Macridiscus_multifarius:0.0252015179)100:0.0570460529)100:0.0280621703,((Ruditapes_aspera:0.0023845069,Ruditapes_bruguieri:0.0042304809)100:0.0540109269,Ruditapes_philippinarum:0.0234402766)76:0.0350751043)94:0.0341567163,(((Katelysia_peronii:0.0444144115,Katelysia_rhytiphora:0.0203741498)100:0.0173952348,Katelysia_scalarina:0.0463928580)100:0.0434578397,((((((Marcia_hiantina:0.0264910132,Marcia_japonica:0.0706197396)100:0.0237703341,((Marcia_recens:0.0217472571,Tapes_belcheri:0.0406762782)100:0.0141662370,Marcia_opima:0.0578800062)99:0.0204502621)97:0.0115216753,(Tapes_conspersus:0.0374608656,(Tapes_literatus:0.0548945786,(Tapes_araneosus:0.0548592201,Tapes_platyptycha:0.0829890845)99:0.0160398679)100:0.0250830096)100:0.0089258749)98:0.0223907213,Polititapes_rhomboides:0.0961011202)45:0.0060305016,((((Paphia_amabilis:0.0285981463,((Paphia_rotundata:0.0164592032,(Paphia_semirugata:0.0139699207,Paphia_euglypta:0.0626927792)100:0.0348677997)76:0.0034448271,Paphia_vernicosa:0.0598341145)98:0.0089066515)100:0.0467138509,((Paphia_philippiana:0.0010111476,(Protapes_gallus:0.0025768581,Protapes_motsei:0.0003494044)99:0.0011385922)99:0.0333342826,Protapes_ziczac:0.0700004385)100:0.0745046828)100:0.0101963475,((Paphia_undulata:0.0002903453,Paratapes_undulatus:0.0358616187)100:0.0192332479,Paratapes_textile:0.0158155279)100:0.0419372981)100:0.0148440675,(Polititapes_aureus:0.0839036396,(Ruditapes_decussatus:0.0286041461,Venerupis_corrugata:0.0381641253)86:0.0179334291)100:0.0167757179)92:0.0062937402)51:0.0067238848,Polititapes_durus:0.0914378847)98:0.0378165696)72:0.0095363602)98:0.0256292263,Irus_mitis:0.0781919396)98:0.0287613734)56:0.0042340712,(((Austrovenus_stutchburyi:0.0415672814,Irus_ishibashianus:0.0531056929)98:0.0071194218,(Irus_irus:0.0000026959,Irus_macrophylla:0.0060095565)100:0.0830026203)97:0.0040311675,Venerupis_galactites:0.1039388952)100:0.0150722016)90:0.0260942174,(((((((((((((Aphrodora_kurodai:0.0593718671,Pitar_sulfureus:0.0408095110)100:0.0353695532,(Pitar_citrinus:0.0955807893,Pitar_striatus:0.0856999229)83:0.0131409344)98:0.0284520396,Jasypitar_fulminatus:0.0778151410)97:0.0160131634,(Pitar_rudis:0.0695911275,Costellipitar_chordatus:0.1318751220)99:0.0306722358)99:0.0226876853,Pitar_simpsoni:0.1089874165)94:0.0124794005,(((Petricola_lapicida:0.0561542781,Mysia_undata:0.0558402232)100:0.0070356948,Petricola_divergens:0.0906914390)100:0.0344841186,(Petricolaria_pholadiformis:0.0604125993,Petricola_fabagella:0.0585051806)89:0.0127606373)100:0.1781605171)100:0.0219977856,(((Meretrix_lamarckii:0.0356132845,((Meretrix_lusoria:0.0009573088,Meretrix_taiwanica:0.0011046621)100:0.0069585196,(Meretrix_meretrix:0.0138180684,Meretrix_petechialis:0.0072216905)85:0.0052975395)100:0.0277729910)100:0.0122265401,((Meretrix_lyrata:0.0161609684,Meretrix_planisulcata:0.0229607847)100:0.0149522075,Meretrix_astricta:0.1172173914)99:0.0077090451)99:0.0130751306,Meretrix_casta:0.1270556965)100:0.1603107787)99:0.0338116199,((((Gemma_gemma:0.0152155568,Parastarte_triquetra:0.0416205712)100:0.0436718648,Nutricola_tantilla:0.1218525992)100:0.1530431190,Megapitaria_squalida:0.0609078378)62:0.0624378742,((Sunetta_concinna:0.0494917300,(Sunetta_scripta:0.0291308825,Sunetta_solanderii:0.0262111697)90:0.0066555169)100:0.0518265296,Sunetta_menstrualis:0.0793620953)100:0.0770427696)60:0.0235851346)52:0.0092271423,(Cyclina_sinensis:0.1228453535,(Ezocallista_brevisiphonata:0.0400220720,(Saxidomus_nuttalli:0.0527586210,(Saxidomus_purpurata:0.0084923322,Saxidomus_gigantea:0.0168310837)100:0.0074912574)100:0.0156190595)100:0.0510357312)60:0.0153565972)76:0.0029926128,((((Callista_chione:0.0000027290,Dosinia_discus:0.1208481592)61:0.0550821803,(((Costacallista_erycina:0.0152283250,Costacallista_spuma:0.0158948367)100:0.0160039195,Notocallista_impar:0.0277236611)100:0.0119145462,Callista_chinensis:0.0425705685)100:0.0097238368)65:0.0268703842,Macrocallista_nimbosa:0.0510881573)66:0.0308844415,((((Clementia_papyracea:0.1033265228,Tivela_mactroides:0.0752743454)92:0.0210868123,(Turtonia_minuta:0.2493357236,Gomphina_undulosa:0.0688204358)93:0.0193347310)63:0.0105671246,(Compsomyax_subdiaphana:0.0344149960,Cyclinella_tenuis:0.0888649590)93:0.0256824266)52:0.0048889728,Tivela_stultorum:0.0692182090)55:0.0065187341)55:0.0087441122)59:0.0182696962,Notocallista_disrupta:0.0430565794)69:0.0007956230,(Dosinia_isocardia:0.0000022012,Pelecyora_trigona:0.0000024285)100:0.1164519196)88:0.0188950043,(((((((Circe_scripta:0.0015515877,Circe_undatina:0.0000024864)100:0.0178887908,Circe_plicatina:0.0327734386)100:0.0130059344,Gafrarium_numulinum:0.0515567236)99:0.0157910369,(Gafrarium_dispar:0.0428074914,Gafrarium_divaricatum:0.0541636190)62:0.0138683652)100:0.0455734784,((Gafrarium_pectinatum:0.0518221332,Gafrarium_tumidum:0.0511122156)100:0.0204509673,(Circenita_callipyga:0.0000028067,Circenita_varia:0.0009553344)100:0.1162499767)99:0.0200067735)99:0.0215280951,Dosinia_hepatica:0.3763067981)71:0.0299028662,(Circe_rivularis:0.1385844085,(Hyphantosoma_caperi:0.0491443106,(Lioconcha_ornata:0.0111256784,Lioconcha_annettae:0.0083634052)100:0.0598480991)100:0.1575873359)77:0.0267106438)77:0.0463657774)68:0.0145181172)77:0.0549185527,Calyptogena_pacifica:0.1023465307)77:0.0626982511,Spisula_solida:0.2018473641,Mytilus_edulis:1.2769481044);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 02:04:09 2027
+Total CPU time used: 1424.34006 seconds (0h:23m:44s)
+Total wall-clock time used: 1435.458108 seconds (0h:23m:55s)
+

@@ -1,0 +1,672 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 129 taxa with 5 partitions and 4901 total sites (42.6017% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	63	355	150	85	221	221	16S.fasta
+   2	DNA	61	1968	377	165	1594	1594	18S.fasta
+   3	DNA	108	1484	765	459	816	816	28S.fasta
+   4	DNA	57	735	374	233	450	450	COI.fasta
+   5	DNA	51	359	178	79	210	210	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TVM+F+R4:16S.fasta,TIM3+R3:18S.fasta,TIM3+F+R4:28S.fasta,GTR+F+R5:COI.fasta,TPM3u+R2:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TVM+F+R4          -3524.430    7076.860 + 3.04e-314    7078.095 + 3.23e-314    7131.070 + 1.48e-323
+   2  TIM3+R3           -7766.475   15548.951 + 3.04e-314   15549.024 + 3.23e-314   15593.629 + 1.48e-323
+   3  TIM3+F+R4        -17152.583   34331.166 + 3.04e-314   34331.413 + 3.23e-314   34400.098 + 1.48e-323
+   4  GTR+F+R5          -9910.718   19855.436 + 3.04e-314   19856.290 + 3.23e-314   19933.634 + 1.48e-323
+   5  TPM3u+R2          -2547.936    5105.873 + 3.04e-314    5106.043 + 3.23e-314    5125.289 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TVM+F+R4       0.3904  TVM{0.519619,4.21562,1.59896,0.0251651}+F{0.264251,0.167962,0.241807,0.32598}+R4{0.692123,0.053775,0.184427,0.950984,0.0773668,3.99616,0.0460836,10.3773}
+   2  TIM3+F+R3      0.1091  TIM3{0.728316,2.66127,4.76881}+F{0.233563,0.225014,0.287224,0.254199}+R3{0.888532,0.240684,0.0786014,4.04151,0.0328665,14.2539}
+   3  TIM3+F+R4      0.2305  TIM3{0.598862,3.68799,5.84762}+F{0.218242,0.224806,0.329348,0.227604}+R4{0.643735,0.105841,0.245584,1.37793,0.102588,4.89174,0.00809245,11.3231}
+   4  GTR+F+R5       5.6206  GTR{3.96616,23.3556,9.67395,2.88108,99.8623}+F{0.23726,0.153626,0.243795,0.36532}+R5{0.652009,0.00411779,0.111072,0.187597,0.0904767,0.787071,0.0517466,2.37308,0.0946956,8.26298}
+   5  TPM3u+F+R2     0.2075  TPM3u{0.403439,2.39873}+F{0.220029,0.244883,0.270096,0.264992}+R2{0.873036,0.4149,0.126964,5.0233}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -40842.6151 (s.e. 957.4864)
+Unconstrained log-likelihood (without tree): -23380.9706
+Number of free parameters (#branches + #model parameters): 317
+Akaike information criterion (AIC) score: 82319.2301
+Corrected Akaike information criterion (AICc) score: 82363.2214
+Bayesian information criterion (BIC) score: 84378.8408
+
+Marginal log-likelihood of the tree: -47274.3924
+Marginal Akaike information criterion (mAIC) score: 95182.7848
+
+Total tree length (sum of branch lengths): 13.6968
+Sum of internal branch lengths: 2.9981 (21.8892% of tree length)
+
+WARNING: 4 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Scyphophyllidium_exiguum' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                           +--Amphoteromorphus_parkamoo
+                                        +--| (100)
+                                        |  |  +**Amphoteromorphus_piraeeba
+                                        |  +--| (92)
+                                        |     +--Amphoteromorphus_piriformis
+                                     +--| (94)
+                                     |  |  +--Endorchis_piraeeba
+                                     |  +--| (93)
+                                     |     +--Amphoteromorphus_ninoi
+                                  +--| (92)
+                                  |  +--Amphoteromorphus_peniculus
+                               +--| (41)
+                               |  |  +--Peltidocotyle_lenha
+                               |  +--| (100)
+                               |     +--Peltidocotyle_rugosa
+                            +--| (83)
+                            |  |                    +--Choanoscolex_abscisus
+                            |  |                 +**| (78)
+                            |  |                 |  +--Nomimoscolex_sudobim
+                            |  |              +--| (92)
+                            |  |              |  +--Proteocephalus_brooksi
+                            |  |           +--| (22)
+                            |  |           |  |  +--Nomimoscolex_lopesi
+                            |  |           |  +--| (18)
+                            |  |           |     |  +--Nomimoscolex_matogrossensis
+                            |  |           |     +--| (62)
+                            |  |           |        +--Pseudoendorchis_cristata
+                            |  |        +--| (56)
+                            |  |        |  |        +--Harriscolex_kaparari
+                            |  |        |  |     +**| (89)
+                            |  |        |  |     |  +--Nomimoscolex_chubbi
+                            |  |        |  |  +--| (83)
+                            |  |        |  |  |  |  +--Chambriella_megacephala
+                            |  |        |  |  |  +--| (87)
+                            |  |        |  |  |     +--Spasskyellina_spinulifera
+                            |  |        |  +--| (91)
+                            |  |        |     +--Regoella_brevis
+                            |  |     +--| (22)
+                            |  |     |  |  +--Megathylacus_jandia
+                            |  |     |  +--| (78)
+                            |  |     |     +--Brayela_karuatayi
+                            |  |  +--| (36)
+                            |  |  |  |                 +--Laruella_perplexa
+                            |  |  |  |              +--| (100)
+                            |  |  |  |              |  +--Proteocephalus_ambloplitis
+                            |  |  |  |           +--| (43)
+                            |  |  |  |           |  |     +---Proteocephalus_chamelensis
+                            |  |  |  |           |  |  +--| (92)
+                            |  |  |  |           |  |  |  +--Testudotaenia_testudo
+                            |  |  |  |           |  +--| (53)
+                            |  |  |  |           |     +--Monticellia_ophisterni
+                            |  |  |  |        +--| (53)
+                            |  |  |  |        |  |  +--Ophiotaenia_europaea
+                            |  |  |  |        |  +--| (99)
+                            |  |  |  |        |     +--Ophiotaenia_perspicua
+                            |  |  |  |     +--| (67)
+                            |  |  |  |     |  +--Ophiotaenia_saphena
+                            |  |  |  |  +--| (97)
+                            |  |  |  |  |  +--Ophiotaenia_filaroides
+                            |  |  |  +--| (93)
+                            |  |  |     |     +--Mariauxiella_brevifilis
+                            |  |  |     |  +--| (87)
+                            |  |  |     |  |  |  +--Cordicestus_singularis
+                            |  |  |     |  |  +--| (97)
+                            |  |  |     |  |     +--Cordicestus_rafaeli
+                            |  |  |     +--| (64)
+                            |  |  |        |     +-------Nomimoscolex_admonticellia
+                            |  |  |        |  +--| (86)
+                            |  |  |        |  |  +**Ophiotaenia_sanbernardinensis
+                            |  |  |        +--| (87)
+                            |  |  |           +--Ophiotaenia_paraguayensis
+                            |  +--| (39)
+                            |     |        +--Gibsoniela_meursaulti
+                            |     |     +--| (80)
+                            |     |     |  +--Manaosia_bracodemoca
+                            |     |  +--| (84)
+                            |     |  |  |  +--Goezeella_siluri
+                            |     |  |  +--| (79)
+                            |     |  |     +---Megathylacoides_tva
+                            |     +--| (57)
+                            |        |  +--Monticellia_coryphicephala
+                            |        +--| (100)
+                            |           |  +--Spatulifer_maringaensis
+                            |           +--| (100)
+                            |              +**Nupelia_portoriquensis
+                         +--| (88)
+                         |  +---Nomimoscolex_lenha
+                      +--| (80)
+                      |  |        +--Nomimoscolex_dorad
+                      |  |     +--| (100)
+                      |  |     |  +--Nomimoscolex_piraeeba
+                      |  |  +--| (100)
+                      |  |  |  +--Nomimoscolex_suspectus
+                      |  +--| (99)
+                      |     +----Jauella_glandicephalus
+                   +--| (91)
+                   |  |  +----------------------------Proteocephalus_hobergi
+                   |  +--| (93)
+                   |     |       +--Proteocephalus_renaudi
+                   |     |  +----| (100)
+                   |     |  |    +--Proteocephalus_kuyukuyu
+                   |     +--| (63)
+                   |        +----Travassiella_jandia
+                +--| (96)
+                |  |                 +----Barsonella_lafoni
+                |  |              +--| (93)
+                |  |              |  |  +---Proteocephalus_sulcatus
+                |  |              |  +--| (99)
+                |  |              |     +--Proteocephalus_synodontis
+                |  |           +--| (89)
+                |  |           |  +--Corallobothrium_solidum
+                |  |        +--| (94)
+                |  |        |  |  +**Marsypocephalus_heterobranchus
+                |  |        |  +--| (100)
+                |  |        |     +--Marsypocephalus_rectangulus
+                |  |     +--| (91)
+                |  |     |  |           +--Corallotaenia_intermedia
+                |  |     |  |        +--| (99)
+                |  |     |  |        |  +--Corallotaenia_parafimbriata
+                |  |     |  |     +--| (100)
+                |  |     |  |     |  +--Essexiella_fimbriata
+                |  |     |  |  +--| (100)
+                |  |     |  |  |  |  +--Megathylacoides_giganteum
+                |  |     |  |  |  +--| (100)
+                |  |     |  |  |     +--Megathylacoides_lamothei
+                |  |     |  +--| (98)
+                |  |     |     |     +--Scholzia_emarginata
+                |  |     |     |  +--| (97)
+                |  |     |     |  |  +---Zygobothrium_megacephalum
+                |  |     |     +--| (99)
+                |  |     |        +-------Proteocephalus_hemioliopteri
+                |  |  +--| (65)
+                |  |  |  |               +--Brooksiella_praeputialis
+                |  |  |  |            +--| (99)
+                |  |  |  |            |  +--Cangatiella_arandasi
+                |  |  |  |         +--| (98)
+                |  |  |  |         |  +--Rudolphiella_piracatinga
+                |  |  |  |     +---| (100)
+                |  |  |  |     |   |  +--Rudolphiella_szidati
+                |  |  |  |     |   +--| (98)
+                |  |  |  |     |      +--Rudolphiella_lobosa
+                |  |  |  |  +--| (84)
+                |  |  |  |  |  +-----Ephedrocephalus_microcephalus
+                |  |  |  +--| (88)
+                |  |  |     |  +---Pseudocrepidobothrium_eirasi
+                |  |  |     +--| (100)
+                |  |  |        +--Proteocephalus_macrophallus
+                |  +--| (68)
+                |     |        +---Crepidobothrium_gerrardii
+                |     |     +--| (92)
+                |     |     |  |              +---Macrobothriotaenia_ficta
+                |     |     |  |           +--| (51)
+                |     |     |  |           |  +--Ophiotaenia_lapata
+                |     |     |  |        +--| (54)
+                |     |     |  |        |  |  +--Ophiotaenia_bungari
+                |     |     |  |        |  +--| (100)
+                |     |     |  |        |     +--Ophiotaenia_gallardi
+                |     |     |  |     +--| (68)
+                |     |     |  |     |  +---Ophiotaenia_ophiodex
+                |     |     |  |  +--| (68)
+                |     |     |  |  |  |     +---Ophiotaenia_grandis
+                |     |     |  |  |  |  +--| (86)
+                |     |     |  |  |  |  |  |  +--Ophiotaenia_jarara
+                |     |     |  |  |  |  |  +--| (100)
+                |     |     |  |  |  |  |     +**Ophiotaenia_catzeflisi
+                |     |     |  |  |  +--| (51)
+                |     |     |  |  |     +-----Thaumasioscolex_didelphidis
+                |     |     |  +--| (80)
+                |     |     |     +--Ophiotaenia_azevedoi
+                |     |  +--| (88)
+                |     |  |  +---Frezella_vaucheri
+                |     +--| (89)
+                |        +--Proteocephalus_pearsei
+             +--| (98)
+             |  |           +--Glanitaenia_osculata
+             |  |        +--| (97)
+             |  |        |  +--Paraproteocephalus_parasiluri
+             |  |     +--| (96)
+             |  |     |  |              +---Proteocephalus_filicollis
+             |  |     |  |           +--| (100)
+             |  |     |  |           |  +--Proteocephalus_macrocephalus
+             |  |     |  |        +--| (95)
+             |  |     |  |        |  |  +--Proteocephalus_fluviatilis
+             |  |     |  |        |  +--| (96)
+             |  |     |  |        |     +**Proteocephalus_pinguis
+             |  |     |  |     +--| (87)
+             |  |     |  |     |  |  +---Proteocephalus_gobiorum
+             |  |     |  |     |  +--| (100)
+             |  |     |  |     |     |     +--Proteocephalus_midoriensis
+             |  |     |  |     |     |  +--| (100)
+             |  |     |  |     |     |  |  +--Proteocephalus_misgurni
+             |  |     |  |     |     +--| (100)
+             |  |     |  |     |        |  +--Proteocephalus_sagittus
+             |  |     |  |     |        +--| (100)
+             |  |     |  |     |           +--Proteocephalus_demshini
+             |  |     |  |  +--| (98)
+             |  |     |  |  |  |                 +--Proteocephalus_percae
+             |  |     |  |  |  |              +--| (98)
+             |  |     |  |  |  |              |  +--Proteocephalus_fallax
+             |  |     |  |  |  |           +--| (91)
+             |  |     |  |  |  |           |  +--Proteocephalus_longicollis
+             |  |     |  |  |  |        +**| (47)
+             |  |     |  |  |  |        |  +**Proteocephalus_ambiguus
+             |  |     |  |  |  |     +**| (66)
+             |  |     |  |  |  |     |  +**Proteocephalus_thymalli
+             |  |     |  |  |  |  +--| (96)
+             |  |     |  |  |  |  |  |  +--Proteocephalus_plecoglossi
+             |  |     |  |  |  |  |  +--| (99)
+             |  |     |  |  |  |  |     +--Proteocephalus_tetrastomus
+             |  |     |  |  |  +--| (67)
+             |  |     |  |  |     +--Proteocephalus_cernuae
+             |  |     |  +--| (100)
+             |  |     |     +--Proteocephalus_torulosus
+             |  |  +--| (94)
+             |  |  |  +--------------------------Sciadocephalus_megalodiscus
+             |  +--| (91)
+             |     +-------------------------------------------------Sandonella_sandoni
+          +--| (75)
+          |  |                 +---Gangesia_parasiluri
+          |  |              +--| (93)
+          |  |              |  +--Gangesia_oligonchis
+          |  |           +--| (100)
+          |  |           |  |  +--Gangesia_agraensis
+          |  |           |  +--| (99)
+          |  |           |     |   +**Gangesia_bengalensis
+          |  |           |     +---| (100)
+          |  |           |         |  +--Gangesia_macrones
+          |  |           |         +--| (100)
+          |  |           |            +**Gangesia_vachai
+          |  |        +--| (100)
+          |  |        |  +---Silurotaenia_siluri
+          |  |     +--| (100)
+          |  |     |  +-----Electrotaenia_malapteruri
+          |  |  +--| (90)
+          |  |  |  +-----------------Vermaia_pseudotropii
+          |  +--| (64)
+          |     +-------Postgangesia_inarmata
+       +--| (81)
+       |  +---Ritacestus_ritaii
+    +--| (35)
+    |  |  +--Australotaenia_bunthangi
+    |  +--| (95)
+    |     +--Rostellotaenia_nilotica
++---| (100)
+|   |        +--Acanthobothrium_brevissime
+|   |     +--| (14)
+|   |     |  |  +--Kapsulotaenia_tidswelli
+|   |     |  +--| (98)
+|   |     |     +--Kapsulotaenia_varia
+|   |  +--| (18)
+|   |  |  +--Kapsulotaenia_beveridgei
+|   +--| (15)
+|      +----Pangasiocestus_romani
+|
++---Triloculatum_andersonorum
+|
++----------Scyphophyllidium_exiguum
+
+Tree in newick format:
+
+(((((((((((((((Amphoteromorphus_parkamoo:0.0120542633,(Amphoteromorphus_piraeeba:0.0000025922,Amphoteromorphus_piriformis:0.0186130100)92:0.0206824938)100:0.0143519797,(Endorchis_piraeeba:0.0627807111,Amphoteromorphus_ninoi:0.0282581329)93:0.0134155189)94:0.0075595712,Amphoteromorphus_peniculus:0.0472413035)92:0.0101793562,(Peltidocotyle_lenha:0.0258755330,Peltidocotyle_rugosa:0.0138818290)100:0.0630958407)41:0.0037295771,(((((((Choanoscolex_abscisus:0.0252165769,Nomimoscolex_sudobim:0.0507331334)78:0.0000020080,Proteocephalus_brooksi:0.0743971595)92:0.0158428773,(Nomimoscolex_lopesi:0.0278888960,(Nomimoscolex_matogrossensis:0.0577488042,Pseudoendorchis_cristata:0.0764125670)62:0.0008887443)18:0.0031922305)22:0.0053670598,(((Harriscolex_kaparari:0.0284416609,Nomimoscolex_chubbi:0.0065448243)89:0.0000021578,(Chambriella_megacephala:0.0055211870,Spasskyellina_spinulifera:0.0425181520)87:0.0119375556)83:0.0032482398,Regoella_brevis:0.0086047438)91:0.0064251740)56:0.0069296736,(Megathylacus_jandia:0.0457863691,Brayela_karuatayi:0.0378635920)78:0.0123587731)22:0.0037728144,((((((Laruella_perplexa:0.0298526859,Proteocephalus_ambloplitis:0.0467308126)100:0.0378188460,((Proteocephalus_chamelensis:0.1188838223,Testudotaenia_testudo:0.0342193271)92:0.0086537921,Monticellia_ophisterni:0.0989504452)53:0.0033422577)43:0.0047198906,(Ophiotaenia_europaea:0.0182597594,Ophiotaenia_perspicua:0.0180507485)99:0.0174957371)53:0.0051085436,Ophiotaenia_saphena:0.0584642377)67:0.0041033488,Ophiotaenia_filaroides:0.0370466087)97:0.0159250862,((Mariauxiella_brevifilis:0.0562938581,(Cordicestus_singularis:0.0434553253,Cordicestus_rafaeli:0.0814204639)97:0.0361389417)87:0.0143923099,((Nomimoscolex_admonticellia:0.2052148084,Ophiotaenia_sanbernardinensis:0.0000019651)86:0.0427745183,Ophiotaenia_paraguayensis:0.0403724234)87:0.0442221198)64:0.0024504446)93:0.0088841377)36:0.0038460496,(((Gibsoniela_meursaulti:0.0900497991,Manaosia_bracodemoca:0.0796861728)80:0.0149877848,(Goezeella_siluri:0.0201651209,Megathylacoides_tva:0.1190158389)79:0.0237913675)84:0.0141605563,(Monticellia_coryphicephala:0.0555831764,(Spatulifer_maringaensis:0.0374846049,Nupelia_portoriquensis:0.0000011631)100:0.0054831074)100:0.0167736118)57:0.0052671532)39:0.0027793599)83:0.0159162061,Nomimoscolex_lenha:0.1034036297)88:0.0151390849,(((Nomimoscolex_dorad:0.0540012186,Nomimoscolex_piraeeba:0.0155473473)100:0.0269146003,Nomimoscolex_suspectus:0.0241735747)100:0.0562715997,Jauella_glandicephalus:0.1349899512)99:0.0191993037)80:0.0082744780,(Proteocephalus_hobergi:0.7241120344,((Proteocephalus_renaudi:0.0249156402,Proteocephalus_kuyukuyu:0.0376735211)100:0.1357788870,Travassiella_jandia:0.1428696285)63:0.0190629893)93:0.0094460949)91:0.0127296921,((((((Barsonella_lafoni:0.1377022370,(Proteocephalus_sulcatus:0.0996663800,Proteocephalus_synodontis:0.0772397522)99:0.0133193970)93:0.0054628957,Corallobothrium_solidum:0.0949905931)89:0.0181850708,(Marsypocephalus_heterobranchus:0.0000027111,Marsypocephalus_rectangulus:0.0147608466)100:0.0607988219)94:0.0520389290,((((Corallotaenia_intermedia:0.0113527250,Corallotaenia_parafimbriata:0.0557272015)99:0.0300889723,Essexiella_fimbriata:0.0489488689)100:0.0370022909,(Megathylacoides_giganteum:0.0498734507,Megathylacoides_lamothei:0.0468009671)100:0.0414366823)100:0.0606605519,((Scholzia_emarginata:0.0645422174,Zygobothrium_megacephalum:0.1016396286)97:0.0148393409,Proteocephalus_hemioliopteri:0.2001602116)99:0.0102983709)98:0.0141671091)91:0.0266705093,(((((Brooksiella_praeputialis:0.0468322246,Cangatiella_arandasi:0.0435894915)99:0.0162925499,Rudolphiella_piracatinga:0.0773684381)98:0.0091851818,(Rudolphiella_szidati:0.0119843985,Rudolphiella_lobosa:0.0045044520)98:0.0315056836)100:0.1163003221,Ephedrocephalus_microcephalus:0.1577586098)84:0.0065778203,(Pseudocrepidobothrium_eirasi:0.1088286518,Proteocephalus_macrophallus:0.0757418293)100:0.0555669631)88:0.0069884926)65:0.0080066496,(((Crepidobothrium_gerrardii:0.1178350283,(((((Macrobothriotaenia_ficta:0.1188373401,Ophiotaenia_lapata:0.0793942494)51:0.0076999643,(Ophiotaenia_bungari:0.0451106778,Ophiotaenia_gallardi:0.0773069036)100:0.0181771500)54:0.0327487786,Ophiotaenia_ophiodex:0.1088078945)68:0.0187825256,((Ophiotaenia_grandis:0.1183619850,(Ophiotaenia_jarara:0.0325851779,Ophiotaenia_catzeflisi:0.0000021747)100:0.0744833098)86:0.0042156595,Thaumasioscolex_didelphidis:0.1723132841)51:0.0039603238)68:0.0230398394,Ophiotaenia_azevedoi:0.0658013249)80:0.0033627360)92:0.0189541506,Frezella_vaucheri:0.1119840630)88:0.0052440302,Proteocephalus_pearsei:0.0948758347)89:0.0181335524)68:0.0063727978)96:0.0804963259,((((Glanitaenia_osculata:0.0352856837,Paraproteocephalus_parasiluri:0.0947671926)97:0.0420777975,(((((Proteocephalus_filicollis:0.1141654967,Proteocephalus_macrocephalus:0.0349889116)100:0.0389233009,(Proteocephalus_fluviatilis:0.0259082982,Proteocephalus_pinguis:0.0000011631)96:0.0151193978)95:0.0116308176,(Proteocephalus_gobiorum:0.1101970500,((Proteocephalus_midoriensis:0.0573658497,Proteocephalus_misgurni:0.0113015914)100:0.0464715639,(Proteocephalus_sagittus:0.0203099522,Proteocephalus_demshini:0.0155019731)100:0.0305911275)100:0.0324742981)100:0.0363763710)87:0.0124886550,((((((Proteocephalus_percae:0.0078072564,Proteocephalus_fallax:0.0485895257)98:0.0044611430,Proteocephalus_longicollis:0.0072535431)91:0.0101849371,Proteocephalus_ambiguus:0.0000011631)47:0.0000028499,Proteocephalus_thymalli:0.0000020398)66:0.0000025954,(Proteocephalus_plecoglossi:0.0239012899,Proteocephalus_tetrastomus:0.0400467586)99:0.0081248465)96:0.0132285383,Proteocephalus_cernuae:0.0205265228)67:0.0061945049)98:0.0086330262,Proteocephalus_torulosus:0.0942705530)100:0.0209640895)96:0.0720750034,Sciadocephalus_megalodiscus:0.6800905753)94:0.0450244629,Sandonella_sandoni:1.2611632784)91:0.0218266049)98:0.0568838735,((((((Gangesia_parasiluri:0.1045458340,Gangesia_oligonchis:0.0303305961)93:0.0528579789,(Gangesia_agraensis:0.0219242825,(Gangesia_bengalensis:0.0000011631,(Gangesia_macrones:0.0029481675,Gangesia_vachai:0.0000011631)100:0.0030236715)100:0.1062766572)99:0.0053408978)100:0.0612718277,Silurotaenia_siluri:0.1175212902)100:0.0486049011,Electrotaenia_malapteruri:0.1673682367)100:0.0659344915,Vermaia_pseudotropii:0.4466800134)90:0.0343416142,Postgangesia_inarmata:0.2129402172)64:0.0137192142)75:0.0121776425,Ritacestus_ritaii:0.1185729971)81:0.0127490169,(Australotaenia_bunthangi:0.0899971044,Rostellotaenia_nilotica:0.0522675904)95:0.0412977038)35:0.0183504335,(((Acanthobothrium_brevissime:0.0985084680,(Kapsulotaenia_tidswelli:0.0150472786,Kapsulotaenia_varia:0.0277090040)98:0.0229038420)14:0.0330712898,Kapsulotaenia_beveridgei:0.0339610868)18:0.0166802308,Pangasiocestus_romani:0.1337119078)15:0.0072731670)100:0.1025901283,Triloculatum_andersonorum:0.1066901719,Scyphophyllidium_exiguum:0.2939848084);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -40842.741652
+Robinson-Foulds distance between ML tree and consensus tree: 14
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                           +--Amphoteromorphus_parkamoo
+                                        +--| (100)
+                                        |  |  +--Amphoteromorphus_piraeeba
+                                        |  +--| (92)
+                                        |     +--Amphoteromorphus_piriformis
+                                     +--| (94)
+                                     |  |  +--Endorchis_piraeeba
+                                     |  +--| (93)
+                                     |     +--Amphoteromorphus_ninoi
+                                  +--| (92)
+                                  |  +--Amphoteromorphus_peniculus
+                               +--| (41)
+                               |  |  +--Peltidocotyle_lenha
+                               |  +--| (100)
+                               |     +--Peltidocotyle_rugosa
+                            +--| (83)
+                            |  |                    +--Choanoscolex_abscisus
+                            |  |                 +--| (78)
+                            |  |                 |  +--Nomimoscolex_sudobim
+                            |  |              +--| (92)
+                            |  |              |  +--Proteocephalus_brooksi
+                            |  |           +--| (47)
+                            |  |           |  |        +--Harriscolex_kaparari
+                            |  |           |  |     +--| (89)
+                            |  |           |  |     |  +--Nomimoscolex_chubbi
+                            |  |           |  |  +--| (83)
+                            |  |           |  |  |  |  +--Chambriella_megacephala
+                            |  |           |  |  |  +--| (87)
+                            |  |           |  |  |     +--Spasskyellina_spinulifera
+                            |  |           |  +--| (91)
+                            |  |           |     +--Regoella_brevis
+                            |  |        +--| (46)
+                            |  |        |  |  +--Nomimoscolex_matogrossensis
+                            |  |        |  +--| (62)
+                            |  |        |     +--Pseudoendorchis_cristata
+                            |  |     +--| (56)
+                            |  |     |  +--Nomimoscolex_lopesi
+                            |  |  +--| (36)
+                            |  |  |  |                    +--Laruella_perplexa
+                            |  |  |  |                 +--| (100)
+                            |  |  |  |                 |  +--Proteocephalus_ambloplitis
+                            |  |  |  |              +--| (43)
+                            |  |  |  |              |  |     +---Proteocephalus_chamelensis
+                            |  |  |  |              |  |  +--| (92)
+                            |  |  |  |              |  |  |  +--Testudotaenia_testudo
+                            |  |  |  |              |  +--| (53)
+                            |  |  |  |              |     +--Monticellia_ophisterni
+                            |  |  |  |           +--| (53)
+                            |  |  |  |           |  |  +--Ophiotaenia_europaea
+                            |  |  |  |           |  +--| (99)
+                            |  |  |  |           |     +--Ophiotaenia_perspicua
+                            |  |  |  |        +--| (67)
+                            |  |  |  |        |  +--Ophiotaenia_saphena
+                            |  |  |  |     +--| (97)
+                            |  |  |  |     |  +--Ophiotaenia_filaroides
+                            |  |  |  |  +--| (93)
+                            |  |  |  |  |  |     +--Mariauxiella_brevifilis
+                            |  |  |  |  |  |  +--| (87)
+                            |  |  |  |  |  |  |  |  +--Cordicestus_singularis
+                            |  |  |  |  |  |  |  +--| (97)
+                            |  |  |  |  |  |  |     +--Cordicestus_rafaeli
+                            |  |  |  |  |  +--| (64)
+                            |  |  |  |  |     |     +-------Nomimoscolex_admonticellia
+                            |  |  |  |  |     |  +--| (86)
+                            |  |  |  |  |     |  |  +--Ophiotaenia_sanbernardinensis
+                            |  |  |  |  |     +--| (87)
+                            |  |  |  |  |        +--Ophiotaenia_paraguayensis
+                            |  |  |  +--| (24)
+                            |  |  |     |  +--Megathylacus_jandia
+                            |  |  |     +--| (78)
+                            |  |  |        +--Brayela_karuatayi
+                            |  +--| (39)
+                            |     |        +--Gibsoniela_meursaulti
+                            |     |     +--| (80)
+                            |     |     |  +--Manaosia_bracodemoca
+                            |     |  +--| (84)
+                            |     |  |  |  +--Goezeella_siluri
+                            |     |  |  +--| (79)
+                            |     |  |     +---Megathylacoides_tva
+                            |     +--| (57)
+                            |        |  +--Monticellia_coryphicephala
+                            |        +--| (100)
+                            |           |  +--Spatulifer_maringaensis
+                            |           +--| (100)
+                            |              +--Nupelia_portoriquensis
+                         +--| (88)
+                         |  +---Nomimoscolex_lenha
+                      +--| (80)
+                      |  |        +--Nomimoscolex_dorad
+                      |  |     +--| (100)
+                      |  |     |  +--Nomimoscolex_piraeeba
+                      |  |  +--| (100)
+                      |  |  |  +--Nomimoscolex_suspectus
+                      |  +--| (99)
+                      |     +----Jauella_glandicephalus
+                   +--| (91)
+                   |  |  +----------------------------Proteocephalus_hobergi
+                   |  +--| (93)
+                   |     |       +--Proteocephalus_renaudi
+                   |     |  +----| (100)
+                   |     |  |    +--Proteocephalus_kuyukuyu
+                   |     +--| (63)
+                   |        +----Travassiella_jandia
+                +--| (96)
+                |  |                 +----Barsonella_lafoni
+                |  |              +--| (93)
+                |  |              |  |  +---Proteocephalus_sulcatus
+                |  |              |  +--| (99)
+                |  |              |     +--Proteocephalus_synodontis
+                |  |           +--| (89)
+                |  |           |  +--Corallobothrium_solidum
+                |  |        +--| (94)
+                |  |        |  |  +--Marsypocephalus_heterobranchus
+                |  |        |  +--| (100)
+                |  |        |     +--Marsypocephalus_rectangulus
+                |  |     +--| (91)
+                |  |     |  |           +--Corallotaenia_intermedia
+                |  |     |  |        +--| (99)
+                |  |     |  |        |  +--Corallotaenia_parafimbriata
+                |  |     |  |     +--| (100)
+                |  |     |  |     |  +--Essexiella_fimbriata
+                |  |     |  |  +--| (100)
+                |  |     |  |  |  |  +--Megathylacoides_giganteum
+                |  |     |  |  |  +--| (100)
+                |  |     |  |  |     +--Megathylacoides_lamothei
+                |  |     |  +--| (98)
+                |  |     |     |     +--Scholzia_emarginata
+                |  |     |     |  +--| (97)
+                |  |     |     |  |  +---Zygobothrium_megacephalum
+                |  |     |     +--| (99)
+                |  |     |        +-------Proteocephalus_hemioliopteri
+                |  |  +--| (65)
+                |  |  |  |               +--Brooksiella_praeputialis
+                |  |  |  |            +--| (99)
+                |  |  |  |            |  +--Cangatiella_arandasi
+                |  |  |  |         +--| (98)
+                |  |  |  |         |  +--Rudolphiella_piracatinga
+                |  |  |  |     +---| (100)
+                |  |  |  |     |   |  +--Rudolphiella_szidati
+                |  |  |  |     |   +--| (98)
+                |  |  |  |     |      +--Rudolphiella_lobosa
+                |  |  |  |  +--| (84)
+                |  |  |  |  |  +-----Ephedrocephalus_microcephalus
+                |  |  |  +--| (88)
+                |  |  |     |  +---Pseudocrepidobothrium_eirasi
+                |  |  |     +--| (100)
+                |  |  |        +--Proteocephalus_macrophallus
+                |  +--| (68)
+                |     |        +---Crepidobothrium_gerrardii
+                |     |     +--| (92)
+                |     |     |  |              +---Macrobothriotaenia_ficta
+                |     |     |  |           +--| (51)
+                |     |     |  |           |  +--Ophiotaenia_lapata
+                |     |     |  |        +--| (54)
+                |     |     |  |        |  |  +--Ophiotaenia_bungari
+                |     |     |  |        |  +--| (100)
+                |     |     |  |        |     +--Ophiotaenia_gallardi
+                |     |     |  |     +--| (68)
+                |     |     |  |     |  +---Ophiotaenia_ophiodex
+                |     |     |  |  +--| (68)
+                |     |     |  |  |  |     +---Ophiotaenia_grandis
+                |     |     |  |  |  |  +--| (86)
+                |     |     |  |  |  |  |  |  +--Ophiotaenia_jarara
+                |     |     |  |  |  |  |  +--| (100)
+                |     |     |  |  |  |  |     +--Ophiotaenia_catzeflisi
+                |     |     |  |  |  +--| (51)
+                |     |     |  |  |     +-----Thaumasioscolex_didelphidis
+                |     |     |  +--| (80)
+                |     |     |     +--Ophiotaenia_azevedoi
+                |     |  +--| (88)
+                |     |  |  +---Frezella_vaucheri
+                |     +--| (89)
+                |        +--Proteocephalus_pearsei
+             +--| (98)
+             |  |           +--Glanitaenia_osculata
+             |  |        +--| (97)
+             |  |        |  +--Paraproteocephalus_parasiluri
+             |  |     +--| (96)
+             |  |     |  |              +---Proteocephalus_filicollis
+             |  |     |  |           +--| (100)
+             |  |     |  |           |  +--Proteocephalus_macrocephalus
+             |  |     |  |        +--| (95)
+             |  |     |  |        |  |  +--Proteocephalus_fluviatilis
+             |  |     |  |        |  +--| (96)
+             |  |     |  |        |     +--Proteocephalus_pinguis
+             |  |     |  |     +--| (87)
+             |  |     |  |     |  |  +---Proteocephalus_gobiorum
+             |  |     |  |     |  +--| (100)
+             |  |     |  |     |     |     +--Proteocephalus_midoriensis
+             |  |     |  |     |     |  +--| (100)
+             |  |     |  |     |     |  |  +--Proteocephalus_misgurni
+             |  |     |  |     |     +--| (100)
+             |  |     |  |     |        |  +--Proteocephalus_sagittus
+             |  |     |  |     |        +--| (100)
+             |  |     |  |     |           +--Proteocephalus_demshini
+             |  |     |  |  +--| (98)
+             |  |     |  |  |  |                 +--Proteocephalus_percae
+             |  |     |  |  |  |              +--| (98)
+             |  |     |  |  |  |              |  +--Proteocephalus_fallax
+             |  |     |  |  |  |           +--| (91)
+             |  |     |  |  |  |           |  +--Proteocephalus_longicollis
+             |  |     |  |  |  |        +--| (47)
+             |  |     |  |  |  |        |  +--Proteocephalus_ambiguus
+             |  |     |  |  |  |     +--| (66)
+             |  |     |  |  |  |     |  +--Proteocephalus_thymalli
+             |  |     |  |  |  |  +--| (96)
+             |  |     |  |  |  |  |  |  +--Proteocephalus_plecoglossi
+             |  |     |  |  |  |  |  +--| (99)
+             |  |     |  |  |  |  |     +--Proteocephalus_tetrastomus
+             |  |     |  |  |  +--| (67)
+             |  |     |  |  |     +--Proteocephalus_cernuae
+             |  |     |  +--| (100)
+             |  |     |     +--Proteocephalus_torulosus
+             |  |  +--| (94)
+             |  |  |  +--------------------------Sciadocephalus_megalodiscus
+             |  +--| (91)
+             |     +-------------------------------------------------Sandonella_sandoni
+          +--| (75)
+          |  |                 +---Gangesia_parasiluri
+          |  |              +--| (93)
+          |  |              |  +--Gangesia_oligonchis
+          |  |           +--| (100)
+          |  |           |  |  +--Gangesia_agraensis
+          |  |           |  +--| (99)
+          |  |           |     |   +--Gangesia_bengalensis
+          |  |           |     +---| (100)
+          |  |           |         |  +--Gangesia_macrones
+          |  |           |         +--| (100)
+          |  |           |            +--Gangesia_vachai
+          |  |        +--| (100)
+          |  |        |  +---Silurotaenia_siluri
+          |  |     +--| (100)
+          |  |     |  +-----Electrotaenia_malapteruri
+          |  |  +--| (90)
+          |  |  |  +-----------------Vermaia_pseudotropii
+          |  +--| (64)
+          |     +-------Postgangesia_inarmata
+       +--| (81)
+       |  +---Ritacestus_ritaii
+    +--| (71)
+    |  |     +--Australotaenia_bunthangi
+    |  |  +--| (95)
+    |  |  |  +--Rostellotaenia_nilotica
+    |  +--| (57)
+    |     |  +--Kapsulotaenia_beveridgei
+    |     +--| (79)
+    |        |  +--Kapsulotaenia_tidswelli
+    |        +--| (98)
+    |           +--Kapsulotaenia_varia
++---| (100)
+|   |  +----Acanthobothrium_brevissime
+|   +--| (44)
+|      +----Pangasiocestus_romani
+|
++---Triloculatum_andersonorum
+|
++----------Scyphophyllidium_exiguum
+
+
+Consensus tree in newick format: 
+
+(((((((((((((((Amphoteromorphus_parkamoo:0.0121285409,(Amphoteromorphus_piraeeba:0.0000025563,Amphoteromorphus_piriformis:0.0185993874)92:0.0205680465)100:0.0146178356,(Endorchis_piraeeba:0.0624912842,Amphoteromorphus_ninoi:0.0282473094)93:0.0133913589)94:0.0076418772,Amphoteromorphus_peniculus:0.0471794085)92:0.0104613239,(Peltidocotyle_lenha:0.0258175004,Peltidocotyle_rugosa:0.0139102054)100:0.0627293746)41:0.0036412279,(((((((Choanoscolex_abscisus:0.0237127028,Nomimoscolex_sudobim:0.0520404278)78:0.0000022681,Proteocephalus_brooksi:0.0736516886)92:0.0155394373,(((Harriscolex_kaparari:0.0274829983,Nomimoscolex_chubbi:0.0070829528)89:0.0000020875,(Chambriella_megacephala:0.0055172090,Spasskyellina_spinulifera:0.0424865878)87:0.0119325194)83:0.0036120772,Regoella_brevis:0.0086748191)91:0.0066346522)47:0.0035771380,(Nomimoscolex_matogrossensis:0.0584620076,Pseudoendorchis_cristata:0.0782849858)62:0.0042174544)46:0.0041945295,Nomimoscolex_lopesi:0.0286768171)56:0.0088488275,(((((((Laruella_perplexa:0.0298713818,Proteocephalus_ambloplitis:0.0468172264)100:0.0376062235,((Proteocephalus_chamelensis:0.1185571854,Testudotaenia_testudo:0.0341663294)92:0.0086627411,Monticellia_ophisterni:0.0988595440)53:0.0033410766)43:0.0042598193,(Ophiotaenia_europaea:0.0186695168,Ophiotaenia_perspicua:0.0180272561)99:0.0177714065)53:0.0052162873,Ophiotaenia_saphena:0.0584548171)67:0.0048498895,Ophiotaenia_filaroides:0.0368090568)97:0.0150347566,((Mariauxiella_brevifilis:0.0559783474,(Cordicestus_singularis:0.0438776534,Cordicestus_rafaeli:0.0810715789)97:0.0361034993)87:0.0145469731,((Nomimoscolex_admonticellia:0.2055359516,Ophiotaenia_sanbernardinensis:0.0000022531)86:0.0430367219,Ophiotaenia_paraguayensis:0.0400681984)87:0.0429727619)64:0.0022097013)93:0.0072687513,(Megathylacus_jandia:0.0429054133,Brayela_karuatayi:0.0367391522)78:0.0160090297)24:0.0021144416)36:0.0036705505,(((Gibsoniela_meursaulti:0.0903995786,Manaosia_bracodemoca:0.0796224167)80:0.0150655508,(Goezeella_siluri:0.0197689996,Megathylacoides_tva:0.1191405749)79:0.0242813314)84:0.0143566210,(Monticellia_coryphicephala:0.0550401788,(Spatulifer_maringaensis:0.0378342537,Nupelia_portoriquensis:0.0000023154)100:0.0055417622)100:0.0167115522)57:0.0050620365)39:0.0028846761)83:0.0158099497,Nomimoscolex_lenha:0.1030382765)88:0.0150984155,(((Nomimoscolex_dorad:0.0539096401,Nomimoscolex_piraeeba:0.0155439676)100:0.0265847684,Nomimoscolex_suspectus:0.0244819774)100:0.0561501879,Jauella_glandicephalus:0.1349318932)99:0.0192461398)80:0.0082378958,(Proteocephalus_hobergi:0.7235162876,((Proteocephalus_renaudi:0.0248200420,Proteocephalus_kuyukuyu:0.0376790825)100:0.1353978440,Travassiella_jandia:0.1427060633)63:0.0190077693)93:0.0094019388)91:0.0127229050,((((((Barsonella_lafoni:0.1376432805,(Proteocephalus_sulcatus:0.0996291312,Proteocephalus_synodontis:0.0771754319)99:0.0133119896)93:0.0054692891,Corallobothrium_solidum:0.0949178828)89:0.0182019174,(Marsypocephalus_heterobranchus:0.0000023154,Marsypocephalus_rectangulus:0.0147554717)100:0.0607772511)94:0.0520349523,((((Corallotaenia_intermedia:0.0113406142,Corallotaenia_parafimbriata:0.0556924861)99:0.0300716009,Essexiella_fimbriata:0.0489906623)100:0.0369766306,(Megathylacoides_giganteum:0.0498616752,Megathylacoides_lamothei:0.0467991734)100:0.0413988420)100:0.0606207259,((Scholzia_emarginata:0.0644633902,Zygobothrium_megacephalum:0.1015430668)97:0.0148675334,Proteocephalus_hemioliopteri:0.1999516782)99:0.0103426831)98:0.0141858296)91:0.0267827654,(((((Brooksiella_praeputialis:0.0467933132,Cangatiella_arandasi:0.0435484107)99:0.0162764093,Rudolphiella_piracatinga:0.0773081857)98:0.0091690703,(Rudolphiella_szidati:0.0119914239,Rudolphiella_lobosa:0.0044993839)98:0.0314474528)100:0.1164804385,Ephedrocephalus_microcephalus:0.1573444790)84:0.0066062935,(Pseudocrepidobothrium_eirasi:0.1085011176,Proteocephalus_macrophallus:0.0757621621)100:0.0554745719)88:0.0069776033)65:0.0080496308,(((Crepidobothrium_gerrardii:0.1175980390,(((((Macrobothriotaenia_ficta:0.1186546386,Ophiotaenia_lapata:0.0794306225)51:0.0076827393,(Ophiotaenia_bungari:0.0451266971,Ophiotaenia_gallardi:0.0771355675)100:0.0181226813)54:0.0327866511,Ophiotaenia_ophiodex:0.1086787668)68:0.0187316078,((Ophiotaenia_grandis:0.1181715395,(Ophiotaenia_jarara:0.0325274164,Ophiotaenia_catzeflisi:0.0000026419)100:0.0745310164)86:0.0042219588,Thaumasioscolex_didelphidis:0.1721517917)51:0.0039748548)68:0.0221024624,Ophiotaenia_azevedoi:0.0657371312)80:0.0048403375)92:0.0181610069,Frezella_vaucheri:0.1119307428)88:0.0051679106,Proteocephalus_pearsei:0.0948469663)89:0.0182049945)68:0.0063731077)96:0.0805761116,((((Glanitaenia_osculata:0.0352728740,Paraproteocephalus_parasiluri:0.0947151754)97:0.0420472148,(((((Proteocephalus_filicollis:0.1140775100,Proteocephalus_macrocephalus:0.0349701493)100:0.0389130175,(Proteocephalus_fluviatilis:0.0258921986,Proteocephalus_pinguis:0.0000023175)96:0.0151128485)95:0.0116274190,(Proteocephalus_gobiorum:0.1101472966,((Proteocephalus_midoriensis:0.0573342297,Proteocephalus_misgurni:0.0112972794)100:0.0464526418,(Proteocephalus_sagittus:0.0203066151,Proteocephalus_demshini:0.0154850090)100:0.0306088982)100:0.0324482656)100:0.0364293953)87:0.0124926239,((((((Proteocephalus_percae:0.0078105595,Proteocephalus_fallax:0.0485277530)98:0.0044408653,Proteocephalus_longicollis:0.0072508429)91:0.0102017063,Proteocephalus_ambiguus:0.0000026804)47:0.0000028525,Proteocephalus_thymalli:0.0000023647)66:0.0000020644,(Proteocephalus_plecoglossi:0.0238591893,Proteocephalus_tetrastomus:0.0400355479)99:0.0081312340)96:0.0132047917,Proteocephalus_cernuae:0.0205123754)67:0.0061943386)98:0.0086163712,Proteocephalus_torulosus:0.0941812859)100:0.0209875388)96:0.0720399713,Sciadocephalus_megalodiscus:0.6800907250)94:0.0450444621,Sandonella_sandoni:1.2605917970)91:0.0219559331)98:0.0565703644,((((((Gangesia_parasiluri:0.1044721387,Gangesia_oligonchis:0.0303293976)93:0.0528319545,(Gangesia_agraensis:0.0219292148,(Gangesia_bengalensis:0.0000023154,(Gangesia_macrones:0.0029474511,Gangesia_vachai:0.0000023154)100:0.0030229420)100:0.1062681322)99:0.0053562748)100:0.0612160582,Silurotaenia_siluri:0.1174526932)100:0.0484866633,Electrotaenia_malapteruri:0.1679746276)100:0.0661906472,Vermaia_pseudotropii:0.4464363715)90:0.0344863994,Postgangesia_inarmata:0.2126808303)64:0.0137880548)75:0.0121038278,Ritacestus_ritaii:0.1171388417)81:0.0117081090,((Australotaenia_bunthangi:0.0913982418,Rostellotaenia_nilotica:0.0522042205)95:0.0215170951,(Kapsulotaenia_beveridgei:0.0336913656,(Kapsulotaenia_tidswelli:0.0146359975,Kapsulotaenia_varia:0.0281294368)98:0.0565205237)79:0.0325483398)57:0.0206202422)71:0.0187475097,(Acanthobothrium_brevissime:0.1483108676,Pangasiocestus_romani:0.1336078630)44:0.0071066593)100:0.1025192000,Triloculatum_andersonorum:0.1066216045,Scyphophyllidium_exiguum:0.2938565655);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 00:21:34 2027
+Total CPU time used: 481.148779 seconds (0h:8m:1s)
+Total wall-clock time used: 491.854861 seconds (0h:8m:11s)
+

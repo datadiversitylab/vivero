@@ -1,0 +1,242 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 23 taxa with 3 partitions and 1853 total sites (41.2985% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	11	482	328	253	154	154	16S.fasta
+   2	DNA	10	909	800	473	123	123	28S.fasta
+   3	DNA	23	462	221	142	287	287	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TVM+F+G4:16S.fasta,TIM3+F+G4:28S.fasta,TIM2+F+I+G4:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TVM+F+G4          -4220.841    8459.681 + 3.04e-314    8460.063 + 3.23e-314    8497.283 + 1.48e-323
+   2  TIM3+F+G4         -6771.802   13559.604 + 3.04e-314   13559.764 + 3.23e-314   13598.103 + 1.48e-323
+   3  TIM2+F+I+G4       -4078.677    8175.354 + 3.04e-314    8175.753 + 3.23e-314    8212.575 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TVM+F+G4       1.2461  TVM{0.974162,11.7262,4.57582,1.23528}+F{0.334155,0.150739,0.197129,0.317977}+G4{0.318171}
+   2  TIM3+F+G4      0.4999  TIM3{0.720171,1.093,2.21632}+F{0.208672,0.255173,0.316067,0.220087}+G4{1.85051}
+   3  TIM2+F+I+G4    1.7273  TIM2{2.88542,7.57431,77.994}+F{0.273427,0.202504,0.23429,0.289779}+I{0.520205}+G4{0.340542}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -15045.4814 (s.e. 262.7042)
+Unconstrained log-likelihood (without tree): -10485.2217
+Number of free parameters (#branches + #model parameters): 68
+Akaike information criterion (AIC) score: 30226.9628
+Corrected Akaike information criterion (AICc) score: 30232.2229
+Bayesian information criterion (BIC) score: 30602.6330
+
+Marginal log-likelihood of the tree: -15927.3005
+Marginal Akaike information criterion (mAIC) score: 31990.6010
+
+Total tree length (sum of branch lengths): 16.1770
+Sum of internal branch lengths: 3.2071 (19.8251% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0005) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Apseudes_talpa' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                 +---Magniezia_gardei
+              +--| (55)
+              |  +---------Stenasellus_asiaticus
+   +----------| (87)
+   |          |           +---------Mexistenasellus_coahuila
+   |          |        +--| (76)
+   |          |        |  +--Stenasellus_galhanoae
+   |          |     +--| (70)
+   |          |     |  +------Mexistenasellus_parzefalli
+   |          |  +--| (44)
+   |          |  |  |          +**Stenasellus_breuili
+   |          |  |  |  +-------| (59)
+   |          |  |  |  |       |                   +---Asellus_aquaticus
+   |          |  |  |  |       +-------------------| (100)
+   |          |  |  |  |                           +-------------Acanthocope_galatheae
+   |          |  |  +--| (43)
+   |          |  |     |           +----Stenasellus_buili
+   |          |  |     |        +--| (57)
+   |          |  |     |        |  +---Stenasellus_virei
+   |          |  |     |     +--| (69)
+   |          |  |     |     |  |  +----Balkanostenasellus_skopljensis
+   |          |  |     |     |  +--| (82)
+   |          |  |     |     |     |  +--Stenasellus_assorgiai
+   |          |  |     |     |     +--| (87)
+   |          |  |     |     |        +--Stenasellus_nuragicus
+   |          |  |     |  +--| (63)
+   |          |  |     |  |  +------Stenasellus_racovitzai
+   |          |  |     +**| (30)
+   |          |  |        +---Protelsonia_hungarica
+   |          +--| (37)
+   |             |     +---------------------Metastenasellus_camerounensis
+   |             |  +--| (20)
+   |             |  |  +-----Stenasellus_tashanicus
+   |             +--| (70)
+   |                |  +--Stenasellus_angiangensis
+   |                +--| (72)
+   |                   +---Stenasellus_cambodianus
++--| (55)
+|  +--------------Ianiropsis_epilittoralis
+|
+|  +------------------------Sphaeroma_serratum
++--| (93)
+|  +------------------Pseudione_nephropsi
+|
++---------------------------------------------Apseudes_talpa
+
+Tree in newick format:
+
+((((Magniezia_gardei:0.2686670634,Stenasellus_asiaticus:0.6084659684)55:0.0426367785,((((Mexistenasellus_coahuila:0.5924863283,Stenasellus_galhanoae:0.1919845820)76:0.0369595142,Mexistenasellus_parzefalli:0.4268695543)70:0.0968785495,((Stenasellus_breuili:0.0000029791,(Asellus_aquaticus:0.2674712273,Acanthocope_galatheae:0.8336466249)100:1.1403882920)59:0.5027208279,((((Stenasellus_buili:0.2823601762,Stenasellus_virei:0.2346329197)57:0.0084345256,(Balkanostenasellus_skopljensis:0.3143642499,(Stenasellus_assorgiai:0.0575972623,Stenasellus_nuragicus:0.1688607894)87:0.0628303507)82:0.0609835268)69:0.0311519113,Stenasellus_racovitzai:0.4181277432)63:0.0423569178,Protelsonia_hungarica:0.2249139963)30:0.0004338142)43:0.0269871759)44:0.0321783479,((Metastenasellus_camerounensis:1.2882773888,Stenasellus_tashanicus:0.3688146242)20:0.1411515223,(Stenasellus_angiangensis:0.1216741359,Stenasellus_cambodianus:0.2614008591)72:0.0363064438)70:0.0179395385)37:0.0707331030)87:0.6734246469,Ianiropsis_epilittoralis:0.8779939072)55:0.0934735560,(Sphaeroma_serratum:1.4496366084,Pseudione_nephropsi:1.1160080918)93:0.0891400497,Apseudes_talpa:2.5956571669);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -15045.544813
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                 +---Magniezia_gardei
+              +--| (55)
+              |  +---------Stenasellus_asiaticus
+   +----------| (87)
+   |          |           +---------Mexistenasellus_coahuila
+   |          |        +--| (76)
+   |          |        |  +--Stenasellus_galhanoae
+   |          |     +--| (70)
+   |          |     |  +------Mexistenasellus_parzefalli
+   |          |  +--| (44)
+   |          |  |  |          +--Stenasellus_breuili
+   |          |  |  |  +-------| (59)
+   |          |  |  |  |       |                   +---Asellus_aquaticus
+   |          |  |  |  |       +-------------------| (100)
+   |          |  |  |  |                           +-------------Acanthocope_galatheae
+   |          |  |  +--| (43)
+   |          |  |     |           +----Stenasellus_buili
+   |          |  |     |        +--| (57)
+   |          |  |     |        |  +---Stenasellus_virei
+   |          |  |     |     +--| (69)
+   |          |  |     |     |  |  +----Balkanostenasellus_skopljensis
+   |          |  |     |     |  +--| (82)
+   |          |  |     |     |     |  +--Stenasellus_assorgiai
+   |          |  |     |     |     +--| (87)
+   |          |  |     |     |        +--Stenasellus_nuragicus
+   |          |  |     |  +--| (63)
+   |          |  |     |  |  +------Stenasellus_racovitzai
+   |          |  |     +--| (30)
+   |          |  |        +--Protelsonia_hungarica
+   |          +--| (37)
+   |             |     +----------------------Metastenasellus_camerounensis
+   |             |  +--| (57)
+   |             |  |  |  +--Stenasellus_angiangensis
+   |             |  |  +--| (72)
+   |             |  |     +---Stenasellus_cambodianus
+   |             +--| (70)
+   |                +-------Stenasellus_tashanicus
++--| (55)
+|  +--------------Ianiropsis_epilittoralis
+|
+|  +------------------------Sphaeroma_serratum
++--| (93)
+|  +------------------Pseudione_nephropsi
+|
++---------------------------------------------Apseudes_talpa
+
+
+Consensus tree in newick format: 
+
+((((Magniezia_gardei:0.2664210946,Stenasellus_asiaticus:0.6076239338)55:0.0461057579,((((Mexistenasellus_coahuila:0.5927377858,Stenasellus_galhanoae:0.1916711753)76:0.0380100671,Mexistenasellus_parzefalli:0.4245955300)70:0.0960800370,((Stenasellus_breuili:0.0000020618,(Asellus_aquaticus:0.2661135725,Acanthocope_galatheae:0.8347794535)100:1.1448143806)59:0.5013916492,((((Stenasellus_buili:0.2818895316,Stenasellus_virei:0.2347525404)57:0.0087847517,(Balkanostenasellus_skopljensis:0.3132663970,(Stenasellus_assorgiai:0.0577703010,Stenasellus_nuragicus:0.1681653256)87:0.0624119838)82:0.0607642498)69:0.0307748762,Stenasellus_racovitzai:0.4181337221)63:0.0393745618,Protelsonia_hungarica:0.2232225829)30:0.0034758682)43:0.0268312324)44:0.0329846026,((Metastenasellus_camerounensis:1.3285502503,(Stenasellus_angiangensis:0.1192894905,Stenasellus_cambodianus:0.2591617258)72:0.0211081650)57:0.0183473999,Stenasellus_tashanicus:0.5049796174)70:0.0171131428)37:0.0686100298)87:0.6741622446,Ianiropsis_epilittoralis:0.8789738609)55:0.0933203753,(Sphaeroma_serratum:1.4505794615,Pseudione_nephropsi:1.1163657031)93:0.0889692211,Apseudes_talpa:2.6033363700);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 01:21:55 2027
+Total CPU time used: 52.142298 seconds (0h:0m:52s)
+Total wall-clock time used: 54.05830312 seconds (0h:0m:54s)
+

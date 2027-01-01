@@ -1,0 +1,1038 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 222 taxa with 3 partitions and 2392 total sites (27.943% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	208	1264	731	360	638	638	ITS.fasta
+   2	DNA	72	664	198	84	514	514	RPS4.fasta
+   3	DNA	155	464	228	65	306	306	TRNLF.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM3+F+R4:ITS.fasta,TPM3u+F+I+G4:RPS4.fasta,TPM3u+F+I+R3:TRNLF.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM3+F+R4        -14339.097   28704.193 + 3.01e-314   28704.485 + 3.23e-314   28771.040 + 1.48e-323
+   2  TPM3u+F+I+G4      -3094.398    6204.796 + 3.01e-314    6205.016 + 3.23e-314    6240.782 + 1.48e-323
+   3  TPM3u+F+I+R3      -3382.559    6787.119 + 3.01e-314    6787.703 + 3.23e-314    6832.658 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM3+F+R4      1.4511  TIM3{0.741318,1.34241,2.14779}+F{0.190684,0.301349,0.306312,0.201655}+R4{0.588714,0.258186,0.286091,1.21051,0.0913621,3.19311,0.0338334,6.20562}
+   2  TPM3u+F+I+G4   0.5069  TPM3u{4.04312,24.6738}+F{0.390583,0.141084,0.149938,0.318395}+I{0.615}+G4{0.649126}
+   3  TPM3u+F+I+R3   0.4768  TPM3u{1.63682,4.31738}+F{0.305567,0.179764,0.139125,0.375544}+I{0.494835}+R3{0.426323,0.857548,0.0612207,5.2043,0.0176215,17.9211}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -20741.1399 (s.e. 653.2246)
+Unconstrained log-likelihood (without tree): -11610.5079
+Number of free parameters (#branches + #model parameters): 472
+Akaike information criterion (AIC) score: 42426.2799
+Corrected Akaike information criterion (AICc) score: 42658.9594
+Bayesian information criterion (BIC) score: 45154.3857
+
+Marginal log-likelihood of the tree: -22773.0531
+Marginal Akaike information criterion (mAIC) score: 46490.1061
+
+Total tree length (sum of branch lengths): 2.8247
+Sum of internal branch lengths: 0.8611 (30.4830% of tree length)
+
+WARNING: 45 near-zero internal branches (<0.0004) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Taxiphyllum_taxirameum' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                              +--Aerobryum_speciosum
+                           +--| (60)
+                           |  |  +--Scorpiurium_circinatum
+                           |  +--| (100)
+                           |     +--Scorpiurium_deflexifolium
+                        +--| (19)
+                        |  |  +--Pseudoscleropodium_purum
+                        |  +--| (82)
+                        |     |                       +**Remyella_vriesei
+                        |     |                    +**| (77)
+                        |     |                    |  +**Rhynchostegium_celebicum
+                        |     |                 +--| (100)
+                        |     |                 |  +**Rhynchostegium_javanicum
+                        |     |              +--| (88)
+                        |     |              |  +-----Rhynchostegiella_azorica
+                        |     |           +--| (86)
+                        |     |           |  |  +--Rhynchostegium_ovalifolium
+                        |     |           |  +--| (100)
+                        |     |           |     +--Rhynchostegium_subspeciosum
+                        |     |        +--| (86)
+                        |     |        |  +--Rhynchostegium_muelleri
+                        |     |     +--| (71)
+                        |     |     |  +--Rhynchostegium_aquaticum
+                        |     |  +--| (63)
+                        |     |  |  |     +--Rhynchostegium_hunanense
+                        |     |  |  |  +**| (66)
+                        |     |  |  |  |  +--Rhynchostegium_subrusciforme
+                        |     |  |  +--| (61)
+                        |     |  |     +---Rhynchostegium_riparioides
+                        |     +--| (88)
+                        |        |              +--Rhynchostegium_acanthophyllum
+                        |        |           +**| (99)
+                        |        |           |  +**Rhynchostegium_zeyheri
+                        |        |        +--| (100)
+                        |        |        |  +--Rhynchostegium_fuegianum
+                        |        |     +--| (89)
+                        |        |     |  +---Rhynchostegium_conostomum
+                        |        |  +--| (93)
+                        |        |  |  |  +--Rhynchostegium_brachypterum
+                        |        |  |  +**| (88)
+                        |        |  |     +--Rhynchostegium_tenuifolium
+                        |        +--| (70)
+                        |           |                 +--Rhynchostegium_alopecuroides
+                        |           |              +--| (100)
+                        |           |              |  +--Rhynchostegium_mutatum
+                        |           |           +--| (89)
+                        |           |           |  +--Rhynchostegium_confertum
+                        |           |        +--| (98)
+                        |           |        |  +**Rhynchostegium_confusum
+                        |           |     +--| (87)
+                        |           |     |  |        +--Rhynchostegium_comorae
+                        |           |     |  |     +--| (100)
+                        |           |     |  |     |  +--Rhynchostegium_megapolitanum
+                        |           |     |  |  +--| (57)
+                        |           |     |  |  |  |  +--Rhynchostegium_distratum
+                        |           |     |  |  |  +--| (85)
+                        |           |     |  |  |     +--Rhynchostegium_pallidifolium
+                        |           |     |  +--| (64)
+                        |           |     |     +--Rhynchostegium_serrulatum
+                        |           |  +--| (37)
+                        |           |  |  |     +--Rhynchostegium_murale
+                        |           |  |  |  +--| (97)
+                        |           |  |  |  |  +--Rhynchostegium_rotundifolium
+                        |           |  |  +--| (88)
+                        |           |  |     +--Rhynchostegium_psilopodium
+                        |           +**| (29)
+                        |              |     +--Rhynchostegium_assumptionis
+                        |              |  +--| (100)
+                        |              |  |  +--Rhynchostegium_horridum
+                        |              +--| (84)
+                        |                 +--Rhynchostegium_scariosum
+                     +--| (89)
+                     |  |        +--Eurhynchium_angustirete
+                     |  |     +--| (99)
+                     |  |     |  +--Eurhynchium_striatum
+                     |  |  +--| (75)
+                     |  |  |  |        +--Palamocladium_euchloron
+                     |  |  |  |     +--| (84)
+                     |  |  |  |     |  |  +--Palamocladium_leskeoides
+                     |  |  |  |     |  +**| (66)
+                     |  |  |  |     |     +**Palamocladium_wilkesianum
+                     |  |  |  |  +--| (87)
+                     |  |  |  |  |  +--Plasteurhynchium_meridionale
+                     |  |  |  +--| (85)
+                     |  |  |     +--Plasteurhynchium_striatulum
+                     |  +**| (28)
+                     |     +--Oticodium_laevisetum
+                  +--| (53)
+                  |  +---Bryoandersonia_illecebra
+               +--| (86)
+               |  |                       +--Aerolindigia_capillacea
+               |  |                    +--| (94)
+               |  |                    |  +--Stenocarpidiopsis_salicicola
+               |  |                 +--| (90)
+               |  |                 |  |     +--Clasmatodon_parvulus
+               |  |                 |  |  +--| (79)
+               |  |                 |  |  |  +--Homalotheciella_subcapillata
+               |  |                 |  +--| (86)
+               |  |                 |     |     +--Helicodontium_capillare
+               |  |                 |     |  +**| (48)
+               |  |                 |     |  |  +--Rhynchostegiella_leptoneura
+               |  |                 |     +--| (63)
+               |  |                 |        |     +----Juratzkaeella_sinensis
+               |  |                 |        |  +--| (97)
+               |  |                 |        |  |  +--Remyella_brachypodia
+               |  |                 |        +--| (75)
+               |  |                 |           +------Sainthelenia_athroclada
+               |  |              +--| (82)
+               |  |              |  |       +--Rhynchostegiella_tenella
+               |  |              |  |    +**| (38)
+               |  |              |  |    |  |  +--Rhynchostegiella_teneriffae
+               |  |              |  |    |  +--| (95)
+               |  |              |  |    |     |  +**Rhynchostegiella_curviseta
+               |  |              |  |    |     +**| (94)
+               |  |              |  |    |        |  +**Rhynchostegiella_litorea
+               |  |              |  |    |        +--| (100)
+               |  |              |  |    |           +**Rhynchostegiella_pseudolitorea
+               |  |              |  +----| (99)
+               |  |              |       |  +**Rhynchostegiella_holstii
+               |  |              |       +**| (70)
+               |  |              |          +--Rhynchostegiella_trichophylla
+               |  |           +--| (80)
+               |  |           |  +---Microeurhynchium_pumilum
+               |  |        +--| (75)
+               |  |        |  +-----------------------------------Brachythecium_propinnatum
+               |  |     +--| (85)
+               |  |     |  |                 +--Brachythecium_pinnirameum
+               |  |     |  |              +--| (100)
+               |  |     |  |              |  +--Cirriphyllum_koponenii
+               |  |     |  |           +--| (88)
+               |  |     |  |           |  |       +--Cirriphyllum_crassinervium
+               |  |     |  |           |  |    +--| (100)
+               |  |     |  |           |  |    |  +--Cirriphyllum_flotovianum
+               |  |     |  |           |  +----| (100)
+               |  |     |  |           |       +--Cirriphyllum_piliferum
+               |  |     |  |        +**| (31)
+               |  |     |  |        |  +--Hedenaesia_austrina
+               |  |     |  |     +--| (38)
+               |  |     |  |     |  +--Hedenaesia_muriculata
+               |  |     |  |  +--| (75)
+               |  |     |  |  |  |   +--Okamuraea_brachydictyon
+               |  |     |  |  |  +---| (100)
+               |  |     |  |  |      +--Okamuraea_hakoniensis
+               |  |     |  +--| (63)
+               |  |     |     |                    +--Donrichardsia_macroneuron
+               |  |     |     |                 +--| (100)
+               |  |     |     |                 |  +**Oxyrrhynchium_selaginellifolium
+               |  |     |     |              +--| (86)
+               |  |     |     |              |  |                    +--Eurhynchium_filiforme
+               |  |     |     |              |  |                 +--| (100)
+               |  |     |     |              |  |                 |  +--Eurhynchium_laxirete
+               |  |     |     |              |  |              +--| (99)
+               |  |     |     |              |  |              |  +--Oxyrrhynchium_savatieri
+               |  |     |     |              |  |           +--| (88)
+               |  |     |     |              |  |           |  +--Oxyrrhynchium_bergmaniae
+               |  |     |     |              |  |        +--| (85)
+               |  |     |     |              |  |        |  |     +**Eurhynchium_latifolium
+               |  |     |     |              |  |        |  |  +--| (99)
+               |  |     |     |              |  |        |  |  |  +--Oxyrrhynchium_vagans
+               |  |     |     |              |  |        |  +**| (82)
+               |  |     |     |              |  |        |     +--Hedenasiastrum_percurrens
+               |  |     |     |              |  |     +**| (72)
+               |  |     |     |              |  |     |  +--Oxyrrhynchium_swartzii
+               |  |     |     |              |  |  +**| (72)
+               |  |     |     |              |  |  |  +--Oxyrrhynchium_distichum
+               |  |     |     |              |  +--| (87)
+               |  |     |     |              |     +--Oxyrrhynchium_speciosum
+               |  |     |     |           +--| (100)
+               |  |     |     |           |  +--Donrichardsia_patulifolia
+               |  |     |     |        +**| (74)
+               |  |     |     |        |  +--Donrichardsia_pringlei
+               |  |     |     |     +--| (86)
+               |  |     |     |     |  +--Oxyrrhynchium_rugosipes
+               |  |     |     |  +--| (100)
+               |  |     |     |  |  +--Oxyrrhynchium_hians
+               |  |     |     +--| (66)
+               |  |     |        +--Pseudorhynchostegiella_duriaei
+               |  |  +--| (85)
+               |  |  |  |         +**Meteoridium_remotifolium
+               |  |  |  |      +--| (99)
+               |  |  |  |      |  +**Zelometeorium_recurvifolium
+               |  |  |  |   +--| (97)
+               |  |  |  |   |  |     +--Squamidium_brasiliense
+               |  |  |  |   |  |  +--| (85)
+               |  |  |  |   |  |  |  |  +**Zelometeorium_patulum
+               |  |  |  |   |  |  |  +--| (85)
+               |  |  |  |   |  |  |     |  +--Squamidium_leucotrichum
+               |  |  |  |   |  |  |     +--| (96)
+               |  |  |  |   |  |  |        +**Squamidium_macrocarpum
+               |  |  |  |   |  +--| (82)
+               |  |  |  |   |     +--Squamidium_nigricans
+               |  |  |  +---| (100)
+               |  |  |      +--Meteoridium_tenuissimum
+               |  +--| (86)
+               |     |                          +--Brachytheciastrum_collinum
+               |     |                       +--| (96)
+               |     |                       |  +--Brachytheciastrum_salicinum
+               |     |                    +**| (92)
+               |     |                    |  +--Brachytheciastrum_fendleri
+               |     |                 +--| (96)
+               |     |                 |  |           +--Brachytheciastrum_dieckii
+               |     |                 |  |        +--| (85)
+               |     |                 |  |        |  +--Brachytheciastrum_olympicum
+               |     |                 |  |     +**| (82)
+               |     |                 |  |     |  +**Brachytheciastrum_trachypodium
+               |     |                 |  |  +--| (99)
+               |     |                 |  |  |  +--Brachytheciastrum_falcatulum
+               |     |                 |  +--| (86)
+               |     |                 |     +**Brachytheciastrum_leibergii
+               |     |              +--| (99)
+               |     |              |  +--Brachytheciastrum_velutinum
+               |     |           +--| (93)
+               |     |           |  |                 +**Homalothecium_aeneum
+               |     |           |  |              +--| (100)
+               |     |           |  |              |  |  +**Homalothecium_fulgescens
+               |     |           |  |              |  +--| (100)
+               |     |           |  |              |     +--Homalothecium_nevadense
+               |     |           |  |           +**| (76)
+               |     |           |  |           |  |  +--Homalothecium_megaptilum
+               |     |           |  |           |  +--| (99)
+               |     |           |  |           |     +--Homalothecium_philippeanum
+               |     |           |  |        +--| (97)
+               |     |           |  |        |  |  +--Homalothecium_aureum
+               |     |           |  |        |  +--| (99)
+               |     |           |  |        |     +--Homalothecium_nuttallii
+               |     |           |  |     +--| (64)
+               |     |           |  |     |  +**Homalothecium_sericeum
+               |     |           |  |  +**| (38)
+               |     |           |  |  |  +--Homalothecium_mandonii
+               |     |           |  +--| (91)
+               |     |           |     +--Homalothecium_lutescens
+               |     |        +--| (22)
+               |     |        |  |                                               +--Brachythecium_acuminatum
+               |     |        |  |                                            +--| (99)
+               |     |        |  |                                            |  +--Brachythecium_laetum
+               |     |        |  |                                         +**| (55)
+               |     |        |  |                                         |  |              +--Brachythecium_albicans
+               |     |        |  |                                         |  |           +**| (93)
+               |     |        |  |                                         |  |           |  +**Brachythecium_canobernabei
+               |     |        |  |                                         |  |        +--| (93)
+               |     |        |  |                                         |  |        |  +--Brachythecium_formosanum
+               |     |        |  |                                         |  |     +--| (68)
+               |     |        |  |                                         |  |     |  |  +**Brachythecium_austrosalebrosum
+               |     |        |  |                                         |  |     |  +**| (42)
+               |     |        |  |                                         |  |     |     |     +**Brachythecium_buchananii
+               |     |        |  |                                         |  |     |     |  +**| (21)
+               |     |        |  |                                         |  |     |     |  |  +**Brachythecium_helminthocladum
+               |     |        |  |                                         |  |     |     +**| (12)
+               |     |        |  |                                         |  |     |        +**Brachythecium_ruderale
+               |     |        |  |                                         |  |  +--| (97)
+               |     |        |  |                                         |  |  |  |        +--Brachythecium_camptothecioides
+               |     |        |  |                                         |  |  |  |     +--| (82)
+               |     |        |  |                                         |  |  |  |     |  +--Brachythecium_glareosum
+               |     |        |  |                                         |  |  |  |  +--| (71)
+               |     |        |  |                                         |  |  |  |  |  +**Rhynchostegium_fauriei
+               |     |        |  |                                         |  |  |  +**| (46)
+               |     |        |  |                                         |  |  |     +**Brachythecium_conostomum
+               |     |        |  |                                         |  +--| (96)
+               |     |        |  |                                         |     |  +**Brachythecium_extremiorientale
+               |     |        |  |                                         |     +--| (68)
+               |     |        |  |                                         |        +--Brachythecium_kuroishicum
+               |     |        |  |                                      +--| (57)
+               |     |        |  |                                      |  +--Brachythecium_amurense
+               |     |        |  |                                   +--| (58)
+               |     |        |  |                                   |  +--Brachythecium_boreale
+               |     |        |  |                                +--| (85)
+               |     |        |  |                                |  |  +--Brachythecium_acutum
+               |     |        |  |                                |  +--| (100)
+               |     |        |  |                                |     +**Brachythecium_mildeanum
+               |     |        |  |                             +--| (87)
+               |     |        |  |                             |  |                    +--Brachythecium_capillaceum
+               |     |        |  |                             |  |                 +--| (99)
+               |     |        |  |                             |  |                 |  +--Brachythecium_turgidum
+               |     |        |  |                             |  |              +**| (85)
+               |     |        |  |                             |  |              |  +**Brachythecium_tauriscorum
+               |     |        |  |                             |  |           +--| (92)
+               |     |        |  |                             |  |           |  +**Brachythecium_erythrorrhizon
+               |     |        |  |                             |  |        +--| (94)
+               |     |        |  |                             |  |        |  |  +--Brachythecium_salebrosum
+               |     |        |  |                             |  |        |  +--| (100)
+               |     |        |  |                             |  |        |     +--Brachythecium_subplicatum
+               |     |        |  |                             |  |     +**| (24)
+               |     |        |  |                             |  |     |  +--Brachythecium_jacuticum
+               |     |        |  |                             |  |  +**| (18)
+               |     |        |  |                             |  |  |  +**Brachythecium_irinae
+               |     |        |  |                             |  +--| (99)
+               |     |        |  |                             |     |  +--Brachythecium_dahuricum
+               |     |        |  |                             |     +**| (46)
+               |     |        |  |                             |        +**Brachythecium_udum
+               |     |        |  |                          +--| (56)
+               |     |        |  |                          |  +--Brachythecium_cirrosum
+               |     |        |  |                       +--| (57)
+               |     |        |  |                       |  |  +--Myuroclada_longiramea
+               |     |        |  |                       |  +--| (100)
+               |     |        |  |                       |     +--Myuroclada_maximowiczii
+               |     |        |  |                    +--| (37)
+               |     |        |  |                    |  |  +**Brachythecium_campestre
+               |     |        |  |                    |  +--| (100)
+               |     |        |  |                    |     |  +--Brachythecium_complanatum
+               |     |        |  |                    |     +**| (86)
+               |     |        |  |                    |        +**Brachythecium_garovaglioides
+               |     |        |  |                 +**| (28)
+               |     |        |  |                 |  |           +--Brachythecium_asperrimum
+               |     |        |  |                 |  |        +--| (100)
+               |     |        |  |                 |  |        |  +--Brachythecium_frigidum
+               |     |        |  |                 |  |     +--| (99)
+               |     |        |  |                 |  |     |  +--Brachythecium_baicalense
+               |     |        |  |                 |  |  +--| (75)
+               |     |        |  |                 |  |  |  +--Brachythecium_rutabulum
+               |     |        |  |                 |  +--| (36)
+               |     |        |  |                 |     |     +--Brachythecium_funkii
+               |     |        |  |                 |     |  +--| (93)
+               |     |        |  |                 |     |  |  |     +--Brachythecium_japygum
+               |     |        |  |                 |     |  |  |  +**| (86)
+               |     |        |  |                 |     |  |  |  |  +--Brachythecium_tommasinii
+               |     |        |  |                 |     |  |  +--| (93)
+               |     |        |  |                 |     |  |     +--Rhynchostegiella_tenuicaulis
+               |     |        |  |                 |     +--| (82)
+               |     |        |  |                 |        |  +--Brachythecium_geheebii
+               |     |        |  |                 |        +**| (31)
+               |     |        |  |                 |           |           +**Brachythecium_lamprocarpum
+               |     |        |  |                 |           |        +--| (96)
+               |     |        |  |                 |           |        |  +**Rhynchostegiella_papuensis
+               |     |        |  |                 |           |     +**| (36)
+               |     |        |  |                 |           |     |  +--Brachythecium_pendulum
+               |     |        |  |                 |           |  +--| (79)
+               |     |        |  |                 |           |  |  +--Brachythecium_noguchii
+               |     |        |  |                 |           +**| (68)
+               |     |        |  |                 |              +--Unclejackia_longisetula
+               |     |        |  |              +--| (62)
+               |     |        |  |              |  |  +--Brachythecium_auriculatum
+               |     |        |  |              |  +--| (53)
+               |     |        |  |              |     +--Brachythecium_coreanum
+               |     |        |  |           +--| (98)
+               |     |        |  |           |  |     +--Brachythecium_noesicum
+               |     |        |  |           |  |  +--| (100)
+               |     |        |  |           |  |  |  +**Brachythecium_novae-angliae
+               |     |        |  |           |  +--| (99)
+               |     |        |  |           |     +--Rhynchostegium_duthiei
+               |     |        |  |        +--| (92)
+               |     |        |  |        |  |  +--Koponeniella_bolanderi
+               |     |        |  |        |  +--| (100)
+               |     |        |  |        |     +--Koponeniella_graminicolor
+               |     |        |  |     +--| (100)
+               |     |        |  |     |  |                                   +--Brachythecium_campylothallum
+               |     |        |  |     |  |                                +--| (98)
+               |     |        |  |     |  |                                |  +-----Rhynchostegium_inclinatum
+               |     |        |  |     |  |                             +--| (93)
+               |     |        |  |     |  |                             |  +--Brachythecium_rivulare
+               |     |        |  |     |  |                          +--| (91)
+               |     |        |  |     |  |                          |  +--Sciuro-hypnum_populeum
+               |     |        |  |     |  |                       +**| (86)
+               |     |        |  |     |  |                       |  +--Brachythecium_moriense
+               |     |        |  |     |  |                    +--| (94)
+               |     |        |  |     |  |                    |  +--Sciuro-hypnum_plumosum
+               |     |        |  |     |  |                 +**| (85)
+               |     |        |  |     |  |                 |  +--Sciuro-hypnum_uncinifolium
+               |     |        |  |     |  |              +--| (100)
+               |     |        |  |     |  |              |  +---------------------------------Brachythecium_piligerum
+               |     |        |  |     |  |           +--| (81)
+               |     |        |  |     |  |           |  +**Sciuro-hypnum_brotheri
+               |     |        |  |     |  |        +--| (75)
+               |     |        |  |     |  |        |  |        +**Sciuro-hypnum_altaicum
+               |     |        |  |     |  |        |  |     +**| (85)
+               |     |        |  |     |  |        |  |     |  |        +**Sciuro-hypnum_dovrense
+               |     |        |  |     |  |        |  |     |  |     +**| (34)
+               |     |        |  |     |  |        |  |     |  |     |  +**Sciuro-hypnum_ornellanum
+               |     |        |  |     |  |        |  |     |  |  +--| (13)
+               |     |        |  |     |  |        |  |     |  |  |  +--Sciuro-hypnum_printzii
+               |     |        |  |     |  |        |  |     |  +**| (39)
+               |     |        |  |     |  |        |  |     |     |     +**Sciuro-hypnum_fuegianum
+               |     |        |  |     |  |        |  |     |     |  +**| (87)
+               |     |        |  |     |  |        |  |     |     |  |  +**Sciuro-hypnum_glaciale
+               |     |        |  |     |  |        |  |     |     +--| (99)
+               |     |        |  |     |  |        |  |     |        +--Sciuro-hypnum_tromsoeense
+               |     |        |  |     |  |        |  |  +**| (81)
+               |     |        |  |     |  |        |  |  |  +**Sciuro-hypnum_starkei
+               |     |        |  |     |  |        |  +**| (74)
+               |     |        |  |     |  |        |     +**Sciuro-hypnum_latifolium
+               |     |        |  |     |  |     +--| (93)
+               |     |        |  |     |  |     |  +--Sciuro-hypnum_reflexum
+               |     |        |  |     |  |  +--| (86)
+               |     |        |  |     |  |  |  |  +**Sciuro-hypnum_curtum
+               |     |        |  |     |  |  |  +--| (100)
+               |     |        |  |     |  |  |     +**Sciuro-hypnum_oedipodium
+               |     |        |  |     |  +--| (100)
+               |     |        |  |     |     +--Sciuro-hypnum_hylotapetum
+               |     |        |  |  +--| (99)
+               |     |        |  |  |  |     +--Brachythecium_trichomitrium
+               |     |        |  |  |  |  +--| (92)
+               |     |        |  |  |  |  |  +--Pseudokindbergia_dumosa
+               |     |        |  |  |  +--| (100)
+               |     |        |  |  |     |  +--Kindbergia_arbuscula
+               |     |        |  |  |     +--| (99)
+               |     |        |  |  |        +---Kindbergia_squarrifolia
+               |     |        |  +--| (25)
+               |     |        |     +--Frahmiella_acicula
+               |     |     +--| (25)
+               |     |     |  |     +--Kindbergia_oregana
+               |     |     |  |  +--| (100)
+               |     |     |  |  |  +--Kindbergia_praelonga
+               |     |     |  +--| (97)
+               |     |     |     |  +--Oxyrrhynchium_schleicheri
+               |     |     |     +--| (97)
+               |     |     |        |           +--Scleropodium_californicum
+               |     |     |        |        +--| (100)
+               |     |     |        |        |  +**Scleropodium_cespitans
+               |     |     |        |     +--| (94)
+               |     |     |        |     |  +--Scleropodium_obtusifolium
+               |     |     |        |  +**| (96)
+               |     |     |        |  |  +--Scleropodium_julaceum
+               |     |     |        +--| (98)
+               |     |     |           +--Scleropodium_touretii
+               |     |  +--| (69)
+               |     |  |  +----Eurhynchiastrum_pulchellum
+               |     +--| (93)
+               |        +--Homalothecium_arenarium
+            +--| (44)
+            |  |  +--Claopodium_bolanderi
+            |  +--| (100)
+            |     +--Claopodium_crispifolium
+         +--| (35)
+         |  |     +----------------------Claopodium_assurgens
+         |  |  +--| (61)
+         |  |  |  +--Claopodium_whippleanum
+         |  +--| (58)
+         |     |  +--Claopodium_pellucinerve
+         |     +--| (100)
+         |        +--Claopodium_rostratum
+      +--| (89)
+      |  |  +---------Meteorium_nigrescens
+      |  +--| (62)
+      |     |      +------Myurium_hochstetteri
+      |     +------| (100)
+      |            +---Ctenidium_molluscum
+   +--| (100)
+   |  +--------------Lindigia_debilis
++--| (99)
+|  +----------------Amblystegium_serpens
+|
++---------------Hypnum_cupressiforme
+|
++-----Taxiphyllum_taxirameum
+
+Tree in newick format:
+
+(((((((((((Aerobryum_speciosum:0.0189887444,(Scorpiurium_circinatum:0.0013347025,Scorpiurium_deflexifolium:0.0009874970)100:0.0085207119)60:0.0025931034,(Pseudoscleropodium_purum:0.0083302422,((((((((Remyella_vriesei:0.0000010077,Rhynchostegium_celebicum:0.0000029357)77:0.0000025151,Rhynchostegium_javanicum:0.0000010077)100:0.0105228641,Rhynchostegiella_azorica:0.0311070140)88:0.0076896372,(Rhynchostegium_ovalifolium:0.0016172033,Rhynchostegium_subspeciosum:0.0023478274)100:0.0057893235)86:0.0006047701,Rhynchostegium_muelleri:0.0026610050)86:0.0017347741,Rhynchostegium_aquaticum:0.0016707219)71:0.0008693029,((Rhynchostegium_hunanense:0.0063764317,Rhynchostegium_subrusciforme:0.0026350062)66:0.0000021468,Rhynchostegium_riparioides:0.0218680042)61:0.0010864122)63:0.0005565812,(((((Rhynchostegium_acanthophyllum:0.0029698895,Rhynchostegium_zeyheri:0.0000010077)99:0.0000029438,Rhynchostegium_fuegianum:0.0035545981)100:0.0031912903,Rhynchostegium_conostomum:0.0226002230)89:0.0009867318,(Rhynchostegium_brachypterum:0.0052974541,Rhynchostegium_tenuifolium:0.0031570766)88:0.0000020012)93:0.0009320412,((((((Rhynchostegium_alopecuroides:0.0061044650,Rhynchostegium_mutatum:0.0052479473)100:0.0111227239,Rhynchostegium_confertum:0.0040024826)89:0.0020079516,Rhynchostegium_confusum:0.0000029099)98:0.0053593883,(((Rhynchostegium_comorae:0.0010498760,Rhynchostegium_megapolitanum:0.0010697760)100:0.0058915426,(Rhynchostegium_distratum:0.0043054133,Rhynchostegium_pallidifolium:0.0028302292)85:0.0037242887)57:0.0028347208,Rhynchostegium_serrulatum:0.0089868378)64:0.0027823930)87:0.0033909186,((Rhynchostegium_murale:0.0074032143,Rhynchostegium_rotundifolium:0.0014345820)97:0.0067904094,Rhynchostegium_psilopodium:0.0057753794)88:0.0021583990)37:0.0010554264,((Rhynchostegium_assumptionis:0.0021247230,Rhynchostegium_horridum:0.0021035733)100:0.0054782815,Rhynchostegium_scariosum:0.0088211942)84:0.0031610089)29:0.0000023009)70:0.0038649286)88:0.0030875417)82:0.0015145620)19:0.0005673558,(((Eurhynchium_angustirete:0.0111806210,Eurhynchium_striatum:0.0053403625)99:0.0058121197,(((Palamocladium_euchloron:0.0146905356,(Palamocladium_leskeoides:0.0084165989,Palamocladium_wilkesianum:0.0000010077)66:0.0000021052)84:0.0021429706,Plasteurhynchium_meridionale:0.0008584724)87:0.0034077664,Plasteurhynchium_striatulum:0.0040873563)85:0.0069894027)75:0.0015508733,Oticodium_laevisetum:0.0035490819)28:0.0000029078)89:0.0110078551,Bryoandersonia_illecebra:0.0223562139)53:0.0021509939,((((((((Aerolindigia_capillacea:0.0183842131,Stenocarpidiopsis_salicicola:0.0059851386)94:0.0077083391,((Clasmatodon_parvulus:0.0069190719,Homalotheciella_subcapillata:0.0107963052)79:0.0029152499,((Helicodontium_capillare:0.0104881817,Rhynchostegiella_leptoneura:0.0061342284)48:0.0000024443,((Juratzkaeella_sinensis:0.0256305699,Remyella_brachypodia:0.0165240880)97:0.0152023240,Sainthelenia_athroclada:0.0403435393)75:0.0007910353)63:0.0036073931)86:0.0079292903)90:0.0037402594,((Rhynchostegiella_tenella:0.0048657205,(Rhynchostegiella_teneriffae:0.0038976804,(Rhynchostegiella_curviseta:0.0000010077,(Rhynchostegiella_litorea:0.0000021033,Rhynchostegiella_pseudolitorea:0.0000021815)100:0.0186914975)94:0.0000021068)95:0.0038939021)38:0.0000022259,(Rhynchostegiella_holstii:0.0000010077,Rhynchostegiella_trichophylla:0.0057033953)70:0.0000026834)99:0.0260414890)82:0.0053193461,Microeurhynchium_pumilum:0.0205611874)80:0.0010858876,Brachythecium_propinnatum:0.1879670454)75:0.0028952330,((((((Brachythecium_pinnirameum:0.0027839939,Cirriphyllum_koponenii:0.0030971288)100:0.0146484645,((Cirriphyllum_crassinervium:0.0020997332,Cirriphyllum_flotovianum:0.0021816151)100:0.0015017117,Cirriphyllum_piliferum:0.0006638854)100:0.0271777213)88:0.0047933484,Hedenaesia_austrina:0.0032556480)31:0.0000020816,Hedenaesia_muriculata:0.0153944517)38:0.0016346892,(Okamuraea_brachydictyon:0.0022270057,Okamuraea_hakoniensis:0.0118218159)100:0.0239065773)75:0.0046495593,(((((((Donrichardsia_macroneuron:0.0037369441,Oxyrrhynchium_selaginellifolium:0.0000024717)100:0.0008815705,(((((((Eurhynchium_filiforme:0.0058530267,Eurhynchium_laxirete:0.0156363055)100:0.0006891371,Oxyrrhynchium_savatieri:0.0043907080)99:0.0021169770,Oxyrrhynchium_bergmaniae:0.0016323477)88:0.0015078143,((Eurhynchium_latifolium:0.0000010077,Oxyrrhynchium_vagans:0.0008771930)99:0.0040527455,Hedenasiastrum_percurrens:0.0124025364)82:0.0000024426)85:0.0042199704,Oxyrrhynchium_swartzii:0.0026290383)72:0.0000027421,Oxyrrhynchium_distichum:0.0017529225)72:0.0000028349,Oxyrrhynchium_speciosum:0.0052852828)87:0.0041507779)86:0.0011177880,Donrichardsia_patulifolia:0.0010427983)100:0.0194520703,Donrichardsia_pringlei:0.0016949334)74:0.0000023794,Oxyrrhynchium_rugosipes:0.0081907870)86:0.0016973659,Oxyrrhynchium_hians:0.0069549069)100:0.0068524674,Pseudorhynchostegiella_duriaei:0.0071070538)66:0.0072820225)63:0.0011590724)85:0.0040260034,(((Meteoridium_remotifolium:0.0000022156,Zelometeorium_recurvifolium:0.0000010077)99:0.0068049340,((Squamidium_brasiliense:0.0100256186,(Zelometeorium_patulum:0.0000020594,(Squamidium_leucotrichum:0.0091663761,Squamidium_macrocarpum:0.0000010077)96:0.0044804647)85:0.0199456169)85:0.0057549041,Squamidium_nigricans:0.0077358442)82:0.0068930603)97:0.0052673226,Meteoridium_tenuissimum:0.0097847238)100:0.0241074813)85:0.0021810365,(((((((((Brachytheciastrum_collinum:0.0010278707,Brachytheciastrum_salicinum:0.0023654888)96:0.0010278703,Brachytheciastrum_fendleri:0.0023422535)92:0.0000029097,((((Brachytheciastrum_dieckii:0.0053463758,Brachytheciastrum_olympicum:0.0055157014)85:0.0035587092,Brachytheciastrum_trachypodium:0.0000020610)82:0.0000027176,Brachytheciastrum_falcatulum:0.0014228547)99:0.0150487908,Brachytheciastrum_leibergii:0.0000025178)86:0.0007218018)96:0.0020229440,Brachytheciastrum_velutinum:0.0024925835)99:0.0051644553,((((((Homalothecium_aeneum:0.0000026791,(Homalothecium_fulgescens:0.0000010077,Homalothecium_nevadense:0.0008468780)100:0.0008485331)100:0.0043000202,(Homalothecium_megaptilum:0.0021628927,Homalothecium_philippeanum:0.0022328534)99:0.0014386024)76:0.0000027795,(Homalothecium_aureum:0.0041654843,Homalothecium_nuttallii:0.0030119552)99:0.0020275954)97:0.0013134652,Homalothecium_sericeum:0.0000021311)64:0.0005703084,Homalothecium_mandonii:0.0131797752)38:0.0000024662,Homalothecium_lutescens:0.0102588175)91:0.0016485976)93:0.0021482921,((((((((((((((((Brachythecium_acuminatum:0.0015706203,Brachythecium_laetum:0.0008439814)99:0.0007689993,(((((Brachythecium_albicans:0.0139546550,Brachythecium_canobernabei:0.0000021012)93:0.0000021076,Brachythecium_formosanum:0.0012033597)93:0.0012034773,(Brachythecium_austrosalebrosum:0.0000010077,((Brachythecium_buchananii:0.0000010077,Brachythecium_helminthocladum:0.0000021528)21:0.0000023639,Brachythecium_ruderale:0.0000010077)12:0.0000023483)42:0.0000023548)68:0.0038457145,(((Brachythecium_camptothecioides:0.0066745387,Brachythecium_glareosum:0.0008480108)82:0.0030969993,Rhynchostegium_fauriei:0.0000024650)71:0.0013181665,Brachythecium_conostomum:0.0000010077)46:0.0000013192)97:0.0041996624,(Brachythecium_extremiorientale:0.0000020376,Brachythecium_kuroishicum:0.0010301593)68:0.0010200643)96:0.0032945427)55:0.0000025524,Brachythecium_amurense:0.0031490207)57:0.0006749635,Brachythecium_boreale:0.0056213218)58:0.0011145808,(Brachythecium_acutum:0.0052173844,Brachythecium_mildeanum:0.0000022816)100:0.0011761446)85:0.0020446784,(((((((Brachythecium_capillaceum:0.0020818198,Brachythecium_turgidum:0.0008795202)99:0.0017308572,Brachythecium_tauriscorum:0.0000010077)85:0.0000026250,Brachythecium_erythrorrhizon:0.0000010077)92:0.0008402411,(Brachythecium_salebrosum:0.0068296490,Brachythecium_subplicatum:0.0019990146)100:0.0038842350)94:0.0014409807,Brachythecium_jacuticum:0.0010368531)24:0.0000022099,Brachythecium_irinae:0.0000010077)18:0.0000024166,(Brachythecium_dahuricum:0.0008825153,Brachythecium_udum:0.0000010077)46:0.0000014936)99:0.0016999760)87:0.0048240318,Brachythecium_cirrosum:0.0119099254)56:0.0017035187,(Myuroclada_longiramea:0.0070700645,Myuroclada_maximowiczii:0.0033420022)100:0.0158667212)57:0.0034348878,(Brachythecium_campestre:0.0000010077,(Brachythecium_complanatum:0.0056649825,Brachythecium_garovaglioides:0.0000020785)86:0.0000021713)100:0.0095993989)37:0.0015014959,((((Brachythecium_asperrimum:0.0009049908,Brachythecium_frigidum:0.0009523498)100:0.0030748124,Brachythecium_baicalense:0.0052246099)99:0.0032262429,Brachythecium_rutabulum:0.0104895732)75:0.0021820333,((Brachythecium_funkii:0.0034148045,((Brachythecium_japygum:0.0008325593,Brachythecium_tommasinii:0.0025070186)86:0.0000010076,Rhynchostegiella_tenuicaulis:0.0025237704)93:0.0007826474)93:0.0033492347,(Brachythecium_geheebii:0.0094582763,((((Brachythecium_lamprocarpum:0.0000025912,Rhynchostegiella_papuensis:0.0000010077)96:0.0014288270,Brachythecium_pendulum:0.0021447965)36:0.0000012144,Brachythecium_noguchii:0.0015162706)79:0.0028070580,Unclejackia_longisetula:0.0072710738)68:0.0000027347)31:0.0000026647)82:0.0059822791)36:0.0023674999)28:0.0000029930,(Brachythecium_auriculatum:0.0062669960,Brachythecium_coreanum:0.0021348432)53:0.0010050490)62:0.0036891603,((Brachythecium_noesicum:0.0041530285,Brachythecium_novae-angliae:0.0000029953)100:0.0062049537,Rhynchostegium_duthiei:0.0105251149)99:0.0113103903)98:0.0044127598,(Koponeniella_bolanderi:0.0142743269,Koponeniella_graminicolor:0.0030287783)100:0.0084103056)92:0.0020345305,((((((((((((Brachythecium_campylothallum:0.0041396722,Rhynchostegium_inclinatum:0.0314396090)98:0.0018354689,Brachythecium_rivulare:0.0136222428)93:0.0021440403,Sciuro-hypnum_populeum:0.0027398857)91:0.0008991424,Brachythecium_moriense:0.0014893478)86:0.0000021328,Sciuro-hypnum_plumosum:0.0016265874)94:0.0009136312,Sciuro-hypnum_uncinifolium:0.0017036354)85:0.0000023717,Brachythecium_piligerum:0.1729368493)100:0.0095454590,Sciuro-hypnum_brotheri:0.0000010077)81:0.0015506322,(((Sciuro-hypnum_altaicum:0.0000010077,(((Sciuro-hypnum_dovrense:0.0000010077,Sciuro-hypnum_ornellanum:0.0000029133)34:0.0001573175,Sciuro-hypnum_printzii:0.0010500561)13:0.0015475405,((Sciuro-hypnum_fuegianum:0.0000010077,Sciuro-hypnum_glaciale:0.0000010077)87:0.0000026699,Sciuro-hypnum_tromsoeense:0.0020280315)99:0.0010132521)39:0.0000023371)85:0.0000028465,Sciuro-hypnum_starkei:0.0000010077)81:0.0000028775,Sciuro-hypnum_latifolium:0.0000010077)74:0.0000024657)75:0.0007523324,Sciuro-hypnum_reflexum:0.0120051478)93:0.0030745274,(Sciuro-hypnum_curtum:0.0000010077,Sciuro-hypnum_oedipodium:0.0000010077)100:0.0018000891)86:0.0036023306,Sciuro-hypnum_hylotapetum:0.0022875267)100:0.0067566546)100:0.0046968482,((Brachythecium_trichomitrium:0.0055385642,Pseudokindbergia_dumosa:0.0009374534)92:0.0046511802,(Kindbergia_arbuscula:0.0016912104,Kindbergia_squarrifolia:0.0215352751)99:0.0061730104)100:0.0053796961)99:0.0046413531,Frahmiella_acicula:0.0066683988)25:0.0025358678)22:0.0038543814,((Kindbergia_oregana:0.0035135862,Kindbergia_praelonga:0.0025726522)100:0.0098468606,(Oxyrrhynchium_schleicheri:0.0187829843,((((Scleropodium_californicum:0.0034022974,Scleropodium_cespitans:0.0000025070)100:0.0016093323,Scleropodium_obtusifolium:0.0022298940)94:0.0014873882,Scleropodium_julaceum:0.0033529120)96:0.0000023660,Scleropodium_touretii:0.0033698976)98:0.0101424385)97:0.0031825950)97:0.0041437225)25:0.0056308442,Eurhynchiastrum_pulchellum:0.0259560258)69:0.0005407025,Homalothecium_arenarium:0.0062948521)93:0.0033834079)86:0.0149406975)86:0.0095574588,(Claopodium_bolanderi:0.0034835526,Claopodium_crispifolium:0.0095380401)100:0.0193189162)44:0.0036080845,((Claopodium_assurgens:0.1208575205,Claopodium_whippleanum:0.0124563490)61:0.0086604667,(Claopodium_pellucinerve:0.0092158722,Claopodium_rostratum:0.0026483281)100:0.0067592054)58:0.0027314538)35:0.0095168808,(Meteorium_nigrescens:0.0530793284,(Myurium_hochstetteri:0.0387070496,Ctenidium_molluscum:0.0209417689)100:0.0365609470)62:0.0071754827)89:0.0143315504,Lindigia_debilis:0.0769798655)100:0.0172749543,Amblystegium_serpens:0.0868265144)99:0.0123530541,Hypnum_cupressiforme:0.0834234666,Taxiphyllum_taxirameum:0.0344337588);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -20747.449395
+Robinson-Foulds distance between ML tree and consensus tree: 32
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                              +--Aerobryum_speciosum
+                           +--| (60)
+                           |  |  +--Scorpiurium_circinatum
+                           |  +--| (100)
+                           |     +--Scorpiurium_deflexifolium
+                        +--| (24)
+                        |  |        +--Eurhynchium_angustirete
+                        |  |     +--| (99)
+                        |  |     |  +--Eurhynchium_striatum
+                        |  |  +--| (75)
+                        |  |  |  |        +--Palamocladium_euchloron
+                        |  |  |  |     +--| (84)
+                        |  |  |  |     |  |  +--Palamocladium_leskeoides
+                        |  |  |  |     |  +--| (66)
+                        |  |  |  |     |     +--Palamocladium_wilkesianum
+                        |  |  |  |  +--| (87)
+                        |  |  |  |  |  +--Plasteurhynchium_meridionale
+                        |  |  |  +--| (85)
+                        |  |  |     +--Plasteurhynchium_striatulum
+                        |  +--| (28)
+                        |     +--Oticodium_laevisetum
+                     +--| (89)
+                     |  |  +--Pseudoscleropodium_purum
+                     |  +--| (82)
+                     |     |                       +--Remyella_vriesei
+                     |     |                    +--| (77)
+                     |     |                    |  +--Rhynchostegium_celebicum
+                     |     |                 +--| (100)
+                     |     |                 |  +--Rhynchostegium_javanicum
+                     |     |              +--| (88)
+                     |     |              |  +-----Rhynchostegiella_azorica
+                     |     |           +--| (86)
+                     |     |           |  |  +--Rhynchostegium_ovalifolium
+                     |     |           |  +--| (100)
+                     |     |           |     +--Rhynchostegium_subspeciosum
+                     |     |        +--| (86)
+                     |     |        |  +--Rhynchostegium_muelleri
+                     |     |     +--| (71)
+                     |     |     |  +--Rhynchostegium_aquaticum
+                     |     |  +--| (63)
+                     |     |  |  |     +--Rhynchostegium_hunanense
+                     |     |  |  |  +--| (66)
+                     |     |  |  |  |  +--Rhynchostegium_subrusciforme
+                     |     |  |  +--| (61)
+                     |     |  |     +---Rhynchostegium_riparioides
+                     |     +--| (88)
+                     |        |                 +--Rhynchostegium_acanthophyllum
+                     |        |              +--| (99)
+                     |        |              |  +--Rhynchostegium_zeyheri
+                     |        |           +--| (100)
+                     |        |           |  +--Rhynchostegium_fuegianum
+                     |        |        +--| (89)
+                     |        |        |  +---Rhynchostegium_conostomum
+                     |        |     +--| (93)
+                     |        |     |  |  +--Rhynchostegium_brachypterum
+                     |        |     |  +--| (88)
+                     |        |     |     +--Rhynchostegium_tenuifolium
+                     |        |  +--| (44)
+                     |        |  |  |        +--Rhynchostegium_assumptionis
+                     |        |  |  |     +--| (100)
+                     |        |  |  |     |  +--Rhynchostegium_horridum
+                     |        |  |  |  +--| (84)
+                     |        |  |  |  |  +--Rhynchostegium_scariosum
+                     |        |  |  +--| (30)
+                     |        |  |     |     +--Rhynchostegium_murale
+                     |        |  |     |  +--| (97)
+                     |        |  |     |  |  +--Rhynchostegium_rotundifolium
+                     |        |  |     +--| (88)
+                     |        |  |        +--Rhynchostegium_psilopodium
+                     |        +--| (70)
+                     |           |           +--Rhynchostegium_alopecuroides
+                     |           |        +--| (100)
+                     |           |        |  +--Rhynchostegium_mutatum
+                     |           |     +--| (89)
+                     |           |     |  +--Rhynchostegium_confertum
+                     |           |  +--| (98)
+                     |           |  |  +--Rhynchostegium_confusum
+                     |           +--| (87)
+                     |              |        +--Rhynchostegium_comorae
+                     |              |     +--| (100)
+                     |              |     |  +--Rhynchostegium_megapolitanum
+                     |              |  +--| (57)
+                     |              |  |  |  +--Rhynchostegium_distratum
+                     |              |  |  +--| (85)
+                     |              |  |     +--Rhynchostegium_pallidifolium
+                     |              +--| (64)
+                     |                 +--Rhynchostegium_serrulatum
+                  +--| (53)
+                  |  +---Bryoandersonia_illecebra
+               +--| (86)
+               |  |                       +--Aerolindigia_capillacea
+               |  |                    +--| (94)
+               |  |                    |  +--Stenocarpidiopsis_salicicola
+               |  |                 +--| (90)
+               |  |                 |  |     +--Clasmatodon_parvulus
+               |  |                 |  |  +--| (79)
+               |  |                 |  |  |  +--Homalotheciella_subcapillata
+               |  |                 |  +--| (86)
+               |  |                 |     |     +--Helicodontium_capillare
+               |  |                 |     |  +--| (48)
+               |  |                 |     |  |  +--Rhynchostegiella_leptoneura
+               |  |                 |     +--| (63)
+               |  |                 |        |     +----Juratzkaeella_sinensis
+               |  |                 |        |  +--| (97)
+               |  |                 |        |  |  +--Remyella_brachypodia
+               |  |                 |        +--| (75)
+               |  |                 |           +------Sainthelenia_athroclada
+               |  |              +--| (82)
+               |  |              |  |       +--Rhynchostegiella_tenella
+               |  |              |  |    +--| (46)
+               |  |              |  |    |  |  +--Rhynchostegiella_holstii
+               |  |              |  |    |  +--| (70)
+               |  |              |  |    |     +--Rhynchostegiella_trichophylla
+               |  |              |  +----| (99)
+               |  |              |       |  +--Rhynchostegiella_teneriffae
+               |  |              |       +--| (95)
+               |  |              |          |  +--Rhynchostegiella_curviseta
+               |  |              |          +--| (94)
+               |  |              |             |  +--Rhynchostegiella_litorea
+               |  |              |             +--| (100)
+               |  |              |                +--Rhynchostegiella_pseudolitorea
+               |  |           +--| (80)
+               |  |           |  +---Microeurhynchium_pumilum
+               |  |        +--| (75)
+               |  |        |  +------------------------------------Brachythecium_propinnatum
+               |  |     +--| (85)
+               |  |     |  |                 +--Brachythecium_pinnirameum
+               |  |     |  |              +--| (100)
+               |  |     |  |              |  +--Cirriphyllum_koponenii
+               |  |     |  |           +--| (88)
+               |  |     |  |           |  |       +--Cirriphyllum_crassinervium
+               |  |     |  |           |  |    +--| (100)
+               |  |     |  |           |  |    |  +--Cirriphyllum_flotovianum
+               |  |     |  |           |  +----| (100)
+               |  |     |  |           |       +--Cirriphyllum_piliferum
+               |  |     |  |        +--| (40)
+               |  |     |  |        |  |   +--Okamuraea_brachydictyon
+               |  |     |  |        |  +---| (100)
+               |  |     |  |        |      +--Okamuraea_hakoniensis
+               |  |     |  |     +--| (44)
+               |  |     |  |     |  +--Hedenaesia_austrina
+               |  |     |  |  +--| (75)
+               |  |     |  |  |  +--Hedenaesia_muriculata
+               |  |     |  +--| (63)
+               |  |     |     |                    +--Donrichardsia_macroneuron
+               |  |     |     |                 +--| (100)
+               |  |     |     |                 |  +--Oxyrrhynchium_selaginellifolium
+               |  |     |     |              +--| (86)
+               |  |     |     |              |  |                    +--Eurhynchium_filiforme
+               |  |     |     |              |  |                 +--| (100)
+               |  |     |     |              |  |                 |  +--Eurhynchium_laxirete
+               |  |     |     |              |  |              +--| (99)
+               |  |     |     |              |  |              |  +--Oxyrrhynchium_savatieri
+               |  |     |     |              |  |           +--| (88)
+               |  |     |     |              |  |           |  +--Oxyrrhynchium_bergmaniae
+               |  |     |     |              |  |        +--| (85)
+               |  |     |     |              |  |        |  |     +--Eurhynchium_latifolium
+               |  |     |     |              |  |        |  |  +--| (99)
+               |  |     |     |              |  |        |  |  |  +--Oxyrrhynchium_vagans
+               |  |     |     |              |  |        |  +--| (82)
+               |  |     |     |              |  |        |     +--Hedenasiastrum_percurrens
+               |  |     |     |              |  |     +--| (72)
+               |  |     |     |              |  |     |  +--Oxyrrhynchium_swartzii
+               |  |     |     |              |  |  +--| (72)
+               |  |     |     |              |  |  |  +--Oxyrrhynchium_distichum
+               |  |     |     |              |  +--| (87)
+               |  |     |     |              |     +--Oxyrrhynchium_speciosum
+               |  |     |     |           +--| (100)
+               |  |     |     |           |  +--Donrichardsia_patulifolia
+               |  |     |     |        +--| (74)
+               |  |     |     |        |  +--Donrichardsia_pringlei
+               |  |     |     |     +--| (86)
+               |  |     |     |     |  +--Oxyrrhynchium_rugosipes
+               |  |     |     |  +--| (100)
+               |  |     |     |  |  +--Oxyrrhynchium_hians
+               |  |     |     +--| (66)
+               |  |     |        +--Pseudorhynchostegiella_duriaei
+               |  |  +--| (85)
+               |  |  |  |         +--Meteoridium_remotifolium
+               |  |  |  |      +--| (99)
+               |  |  |  |      |  +--Zelometeorium_recurvifolium
+               |  |  |  |   +--| (97)
+               |  |  |  |   |  |     +--Squamidium_brasiliense
+               |  |  |  |   |  |  +--| (85)
+               |  |  |  |   |  |  |  |  +--Zelometeorium_patulum
+               |  |  |  |   |  |  |  +--| (85)
+               |  |  |  |   |  |  |     |  +--Squamidium_leucotrichum
+               |  |  |  |   |  |  |     +--| (96)
+               |  |  |  |   |  |  |        +--Squamidium_macrocarpum
+               |  |  |  |   |  +--| (82)
+               |  |  |  |   |     +--Squamidium_nigricans
+               |  |  |  +---| (100)
+               |  |  |      +--Meteoridium_tenuissimum
+               |  +--| (86)
+               |     |                       +--Brachytheciastrum_collinum
+               |     |                    +--| (96)
+               |     |                    |  +--Brachytheciastrum_salicinum
+               |     |                 +--| (92)
+               |     |                 |  +--Brachytheciastrum_fendleri
+               |     |              +--| (96)
+               |     |              |  |           +--Brachytheciastrum_dieckii
+               |     |              |  |        +--| (85)
+               |     |              |  |        |  +--Brachytheciastrum_olympicum
+               |     |              |  |     +--| (82)
+               |     |              |  |     |  +--Brachytheciastrum_trachypodium
+               |     |              |  |  +--| (99)
+               |     |              |  |  |  +--Brachytheciastrum_falcatulum
+               |     |              |  +--| (86)
+               |     |              |     +--Brachytheciastrum_leibergii
+               |     |           +--| (99)
+               |     |           |  +--Brachytheciastrum_velutinum
+               |     |        +--| (93)
+               |     |        |  |                 +--Homalothecium_aeneum
+               |     |        |  |              +--| (100)
+               |     |        |  |              |  |  +--Homalothecium_fulgescens
+               |     |        |  |              |  +--| (100)
+               |     |        |  |              |     +--Homalothecium_nevadense
+               |     |        |  |           +--| (76)
+               |     |        |  |           |  |  +--Homalothecium_megaptilum
+               |     |        |  |           |  +--| (99)
+               |     |        |  |           |     +--Homalothecium_philippeanum
+               |     |        |  |        +--| (97)
+               |     |        |  |        |  |  +--Homalothecium_aureum
+               |     |        |  |        |  +--| (99)
+               |     |        |  |        |     +--Homalothecium_nuttallii
+               |     |        |  |     +--| (64)
+               |     |        |  |     |  +--Homalothecium_sericeum
+               |     |        |  |  +--| (49)
+               |     |        |  |  |  +--Homalothecium_lutescens
+               |     |        |  +--| (91)
+               |     |        |     +--Homalothecium_mandonii
+               |     |     +--| (19)
+               |     |     |  |                                               +--Brachythecium_acuminatum
+               |     |     |  |                                            +--| (99)
+               |     |     |  |                                            |  +--Brachythecium_laetum
+               |     |     |  |                                         +--| (55)
+               |     |     |  |                                         |  |              +--Brachythecium_albicans
+               |     |     |  |                                         |  |           +--| (93)
+               |     |     |  |                                         |  |           |  +--Brachythecium_canobernabei
+               |     |     |  |                                         |  |        +--| (93)
+               |     |     |  |                                         |  |        |  +--Brachythecium_formosanum
+               |     |     |  |                                         |  |     +--| (68)
+               |     |     |  |                                         |  |     |  |     +--Brachythecium_austrosalebrosum
+               |     |     |  |                                         |  |     |  |  +--| (50)
+               |     |     |  |                                         |  |     |  |  |  |  +--Brachythecium_helminthocladum
+               |     |     |  |                                         |  |     |  |  |  +--| (34)
+               |     |     |  |                                         |  |     |  |  |     +--Brachythecium_ruderale
+               |     |     |  |                                         |  |     |  +--| (42)
+               |     |     |  |                                         |  |     |     +--Brachythecium_buchananii
+               |     |     |  |                                         |  |  +--| (97)
+               |     |     |  |                                         |  |  |  |        +--Brachythecium_camptothecioides
+               |     |     |  |                                         |  |  |  |     +--| (82)
+               |     |     |  |                                         |  |  |  |     |  +--Brachythecium_glareosum
+               |     |     |  |                                         |  |  |  |  +--| (71)
+               |     |     |  |                                         |  |  |  |  |  +--Rhynchostegium_fauriei
+               |     |     |  |                                         |  |  |  +--| (46)
+               |     |     |  |                                         |  |  |     +--Brachythecium_conostomum
+               |     |     |  |                                         |  +--| (96)
+               |     |     |  |                                         |     |  +--Brachythecium_extremiorientale
+               |     |     |  |                                         |     +--| (68)
+               |     |     |  |                                         |        +--Brachythecium_kuroishicum
+               |     |     |  |                                      +--| (57)
+               |     |     |  |                                      |  +--Brachythecium_amurense
+               |     |     |  |                                   +--| (58)
+               |     |     |  |                                   |  +--Brachythecium_boreale
+               |     |     |  |                                +--| (85)
+               |     |     |  |                                |  |  +--Brachythecium_acutum
+               |     |     |  |                                |  +--| (100)
+               |     |     |  |                                |     +--Brachythecium_mildeanum
+               |     |     |  |                             +--| (87)
+               |     |     |  |                             |  |              +--Brachythecium_capillaceum
+               |     |     |  |                             |  |           +--| (99)
+               |     |     |  |                             |  |           |  +--Brachythecium_turgidum
+               |     |     |  |                             |  |        +--| (85)
+               |     |     |  |                             |  |        |  +--Brachythecium_tauriscorum
+               |     |     |  |                             |  |     +--| (92)
+               |     |     |  |                             |  |     |  +--Brachythecium_erythrorrhizon
+               |     |     |  |                             |  |  +--| (94)
+               |     |     |  |                             |  |  |  |  +--Brachythecium_salebrosum
+               |     |     |  |                             |  |  |  +--| (100)
+               |     |     |  |                             |  |  |     +--Brachythecium_subplicatum
+               |     |     |  |                             |  +--| (99)
+               |     |     |  |                             |     |        +--Brachythecium_dahuricum
+               |     |     |  |                             |     |     +--| (46)
+               |     |     |  |                             |     |     |  +--Brachythecium_udum
+               |     |     |  |                             |     |  +--| (33)
+               |     |     |  |                             |     |  |  +--Brachythecium_irinae
+               |     |     |  |                             |     +--| (58)
+               |     |     |  |                             |        +--Brachythecium_jacuticum
+               |     |     |  |                          +--| (56)
+               |     |     |  |                          |  +--Brachythecium_cirrosum
+               |     |     |  |                       +--| (57)
+               |     |     |  |                       |  |  +--Myuroclada_longiramea
+               |     |     |  |                       |  +--| (100)
+               |     |     |  |                       |     +--Myuroclada_maximowiczii
+               |     |     |  |                    +--| (37)
+               |     |     |  |                    |  |  +--Brachythecium_campestre
+               |     |     |  |                    |  +--| (100)
+               |     |     |  |                    |     |  +--Brachythecium_complanatum
+               |     |     |  |                    |     +--| (86)
+               |     |     |  |                    |        +--Brachythecium_garovaglioides
+               |     |     |  |                 +--| (28)
+               |     |     |  |                 |  |           +--Brachythecium_asperrimum
+               |     |     |  |                 |  |        +--| (100)
+               |     |     |  |                 |  |        |  +--Brachythecium_frigidum
+               |     |     |  |                 |  |     +--| (99)
+               |     |     |  |                 |  |     |  +--Brachythecium_baicalense
+               |     |     |  |                 |  |  +--| (75)
+               |     |     |  |                 |  |  |  +--Brachythecium_rutabulum
+               |     |     |  |                 |  +--| (36)
+               |     |     |  |                 |     |        +--Brachythecium_funkii
+               |     |     |  |                 |     |     +--| (93)
+               |     |     |  |                 |     |     |  |     +--Brachythecium_japygum
+               |     |     |  |                 |     |     |  |  +--| (86)
+               |     |     |  |                 |     |     |  |  |  +--Brachythecium_tommasinii
+               |     |     |  |                 |     |     |  +--| (93)
+               |     |     |  |                 |     |     |     +--Rhynchostegiella_tenuicaulis
+               |     |     |  |                 |     |  +--| (64)
+               |     |     |  |                 |     |  |  +--Brachythecium_geheebii
+               |     |     |  |                 |     +--| (82)
+               |     |     |  |                 |        |           +--Brachythecium_lamprocarpum
+               |     |     |  |                 |        |        +--| (96)
+               |     |     |  |                 |        |        |  +--Rhynchostegiella_papuensis
+               |     |     |  |                 |        |     +--| (36)
+               |     |     |  |                 |        |     |  +--Brachythecium_pendulum
+               |     |     |  |                 |        |  +--| (79)
+               |     |     |  |                 |        |  |  +--Brachythecium_noguchii
+               |     |     |  |                 |        +--| (68)
+               |     |     |  |                 |           +--Unclejackia_longisetula
+               |     |     |  |              +--| (62)
+               |     |     |  |              |  |  +--Brachythecium_auriculatum
+               |     |     |  |              |  +--| (53)
+               |     |     |  |              |     +--Brachythecium_coreanum
+               |     |     |  |           +--| (98)
+               |     |     |  |           |  |     +--Brachythecium_noesicum
+               |     |     |  |           |  |  +--| (100)
+               |     |     |  |           |  |  |  +--Brachythecium_novae-angliae
+               |     |     |  |           |  +--| (99)
+               |     |     |  |           |     +--Rhynchostegium_duthiei
+               |     |     |  |        +--| (92)
+               |     |     |  |        |  |  +--Koponeniella_bolanderi
+               |     |     |  |        |  +--| (100)
+               |     |     |  |        |     +--Koponeniella_graminicolor
+               |     |     |  |     +--| (100)
+               |     |     |  |     |  |                                   +--Brachythecium_campylothallum
+               |     |     |  |     |  |                                +--| (98)
+               |     |     |  |     |  |                                |  +-----Rhynchostegium_inclinatum
+               |     |     |  |     |  |                             +--| (93)
+               |     |     |  |     |  |                             |  +--Brachythecium_rivulare
+               |     |     |  |     |  |                          +--| (91)
+               |     |     |  |     |  |                          |  +--Sciuro-hypnum_populeum
+               |     |     |  |     |  |                       +--| (86)
+               |     |     |  |     |  |                       |  +--Brachythecium_moriense
+               |     |     |  |     |  |                    +--| (94)
+               |     |     |  |     |  |                    |  +--Sciuro-hypnum_plumosum
+               |     |     |  |     |  |                 +--| (85)
+               |     |     |  |     |  |                 |  +--Sciuro-hypnum_uncinifolium
+               |     |     |  |     |  |              +--| (100)
+               |     |     |  |     |  |              |  +---------------------------------Brachythecium_piligerum
+               |     |     |  |     |  |           +--| (81)
+               |     |     |  |     |  |           |  +--Sciuro-hypnum_brotheri
+               |     |     |  |     |  |        +--| (75)
+               |     |     |  |     |  |        |  |        +--Sciuro-hypnum_altaicum
+               |     |     |  |     |  |        |  |     +--| (85)
+               |     |     |  |     |  |        |  |     |  |        +--Sciuro-hypnum_dovrense
+               |     |     |  |     |  |        |  |     |  |     +--| (34)
+               |     |     |  |     |  |        |  |     |  |     |  +--Sciuro-hypnum_ornellanum
+               |     |     |  |     |  |        |  |     |  |  +--| (17)
+               |     |     |  |     |  |        |  |     |  |  |  |     +--Sciuro-hypnum_fuegianum
+               |     |     |  |     |  |        |  |     |  |  |  |  +--| (87)
+               |     |     |  |     |  |        |  |     |  |  |  |  |  +--Sciuro-hypnum_glaciale
+               |     |     |  |     |  |        |  |     |  |  |  +--| (99)
+               |     |     |  |     |  |        |  |     |  |  |     +--Sciuro-hypnum_tromsoeense
+               |     |     |  |     |  |        |  |     |  +--| (39)
+               |     |     |  |     |  |        |  |     |     +--Sciuro-hypnum_printzii
+               |     |     |  |     |  |        |  |  +--| (81)
+               |     |     |  |     |  |        |  |  |  +--Sciuro-hypnum_starkei
+               |     |     |  |     |  |        |  +--| (74)
+               |     |     |  |     |  |        |     +--Sciuro-hypnum_latifolium
+               |     |     |  |     |  |     +--| (93)
+               |     |     |  |     |  |     |  +--Sciuro-hypnum_reflexum
+               |     |     |  |     |  |  +--| (86)
+               |     |     |  |     |  |  |  |  +--Sciuro-hypnum_curtum
+               |     |     |  |     |  |  |  +--| (100)
+               |     |     |  |     |  |  |     +--Sciuro-hypnum_oedipodium
+               |     |     |  |     |  +--| (100)
+               |     |     |  |     |     +--Sciuro-hypnum_hylotapetum
+               |     |     |  |  +--| (99)
+               |     |     |  |  |  |     +--Brachythecium_trichomitrium
+               |     |     |  |  |  |  +--| (92)
+               |     |     |  |  |  |  |  +--Pseudokindbergia_dumosa
+               |     |     |  |  |  +--| (100)
+               |     |     |  |  |     |  +--Kindbergia_arbuscula
+               |     |     |  |  |     +--| (99)
+               |     |     |  |  |        +---Kindbergia_squarrifolia
+               |     |     |  +--| (47)
+               |     |     |     |  +----Eurhynchiastrum_pulchellum
+               |     |     |     +--| (67)
+               |     |     |        +--Frahmiella_acicula
+               |     |  +--| (69)
+               |     |  |  |     +--Kindbergia_oregana
+               |     |  |  |  +--| (100)
+               |     |  |  |  |  +--Kindbergia_praelonga
+               |     |  |  +--| (97)
+               |     |  |     |  +--Oxyrrhynchium_schleicheri
+               |     |  |     +--| (97)
+               |     |  |        |           +--Scleropodium_californicum
+               |     |  |        |        +--| (100)
+               |     |  |        |        |  +--Scleropodium_cespitans
+               |     |  |        |     +--| (94)
+               |     |  |        |     |  +--Scleropodium_obtusifolium
+               |     |  |        |  +--| (96)
+               |     |  |        |  |  +--Scleropodium_julaceum
+               |     |  |        +--| (98)
+               |     |  |           +--Scleropodium_touretii
+               |     +--| (93)
+               |        +--Homalothecium_arenarium
+            +--| (44)
+            |  |  +--Claopodium_bolanderi
+            |  +--| (100)
+            |     +--Claopodium_crispifolium
+         +--| (35)
+         |  |     +----------------------Claopodium_assurgens
+         |  |  +--| (61)
+         |  |  |  +--Claopodium_whippleanum
+         |  +--| (58)
+         |     |  +--Claopodium_pellucinerve
+         |     +--| (100)
+         |        +--Claopodium_rostratum
+      +--| (89)
+      |  |  +---------Meteorium_nigrescens
+      |  +--| (62)
+      |     |      +------Myurium_hochstetteri
+      |     +------| (100)
+      |            +---Ctenidium_molluscum
+   +--| (100)
+   |  +--------------Lindigia_debilis
++--| (99)
+|  +----------------Amblystegium_serpens
+|
++---------------Hypnum_cupressiforme
+|
++-----Taxiphyllum_taxirameum
+
+
+Consensus tree in newick format: 
+
+(((((((((((Aerobryum_speciosum:0.0190134548,(Scorpiurium_circinatum:0.0012945526,Scorpiurium_deflexifolium:0.0010005154)100:0.0091386670)60:0.0026810110,(((Eurhynchium_angustirete:0.0113334678,Eurhynchium_striatum:0.0053998360)99:0.0057168594,(((Palamocladium_euchloron:0.0148986900,(Palamocladium_leskeoides:0.0042105396,Palamocladium_wilkesianum:0.0000020550)66:0.0041451965)84:0.0021374853,Plasteurhynchium_meridionale:0.0008693523)87:0.0033192001,Plasteurhynchium_striatulum:0.0041856993)85:0.0069294414)75:0.0014567310,Oticodium_laevisetum:0.0036877809)28:0.0000026922)24:0.0013310667,(Pseudoscleropodium_purum:0.0079524742,((((((((Remyella_vriesei:0.0000025449,Rhynchostegium_celebicum:0.0000025784)77:0.0000025719,Rhynchostegium_javanicum:0.0000025449)100:0.0106501400,Rhynchostegiella_azorica:0.0313839640)88:0.0077756322,(Rhynchostegium_ovalifolium:0.0016348045,Rhynchostegium_subspeciosum:0.0023753455)100:0.0058552449)86:0.0006115385,Rhynchostegium_muelleri:0.0026715160)86:0.0017410665,Rhynchostegium_aquaticum:0.0016893907)71:0.0008735807,((Rhynchostegium_hunanense:0.0064515588,Rhynchostegium_subrusciforme:0.0026652227)66:0.0000026964,Rhynchostegium_riparioides:0.0220138941)61:0.0010922177)63:0.0009607718,((((((Rhynchostegium_acanthophyllum:0.0025651473,Rhynchostegium_zeyheri:0.0000021316)99:0.0004285401,Rhynchostegium_fuegianum:0.0035836951)100:0.0031806519,Rhynchostegium_conostomum:0.0228141366)89:0.0007955924,(Rhynchostegium_brachypterum:0.0053579791,Rhynchostegium_tenuifolium:0.0031943826)88:0.0000025449)93:0.0008002163,(((Rhynchostegium_assumptionis:0.0021496722,Rhynchostegium_horridum:0.0021280134)100:0.0055874742,Rhynchostegium_scariosum:0.0088822039)84:0.0031970309,((Rhynchostegium_murale:0.0068578729,Rhynchostegium_rotundifolium:0.0014553283)97:0.0063839881,Rhynchostegium_psilopodium:0.0058606802)88:0.0034534581)30:0.0000029833)44:0.0011072733,((((Rhynchostegium_alopecuroides:0.0060892032,Rhynchostegium_mutatum:0.0053201696)100:0.0110922298,Rhynchostegium_confertum:0.0042990716)89:0.0020285264,Rhynchostegium_confusum:0.0000025449)98:0.0053490748,(((Rhynchostegium_comorae:0.0010604512,Rhynchostegium_megapolitanum:0.0010824088)100:0.0059497991,(Rhynchostegium_distratum:0.0043710236,Rhynchostegium_pallidifolium:0.0028436369)85:0.0038036267)57:0.0028146628,Rhynchostegium_serrulatum:0.0091435646)64:0.0026550104)87:0.0044124374)70:0.0030431187)88:0.0030946588)82:0.0019773031)89:0.0108135906,Bryoandersonia_illecebra:0.0223832590)53:0.0023914895,((((((((Aerolindigia_capillacea:0.0188272557,Stenocarpidiopsis_salicicola:0.0061690718)94:0.0080852439,((Clasmatodon_parvulus:0.0071425017,Homalotheciella_subcapillata:0.0108949627)79:0.0026922967,((Helicodontium_capillare:0.0037169819,Rhynchostegiella_leptoneura:0.0061821260)48:0.0069569883,((Juratzkaeella_sinensis:0.0257573065,Remyella_brachypodia:0.0166933668)97:0.0156150191,Sainthelenia_athroclada:0.0406977925)75:0.0007920172)63:0.0037196253)86:0.0074087914)90:0.0038581067,((Rhynchostegiella_tenella:0.0047752537,(Rhynchostegiella_holstii:0.0000020550,Rhynchostegiella_trichophylla:0.0057471321)70:0.0000020550)46:0.0000020888,(Rhynchostegiella_teneriffae:0.0039367957,(Rhynchostegiella_curviseta:0.0000020550,(Rhynchostegiella_litorea:0.0000020550,Rhynchostegiella_pseudolitorea:0.0000020550)100:0.0188295878)94:0.0000020550)95:0.0039329754)99:0.0270078982)82:0.0053808652,Microeurhynchium_pumilum:0.0213594599)80:0.0007649005,Brachythecium_propinnatum:0.1916428041)75:0.0036049100,((((((Brachythecium_pinnirameum:0.0023525960,Cirriphyllum_koponenii:0.0035558357)100:0.0141390646,((Cirriphyllum_crassinervium:0.0021249434,Cirriphyllum_flotovianum:0.0022011715)100:0.0015133925,Cirriphyllum_piliferum:0.0006748945)100:0.0280605095)88:0.0025154084,(Okamuraea_brachydictyon:0.0022628458,Okamuraea_hakoniensis:0.0117532319)100:0.0225419074)40:0.0024036735,Hedenaesia_austrina:0.0033244396)44:0.0020005724,Hedenaesia_muriculata:0.0114826652)75:0.0054024149,(((((((Donrichardsia_macroneuron:0.0037814664,Oxyrrhynchium_selaginellifolium:0.0000025449)100:0.0008921420,(((((((Eurhynchium_filiforme:0.0059270736,Eurhynchium_laxirete:0.0158163039)100:0.0006942930,Oxyrrhynchium_savatieri:0.0044387601)99:0.0021407635,Oxyrrhynchium_bergmaniae:0.0016512542)88:0.0015237110,((Eurhynchium_latifolium:0.0000021334,Oxyrrhynchium_vagans:0.0008872819)99:0.0039512947,Hedenasiastrum_percurrens:0.0125351195)82:0.0001496429)85:0.0042615150,Oxyrrhynchium_swartzii:0.0026585870)72:0.0000027590,Oxyrrhynchium_distichum:0.0017727997)72:0.0000026541,Oxyrrhynchium_speciosum:0.0053478571)87:0.0041899717)86:0.0011278616,Donrichardsia_patulifolia:0.0010554595)100:0.0196323859,Donrichardsia_pringlei:0.0017100842)74:0.0000021360,Oxyrrhynchium_rugosipes:0.0083296426)86:0.0017063101,Oxyrrhynchium_hians:0.0070426403)100:0.0084856474,Pseudorhynchostegiella_duriaei:0.0071708551)66:0.0060381614)63:0.0006728616)85:0.0038741258,(((Meteoridium_remotifolium:0.0000029665,Zelometeorium_recurvifolium:0.0000024738)99:0.0068614243,((Squamidium_brasiliense:0.0101815451,(Zelometeorium_patulum:0.0000022300,(Squamidium_leucotrichum:0.0092364805,Squamidium_macrocarpum:0.0000024738)96:0.0045143578)85:0.0203150861)85:0.0057975937,Squamidium_nigricans:0.0078229647)82:0.0071005255)97:0.0053154291,Meteoridium_tenuissimum:0.0096645134)100:0.0226335045)85:0.0031270661,((((((((Brachytheciastrum_collinum:0.0010584399,Brachytheciastrum_salicinum:0.0023929761)96:0.0010579695,Brachytheciastrum_fendleri:0.0023694687)92:0.0000027736,((((Brachytheciastrum_dieckii:0.0054187869,Brachytheciastrum_olympicum:0.0055845547)85:0.0036048541,Brachytheciastrum_trachypodium:0.0000024425)82:0.0000029307,Brachytheciastrum_falcatulum:0.0014363644)99:0.0151766781,Brachytheciastrum_leibergii:0.0000020140)86:0.0007296742)96:0.0020590722,Brachytheciastrum_velutinum:0.0025060768)99:0.0055628193,((((((Homalothecium_aeneum:0.0000021316,(Homalothecium_fulgescens:0.0000025449,Homalothecium_nevadense:0.0008571629)100:0.0008588417)100:0.0043509217,(Homalothecium_megaptilum:0.0021856762,Homalothecium_philippeanum:0.0022602022)99:0.0014533636)76:0.0000029074,(Homalothecium_aureum:0.0042175653,Homalothecium_nuttallii:0.0030464262)99:0.0020490785)97:0.0013268213,Homalothecium_sericeum:0.0000022266)64:0.0006118648,Homalothecium_lutescens:0.0103415185)49:0.0000021559,Homalothecium_mandonii:0.0132892326)91:0.0013925708)93:0.0017448221,((((((((((((((((Brachythecium_acuminatum:0.0015899814,Brachythecium_laetum:0.0008537530)99:0.0007782632,(((((Brachythecium_albicans:0.0141255543,Brachythecium_canobernabei:0.0000025449)93:0.0000028564,Brachythecium_formosanum:0.0012179290)93:0.0012177544,((Brachythecium_austrosalebrosum:0.0000025449,(Brachythecium_helminthocladum:0.0000027034,Brachythecium_ruderale:0.0000021316)34:0.0000025617)50:0.0000023757,Brachythecium_buchananii:0.0000021316)42:0.0000022611)68:0.0038709328,(((Brachythecium_camptothecioides:0.0067582083,Brachythecium_glareosum:0.0008580552)82:0.0031279491,Rhynchostegium_fauriei:0.0000021316)71:0.0009294120,Brachythecium_conostomum:0.0000025449)46:0.0004278927)97:0.0042152341,(Brachythecium_extremiorientale:0.0000025449,Brachythecium_kuroishicum:0.0010432260)68:0.0010336406)96:0.0033091810)55:0.0000027318,Brachythecium_amurense:0.0031889781)57:0.0006780966,Brachythecium_boreale:0.0056988592)58:0.0011157613,(Brachythecium_acutum:0.0052869769,Brachythecium_mildeanum:0.0000026964)100:0.0011954817)85:0.0020545294,(((((Brachythecium_capillaceum:0.0021091877,Brachythecium_turgidum:0.0008894887)99:0.0017529744,Brachythecium_tauriscorum:0.0000025449)85:0.0000025074,Brachythecium_erythrorrhizon:0.0000021316)92:0.0008504251,(Brachythecium_salebrosum:0.0069054938,Brachythecium_subplicatum:0.0020187857)100:0.0039287499)94:0.0014625367,(((Brachythecium_dahuricum:0.0008879891,Brachythecium_udum:0.0000021316)46:0.0000025074,Brachythecium_irinae:0.0000025449)33:0.0000025074,Brachythecium_jacuticum:0.0010499908)58:0.0000025230)99:0.0017236832)87:0.0048350173,Brachythecium_cirrosum:0.0121423232)56:0.0017271178,(Myuroclada_longiramea:0.0071558512,Myuroclada_maximowiczii:0.0033786021)100:0.0160084108)57:0.0037713669,(Brachythecium_campestre:0.0000025449,(Brachythecium_complanatum:0.0057326319,Brachythecium_garovaglioides:0.0000022815)86:0.0000022107)100:0.0098097553)37:0.0000023409,((((Brachythecium_asperrimum:0.0016798354,Brachythecium_frigidum:0.0000022291)100:0.0032258150,Brachythecium_baicalense:0.0053228788)99:0.0034114750,Brachythecium_rutabulum:0.0099753723)75:0.0021623710,(((Brachythecium_funkii:0.0034576450,((Brachythecium_japygum:0.0008426796,Brachythecium_tommasinii:0.0025379267)86:0.0000021316,Rhynchostegiella_tenuicaulis:0.0025550378)93:0.0007909453)93:0.0033494769,Brachythecium_geheebii:0.0095829307)64:0.0000022552,((((Brachythecium_lamprocarpum:0.0005847342,Rhynchostegiella_papuensis:0.0000025449)96:0.0005857672,Brachythecium_pendulum:0.0021728759)36:0.0002722325,Brachythecium_noguchii:0.0015337774)79:0.0028388336,Unclejackia_longisetula:0.0073513865)68:0.0000023341)82:0.0069906865)36:0.0024021008)28:0.0015629315,(Brachythecium_auriculatum:0.0063523106,Brachythecium_coreanum:0.0021587479)53:0.0010196128)62:0.0033434920,((Brachythecium_noesicum:0.0042038955,Brachythecium_novae-angliae:0.0000020669)100:0.0061164101,Rhynchostegium_duthiei:0.0108336812)99:0.0115112636)98:0.0042995497,(Koponeniella_bolanderi:0.0144585985,Koponeniella_graminicolor:0.0031041437)100:0.0085325689)92:0.0022701402,((((((((((((Brachythecium_campylothallum:0.0041478660,Rhynchostegium_inclinatum:0.0317843977)98:0.0018420013,Brachythecium_rivulare:0.0138327016)93:0.0021723501,Sciuro-hypnum_populeum:0.0027744463)91:0.0009109670,Brachythecium_moriense:0.0015063546)86:0.0000021334,Sciuro-hypnum_plumosum:0.0016320827)94:0.0009176158,Sciuro-hypnum_uncinifolium:0.0017249414)85:0.0000026462,Brachythecium_piligerum:0.1746328734)100:0.0095795799,Sciuro-hypnum_brotheri:0.0000021316)81:0.0015571565,(((Sciuro-hypnum_altaicum:0.0000025449,(((Sciuro-hypnum_dovrense:0.0000025449,Sciuro-hypnum_ornellanum:0.0008122120)34:0.0008039934,((Sciuro-hypnum_fuegianum:0.0000025449,Sciuro-hypnum_glaciale:0.0000025449)87:0.0000025449,Sciuro-hypnum_tromsoeense:0.0020546953)99:0.0010259619)17:0.0000867995,Sciuro-hypnum_printzii:0.0010634847)39:0.0000025844)85:0.0000214470,Sciuro-hypnum_starkei:0.0000021316)81:0.0000021316,Sciuro-hypnum_latifolium:0.0000021316)74:0.0000021316)75:0.0007544122,Sciuro-hypnum_reflexum:0.0121489090)93:0.0030830333,(Sciuro-hypnum_curtum:0.0000025449,Sciuro-hypnum_oedipodium:0.0000026964)100:0.0018264565)86:0.0036096967,Sciuro-hypnum_hylotapetum:0.0023261847)100:0.0067749537)100:0.0044346216,((Brachythecium_trichomitrium:0.0055808781,Pseudokindbergia_dumosa:0.0009278848)92:0.0045259492,(Kindbergia_arbuscula:0.0017565531,Kindbergia_squarrifolia:0.0218011074)99:0.0061919681)100:0.0061808764)99:0.0045265113,(Eurhynchiastrum_pulchellum:0.0292966546,Frahmiella_acicula:0.0063629946)67:0.0000029701)47:0.0039787755)19:0.0037826320,((Kindbergia_oregana:0.0035562165,Kindbergia_praelonga:0.0026235648)100:0.0100663981,(Oxyrrhynchium_schleicheri:0.0193291842,((((Scleropodium_californicum:0.0034433940,Scleropodium_cespitans:0.0000022477)100:0.0016307167,Scleropodium_obtusifolium:0.0022544273)94:0.0015053204,Scleropodium_julaceum:0.0033903125)96:0.0000020140,Scleropodium_touretii:0.0034260374)98:0.0098666608)97:0.0034599971)97:0.0048094816)69:0.0034518310,Homalothecium_arenarium:0.0065891898)93:0.0037415961)86:0.0152278154)86:0.0093881288,(Claopodium_bolanderi:0.0035196073,Claopodium_crispifolium:0.0096519845)100:0.0195909199)44:0.0036008798,((Claopodium_assurgens:0.1222401571,Claopodium_whippleanum:0.0124914915)61:0.0088508112,(Claopodium_pellucinerve:0.0093170981,Claopodium_rostratum:0.0026778149)100:0.0068480395)58:0.0027722291)35:0.0096095588,(Meteorium_nigrescens:0.0536558458,(Myurium_hochstetteri:0.0391689817,Ctenidium_molluscum:0.0211710345)100:0.0369907210)62:0.0072795850)89:0.0145042963,Lindigia_debilis:0.0777401731)100:0.0174252339,Amblystegium_serpens:0.0876202642)99:0.0125871309,Hypnum_cupressiforme:0.0842643935,Taxiphyllum_taxirameum:0.0347277728);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 18:14:43 2026
+Total CPU time used: 2056.821295 seconds (0h:34m:16s)
+Total wall-clock time used: 2102.826262 seconds (0h:35m:2s)
+

@@ -1,0 +1,755 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 149 taxa with 6 partitions and 4442 total sites (44.2485% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	55	1085	216	55	911	911	18S.fasta
+   2	DNA	109	1272	670	378	684	684	28S.fasta
+   3	DNA	116	827	601	374	333	333	COI.fasta
+   4	DNA	81	495	326	195	211	211	CYTB.fasta
+   5	DNA	38	292	278	224	14	14	ITS.fasta
+   6	DNA	50	471	291	168	231	231	WG.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM2u+R3:18S.fasta,TIM3+I+R3:28S.fasta,GTR+F+R5:COI.fasta,GTR+F+R4:CYTB.fasta,TPM3+G4:ITS.fasta,TIM3+F+I+G4:WG.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM2u+R3          -3329.080    6672.161 + 3.02e-314    6672.265 + 3.23e-314    6707.086 + 1.48e-323
+   2  TIM3+I+R3        -14083.984   28185.967 + 3.02e-314   28186.110 + 3.23e-314   28232.303 + 1.48e-323
+   3  GTR+F+R5         -16825.164   33684.328 + 3.02e-314   33685.084 + 3.23e-314   33764.530 + 1.48e-323
+   4  GTR+F+R4          -9019.753   18069.506 + 3.02e-314   18070.508 + 3.23e-314   18132.575 + 1.48e-323
+   5  TPM3+G4           -5635.050   11278.101 + 3.02e-314   11278.240 + 3.23e-314   11292.808 + 1.48e-323
+   6  TIM3+F+I+G4       -6010.328   12038.656 + 3.02e-314   12039.046 + 3.23e-314   12076.049 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM2u+F+R3     0.0827  TPM2u{2.08674,4.14078}+F{0.256269,0.217348,0.273786,0.252597}+R3{0.896907,0.310687,0.0955679,5.11785,0.00752538,30.861}
+   2  TIM3+F+I+R3    0.4384  TIM3{0.649685,1.46258,2.80039}+F{0.233279,0.253322,0.303823,0.209575}+I{0.325074}+R3{0.463993,0.54832,0.173944,2.67061,0.0369887,7.59816}
+   3  GTR+F+R5       1.3397  GTR{0.310528,5.20802,5.39049,2.54635,3.44112}+F{0.304359,0.133498,0.186403,0.37574}+R5{0.522755,0.0436648,0.213686,0.451167,0.122226,1.61574,0.0884845,3.65986,0.0528485,6.80132}
+   4  GTR+F+R4       1.8084  GTR{2.37781,9.3851,12.3318,4.563,32.9874}+F{0.354344,0.152699,0.130529,0.362428}+R4{0.556287,0.0341429,0.222971,0.45231,0.10542,1.96943,0.115322,5.83182}
+   5  TPM3+G4        4.0853  TPM3{0.735229,1.77238}+FQ+G4{1.34999}
+   6  TIM3+F+I+G4    1.2710  TIM3{2.00202,3.77798,10.7853}+F{0.21816,0.297127,0.311733,0.172979}+I{0.336933}+G4{0.531896}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -54638.4709 (s.e. 1159.7398)
+Unconstrained log-likelihood (without tree): -23186.7138
+Number of free parameters (#branches + #model parameters): 361
+Akaike information criterion (AIC) score: 109998.9418
+Corrected Akaike information criterion (AICc) score: 110063.0016
+Bayesian information criterion (BIC) score: 112308.9303
+
+Marginal log-likelihood of the tree: -61067.0407
+Marginal Akaike information criterion (mAIC) score: 122856.0814
+
+Total tree length (sum of branch lengths): 9.1133
+Sum of internal branch lengths: 2.0779 (22.8009% of tree length)
+
+WARNING: 3 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Danaus_genutia' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                             +--Agaon_fasciatum
+                                          +--| (99)
+                                          |  |  +--Agaon_spatulatum
+                                          |  +--| (99)
+                                          |     +------Agaon_taiense
+                                       +--| (71)
+                                       |  +--Dolichoris_beddomei
+                                    +--| (56)
+                                    |  +--Alfonsiella_fimbriata
+                                 +--| (24)
+                                 |  |              +--Pegoscapus_aguilari
+                                 |  |           +--| (60)
+                                 |  |           |  |        +--Pegoscapus_lopesi
+                                 |  |           |  |     +--| (59)
+                                 |  |           |  |     |  |  +--Pegoscapus_bruneri
+                                 |  |           |  |     |  +--| (66)
+                                 |  |           |  |     |     +--Pegoscapus_grandii
+                                 |  |           |  |  +--| (50)
+                                 |  |           |  |  |  +--Pegoscapus_longiceps
+                                 |  |           |  +--| (57)
+                                 |  |           |     +--Pegoscapus_hoffmeyeri
+                                 |  |        +--| (61)
+                                 |  |        |  |     +--Pegoscapus_franki
+                                 |  |        |  |  +--| (72)
+                                 |  |        |  |  |  +--Pegoscapus_gemellus
+                                 |  |        |  +--| (61)
+                                 |  |        |     |  +--Pegoscapus_herrei
+                                 |  |        |     +--| (97)
+                                 |  |        |        |  +--Pegoscapus_insularis
+                                 |  |        |        +--| (98)
+                                 |  |        |           +--Pegoscapus_orozcoi
+                                 |  |     +--| (61)
+                                 |  |     |  +--Pegoscapus_amabilis
+                                 |  |  +--| (62)
+                                 |  |  |  +--Pegoscapus_tonduzi
+                                 |  +--| (96)
+                                 |     |     +--Pegoscapus_jimenezi
+                                 |     |  +--| (86)
+                                 |     |  |  +--Pegoscapus_estherae
+                                 |     +--| (62)
+                                 |        +--Pegoscapus_kraussi
+                              +--| (65)
+                              |  |     +--Alfonsiella_michaloudi
+                              |  |  +--| (77)
+                              |  |  |  +--Alfonsiella_binghami
+                              |  +--| (51)
+                              |     |  +--Alfonsiella_pipithiensis
+                              |     +--| (59)
+                              |        +--Eupristina_belgaumensis
+                           +--| (30)
+                           |  +--Platyscapa_bergi
+                        +--| (76)
+                        |  |                    +--Elisabethiella_glumosae
+                        |  |                 +--| (93)
+                        |  |                 |  |  +--Elisabethiella_platyscapa
+                        |  |                 |  +--| (98)
+                        |  |                 |     +--Elisabethiella_comptoni
+                        |  |              +--| (87)
+                        |  |              |  +--Elisabethiella_articulata
+                        |  |           +--| (97)
+                        |  |           |  +--Elisabethiella_reflexa
+                        |  |        +--| (91)
+                        |  |        |  |  +--Elisabethiella_bergi
+                        |  |        |  +--| (99)
+                        |  |        |     |  +--Elisabethiella_enriquesi
+                        |  |        |     +--| (100)
+                        |  |        |        +--Elisabethiella_stueckenbergi
+                        |  |     +--| (99)
+                        |  |     |  +--Elisabethiella_socotrensis
+                        |  |  +--| (76)
+                        |  |  |  |              +----Eupristina_altissima
+                        |  |  |  |           +--| (97)
+                        |  |  |  |           |  +--Courtella_scobinifera
+                        |  |  |  |        +--| (89)
+                        |  |  |  |        |  |  +--Eupristina_cyclostigma
+                        |  |  |  |        |  +--| (100)
+                        |  |  |  |        |     +--Eupristina_koningsbergeri
+                        |  |  |  |     +--| (52)
+                        |  |  |  |     |  +--Alfonsiella_bergi
+                        |  |  |  |  +--| (64)
+                        |  |  |  |  |  +--Paragaon_josephi
+                        |  |  |  +--| (74)
+                        |  |  |     |     +--Allotriozoon_heterandromorphum
+                        |  |  |     |  +--| (85)
+                        |  |  |     |  |  +--Elisabethiella_baijnathi
+                        |  |  |     +--| (84)
+                        |  |  |        |  +--Courtella_armata
+                        |  |  |        +--| (99)
+                        |  |  |           +--Courtella_bekiliensis
+                        |  +--| (34)
+                        |     |  +--Nigeriella_excavata
+                        |     +--| (87)
+                        |        |  +--Nigeriella_fusciceps
+                        |        +--| (89)
+                        |           +--Waterstoniella_brevigena
+                     +--| (91)
+                     |  |  +--Courtella_hamifera
+                     |  +--| (99)
+                     |     |  +--Courtella_michaloudi
+                     |     +--| (77)
+                     |        +--Deilagaon_annulatae
+                  +--| (55)
+                  |  |     +--Platyscapa_coronata
+                  |  |  +--| (96)
+                  |  |  |  |  +--Platyscapa_quadraticeps
+                  |  |  |  +--| (76)
+                  |  |  |     |        +--Platyscapa_corneri
+                  |  |  |     |     +--| (100)
+                  |  |  |     |     |  +--Platyscapa_soraria
+                  |  |  |     |  +--| (99)
+                  |  |  |     |  |  +--Platyscapa_ishiiana
+                  |  |  |     +--| (96)
+                  |  |  |        +--Platyscapa_hsui
+                  |  +--| (83)
+                  |     +---Dolichoris_boschmai
+               +--| (54)
+               |  |  +--Blastophaga_psenes
+               |  +--| (95)
+               |     +--Dolichoris_malabarensis
+            +--| (60)
+            |  |           +--Blastophaga_quadrupes
+            |  |        +--| (100)
+            |  |        |  +--Blastophaga_pedunculosae
+            |  |     +--| (100)
+            |  |     |  +----Wiebesia_pumilae
+            |  |  +--| (36)
+            |  |  |  |        +--Dolichoris_umbilicata
+            |  |  |  |     +--| (100)
+            |  |  |  |     |  +-----Dolichoris_inornata
+            |  |  |  |  +--| (97)
+            |  |  |  |  |  +------Platyscapa_desertorum
+            |  |  |  +--| (34)
+            |  |  |     |     +--Dolichoris_vasculosae
+            |  |  |     +-----| (100)
+            |  |  |           +-----Dolichoris_nervosae
+            |  +--| (58)
+            |     |                          +--Pleistodontes_addicotti
+            |     |                       +--| (92)
+            |     |                       |  +**Pleistodontes_schizodontus
+            |     |                    +**| (41)
+            |     |                    |  +--Pleistodontes_rieki
+            |     |                 +--| (57)
+            |     |                 |  +--Pleistodontes_nitens
+            |     |              +--| (56)
+            |     |              |  |  +--Pleistodontes_greenwoodi
+            |     |              |  +--| (100)
+            |     |              |     +--Pleistodontes_xanthocephalus
+            |     |           +--| (86)
+            |     |           |  |           +--Pleistodontes_cuneatus
+            |     |           |  |        +--| (98)
+            |     |           |  |        |  +--Pleistodontes_proximus
+            |     |           |  |     +--| (99)
+            |     |           |  |     |  +--Pleistodontes_astrabocheilus
+            |     |           |  |  +--| (100)
+            |     |           |  |  |  +--Pleistodontes_athysanus
+            |     |           |  +--| (90)
+            |     |           |     |  +--Pleistodontes_nigriventris
+            |     |           |     +--| (89)
+            |     |           |        +--Pleistodontes_macrocainus
+            |     |        +--| (62)
+            |     |        |  |  +--Pleistodontes_blandus
+            |     |        |  +--| (98)
+            |     |        |     +--Pleistodontes_plebejus
+            |     |     +--| (94)
+            |     |     |  +--Pleistodontes_regalis
+            |     |  +--| (30)
+            |     |  |  +--Pleistodontes_immaturus
+            |     +--| (17)
+            |        |        +--Valisia_esquirolianae
+            |        |     +--| (100)
+            |        |     |  +--Valisia_javana
+            |        |  +--| (100)
+            |        |  |  |  +--Valisia_intermedia
+            |        |  |  +--| (100)
+            |        |  |     +--Valisia_malayana
+            |        +--| (96)
+            |           +-------Dolichoris_flabellata
+         +--| (27)
+         |  |              +--Ceratosolen_adenospermae
+         |  |           +--| (89)
+         |  |           |  +-------Ceratosolen_medlerianus
+         |  |        +--| (89)
+         |  |        |  |        +--Ceratosolen_solmsi
+         |  |        |  |     +--| (93)
+         |  |        |  |     |  |        +--Ceratosolen_vechti
+         |  |        |  |     |  |     +--| (96)
+         |  |        |  |     |  |     |  |  +--Ceratosolen_hooglandi
+         |  |        |  |     |  |     |  +--| (97)
+         |  |        |  |     |  |     |     +--Ceratosolen_solitarius
+         |  |        |  |     |  |  +--| (97)
+         |  |        |  |     |  |  |  |  +--Ceratosolen_vetustus
+         |  |        |  |     |  |  |  +--| (98)
+         |  |        |  |     |  |  |     +--Ceratosolen_cornutus
+         |  |        |  |     |  +--| (95)
+         |  |        |  |     |     |        +--Ceratosolen_bisulcatus
+         |  |        |  |     |     |     +--| (92)
+         |  |        |  |     |     |     |  +---Ceratosolen_corneri
+         |  |        |  |     |     |  +--| (89)
+         |  |        |  |     |     |  |  +---Ceratosolen_albulus
+         |  |        |  |     |     +--| (93)
+         |  |        |  |     |        +--Ceratosolen_constrictus
+         |  |        |  |  +--| (97)
+         |  |        |  |  |  +---Ceratosolen_pilipes
+         |  |        |  +--| (100)
+         |  |        |     |  +--Ceratosolen_nanus
+         |  |        |     +--| (100)
+         |  |        |        +--Ceratosolen_pygmaeus
+         |  |     +--| (78)
+         |  |     |  |  +---Ceratosolen_armipes
+         |  |     |  +--| (92)
+         |  |     |     +------Ceratosolen_abnormis
+         |  |  +--| (100)
+         |  |  |  |     +----Ceratosolen_appendiculatus
+         |  |  |  |  +--| (96)
+         |  |  |  |  |  |                    +--Ceratosolen_arabicus
+         |  |  |  |  |  |                 +--| (99)
+         |  |  |  |  |  |                 |  +--Ceratosolen_namorokensis
+         |  |  |  |  |  |              +**| (71)
+         |  |  |  |  |  |              |  +--Ceratosolen_stupefactus
+         |  |  |  |  |  |           +--| (98)
+         |  |  |  |  |  |           |  +----Ceratosolen_coecus
+         |  |  |  |  |  |        +--| (99)
+         |  |  |  |  |  |        |  |  +--Ceratosolen_blommersi
+         |  |  |  |  |  |        |  +--| (100)
+         |  |  |  |  |  |        |     +-----Ceratosolen_longimucro
+         |  |  |  |  |  |     +--| (89)
+         |  |  |  |  |  |     |  |     +--Ceratosolen_galili
+         |  |  |  |  |  |     |  |  +--| (100)
+         |  |  |  |  |  |     |  |  |  +--Ceratosolen_megacephalus
+         |  |  |  |  |  |     |  +--| (95)
+         |  |  |  |  |  |     |     +--Ceratosolen_silvestrianus
+         |  |  |  |  |  |  +--| (94)
+         |  |  |  |  |  |  |  +---Ceratosolen_fusciceps
+         |  |  |  |  |  +--| (95)
+         |  |  |  |  |     +--Ceratosolen_capensis
+         |  |  |  +--| (99)
+         |  |  |     |     +--Ceratosolen_emarginatus
+         |  |  |     |  +--| (100)
+         |  |  |     |  |  +--Ceratosolen_gravelyi
+         |  |  |     +--| (95)
+         |  |  |        |     +----Ceratosolen_grandii
+         |  |  |        |  +--| (97)
+         |  |  |        |  |  +-------Ceratosolen_vissali
+         |  |  |        +--| (99)
+         |  |  |           +-----Ceratosolen_nexilis
+         |  +--| (99)
+         |     |                 +--Kradibia_commuta
+         |     |              +--| (100)
+         |     |              |  +--Kradibia_sumatrana
+         |     |           +--| (100)
+         |     |           |  +----Kradibia_ghigii
+         |     |        +--| (99)
+         |     |        |  +--Kradibia_gestroi
+         |     |     +--| (54)
+         |     |     |  |         +--Kradibia_copiosae
+         |     |     |  |  +------| (100)
+         |     |     |  |  |      +--Kradibia_wassae
+         |     |     |  +--| (93)
+         |     |     |     +---Kradibia_jacobsi
+         |     |  +--| (97)
+         |     |  |  |  +-----Kradibia_tentacularis
+         |     |  |  +--| (56)
+         |     |  |     +--Kradibia_subulatae
+         |     +--| (100)
+         |        |  +--Kradibia_gibbosae
+         |        +--| (100)
+         |           |  +--Kradibia_philippinensis
+         |           +--| (100)
+         |              +--Kradibia_virgatae
+      +--| (74)
+      |  |      +**Wiebesia_contubernalis
+      |  |  +---| (100)
+      |  |  |   +--Wiebesia_punctatae
+      |  +--| (82)
+      |     |        +--Blastophaga_nipponica
+      |     |     +--| (98)
+      |     |     |  +**Blastophaga_taiwanensis
+      |     |  +--| (99)
+      |     |  |  +--Blastophaga_tannoensis
+      |     +--| (100)
+      |        +--Blastophaga_yeni
+   +--| (83)
+   |  |      +--Tetrapus_ecuadoranus
+   |  +------| (100)
+   |         |  +--Tetrapus_americanus
+   |         +**| (91)
+   |            +--Tetrapus_costaricanus
++--| (82)
+|  |  +---Nasonia_vitripennis
+|  +--| (98)
+|     +----------Diglyphus_isaea
+|
+|  +---------------Apis_mellifera
++--| (100)
+|  +-------------Camponotus_sericeus
+|
++-----------------------------------------------------------Danaus_genutia
+
+Tree in newick format:
+
+((((((((((((((((Agaon_fasciatum:0.0343951872,(Agaon_spatulatum:0.0239438159,Agaon_taiense:0.1108845977)99:0.0075124060)99:0.0316549600,Dolichoris_beddomei:0.0353878861)71:0.0054697749,Alfonsiella_fimbriata:0.0229742835)56:0.0022117367,(((((Pegoscapus_aguilari:0.0354881457,(((Pegoscapus_lopesi:0.0177773295,(Pegoscapus_bruneri:0.0162723548,Pegoscapus_grandii:0.0274869040)66:0.0089835082)59:0.0068377995,Pegoscapus_longiceps:0.0308690919)50:0.0019802830,Pegoscapus_hoffmeyeri:0.0186332728)57:0.0065821612)60:0.0041756171,((Pegoscapus_franki:0.0271011008,Pegoscapus_gemellus:0.0196000587)72:0.0084021962,(Pegoscapus_herrei:0.0302953255,(Pegoscapus_insularis:0.0229048248,Pegoscapus_orozcoi:0.0235442292)98:0.0071743829)97:0.0064567825)61:0.0032177119)61:0.0067999151,Pegoscapus_amabilis:0.0429738694)61:0.0082806820,Pegoscapus_tonduzi:0.0302520126)62:0.0049592139,((Pegoscapus_jimenezi:0.0173309776,Pegoscapus_estherae:0.0162728011)86:0.0106375730,Pegoscapus_kraussi:0.0162417698)62:0.0078659517)96:0.0199146655)24:0.0018211737,((Alfonsiella_michaloudi:0.0199679284,Alfonsiella_binghami:0.0235273283)77:0.0040780960,(Alfonsiella_pipithiensis:0.0203929289,Eupristina_belgaumensis:0.0492009591)59:0.0070969005)51:0.0060229957)65:0.0040605862,Platyscapa_bergi:0.0499108461)30:0.0020706233,(((((((Elisabethiella_glumosae:0.0323174576,(Elisabethiella_platyscapa:0.0277436286,Elisabethiella_comptoni:0.0345502110)98:0.0061368515)93:0.0068511465,Elisabethiella_articulata:0.0204366445)87:0.0013877731,Elisabethiella_reflexa:0.0180971117)97:0.0044081038,(Elisabethiella_bergi:0.0046568050,(Elisabethiella_enriquesi:0.0045059978,Elisabethiella_stueckenbergi:0.0081200324)100:0.0095670793)99:0.0054481290)91:0.0042853439,Elisabethiella_socotrensis:0.0096285295)99:0.0147087312,(((((Eupristina_altissima:0.0852631797,Courtella_scobinifera:0.0210989655)97:0.0228622511,(Eupristina_cyclostigma:0.0348854425,Eupristina_koningsbergeri:0.0318291791)100:0.0294486214)89:0.0052242083,Alfonsiella_bergi:0.0387164767)52:0.0002495877,Paragaon_josephi:0.0382701492)64:0.0027600956,((Allotriozoon_heterandromorphum:0.0536754786,Elisabethiella_baijnathi:0.0346945592)85:0.0018860018,(Courtella_armata:0.0239382396,Courtella_bekiliensis:0.0286177210)99:0.0070406214)84:0.0060492548)74:0.0045942965)76:0.0039130377,(Nigeriella_excavata:0.0321033983,(Nigeriella_fusciceps:0.0267818427,Waterstoniella_brevigena:0.0474411485)89:0.0076518220)87:0.0104369098)34:0.0013374883)76:0.0050075716,(Courtella_hamifera:0.0399275798,(Courtella_michaloudi:0.0400790006,Deilagaon_annulatae:0.0311723586)77:0.0021444538)99:0.0142465510)91:0.0050222965,((Platyscapa_coronata:0.0590289064,(Platyscapa_quadraticeps:0.0318355490,(((Platyscapa_corneri:0.0021860726,Platyscapa_soraria:0.0159989689)100:0.0268019238,Platyscapa_ishiiana:0.0340181988)99:0.0110635586,Platyscapa_hsui:0.0299584783)96:0.0065609971)76:0.0072893573)96:0.0094258345,Dolichoris_boschmai:0.0645507330)83:0.0022839976)55:0.0018893669,(Blastophaga_psenes:0.0431457413,Dolichoris_malabarensis:0.0432817796)95:0.0110405478)54:0.0024755062,((((Blastophaga_quadrupes:0.0409502225,Blastophaga_pedunculosae:0.0548096235)100:0.0218595963,Wiebesia_pumilae:0.0838931858)100:0.0270922842,(((Dolichoris_umbilicata:0.0178389928,Dolichoris_inornata:0.0939035798)100:0.0567789290,Platyscapa_desertorum:0.1165626814)97:0.0091543465,(Dolichoris_vasculosae:0.0278868383,Dolichoris_nervosae:0.1000151352)100:0.0967212122)34:0.0052449398)36:0.0068859361,(((((((((Pleistodontes_addicotti:0.0209902102,Pleistodontes_schizodontus:0.0000025207)92:0.0231320031,Pleistodontes_rieki:0.0332135922)41:0.0000782968,Pleistodontes_nitens:0.0315060464)57:0.0036991169,(Pleistodontes_greenwoodi:0.0167027973,Pleistodontes_xanthocephalus:0.0105225086)100:0.0154965973)56:0.0030942533,((((Pleistodontes_cuneatus:0.0069522679,Pleistodontes_proximus:0.0065943977)98:0.0017250541,Pleistodontes_astrabocheilus:0.0083908177)99:0.0038574607,Pleistodontes_athysanus:0.0068461950)100:0.0173426600,(Pleistodontes_nigriventris:0.0194221342,Pleistodontes_macrocainus:0.0115616549)89:0.0020941227)90:0.0045620830)86:0.0078827948,(Pleistodontes_blandus:0.0202587629,Pleistodontes_plebejus:0.0383606416)98:0.0253744326)62:0.0016239404,Pleistodontes_regalis:0.0464785360)94:0.0149958740,Pleistodontes_immaturus:0.0423385664)30:0.0097853054,(((Valisia_esquirolianae:0.0288273525,Valisia_javana:0.0175266231)100:0.0402910056,(Valisia_intermedia:0.0230663442,Valisia_malayana:0.0071982401)100:0.0263103475)100:0.0379121005,Dolichoris_flabellata:0.1238884382)96:0.0216807092)17:0.0090978518)58:0.0046359428)60:0.0083990797,(((((Ceratosolen_adenospermae:0.0592680656,Ceratosolen_medlerianus:0.1231333508)89:0.0283556734,(((Ceratosolen_solmsi:0.0571905950,(((Ceratosolen_vechti:0.0294710614,(Ceratosolen_hooglandi:0.0330831733,Ceratosolen_solitarius:0.0324367404)97:0.0025014766)96:0.0085080084,(Ceratosolen_vetustus:0.0222360801,Ceratosolen_cornutus:0.0324527446)98:0.0068535966)97:0.0080448416,(((Ceratosolen_bisulcatus:0.0286367182,Ceratosolen_corneri:0.0678745051)92:0.0052554376,Ceratosolen_albulus:0.0742285127)89:0.0012213731,Ceratosolen_constrictus:0.0324160629)93:0.0099075034)95:0.0077461688)93:0.0061436260,Ceratosolen_pilipes:0.0634864112)97:0.0041362521,(Ceratosolen_nanus:0.0401906081,Ceratosolen_pygmaeus:0.0509024769)100:0.0312228045)100:0.0254035739)89:0.0116966593,(Ceratosolen_armipes:0.0695644598,Ceratosolen_abnormis:0.1146544970)92:0.0149864702)78:0.0011454537,((Ceratosolen_appendiculatus:0.0803571507,(((((((Ceratosolen_arabicus:0.0417524727,Ceratosolen_namorokensis:0.0469500889)99:0.0200006074,Ceratosolen_stupefactus:0.0409645211)71:0.0000020985,Ceratosolen_coecus:0.0779307159)98:0.0244536557,(Ceratosolen_blommersi:0.0160038160,Ceratosolen_longimucro:0.0936127128)100:0.0467925371)99:0.0280720233,((Ceratosolen_galili:0.0390278132,Ceratosolen_megacephalus:0.0295720767)100:0.0069123647,Ceratosolen_silvestrianus:0.0436344968)95:0.0049199933)89:0.0031663376,Ceratosolen_fusciceps:0.0729604882)94:0.0033933434,Ceratosolen_capensis:0.0394992041)95:0.0036143149)96:0.0077493443,((Ceratosolen_emarginatus:0.0269187433,Ceratosolen_gravelyi:0.0245429233)100:0.0272729403,((Ceratosolen_grandii:0.0842484583,Ceratosolen_vissali:0.1259218200)97:0.0054191954,Ceratosolen_nexilis:0.1027258666)99:0.0188508278)95:0.0058407540)99:0.0055245734)100:0.0139188548,((((((Kradibia_commuta:0.0191517317,Kradibia_sumatrana:0.0376829320)100:0.0309063773,Kradibia_ghigii:0.0764586948)100:0.0190266160,Kradibia_gestroi:0.0510808941)99:0.0168057900,((Kradibia_copiosae:0.0086299213,Kradibia_wassae:0.0109271904)100:0.1164659553,Kradibia_jacobsi:0.0734309152)93:0.0196047492)54:0.0038355938,(Kradibia_tentacularis:0.0920530262,Kradibia_subulatae:0.0149635628)56:0.0112542672)97:0.0064251392,(Kradibia_gibbosae:0.0242804186,(Kradibia_philippinensis:0.0396597935,Kradibia_virgatae:0.0182438577)100:0.0163594094)100:0.0409361119)100:0.0268099074)99:0.0085236946)27:0.0082730344,((Wiebesia_contubernalis:0.0000029608,Wiebesia_punctatae:0.0141779375)100:0.0609593266,(((Blastophaga_nipponica:0.0184975431,Blastophaga_taiwanensis:0.0000028846)98:0.0010517243,Blastophaga_tannoensis:0.0010568991)99:0.0052490673,Blastophaga_yeni:0.0034564608)100:0.0286039982)82:0.0049730870)74:0.0124116595,(Tetrapus_ecuadoranus:0.0301946110,(Tetrapus_americanus:0.0261037140,Tetrapus_costaricanus:0.0266636826)91:0.0002183478)100:0.1145820592)83:0.0545368194,(Nasonia_vitripennis:0.0730796226,Diglyphus_isaea:0.1667201031)98:0.0228672396)82:0.0418635383,(Apis_mellifera:0.2494860207,Camponotus_sericeus:0.2137057863)100:0.0537600259,Danaus_genutia:0.8951241209);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -54640.249020
+Robinson-Foulds distance between ML tree and consensus tree: 14
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                       +--Agaon_fasciatum
+                                    +--| (99)
+                                    |  |  +--Agaon_spatulatum
+                                    |  +--| (99)
+                                    |     +------Agaon_taiense
+                                 +--| (71)
+                                 |  +--Dolichoris_beddomei
+                              +--| (56)
+                              |  +--Alfonsiella_fimbriata
+                           +--| (24)
+                           |  |              +--Pegoscapus_aguilari
+                           |  |           +--| (60)
+                           |  |           |  |        +--Pegoscapus_lopesi
+                           |  |           |  |     +--| (59)
+                           |  |           |  |     |  |  +--Pegoscapus_bruneri
+                           |  |           |  |     |  +--| (66)
+                           |  |           |  |     |     +--Pegoscapus_grandii
+                           |  |           |  |  +--| (50)
+                           |  |           |  |  |  +--Pegoscapus_longiceps
+                           |  |           |  +--| (57)
+                           |  |           |     +--Pegoscapus_hoffmeyeri
+                           |  |        +--| (61)
+                           |  |        |  |     +--Pegoscapus_franki
+                           |  |        |  |  +--| (72)
+                           |  |        |  |  |  +--Pegoscapus_gemellus
+                           |  |        |  +--| (61)
+                           |  |        |     |  +--Pegoscapus_herrei
+                           |  |        |     +--| (97)
+                           |  |        |        |  +--Pegoscapus_insularis
+                           |  |        |        +--| (98)
+                           |  |        |           +--Pegoscapus_orozcoi
+                           |  |     +--| (61)
+                           |  |     |  +--Pegoscapus_amabilis
+                           |  |  +--| (62)
+                           |  |  |  +--Pegoscapus_tonduzi
+                           |  +--| (96)
+                           |     |     +--Pegoscapus_jimenezi
+                           |     |  +--| (86)
+                           |     |  |  +--Pegoscapus_estherae
+                           |     +--| (62)
+                           |        +--Pegoscapus_kraussi
+                        +--| (65)
+                        |  |     +--Alfonsiella_michaloudi
+                        |  |  +--| (77)
+                        |  |  |  +--Alfonsiella_binghami
+                        |  +--| (51)
+                        |     |  +--Alfonsiella_pipithiensis
+                        |     +--| (59)
+                        |        +--Eupristina_belgaumensis
+                     +--| (76)
+                     |  |                       +--Elisabethiella_glumosae
+                     |  |                    +--| (93)
+                     |  |                    |  |  +--Elisabethiella_platyscapa
+                     |  |                    |  +--| (98)
+                     |  |                    |     +--Elisabethiella_comptoni
+                     |  |                 +--| (87)
+                     |  |                 |  +--Elisabethiella_articulata
+                     |  |              +--| (97)
+                     |  |              |  +--Elisabethiella_reflexa
+                     |  |           +--| (91)
+                     |  |           |  |  +--Elisabethiella_bergi
+                     |  |           |  +--| (99)
+                     |  |           |     |  +--Elisabethiella_enriquesi
+                     |  |           |     +--| (100)
+                     |  |           |        +--Elisabethiella_stueckenbergi
+                     |  |        +--| (99)
+                     |  |        |  +--Elisabethiella_socotrensis
+                     |  |     +--| (76)
+                     |  |     |  |              +----Eupristina_altissima
+                     |  |     |  |           +--| (97)
+                     |  |     |  |           |  +--Courtella_scobinifera
+                     |  |     |  |        +--| (89)
+                     |  |     |  |        |  |  +--Eupristina_cyclostigma
+                     |  |     |  |        |  +--| (100)
+                     |  |     |  |        |     +--Eupristina_koningsbergeri
+                     |  |     |  |     +--| (52)
+                     |  |     |  |     |  +--Alfonsiella_bergi
+                     |  |     |  |  +--| (64)
+                     |  |     |  |  |  +--Paragaon_josephi
+                     |  |     |  +--| (74)
+                     |  |     |     |     +--Allotriozoon_heterandromorphum
+                     |  |     |     |  +--| (85)
+                     |  |     |     |  |  +--Elisabethiella_baijnathi
+                     |  |     |     +--| (84)
+                     |  |     |        |  +--Courtella_armata
+                     |  |     |        +--| (99)
+                     |  |     |           +--Courtella_bekiliensis
+                     |  |  +--| (35)
+                     |  |  |  +--Platyscapa_bergi
+                     |  +--| (35)
+                     |     |  +--Nigeriella_excavata
+                     |     +--| (87)
+                     |        |  +--Nigeriella_fusciceps
+                     |        +--| (89)
+                     |           +--Waterstoniella_brevigena
+                  +--| (91)
+                  |  |  +--Courtella_hamifera
+                  |  +--| (99)
+                  |     |  +--Courtella_michaloudi
+                  |     +--| (77)
+                  |        +--Deilagaon_annulatae
+               +--| (55)
+               |  |     +--Platyscapa_coronata
+               |  |  +--| (96)
+               |  |  |  |  +--Platyscapa_quadraticeps
+               |  |  |  +--| (76)
+               |  |  |     |        +--Platyscapa_corneri
+               |  |  |     |     +--| (100)
+               |  |  |     |     |  +--Platyscapa_soraria
+               |  |  |     |  +--| (99)
+               |  |  |     |  |  +--Platyscapa_ishiiana
+               |  |  |     +--| (96)
+               |  |  |        +--Platyscapa_hsui
+               |  +--| (83)
+               |     +---Dolichoris_boschmai
+            +--| (54)
+            |  |  +--Blastophaga_psenes
+            |  +--| (95)
+            |     +--Dolichoris_malabarensis
+         +--| (60)
+         |  |              +--Blastophaga_quadrupes
+         |  |           +--| (100)
+         |  |           |  +--Blastophaga_pedunculosae
+         |  |        +--| (100)
+         |  |        |  +----Wiebesia_pumilae
+         |  |     +--| (64)
+         |  |     |  |     +--Dolichoris_umbilicata
+         |  |     |  |  +--| (100)
+         |  |     |  |  |  +-----Dolichoris_inornata
+         |  |     |  +--| (97)
+         |  |     |     +------Platyscapa_desertorum
+         |  |  +--| (56)
+         |  |  |  |                          +--Pleistodontes_addicotti
+         |  |  |  |                       +--| (92)
+         |  |  |  |                       |  +--Pleistodontes_schizodontus
+         |  |  |  |                    +--| (41)
+         |  |  |  |                    |  +--Pleistodontes_rieki
+         |  |  |  |                 +--| (57)
+         |  |  |  |                 |  +--Pleistodontes_nitens
+         |  |  |  |              +--| (56)
+         |  |  |  |              |  |  +--Pleistodontes_greenwoodi
+         |  |  |  |              |  +--| (100)
+         |  |  |  |              |     +--Pleistodontes_xanthocephalus
+         |  |  |  |           +--| (86)
+         |  |  |  |           |  |           +--Pleistodontes_cuneatus
+         |  |  |  |           |  |        +--| (98)
+         |  |  |  |           |  |        |  +--Pleistodontes_proximus
+         |  |  |  |           |  |     +--| (99)
+         |  |  |  |           |  |     |  +--Pleistodontes_astrabocheilus
+         |  |  |  |           |  |  +--| (100)
+         |  |  |  |           |  |  |  +--Pleistodontes_athysanus
+         |  |  |  |           |  +--| (90)
+         |  |  |  |           |     |  +--Pleistodontes_nigriventris
+         |  |  |  |           |     +--| (89)
+         |  |  |  |           |        +--Pleistodontes_macrocainus
+         |  |  |  |        +--| (62)
+         |  |  |  |        |  |  +--Pleistodontes_blandus
+         |  |  |  |        |  +--| (98)
+         |  |  |  |        |     +--Pleistodontes_plebejus
+         |  |  |  |     +--| (94)
+         |  |  |  |     |  +--Pleistodontes_regalis
+         |  |  |  |  +--| (60)
+         |  |  |  |  |  |    +--Dolichoris_vasculosae
+         |  |  |  |  |  +----| (100)
+         |  |  |  |  |       +-----Dolichoris_nervosae
+         |  |  |  +--| (60)
+         |  |  |     +--Pleistodontes_immaturus
+         |  +--| (58)
+         |     |        +--Valisia_esquirolianae
+         |     |     +--| (100)
+         |     |     |  +--Valisia_javana
+         |     |  +--| (100)
+         |     |  |  |  +--Valisia_intermedia
+         |     |  |  +--| (100)
+         |     |  |     +--Valisia_malayana
+         |     +--| (96)
+         |        +-------Dolichoris_flabellata
+      +--| (74)
+      |  |                 +--Ceratosolen_adenospermae
+      |  |              +--| (89)
+      |  |              |  +-------Ceratosolen_medlerianus
+      |  |           +--| (89)
+      |  |           |  |        +--Ceratosolen_solmsi
+      |  |           |  |     +--| (93)
+      |  |           |  |     |  |        +--Ceratosolen_vechti
+      |  |           |  |     |  |     +--| (96)
+      |  |           |  |     |  |     |  |  +--Ceratosolen_hooglandi
+      |  |           |  |     |  |     |  +--| (97)
+      |  |           |  |     |  |     |     +--Ceratosolen_solitarius
+      |  |           |  |     |  |  +--| (97)
+      |  |           |  |     |  |  |  |  +--Ceratosolen_vetustus
+      |  |           |  |     |  |  |  +--| (98)
+      |  |           |  |     |  |  |     +--Ceratosolen_cornutus
+      |  |           |  |     |  +--| (95)
+      |  |           |  |     |     |        +--Ceratosolen_bisulcatus
+      |  |           |  |     |     |     +--| (92)
+      |  |           |  |     |     |     |  +---Ceratosolen_corneri
+      |  |           |  |     |     |  +--| (89)
+      |  |           |  |     |     |  |  +---Ceratosolen_albulus
+      |  |           |  |     |     +--| (93)
+      |  |           |  |     |        +--Ceratosolen_constrictus
+      |  |           |  |  +--| (97)
+      |  |           |  |  |  +---Ceratosolen_pilipes
+      |  |           |  +--| (100)
+      |  |           |     |  +--Ceratosolen_nanus
+      |  |           |     +--| (100)
+      |  |           |        +--Ceratosolen_pygmaeus
+      |  |        +--| (78)
+      |  |        |  |  +---Ceratosolen_armipes
+      |  |        |  +--| (92)
+      |  |        |     +------Ceratosolen_abnormis
+      |  |     +--| (100)
+      |  |     |  |     +----Ceratosolen_appendiculatus
+      |  |     |  |  +--| (96)
+      |  |     |  |  |  |                    +--Ceratosolen_arabicus
+      |  |     |  |  |  |                 +--| (99)
+      |  |     |  |  |  |                 |  +--Ceratosolen_namorokensis
+      |  |     |  |  |  |              +--| (71)
+      |  |     |  |  |  |              |  +--Ceratosolen_stupefactus
+      |  |     |  |  |  |           +--| (98)
+      |  |     |  |  |  |           |  +----Ceratosolen_coecus
+      |  |     |  |  |  |        +--| (99)
+      |  |     |  |  |  |        |  |  +--Ceratosolen_blommersi
+      |  |     |  |  |  |        |  +--| (100)
+      |  |     |  |  |  |        |     +-----Ceratosolen_longimucro
+      |  |     |  |  |  |     +--| (89)
+      |  |     |  |  |  |     |  |     +--Ceratosolen_galili
+      |  |     |  |  |  |     |  |  +--| (100)
+      |  |     |  |  |  |     |  |  |  +--Ceratosolen_megacephalus
+      |  |     |  |  |  |     |  +--| (95)
+      |  |     |  |  |  |     |     +--Ceratosolen_silvestrianus
+      |  |     |  |  |  |  +--| (94)
+      |  |     |  |  |  |  |  +---Ceratosolen_fusciceps
+      |  |     |  |  |  +--| (95)
+      |  |     |  |  |     +--Ceratosolen_capensis
+      |  |     |  +--| (99)
+      |  |     |     |     +--Ceratosolen_emarginatus
+      |  |     |     |  +--| (100)
+      |  |     |     |  |  +--Ceratosolen_gravelyi
+      |  |     |     +--| (95)
+      |  |     |        |     +----Ceratosolen_grandii
+      |  |     |        |  +--| (97)
+      |  |     |        |  |  +-------Ceratosolen_vissali
+      |  |     |        +--| (99)
+      |  |     |           +-----Ceratosolen_nexilis
+      |  |  +--| (99)
+      |  |  |  |                 +--Kradibia_commuta
+      |  |  |  |              +--| (100)
+      |  |  |  |              |  +--Kradibia_sumatrana
+      |  |  |  |           +--| (100)
+      |  |  |  |           |  +----Kradibia_ghigii
+      |  |  |  |        +--| (99)
+      |  |  |  |        |  +--Kradibia_gestroi
+      |  |  |  |     +--| (54)
+      |  |  |  |     |  |         +--Kradibia_copiosae
+      |  |  |  |     |  |  +------| (100)
+      |  |  |  |     |  |  |      +--Kradibia_wassae
+      |  |  |  |     |  +--| (93)
+      |  |  |  |     |     +---Kradibia_jacobsi
+      |  |  |  |  +--| (97)
+      |  |  |  |  |  |  +-----Kradibia_tentacularis
+      |  |  |  |  |  +--| (56)
+      |  |  |  |  |     +--Kradibia_subulatae
+      |  |  |  +--| (100)
+      |  |  |     |  +--Kradibia_gibbosae
+      |  |  |     +--| (100)
+      |  |  |        |  +--Kradibia_philippinensis
+      |  |  |        +--| (100)
+      |  |  |           +--Kradibia_virgatae
+      |  +--| (37)
+      |     |      +--Wiebesia_contubernalis
+      |     |  +---| (100)
+      |     |  |   +--Wiebesia_punctatae
+      |     +--| (82)
+      |        |        +--Blastophaga_nipponica
+      |        |     +--| (98)
+      |        |     |  +--Blastophaga_taiwanensis
+      |        |  +--| (99)
+      |        |  |  +--Blastophaga_tannoensis
+      |        +--| (100)
+      |           +--Blastophaga_yeni
+   +--| (83)
+   |  |      +--Tetrapus_ecuadoranus
+   |  +------| (100)
+   |         |  +--Tetrapus_americanus
+   |         +--| (91)
+   |            +--Tetrapus_costaricanus
++--| (82)
+|  |  +---Nasonia_vitripennis
+|  +--| (98)
+|     +----------Diglyphus_isaea
+|
+|  +---------------Apis_mellifera
++--| (100)
+|  +-------------Camponotus_sericeus
+|
++----------------------------------------------------------Danaus_genutia
+
+
+Consensus tree in newick format: 
+
+((((((((((((((Agaon_fasciatum:0.0345026714,(Agaon_spatulatum:0.0244299749,Agaon_taiense:0.1105952245)99:0.0069215389)99:0.0318446882,Dolichoris_beddomei:0.0353579299)71:0.0058225779,Alfonsiella_fimbriata:0.0229529620)56:0.0023300983,(((((Pegoscapus_aguilari:0.0354184091,(((Pegoscapus_lopesi:0.0177386461,(Pegoscapus_bruneri:0.0162981671,Pegoscapus_grandii:0.0275029335)66:0.0089842633)59:0.0068037392,Pegoscapus_longiceps:0.0308638240)50:0.0019934014,Pegoscapus_hoffmeyeri:0.0186411418)57:0.0066148247)60:0.0041578986,((Pegoscapus_franki:0.0270529515,Pegoscapus_gemellus:0.0194984853)72:0.0084564371,(Pegoscapus_herrei:0.0303302948,(Pegoscapus_insularis:0.0229271110,Pegoscapus_orozcoi:0.0235394445)98:0.0071744683)97:0.0064599580)61:0.0031855027)61:0.0068368795,Pegoscapus_amabilis:0.0429409244)61:0.0083645229,Pegoscapus_tonduzi:0.0301804131)62:0.0048391757,((Pegoscapus_jimenezi:0.0175451801,Pegoscapus_estherae:0.0162076462)86:0.0107738235,Pegoscapus_kraussi:0.0160834584)62:0.0079368928)96:0.0196501763)24:0.0017601125,((Alfonsiella_michaloudi:0.0194951031,Alfonsiella_binghami:0.0235500860)77:0.0039317766,(Alfonsiella_pipithiensis:0.0177720610,Eupristina_belgaumensis:0.0470653778)59:0.0098826608)51:0.0062303530)65:0.0055725335,((((((((Elisabethiella_glumosae:0.0322479109,(Elisabethiella_platyscapa:0.0277341445,Elisabethiella_comptoni:0.0344910783)98:0.0061462219)93:0.0068723659,Elisabethiella_articulata:0.0203779858)87:0.0013848897,Elisabethiella_reflexa:0.0180280413)97:0.0044264439,(Elisabethiella_bergi:0.0046437716,(Elisabethiella_enriquesi:0.0044958331,Elisabethiella_stueckenbergi:0.0081153989)100:0.0095638225)99:0.0054499737)91:0.0042091114,Elisabethiella_socotrensis:0.0097159399)99:0.0147839497,(((((Eupristina_altissima:0.0852559178,Courtella_scobinifera:0.0210902958)97:0.0226233521,(Eupristina_cyclostigma:0.0352880109,Eupristina_koningsbergeri:0.0315146412)100:0.0295991538)89:0.0051281856,Alfonsiella_bergi:0.0388587822)52:0.0002342528,Paragaon_josephi:0.0379523852)64:0.0028195189,((Allotriozoon_heterandromorphum:0.0536024153,Elisabethiella_baijnathi:0.0346466764)85:0.0019692794,(Courtella_armata:0.0240244835,Courtella_bekiliensis:0.0284649725)99:0.0068627803)84:0.0060145873)74:0.0044875824)76:0.0032641973,Platyscapa_bergi:0.0500110048)35:0.0009596286,(Nigeriella_excavata:0.0321506930,(Nigeriella_fusciceps:0.0263609646,Waterstoniella_brevigena:0.0472944964)89:0.0079830308)87:0.0103846433)35:0.0018013192)76:0.0042257443,(Courtella_hamifera:0.0398042748,(Courtella_michaloudi:0.0403271156,Deilagaon_annulatae:0.0312258465)77:0.0020917740)99:0.0142686523)91:0.0059662223,((Platyscapa_coronata:0.0589898268,(Platyscapa_quadraticeps:0.0319337224,(((Platyscapa_corneri:0.0021814115,Platyscapa_soraria:0.0157979576)100:0.0274810215,Platyscapa_ishiiana:0.0339088649)99:0.0100560631,Platyscapa_hsui:0.0298651340)96:0.0067347846)76:0.0072837039)96:0.0094643660,Dolichoris_boschmai:0.0648696479)83:0.0021166858)55:0.0021706714,(Blastophaga_psenes:0.0437086371,Dolichoris_malabarensis:0.0430895418)95:0.0103380418)54:0.0019570483,(((((Blastophaga_quadrupes:0.0406602002,Blastophaga_pedunculosae:0.0545974476)100:0.0221506513,Wiebesia_pumilae:0.0850343828)100:0.0236244230,((Dolichoris_umbilicata:0.0178472549,Dolichoris_inornata:0.0940215625)100:0.0571262182,Platyscapa_desertorum:0.1178758833)97:0.0092731797)64:0.0060600417,(((((((((Pleistodontes_addicotti:0.0215256609,Pleistodontes_schizodontus:0.0000021293)92:0.0231588045,Pleistodontes_rieki:0.0331278048)41:0.0000915910,Pleistodontes_nitens:0.0309764298)57:0.0035809863,(Pleistodontes_greenwoodi:0.0168342646,Pleistodontes_xanthocephalus:0.0103452291)100:0.0156741804)56:0.0031303373,((((Pleistodontes_cuneatus:0.0069509113,Pleistodontes_proximus:0.0065705340)98:0.0017352029,Pleistodontes_astrabocheilus:0.0083413515)99:0.0038744476,Pleistodontes_athysanus:0.0068201538)100:0.0173087331,(Pleistodontes_nigriventris:0.0190797912,Pleistodontes_macrocainus:0.0115493092)89:0.0020674843)90:0.0044288211)86:0.0077764135,(Pleistodontes_blandus:0.0201584345,Pleistodontes_plebejus:0.0382216953)98:0.0252811536)62:0.0014035831,Pleistodontes_regalis:0.0462413417)94:0.0106103773,(Dolichoris_vasculosae:0.0291465103,Dolichoris_nervosae:0.0995266366)100:0.0875894648)60:0.0050388569,Pleistodontes_immaturus:0.0431019297)60:0.0128187382)56:0.0053500486,(((Valisia_esquirolianae:0.0292500927,Valisia_javana:0.0170509737)100:0.0413483162,(Valisia_intermedia:0.0227136977,Valisia_malayana:0.0074450920)100:0.0258849092)100:0.0381071627,Dolichoris_flabellata:0.1252462810)96:0.0238925624)58:0.0075120196)60:0.0064768875,((((((Ceratosolen_adenospermae:0.0593107954,Ceratosolen_medlerianus:0.1230456310)89:0.0282451651,(((Ceratosolen_solmsi:0.0572446594,(((Ceratosolen_vechti:0.0294610296,(Ceratosolen_hooglandi:0.0330421439,Ceratosolen_solitarius:0.0324787709)97:0.0024680918)96:0.0085132315,(Ceratosolen_vetustus:0.0222406492,Ceratosolen_cornutus:0.0324233321)98:0.0068358495)97:0.0080287231,(((Ceratosolen_bisulcatus:0.0285655211,Ceratosolen_corneri:0.0679076196)92:0.0052524749,Ceratosolen_albulus:0.0742426847)89:0.0012197274,Ceratosolen_constrictus:0.0323830994)93:0.0098907537)95:0.0077392020)93:0.0061478649,Ceratosolen_pilipes:0.0635463616)97:0.0041372867,(Ceratosolen_nanus:0.0401569263,Ceratosolen_pygmaeus:0.0508999213)100:0.0311550296)100:0.0253776388)89:0.0118216533,(Ceratosolen_armipes:0.0694593352,Ceratosolen_abnormis:0.1144187048)92:0.0152032201)78:0.0007618592,((Ceratosolen_appendiculatus:0.0803296860,(((((((Ceratosolen_arabicus:0.0417319177,Ceratosolen_namorokensis:0.0468676261)99:0.0199962979,Ceratosolen_stupefactus:0.0409855511)71:0.0000028810,Ceratosolen_coecus:0.0778866766)98:0.0244291628,(Ceratosolen_blommersi:0.0160286144,Ceratosolen_longimucro:0.0934694016)100:0.0467101947)99:0.0281349808,((Ceratosolen_galili:0.0390418153,Ceratosolen_megacephalus:0.0295602923)100:0.0069004120,Ceratosolen_silvestrianus:0.0436786420)95:0.0048401118)89:0.0031588355,Ceratosolen_fusciceps:0.0729467759)94:0.0033886024,Ceratosolen_capensis:0.0394647507)95:0.0036355415)96:0.0077330642,((Ceratosolen_emarginatus:0.0268836435,Ceratosolen_gravelyi:0.0245246802)100:0.0272442679,((Ceratosolen_grandii:0.0839101542,Ceratosolen_vissali:0.1256401761)97:0.0056732926,Ceratosolen_nexilis:0.1028641860)99:0.0188652363)95:0.0058037117)99:0.0058816413)100:0.0138279894,((((((Kradibia_commuta:0.0191147746,Kradibia_sumatrana:0.0376789690)100:0.0308873268,Kradibia_ghigii:0.0763590808)100:0.0190220981,Kradibia_gestroi:0.0511410009)99:0.0168501326,((Kradibia_copiosae:0.0086708386,Kradibia_wassae:0.0108178970)100:0.1160999867,Kradibia_jacobsi:0.0732302752)93:0.0195802067)54:0.0038797464,(Kradibia_tentacularis:0.0918436290,Kradibia_subulatae:0.0150668876)56:0.0111825197)97:0.0063346332,(Kradibia_gibbosae:0.0241764154,(Kradibia_philippinensis:0.0395450956,Kradibia_virgatae:0.0182381624)100:0.0163334233)100:0.0409514645)100:0.0270858309)99:0.0078886608,((Wiebesia_contubernalis:0.0000021860,Wiebesia_punctatae:0.0146402811)100:0.0603422434,(((Blastophaga_nipponica:0.0182154968,Blastophaga_taiwanensis:0.0000021065)98:0.0010379859,Blastophaga_tannoensis:0.0010559723)99:0.0055311580,Blastophaga_yeni:0.0030946892)100:0.0289402072)82:0.0128946474)37:0.0031906078)74:0.0134709341,(Tetrapus_ecuadoranus:0.0303248144,(Tetrapus_americanus:0.0260626889,Tetrapus_costaricanus:0.0266575790)91:0.0000024946)100:0.1184331573)83:0.0560815875,(Nasonia_vitripennis:0.0730441338,Diglyphus_isaea:0.1673249730)98:0.0240476588)82:0.0417765882,(Apis_mellifera:0.2486163992,Camponotus_sericeus:0.2146827004)100:0.0521236785,Danaus_genutia:0.8991252616);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 17:35:26 2026
+Total CPU time used: 1380.970133 seconds (0h:23m:0s)
+Total wall-clock time used: 1407.382063 seconds (0h:23m:27s)
+

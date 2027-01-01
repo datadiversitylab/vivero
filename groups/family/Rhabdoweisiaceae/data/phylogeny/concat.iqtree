@@ -1,0 +1,392 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 59 taxa with 5 partitions and 4062 total sites (48.8676% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	16	1059	127	42	523	523	28S.fasta
+   2	DNA	45	558	242	112	358	358	ITS.fasta
+   3	DNA	17	1327	227	71	1128	1128	RBCL.fasta
+   4	DNA	55	673	235	89	470	470	RPS4.fasta
+   5	DNA	47	445	206	71	293	293	TRNLF.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TN+F:28S.fasta,TN+I+R2:ITS.fasta,TIM3+F+R3:RBCL.fasta,K3Pu+F+I+R2:RPS4.fasta,HKY+F+I+R2:TRNLF.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TN+F              -3602.506    7217.013 + 3.01e-314    7217.093 + 3.23e-314    7246.803 + 1.48e-323
+   2  TN+I+R2           -3471.277    6954.554 + 3.01e-314    6954.707 + 3.23e-314    6980.500 + 1.48e-323
+   3  TIM3+F+R3         -3667.552    7357.103 + 3.01e-314    7357.304 + 3.23e-314    7414.201 + 1.48e-323
+   4  K3Pu+F+I+R2       -3318.315    6654.630 + 3.01e-314    6654.901 + 3.23e-314    6695.236 + 1.48e-323
+   5  HKY+F+I+R2        -2442.399    4900.797 + 3.01e-314    4901.128 + 3.23e-314    4933.582 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TN+F           1.1735  TN{1.27207,1.8382}+F{0.246925,0.241007,0.312696,0.199372}
+   2  TN+F+I+R2      1.8776  TN{2.16107,5.18329}+F{0.26412,0.272895,0.253163,0.209822}+I{0.506701}+R2{0.380839,0.665874,0.11246,6.63711}
+   3  TIM3+F+R3      0.4667  TIM3{2.77744,7.66113,13.987}+F{0.286633,0.176104,0.220423,0.316841}+R3{0.612136,8.77893e-16,0.341122,0.947224,0.0467422,14.4812}
+   4  K3Pu+F+I+R2    0.9367  K3Pu{4.61077,0.295795}+F{0.405655,0.135276,0.137096,0.321972}+I{0.555004}+R2{0.375681,1.19537,0.0693144,7.94816}
+   5  HKY+F+I+R2     1.1727  HKY{3.76124}+F{0.304746,0.175665,0.139694,0.379895}+I{0.498713}+R2{0.426204,0.919362,0.0750835,8.09985}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -16464.8418 (s.e. 340.5790)
+Unconstrained log-likelihood (without tree): -15574.6167
+Number of free parameters (#branches + #model parameters): 157
+Akaike information criterion (AIC) score: 33243.6836
+Corrected Akaike information criterion (AICc) score: 33256.3916
+Bayesian information criterion (BIC) score: 34234.2643
+
+Marginal log-likelihood of the tree: -21583.9567
+Marginal Akaike information criterion (mAIC) score: 43481.9134
+
+Total tree length (sum of branch lengths): 1.2165
+Sum of internal branch lengths: 0.1738 (14.2899% of tree length)
+
+WARNING: 4 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Amphidium_lapponicum' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                  +--Arctoa_fulvella
+               +--| (98)
+               |  +--Kiaeria_lewinskyae
+            +--| (56)
+            |  |              +--Arctoa_glacialis
+            |  |           +--| (98)
+            |  |           |  +--Eucamptodon_perichaetialis
+            |  |        +--| (58)
+            |  |        |  |           +**Cynodontium_laxifolium
+            |  |        |  |        +--| (100)
+            |  |        |  |        |  +**Cynodontium_serrulatum
+            |  |        |  |     +--| (97)
+            |  |        |  |     |  |  +--Cynodontium_erosum
+            |  |        |  |     |  +--| (100)
+            |  |        |  |     |     +**Cynodontium_hydrogonioides
+            |  |        |  |  +--| (74)
+            |  |        |  |  |  |  +--Cynodontium_bruntonii
+            |  |        |  |  |  +--| (67)
+            |  |        |  |  |     |     +**Cynodontium_fallax
+            |  |        |  |  |     |  +--| (99)
+            |  |        |  |  |     |  |  +--Cynodontium_gracilescens
+            |  |        |  |  |     +--| (65)
+            |  |        |  |  |        +**Cynodontium_peruvianum
+            |  |        |  +--| (82)
+            |  |        |     |  +--Cynodontium_strumiferum
+            |  |        |     +--| (65)
+            |  |        |        |  +--Cynodontium_asperifolium
+            |  |        |        +--| (91)
+            |  |        |           +--Cynodontium_tenellum
+            |  |     +--| (49)
+            |  |     |  +--Cynodontium_jenneri
+            |  |  +--| (59)
+            |  |  |  |     +--Arctoa_anderssonii
+            |  |  |  |  +--| (98)
+            |  |  |  |  |  +--Arctoa_hyperborea
+            |  |  |  +**| (51)
+            |  |  |     |        +**Arctoa_blyttii
+            |  |  |     |     +--| (99)
+            |  |  |     |     |  +--Cynodontium_suecicum
+            |  |  |     |  +--| (98)
+            |  |  |     |  |  +--Arctoa_starkei
+            |  |  |     +**| (47)
+            |  |  |        +--Arctoa_pumila
+            |  +--| (42)
+            |     +--Notocynodontium_parvulum
+         +--| (41)
+         |  |              +--Cnestrum_alpestre
+         |  |           +--| (54)
+         |  |           |  |  +--Cnestrum_glaucescens
+         |  |           |  +--| (91)
+         |  |           |     +--Cnestrum_schisti
+         |  |        +--| (49)
+         |  |        |  |  +--Symblepharis_crispifolia
+         |  |        |  +--| (100)
+         |  |        |     +--Symblepharis_raui
+         |  |     +--| (5)
+         |  |     |  |              +--Glyphomitrium_daviesii
+         |  |     |  |           +--| (51)
+         |  |     |  |           |  +----Jonesiobryum_cerradense
+         |  |     |  |        +**| (32)
+         |  |     |  |        |  +**Glyphomitrium_acuminatum
+         |  |     |  |     +--| (53)
+         |  |     |  |     |  |  +**Glyphomitrium_crispifolium
+         |  |     |  |     |  +--| (100)
+         |  |     |  |     |     +--Glyphomitrium_humillimum
+         |  |     |  |  +--| (48)
+         |  |     |  |  |  +---Glyphomitrium_minutissimum
+         |  |     |  +--| (10)
+         |  |     |     |  +--Kiaeria_falcata
+         |  |     |     +--| (96)
+         |  |     |        |  +--Kiaeria_inundata
+         |  |     |        +--| (100)
+         |  |     |           +--Kiaeria_robusta
+         |  |  +--| (33)
+         |  |  |  |  +--Oreas_martiana
+         |  |  |  +--| (18)
+         |  |  |     |  +--Oncophorus_integerrimus
+         |  |  |     +--| (99)
+         |  |  |        +--Oncophorus_virens
+         |  +--| (49)
+         |     |  +--Symblepharis_elongata
+         |     +--| (100)
+         |        |  +--Symblepharis_sinensis
+         |        +--| (95)
+         |           +--Symblepharis_vaginata
+      +--| (56)
+      |  |           +--Brideliella_lindigii
+      |  |        +--| (28)
+      |  |        |  +--Brideliella_wahlenbergii
+      |  |     +--| (85)
+      |  |     |  +--Brideliella_demetrii
+      |  |  +--| (51)
+      |  |  |  +--Ripariella_riparia
+      |  +**| (44)
+      |     +--Symblepharis_dendrophila
+   +--| (84)
+   |  |        +--Rhabdoweisia_crispata
+   |  |     +--| (99)
+   |  |     |  +--Rhabdoweisia_crenulata
+   |  |  +--| (100)
+   |  |  |  +--Rhabdoweisia_fugax
+   |  +--| (98)
+   |     |  +--Camptodontium_cryptodon
+   |     +--| (100)
+   |        |  +--Dicranoweisia_africana
+   |        +--| (100)
+   |           +--Dicranoweisia_cirrata
++--| (72)
+|  |     +--Pleuridium_pallidum
+|  |  +--| (93)
+|  |  |  +-----------------------------Syrrhopodon_banksii
+|  +--| (87)
+|     +-----Dicranum_scoparium
+|
++-----------------------------------------------------------Syntrichia_ruralis
+|
++---Amphidium_lapponicum
+
+Tree in newick format:
+
+(((((((Arctoa_fulvella:0.0025718758,Kiaeria_lewinskyae:0.0028066466)98:0.0014627889,(((((Arctoa_glacialis:0.0038532785,Eucamptodon_perichaetialis:0.0113732100)98:0.0023664692,((((Cynodontium_laxifolium:0.0000023320,Cynodontium_serrulatum:0.0000021576)100:0.0038498491,(Cynodontium_erosum:0.0026267606,Cynodontium_hydrogonioides:0.0000028980)100:0.0053041545)97:0.0020882478,(Cynodontium_bruntonii:0.0057486425,((Cynodontium_fallax:0.0000010000,Cynodontium_gracilescens:0.0018284957)99:0.0028191556,Cynodontium_peruvianum:0.0000024840)65:0.0023858796)67:0.0011643302)74:0.0012228565,(Cynodontium_strumiferum:0.0033073261,(Cynodontium_asperifolium:0.0041858671,Cynodontium_tenellum:0.0015913134)91:0.0040664183)65:0.0009283670)82:0.0012544140)58:0.0005908500,Cynodontium_jenneri:0.0107905479)49:0.0007031759,((Arctoa_anderssonii:0.0029354761,Arctoa_hyperborea:0.0018958236)98:0.0037365842,(((Arctoa_blyttii:0.0000027034,Cynodontium_suecicum:0.0051193850)99:0.0031245372,Arctoa_starkei:0.0044432689)98:0.0040711375,Arctoa_pumila:0.0020468683)47:0.0000021944)51:0.0000021519)59:0.0023662335,Notocynodontium_parvulum:0.0113886653)42:0.0020186589)56:0.0028012357,(((((Cnestrum_alpestre:0.0084127162,(Cnestrum_glaucescens:0.0069683043,Cnestrum_schisti:0.0060616563)91:0.0011294325)54:0.0004903196,(Symblepharis_crispifolia:0.0160050698,Symblepharis_raui:0.0022877797)100:0.0077764125)49:0.0003223336,(((((Glyphomitrium_daviesii:0.0048910637,Jonesiobryum_cerradense:0.0413660170)51:0.0005613090,Glyphomitrium_acuminatum:0.0000010000)32:0.0000020652,(Glyphomitrium_crispifolium:0.0000010000,Glyphomitrium_humillimum:0.0022455045)100:0.0154585125)53:0.0012556229,Glyphomitrium_minutissimum:0.0328729356)48:0.0047381132,(Kiaeria_falcata:0.0028091793,(Kiaeria_inundata:0.0026446537,Kiaeria_robusta:0.0012477664)100:0.0076055993)96:0.0031140967)10:0.0012297910)5:0.0005131448,(Oreas_martiana:0.0045893933,(Oncophorus_integerrimus:0.0045879621,Oncophorus_virens:0.0003793700)99:0.0137429229)18:0.0004426174)33:0.0003124680,(Symblepharis_elongata:0.0009569627,(Symblepharis_sinensis:0.0015524028,Symblepharis_vaginata:0.0056587596)95:0.0014276918)100:0.0084514490)49:0.0019982554)41:0.0016888462,((((Brideliella_lindigii:0.0071961039,Brideliella_wahlenbergii:0.0078133345)28:0.0005257428,Brideliella_demetrii:0.0108190927)85:0.0041394370,Ripariella_riparia:0.0167925820)51:0.0005255983,Symblepharis_dendrophila:0.0178982405)44:0.0000029125)56:0.0029342108,(((Rhabdoweisia_crispata:0.0037560353,Rhabdoweisia_crenulata:0.0080792274)99:0.0015723005,Rhabdoweisia_fugax:0.0108526066)100:0.0107995085,(Camptodontium_cryptodon:0.0053911643,(Dicranoweisia_africana:0.0005374618,Dicranoweisia_cirrata:0.0017596026)100:0.0063376748)100:0.0122834698)98:0.0033392224)84:0.0058263462,((Pleuridium_pallidum:0.0155648636,Syrrhopodon_banksii:0.2114860273)93:0.0025520515,Dicranum_scoparium:0.0480021403)87:0.0031826707)72:0.0030723721,Syntrichia_ruralis:0.4195954093,Amphidium_lapponicum:0.0291906270);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -16465.085343
+Robinson-Foulds distance between ML tree and consensus tree: 10
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                  +--Arctoa_fulvella
+               +--| (98)
+               |  +--Kiaeria_lewinskyae
+            +--| (56)
+            |  |              +--Arctoa_glacialis
+            |  |           +--| (98)
+            |  |           |  +--Eucamptodon_perichaetialis
+            |  |        +--| (58)
+            |  |        |  |           +--Cynodontium_laxifolium
+            |  |        |  |        +--| (100)
+            |  |        |  |        |  +--Cynodontium_serrulatum
+            |  |        |  |     +--| (97)
+            |  |        |  |     |  |  +--Cynodontium_erosum
+            |  |        |  |     |  +--| (100)
+            |  |        |  |     |     +--Cynodontium_hydrogonioides
+            |  |        |  |  +--| (74)
+            |  |        |  |  |  |  +--Cynodontium_bruntonii
+            |  |        |  |  |  +--| (67)
+            |  |        |  |  |     |     +--Cynodontium_fallax
+            |  |        |  |  |     |  +--| (99)
+            |  |        |  |  |     |  |  +--Cynodontium_gracilescens
+            |  |        |  |  |     +--| (65)
+            |  |        |  |  |        +--Cynodontium_peruvianum
+            |  |        |  +--| (82)
+            |  |        |     |  +--Cynodontium_strumiferum
+            |  |        |     +--| (65)
+            |  |        |        |  +--Cynodontium_asperifolium
+            |  |        |        +--| (91)
+            |  |        |           +--Cynodontium_tenellum
+            |  |     +--| (49)
+            |  |     |  +--Cynodontium_jenneri
+            |  |  +--| (59)
+            |  |  |  |     +--Arctoa_anderssonii
+            |  |  |  |  +--| (98)
+            |  |  |  |  |  +--Arctoa_hyperborea
+            |  |  |  +--| (51)
+            |  |  |     |        +--Arctoa_blyttii
+            |  |  |     |     +--| (99)
+            |  |  |     |     |  +--Cynodontium_suecicum
+            |  |  |     |  +--| (98)
+            |  |  |     |  |  +--Arctoa_starkei
+            |  |  |     +--| (47)
+            |  |  |        +--Arctoa_pumila
+            |  +--| (42)
+            |     +--Notocynodontium_parvulum
+         +--| (41)
+         |  |              +--Cnestrum_alpestre
+         |  |           +--| (54)
+         |  |           |  |  +--Cnestrum_glaucescens
+         |  |           |  +--| (91)
+         |  |           |     +--Cnestrum_schisti
+         |  |        +--| (49)
+         |  |        |  |  +--Symblepharis_crispifolia
+         |  |        |  +--| (100)
+         |  |        |     +--Symblepharis_raui
+         |  |     +--| (17)
+         |  |     |  |              +--Glyphomitrium_daviesii
+         |  |     |  |           +--| (51)
+         |  |     |  |           |  +----Jonesiobryum_cerradense
+         |  |     |  |        +--| (53)
+         |  |     |  |        |  |     +--Glyphomitrium_crispifolium
+         |  |     |  |        |  |  +--| (100)
+         |  |     |  |        |  |  |  +--Glyphomitrium_humillimum
+         |  |     |  |        |  +--| (39)
+         |  |     |  |        |     +--Glyphomitrium_acuminatum
+         |  |     |  |     +--| (48)
+         |  |     |  |     |  +---Glyphomitrium_minutissimum
+         |  |     |  |  +--| (35)
+         |  |     |  |  |  |  +--Oncophorus_integerrimus
+         |  |     |  |  |  +--| (99)
+         |  |     |  |  |     +--Oncophorus_virens
+         |  |     |  +--| (36)
+         |  |     |     |  +--Kiaeria_falcata
+         |  |     |     +--| (96)
+         |  |     |        |  +--Kiaeria_inundata
+         |  |     |        +--| (100)
+         |  |     |           +--Kiaeria_robusta
+         |  |  +--| (33)
+         |  |  |  +--Oreas_martiana
+         |  +--| (49)
+         |     |  +--Symblepharis_elongata
+         |     +--| (100)
+         |        |  +--Symblepharis_sinensis
+         |        +--| (95)
+         |           +--Symblepharis_vaginata
+      +--| (56)
+      |  |        +--Brideliella_lindigii
+      |  |     +--| (85)
+      |  |     |  |  +--Brideliella_wahlenbergii
+      |  |     |  +--| (67)
+      |  |     |     +--Brideliella_demetrii
+      |  |  +--| (51)
+      |  |  |  +--Ripariella_riparia
+      |  +--| (44)
+      |     +--Symblepharis_dendrophila
+   +--| (84)
+   |  |        +--Rhabdoweisia_crispata
+   |  |     +--| (99)
+   |  |     |  +--Rhabdoweisia_crenulata
+   |  |  +--| (100)
+   |  |  |  +--Rhabdoweisia_fugax
+   |  +--| (98)
+   |     |  +--Camptodontium_cryptodon
+   |     +--| (100)
+   |        |  +--Dicranoweisia_africana
+   |        +--| (100)
+   |           +--Dicranoweisia_cirrata
++--| (72)
+|  |     +--Pleuridium_pallidum
+|  |  +--| (93)
+|  |  |  +-----------------------------Syrrhopodon_banksii
+|  +--| (87)
+|     +-----Dicranum_scoparium
+|
++-----------------------------------------------------------Syntrichia_ruralis
+|
++---Amphidium_lapponicum
+
+
+Consensus tree in newick format: 
+
+(((((((Arctoa_fulvella:0.0025645721,Kiaeria_lewinskyae:0.0028047344)98:0.0014589467,(((((Arctoa_glacialis:0.0038502732,Eucamptodon_perichaetialis:0.0113630384)98:0.0023663456,((((Cynodontium_laxifolium:0.0000024983,Cynodontium_serrulatum:0.0000022499)100:0.0038370526,(Cynodontium_erosum:0.0026142099,Cynodontium_hydrogonioides:0.0000027506)100:0.0052786218)97:0.0020801377,(Cynodontium_bruntonii:0.0057143163,((Cynodontium_fallax:0.0000024532,Cynodontium_gracilescens:0.0018207434)99:0.0028081537,Cynodontium_peruvianum:0.0000024980)65:0.0023741159)67:0.0011575882)74:0.0012464009,(Cynodontium_strumiferum:0.0033016509,(Cynodontium_asperifolium:0.0041816239,Cynodontium_tenellum:0.0015886134)91:0.0040653102)65:0.0009287528)82:0.0012518833)58:0.0005730575,Cynodontium_jenneri:0.0107635695)49:0.0007152080,((Arctoa_anderssonii:0.0029316426,Arctoa_hyperborea:0.0018940253)98:0.0037311551,(((Arctoa_blyttii:0.0000025017,Cynodontium_suecicum:0.0051127175)99:0.0031210384,Arctoa_starkei:0.0044373573)98:0.0040655628,Arctoa_pumila:0.0020456646)47:0.0000025520)51:0.0000020783)59:0.0023644333,Notocynodontium_parvulum:0.0113791838)42:0.0020276049)56:0.0027801375,(((((Cnestrum_alpestre:0.0084088070,(Cnestrum_glaucescens:0.0069622570,Cnestrum_schisti:0.0060485059)91:0.0011265945)54:0.0004865002,(Symblepharis_crispifolia:0.0159793150,Symblepharis_raui:0.0022837199)100:0.0077775403)49:0.0003249489,(((((Glyphomitrium_daviesii:0.0048363875,Jonesiobryum_cerradense:0.0413336621)51:0.0005998307,((Glyphomitrium_crispifolium:0.0000027668,Glyphomitrium_humillimum:0.0021746844)100:0.0159246959,Glyphomitrium_acuminatum:0.0000024532)39:0.0000029259)53:0.0014661721,Glyphomitrium_minutissimum:0.0329373718)48:0.0036264642,(Oncophorus_integerrimus:0.0045212314,Oncophorus_virens:0.0004325365)99:0.0126020545)35:0.0011045984,(Kiaeria_falcata:0.0027772413,(Kiaeria_inundata:0.0025659219,Kiaeria_robusta:0.0013212777)100:0.0075094870)96:0.0035847144)36:0.0008348712)17:0.0004807415,Oreas_martiana:0.0050698974)33:0.0003190620,(Symblepharis_elongata:0.0009557799,(Symblepharis_sinensis:0.0015495354,Symblepharis_vaginata:0.0056566499)95:0.0014267545)100:0.0085063779)49:0.0019816848)41:0.0017304143,(((Brideliella_lindigii:0.0072032390,(Brideliella_wahlenbergii:0.0076729957,Brideliella_demetrii:0.0107910195)67:0.0008375768)85:0.0039731589,Ripariella_riparia:0.0167589093)51:0.0005174416,Symblepharis_dendrophila:0.0178726108)44:0.0000025248)56:0.0029315826,(((Rhabdoweisia_crispata:0.0037501624,Rhabdoweisia_crenulata:0.0080616697)99:0.0015710800,Rhabdoweisia_fugax:0.0108388938)100:0.0107948727,(Camptodontium_cryptodon:0.0054015978,(Dicranoweisia_africana:0.0005192533,Dicranoweisia_cirrata:0.0017811545)100:0.0063115644)100:0.0122502710)98:0.0033375466)84:0.0058196461,((Pleuridium_pallidum:0.0155380365,Syrrhopodon_banksii:0.2110143334)93:0.0025519461,Dicranum_scoparium:0.0479731798)87:0.0031808036)72:0.0030720176,Syntrichia_ruralis:0.4194409789,Amphidium_lapponicum:0.0291729005);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 00:32:36 2027
+Total CPU time used: 94.916143 seconds (0h:1m:34s)
+Total wall-clock time used: 96.75500679 seconds (0h:1m:36s)
+

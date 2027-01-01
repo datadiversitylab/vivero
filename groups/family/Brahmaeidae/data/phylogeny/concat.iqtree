@@ -1,0 +1,219 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 18 taxa with 3 partitions and 3882 total sites (48.2612% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	8	2929	613	514	1814	1814	CAD.fasta
+   2	DNA	18	550	164	108	392	392	COI.fasta
+   3	DNA	7	403	131	82	240	240	WG.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2+F+I:CAD.fasta,GTR+F+I+G4:COI.fasta,TN+F+G4:WG.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2+F+I         -11009.754   22035.507 + 3.01e-314   22035.557 + 3.23e-314   22083.367 + 1.48e-323
+   2  GTR+F+I+G4        -2515.976    5053.953 + 3.01e-314    5054.443 + 3.23e-314    5101.362 + 1.48e-323
+   3  TN+F+G4           -1761.381    3536.762 + 3.01e-314    3537.045 + 3.23e-314    3564.754 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F+I       1.0272  TIM2{3.21948,8.01592,14.8084}+F{0.329665,0.17178,0.212371,0.286183}+I{0.553157}
+   2  GTR+F+I+G4     0.7127  GTR{5.55441,16.3107,26.9315,0.97434,83.8157}+F{0.322128,0.16756,0.170654,0.339658}+I{0.484915}+G4{0.529258}
+   3  TN+F+G4        1.1942  TN{3.01124,8.59804}+F{0.216161,0.273408,0.317426,0.193005}+G4{0.310854}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -15287.3048 (s.e. 200.8182)
+Unconstrained log-likelihood (without tree): -16022.3846
+Number of free parameters (#branches + #model parameters): 58
+Akaike information criterion (AIC) score: 30690.6096
+Corrected Akaike information criterion (AICc) score: 30692.3998
+Bayesian information criterion (BIC) score: 31053.9277
+
+Marginal log-likelihood of the tree: -16482.4409
+Marginal Akaike information criterion (mAIC) score: 33080.8819
+
+Total tree length (sum of branch lengths): 1.5940
+Sum of internal branch lengths: 0.4351 (27.2983% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Manduca_sexta' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                           +--Brahmaea_certhia
+                                +----------| (95)
+                                |          |  +--Brahmaea_tancrei
+                                |          +--| (93)
+                                |             +----------Brahmaea_christophi
+                         +------| (49)
+                         |      |         +------Lemonia_dumi
+                         |      |      +--| (82)
+                         |      |      |  |          +--Lemonia_balcanica
+                         |      |      |  |       +--| (87)
+                         |      |      |  |       |  +--Lemonia_ballioni
+                         |      |      |  |    +--| (84)
+                         |      |      |  |    |  |  +----Lemonia_strigata
+                         |      |      |  |    |  +--| (93)
+                         |      |      |  |    |     +----Lemonia_taraxaci
+                         |      |      |  +----| (96)
+                         |      |      |       +---------Lemonia_philopalus
+                         |      +------| (96)
+                         |             +---------------Sabalia_picarina
+                    +----| (51)
+                    |    |            +--------------Dactyloceras_neumayeri
+                    |    +------------| (99)
+                    |                 +-----------Dactyloceras_lucina
+      +-------------| (96)
+      |             |                    +---Brahmaea_hearseyi
+      |             |         +----------| (98)
+      |             |         |          +--Brahmaea_loeffleri
+      |             +---------| (96)
+      |                       +---------------Brahmaea_wallichii
++-----| (47)
+|     +----------------------------------------------------Apatelodes_torrefacta
+|
++---------------------------------------------------------Axia_margarita
+|
++-----------------------------------------------Manduca_sexta
+
+Tree in newick format:
+
+((((((Brahmaea_certhia:0.0156601267,(Brahmaea_tancrei:0.0046079829,Brahmaea_christophi:0.0499023267)93:0.0101822082)95:0.0501048261,((Lemonia_dumi:0.0321033394,(((Lemonia_balcanica:0.0059391935,Lemonia_ballioni:0.0137207064)87:0.0081999632,(Lemonia_strigata:0.0209679269,Lemonia_taraxaci:0.0219076041)93:0.0087871777)84:0.0092495604,Lemonia_philopalus:0.0441455703)96:0.0224387130)82:0.0093744184,Sabalia_picarina:0.0678628542)96:0.0307703135)49:0.0302430684,(Dactyloceras_neumayeri:0.0661351824,Dactyloceras_lucina:0.0511692373)99:0.0580446499)51:0.0218064622,((Brahmaea_hearseyi:0.0167649349,Brahmaea_loeffleri:0.0041508488)98:0.0480981767,Brahmaea_wallichii:0.0685359004)96:0.0425312563)96:0.0590695475,Apatelodes_torrefacta:0.2245843614)47:0.0262337220,Axia_margarita:0.2458912976,Manduca_sexta:0.2048137982);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -15287.304796
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                           +--Brahmaea_certhia
+                                +----------| (95)
+                                |          |  +--Brahmaea_tancrei
+                                |          +--| (93)
+                                |             +----------Brahmaea_christophi
+                         +------| (49)
+                         |      |         +------Lemonia_dumi
+                         |      |      +--| (82)
+                         |      |      |  |          +--Lemonia_balcanica
+                         |      |      |  |       +--| (87)
+                         |      |      |  |       |  +--Lemonia_ballioni
+                         |      |      |  |    +--| (84)
+                         |      |      |  |    |  |  +----Lemonia_strigata
+                         |      |      |  |    |  +--| (93)
+                         |      |      |  |    |     +----Lemonia_taraxaci
+                         |      |      |  +----| (96)
+                         |      |      |       +---------Lemonia_philopalus
+                         |      +------| (96)
+                         |             +---------------Sabalia_picarina
+                    +----| (51)
+                    |    |            +--------------Dactyloceras_neumayeri
+                    |    +------------| (99)
+                    |                 +-----------Dactyloceras_lucina
+      +-------------| (96)
+      |             |                    +---Brahmaea_hearseyi
+      |             |         +----------| (98)
+      |             |         |          +--Brahmaea_loeffleri
+      |             +---------| (96)
+      |                       +---------------Brahmaea_wallichii
++-----| (47)
+|     +----------------------------------------------------Apatelodes_torrefacta
+|
++---------------------------------------------------------Axia_margarita
+|
++-----------------------------------------------Manduca_sexta
+
+
+Consensus tree in newick format: 
+
+((((((Brahmaea_certhia:0.0156775028,(Brahmaea_tancrei:0.0046008395,Brahmaea_christophi:0.0499313573)93:0.0101841984)95:0.0500833474,((Lemonia_dumi:0.0320227805,(((Lemonia_balcanica:0.0059435161,Lemonia_ballioni:0.0137278011)87:0.0082050582,(Lemonia_strigata:0.0209768484,Lemonia_taraxaci:0.0219213122)93:0.0087822779)84:0.0092397854,Lemonia_philopalus:0.0441734883)96:0.0224749351)82:0.0093762737,Sabalia_picarina:0.0678830947)96:0.0308177655)49:0.0302244980,(Dactyloceras_neumayeri:0.0661636500,Dactyloceras_lucina:0.0511854590)99:0.0580075539)51:0.0217026421,((Brahmaea_hearseyi:0.0167608554,Brahmaea_loeffleri:0.0041517433)98:0.0480838500,Brahmaea_wallichii:0.0685568693)96:0.0425703406)96:0.0591595438,Apatelodes_torrefacta:0.2245895806)47:0.0262227109,Axia_margarita:0.2458865227,Manduca_sexta:0.2048224381);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 17:39:44 2026
+Total CPU time used: 7.205252 seconds (0h:0m:7s)
+Total wall-clock time used: 7.344211817 seconds (0h:0m:7s)
+

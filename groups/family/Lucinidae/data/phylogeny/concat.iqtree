@@ -1,0 +1,638 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 122 taxa with 3 partitions and 3410 total sites (23.114% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	92	1688	487	366	1175	1175	18S.fasta
+   2	DNA	90	1367	700	454	699	699	28S.fasta
+   3	DNA	117	355	313	266	29	29	CYTB.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TN+R3:18S.fasta,TIM3+F+R4:28S.fasta,TVM+F+I+G4:CYTB.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TN+R3             -8938.759   17891.518 + 3.01e-314   17891.585 + 3.23e-314   17929.538 + 1.48e-323
+   2  TIM3+F+R4        -13718.073   27462.146 + 3.01e-314   27462.415 + 3.23e-314   27530.011 + 1.48e-323
+   3  TVM+F+I+G4       -20586.549   41193.099 + 3.01e-314   41193.738 + 3.23e-314   41231.820 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TN+F+R3        0.0648  TN{1.74873,3.43459}+F{0.253607,0.225661,0.270522,0.25021}+R3{0.788501,0.18176,0.19768,3.37038,0.0138189,13.7801}
+   2  TIM3+F+R4      0.1661  TIM3{0.774943,1.43338,4.2459}+F{0.240258,0.251022,0.311982,0.196738}+R4{0.574465,0.0616714,0.231556,0.823016,0.162854,3.04073,0.031125,8.95753}
+   3  TVM+F+I+G4     8.6579  TVM{1.99974,18.3627,1.77086,2.57236}+F{0.216202,0.141167,0.229362,0.413269}+I{0.0521906}+G4{0.358911}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -43139.4495 (s.e. 1330.9273)
+Unconstrained log-likelihood (without tree): -16750.4058
+Number of free parameters (#branches + #model parameters): 273
+Akaike information criterion (AIC) score: 86824.8990
+Corrected Akaike information criterion (AICc) score: 86872.6044
+Bayesian information criterion (BIC) score: 88499.6087
+
+Marginal log-likelihood of the tree: -45653.9143
+Marginal Akaike information criterion (mAIC) score: 91853.8286
+
+Total tree length (sum of branch lengths): 21.3398
+Sum of internal branch lengths: 5.9223 (27.7525% of tree length)
+
+WARNING: 3 near-zero internal branches (<0.0003) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Mytilus_galloprovincialis' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                +--Anodontia_alba
+             +--| (99)
+             |  |           +--Callucina_winckworthi
+             |  |        +--| (100)
+             |  |        |  +--Gonimyrtea_celata
+             |  |     +--| (98)
+             |  |     |  +--Leucosphaera_diaphana
+             |  |  +--| (85)
+             |  |  |  |  +--Pseudolucinisca_lacteola
+             |  |  |  +--| (99)
+             |  |  |     +--Pseudolucinisca_kantori
+             |  +--| (68)
+             |     |        +--Dulcina_karubari
+             |     |     +--| (92)
+             |     |     |  +--Dulcina_madagascariensis
+             |     |  +--| (96)
+             |     |  |  |  +--Ustalucina_ferruginea
+             |     |  |  +--| (100)
+             |     |  |     +--Gonimyrtea_concinna
+             |     +--| (99)
+             |        |     +--Myrtina_porcata
+             |        |  +--| (79)
+             |        |  |  +--Myrtina_reflexa
+             |        +--| (100)
+             |           +--Myrtina_pristiphora
+          +--| (90)
+          |  |                          +--Cavatidens_bullula
+          |  |               +----------| (98)
+          |  |               |          +-------Cavatidens_omissa
+          |  |          +----| (100)
+          |  |          |    |     +--Pegophysema_philippiana
+          |  |          |    |  +--| (79)
+          |  |          |    |  |  +--Afrophysema_eutornus
+          |  |          |    +--| (93)
+          |  |          |       +--Pegophysema_bialata
+          |  |     +----| (100)
+          |  |     |    +----------------------------------------Cryptophysema_vesicula
+          |  +-----| (100)
+          |        |  +---------------Euanodontia_ovum
+          |        +--| (100)
+          |           +--Loripinus_fragilis
+       +--| (45)
+       |  |           +--Elliptiolucina_ingens
+       |  |        +--| (85)
+       |  |        |  |  +--Gloverina_rectangularis
+       |  |        |  +--| (72)
+       |  |        |     |  +----------Notomyrtea_botanica
+       |  |        |     +--| (72)
+       |  |        |        |  +--Notomyrtea_vincentia
+       |  |        |        +--| (83)
+       |  |        |           +--Solelucina_koumacia
+       |  |     +--| (85)
+       |  |     |  +--Myrtea_spinifera
+       |  |  +--| (100)
+       |  |  |  |     +--Myrtea_flabelliformis
+       |  |  |  |  +--| (100)
+       |  |  |  |  |  +--Rostrilucina_garuda
+       |  |  |  +--| (94)
+       |  |  |     +--Taylorina_solomonensis
+       |  +--| (51)
+       |     +--Fimbria_fimbriata
+    +--| (51)
+    |  +----Monitilora_ramsayi
++---| (100)
+|   |                                +--Austriella_corrugata
+|   |                             +--| (100)
+|   |                             |  |     +--Indoaustriella_dalli
+|   |                             |  |  +--| (100)
+|   |                             |  |  |  +--Indoaustriella_scarlatoi
+|   |                             |  +--| (100)
+|   |                             |     |  +--Indoaustriella_lamprelli
+|   |                             |     +--| (100)
+|   |                             |        +--Indoaustriella_plicifera
+|   |                          +--| (78)
+|   |                          |  |        +--Cardiolucina_australopilula
+|   |                          |  |     +--| (95)
+|   |                          |  |     |  +--Cardiolucina_quadrata
+|   |                          |  |  +--| (99)
+|   |                          |  |  |  |  +--Cardiolucina_macassari
+|   |                          |  |  |  +--| (100)
+|   |                          |  |  |     +--Cardiolucina_semperiana
+|   |                          |  +--| (99)
+|   |                          |     |  +--Cardiolucina_pisiformis
+|   |                          |     +--| (99)
+|   |                          |        +--Cardiolucina_siquijorensis
+|   |                       +**| (28)
+|   |                       |  +--Rasta_lamyi
+|   |                    +--| (56)
+|   |                    |  +--Myrtea_tanimbarensis
+|   |                 +--| (87)
+|   |                 |  |                 +--Bretskya_scapula
+|   |                 |  |              +--| (96)
+|   |                 |  |              |  +--Jallenia_inanis
+|   |                 |  |           +--| (84)
+|   |                 |  |           |  |     +--Parvilucina_crenella
+|   |                 |  |           |  |  +--| (100)
+|   |                 |  |           |  |  |  +--Parvilucina_pectinella
+|   |                 |  |           |  +--| (95)
+|   |                 |  |           |     +--Ferrocina_garciai
+|   |                 |  |        +--| (55)
+|   |                 |  |        |  |     +--Bathyaustriella_thionipta
+|   |                 |  |        |  |  +--| (77)
+|   |                 |  |        |  |  |  +--Parvilucina_tenuisculpta
+|   |                 |  |        |  +--| (72)
+|   |                 |  |        |     +--Liralucina_sperabilis
+|   |                 |  |     +--| (52)
+|   |                 |  |     |  +--Guyanella_clenchi
+|   |                 |  |  +--| (89)
+|   |                 |  |  |  +--Ferrocina_multiradiata
+|   |                 |  +--| (72)
+|   |                 |     +--Notocina_falklandica
+|   |              +--| (81)
+|   |              |  +--Divaricella_irpex
+|   |           +--| (100)
+|   |           |  |                 +--Chavania_striata
+|   |           |  |              +--| (100)
+|   |           |  |              |  +--Wallucina_assimilis
+|   |           |  |           +--| (96)
+|   |           |  |           |  +--Wallucina_fijiensis
+|   |           |  |        +--| (86)
+|   |           |  |        |  |     +--Loripes_clausus
+|   |           |  |        |  |  +--| (50)
+|   |           |  |        |  |  |  +--Loripes_orbiculatus
+|   |           |  |        |  +--| (99)
+|   |           |  |        |     +--Lucinella_divaricata
+|   |           |  |     +--| (99)
+|   |           |  |     |  |  +--Pillucina_australis
+|   |           |  |     |  +--| (100)
+|   |           |  |     |     |  +--Pillucina_pisidium
+|   |           |  |     |     +--| (100)
+|   |           |  |     |        +--Pillucina_pacifica
+|   |           |  |  +--| (100)
+|   |           |  |  |  |     +--Rugalucina_munda
+|   |           |  |  |  |  +--| (99)
+|   |           |  |  |  |  |  +--Rugalucina_angela
+|   |           |  |  |  +--| (100)
+|   |           |  |  |     +--Rugalucina_vietnamica
+|   |           |  +--| (98)
+|   |           |     +--Stewartia_floridana
+|   |        +--| (77)
+|   |        |  |     +--Clathrolucina_costata
+|   |        |  |  +--| (93)
+|   |        |  |  |  |  +--Radiolucina_amianta
+|   |        |  |  |  +--| (99)
+|   |        |  |  |     +--Radiolucina_cancellaris
+|   |        |  +--| (100)
+|   |        |     |     +--Lucinisca_centrifuga
+|   |        |     |  +--| (100)
+|   |        |     |  |  +--Lucinisca_nassula
+|   |        |     +--| (94)
+|   |        |        |  +--Lucinisca_fenestrata
+|   |        |        +--| (93)
+|   |        |           +--Lucinisca_muricata
+|   |     +--| (83)
+|   |     |  |              +--Cavilinga_blanda
+|   |     |  |           +--| (47)
+|   |     |  |           |  |  +--Discolucina_virginea
+|   |     |  |           |  +--| (100)
+|   |     |  |           |     +--Lepidolucina_venusta
+|   |     |  |        +--| (45)
+|   |     |  |        |  |  +--Lucina_pensylvanica
+|   |     |  |        |  +--| (100)
+|   |     |  |        |     +**Lucina_aurantia
+|   |     |  |     +**| (34)
+|   |     |  |     |  |  +--Lucina_adansoni
+|   |     |  |     |  +--| (51)
+|   |     |  |     |     +--Divalinga_arabica
+|   |     |  |  +--| (57)
+|   |     |  |  |  |  +--Semelilucina_semeliformis
+|   |     |  |  |  +--| (95)
+|   |     |  |  |     +--Falsolucinoma_leloeuffi
+|   |     |  +--| (51)
+|   |     |     |  +--Divalinga_bardwelli
+|   |     |     +--| (64)
+|   |     |        |  +--Divalinga_quadrisulcata
+|   |     |        +--| (57)
+|   |     |           |  +--Divalinga_weberi
+|   |     |           +**| (35)
+|   |     |              +----------------Phacoides_pectinatus
+|   |  +--| (90)
+|   |  |  |  +--Easmithia_desiderata
+|   |  |  +--| (87)
+|   |  |     +--Funafutia_levukana
+|   +--| (90)
+|      |              +--Callucina_chiquita
+|      |           +--| (96)
+|      |           |  |  +--Ctena_imbricatula
+|      |           |  +--| (100)
+|      |           |     |  +--Ctena_mexicana
+|      |           |     +--| (100)
+|      |           |        +--Radiolucina_jessicae
+|      |        +--| (99)
+|      |        |  +--Ctena_orbiculata
+|      |     +--| (100)
+|      |     |  |              +--Ctena_bella
+|      |     |  |           +--| (100)
+|      |     |  |           |  +--Ctena_divergens
+|      |     |  |        +--| (96)
+|      |     |  |        |  +--Ctena_delicatula
+|      |     |  |     +--| (96)
+|      |     |  |     |  +--Ctena_tatei
+|      |     |  |  +--| (94)
+|      |     |  |  |  |  +--Epicodakia_pectinata
+|      |     |  |  |  +--| (100)
+|      |     |  |  |     +--Epicodakia_sweeti
+|      |     |  +--| (97)
+|      |     |     |     +--Ctena_decussata
+|      |     |     |  +--| (100)
+|      |     |     |  |  +--Ctena_eburnea
+|      |     |     +--| (91)
+|      |     |        +--Epicodakia_minuata
+|      |  +--| (90)
+|      |  |  |           +--Codakia_interrupta
+|      |  |  |        +--| (100)
+|      |  |  |        |  +--Codakia_paytenorum
+|      |  |  |     +--| (72)
+|      |  |  |     |  +--Codakia_tigerina
+|      |  |  |  +--| (97)
+|      |  |  |  |  +--Codakia_rugifera
+|      |  |  +--| (100)
+|      |  |     |  +--Codakia_orbicularis
+|      |  |     +--| (99)
+|      |  |        +--Codakia_distinguenda
+|      +--| (100)
+|         |        +--Lucinoma_aequizonatum
+|         |     +--| (97)
+|         |     |  |     +--Lucinoma_kastoroae
+|         |     |  |  +--| (98)
+|         |     |  |  |  +--Lucinoma_myriamae
+|         |     |  +--| (97)
+|         |     |     +--Lucinoma_capense
+|         |  +--| (94)
+|         |  |  +--Lucinoma_annulatum
+|         +--| (100)
+|            |  +--Lucinoma_boreale
+|            +--| (94)
+|               |  +**Lucinoma_kazani
+|               +--| (100)
+|                  +**Lucinoma_asapheus
+|
++----Thyasira_polygona
+|
++-----------------Mytilus_galloprovincialis
+
+Tree in newick format:
+
+((((((Anodontia_alba:0.1316990576,((((Callucina_winckworthi:0.0643281241,Gonimyrtea_celata:0.1323405624)100:0.1037132098,Leucosphaera_diaphana:0.2316953794)98:0.0542816261,(Pseudolucinisca_lacteola:0.0132451433,Pseudolucinisca_kantori:0.0547541097)99:0.0311299065)85:0.0169576357,(((Dulcina_karubari:0.0224270462,Dulcina_madagascariensis:0.0095345223)92:0.0110478223,(Ustalucina_ferruginea:0.0208971174,Gonimyrtea_concinna:0.0330524828)100:0.0179482410)96:0.0126456865,((Myrtina_porcata:0.0132065414,Myrtina_reflexa:0.0194631342)79:0.0045595940,Myrtina_pristiphora:0.0294657661)100:0.0322004009)99:0.0087778704)68:0.0093392009)99:0.0598984161,((((Cavatidens_bullula:0.1964246422,Cavatidens_omissa:0.6628742817)98:0.8919958667,((Pegophysema_philippiana:0.0958493255,Afrophysema_eutornus:0.0203347852)79:0.0695920878,Pegophysema_bialata:0.0040534029)93:0.1188225393)100:0.4545185979,Cryptophysema_vesicula:3.3647569530)100:0.4387986205,(Euanodontia_ovum:1.3141935245,Loripinus_fragilis:0.3093828640)100:0.2087332453)100:0.5613276767)90:0.0609420086,((((Elliptiolucina_ingens:0.0817228424,(Gloverina_rectangularis:0.0633874068,(Notomyrtea_botanica:0.9289474281,(Notomyrtea_vincentia:0.0062437964,Solelucina_koumacia:0.2725773041)83:0.0516256608)72:0.0203060150)72:0.0139352858)85:0.0517725484,Myrtea_spinifera:0.0987941178)85:0.2430146222,((Myrtea_flabelliformis:0.0729975941,Rostrilucina_garuda:0.1147251174)100:0.0449902118,Taylorina_solomonensis:0.0995324825)94:0.0474521574)100:0.2182474431,Fimbria_fimbriata:0.1985169782)51:0.0185800583)45:0.0314569028,Monitilora_ramsayi:0.4445276771)51:0.0144638901,(((((((((((Austriella_corrugata:0.0276977771,((Indoaustriella_dalli:0.0015156272,Indoaustriella_scarlatoi:0.0032697101)100:0.0154948096,(Indoaustriella_lamprelli:0.0080706574,Indoaustriella_plicifera:0.0094907149)100:0.0056134269)100:0.0208227534)100:0.0392159661,(((Cardiolucina_australopilula:0.0361416562,Cardiolucina_quadrata:0.0410514520)95:0.0054516904,(Cardiolucina_macassari:0.0060054714,Cardiolucina_semperiana:0.0161422073)100:0.0322645948)99:0.0094100199,(Cardiolucina_pisiformis:0.0725331234,Cardiolucina_siquijorensis:0.0424867642)99:0.0171577110)99:0.0272236843)78:0.0078620367,Rasta_lamyi:0.0567398633)28:0.0000026930,Myrtea_tanimbarensis:0.0707801646)56:0.0040120548,((((((Bretskya_scapula:0.0342717372,Jallenia_inanis:0.0356245982)96:0.0129047258,((Parvilucina_crenella:0.0134271715,Parvilucina_pectinella:0.0191604118)100:0.0292566487,Ferrocina_garciai:0.0437585180)95:0.0184530506)84:0.0044686857,((Bathyaustriella_thionipta:0.0631326872,Parvilucina_tenuisculpta:0.0514365267)77:0.0106192750,Liralucina_sperabilis:0.0746150169)72:0.0081131219)55:0.0022788003,Guyanella_clenchi:0.0087796396)52:0.0017967278,Ferrocina_multiradiata:0.0659625012)89:0.0155768292,Notocina_falklandica:0.2195350390)72:0.0069170855)87:0.0085446516,Divaricella_irpex:0.0472117996)81:0.0024771300,((((((Chavania_striata:0.0273134009,Wallucina_assimilis:0.0198753529)100:0.0298220577,Wallucina_fijiensis:0.0295248521)96:0.0115296261,((Loripes_clausus:0.0596712688,Loripes_orbiculatus:0.0313476332)50:0.0048352431,Lucinella_divaricata:0.0334759280)99:0.0190663499)86:0.0099027324,(Pillucina_australis:0.0380541677,(Pillucina_pisidium:0.0068357477,Pillucina_pacifica:0.0179095415)100:0.0232477269)100:0.0277574544)99:0.0154495177,((Rugalucina_munda:0.0123609332,Rugalucina_angela:0.0116767428)99:0.0039265270,Rugalucina_vietnamica:0.0270531093)100:0.0336001467)100:0.0170941615,Stewartia_floridana:0.0529725897)98:0.0127725108)100:0.0230572095,((Clathrolucina_costata:0.0196305635,(Radiolucina_amianta:0.0127581157,Radiolucina_cancellaris:0.0112215579)99:0.0017831151)93:0.0077032057,((Lucinisca_centrifuga:0.0057187326,Lucinisca_nassula:0.0158481079)100:0.0105970524,(Lucinisca_fenestrata:0.0117440346,Lucinisca_muricata:0.0212326811)93:0.0063950432)94:0.0041315936)100:0.0450586772)77:0.0063506625,(((((Cavilinga_blanda:0.0286100583,(Discolucina_virginea:0.0177199021,Lepidolucina_venusta:0.0370499228)100:0.0264678226)47:0.0061809089,(Lucina_pensylvanica:0.0077777493,Lucina_aurantia:0.0000024040)100:0.0379067786)45:0.0088318927,(Lucina_adansoni:0.0080421676,Divalinga_arabica:0.0759129028)51:0.0067191132)34:0.0000020000,(Semelilucina_semeliformis:0.0595140811,Falsolucinoma_leloeuffi:0.1005143773)95:0.0371735659)57:0.0083077558,(Divalinga_bardwelli:0.0368277028,(Divalinga_quadrisulcata:0.0207900414,(Divalinga_weberi:0.0242210338,Phacoides_pectinatus:1.4209707048)35:0.0000021307)57:0.0059939454)64:0.0241694782)51:0.0074545678)83:0.0177638068,(Easmithia_desiderata:0.0587099677,Funafutia_levukana:0.2054325244)87:0.0104265393)90:0.0941938726,(((((Callucina_chiquita:0.0289428808,(Ctena_imbricatula:0.0027626466,(Ctena_mexicana:0.0015757955,Radiolucina_jessicae:0.0027554037)100:0.0022289763)100:0.0269104000)96:0.0091599091,Ctena_orbiculata:0.0332764609)99:0.0066300454,(((((Ctena_bella:0.0111942220,Ctena_divergens:0.0345295860)100:0.0190686225,Ctena_delicatula:0.0502427847)96:0.0209589220,Ctena_tatei:0.0262548602)96:0.0127393456,(Epicodakia_pectinata:0.0452277611,Epicodakia_sweeti:0.0464317089)100:0.1021506612)94:0.0121952665,((Ctena_decussata:0.0114788744,Ctena_eburnea:0.0102631312)100:0.0353853249,Epicodakia_minuata:0.1437631295)91:0.0105536042)97:0.0060625680)100:0.0882851457,((((Codakia_interrupta:0.0191292215,Codakia_paytenorum:0.0109745798)100:0.0307130157,Codakia_tigerina:0.0118617736)72:0.0088878048,Codakia_rugifera:0.0711456355)97:0.0298537113,(Codakia_orbicularis:0.0227116709,Codakia_distinguenda:0.0244933582)99:0.0252930183)100:0.0759034280)90:0.0147282195,(((Lucinoma_aequizonatum:0.0059081595,((Lucinoma_kastoroae:0.0127265797,Lucinoma_myriamae:0.0063197189)98:0.0015665118,Lucinoma_capense:0.0061283632)97:0.0044440234)97:0.0007470230,Lucinoma_annulatum:0.0124895076)94:0.0022544248,(Lucinoma_boreale:0.0116262951,(Lucinoma_kazani:0.0000010003,Lucinoma_asapheus:0.0000010003)100:0.0072284217)94:0.0050083030)100:0.0598668331)100:0.0747489799)90:0.0547535441)100:0.3465327076,Thyasira_polygona:0.4673491537,Mytilus_galloprovincialis:1.5155562237);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -43139.515049
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                +--Anodontia_alba
+             +--| (99)
+             |  |           +--Callucina_winckworthi
+             |  |        +--| (100)
+             |  |        |  +--Gonimyrtea_celata
+             |  |     +--| (98)
+             |  |     |  +--Leucosphaera_diaphana
+             |  |  +--| (85)
+             |  |  |  |  +--Pseudolucinisca_lacteola
+             |  |  |  +--| (99)
+             |  |  |     +--Pseudolucinisca_kantori
+             |  +--| (68)
+             |     |        +--Dulcina_karubari
+             |     |     +--| (92)
+             |     |     |  +--Dulcina_madagascariensis
+             |     |  +--| (96)
+             |     |  |  |  +--Ustalucina_ferruginea
+             |     |  |  +--| (100)
+             |     |  |     +--Gonimyrtea_concinna
+             |     +--| (99)
+             |        |     +--Myrtina_porcata
+             |        |  +--| (79)
+             |        |  |  +--Myrtina_reflexa
+             |        +--| (100)
+             |           +--Myrtina_pristiphora
+          +--| (90)
+          |  |                          +--Cavatidens_bullula
+          |  |               +----------| (98)
+          |  |               |          +-------Cavatidens_omissa
+          |  |          +----| (100)
+          |  |          |    |     +--Pegophysema_philippiana
+          |  |          |    |  +--| (79)
+          |  |          |    |  |  +--Afrophysema_eutornus
+          |  |          |    +--| (93)
+          |  |          |       +--Pegophysema_bialata
+          |  |     +----| (100)
+          |  |     |    +----------------------------------------Cryptophysema_vesicula
+          |  +-----| (100)
+          |        |  +---------------Euanodontia_ovum
+          |        +--| (100)
+          |           +--Loripinus_fragilis
+       +--| (45)
+       |  |           +--Elliptiolucina_ingens
+       |  |        +--| (85)
+       |  |        |  |  +--Gloverina_rectangularis
+       |  |        |  +--| (72)
+       |  |        |     |  +----------Notomyrtea_botanica
+       |  |        |     +--| (72)
+       |  |        |        |  +--Notomyrtea_vincentia
+       |  |        |        +--| (83)
+       |  |        |           +--Solelucina_koumacia
+       |  |     +--| (85)
+       |  |     |  +--Myrtea_spinifera
+       |  |  +--| (100)
+       |  |  |  |     +--Myrtea_flabelliformis
+       |  |  |  |  +--| (100)
+       |  |  |  |  |  +--Rostrilucina_garuda
+       |  |  |  +--| (94)
+       |  |  |     +--Taylorina_solomonensis
+       |  +--| (51)
+       |     +--Fimbria_fimbriata
+    +--| (51)
+    |  +----Monitilora_ramsayi
++---| (100)
+|   |                                +--Austriella_corrugata
+|   |                             +--| (100)
+|   |                             |  |     +--Indoaustriella_dalli
+|   |                             |  |  +--| (100)
+|   |                             |  |  |  +--Indoaustriella_scarlatoi
+|   |                             |  +--| (100)
+|   |                             |     |  +--Indoaustriella_lamprelli
+|   |                             |     +--| (100)
+|   |                             |        +--Indoaustriella_plicifera
+|   |                          +--| (78)
+|   |                          |  |        +--Cardiolucina_australopilula
+|   |                          |  |     +--| (95)
+|   |                          |  |     |  +--Cardiolucina_quadrata
+|   |                          |  |  +--| (99)
+|   |                          |  |  |  |  +--Cardiolucina_macassari
+|   |                          |  |  |  +--| (100)
+|   |                          |  |  |     +--Cardiolucina_semperiana
+|   |                          |  +--| (99)
+|   |                          |     |  +--Cardiolucina_pisiformis
+|   |                          |     +--| (99)
+|   |                          |        +--Cardiolucina_siquijorensis
+|   |                       +--| (29)
+|   |                       |  +--Myrtea_tanimbarensis
+|   |                    +--| (56)
+|   |                    |  +--Rasta_lamyi
+|   |                 +--| (87)
+|   |                 |  |                 +--Bretskya_scapula
+|   |                 |  |              +--| (96)
+|   |                 |  |              |  +--Jallenia_inanis
+|   |                 |  |           +--| (84)
+|   |                 |  |           |  |     +--Parvilucina_crenella
+|   |                 |  |           |  |  +--| (100)
+|   |                 |  |           |  |  |  +--Parvilucina_pectinella
+|   |                 |  |           |  +--| (95)
+|   |                 |  |           |     +--Ferrocina_garciai
+|   |                 |  |        +--| (55)
+|   |                 |  |        |  |     +--Bathyaustriella_thionipta
+|   |                 |  |        |  |  +--| (77)
+|   |                 |  |        |  |  |  +--Parvilucina_tenuisculpta
+|   |                 |  |        |  +--| (72)
+|   |                 |  |        |     +--Liralucina_sperabilis
+|   |                 |  |     +--| (52)
+|   |                 |  |     |  +--Guyanella_clenchi
+|   |                 |  |  +--| (89)
+|   |                 |  |  |  +--Ferrocina_multiradiata
+|   |                 |  +--| (72)
+|   |                 |     +--Notocina_falklandica
+|   |              +--| (81)
+|   |              |  +--Divaricella_irpex
+|   |           +--| (100)
+|   |           |  |                 +--Chavania_striata
+|   |           |  |              +--| (100)
+|   |           |  |              |  +--Wallucina_assimilis
+|   |           |  |           +--| (96)
+|   |           |  |           |  +--Wallucina_fijiensis
+|   |           |  |        +--| (86)
+|   |           |  |        |  |  +--Loripes_clausus
+|   |           |  |        |  +--| (99)
+|   |           |  |        |     |  +--Loripes_orbiculatus
+|   |           |  |        |     +--| (51)
+|   |           |  |        |        +--Lucinella_divaricata
+|   |           |  |     +--| (99)
+|   |           |  |     |  |  +--Pillucina_australis
+|   |           |  |     |  +--| (100)
+|   |           |  |     |     |  +--Pillucina_pisidium
+|   |           |  |     |     +--| (100)
+|   |           |  |     |        +--Pillucina_pacifica
+|   |           |  |  +--| (100)
+|   |           |  |  |  |     +--Rugalucina_munda
+|   |           |  |  |  |  +--| (99)
+|   |           |  |  |  |  |  +--Rugalucina_angela
+|   |           |  |  |  +--| (100)
+|   |           |  |  |     +--Rugalucina_vietnamica
+|   |           |  +--| (98)
+|   |           |     +--Stewartia_floridana
+|   |        +--| (77)
+|   |        |  |     +--Clathrolucina_costata
+|   |        |  |  +--| (93)
+|   |        |  |  |  |  +--Radiolucina_amianta
+|   |        |  |  |  +--| (99)
+|   |        |  |  |     +--Radiolucina_cancellaris
+|   |        |  +--| (100)
+|   |        |     |     +--Lucinisca_centrifuga
+|   |        |     |  +--| (100)
+|   |        |     |  |  +--Lucinisca_nassula
+|   |        |     +--| (94)
+|   |        |        |  +--Lucinisca_fenestrata
+|   |        |        +--| (93)
+|   |        |           +--Lucinisca_muricata
+|   |     +--| (83)
+|   |     |  |              +--Cavilinga_blanda
+|   |     |  |           +--| (47)
+|   |     |  |           |  |  +--Discolucina_virginea
+|   |     |  |           |  +--| (100)
+|   |     |  |           |     +--Lepidolucina_venusta
+|   |     |  |        +--| (45)
+|   |     |  |        |  |  +--Lucina_pensylvanica
+|   |     |  |        |  +--| (100)
+|   |     |  |        |     +--Lucina_aurantia
+|   |     |  |     +--| (34)
+|   |     |  |     |  |  +--Lucina_adansoni
+|   |     |  |     |  +--| (51)
+|   |     |  |     |     +--Divalinga_arabica
+|   |     |  |  +--| (57)
+|   |     |  |  |  |  +--Semelilucina_semeliformis
+|   |     |  |  |  +--| (95)
+|   |     |  |  |     +--Falsolucinoma_leloeuffi
+|   |     |  +--| (51)
+|   |     |     |  +--Divalinga_bardwelli
+|   |     |     +--| (64)
+|   |     |        |  +--Divalinga_quadrisulcata
+|   |     |        +--| (57)
+|   |     |           |  +--Divalinga_weberi
+|   |     |           +--| (35)
+|   |     |              +----------------Phacoides_pectinatus
+|   |  +--| (90)
+|   |  |  |  +--Easmithia_desiderata
+|   |  |  +--| (87)
+|   |  |     +--Funafutia_levukana
+|   +--| (90)
+|      |              +--Callucina_chiquita
+|      |           +--| (96)
+|      |           |  |  +--Ctena_imbricatula
+|      |           |  +--| (100)
+|      |           |     |  +--Ctena_mexicana
+|      |           |     +--| (100)
+|      |           |        +--Radiolucina_jessicae
+|      |        +--| (99)
+|      |        |  +--Ctena_orbiculata
+|      |     +--| (100)
+|      |     |  |              +--Ctena_bella
+|      |     |  |           +--| (100)
+|      |     |  |           |  +--Ctena_divergens
+|      |     |  |        +--| (96)
+|      |     |  |        |  +--Ctena_delicatula
+|      |     |  |     +--| (96)
+|      |     |  |     |  +--Ctena_tatei
+|      |     |  |  +--| (94)
+|      |     |  |  |  |  +--Epicodakia_pectinata
+|      |     |  |  |  +--| (100)
+|      |     |  |  |     +--Epicodakia_sweeti
+|      |     |  +--| (97)
+|      |     |     |     +--Ctena_decussata
+|      |     |     |  +--| (100)
+|      |     |     |  |  +--Ctena_eburnea
+|      |     |     +--| (91)
+|      |     |        +--Epicodakia_minuata
+|      |  +--| (90)
+|      |  |  |           +--Codakia_interrupta
+|      |  |  |        +--| (100)
+|      |  |  |        |  +--Codakia_paytenorum
+|      |  |  |     +--| (72)
+|      |  |  |     |  +--Codakia_tigerina
+|      |  |  |  +--| (97)
+|      |  |  |  |  +--Codakia_rugifera
+|      |  |  +--| (100)
+|      |  |     |  +--Codakia_orbicularis
+|      |  |     +--| (99)
+|      |  |        +--Codakia_distinguenda
+|      +--| (100)
+|         |        +--Lucinoma_aequizonatum
+|         |     +--| (97)
+|         |     |  |     +--Lucinoma_kastoroae
+|         |     |  |  +--| (98)
+|         |     |  |  |  +--Lucinoma_myriamae
+|         |     |  +--| (97)
+|         |     |     +--Lucinoma_capense
+|         |  +--| (94)
+|         |  |  +--Lucinoma_annulatum
+|         +--| (100)
+|            |  +--Lucinoma_boreale
+|            +--| (94)
+|               |  +--Lucinoma_kazani
+|               +--| (100)
+|                  +--Lucinoma_asapheus
+|
++----Thyasira_polygona
+|
++-----------------Mytilus_galloprovincialis
+
+
+Consensus tree in newick format: 
+
+((((((Anodontia_alba:0.1319614653,((((Callucina_winckworthi:0.0643078679,Gonimyrtea_celata:0.1327791991)100:0.1036226050,Leucosphaera_diaphana:0.2309894682)98:0.0551785040,(Pseudolucinisca_lacteola:0.0132740649,Pseudolucinisca_kantori:0.0549090568)99:0.0311772131)85:0.0169918695,(((Dulcina_karubari:0.0224103306,Dulcina_madagascariensis:0.0096403433)92:0.0110275223,(Ustalucina_ferruginea:0.0209456029,Gonimyrtea_concinna:0.0331492054)100:0.0179979171)96:0.0126489929,((Myrtina_porcata:0.0132376597,Myrtina_reflexa:0.0195056736)79:0.0045612681,Myrtina_pristiphora:0.0295264363)100:0.0322619649)99:0.0088162545)68:0.0093672074)99:0.0600384855,((((Cavatidens_bullula:0.1966561266,Cavatidens_omissa:0.6640021775)98:0.8928436417,((Pegophysema_philippiana:0.0970548278,Afrophysema_eutornus:0.0197038158)79:0.0703258586,Pegophysema_bialata:0.0044549949)93:0.1176439234)100:0.4542576191,Cryptophysema_vesicula:3.3675388817)100:0.4405211700,(Euanodontia_ovum:1.3163700010,Loripinus_fragilis:0.3101128199)100:0.2090780644)100:0.5623620348)90:0.0610234171,((((Elliptiolucina_ingens:0.0818342556,(Gloverina_rectangularis:0.0632968117,(Notomyrtea_botanica:0.9304628090,(Notomyrtea_vincentia:0.0070602192,Solelucina_koumacia:0.2724633931)83:0.0508847504)72:0.0203585545)72:0.0139691246)85:0.0518745841,Myrtea_spinifera:0.0989786173)85:0.2434274451,((Myrtea_flabelliformis:0.0728650420,Rostrilucina_garuda:0.1148643753)100:0.0450858929,Taylorina_solomonensis:0.0997428160)94:0.0475695318)100:0.2184501830,Fimbria_fimbriata:0.1992813425)51:0.0185779755)45:0.0315255967,Monitilora_ramsayi:0.4455881505)51:0.0145048724,(((((((((((Austriella_corrugata:0.0277591703,((Indoaustriella_dalli:0.0015167048,Indoaustriella_scarlatoi:0.0032773921)100:0.0155315076,(Indoaustriella_lamprelli:0.0080865013,Indoaustriella_plicifera:0.0095126673)100:0.0056353416)100:0.0208833698)100:0.0393678304,(((Cardiolucina_australopilula:0.0361982792,Cardiolucina_quadrata:0.0411302092)95:0.0054774343,(Cardiolucina_macassari:0.0060336955,Cardiolucina_semperiana:0.0161724178)100:0.0323366688)99:0.0094004832,(Cardiolucina_pisiformis:0.0727278855,Cardiolucina_siquijorensis:0.0426647790)99:0.0171807121)99:0.0272931981)78:0.0079129099,Myrtea_tanimbarensis:0.0709442147)29:0.0000028775,Rasta_lamyi:0.0568668154)56:0.0040124828,((((((Bretskya_scapula:0.0343126249,Jallenia_inanis:0.0357861702)96:0.0129185673,((Parvilucina_crenella:0.0134897919,Parvilucina_pectinella:0.0191916071)100:0.0293455979,Ferrocina_garciai:0.0438898127)95:0.0185461812)84:0.0045282611,((Bathyaustriella_thionipta:0.0634490519,Parvilucina_tenuisculpta:0.0514393171)77:0.0106488939,Liralucina_sperabilis:0.0748095966)72:0.0081206901)55:0.0022374660,Guyanella_clenchi:0.0087958376)52:0.0018376474,Ferrocina_multiradiata:0.0660365459)89:0.0156032565,Notocina_falklandica:0.2200857914)72:0.0069312110)87:0.0085730202,Divaricella_irpex:0.0473175051)81:0.0024955717,((((((Chavania_striata:0.0274963856,Wallucina_assimilis:0.0198479958)100:0.0300656058,Wallucina_fijiensis:0.0290398175)96:0.0119664708,(Loripes_clausus:0.0583955643,(Loripes_orbiculatus:0.0336978311,Lucinella_divaricata:0.0341901559)51:0.0061124078)99:0.0161504134)86:0.0098902314,(Pillucina_australis:0.0384072902,(Pillucina_pisidium:0.0068702644,Pillucina_pacifica:0.0179250754)100:0.0230026319)100:0.0280005018)99:0.0149989150,((Rugalucina_munda:0.0123847706,Rugalucina_angela:0.0117078102)99:0.0039660581,Rugalucina_vietnamica:0.0270996048)100:0.0335381977)100:0.0172824978,Stewartia_floridana:0.0533285771)98:0.0127811069)100:0.0231235495,((Clathrolucina_costata:0.0197021466,(Radiolucina_amianta:0.0127995228,Radiolucina_cancellaris:0.0112568724)99:0.0017782144)93:0.0077805802,((Lucinisca_centrifuga:0.0057546758,Lucinisca_nassula:0.0158874051)100:0.0106199707,(Lucinisca_fenestrata:0.0117793253,Lucinisca_muricata:0.0213006616)93:0.0064109064)94:0.0041010729)100:0.0452772890)77:0.0063456640,(((((Cavilinga_blanda:0.0286539872,(Discolucina_virginea:0.0177510585,Lepidolucina_venusta:0.0371478423)100:0.0266114656)47:0.0062341637,(Lucina_pensylvanica:0.0077950150,Lucina_aurantia:0.0000020755)100:0.0379339733)45:0.0088426307,(Lucina_adansoni:0.0079969454,Divalinga_arabica:0.0762776093)51:0.0067125130)34:0.0000028315,(Semelilucina_semeliformis:0.0597264798,Falsolucinoma_leloeuffi:0.1006911105)95:0.0373777585)57:0.0083620261,(Divalinga_bardwelli:0.0369187690,(Divalinga_quadrisulcata:0.0208142467,(Divalinga_weberi:0.0243079380,Phacoides_pectinatus:1.4240473867)35:0.0000020036)57:0.0060239296)64:0.0241819929)51:0.0074501372)83:0.0178402932,(Easmithia_desiderata:0.0588471952,Funafutia_levukana:0.2058952409)87:0.0104189639)90:0.0944138610,(((((Callucina_chiquita:0.0290208122,(Ctena_imbricatula:0.0027130785,(Ctena_mexicana:0.0015713407,Radiolucina_jessicae:0.0027607301)100:0.0022963415)100:0.0269431723)96:0.0091809533,Ctena_orbiculata:0.0333576258)99:0.0066438950,(((((Ctena_bella:0.0111977787,Ctena_divergens:0.0346011732)100:0.0190735281,Ctena_delicatula:0.0504049331)96:0.0209994692,Ctena_tatei:0.0262885601)96:0.0126475474,(Epicodakia_pectinata:0.0458014611,Epicodakia_sweeti:0.0462364725)100:0.1025738798)94:0.0122721960,((Ctena_decussata:0.0114890086,Ctena_eburnea:0.0102922372)100:0.0354358196,Epicodakia_minuata:0.1445673363)91:0.0106134039)97:0.0060837950)100:0.0885306210,((((Codakia_interrupta:0.0191977784,Codakia_paytenorum:0.0109785318)100:0.0309899721,Codakia_tigerina:0.0116341082)72:0.0089928885,Codakia_rugifera:0.0713362736)97:0.0299956370,(Codakia_orbicularis:0.0226229527,Codakia_distinguenda:0.0247539711)99:0.0254438193)100:0.0760801896)90:0.0147515913,(((Lucinoma_aequizonatum:0.0059200307,((Lucinoma_kastoroae:0.0127537684,Lucinoma_myriamae:0.0063291419)98:0.0015722817,Lucinoma_capense:0.0061394157)97:0.0044483294)97:0.0007424052,Lucinoma_annulatum:0.0125230554)94:0.0022663183,(Lucinoma_boreale:0.0116384095,(Lucinoma_kazani:0.0000021484,Lucinoma_asapheus:0.0000023853)100:0.0072534082)94:0.0050192685)100:0.0599753590)100:0.0749983491)90:0.0548842457)100:0.3477216778,Thyasira_polygona:0.4681465501,Mytilus_galloprovincialis:1.5184336781);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 20:41:18 2026
+Total CPU time used: 444.269842 seconds (0h:7m:24s)
+Total wall-clock time used: 451.780479 seconds (0h:7m:31s)
+

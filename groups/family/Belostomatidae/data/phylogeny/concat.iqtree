@@ -1,0 +1,484 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 82 taxa with 5 partitions and 3663 total sites (30.6689% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	64	461	228	114	271	271	16S.fasta
+   2	DNA	60	1596	487	180	1174	1174	18S.fasta
+   3	DNA	48	583	200	75	438	438	28S.fasta
+   4	DNA	63	673	356	257	356	356	COI.fasta
+   5	DNA	36	350	161	110	227	227	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM+F+I+R2:16S.fasta,TN+R2:18S.fasta,HKY+R3:28S.fasta,GTR+F+R4:COI.fasta,TN+I+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM+F+I+R2        -3232.528    6485.056 + 3.01e-314    6485.545 + 3.23e-314    6526.390 + 1.48e-323
+   2  TN+R2             -6679.037   13368.073 + 3.01e-314   13368.111 + 3.23e-314   13394.949 + 1.48e-323
+   3  HKY+R3            -2521.875    5055.749 + 3.01e-314    5055.895 + 3.23e-314    5081.959 + 1.48e-323
+   4  GTR+F+R4         -10971.799   21973.598 + 3.01e-314   21974.328 + 3.23e-314   22041.274 + 1.48e-323
+   5  TN+I+G4           -2787.187    5584.374 + 3.01e-314    5584.549 + 3.23e-314    5603.664 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM+F+I+R2     0.4276  TIM{8.4622,2.74473,5.1004}+F{0.288845,0.131016,0.210524,0.369615}+I{0.457479}+R2{0.405716,0.816793,0.136805,4.88735}
+   2  TN+F+R2        0.2421  TN{1.66033,3.11522}+F{0.25712,0.241076,0.27231,0.229494}+R2{0.874478,0.333255,0.125522,5.64505}
+   3  HKY+F+R3       0.2226  HKY{3.34647}+F{0.246771,0.242352,0.306128,0.204749}+R3{0.789994,0.170555,0.183428,2.67073,0.0265778,14.1237}
+   4  GTR+F+R4       3.4078  GTR{1.86303,9.37729,4.60051,1.23084,54.3673}+F{0.303279,0.205585,0.176748,0.314389}+R4{0.593271,0.011601,0.107846,0.51378,0.209353,1.67194,0.0895301,6.56407}
+   5  TN+F+I+G4      1.8749  TN{2.74918,10.4925}+F{0.260455,0.276122,0.285832,0.177591}+I{0.617913}+G4{1.68969}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -26166.4261 (s.e. 691.9497)
+Unconstrained log-likelihood (without tree): -17703.7868
+Number of free parameters (#branches + #model parameters): 210
+Akaike information criterion (AIC) score: 52752.8521
+Corrected Akaike information criterion (AICc) score: 52778.5242
+Bayesian information criterion (BIC) score: 54056.1200
+
+Marginal log-likelihood of the tree: -30622.5398
+Marginal Akaike information criterion (mAIC) score: 61665.0796
+
+Total tree length (sum of branch lengths): 4.2037
+Sum of internal branch lengths: 1.0928 (25.9970% of tree length)
+
+WARNING: 2 near-zero internal branches (<0.0003) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Arilus_cristatus' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                             +--Abedus_breviceps
+                          +--| (99)
+                          |  +--Abedus_ovatus
+                       +--| (89)
+                       |  |     +--Abedus_parkeri
+                       |  |  +--| (92)
+                       |  |  |  +--Abedus_signoreti
+                       |  +--| (100)
+                       |     +--Abedus_vicinus
+                    +--| (100)
+                    |  |           +**Abedus_dilatatus
+                    |  |  +--------| (100)
+                    |  |  |        +-------------------------Abedus_herberti
+                    |  +--| (99)
+                    |     +--Abedus_indentatus
+                 +--| (100)
+                 |  |                                   +--Belostoma_amazonum
+                 |  |                                +**| (24)
+                 |  |                                |  +**Belostoma_carajaensis
+                 |  |                             +--| (75)
+                 |  |                             |  +--Belostoma_denticolle
+                 |  |                          +--| (98)
+                 |  |                          |  |  +--Belostoma_candidulum
+                 |  |                          |  +--| (99)
+                 |  |                          |     |  +--Belostoma_sanctulum
+                 |  |                          |     +--| (99)
+                 |  |                          |        +--Belostoma_horvathi
+                 |  |                       +--| (89)
+                 |  |                       |  |  +--Belostoma_noualhieri
+                 |  |                       |  +--| (97)
+                 |  |                       |     +--Belostoma_retusum
+                 |  |                    +--| (80)
+                 |  |                    |  |           +--Belostoma_estevezae
+                 |  |                    |  |        +--| (89)
+                 |  |                    |  |        |  +--Belostoma_nessimiani
+                 |  |                    |  |     +--| (74)
+                 |  |                    |  |     |  +--Belostoma_minusculum
+                 |  |                    |  |  +--| (43)
+                 |  |                    |  |  |  |  +--Belostoma_micantulum
+                 |  |                    |  |  |  +--| (89)
+                 |  |                    |  |  |     |     +--Belostoma_nicaeum
+                 |  |                    |  |  |     |  +--| (100)
+                 |  |                    |  |  |     |  |  +--Belostoma_pygmeum
+                 |  |                    |  |  |     +--| (86)
+                 |  |                    |  |  |        +--Belostoma_plebejum
+                 |  |                    |  +**| (66)
+                 |  |                    |     +**Belostoma_parvum
+                 |  |                 +--| (95)
+                 |  |                 |  +--Belostoma_aztecum
+                 |  |              +--| (94)
+                 |  |              |  +--Belostoma_oxyurum
+                 |  |           +--| (22)
+                 |  |           |  +---Belostoma_minor
+                 |  |        +--| (88)
+                 |  |        |  +---Belostoma_orbiculatum
+                 |  |     +--| (66)
+                 |  |     |  |  +--Belostoma_aurivillianum
+                 |  |     |  +--| (100)
+                 |  |     |     +--Belostoma_stollii
+                 |  |  +--| (100)
+                 |  |  |  |              +--Belostoma_angustum
+                 |  |  |  |           +--| (94)
+                 |  |  |  |           |  +--Belostoma_bifoveolatum
+                 |  |  |  |        +--| (81)
+                 |  |  |  |        |  +--Belostoma_discretum
+                 |  |  |  |     +--| (66)
+                 |  |  |  |     |  |        +--Belostoma_cummingsi
+                 |  |  |  |     |  |     +--| (87)
+                 |  |  |  |     |  |     |  |  +--Belostoma_elongatum
+                 |  |  |  |     |  |     |  +--| (100)
+                 |  |  |  |     |  |     |     +--Belostoma_foveolatum
+                 |  |  |  |     |  |  +--| (90)
+                 |  |  |  |     |  |  |  |        +**Belostoma_dentatum
+                 |  |  |  |     |  |  |  |     +--| (100)
+                 |  |  |  |     |  |  |  |     |  +**Belostoma_harrisi
+                 |  |  |  |     |  |  |  |  +--| (99)
+                 |  |  |  |     |  |  |  |  |  +--Belostoma_porteri
+                 |  |  |  |     |  |  |  +--| (88)
+                 |  |  |  |     |  |  |     |  +--Belostoma_subspinosum
+                 |  |  |  |     |  |  |     +--| (100)
+                 |  |  |  |     |  |  |        |  +--Belostoma_venezuelae
+                 |  |  |  |     |  |  |        +--| (89)
+                 |  |  |  |     |  |  |           +**Belostoma_dallasi
+                 |  |  |  |     |  +--| (95)
+                 |  |  |  |     |     +---Belostoma_ellipticum
+                 |  |  |  |  +--| (70)
+                 |  |  |  |  |  |     +--Belostoma_bosqi
+                 |  |  |  |  |  |  +--| (99)
+                 |  |  |  |  |  |  |  +--Belostoma_costalimai
+                 |  |  |  |  |  +--| (94)
+                 |  |  |  |  |     |     +--Belostoma_dilatatum
+                 |  |  |  |  |     |  +--| (100)
+                 |  |  |  |  |     |  |  +--Belostoma_gestroi
+                 |  |  |  |  |     +--| (87)
+                 |  |  |  |  |        |  +**Belostoma_fittkaui
+                 |  |  |  |  |        +--| (100)
+                 |  |  |  |  |           +--Belostoma_sayagoi
+                 |  |  |  +--| (95)
+                 |  |  |     |  +--Belostoma_bachmanni
+                 |  |  |     +--| (87)
+                 |  |  |        |  +--Belostoma_ribeiroi
+                 |  |  |        +--| (100)
+                 |  |  |           +--Belostoma_testaceopallidum
+                 |  +--| (100)
+                 |     |           +**Belostoma_flumineum
+                 |     |        +--| (100)
+                 |     |        |  +-------------Weberiella_rhomboides
+                 |     |     +--| (86)
+                 |     |     |  +--Belostoma_testaceum
+                 |     |  +--| (82)
+                 |     |  |  +--Belostoma_lutarium
+                 |     +--| (96)
+                 |        |  +--Belostoma_saratogae
+                 |        +--| (88)
+                 |           +----Belostoma_thomasi
+              +--| (75)
+              |  |     +--Appasus_japonicus
+              |  |  +--| (100)
+              |  |  |  +--Appasus_major
+              |  +--| (78)
+              |     |        +--Diplonychus_esakii
+              |     |     +--| (99)
+              |     |     |  +--Diplonychus_rusticus
+              |     |  +--| (100)
+              |     |  |  +--Diplonychus_eques
+              |     +--| (72)
+              |        +---Appasus_nepoides
+           +--| (93)
+           |  +----Diplonychus_annulatus
+        +--| (100)
+        |  |     +----Horvathinia_pelocoroides
+        |  |  +--| (96)
+        |  |  |  +--Hydrocyrius_colombiae
+        |  +--| (99)
+        |     +---------Limnogeton_expansum
+     +--| (100)
+     |  |             +--Lethocerus_annulipes
+     |  |          +--| (98)
+     |  |          |  +------Lethocerus_delpontei
+     |  |       +--| (99)
+     |  |       |  |  +**Lethocerus_americanus
+     |  |       |  +--| (100)
+     |  |       |     +**Lethocerus_uhleri
+     |  |    +--| (74)
+     |  |    |  |     +**Lethocerus_distinctifemur
+     |  |    |  |  +--| (100)
+     |  |    |  |  |  +**Lethocerus_insulanus
+     |  |    |  +--| (76)
+     |  |    |     +----Kirkaldyia_deyrollei
+     |  +----| (100)
+     |       |  +--Lethocerus_indicus
+     |       +--| (100)
+     |          +--Lethocerus_patruelis
++----| (98)
+|    +-------------------Ranatra_chinensis
+|
+|     +------------------------Limnocoris_moapensis
+|  +--| (98)
+|  |  +-----------Notonecta_chinensis
++--| (100)
+|  +-------------------Corixa_dentipes
+|
++------------------------------------------------Arilus_cristatus
+
+Tree in newick format:
+
+((((((((((Abedus_breviceps:0.0315849893,Abedus_ovatus:0.0160247807)99:0.0128380638,((Abedus_parkeri:0.0110323630,Abedus_signoreti:0.0125221495)92:0.0006849951,Abedus_vicinus:0.0133727790)100:0.0249584992)89:0.0075160247,((Abedus_dilatatus:0.0000027524,Abedus_herberti:0.2589884851)100:0.0961336154,Abedus_indentatus:0.0201136743)99:0.0346395380)100:0.0317252255,((((((((((((Belostoma_amazonum:0.0045226863,Belostoma_carajaensis:0.0000010044)24:0.0000011260,Belostoma_denticolle:0.0062236698)75:0.0039261080,(Belostoma_candidulum:0.0021754605,(Belostoma_sanctulum:0.0008230552,Belostoma_horvathi:0.0019915481)99:0.0012608244)99:0.0070830109)98:0.0125556233,(Belostoma_noualhieri:0.0288528055,Belostoma_retusum:0.0279108534)97:0.0061669929)89:0.0033243054,((((Belostoma_estevezae:0.0099489096,Belostoma_nessimiani:0.0062384789)89:0.0022564933,Belostoma_minusculum:0.0093848698)74:0.0009693147,(Belostoma_micantulum:0.0084430702,((Belostoma_nicaeum:0.0119100039,Belostoma_pygmeum:0.0028993647)100:0.0067177100,Belostoma_plebejum:0.0070075731)86:0.0021422156)89:0.0015473885)43:0.0080933967,Belostoma_parvum:0.0000010044)66:0.0000023913)80:0.0042154929,Belostoma_aztecum:0.0261387254)95:0.0051276818,Belostoma_oxyurum:0.0123914712)94:0.0056125463,Belostoma_minor:0.0416969501)22:0.0020387380,Belostoma_orbiculatum:0.0489963956)88:0.0047621500,(Belostoma_aurivillianum:0.0137548753,Belostoma_stollii:0.0056662205)100:0.0234838358)66:0.0024932798,(((((Belostoma_angustum:0.0153506626,Belostoma_bifoveolatum:0.0063872693)94:0.0076827712,Belostoma_discretum:0.0286117067)81:0.0052283026,(((Belostoma_cummingsi:0.0273298035,(Belostoma_elongatum:0.0003360875,Belostoma_foveolatum:0.0009270920)100:0.0222264496)87:0.0014258573,(((Belostoma_dentatum:0.0000027593,Belostoma_harrisi:0.0000010044)100:0.0182166132,Belostoma_porteri:0.0224396860)99:0.0094366780,(Belostoma_subspinosum:0.0120571779,(Belostoma_venezuelae:0.0069945143,Belostoma_dallasi:0.0000022401)89:0.0009198920)100:0.0109592094)88:0.0032885197)90:0.0070255226,Belostoma_ellipticum:0.0412426554)95:0.0073476323)66:0.0027270354,((Belostoma_bosqi:0.0057698176,Belostoma_costalimai:0.0111982102)99:0.0064474205,((Belostoma_dilatatum:0.0202625873,Belostoma_gestroi:0.0106724579)100:0.0075894386,(Belostoma_fittkaui:0.0000020647,Belostoma_sayagoi:0.0031971644)100:0.0173874783)87:0.0024134292)94:0.0037772726)70:0.0065946291,(Belostoma_bachmanni:0.0373981486,(Belostoma_ribeiroi:0.0115965202,Belostoma_testaceopallidum:0.0101767557)100:0.0136218588)87:0.0141876433)95:0.0041964806)100:0.0321293394,((((Belostoma_flumineum:0.0000029240,Weberiella_rhomboides:0.1417608961)100:0.0138863757,Belostoma_testaceum:0.0200599013)86:0.0087485916,Belostoma_lutarium:0.0103640924)82:0.0072482669,(Belostoma_saratogae:0.0269317962,Belostoma_thomasi:0.0498577922)88:0.0102602122)96:0.0128173204)100:0.0217135141)100:0.0349725365,((Appasus_japonicus:0.0266815267,Appasus_major:0.0143406894)100:0.0341624513,(((Diplonychus_esakii:0.0379294439,Diplonychus_rusticus:0.0349274878)99:0.0049143245,Diplonychus_eques:0.0304574521)100:0.0317109435,Appasus_nepoides:0.0472452463)72:0.0079984200)78:0.0184348276)75:0.0058518750,Diplonychus_annulatus:0.0547877548)93:0.0110547586,((Horvathinia_pelocoroides:0.0521371794,Hydrocyrius_colombiae:0.0056820994)96:0.0287731619,Limnogeton_expansum:0.0993344087)99:0.0303833803)100:0.0307872839,((((Lethocerus_annulipes:0.0075994655,Lethocerus_delpontei:0.0735020465)98:0.0186617435,(Lethocerus_americanus:0.0000020345,Lethocerus_uhleri:0.0000010044)100:0.0333858939)99:0.0301555213,((Lethocerus_distinctifemur:0.0000021556,Lethocerus_insulanus:0.0000010044)100:0.0337014918,Kirkaldyia_deyrollei:0.0546993611)76:0.0073788524)74:0.0032902396,(Lethocerus_indicus:0.0331103489,Lethocerus_patruelis:0.0347348485)100:0.0214906207)100:0.0503270348)100:0.0335366072,Ranatra_chinensis:0.2013949815)98:0.0517179519,((Limnocoris_moapensis:0.2466456994,Notonecta_chinensis:0.1229672629)98:0.0311417452,Corixa_dentipes:0.2028565971)100:0.0325292986,Arilus_cristatus:0.4829691169);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -26166.444159
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                             +--Abedus_breviceps
+                          +--| (99)
+                          |  +--Abedus_ovatus
+                       +--| (89)
+                       |  |     +--Abedus_parkeri
+                       |  |  +--| (92)
+                       |  |  |  +--Abedus_signoreti
+                       |  +--| (100)
+                       |     +--Abedus_vicinus
+                    +--| (100)
+                    |  |            +--Abedus_dilatatus
+                    |  |  +---------| (100)
+                    |  |  |         +------------------------Abedus_herberti
+                    |  +--| (99)
+                    |     +--Abedus_indentatus
+                 +--| (100)
+                 |  |                                   +--Belostoma_amazonum
+                 |  |                                +--| (53)
+                 |  |                                |  +--Belostoma_denticolle
+                 |  |                             +--| (75)
+                 |  |                             |  +--Belostoma_carajaensis
+                 |  |                          +--| (98)
+                 |  |                          |  |  +--Belostoma_candidulum
+                 |  |                          |  +--| (99)
+                 |  |                          |     |  +--Belostoma_sanctulum
+                 |  |                          |     +--| (99)
+                 |  |                          |        +--Belostoma_horvathi
+                 |  |                       +--| (89)
+                 |  |                       |  |  +--Belostoma_noualhieri
+                 |  |                       |  +--| (97)
+                 |  |                       |     +--Belostoma_retusum
+                 |  |                    +--| (80)
+                 |  |                    |  |           +--Belostoma_estevezae
+                 |  |                    |  |        +--| (89)
+                 |  |                    |  |        |  +--Belostoma_nessimiani
+                 |  |                    |  |     +--| (74)
+                 |  |                    |  |     |  +--Belostoma_minusculum
+                 |  |                    |  |  +--| (43)
+                 |  |                    |  |  |  |  +--Belostoma_micantulum
+                 |  |                    |  |  |  +--| (89)
+                 |  |                    |  |  |     |     +--Belostoma_nicaeum
+                 |  |                    |  |  |     |  +--| (100)
+                 |  |                    |  |  |     |  |  +--Belostoma_pygmeum
+                 |  |                    |  |  |     +--| (86)
+                 |  |                    |  |  |        +--Belostoma_plebejum
+                 |  |                    |  +--| (66)
+                 |  |                    |     +--Belostoma_parvum
+                 |  |                 +--| (95)
+                 |  |                 |  +--Belostoma_aztecum
+                 |  |              +--| (94)
+                 |  |              |  +--Belostoma_oxyurum
+                 |  |           +--| (76)
+                 |  |           |  +---Belostoma_orbiculatum
+                 |  |        +--| (88)
+                 |  |        |  +---Belostoma_minor
+                 |  |     +--| (66)
+                 |  |     |  |  +--Belostoma_aurivillianum
+                 |  |     |  +--| (100)
+                 |  |     |     +--Belostoma_stollii
+                 |  |  +--| (100)
+                 |  |  |  |              +--Belostoma_angustum
+                 |  |  |  |           +--| (94)
+                 |  |  |  |           |  +--Belostoma_bifoveolatum
+                 |  |  |  |        +--| (81)
+                 |  |  |  |        |  +--Belostoma_discretum
+                 |  |  |  |     +--| (66)
+                 |  |  |  |     |  |        +--Belostoma_cummingsi
+                 |  |  |  |     |  |     +--| (87)
+                 |  |  |  |     |  |     |  |  +--Belostoma_elongatum
+                 |  |  |  |     |  |     |  +--| (100)
+                 |  |  |  |     |  |     |     +--Belostoma_foveolatum
+                 |  |  |  |     |  |  +--| (90)
+                 |  |  |  |     |  |  |  |        +--Belostoma_dentatum
+                 |  |  |  |     |  |  |  |     +--| (100)
+                 |  |  |  |     |  |  |  |     |  +--Belostoma_harrisi
+                 |  |  |  |     |  |  |  |  +--| (99)
+                 |  |  |  |     |  |  |  |  |  +--Belostoma_porteri
+                 |  |  |  |     |  |  |  +--| (88)
+                 |  |  |  |     |  |  |     |  +--Belostoma_subspinosum
+                 |  |  |  |     |  |  |     +--| (100)
+                 |  |  |  |     |  |  |        |  +--Belostoma_venezuelae
+                 |  |  |  |     |  |  |        +--| (89)
+                 |  |  |  |     |  |  |           +--Belostoma_dallasi
+                 |  |  |  |     |  +--| (95)
+                 |  |  |  |     |     +---Belostoma_ellipticum
+                 |  |  |  |  +--| (70)
+                 |  |  |  |  |  |     +--Belostoma_bosqi
+                 |  |  |  |  |  |  +--| (99)
+                 |  |  |  |  |  |  |  +--Belostoma_costalimai
+                 |  |  |  |  |  +--| (94)
+                 |  |  |  |  |     |     +--Belostoma_dilatatum
+                 |  |  |  |  |     |  +--| (100)
+                 |  |  |  |  |     |  |  +--Belostoma_gestroi
+                 |  |  |  |  |     +--| (87)
+                 |  |  |  |  |        |  +--Belostoma_fittkaui
+                 |  |  |  |  |        +--| (100)
+                 |  |  |  |  |           +--Belostoma_sayagoi
+                 |  |  |  +--| (95)
+                 |  |  |     |  +--Belostoma_bachmanni
+                 |  |  |     +--| (87)
+                 |  |  |        |  +--Belostoma_ribeiroi
+                 |  |  |        +--| (100)
+                 |  |  |           +--Belostoma_testaceopallidum
+                 |  +--| (100)
+                 |     |           +--Belostoma_flumineum
+                 |     |        +--| (100)
+                 |     |        |  +-------------Weberiella_rhomboides
+                 |     |     +--| (86)
+                 |     |     |  +--Belostoma_testaceum
+                 |     |  +--| (82)
+                 |     |  |  +--Belostoma_lutarium
+                 |     +--| (96)
+                 |        |  +--Belostoma_saratogae
+                 |        +--| (88)
+                 |           +----Belostoma_thomasi
+              +--| (75)
+              |  |     +--Appasus_japonicus
+              |  |  +--| (100)
+              |  |  |  +--Appasus_major
+              |  +--| (78)
+              |     |        +--Diplonychus_esakii
+              |     |     +--| (99)
+              |     |     |  +--Diplonychus_rusticus
+              |     |  +--| (100)
+              |     |  |  +--Diplonychus_eques
+              |     +--| (72)
+              |        +---Appasus_nepoides
+           +--| (93)
+           |  +----Diplonychus_annulatus
+        +--| (100)
+        |  |     +----Horvathinia_pelocoroides
+        |  |  +--| (96)
+        |  |  |  +--Hydrocyrius_colombiae
+        |  +--| (99)
+        |     +---------Limnogeton_expansum
+     +--| (100)
+     |  |             +--Lethocerus_annulipes
+     |  |          +--| (98)
+     |  |          |  +------Lethocerus_delpontei
+     |  |       +--| (99)
+     |  |       |  |  +--Lethocerus_americanus
+     |  |       |  +--| (100)
+     |  |       |     +--Lethocerus_uhleri
+     |  |    +--| (74)
+     |  |    |  |     +--Lethocerus_distinctifemur
+     |  |    |  |  +--| (100)
+     |  |    |  |  |  +--Lethocerus_insulanus
+     |  |    |  +--| (76)
+     |  |    |     +----Kirkaldyia_deyrollei
+     |  +----| (100)
+     |       |  +--Lethocerus_indicus
+     |       +--| (100)
+     |          +--Lethocerus_patruelis
++----| (98)
+|    +-------------------Ranatra_chinensis
+|
+|     +------------------------Limnocoris_moapensis
+|  +--| (98)
+|  |  +-----------Notonecta_chinensis
++--| (100)
+|  +-------------------Corixa_dentipes
+|
++------------------------------------------------Arilus_cristatus
+
+
+Consensus tree in newick format: 
+
+((((((((((Abedus_breviceps:0.0315936472,Abedus_ovatus:0.0160193698)99:0.0128450894,((Abedus_parkeri:0.0110398195,Abedus_signoreti:0.0125223468)92:0.0006814619,Abedus_vicinus:0.0133824697)100:0.0249720837)89:0.0074686775,((Abedus_dilatatus:0.0000029066,Abedus_herberti:0.2549126711)100:0.0999401712,Abedus_indentatus:0.0200289455)99:0.0348686160)100:0.0317375462,((((((((((((Belostoma_amazonum:0.0045258528,Belostoma_denticolle:0.0062250456)53:0.0025030434,Belostoma_carajaensis:0.0000020619)75:0.0014212332,(Belostoma_candidulum:0.0021748890,(Belostoma_sanctulum:0.0008228406,Belostoma_horvathi:0.0019914122)99:0.0012635169)99:0.0070950876)98:0.0125504737,(Belostoma_noualhieri:0.0288578348,Belostoma_retusum:0.0280001858)97:0.0060944320)89:0.0032403267,((((Belostoma_estevezae:0.0099469797,Belostoma_nessimiani:0.0062464728)89:0.0022564071,Belostoma_minusculum:0.0093877207)74:0.0009682073,(Belostoma_micantulum:0.0084389135,((Belostoma_nicaeum:0.0119139631,Belostoma_pygmeum:0.0029006367)100:0.0067187775,Belostoma_plebejum:0.0070100687)86:0.0021450759)89:0.0015575490)43:0.0034298817,Belostoma_parvum:0.0000022228)66:0.0048286465)80:0.0040118570,Belostoma_aztecum:0.0262866189)95:0.0056472926,Belostoma_oxyurum:0.0123916280)94:0.0032018349,Belostoma_orbiculatum:0.0480452934)76:0.0031125190,Belostoma_minor:0.0415973526)88:0.0061633712,(Belostoma_aurivillianum:0.0137140658,Belostoma_stollii:0.0056592096)100:0.0234009381)66:0.0024538091,(((((Belostoma_angustum:0.0153594579,Belostoma_bifoveolatum:0.0063807793)94:0.0077019264,Belostoma_discretum:0.0286006112)81:0.0052309960,(((Belostoma_cummingsi:0.0273753632,(Belostoma_elongatum:0.0003360965,Belostoma_foveolatum:0.0009280001)100:0.0222399158)87:0.0014416901,(((Belostoma_dentatum:0.0000025072,Belostoma_harrisi:0.0000020619)100:0.0182034743,Belostoma_porteri:0.0224546234)99:0.0094636043,(Belostoma_subspinosum:0.0120873051,(Belostoma_venezuelae:0.0069882946,Belostoma_dallasi:0.0000020490)89:0.0009100824)100:0.0109519260)88:0.0032544123)90:0.0070243199,Belostoma_ellipticum:0.0412518342)95:0.0073365408)66:0.0026714863,((Belostoma_bosqi:0.0057729436,Belostoma_costalimai:0.0112303111)99:0.0064594982,((Belostoma_dilatatum:0.0202422977,Belostoma_gestroi:0.0107050206)100:0.0076256322,(Belostoma_fittkaui:0.0000023085,Belostoma_sayagoi:0.0031905259)100:0.0173372225)87:0.0023944427)94:0.0038391070)70:0.0063936066,(Belostoma_bachmanni:0.0374195517,(Belostoma_ribeiroi:0.0116219154,Belostoma_testaceopallidum:0.0101782392)100:0.0136211323)87:0.0143041158)95:0.0042218126)100:0.0321161106,((((Belostoma_flumineum:0.0000024819,Weberiella_rhomboides:0.1418145968)100:0.0138507254,Belostoma_testaceum:0.0201047507)86:0.0087006747,Belostoma_lutarium:0.0103810259)82:0.0071800037,(Belostoma_saratogae:0.0270559546,Belostoma_thomasi:0.0498842053)88:0.0103152190)96:0.0127903457)100:0.0217279389)100:0.0350047080,((Appasus_japonicus:0.0266840032,Appasus_major:0.0143486585)100:0.0341401080,(((Diplonychus_esakii:0.0379329149,Diplonychus_rusticus:0.0349320031)99:0.0049111353,Diplonychus_eques:0.0304758866)100:0.0316894756,Appasus_nepoides:0.0472880172)72:0.0080640236)78:0.0184591357)75:0.0058353917,Diplonychus_annulatus:0.0547041541)93:0.0110676313,((Horvathinia_pelocoroides:0.0521285152,Hydrocyrius_colombiae:0.0056817179)96:0.0287556595,Limnogeton_expansum:0.0993760647)99:0.0303837849)100:0.0308047092,((((Lethocerus_annulipes:0.0076018225,Lethocerus_delpontei:0.0735168188)98:0.0186542215,(Lethocerus_americanus:0.0000021912,Lethocerus_uhleri:0.0000024530)100:0.0333666917)99:0.0301899540,((Lethocerus_distinctifemur:0.0000020564,Lethocerus_insulanus:0.0000024530)100:0.0337012763,Kirkaldyia_deyrollei:0.0546893839)76:0.0073865597)74:0.0032985379,(Lethocerus_indicus:0.0331213963,Lethocerus_patruelis:0.0347392853)100:0.0214706901)100:0.0503184447)100:0.0335334668,Ranatra_chinensis:0.2014223030)98:0.0517366982,((Limnocoris_moapensis:0.2466420088,Notonecta_chinensis:0.1230024801)98:0.0311302210,Corixa_dentipes:0.2028233286)100:0.0325395452,Arilus_cristatus:0.4829856540);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 17:37:09 2026
+Total CPU time used: 133.083311 seconds (0h:2m:13s)
+Total wall-clock time used: 136.032326 seconds (0h:2m:16s)
+

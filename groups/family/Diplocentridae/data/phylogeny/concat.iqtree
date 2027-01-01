@@ -1,0 +1,317 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 41 taxa with 5 partitions and 4097 total sites (3.54096% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	37	335	221	190	106	106	12S.fasta
+   2	DNA	40	484	304	245	176	176	16S.fasta
+   3	DNA	39	1761	65	17	1631	1631	18S.fasta
+   4	DNA	40	602	90	28	516	516	28S.fasta
+   5	DNA	41	915	418	318	488	488	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2+F+G4:12S.fasta,GTR+F+I+G4:16S.fasta,TNe+I:18S.fasta,HKY+R3:28S.fasta,GTR+F+I+R4:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2+F+G4         -4351.540    8719.080 + 3.03e-314    8719.522 + 3.23e-314    8749.593 + 1.48e-323
+   2  GTR+F+I+G4        -6324.650   12671.299 + 3.03e-314   12671.858 + 3.23e-314   12717.302 + 1.48e-323
+   3  TNe+I             -3319.974    6647.948 + 3.03e-314    6647.971 + 3.23e-314    6669.843 + 1.48e-323
+   4  HKY+R3            -1677.049    3366.097 + 3.03e-314    3366.238 + 3.23e-314    3392.499 + 1.48e-323
+   5  GTR+F+I+R4       -10225.161   20482.322 + 3.03e-314   20482.928 + 3.23e-314   20559.425 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F+G4      2.1049  TIM2{5.05534,13.6361,30.6473}+F{0.402752,0.099393,0.145285,0.35257}+G4{0.473627}
+   2  GTR+F+I+G4     1.8972  GTR{4.77151,36.0977,14.8558,0.0001,78.1915}+F{0.362717,0.137049,0.158644,0.341591}+I{0.285362}+G4{0.676811}
+   3  TNe+I          0.0157  TNe{1.35375,3.49855}+FQ+I{0.824543}
+   4  HKY+F+R3       0.0726  HKY{4.23871}+F{0.228219,0.255497,0.309956,0.206327}+R3{0.753481,2.15644e-15,0.220491,1.8474,0.0260279,22.7704}
+   5  GTR+F+I+R4     2.6253  GTR{0.269903,32.8504,3.21145,0.301576,2.27244}+F{0.208646,0.139963,0.252035,0.399356}+I{0.442218}+R4{0.209681,0.106418,0.150318,0.869547,0.144896,2.80297,0.052887,8.33548}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -25879.7552 (s.e. 613.0846)
+Unconstrained log-likelihood (without tree): -13609.5135
+Number of free parameters (#branches + #model parameters): 126
+Akaike information criterion (AIC) score: 52011.5103
+Corrected Akaike information criterion (AICc) score: 52019.5718
+Bayesian information criterion (BIC) score: 52807.5796
+
+Marginal log-likelihood of the tree: -27619.8284
+Marginal Akaike information criterion (mAIC) score: 55491.6568
+
+Total tree length (sum of branch lengths): 6.7709
+Sum of internal branch lengths: 0.9546 (14.0982% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Aphonopelma_seemanni' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                  +--Bioculus_caboensis
+               +--| (100)
+               |  +--Bioculus_comondae
+            +--| (86)
+            |  |        +--Diplocentrus_anophthalmus
+            |  |     +--| (97)
+            |  |     |  |           +--Diplocentrus_bereai
+            |  |     |  |        +--| (100)
+            |  |     |  |        |  +--Diplocentrus_melici
+            |  |     |  |     +--| (67)
+            |  |     |  |     |  |        +--Diplocentrus_coddingtoni
+            |  |     |  |     |  |     +--| (70)
+            |  |     |  |     |  |     |  |  +--Diplocentrus_formosus
+            |  |     |  |     |  |     |  +--| (100)
+            |  |     |  |     |  |     |     +--Diplocentrus_tehuano
+            |  |     |  |     |  |  +--| (85)
+            |  |     |  |     |  |  |  +--Diplocentrus_mexicanus
+            |  |     |  |     |  +--| (95)
+            |  |     |  |     |     +--Diplocentrus_jaca
+            |  |     |  |  +--| (83)
+            |  |     |  |  |  |     +--Diplocentrus_cozumel
+            |  |     |  |  |  |  +--| (100)
+            |  |     |  |  |  |  |  +--Diplocentrus_reddelli
+            |  |     |  |  |  +--| (90)
+            |  |     |  |  |     +--Diplocentrus_motagua
+            |  |     |  +--| (96)
+            |  |     |     |     +--Diplocentrus_colwelli
+            |  |     |     |  +--| (76)
+            |  |     |     |  |  |     +--Diplocentrus_coylei
+            |  |     |     |  |  |  +--| (90)
+            |  |     |     |  |  |  |  +--Diplocentrus_tehuacanus
+            |  |     |     |  |  +--| (98)
+            |  |     |     |  |     +--Diplocentrus_gertschi
+            |  |     |     +--| (99)
+            |  |     |        |  +--Diplocentrus_diablo
+            |  |     |        +--| (100)
+            |  |     |           +--Diplocentrus_lindo
+            |  |  +--| (97)
+            |  |  |  |        +--Diplocentrus_hoffmanni
+            |  |  |  |     +--| (81)
+            |  |  |  |     |  +--Diplocentrus_rectimanus
+            |  |  |  |  +--| (94)
+            |  |  |  |  |  +--Diplocentrus_kraepelini
+            |  |  |  +--| (100)
+            |  |  |     |     +--Diplocentrus_keyserlingii
+            |  |  |     |  +--| (61)
+            |  |  |     |  |  +--Diplocentrus_sagittipalpus
+            |  |  |     +--| (73)
+            |  |  |        |  +--Diplocentrus_mitlae
+            |  |  |        +--| (58)
+            |  |  |           +--Diplocentrus_sissomi
+            |  +--| (95)
+            |     |        +--Diplocentrus_peloncillensis
+            |     |     +--| (100)
+            |     |     |  +--Diplocentrus_whitei
+            |     |  +--| (100)
+            |     |  |  +--Diplocentrus_silanesi
+            |     +--| (100)
+            |        +--Diplocentrus_zacatecanus
+         +--| (79)
+         |  |  +--Kolotl_magnus
+         |  +--| (100)
+         |     +--Kolotl_poncei
+      +--| (53)
+      |  |     +--Heteronebo_jamaicae
+      |  |  +--| (98)
+      |  |  |  +--Tarsoporosus_kugleri
+      |  +--| (57)
+      |     |  +--Nebo_hierichonticus
+      |     +--| (100)
+      |        +--Nebo_yemenensis
+   +--| (90)
+   |  |  +--Didymocentrus_krausi
+   |  +--| (100)
+   |     +--Didymocentrus_lesueurii
++--| (89)
+|  +--Liocheles_australasiae
+|
++--Heterometrus_laoticus
+|
++-----------------------------------------------------------Aphonopelma_seemanni
+
+Tree in newick format:
+
+(((((((Bioculus_caboensis:0.0412448165,Bioculus_comondae:0.0259766979)100:0.0728191014,(((Diplocentrus_anophthalmus:0.0538497088,((((Diplocentrus_bereai:0.0259198157,Diplocentrus_melici:0.0375664067)100:0.0274887706,(((Diplocentrus_coddingtoni:0.0329695599,(Diplocentrus_formosus:0.0129174799,Diplocentrus_tehuano:0.0145974975)100:0.0219938707)70:0.0023810690,Diplocentrus_mexicanus:0.0434179901)85:0.0025962117,Diplocentrus_jaca:0.0496873056)95:0.0050198608)67:0.0020963328,((Diplocentrus_cozumel:0.0143371268,Diplocentrus_reddelli:0.0075852205)100:0.0224863205,Diplocentrus_motagua:0.0336384371)90:0.0090535578)83:0.0053863605,((Diplocentrus_colwelli:0.0303153492,((Diplocentrus_coylei:0.0321611839,Diplocentrus_tehuacanus:0.0226770453)90:0.0066362445,Diplocentrus_gertschi:0.0282704560)98:0.0087424722)76:0.0032623892,(Diplocentrus_diablo:0.0068140419,Diplocentrus_lindo:0.0041613889)100:0.0439922722)99:0.0115019182)96:0.0110115024)97:0.0108744641,(((Diplocentrus_hoffmanni:0.0182429426,Diplocentrus_rectimanus:0.0194730335)81:0.0028101416,Diplocentrus_kraepelini:0.0186110955)94:0.0021384900,((Diplocentrus_keyserlingii:0.0107025681,Diplocentrus_sagittipalpus:0.0204612613)61:0.0010898713,(Diplocentrus_mitlae:0.0134298137,Diplocentrus_sissomi:0.0248116643)58:0.0018166007)73:0.0019552688)100:0.0453766048)97:0.0140162512,(((Diplocentrus_peloncillensis:0.0656697321,Diplocentrus_whitei:0.0557367669)100:0.0341098486,Diplocentrus_silanesi:0.0743653064)100:0.1307097237,Diplocentrus_zacatecanus:0.1068191239)100:0.1119558666)95:0.0084047369)86:0.0109067487,(Kolotl_magnus:0.0241195867,Kolotl_poncei:0.0154927492)100:0.0485400903)79:0.0033698884,((Heteronebo_jamaicae:0.0895432176,Tarsoporosus_kugleri:0.1100155149)98:0.0194563894,(Nebo_hierichonticus:0.0018451626,Nebo_yemenensis:0.0215949722)100:0.0809988800)57:0.0091825095)53:0.0064384954,(Didymocentrus_krausi:0.0388631312,Didymocentrus_lesueurii:0.0400080948)100:0.0298597530)90:0.0595524786,Liocheles_australasiae:0.1516242853)89:0.0645363762,Heterometrus_laoticus:0.0630233200,Aphonopelma_seemanni:4.3137359282);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -25879.754979
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                  +--Bioculus_caboensis
+               +--| (100)
+               |  +--Bioculus_comondae
+            +--| (86)
+            |  |        +--Diplocentrus_anophthalmus
+            |  |     +--| (97)
+            |  |     |  |           +--Diplocentrus_bereai
+            |  |     |  |        +--| (100)
+            |  |     |  |        |  +--Diplocentrus_melici
+            |  |     |  |     +--| (67)
+            |  |     |  |     |  |        +--Diplocentrus_coddingtoni
+            |  |     |  |     |  |     +--| (70)
+            |  |     |  |     |  |     |  |  +--Diplocentrus_formosus
+            |  |     |  |     |  |     |  +--| (100)
+            |  |     |  |     |  |     |     +--Diplocentrus_tehuano
+            |  |     |  |     |  |  +--| (85)
+            |  |     |  |     |  |  |  +--Diplocentrus_mexicanus
+            |  |     |  |     |  +--| (95)
+            |  |     |  |     |     +--Diplocentrus_jaca
+            |  |     |  |  +--| (83)
+            |  |     |  |  |  |     +--Diplocentrus_cozumel
+            |  |     |  |  |  |  +--| (100)
+            |  |     |  |  |  |  |  +--Diplocentrus_reddelli
+            |  |     |  |  |  +--| (90)
+            |  |     |  |  |     +--Diplocentrus_motagua
+            |  |     |  +--| (96)
+            |  |     |     |     +--Diplocentrus_colwelli
+            |  |     |     |  +--| (76)
+            |  |     |     |  |  |     +--Diplocentrus_coylei
+            |  |     |     |  |  |  +--| (90)
+            |  |     |     |  |  |  |  +--Diplocentrus_tehuacanus
+            |  |     |     |  |  +--| (98)
+            |  |     |     |  |     +--Diplocentrus_gertschi
+            |  |     |     +--| (99)
+            |  |     |        |  +--Diplocentrus_diablo
+            |  |     |        +--| (100)
+            |  |     |           +--Diplocentrus_lindo
+            |  |  +--| (97)
+            |  |  |  |        +--Diplocentrus_hoffmanni
+            |  |  |  |     +--| (81)
+            |  |  |  |     |  +--Diplocentrus_rectimanus
+            |  |  |  |  +--| (94)
+            |  |  |  |  |  +--Diplocentrus_kraepelini
+            |  |  |  +--| (100)
+            |  |  |     |     +--Diplocentrus_keyserlingii
+            |  |  |     |  +--| (61)
+            |  |  |     |  |  +--Diplocentrus_sagittipalpus
+            |  |  |     +--| (73)
+            |  |  |        |  +--Diplocentrus_mitlae
+            |  |  |        +--| (58)
+            |  |  |           +--Diplocentrus_sissomi
+            |  +--| (95)
+            |     |        +--Diplocentrus_peloncillensis
+            |     |     +--| (100)
+            |     |     |  +--Diplocentrus_whitei
+            |     |  +--| (100)
+            |     |  |  +--Diplocentrus_silanesi
+            |     +--| (100)
+            |        +--Diplocentrus_zacatecanus
+         +--| (79)
+         |  |  +--Kolotl_magnus
+         |  +--| (100)
+         |     +--Kolotl_poncei
+      +--| (53)
+      |  |     +--Heteronebo_jamaicae
+      |  |  +--| (98)
+      |  |  |  +--Tarsoporosus_kugleri
+      |  +--| (57)
+      |     |  +--Nebo_hierichonticus
+      |     +--| (100)
+      |        +--Nebo_yemenensis
+   +--| (90)
+   |  |  +--Didymocentrus_krausi
+   |  +--| (100)
+   |     +--Didymocentrus_lesueurii
++--| (89)
+|  +--Liocheles_australasiae
+|
++--Heterometrus_laoticus
+|
++-----------------------------------------------------------Aphonopelma_seemanni
+
+
+Consensus tree in newick format: 
+
+(((((((Bioculus_caboensis:0.0412441957,Bioculus_comondae:0.0259656161)100:0.0727980829,(((Diplocentrus_anophthalmus:0.0538256684,((((Diplocentrus_bereai:0.0259098394,Diplocentrus_melici:0.0375468399)100:0.0274778939,(((Diplocentrus_coddingtoni:0.0329496871,(Diplocentrus_formosus:0.0129137972,Diplocentrus_tehuano:0.0145899661)100:0.0219811582)70:0.0023812755,Diplocentrus_mexicanus:0.0433906782)85:0.0025975862,Diplocentrus_jaca:0.0496589275)95:0.0050173363)67:0.0020974568,((Diplocentrus_cozumel:0.0143326573,Diplocentrus_reddelli:0.0075812277)100:0.0224724821,Diplocentrus_motagua:0.0336214491)90:0.0090525210)83:0.0053856762,((Diplocentrus_colwelli:0.0303008336,((Diplocentrus_coylei:0.0321468324,Diplocentrus_tehuacanus:0.0226672436)90:0.0066353253,Diplocentrus_gertschi:0.0282587851)98:0.0087398248)76:0.0032637641,(Diplocentrus_diablo:0.0068126080,Diplocentrus_lindo:0.0041582590)100:0.0439690476)99:0.0114959003)96:0.0110118048)97:0.0108729949,(((Diplocentrus_hoffmanni:0.0182355283,Diplocentrus_rectimanus:0.0194652734)81:0.0028115971,Diplocentrus_kraepelini:0.0186026627)94:0.0021402520,((Diplocentrus_keyserlingii:0.0106985304,Diplocentrus_sagittipalpus:0.0204534443)61:0.0010906796,(Diplocentrus_mitlae:0.0134246800,Diplocentrus_sissomi:0.0248031605)58:0.0018164339)73:0.0019533982)100:0.0453534829)97:0.0140137902,(((Diplocentrus_peloncillensis:0.0656458957,Diplocentrus_whitei:0.0557242561)100:0.0340985102,Diplocentrus_silanesi:0.0743496205)100:0.1306655169,Diplocentrus_zacatecanus:0.1067893796)100:0.1119217057)95:0.0084004763)86:0.0109058824,(Kolotl_magnus:0.0241172137,Kolotl_poncei:0.0154884287)100:0.0485268468)79:0.0033700029,((Heteronebo_jamaicae:0.0895170738,Tarsoporosus_kugleri:0.1099846643)98:0.0194642044,(Nebo_hierichonticus:0.0018454175,Nebo_yemenensis:0.0215889118)100:0.0809761210)57:0.0091816414)53:0.0064350329,(Didymocentrus_krausi:0.0388604813,Didymocentrus_lesueurii:0.0399970474)100:0.0298593153)90:0.0594784549,Liocheles_australasiae:0.1515993838)89:0.0664304098,Heterometrus_laoticus:0.0613830121,Aphonopelma_seemanni:4.3137888204);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 18:14:03 2026
+Total CPU time used: 57.869733 seconds (0h:0m:57s)
+Total wall-clock time used: 58.98602009 seconds (0h:0m:58s)
+

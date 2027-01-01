@@ -1,0 +1,691 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 133 taxa with 6 partitions and 5853 total sites (33.4664% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	49	441	185	89	286	286	12S.fasta
+   2	DNA	92	418	213	91	192	192	16S.fasta
+   3	DNA	88	1973	690	321	1034	1034	28S.fasta
+   4	DNA	132	1290	801	569	595	595	COI.fasta
+   5	DNA	81	681	442	376	243	243	COII.fasta
+   6	DNA	56	1050	515	265	657	657	EF1A.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: GTR+F+R3:12S.fasta,GTR+F+R3:16S.fasta,TVM+R3:28S.fasta,GTR+F+I+R4:COI.fasta,GTR+F+I+R4:COII.fasta,TIM2+R3:EF1A.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  GTR+F+R3          -3004.932    6035.863 + 3.05e-314    6036.716 + 3.23e-314    6089.021 + 1.48e-323
+   2  GTR+F+R3          -3970.293    7966.586 + 3.05e-314    7967.487 + 3.23e-314    8019.047 + 1.48e-323
+   3  TVM+R3           -12485.569   24989.139 + 3.05e-314   24989.230 + 3.23e-314   25039.425 + 1.48e-323
+   4  GTR+F+I+R4       -41451.668   82935.336 + 3.05e-314   82935.764 + 3.23e-314   83017.935 + 1.48e-323
+   5  GTR+F+I+R4       -21330.687   42693.374 + 3.05e-314   42694.193 + 3.23e-314   42765.751 + 1.48e-323
+   6  TIM2+R3           -8430.034   16876.067 + 3.05e-314   16876.206 + 3.23e-314   16915.720 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  GTR+F+R3       0.3666  GTR{0.62592,4.95256,2.54731,0.105893,8.61376}+F{0.349115,0.129263,0.182324,0.339298}+R3{0.76574,0.0591577,0.182642,2.25417,0.0516179,10.5195}
+   2  GTR+F+R3       0.2675  GTR{1.10364,3.91662,2.1976,0.807491,5.18257}+F{0.324956,0.140529,0.19718,0.337336}+R3{0.847106,0.2695,0.0899028,2.60503,0.0629908,8.53307}
+   3  TVM+F+R3       0.1986  TVM{0.845553,2.33822,1.80737,0.903506}+F{0.327516,0.1574,0.201686,0.313399}+R3{0.876552,0.439679,0.095979,3.6588,0.0274686,9.59022}
+   4  GTR+F+I+R4     2.2326  GTR{0.93627,10.8889,7.90638,1.1265,27.2173}+F{0.272774,0.189112,0.181454,0.35666}+I{0.453001}+R4{0.181247,0.132225,0.134009,0.942111,0.12016,2.37237,0.111582,5.06101}
+   5  GTR+F+I+R4     2.8269  GTR{1.54774,11.4137,5.11079,1.12526,21.5209}+F{0.300048,0.178371,0.140847,0.380734}+I{0.346441}+R4{0.180014,0.114904,0.176552,0.793345,0.156514,1.62773,0.140478,4.16068}
+   6  TIM2+F+R3      0.3643  TIM2{1.61236,4.48694,9.15672}+F{0.245634,0.25811,0.250989,0.245266}+R3{0.684735,0.0317889,0.229691,1.67327,0.0855745,6.94012}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -90360.2303 (s.e. 1958.7871)
+Unconstrained log-likelihood (without tree): -31521.5651
+Number of free parameters (#branches + #model parameters): 343
+Akaike information criterion (AIC) score: 181406.4606
+Corrected Akaike information criterion (AICc) score: 181449.2967
+Bayesian information criterion (BIC) score: 183695.8860
+
+Marginal log-likelihood of the tree: -96202.6443
+Marginal Akaike information criterion (mAIC) score: 193091.2885
+
+Total tree length (sum of branch lengths): 20.0478
+Sum of internal branch lengths: 1.8955 (9.4549% of tree length)
+
+WARNING: 3 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Apis_mellifera' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                        +--Anticheta_analis
+                     +--| (95)
+                     |  |        +--Anticheta_brevipennis
+                     |  |     +--| (89)
+                     |  |     |  |  +--Anticheta_nigra
+                     |  |     |  +--| (89)
+                     |  |     |     |  +--Protodictya_nubilipennis
+                     |  |     |     +--| (93)
+                     |  |     |        +--Tetanoceroides_bisetosus
+                     |  |  +--| (87)
+                     |  |  |  +--Anticheta_melanosoma
+                     |  +--| (97)
+                     |     +---------------------------------------------------------Culex_pipiens
+                  +--| (100)
+                  |  |                    +--Coremacera_fabricii
+                  |  |                 +--| (98)
+                  |  |                 |  +--Coremacera_marginata
+                  |  |              +--| (74)
+                  |  |              |  |     +--Euthycera_alaris
+                  |  |              |  |  +--| (100)
+                  |  |              |  |  |  +--Euthycera_fumigata
+                  |  |              |  +--| (98)
+                  |  |              |     +--Euthycera_cribrata
+                  |  |           +--| (100)
+                  |  |           |  |  +--Dictyacium_firmum
+                  |  |           |  +--| (100)
+                  |  |           |     +--Euthycera_arcuata
+                  |  |        +--| (96)
+                  |  |        |  |        +--Dichetophora_finlandica
+                  |  |        |  |     +--| (100)
+                  |  |        |  |     |  +--Dichetophora_obliterata
+                  |  |        |  |  +--| (99)
+                  |  |        |  |  |  |  +--Sepedomerus_macropus
+                  |  |        |  |  |  +--| (99)
+                  |  |        |  |  |     +--Sepedonea_guatemalana
+                  |  |        |  +--| (97)
+                  |  |        |     |  +--Ectinocera_borealis
+                  |  |        |     +--| (95)
+                  |  |        |        +--Euthycera_chaerophylli
+                  |  |     +--| (96)
+                  |  |     |  |                 +--Elgiva_cucularia
+                  |  |     |  |              +--| (100)
+                  |  |     |  |              |  +--Elgiva_solicita
+                  |  |     |  |           +--| (62)
+                  |  |     |  |           |  |  +--Elgiva_connexa
+                  |  |     |  |           |  +--| (97)
+                  |  |     |  |           |     |  +--Neolimnia_sigma
+                  |  |     |  |           |     +--| (99)
+                  |  |     |  |           |        |  +--Perilimnia_albifacies
+                  |  |     |  |           |        +--| (95)
+                  |  |     |  |           |           +--Shannonia_meridionalis
+                  |  |     |  |        +--| (71)
+                  |  |     |  |        |  +--Anticheta_borealis
+                  |  |     |  |     +--| (95)
+                  |  |     |  |     |  +--Hydromya_dorsalis
+                  |  |     |  |  +--| (96)
+                  |  |     |  |  |  |                             +--Tetanocera_arrogans
+                  |  |     |  |  |  |                          +--| (81)
+                  |  |     |  |  |  |                          |  |  +--Tetanocera_melanostigma
+                  |  |     |  |  |  |                          |  +--| (100)
+                  |  |     |  |  |  |                          |     |  +--Tetanocera_oxia
+                  |  |     |  |  |  |                          |     +--| (100)
+                  |  |     |  |  |  |                          |        +--Tetanocera_rotundicornis
+                  |  |     |  |  |  |                       +--| (81)
+                  |  |     |  |  |  |                       |  +--Tetanocera_elata
+                  |  |     |  |  |  |                    +--| (98)
+                  |  |     |  |  |  |                    |  +--Tetanocera_plebeja
+                  |  |     |  |  |  |                 +--| (99)
+                  |  |     |  |  |  |                 |  |  +--Tetanocera_clara
+                  |  |     |  |  |  |                 |  +--| (100)
+                  |  |     |  |  |  |                 |     +--Tetanocera_valida
+                  |  |     |  |  |  |              +--| (92)
+                  |  |     |  |  |  |              |  |  +--Tetanocera_ferruginea
+                  |  |     |  |  |  |              |  +--| (100)
+                  |  |     |  |  |  |              |     |  +--Tetanocera_bergi
+                  |  |     |  |  |  |              |     +--| (100)
+                  |  |     |  |  |  |              |        +--Tetanocera_lapponica
+                  |  |     |  |  |  |           +--| (98)
+                  |  |     |  |  |  |           |  +--Tetanocera_phyllophora
+                  |  |     |  |  |  |        +--| (100)
+                  |  |     |  |  |  |        |  |     +--Tetanocera_freyi
+                  |  |     |  |  |  |        |  |  +--| (100)
+                  |  |     |  |  |  |        |  |  |  +--Tetanocera_silvatica
+                  |  |     |  |  |  |        |  +--| (88)
+                  |  |     |  |  |  |        |     |     +--Tetanocera_amurensis
+                  |  |     |  |  |  |        |     |  +--| (94)
+                  |  |     |  |  |  |        |     |  |  +--Tetanocera_hyalipennis
+                  |  |     |  |  |  |        |     +--| (87)
+                  |  |     |  |  |  |        |        |           +--Tetanocera_arnaudi
+                  |  |     |  |  |  |        |        |        +--| (97)
+                  |  |     |  |  |  |        |        |        |  +--Tetanocera_soror
+                  |  |     |  |  |  |        |        |     +--| (96)
+                  |  |     |  |  |  |        |        |     |  |  +--Tetanocera_loewi
+                  |  |     |  |  |  |        |        |     |  +--| (100)
+                  |  |     |  |  |  |        |        |     |     +--Tetanocera_mesopora
+                  |  |     |  |  |  |        |        |  +--| (98)
+                  |  |     |  |  |  |        |        |  |  |     +--Tetanocera_kerteszi
+                  |  |     |  |  |  |        |        |  |  |  +--| (100)
+                  |  |     |  |  |  |        |        |  |  |  |  +--Tetanocera_montana
+                  |  |     |  |  |  |        |        |  |  +--| (80)
+                  |  |     |  |  |  |        |        |  |     |  +--Tetanocera_latifibula
+                  |  |     |  |  |  |        |        |  |     +--| (100)
+                  |  |     |  |  |  |        |        |  |        +--Tetanocera_obtusifibula
+                  |  |     |  |  |  |        |        +--| (100)
+                  |  |     |  |  |  |        |           |  +--Tetanocera_plumosa
+                  |  |     |  |  |  |        |           +--| (100)
+                  |  |     |  |  |  |        |              +--Tetanocera_vicina
+                  |  |     |  |  |  |     +--| (99)
+                  |  |     |  |  |  |     |  |  +--Tetanocera_robusta
+                  |  |     |  |  |  |     |  +--| (100)
+                  |  |     |  |  |  |     |     +--Tetanocera_annae
+                  |  |     |  |  |  |  +--| (48)
+                  |  |     |  |  |  |  |  |                 +--Dictya_borealis
+                  |  |     |  |  |  |  |  |              +--| (99)
+                  |  |     |  |  |  |  |  |              |  +--Dictya_texensis
+                  |  |     |  |  |  |  |  |           +--| (90)
+                  |  |     |  |  |  |  |  |           |  |        +--Dictya_expansa
+                  |  |     |  |  |  |  |  |           |  |     +**| (40)
+                  |  |     |  |  |  |  |  |           |  |     |  +--Dictya_pictipes
+                  |  |     |  |  |  |  |  |           |  |  +--| (95)
+                  |  |     |  |  |  |  |  |           |  |  |  +--Dictya_floridensis
+                  |  |     |  |  |  |  |  |           |  +--| (98)
+                  |  |     |  |  |  |  |  |           |     +--Dictya_stricta
+                  |  |     |  |  |  |  |  |        +--| (91)
+                  |  |     |  |  |  |  |  |        |  +--Dictya_steyskali
+                  |  |     |  |  |  |  |  |     +--| (100)
+                  |  |     |  |  |  |  |  |     |  +--Dictya_gaigei
+                  |  |     |  |  |  |  |  |  +--| (77)
+                  |  |     |  |  |  |  |  |  |  |     +--Hoplodictya_acuticornis
+                  |  |     |  |  |  |  |  |  |  |  +--| (100)
+                  |  |     |  |  |  |  |  |  |  |  |  +--Hoplodictya_spinicornis
+                  |  |     |  |  |  |  |  |  |  +--| (77)
+                  |  |     |  |  |  |  |  |  |     +--Dictyodes_dictyodes
+                  |  |     |  |  |  |  |  +--| (70)
+                  |  |     |  |  |  |  |     +--Pherbecta_limenitis
+                  |  |     |  |  |  +--| (51)
+                  |  |     |  |  |     +--Trypetolimnia_rossica
+                  |  |     |  +--| (96)
+                  |  |     |     |     +--Ilione_albiseta
+                  |  |     |     |  +--| (82)
+                  |  |     |     |  |  |              +--Ilione_lineata
+                  |  |     |     |  |  |           +--| (72)
+                  |  |     |     |  |  |           |  +--Poecilographa_decora
+                  |  |     |     |  |  |        +--| (86)
+                  |  |     |     |  |  |        |  +--Trypetoptera_punctulata
+                  |  |     |     |  |  |     +--| (64)
+                  |  |     |     |  |  |     |  |  +--Limnia_unguicornis
+                  |  |     |     |  |  |     |  +--| (97)
+                  |  |     |     |  |  |     |     |  +**Limnia_boscii
+                  |  |     |     |  |  |     |     +--| (100)
+                  |  |     |     |  |  |     |        +--Limnia_sandovalensis
+                  |  |     |     |  |  |  +--| (70)
+                  |  |     |     |  |  |  |  |     +--Pherbina_coryleti
+                  |  |     |     |  |  |  |  |  +--| (68)
+                  |  |     |     |  |  |  |  |  |  +--Pherbina_mediterranea
+                  |  |     |     |  |  |  |  +--| (98)
+                  |  |     |     |  |  |  |     +--Pherbina_intermedia
+                  |  |     |     |  |  +--| (90)
+                  |  |     |     |  |     |        +--Limnia_ottawensis
+                  |  |     |     |  |     |     +--| (100)
+                  |  |     |     |  |     |     |  +--Limnia_lindbergi
+                  |  |     |     |  |     |  +--| (100)
+                  |  |     |     |  |     |  |  +--Trypetoptera_canadensis
+                  |  |     |     |  |     +--| (80)
+                  |  |     |     |  |        +--Calliscia_callisceles
+                  |  |     |     +--| (97)
+                  |  |     |        |  +--Ilione_trifaria
+                  |  |     |        +--| (81)
+                  |  |     |           |  +--Hedria_mixta
+                  |  |     |           +--| (97)
+                  |  |     |              +--Neolimnia_obscura
+                  |  |  +--| (98)
+                  |  |  |  |     +--Psacadina_vittigera
+                  |  |  |  |  +--| (100)
+                  |  |  |  |  |  +--Psacadina_zernyi
+                  |  |  |  +--| (87)
+                  |  |  |     +--Renocera_johnsoni
+                  |  +--| (99)
+                  |     |     +--Renocera_pallida
+                  |     |  +--| (100)
+                  |     |  |  +--Renocera_amanda
+                  |     +--| (99)
+                  |        +--Renocera_striata
+               +--| (21)
+               |  +--Pherbellia_pallidiventris
+            +--| (23)
+            |  +--Salticella_fasciata
+         +--| (21)
+         |  |              +--Colobaea_bifasciella
+         |  |           +--| (94)
+         |  |           |  +--Parectinocera_inaequalis
+         |  |        +--| (80)
+         |  |        |  +--Colobaea_pectoralis
+         |  |     +--| (79)
+         |  |     |  |  +--Pherbellia_brunnipes
+         |  |     |  +--| (84)
+         |  |     |     +--Colobaea_punctata
+         |  |  +--| (55)
+         |  |  |  |     +--Pherbellia_albocostata
+         |  |  |  |  +--| (49)
+         |  |  |  |  |  |           +--Pherbellia_scutellaris
+         |  |  |  |  |  |        +--| (100)
+         |  |  |  |  |  |        |  +--Pherbellia_rozkosnyi
+         |  |  |  |  |  |     +**| (57)
+         |  |  |  |  |  |     |  +--Pherbellia_silana
+         |  |  |  |  |  |  +--| (42)
+         |  |  |  |  |  |  |  +--Thecomyia_lateralis
+         |  |  |  |  |  +--| (74)
+         |  |  |  |  |     |  +--Pherbellia_ventralis
+         |  |  |  |  |     +--| (48)
+         |  |  |  |  |        +--Pherbellia_obscura
+         |  |  |  +--| (64)
+         |  |  |     |                 +--Pteromicra_leucopeza
+         |  |  |     |              +--| (96)
+         |  |  |     |              |  +--Pteromicra_angustipennis
+         |  |  |     |           +--| (97)
+         |  |  |     |           |  +--Pteromicra_similis
+         |  |  |     |        +--| (89)
+         |  |  |     |        |  +--Pteromicra_oldenbergi
+         |  |  |     |     +--| (88)
+         |  |  |     |     |  +--Pteromicra_glabricula
+         |  |  |     |  +--| (94)
+         |  |  |     |  |  +--Pteromicra_pectorosa
+         |  |  |     +**| (51)
+         |  |  |        +--Eutrichomelina_fulvipennis
+         |  +--| (48)
+         |     |     +--Sciomyza_dryomyzina
+         |     |  +--| (93)
+         |     |  |  +--Sciomyza_simplex
+         |     +--| (98)
+         |        |  +--Sciomyza_aristalis
+         |        +--| (97)
+         |           +--Sciomyza_sebezhica
+      +--| (63)
+      |  |     +--Pherbellia_cinerella
+      |  |  +--| (24)
+      |  |  |  +--Pherbellia_schoenherri
+      |  +--| (17)
+      |     |     +--Atrichomelina_pubera
+      |     |  +--| (98)
+      |     |  |  +--Pherbellia_tenuipes
+      |     +--| (91)
+      |        +--Pherbellia_dubia
+   +--| (74)
+   |  |     +--Pherbellia_argyra
+   |  |  +--| (67)
+   |  |  |  +--Pherbellia_nana
+   |  +--| (96)
+   |     |        +--Pherbellia_dorsata
+   |     |     +--| (100)
+   |     |     |  |  +--Pherbellia_obtusa
+   |     |     |  +--| (100)
+   |     |     |     +--Pherbellia_quadrata
+   |     |  +--| (100)
+   |     |  |  +--Pherbellia_griseola
+   |     +--| (68)
+   |        +--Pherbellia_fisheri
++--| (83)
+|  |  +--Pherbellia_annulipes
+|  +--| (89)
+|     +--Tetanura_pallidiventris
+|
++--Exorista_larvarum
+|
++-------------------------------Apis_mellifera
+
+Tree in newick format:
+
+(((((((((Anticheta_analis:0.0681103592,(((Anticheta_brevipennis:0.0998477675,(Anticheta_nigra:0.0603244992,(Protodictya_nubilipennis:0.0711155588,Tetanoceroides_bisetosus:0.0945156070)93:0.0243929740)89:0.0251665960)89:0.0111483594,Anticheta_melanosoma:0.0582131745)87:0.0032500940,Culex_pipiens:7.3831430846)97:0.0130154597)95:0.0124133763,(((((((Coremacera_fabricii:0.1190178423,Coremacera_marginata:0.0494825908)98:0.0454285555,((Euthycera_alaris:0.0184592161,Euthycera_fumigata:0.0296570849)100:0.0387257915,Euthycera_cribrata:0.0735523178)98:0.0199567056)74:0.0029833343,(Dictyacium_firmum:0.0724437295,Euthycera_arcuata:0.0703138983)100:0.0253114908)100:0.0253841503,(((Dichetophora_finlandica:0.0425321561,Dichetophora_obliterata:0.0460163349)100:0.0464431728,(Sepedomerus_macropus:0.0858477998,Sepedonea_guatemalana:0.0468500195)99:0.0160567360)99:0.0150818049,(Ectinocera_borealis:0.1015501483,Euthycera_chaerophylli:0.1318280300)95:0.0158518879)97:0.0184880953)96:0.0095509791,((((((Elgiva_cucularia:0.0639312311,Elgiva_solicita:0.0494528475)100:0.0194827650,(Elgiva_connexa:0.0528267804,(Neolimnia_sigma:0.0610743756,(Perilimnia_albifacies:0.0472133983,Shannonia_meridionalis:0.0375824015)95:0.0057156294)99:0.0123550423)97:0.0107692405)62:0.0023313744,Anticheta_borealis:0.0697765505)71:0.0099564433,Hydromya_dorsalis:0.0642410880)95:0.0080044373,((((((((((Tetanocera_arrogans:0.1010411272,(Tetanocera_melanostigma:0.0764127287,(Tetanocera_oxia:0.0416036704,Tetanocera_rotundicornis:0.0320959738)100:0.0508397725)100:0.0533570434)81:0.0071481869,Tetanocera_elata:0.0977056122)81:0.0111362941,Tetanocera_plebeja:0.0888824981)98:0.0122226657,(Tetanocera_clara:0.0820257976,Tetanocera_valida:0.0744451385)100:0.0288446466)99:0.0097237264,(Tetanocera_ferruginea:0.0390020017,(Tetanocera_bergi:0.0201418726,Tetanocera_lapponica:0.0604854515)100:0.0310895727)100:0.0381562090)92:0.0064427274,Tetanocera_phyllophora:0.0905629771)98:0.0117602924,((Tetanocera_freyi:0.0300029077,Tetanocera_silvatica:0.0334396204)100:0.0400213964,((Tetanocera_amurensis:0.0963147910,Tetanocera_hyalipennis:0.0904582874)94:0.0138868492,((((Tetanocera_arnaudi:0.1211122735,Tetanocera_soror:0.0481638007)97:0.0165771855,(Tetanocera_loewi:0.0075842283,Tetanocera_mesopora:0.0134725591)100:0.0430352059)96:0.0113591232,((Tetanocera_kerteszi:0.0344211087,Tetanocera_montana:0.0278045845)100:0.0495693312,(Tetanocera_latifibula:0.0242615666,Tetanocera_obtusifibula:0.0187579496)100:0.0321812820)80:0.0055802538)98:0.0067471092,(Tetanocera_plumosa:0.0501365993,Tetanocera_vicina:0.0605591577)100:0.0203969130)100:0.0096795293)87:0.0027019201)88:0.0020979862)100:0.0047383127,(Tetanocera_robusta:0.0478837814,Tetanocera_annae:0.0623612361)100:0.0199625206)99:0.0112878619,((((((Dictya_borealis:0.0020205238,Dictya_texensis:0.0019794264)99:0.0029337270,(((Dictya_expansa:0.0018471881,Dictya_pictipes:0.0016835543)40:0.0000026865,Dictya_floridensis:0.0016324328)95:0.0004181614,Dictya_stricta:0.0004113023)98:0.0024064791)90:0.0013013804,Dictya_steyskali:0.0142697235)91:0.0014467544,Dictya_gaigei:0.0046816142)100:0.0348260578,((Hoplodictya_acuticornis:0.0448096457,Hoplodictya_spinicornis:0.0652027596)100:0.0466892823,Dictyodes_dictyodes:0.0990886131)77:0.0085915261)77:0.0146346259,Pherbecta_limenitis:0.1055611363)70:0.0112256343)48:0.0014478764,Trypetolimnia_rossica:0.1057018120)51:0.0031667726)96:0.0032771549,((Ilione_albiseta:0.0645850833,(((((Ilione_lineata:0.0874686666,Poecilographa_decora:0.0756454423)72:0.0066690834,Trypetoptera_punctulata:0.0689122938)86:0.0140968753,(Limnia_unguicornis:0.0608460998,(Limnia_boscii:0.0000020818,Limnia_sandovalensis:0.0020039730)100:0.0719274106)97:0.0127428830)64:0.0035144196,((Pherbina_coryleti:0.0411537215,Pherbina_mediterranea:0.0384528056)68:0.0009651139,Pherbina_intermedia:0.0709941871)98:0.0276857815)70:0.0037889173,(((Limnia_ottawensis:0.0049290356,Limnia_lindbergi:0.0052985645)100:0.0444613678,Trypetoptera_canadensis:0.0516584080)100:0.0174248350,Calliscia_callisceles:0.0965264820)80:0.0073706812)90:0.0067051818)82:0.0118743609,(Ilione_trifaria:0.0959308499,(Hedria_mixta:0.0673523087,Neolimnia_obscura:0.0502968403)97:0.0124837092)81:0.0099729610)97:0.0131288926)96:0.0049817140)96:0.0060127917,((Psacadina_vittigera:0.0475027871,Psacadina_zernyi:0.0365262964)100:0.0387280137,Renocera_johnsoni:0.1056028639)87:0.0079865327)98:0.0072613097,((Renocera_pallida:0.0597946667,Renocera_amanda:0.1010074997)100:0.0367220309,Renocera_striata:0.0764350258)99:0.0213416574)99:0.0104317285)100:0.0486343103,Pherbellia_pallidiventris:0.0293316603)21:0.0061003626,Salticella_fasciata:0.1300815520)23:0.0211847299,(((((Colobaea_bifasciella:0.0469770097,Parectinocera_inaequalis:0.0208844074)94:0.0047767870,Colobaea_pectoralis:0.0441232774)80:0.0054549801,(Pherbellia_brunnipes:0.0390567980,Colobaea_punctata:0.0271184127)84:0.0081137965)79:0.0070798311,((Pherbellia_albocostata:0.0591840679,((((Pherbellia_scutellaris:0.0026366979,Pherbellia_rozkosnyi:0.0022576361)100:0.0243326272,Pherbellia_silana:0.0140947453)57:0.0000025597,Thecomyia_lateralis:0.0730037612)42:0.0048718102,(Pherbellia_ventralis:0.0182923610,Pherbellia_obscura:0.0194116404)48:0.0016202922)74:0.0071985460)49:0.0054012120,((((((Pteromicra_leucopeza:0.0170461514,Pteromicra_angustipennis:0.0418044626)96:0.0053134557,Pteromicra_similis:0.0269611406)97:0.0046744696,Pteromicra_oldenbergi:0.0362836964)89:0.0039525506,Pteromicra_glabricula:0.0292730176)88:0.0047351652,Pteromicra_pectorosa:0.0289568331)94:0.0068283884,Eutrichomelina_fulvipennis:0.0296193338)51:0.0000021955)64:0.0046972028)55:0.0047832527,((Sciomyza_dryomyzina:0.0222773652,Sciomyza_simplex:0.0169258461)93:0.0073995163,(Sciomyza_aristalis:0.0710789219,Sciomyza_sebezhica:0.0434990247)97:0.0038225203)98:0.0217947279)48:0.0034500124)21:0.0046077846,((Pherbellia_cinerella:0.0839764481,Pherbellia_schoenherri:0.0515348359)24:0.0204880935,((Atrichomelina_pubera:0.0348031605,Pherbellia_tenuipes:0.0280799376)98:0.0074621939,Pherbellia_dubia:0.0348302919)91:0.0048286525)17:0.0044380326)63:0.0030050215,((Pherbellia_argyra:0.0308289348,Pherbellia_nana:0.0309248373)67:0.0059948705,(((Pherbellia_dorsata:0.0151782611,(Pherbellia_obtusa:0.0071407969,Pherbellia_quadrata:0.0108718165)100:0.0172844233)100:0.0038712443,Pherbellia_griseola:0.0204737571)100:0.0064305586,Pherbellia_fisheri:0.0282323676)68:0.0019374183)96:0.0094639566)74:0.0075128693,(Pherbellia_annulipes:0.0822074884,Tetanura_pallidiventris:0.0998789679)89:0.0066206907)83:0.0568689598,Exorista_larvarum:0.0536650776,Apis_mellifera:4.1515978739);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -90360.230999
+Robinson-Foulds distance between ML tree and consensus tree: 12
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                        +--Anticheta_analis
+                     +--| (95)
+                     |  |        +--Anticheta_brevipennis
+                     |  |     +--| (89)
+                     |  |     |  |  +--Anticheta_nigra
+                     |  |     |  +--| (89)
+                     |  |     |     |  +--Protodictya_nubilipennis
+                     |  |     |     +--| (93)
+                     |  |     |        +--Tetanoceroides_bisetosus
+                     |  |  +--| (87)
+                     |  |  |  +--Anticheta_melanosoma
+                     |  +--| (97)
+                     |     +---------------------------------------------------------Culex_pipiens
+                  +--| (100)
+                  |  |                    +--Coremacera_fabricii
+                  |  |                 +--| (98)
+                  |  |                 |  +--Coremacera_marginata
+                  |  |              +--| (74)
+                  |  |              |  |     +--Euthycera_alaris
+                  |  |              |  |  +--| (100)
+                  |  |              |  |  |  +--Euthycera_fumigata
+                  |  |              |  +--| (98)
+                  |  |              |     +--Euthycera_cribrata
+                  |  |           +--| (100)
+                  |  |           |  |  +--Dictyacium_firmum
+                  |  |           |  +--| (100)
+                  |  |           |     +--Euthycera_arcuata
+                  |  |        +--| (96)
+                  |  |        |  |        +--Dichetophora_finlandica
+                  |  |        |  |     +--| (100)
+                  |  |        |  |     |  +--Dichetophora_obliterata
+                  |  |        |  |  +--| (99)
+                  |  |        |  |  |  |  +--Sepedomerus_macropus
+                  |  |        |  |  |  +--| (99)
+                  |  |        |  |  |     +--Sepedonea_guatemalana
+                  |  |        |  +--| (97)
+                  |  |        |     |  +--Ectinocera_borealis
+                  |  |        |     +--| (95)
+                  |  |        |        +--Euthycera_chaerophylli
+                  |  |     +--| (96)
+                  |  |     |  |                 +--Elgiva_cucularia
+                  |  |     |  |              +--| (100)
+                  |  |     |  |              |  +--Elgiva_solicita
+                  |  |     |  |           +--| (62)
+                  |  |     |  |           |  |  +--Elgiva_connexa
+                  |  |     |  |           |  +--| (97)
+                  |  |     |  |           |     |  +--Neolimnia_sigma
+                  |  |     |  |           |     +--| (99)
+                  |  |     |  |           |        |  +--Perilimnia_albifacies
+                  |  |     |  |           |        +--| (95)
+                  |  |     |  |           |           +--Shannonia_meridionalis
+                  |  |     |  |        +--| (71)
+                  |  |     |  |        |  +--Anticheta_borealis
+                  |  |     |  |     +--| (95)
+                  |  |     |  |     |  +--Hydromya_dorsalis
+                  |  |     |  |  +--| (96)
+                  |  |     |  |  |  |                             +--Tetanocera_arrogans
+                  |  |     |  |  |  |                          +--| (81)
+                  |  |     |  |  |  |                          |  |  +--Tetanocera_melanostigma
+                  |  |     |  |  |  |                          |  +--| (100)
+                  |  |     |  |  |  |                          |     |  +--Tetanocera_oxia
+                  |  |     |  |  |  |                          |     +--| (100)
+                  |  |     |  |  |  |                          |        +--Tetanocera_rotundicornis
+                  |  |     |  |  |  |                       +--| (81)
+                  |  |     |  |  |  |                       |  +--Tetanocera_elata
+                  |  |     |  |  |  |                    +--| (98)
+                  |  |     |  |  |  |                    |  +--Tetanocera_plebeja
+                  |  |     |  |  |  |                 +--| (99)
+                  |  |     |  |  |  |                 |  |  +--Tetanocera_clara
+                  |  |     |  |  |  |                 |  +--| (100)
+                  |  |     |  |  |  |                 |     +--Tetanocera_valida
+                  |  |     |  |  |  |              +--| (92)
+                  |  |     |  |  |  |              |  |  +--Tetanocera_ferruginea
+                  |  |     |  |  |  |              |  +--| (100)
+                  |  |     |  |  |  |              |     |  +--Tetanocera_bergi
+                  |  |     |  |  |  |              |     +--| (100)
+                  |  |     |  |  |  |              |        +--Tetanocera_lapponica
+                  |  |     |  |  |  |           +--| (98)
+                  |  |     |  |  |  |           |  +--Tetanocera_phyllophora
+                  |  |     |  |  |  |        +--| (100)
+                  |  |     |  |  |  |        |  |     +--Tetanocera_freyi
+                  |  |     |  |  |  |        |  |  +--| (100)
+                  |  |     |  |  |  |        |  |  |  +--Tetanocera_silvatica
+                  |  |     |  |  |  |        |  +--| (88)
+                  |  |     |  |  |  |        |     |     +--Tetanocera_amurensis
+                  |  |     |  |  |  |        |     |  +--| (94)
+                  |  |     |  |  |  |        |     |  |  +--Tetanocera_hyalipennis
+                  |  |     |  |  |  |        |     +--| (87)
+                  |  |     |  |  |  |        |        |           +--Tetanocera_arnaudi
+                  |  |     |  |  |  |        |        |        +--| (97)
+                  |  |     |  |  |  |        |        |        |  +--Tetanocera_soror
+                  |  |     |  |  |  |        |        |     +--| (96)
+                  |  |     |  |  |  |        |        |     |  |  +--Tetanocera_loewi
+                  |  |     |  |  |  |        |        |     |  +--| (100)
+                  |  |     |  |  |  |        |        |     |     +--Tetanocera_mesopora
+                  |  |     |  |  |  |        |        |  +--| (98)
+                  |  |     |  |  |  |        |        |  |  |     +--Tetanocera_kerteszi
+                  |  |     |  |  |  |        |        |  |  |  +--| (100)
+                  |  |     |  |  |  |        |        |  |  |  |  +--Tetanocera_montana
+                  |  |     |  |  |  |        |        |  |  +--| (80)
+                  |  |     |  |  |  |        |        |  |     |  +--Tetanocera_latifibula
+                  |  |     |  |  |  |        |        |  |     +--| (100)
+                  |  |     |  |  |  |        |        |  |        +--Tetanocera_obtusifibula
+                  |  |     |  |  |  |        |        +--| (100)
+                  |  |     |  |  |  |        |           |  +--Tetanocera_plumosa
+                  |  |     |  |  |  |        |           +--| (100)
+                  |  |     |  |  |  |        |              +--Tetanocera_vicina
+                  |  |     |  |  |  |     +--| (99)
+                  |  |     |  |  |  |     |  |  +--Tetanocera_robusta
+                  |  |     |  |  |  |     |  +--| (100)
+                  |  |     |  |  |  |     |     +--Tetanocera_annae
+                  |  |     |  |  |  |  +--| (48)
+                  |  |     |  |  |  |  |  |                 +--Dictya_borealis
+                  |  |     |  |  |  |  |  |              +--| (99)
+                  |  |     |  |  |  |  |  |              |  +--Dictya_texensis
+                  |  |     |  |  |  |  |  |           +--| (90)
+                  |  |     |  |  |  |  |  |           |  |        +--Dictya_expansa
+                  |  |     |  |  |  |  |  |           |  |     +--| (59)
+                  |  |     |  |  |  |  |  |           |  |     |  +--Dictya_floridensis
+                  |  |     |  |  |  |  |  |           |  |  +--| (95)
+                  |  |     |  |  |  |  |  |           |  |  |  +--Dictya_pictipes
+                  |  |     |  |  |  |  |  |           |  +--| (98)
+                  |  |     |  |  |  |  |  |           |     +--Dictya_stricta
+                  |  |     |  |  |  |  |  |        +--| (91)
+                  |  |     |  |  |  |  |  |        |  +--Dictya_steyskali
+                  |  |     |  |  |  |  |  |     +--| (100)
+                  |  |     |  |  |  |  |  |     |  +--Dictya_gaigei
+                  |  |     |  |  |  |  |  |  +--| (77)
+                  |  |     |  |  |  |  |  |  |  |     +--Hoplodictya_acuticornis
+                  |  |     |  |  |  |  |  |  |  |  +--| (100)
+                  |  |     |  |  |  |  |  |  |  |  |  +--Hoplodictya_spinicornis
+                  |  |     |  |  |  |  |  |  |  +--| (77)
+                  |  |     |  |  |  |  |  |  |     +--Dictyodes_dictyodes
+                  |  |     |  |  |  |  |  +--| (70)
+                  |  |     |  |  |  |  |     +--Pherbecta_limenitis
+                  |  |     |  |  |  +--| (51)
+                  |  |     |  |  |     +--Trypetolimnia_rossica
+                  |  |     |  +--| (96)
+                  |  |     |     |     +--Ilione_albiseta
+                  |  |     |     |  +--| (82)
+                  |  |     |     |  |  |              +--Ilione_lineata
+                  |  |     |     |  |  |           +--| (72)
+                  |  |     |     |  |  |           |  +--Poecilographa_decora
+                  |  |     |     |  |  |        +--| (86)
+                  |  |     |     |  |  |        |  +--Trypetoptera_punctulata
+                  |  |     |     |  |  |     +--| (64)
+                  |  |     |     |  |  |     |  |  +--Limnia_unguicornis
+                  |  |     |     |  |  |     |  +--| (97)
+                  |  |     |     |  |  |     |     |  +--Limnia_boscii
+                  |  |     |     |  |  |     |     +--| (100)
+                  |  |     |     |  |  |     |        +--Limnia_sandovalensis
+                  |  |     |     |  |  |  +--| (70)
+                  |  |     |     |  |  |  |  |     +--Pherbina_coryleti
+                  |  |     |     |  |  |  |  |  +--| (68)
+                  |  |     |     |  |  |  |  |  |  +--Pherbina_mediterranea
+                  |  |     |     |  |  |  |  +--| (98)
+                  |  |     |     |  |  |  |     +--Pherbina_intermedia
+                  |  |     |     |  |  +--| (90)
+                  |  |     |     |  |     |        +--Limnia_ottawensis
+                  |  |     |     |  |     |     +--| (100)
+                  |  |     |     |  |     |     |  +--Limnia_lindbergi
+                  |  |     |     |  |     |  +--| (100)
+                  |  |     |     |  |     |  |  +--Trypetoptera_canadensis
+                  |  |     |     |  |     +--| (80)
+                  |  |     |     |  |        +--Calliscia_callisceles
+                  |  |     |     +--| (97)
+                  |  |     |        |  +--Ilione_trifaria
+                  |  |     |        +--| (81)
+                  |  |     |           |  +--Hedria_mixta
+                  |  |     |           +--| (97)
+                  |  |     |              +--Neolimnia_obscura
+                  |  |  +--| (98)
+                  |  |  |  |     +--Psacadina_vittigera
+                  |  |  |  |  +--| (100)
+                  |  |  |  |  |  +--Psacadina_zernyi
+                  |  |  |  +--| (87)
+                  |  |  |     +--Renocera_johnsoni
+                  |  +--| (99)
+                  |     |     +--Renocera_pallida
+                  |     |  +--| (100)
+                  |     |  |  +--Renocera_amanda
+                  |     +--| (99)
+                  |        +--Renocera_striata
+               +--| (49)
+               |  +--Salticella_fasciata
+            +--| (37)
+            |  |              +--Colobaea_bifasciella
+            |  |           +--| (94)
+            |  |           |  +--Parectinocera_inaequalis
+            |  |        +--| (80)
+            |  |        |  +--Colobaea_pectoralis
+            |  |     +--| (79)
+            |  |     |  |  +--Pherbellia_brunnipes
+            |  |     |  +--| (84)
+            |  |     |     +--Colobaea_punctata
+            |  |  +--| (55)
+            |  |  |  |     +--Pherbellia_albocostata
+            |  |  |  |  +--| (49)
+            |  |  |  |  |  |           +--Pherbellia_scutellaris
+            |  |  |  |  |  |        +--| (100)
+            |  |  |  |  |  |        |  +--Pherbellia_rozkosnyi
+            |  |  |  |  |  |     +--| (57)
+            |  |  |  |  |  |     |  +--Pherbellia_silana
+            |  |  |  |  |  |  +--| (42)
+            |  |  |  |  |  |  |  +--Thecomyia_lateralis
+            |  |  |  |  |  +--| (74)
+            |  |  |  |  |     |  +--Pherbellia_ventralis
+            |  |  |  |  |     +--| (48)
+            |  |  |  |  |        +--Pherbellia_obscura
+            |  |  |  +--| (64)
+            |  |  |     |                 +--Pteromicra_leucopeza
+            |  |  |     |              +--| (96)
+            |  |  |     |              |  +--Pteromicra_angustipennis
+            |  |  |     |           +--| (97)
+            |  |  |     |           |  +--Pteromicra_similis
+            |  |  |     |        +--| (89)
+            |  |  |     |        |  +--Pteromicra_oldenbergi
+            |  |  |     |     +--| (88)
+            |  |  |     |     |  +--Pteromicra_glabricula
+            |  |  |     |  +--| (94)
+            |  |  |     |  |  +--Pteromicra_pectorosa
+            |  |  |     +--| (51)
+            |  |  |        +--Eutrichomelina_fulvipennis
+            |  +--| (48)
+            |     |     +--Sciomyza_dryomyzina
+            |     |  +--| (93)
+            |     |  |  +--Sciomyza_simplex
+            |     +--| (98)
+            |        |  +--Sciomyza_aristalis
+            |        +--| (97)
+            |           +--Sciomyza_sebezhica
+         +--| (61)
+         |  |     +--Pherbellia_cinerella
+         |  |  +--| (75)
+         |  |  |  +--Pherbellia_pallidiventris
+         |  +--| (74)
+         |     +--Pherbellia_schoenherri
+      +--| (63)
+      |  |     +--Atrichomelina_pubera
+      |  |  +--| (98)
+      |  |  |  +--Pherbellia_tenuipes
+      |  +--| (91)
+      |     +--Pherbellia_dubia
+   +--| (74)
+   |  |     +--Pherbellia_argyra
+   |  |  +--| (67)
+   |  |  |  +--Pherbellia_nana
+   |  +--| (96)
+   |     |        +--Pherbellia_dorsata
+   |     |     +--| (100)
+   |     |     |  |  +--Pherbellia_obtusa
+   |     |     |  +--| (100)
+   |     |     |     +--Pherbellia_quadrata
+   |     |  +--| (100)
+   |     |  |  +--Pherbellia_griseola
+   |     +--| (68)
+   |        +--Pherbellia_fisheri
++--| (83)
+|  |  +--Pherbellia_annulipes
+|  +--| (89)
+|     +--Tetanura_pallidiventris
+|
++--Exorista_larvarum
+|
++-------------------------------Apis_mellifera
+
+
+Consensus tree in newick format: 
+
+(((((((((Anticheta_analis:0.0671144257,(((Anticheta_brevipennis:0.1000676793,(Anticheta_nigra:0.0597105463,(Protodictya_nubilipennis:0.0714890317,Tetanoceroides_bisetosus:0.0951401286)93:0.0242410940)89:0.0251969542)89:0.0101698267,Anticheta_melanosoma:0.0593823468)87:0.0033781607,Culex_pipiens:7.3950623748)97:0.0134540877)95:0.0122131052,(((((((Coremacera_fabricii:0.1193052259,Coremacera_marginata:0.0494975835)98:0.0450899405,((Euthycera_alaris:0.0186553303,Euthycera_fumigata:0.0294816438)100:0.0382994088,Euthycera_cribrata:0.0737258811)98:0.0198218698)74:0.0033672070,(Dictyacium_firmum:0.0722228659,Euthycera_arcuata:0.0704520234)100:0.0252158954)100:0.0254810460,(((Dichetophora_finlandica:0.0424846339,Dichetophora_obliterata:0.0460598525)100:0.0461249958,(Sepedomerus_macropus:0.0856720197,Sepedonea_guatemalana:0.0474383391)99:0.0165058539)99:0.0153354609,(Ectinocera_borealis:0.1014889800,Euthycera_chaerophylli:0.1317277917)95:0.0154932585)97:0.0185568894)96:0.0096533597,((((((Elgiva_cucularia:0.0639906209,Elgiva_solicita:0.0493965746)100:0.0195445105,(Elgiva_connexa:0.0531050572,(Neolimnia_sigma:0.0605052205,(Perilimnia_albifacies:0.0477743860,Shannonia_meridionalis:0.0375178845)95:0.0058650586)99:0.0121804302)97:0.0103794569)62:0.0021147901,Anticheta_borealis:0.0703496407)71:0.0100734923,Hydromya_dorsalis:0.0642307981)95:0.0080190655,((((((((((Tetanocera_arrogans:0.1009900986,(Tetanocera_melanostigma:0.0764597086,(Tetanocera_oxia:0.0415577226,Tetanocera_rotundicornis:0.0321453652)100:0.0508352012)100:0.0533863324)81:0.0071927546,Tetanocera_elata:0.0977239358)81:0.0111282808,Tetanocera_plebeja:0.0888443069)98:0.0122399489,(Tetanocera_clara:0.0819886546,Tetanocera_valida:0.0744463172)100:0.0288238061)99:0.0096956829,(Tetanocera_ferruginea:0.0389593757,(Tetanocera_bergi:0.0201238596,Tetanocera_lapponica:0.0605374762)100:0.0311299276)100:0.0381757534)92:0.0064319520,Tetanocera_phyllophora:0.0906607493)98:0.0117544926,((Tetanocera_freyi:0.0299894751,Tetanocera_silvatica:0.0334213208)100:0.0400391472,((Tetanocera_amurensis:0.0963265923,Tetanocera_hyalipennis:0.0904751879)94:0.0138821599,((((Tetanocera_arnaudi:0.1211467751,Tetanocera_soror:0.0481541333)97:0.0165854258,(Tetanocera_loewi:0.0075782572,Tetanocera_mesopora:0.0134770632)100:0.0430733138)96:0.0113536268,((Tetanocera_kerteszi:0.0344258042,Tetanocera_montana:0.0277892706)100:0.0495429672,(Tetanocera_latifibula:0.0242843902,Tetanocera_obtusifibula:0.0187493131)100:0.0322032346)80:0.0055816706)98:0.0067651876,(Tetanocera_plumosa:0.0501111407,Tetanocera_vicina:0.0605588289)100:0.0204280468)100:0.0096866043)87:0.0027005385)88:0.0021112519)100:0.0047000694,(Tetanocera_robusta:0.0479584188,Tetanocera_annae:0.0622954833)100:0.0199958659)99:0.0112863861,((((((Dictya_borealis:0.0020193665,Dictya_texensis:0.0019789182)99:0.0029316667,(((Dictya_expansa:0.0018464795,Dictya_floridensis:0.0016319228)59:0.0000027923,Dictya_pictipes:0.0016822807)95:0.0004177859,Dictya_stricta:0.0004113990)98:0.0024054608)90:0.0012983592,Dictya_steyskali:0.0142682572)91:0.0014497124,Dictya_gaigei:0.0046808911)100:0.0347614541,((Hoplodictya_acuticornis:0.0448310718,Hoplodictya_spinicornis:0.0649221172)100:0.0467760861,Dictyodes_dictyodes:0.0992304305)77:0.0084876276)77:0.0146093587,Pherbecta_limenitis:0.1056439927)70:0.0112601358)48:0.0013514159,Trypetolimnia_rossica:0.1056216405)51:0.0031599481)96:0.0031827569,((Ilione_albiseta:0.0647037995,(((((Ilione_lineata:0.0872444547,Poecilographa_decora:0.0756879411)72:0.0066320252,Trypetoptera_punctulata:0.0689329292)86:0.0140927735,(Limnia_unguicornis:0.0608936883,(Limnia_boscii:0.0000022722,Limnia_sandovalensis:0.0020029087)100:0.0718559789)97:0.0127623047)64:0.0035233163,((Pherbina_coryleti:0.0410848681,Pherbina_mediterranea:0.0385425899)68:0.0010600279,Pherbina_intermedia:0.0709878772)98:0.0276312907)70:0.0036976981,(((Limnia_ottawensis:0.0049446897,Limnia_lindbergi:0.0052794729)100:0.0444266330,Trypetoptera_canadensis:0.0516739911)100:0.0173702982,Calliscia_callisceles:0.0966725726)80:0.0074212580)90:0.0067816914)82:0.0119444817,(Ilione_trifaria:0.0958962455,(Hedria_mixta:0.0673352581,Neolimnia_obscura:0.0502656059)97:0.0125177723)81:0.0099361362)97:0.0132387128)96:0.0049954874)96:0.0061154654,((Psacadina_vittigera:0.0474975372,Psacadina_zernyi:0.0365358267)100:0.0388180414,Renocera_johnsoni:0.1056236841)87:0.0080063168)98:0.0075696933,((Renocera_pallida:0.0597797641,Renocera_amanda:0.1011211359)100:0.0366050060,Renocera_striata:0.0767678081)99:0.0210778894)99:0.0101688478)100:0.0533645237,Salticella_fasciata:0.1279955591)49:0.0232534656,(((((Colobaea_bifasciella:0.0466019652,Parectinocera_inaequalis:0.0211401948)94:0.0049599737,Colobaea_pectoralis:0.0441442816)80:0.0054021841,(Pherbellia_brunnipes:0.0392280833,Colobaea_punctata:0.0270467981)84:0.0083407953)79:0.0070963648,((Pherbellia_albocostata:0.0590864497,((((Pherbellia_scutellaris:0.0026356808,Pherbellia_rozkosnyi:0.0022615838)100:0.0243979533,Pherbellia_silana:0.0141558448)57:0.0000029965,Thecomyia_lateralis:0.0730174983)42:0.0048010964,(Pherbellia_ventralis:0.0181858434,Pherbellia_obscura:0.0194538802)48:0.0016489359)74:0.0072662735)49:0.0052378378,((((((Pteromicra_leucopeza:0.0170250023,Pteromicra_angustipennis:0.0418732794)96:0.0053034489,Pteromicra_similis:0.0270550733)97:0.0047489241,Pteromicra_oldenbergi:0.0361742385)89:0.0038522139,Pteromicra_glabricula:0.0293535641)88:0.0049383660,Pteromicra_pectorosa:0.0288206782)94:0.0068273304,Eutrichomelina_fulvipennis:0.0301047700)51:0.0000021212)64:0.0046116397)55:0.0047567763,((Sciomyza_dryomyzina:0.0221016735,Sciomyza_simplex:0.0171320039)93:0.0072669872,(Sciomyza_aristalis:0.0712509589,Sciomyza_sebezhica:0.0435220622)97:0.0040771592)98:0.0222757521)48:0.0022119627)37:0.0041964640,((Pherbellia_cinerella:0.0760529551,Pherbellia_pallidiventris:0.0284476174)75:0.0084181541,Pherbellia_schoenherri:0.0532499479)74:0.0207387662)61:0.0029195944,((Atrichomelina_pubera:0.0353244153,Pherbellia_tenuipes:0.0278775675)98:0.0082238051,Pherbellia_dubia:0.0340368625)91:0.0068091640)63:0.0021404202,((Pherbellia_argyra:0.0308148706,Pherbellia_nana:0.0310141501)67:0.0060096448,(((Pherbellia_dorsata:0.0152709177,(Pherbellia_obtusa:0.0071396693,Pherbellia_quadrata:0.0108630617)100:0.0170064110)100:0.0037798400,Pherbellia_griseola:0.0204971529)100:0.0064346280,Pherbellia_fisheri:0.0283723164)68:0.0019863328)96:0.0097660874)74:0.0074708149,(Pherbellia_annulipes:0.0824072715,Tetanura_pallidiventris:0.0997417603)89:0.0066660214)83:0.0585317977,Exorista_larvarum:0.0516784434,Apis_mellifera:4.1516028099);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 01:05:04 2027
+Total CPU time used: 1407.682864 seconds (0h:23m:27s)
+Total wall-clock time used: 1433.273948 seconds (0h:23m:53s)
+

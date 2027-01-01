@@ -1,0 +1,562 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 99 taxa with 9 partitions and 7866 total sites (17.0581% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	94	573	277	97	285	285	12S.fasta
+   2	DNA	89	438	229	83	259	259	16S.fasta
+   3	DNA	89	820	189	39	651	651	18S.fasta
+   4	DNA	67	2000	664	276	1427	1427	28S.fasta
+   5	DNA	98	1351	766	482	701	701	COI.fasta
+   6	DNA	92	663	375	249	327	327	COII.fasta
+   7	DNA	93	653	388	253	332	332	CYTB.fasta
+   8	DNA	74	1011	571	267	472	472	EF1A.fasta
+   9	DNA	48	357	219	133	204	204	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TVM+F+R3:12S.fasta,TPM3u+F+I+R3:16S.fasta,TPM3u+R2:18S.fasta,TVM+F+R3:28S.fasta,GTR+F+I+R5:COI.fasta,GTR+F+I+R5:COII.fasta,GTR+F+I+R5:CYTB.fasta,GTR+R3:EF1A.fasta,TIM2+I+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TVM+F+R3          -4027.351    8078.701 + 3.02e-314    8079.258 + 3.23e-314    8130.912 + 1.48e-323
+   2  TPM3u+F+I+R3      -2837.399    5696.799 + 3.02e-314    5697.418 + 3.23e-314    5741.703 + 1.48e-323
+   3  TPM3u+R2          -2463.450    4936.899 + 3.02e-314    4936.973 + 3.23e-314    4960.446 + 1.48e-323
+   4  TVM+F+R3          -9198.738   18421.477 + 3.02e-314   18421.634 + 3.23e-314   18488.688 + 1.48e-323
+   5  GTR+F+I+R5       -26388.993   52813.987 + 3.02e-314   52814.500 + 3.23e-314   52907.741 + 1.48e-323
+   6  GTR+F+I+R5       -12083.479   24202.957 + 3.02e-314   24204.019 + 3.23e-314   24283.899 + 1.48e-323
+   7  GTR+F+I+R5       -14075.132   28186.264 + 3.02e-314   28187.343 + 3.23e-314   28266.932 + 1.48e-323
+   8  GTR+R3            -9097.745   18215.491 + 3.02e-314   18215.711 + 3.23e-314   18264.678 + 1.48e-323
+   9  TIM2+I+G4         -4439.919    8891.837 + 3.02e-314    8892.077 + 3.23e-314    8915.104 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TVM+F+R3       0.3405  TVM{0.349798,3.82629,1.94314,0.401378}+F{0.374303,0.0911226,0.158009,0.376566}+R3{0.882105,0.351436,0.0898182,3.53866,0.0280771,13.255}
+   2  TPM3u+F+I+R3   0.2105  TPM3u{0.158522,2.3168}+F{0.351863,0.112875,0.170737,0.364525}+I{0.42102}+R3{0.482741,0.332571,0.0787358,6.20832,0.0175028,20.0332}
+   3  TPM3u+F+R2     0.0548  TPM3u{0.556868,2.03341}+F{0.260744,0.202666,0.236495,0.300094}+R2{0.951674,0.581986,0.0483264,9.2318}
+   4  TVM+F+R3       0.1735  TVM{0.974681,2.79305,2.11786,0.287493}+F{0.323165,0.159251,0.209352,0.308232}+R3{0.72893,0.0898732,0.222389,1.75539,0.0486807,11.1771}
+   5  GTR+F+I+R5     1.7278  GTR{1.00077,25.0452,20.7099,2.09125,67.0887}+F{0.298052,0.159,0.160216,0.382732}+I{0.454561}+R5{0.230236,0.069674,0.0987523,1.01549,0.144927,2.84035,0.0609223,5.57134,0.0106009,12.5097}
+   6  GTR+F+I+R5     2.0236  GTR{0.174113,13.9488,10.7748,0.327567,67.5295}+F{0.330757,0.150574,0.129808,0.388861}+I{0.246381}+R5{0.339952,0.0170493,0.103898,0.278218,0.149016,1.13418,0.107251,2.85153,0.0535029,9.16692}
+   7  GTR+F+I+R5     3.6145  GTR{1.2571,14.6083,12.81,2.79614,100}+F{0.319627,0.169616,0.121997,0.388759}+I{0.348539}+R5{0.253959,0.016248,0.144761,0.446562,0.139219,1.54219,0.0686281,4.31288,0.0448941,9.3674}
+   8  GTR+F+R3       0.5860  GTR{1.39883,3.59556,1.17299,1.8059,8.094}+F{0.216061,0.318664,0.273395,0.191881}+R3{0.751048,0.0814573,0.149151,2.43511,0.0998009,5.7677}
+   9  TIM2+F+I+G4    1.5633  TIM2{1.78213,4.81513,7.48939}+F{0.236079,0.27322,0.272461,0.218241}+I{0.565568}+G4{1.92095}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -84508.4044 (s.e. 1610.6330)
+Unconstrained log-likelihood (without tree): -41524.4166
+Number of free parameters (#branches + #model parameters): 313
+Akaike information criterion (AIC) score: 169642.8089
+Corrected Akaike information criterion (AICc) score: 169668.8370
+Bayesian information criterion (BIC) score: 171824.5143
+
+Marginal log-likelihood of the tree: -93545.4625
+Marginal Akaike information criterion (mAIC) score: 187716.9250
+
+Total tree length (sum of branch lengths): 18.1200
+Sum of internal branch lengths: 2.7421 (15.1331% of tree length)
+
+WARNING: 1 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon 'Apis_florea' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                      +--Adriapontia_capensis
+                                   +--| (95)
+                                   |  |           +--Brachythoracosepsis_butikensis
+                                   |  |        +--| (100)
+                                   |  |        |  +--Brachythoracosepsis_pseudonotosa
+                                   |  |     +--| (100)
+                                   |  |     |  +--Brachythoracosepsis_saothomensis
+                                   |  |  +--| (100)
+                                   |  |  |  |  +--Brachythoracosepsis_freidbergi
+                                   |  |  |  +--| (100)
+                                   |  |  |     +--Brachythoracosepsis_ruanoliensis
+                                   |  +--| (100)
+                                   |     +--Leptomerosepsis_simplicicrus
+                                +--| (54)
+                                |  |           +--Australosepsis_frontalis
+                                |  |        +--| (100)
+                                |  |        |  +--Australosepsis_niveipennis
+                                |  |     +--| (96)
+                                |  |     |  |        +--Sepsis_coprophila
+                                |  |     |  |     +--| (100)
+                                |  |     |  |     |  +--Sepsis_lateralis
+                                |  |     |  |  +--| (100)
+                                |  |     |  |  |  +--Sepsis_sepsi
+                                |  |     |  +--| (100)
+                                |  |     |     +--Sepsis_nitens
+                                |  |  +--| (99)
+                                |  |  |  |  +--Lasionemopoda_hirsuta
+                                |  |  |  +--| (98)
+                                |  |  |     +--Sepsis_dissimilis
+                                |  +--| (100)
+                                |     |     +--Sepsis_arotrolabis
+                                |     |  +--| (96)
+                                |     |  |  |           +--Sepsis_cynipsea
+                                |     |  |  |        +--| (100)
+                                |     |  |  |        |  +--Sepsis_neocynipsea
+                                |     |  |  |     +--| (84)
+                                |     |  |  |     |  +--Sepsis_thoracica
+                                |     |  |  |  +--| (100)
+                                |     |  |  |  |  +--Sepsis_neglecta
+                                |     |  |  +--| (100)
+                                |     |  |     |           +--Sepsis_fulgens
+                                |     |  |     |        +--| (100)
+                                |     |  |     |        |  +--Sepsis_orthocnemis
+                                |     |  |     |     +--| (100)
+                                |     |  |     |     |  +--Sepsis_violacea
+                                |     |  |     |  +--| (100)
+                                |     |  |     |  |  +--Sepsis_luteipes
+                                |     |  |     +--| (99)
+                                |     |  |        |  +--Sepsis_monostigma
+                                |     |  |        +--| (100)
+                                |     |  |           +--Sepsis_punctum
+                                |     +--| (99)
+                                |        |           +--Sepsis_biflexuosa
+                                |        |        +--| (100)
+                                |        |        |  |  +--Sepsis_duplicata
+                                |        |        |  +--| (100)
+                                |        |        |     +--Sepsis_secunda
+                                |        |     +--| (89)
+                                |        |     |  +--Sepsis_pyrrhosoma
+                                |        |  +--| (100)
+                                |        |  |  |  +--Sepsis_flavimanus
+                                |        |  |  +--| (90)
+                                |        |  |     +--Sepsis_nigripes
+                                |        +--| (100)
+                                |           +--Sepsis_fissa
+                             +--| (100)
+                             |  |                    +--Dicranosepsis_crinita
+                             |  |                 +--| (100)
+                             |  |                 |  |     +--Dicranosepsis_distincta
+                             |  |                 |  |  +--| (100)
+                             |  |                 |  |  |  +--Dicranosepsis_transita
+                             |  |                 |  +--| (100)
+                             |  |                 |     |  +--Dicranosepsis_emiliae
+                             |  |                 |     +--| (98)
+                             |  |                 |        +--Dicranosepsis_hamata
+                             |  |              +--| (95)
+                             |  |              |  |        +--Dicranosepsis_javanica
+                             |  |              |  |     +--| (84)
+                             |  |              |  |     |  +--Dicranosepsis_sauteri
+                             |  |              |  |  +--| (96)
+                             |  |              |  |  |  |  +--Dicranosepsis_olfactoria
+                             |  |              |  |  |  +--| (100)
+                             |  |              |  |  |     +--Dicranosepsis_unipilosa
+                             |  |              |  +--| (100)
+                             |  |              |     +--Dicranosepsis_planitarsis
+                             |  |           +--| (96)
+                             |  |           |  +--Dicranosepsis_revocans
+                             |  |        +--| (99)
+                             |  |        |  +--Dicranosepsis_takoensis
+                             |  |     +--| (100)
+                             |  |     |  +--Dicranosepsis_papuana
+                             |  |  +--| (59)
+                             |  |  |  |  +--Parapalaeosepsis_apicalis
+                             |  |  |  +--| (100)
+                             |  |  |     +--Parapalaeosepsis_plebeia
+                             |  +--| (99)
+                             |     +--Sepsis_indica
+                          +--| (94)
+                          |  |        +--Paratoxopoda_amonane
+                          |  |     +--| (100)
+                          |  |     |  +--Paratoxopoda_similis
+                          |  |  +--| (100)
+                          |  |  |  +--Paratoxopoda_depilis
+                          |  +--| (90)
+                          |     |        +--Perochaeta_cuirassa
+                          |     |     +--| (100)
+                          |     |     |  +--Perochaeta_lobo
+                          |     |  +--| (96)
+                          |     |  |  +--Perochaeta_orientalis
+                          |     +--| (97)
+                          |        +--Perochaeta_dikowi
+                       +--| (17)
+                       |  |     +--Decachaetophora_aeneipes
+                       |  |  +--| (22)
+                       |  |  |  +--Xenosepsis_fukuharai
+                       |  +--| (20)
+                       |     +--Toxopoda_soror
+                    +--| (84)
+                    |  |                 +--Archisepsis_armata
+                    |  |              +--| (100)
+                    |  |              |  +--Archisepsis_diversiformis
+                    |  |           +--| (78)
+                    |  |           |  +--Archisepsis_excavata
+                    |  |        +--| (100)
+                    |  |        |  |     +--Archisepsis_discolor
+                    |  |        |  |  +--| (100)
+                    |  |        |  |  |  +--Archisepsis_pleuralis
+                    |  |        |  +--| (100)
+                    |  |        |     |  +--Archisepsis_ecalcarata
+                    |  |        |     +--| (100)
+                    |  |        |        +--Archisepsis_pusio
+                    |  |     +--| (99)
+                    |  |     |  |  +--Archisepsis_priapus
+                    |  |     |  +--| (100)
+                    |  |     |     +--Pseudopalaeosepsis_nigricoxa
+                    |  |  +--| (99)
+                    |  |  |  |     +--Meropliosepsis_sexsetosa
+                    |  |  |  |  +--| (98)
+                    |  |  |  |  |  +--Microsepsis_furcata
+                    |  |  |  +--| (95)
+                    |  |  |     |     +--Microsepsis_armillata
+                    |  |  |     |  +--| (100)
+                    |  |  |     |  |  +--Microsepsis_mitis
+                    |  |  |     +--| (85)
+                    |  |  |        |  +--Palaeosepsis_bucki
+                    |  |  |        +--| (100)
+                    |  |  |           +--Palaeosepsis_golovastik
+                    |  +--| (32)
+                    |     +--Meroplius_minutus
+                 +--| (71)
+                 |  |        +--Saltella_bezzii
+                 |  |     +--| (100)
+                 |  |     |  +--Saltella_nigripes
+                 |  |  +--| (100)
+                 |  |  |  +--Saltella_sphondylii
+                 |  +--| (99)
+                 |     +--Susanomira_caucasica
+              +--| (70)
+              |  +--Zuskamira_inexpectata
+           +--| (99)
+           |  |     +--Nemopoda_nitidula
+           |  |  +--| (100)
+           |  |  |  +--Nemopoda_pectinulata
+           |  +--| (97)
+           |     |  +--Themira_annulipes
+           |     +--| (83)
+           |        |                 +--Themira_arctica
+           |        |              +--| (96)
+           |        |              |  |  +--Themira_pusilla
+           |        |              |  +--| (100)
+           |        |              |     |  +--Themira_superba
+           |        |              |     +--| (97)
+           |        |              |        +--Themira_maculitarsis
+           |        |           +--| (100)
+           |        |           |  |  +--Themira_flavicoxa
+           |        |           |  +--| (100)
+           |        |           |     +--Themira_lucida
+           |        |        +--| (56)
+           |        |        |  +--Themira_minor
+           |        |     +--| (98)
+           |        |     |  |  +--Themira_biloba
+           |        |     |  +--| (100)
+           |        |     |     +--Themira_putris
+           |        |  +--| (100)
+           |        |  |  +--Themira_nigricornis
+           |        +--| (99)
+           |           |  +--Themira_gracilis
+           |           +--| (100)
+           |              +--Themira_leachi
+        +--| (99)
+        |  +--Orygma_luctuosum
++-------| (100)
+|       +--Exorista_larvarum
+|
++-----------Aedes_aegypti
+|
++-----------------------------------------------------------Apis_florea
+
+Tree in newick format:
+
+((((((((((((Adriapontia_capensis:0.0652498484,((((Brachythoracosepsis_butikensis:0.0010945481,Brachythoracosepsis_pseudonotosa:0.0009220945)100:0.0003763730,Brachythoracosepsis_saothomensis:0.0013279407)100:0.0223300145,(Brachythoracosepsis_freidbergi:0.0233662642,Brachythoracosepsis_ruanoliensis:0.0174379267)100:0.0219608070)100:0.0145863000,Leptomerosepsis_simplicicrus:0.0378766040)100:0.0067306066)95:0.0057466964,((((Australosepsis_frontalis:0.0288138798,Australosepsis_niveipennis:0.0183833488)100:0.0204835386,(((Sepsis_coprophila:0.0035389948,Sepsis_lateralis:0.0033386329)100:0.0212762403,Sepsis_sepsi:0.0230705838)100:0.0213917468,Sepsis_nitens:0.0365917032)100:0.0132434927)96:0.0051130753,(Lasionemopoda_hirsuta:0.0482408598,Sepsis_dissimilis:0.0352888046)98:0.0098710393)99:0.0094862603,((Sepsis_arotrolabis:0.0517945142,((((Sepsis_cynipsea:0.0052447488,Sepsis_neocynipsea:0.0056157416)100:0.0156418405,Sepsis_thoracica:0.0261784913)84:0.0019715198,Sepsis_neglecta:0.0220584276)100:0.0064866156,((((Sepsis_fulgens:0.0021620314,Sepsis_orthocnemis:0.0017405065)100:0.0103207757,Sepsis_violacea:0.0136694163)100:0.0032760441,Sepsis_luteipes:0.0284981339)100:0.0056897686,(Sepsis_monostigma:0.0084665779,Sepsis_punctum:0.0086594483)100:0.0114002040)99:0.0070022947)100:0.0125951288)96:0.0064165903,((((Sepsis_biflexuosa:0.0235930669,(Sepsis_duplicata:0.0054914642,Sepsis_secunda:0.0044807293)100:0.0093213552)100:0.0077778878,Sepsis_pyrrhosoma:0.0327676458)89:0.0057425335,(Sepsis_flavimanus:0.0182171814,Sepsis_nigripes:0.0290565437)90:0.0073185591)100:0.0129725520,Sepsis_fissa:0.0593315412)100:0.0106548198)99:0.0097143673)100:0.0107962853)54:0.0047081883,(((((((Dicranosepsis_crinita:0.0188501733,((Dicranosepsis_distincta:0.0067243798,Dicranosepsis_transita:0.0076688430)100:0.0010677781,(Dicranosepsis_emiliae:0.0056270399,Dicranosepsis_hamata:0.0047670563)98:0.0015300251)100:0.0099326540)100:0.0084802522,(((Dicranosepsis_javanica:0.0138384487,Dicranosepsis_sauteri:0.0317668666)84:0.0037029854,(Dicranosepsis_olfactoria:0.0038657202,Dicranosepsis_unipilosa:0.0042995170)100:0.0127928481)96:0.0027091120,Dicranosepsis_planitarsis:0.0142445290)100:0.0062821587)95:0.0039096081,Dicranosepsis_revocans:0.0316454589)96:0.0046344955,Dicranosepsis_takoensis:0.0325108391)99:0.0086097581,Dicranosepsis_papuana:0.0600719593)100:0.0222474757,(Parapalaeosepsis_apicalis:0.0365294044,Parapalaeosepsis_plebeia:0.0360674655)100:0.0218462778)59:0.0058696041,Sepsis_indica:0.0637038740)99:0.0071271536)100:0.0161431801,(((Paratoxopoda_amonane:0.0046562953,Paratoxopoda_similis:0.0073184385)100:0.0048019842,Paratoxopoda_depilis:0.0308868108)100:0.0828568330,(((Perochaeta_cuirassa:0.0137341013,Perochaeta_lobo:0.0106432371)100:0.0640901118,Perochaeta_orientalis:0.0555324558)96:0.0078066192,Perochaeta_dikowi:0.0625485771)97:0.0145984364)90:0.0069882290)94:0.0082920628,((Decachaetophora_aeneipes:0.0753904474,Xenosepsis_fukuharai:0.0816522500)22:0.0020003162,Toxopoda_soror:0.0824496785)20:0.0130461016)17:0.0099470789,((((((Archisepsis_armata:0.0200774315,Archisepsis_diversiformis:0.0081147678)100:0.0279641800,Archisepsis_excavata:0.0324340243)78:0.0046863643,((Archisepsis_discolor:0.0229462267,Archisepsis_pleuralis:0.0171664841)100:0.0163336993,(Archisepsis_ecalcarata:0.0017156424,Archisepsis_pusio:0.0011782958)100:0.0309096277)100:0.0100733193)100:0.0147997096,(Archisepsis_priapus:0.0371773437,Pseudopalaeosepsis_nigricoxa:0.0374369058)100:0.0163457939)99:0.0125693032,((Meropliosepsis_sexsetosa:0.0655970109,Microsepsis_furcata:0.0377344242)98:0.0199709641,((Microsepsis_armillata:0.0260203815,Microsepsis_mitis:0.0230234478)100:0.0276096038,(Palaeosepsis_bucki:0.0234215873,Palaeosepsis_golovastik:0.0297415512)100:0.0339411285)85:0.0028948719)95:0.0091750105)99:0.0102096001,Meroplius_minutus:0.0722636517)32:0.0060110558)84:0.0111035913,(((Saltella_bezzii:0.0226730886,Saltella_nigripes:0.0173338899)100:0.0166201443,Saltella_sphondylii:0.0437837283)100:0.0355812529,Susanomira_caucasica:0.0620385432)99:0.0084420193)71:0.0085644180,Zuskamira_inexpectata:0.0668987266)70:0.0094603762,((Nemopoda_nitidula:0.0236449532,Nemopoda_pectinulata:0.0246390885)100:0.0413509643,(Themira_annulipes:0.0528135067,((((((Themira_arctica:0.0169252266,(Themira_pusilla:0.0174845094,(Themira_superba:0.0146285389,Themira_maculitarsis:0.0120616213)97:0.0077585314)100:0.0061811266)96:0.0064699717,(Themira_flavicoxa:0.0020702578,Themira_lucida:0.0015624259)100:0.0172731457)100:0.0138484464,Themira_minor:0.0415523139)56:0.0032191871,(Themira_biloba:0.0407962938,Themira_putris:0.0324272779)100:0.0264024527)98:0.0083945259,Themira_nigricornis:0.0355506749)100:0.0146849126,(Themira_gracilis:0.0362285102,Themira_leachi:0.0267453117)100:0.0337559674)99:0.0057746059)83:0.0072177994)97:0.0137492954)99:0.0321662747,Orygma_luctuosum:0.1016720932)99:0.0730493420,Exorista_larvarum:0.1710841016)100:1.4138336470,Aedes_aegypti:2.1638602671,Apis_florea:10.4048060622);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -84508.957066
+Robinson-Foulds distance between ML tree and consensus tree: 8
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                          +--Adriapontia_capensis
+                                       +--| (95)
+                                       |  |           +--Brachythoracosepsis_butikensis
+                                       |  |        +--| (100)
+                                       |  |        |  +--Brachythoracosepsis_pseudonotosa
+                                       |  |     +--| (100)
+                                       |  |     |  +--Brachythoracosepsis_saothomensis
+                                       |  |  +--| (100)
+                                       |  |  |  |  +--Brachythoracosepsis_freidbergi
+                                       |  |  |  +--| (100)
+                                       |  |  |     +--Brachythoracosepsis_ruanoliensis
+                                       |  +--| (100)
+                                       |     +--Leptomerosepsis_simplicicrus
+                                    +--| (54)
+                                    |  |           +--Australosepsis_frontalis
+                                    |  |        +--| (100)
+                                    |  |        |  +--Australosepsis_niveipennis
+                                    |  |     +--| (96)
+                                    |  |     |  |        +--Sepsis_coprophila
+                                    |  |     |  |     +--| (100)
+                                    |  |     |  |     |  +--Sepsis_lateralis
+                                    |  |     |  |  +--| (100)
+                                    |  |     |  |  |  +--Sepsis_sepsi
+                                    |  |     |  +--| (100)
+                                    |  |     |     +--Sepsis_nitens
+                                    |  |  +--| (99)
+                                    |  |  |  |  +--Lasionemopoda_hirsuta
+                                    |  |  |  +--| (98)
+                                    |  |  |     +--Sepsis_dissimilis
+                                    |  +--| (100)
+                                    |     |     +--Sepsis_arotrolabis
+                                    |     |  +--| (96)
+                                    |     |  |  |           +--Sepsis_cynipsea
+                                    |     |  |  |        +--| (100)
+                                    |     |  |  |        |  +--Sepsis_neocynipsea
+                                    |     |  |  |     +--| (84)
+                                    |     |  |  |     |  +--Sepsis_thoracica
+                                    |     |  |  |  +--| (100)
+                                    |     |  |  |  |  +--Sepsis_neglecta
+                                    |     |  |  +--| (100)
+                                    |     |  |     |           +--Sepsis_fulgens
+                                    |     |  |     |        +--| (100)
+                                    |     |  |     |        |  +--Sepsis_orthocnemis
+                                    |     |  |     |     +--| (100)
+                                    |     |  |     |     |  +--Sepsis_violacea
+                                    |     |  |     |  +--| (100)
+                                    |     |  |     |  |  +--Sepsis_luteipes
+                                    |     |  |     +--| (99)
+                                    |     |  |        |  +--Sepsis_monostigma
+                                    |     |  |        +--| (100)
+                                    |     |  |           +--Sepsis_punctum
+                                    |     +--| (99)
+                                    |        |           +--Sepsis_biflexuosa
+                                    |        |        +--| (100)
+                                    |        |        |  |  +--Sepsis_duplicata
+                                    |        |        |  +--| (100)
+                                    |        |        |     +--Sepsis_secunda
+                                    |        |     +--| (89)
+                                    |        |     |  +--Sepsis_pyrrhosoma
+                                    |        |  +--| (100)
+                                    |        |  |  |  +--Sepsis_flavimanus
+                                    |        |  |  +--| (90)
+                                    |        |  |     +--Sepsis_nigripes
+                                    |        +--| (100)
+                                    |           +--Sepsis_fissa
+                                 +--| (100)
+                                 |  |                    +--Dicranosepsis_crinita
+                                 |  |                 +--| (100)
+                                 |  |                 |  |     +--Dicranosepsis_distincta
+                                 |  |                 |  |  +--| (100)
+                                 |  |                 |  |  |  +--Dicranosepsis_transita
+                                 |  |                 |  +--| (100)
+                                 |  |                 |     |  +--Dicranosepsis_emiliae
+                                 |  |                 |     +--| (98)
+                                 |  |                 |        +--Dicranosepsis_hamata
+                                 |  |              +--| (95)
+                                 |  |              |  |        +--Dicranosepsis_javanica
+                                 |  |              |  |     +--| (84)
+                                 |  |              |  |     |  +--Dicranosepsis_sauteri
+                                 |  |              |  |  +--| (96)
+                                 |  |              |  |  |  |  +--Dicranosepsis_olfactoria
+                                 |  |              |  |  |  +--| (100)
+                                 |  |              |  |  |     +--Dicranosepsis_unipilosa
+                                 |  |              |  +--| (100)
+                                 |  |              |     +--Dicranosepsis_planitarsis
+                                 |  |           +--| (96)
+                                 |  |           |  +--Dicranosepsis_revocans
+                                 |  |        +--| (99)
+                                 |  |        |  +--Dicranosepsis_takoensis
+                                 |  |     +--| (100)
+                                 |  |     |  +--Dicranosepsis_papuana
+                                 |  |  +--| (59)
+                                 |  |  |  |  +--Parapalaeosepsis_apicalis
+                                 |  |  |  +--| (100)
+                                 |  |  |     +--Parapalaeosepsis_plebeia
+                                 |  +--| (99)
+                                 |     +--Sepsis_indica
+                              +--| (94)
+                              |  |        +--Paratoxopoda_amonane
+                              |  |     +--| (100)
+                              |  |     |  +--Paratoxopoda_similis
+                              |  |  +--| (100)
+                              |  |  |  +--Paratoxopoda_depilis
+                              |  +--| (90)
+                              |     |        +--Perochaeta_cuirassa
+                              |     |     +--| (100)
+                              |     |     |  +--Perochaeta_lobo
+                              |     |  +--| (96)
+                              |     |  |  +--Perochaeta_orientalis
+                              |     +--| (97)
+                              |        +--Perochaeta_dikowi
+                           +--| (50)
+                           |  +--Decachaetophora_aeneipes
+                        +--| (39)
+                        |  |                 +--Archisepsis_armata
+                        |  |              +--| (100)
+                        |  |              |  +--Archisepsis_diversiformis
+                        |  |           +--| (78)
+                        |  |           |  +--Archisepsis_excavata
+                        |  |        +--| (100)
+                        |  |        |  |     +--Archisepsis_discolor
+                        |  |        |  |  +--| (100)
+                        |  |        |  |  |  +--Archisepsis_pleuralis
+                        |  |        |  +--| (100)
+                        |  |        |     |  +--Archisepsis_ecalcarata
+                        |  |        |     +--| (100)
+                        |  |        |        +--Archisepsis_pusio
+                        |  |     +--| (99)
+                        |  |     |  |  +--Archisepsis_priapus
+                        |  |     |  +--| (100)
+                        |  |     |     +--Pseudopalaeosepsis_nigricoxa
+                        |  |  +--| (99)
+                        |  |  |  |     +--Meropliosepsis_sexsetosa
+                        |  |  |  |  +--| (98)
+                        |  |  |  |  |  +--Microsepsis_furcata
+                        |  |  |  +--| (95)
+                        |  |  |     |     +--Microsepsis_armillata
+                        |  |  |     |  +--| (100)
+                        |  |  |     |  |  +--Microsepsis_mitis
+                        |  |  |     +--| (85)
+                        |  |  |        |  +--Palaeosepsis_bucki
+                        |  |  |        +--| (100)
+                        |  |  |           +--Palaeosepsis_golovastik
+                        |  +--| (51)
+                        |     |  +--Meroplius_minutus
+                        |     +--| (61)
+                        |        +--Xenosepsis_fukuharai
+                     +--| (84)
+                     |  +--Toxopoda_soror
+                  +--| (71)
+                  |  |        +--Saltella_bezzii
+                  |  |     +--| (100)
+                  |  |     |  +--Saltella_nigripes
+                  |  |  +--| (100)
+                  |  |  |  +--Saltella_sphondylii
+                  |  +--| (99)
+                  |     +--Susanomira_caucasica
+               +--| (70)
+               |  +--Zuskamira_inexpectata
+            +--| (99)
+            |  |     +--Nemopoda_nitidula
+            |  |  +--| (100)
+            |  |  |  +--Nemopoda_pectinulata
+            |  +--| (97)
+            |     |  +--Themira_annulipes
+            |     +--| (83)
+            |        |                 +--Themira_arctica
+            |        |              +--| (96)
+            |        |              |  |  +--Themira_pusilla
+            |        |              |  +--| (100)
+            |        |              |     |  +--Themira_superba
+            |        |              |     +--| (97)
+            |        |              |        +--Themira_maculitarsis
+            |        |           +--| (100)
+            |        |           |  |  +--Themira_flavicoxa
+            |        |           |  +--| (100)
+            |        |           |     +--Themira_lucida
+            |        |        +--| (56)
+            |        |        |  +--Themira_minor
+            |        |     +--| (98)
+            |        |     |  |  +--Themira_biloba
+            |        |     |  +--| (100)
+            |        |     |     +--Themira_putris
+            |        |  +--| (100)
+            |        |  |  +--Themira_nigricornis
+            |        +--| (99)
+            |           |  +--Themira_gracilis
+            |           +--| (100)
+            |              +--Themira_leachi
+         +--| (99)
+         |  +--Orygma_luctuosum
++--------| (100)
+|        +--Exorista_larvarum
+|
++----------Aedes_aegypti
+|
++-----------------------------------------------------------Apis_florea
+
+
+Consensus tree in newick format: 
+
+(((((((((((((Adriapontia_capensis:0.0639497453,((((Brachythoracosepsis_butikensis:0.0010741762,Brachythoracosepsis_pseudonotosa:0.0009044591)100:0.0003642430,Brachythoracosepsis_saothomensis:0.0013033620)100:0.0220011686,(Brachythoracosepsis_freidbergi:0.0228318214,Brachythoracosepsis_ruanoliensis:0.0170615587)100:0.0212975198)100:0.0142282478,Leptomerosepsis_simplicicrus:0.0369822910)100:0.0064409829)95:0.0055311391,((((Australosepsis_frontalis:0.0280547371,Australosepsis_niveipennis:0.0179630052)100:0.0199715271,(((Sepsis_coprophila:0.0034513199,Sepsis_lateralis:0.0032646694)100:0.0207675322,Sepsis_sepsi:0.0225050480)100:0.0208726331,Sepsis_nitens:0.0357494234)100:0.0128420947)96:0.0049222552,(Lasionemopoda_hirsuta:0.0471121113,Sepsis_dissimilis:0.0345993912)98:0.0093656030)99:0.0091754197,((Sepsis_arotrolabis:0.0505298254,((((Sepsis_cynipsea:0.0050823894,Sepsis_neocynipsea:0.0054912508)100:0.0152565987,Sepsis_thoracica:0.0254941073)84:0.0018841282,Sepsis_neglecta:0.0215477133)100:0.0062181123,((((Sepsis_fulgens:0.0020960121,Sepsis_orthocnemis:0.0017035255)100:0.0100696416,Sepsis_violacea:0.0132909761)100:0.0032077846,Sepsis_luteipes:0.0277626217)100:0.0054833742,(Sepsis_monostigma:0.0082265218,Sepsis_punctum:0.0084249206)100:0.0110649991)99:0.0068415407)100:0.0124392084)96:0.0060200638,((((Sepsis_biflexuosa:0.0229620382,(Sepsis_duplicata:0.0053258741,Sepsis_secunda:0.0043809369)100:0.0090930338)100:0.0075516071,Sepsis_pyrrhosoma:0.0320502094)89:0.0056031684,(Sepsis_flavimanus:0.0177458769,Sepsis_nigripes:0.0284110978)90:0.0069635547)100:0.0126663103,Sepsis_fissa:0.0579803589)100:0.0102820812)99:0.0094775824)100:0.0104662094)54:0.0043392492,(((((((Dicranosepsis_crinita:0.0185410960,((Dicranosepsis_distincta:0.0066135901,Dicranosepsis_transita:0.0075361874)100:0.0010367758,(Dicranosepsis_emiliae:0.0055239698,Dicranosepsis_hamata:0.0046757110)98:0.0015051200)100:0.0096673380)100:0.0082277003,(((Dicranosepsis_javanica:0.0136395686,Dicranosepsis_sauteri:0.0313450377)84:0.0035960646,(Dicranosepsis_olfactoria:0.0037808401,Dicranosepsis_unipilosa:0.0042150459)100:0.0125017572)96:0.0026378795,Dicranosepsis_planitarsis:0.0139828184)100:0.0061275140)95:0.0037825353,Dicranosepsis_revocans:0.0310027401)96:0.0043825161,Dicranosepsis_takoensis:0.0319054910)99:0.0081074097,Dicranosepsis_papuana:0.0590417641)100:0.0217665394,(Parapalaeosepsis_apicalis:0.0357090617,Parapalaeosepsis_plebeia:0.0353396479)100:0.0211321371)59:0.0057327089,Sepsis_indica:0.0623356747)99:0.0071541054)100:0.0161892860,(((Paratoxopoda_amonane:0.0044496971,Paratoxopoda_similis:0.0071732683)100:0.0047581200,Paratoxopoda_depilis:0.0299130625)100:0.0808849707,(((Perochaeta_cuirassa:0.0131964722,Perochaeta_lobo:0.0104435605)100:0.0623564644,Perochaeta_orientalis:0.0540356467)96:0.0073200532,Perochaeta_dikowi:0.0609036604)97:0.0140810859)90:0.0058062464)94:0.0080984171,Decachaetophora_aeneipes:0.0871674099)50:0.0094873258,((((((Archisepsis_armata:0.0194686019,Archisepsis_diversiformis:0.0078766884)100:0.0270639278,Archisepsis_excavata:0.0315172386)78:0.0044111431,((Archisepsis_discolor:0.0222855693,Archisepsis_pleuralis:0.0166086986)100:0.0156892471,(Archisepsis_ecalcarata:0.0016757013,Archisepsis_pusio:0.0011184154)100:0.0301235014)100:0.0096738490)100:0.0143350381,(Archisepsis_priapus:0.0359275106,Pseudopalaeosepsis_nigricoxa:0.0364117278)100:0.0158834851)99:0.0122369899,((Meropliosepsis_sexsetosa:0.0637902369,Microsepsis_furcata:0.0366003380)98:0.0192589534,((Microsepsis_armillata:0.0252441302,Microsepsis_mitis:0.0224443861)100:0.0267869888,(Palaeosepsis_bucki:0.0227443070,Palaeosepsis_golovastik:0.0289085282)100:0.0328401675)85:0.0026698006)95:0.0087385785)99:0.0101164341,(Meroplius_minutus:0.0541622270,Xenosepsis_fukuharai:0.0796272052)61:0.0161486759)51:0.0053918071)39:0.0057139653,Toxopoda_soror:0.0884863690)84:0.0060803779,(((Saltella_bezzii:0.0218988733,Saltella_nigripes:0.0168237243)100:0.0159545866,Saltella_sphondylii:0.0425231113)100:0.0345633374,Susanomira_caucasica:0.0603946005)99:0.0074809564)71:0.0083769260,Zuskamira_inexpectata:0.0646033335)70:0.0094682689,((Nemopoda_nitidula:0.0234546977,Nemopoda_pectinulata:0.0241184520)100:0.0388460628,(Themira_annulipes:0.0508653167,((((((Themira_arctica:0.0163600691,(Themira_pusilla:0.0169949475,(Themira_superba:0.0152137063,Themira_maculitarsis:0.0117072213)97:0.0061993607)100:0.0059836575)96:0.0062816823,(Themira_flavicoxa:0.0020127456,Themira_lucida:0.0015085852)100:0.0167097766)100:0.0134283479,Themira_minor:0.0402131860)56:0.0030601355,(Themira_biloba:0.0394116637,Themira_putris:0.0314530414)100:0.0254562470)98:0.0080092770,Themira_nigricornis:0.0345147620)100:0.0142857093,(Themira_gracilis:0.0351597285,Themira_leachi:0.0259710835)100:0.0322534472)99:0.0056635253)83:0.0070414198)97:0.0132247048)99:0.0303131575,Orygma_luctuosum:0.0996428154)99:0.0651577832,Exorista_larvarum:0.1704985606)100:1.6112414563,Aedes_aegypti:1.9679782806,Apis_florea:9.9999989637);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 01:05:54 2027
+Total CPU time used: 575.550583 seconds (0h:9m:35s)
+Total wall-clock time used: 586.316834 seconds (0h:9m:46s)
+

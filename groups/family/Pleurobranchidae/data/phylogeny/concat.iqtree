@@ -1,0 +1,308 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 38 taxa with 5 partitions and 3498 total sites (40.961% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	30	445	236	145	234	234	16S.fasta
+   2	DNA	15	1460	274	65	1136	1136	18S.fasta
+   3	DNA	15	641	144	48	518	518	28S.fasta
+   4	DNA	36	622	278	219	374	374	COI.fasta
+   5	DNA	34	330	112	76	226	226	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TVM+F+I+G4:16S.fasta,HKY+G4:18S.fasta,TIM2+F+R2:28S.fasta,K3Pu+F+I+R3:COI.fasta,TN+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TVM+F+I+G4        -3875.748    7771.496 + 3.01e-314    7772.003 + 3.23e-314    7812.476 + 1.48e-323
+   2  HKY+G4            -4299.219    8604.438 + 3.01e-314    8604.454 + 3.23e-314    8620.297 + 1.48e-323
+   3  TIM2+F+R2         -1884.515    3787.029 + 3.01e-314    3787.315 + 3.23e-314    3827.197 + 1.48e-323
+   4  K3Pu+F+I+R3       -7363.670   14749.340 + 3.01e-314   14749.773 + 3.23e-314   14798.103 + 1.48e-323
+   5  TN+G4             -2093.228    4194.456 + 3.01e-314    4194.580 + 3.23e-314    4209.653 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TVM+F+I+G4     1.0073  TVM{0.990029,5.88778,2.32314,0.394491}+F{0.334903,0.128784,0.211021,0.325292}+I{0.30314}+G4{0.505176}
+   2  HKY+F+G4       0.1395  HKY{2.27565}+F{0.257029,0.230633,0.277942,0.234396}+G4{0.7274}
+   3  TIM2+F+R2      0.1528  TIM2{3.0693,3.4461,8.68593}+F{0.258358,0.25519,0.324893,0.16156}+R2{0.920664,0.430964,0.0793363,7.60342}
+   4  K3Pu+F+I+R3    4.1752  K3Pu{44.3934,4.41096}+F{0.24501,0.160391,0.214074,0.380524}+I{0.578875}+R3{0.1173,0.148909,0.193027,1.28253,0.110798,6.63346}
+   5  TN+F+G4        0.4578  TN{4.32568,7.56107}+F{0.243878,0.307748,0.253582,0.194792}+G4{0.16165}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -19481.8503 (s.e. 494.0664)
+Unconstrained log-likelihood (without tree): -13841.2073
+Number of free parameters (#branches + #model parameters): 115
+Akaike information criterion (AIC) score: 39193.7007
+Corrected Akaike information criterion (AICc) score: 39201.5895
+Bayesian information criterion (BIC) score: 39902.0945
+
+Marginal log-likelihood of the tree: -22715.6378
+Marginal Akaike information criterion (mAIC) score: 45661.2755
+
+Total tree length (sum of branch lengths): 3.2795
+Sum of internal branch lengths: 0.9501 (28.9715% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0003) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Aplysia_parvula' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+            +-------Bathyberthella_antarctica
+         +--| (66)
+         |  |       +----------Boreoberthella_californica
+         |  |  +----| (99)
+         |  |  |    +----Boreoberthella_augusta
+         |  +--| (73)
+         |     |                       +--Pleurobranchus_albiguttatus
+         |     |                    +--| (100)
+         |     |                    |  +--Pleurobranchus_varians
+         |     |                 +--| (83)
+         |     |                 |  +--Pleurobranchus_areolatus
+         |     |              +**| (59)
+         |     |              |  |        +--Pleurobranchus_grandis
+         |     |              |  |     +--| (90)
+         |     |              |  |     |  +--Pleurobranchus_weberi
+         |     |              |  |  +--| (97)
+         |     |              |  |  |  |  +--Pleurobranchus_peronii
+         |     |              |  |  |  +--| (93)
+         |     |              |  |  |     +--Pleurobranchus_reticulatus
+         |     |              |  +--| (86)
+         |     |              |     +-----Pleurobranchus_digueti
+         |     |           +--| (59)
+         |     |           |  +----Pleurobranchus_nigropunctatus
+         |     |        +--| (97)
+         |     |        |  +---Pleurobranchus_forskalii
+         |     |     +--| (59)
+         |     |     |  |    +**Pleurobranchus_mamillatus
+         |     |     |  +----| (100)
+         |     |     |       +--Pleurobranchus_testudinarius
+         |     |  +--| (92)
+         |     |  |  +---Pleurobranchus_hilli
+         |     +--| (99)
+         |        +----------Pleurobranchus_membranaceus
+      +--| (59)
+      |  |        +--Berthellina_citrina
+      |  |     +--| (90)
+      |  |     |  +-------Berthellina_delicata
+      |  |  +--| (96)
+      |  |  |  +--------Berthellina_edwardsii
+      |  +--| (66)
+      |     +------Boreoberthella_chacei
+   +--| (60)
+   |  +-----------------Pleurobranchaea_meckeli
++--| (87)
+|  |               +------Berthella_medietas
+|  |            +--| (99)
+|  |            |  |  +--Berthella_platei
+|  |            |  +--| (98)
+|  |            |     +--Berthella_sideralis
+|  |  +---------| (100)
+|  |  |         |      +--Berthella_perforata
+|  |  |         |  +---| (100)
+|  |  |         |  |   +--Berthella_plumula
+|  |  |         +--| (96)
+|  |  |            +------Berthella_ocellata
+|  +--| (87)
+|     |                                  +--Pleurehdera_andromeda
+|     |                               +--| (44)
+|     |                               |  +------Pleurehdera_strongi
+|     |                 +-------------| (100)
+|     |                 |             |        +--Pleurehdera_nebula
+|     |                 |             |     +--| (100)
+|     |                 |             |     |  +--Pleurehdera_vialactea
+|     |                 |             +-----| (100)
+|     |                 |                   +-----Pleurehdera_stellata
+|     |            +----| (74)
+|     |            |    +------Pleurehdera_pellucida
+|     |       +----| (93)
+|     |       |    +---------Pleurehdera_haraldi
+|     +-------| (100)
+|             +---------------------Tomoberthella_martensi
+|
++--------Tomthompsonia_antarctica
+|
++-----------------------------------------------------------Aplysia_parvula
+
+Tree in newick format:
+
+(((((Bathyberthella_antarctica:0.0737412024,((Boreoberthella_californica:0.0968957651,Boreoberthella_augusta:0.0479713299)99:0.0472096209,((((((((Pleurobranchus_albiguttatus:0.0004030363,Pleurobranchus_varians:0.0013846519)100:0.0145282711,Pleurobranchus_areolatus:0.0032420909)83:0.0214472838,(((Pleurobranchus_grandis:0.0125652260,Pleurobranchus_weberi:0.0179467642)90:0.0179865544,(Pleurobranchus_peronii:0.0217089865,Pleurobranchus_reticulatus:0.0181585275)93:0.0061939005)97:0.0099164001,Pleurobranchus_digueti:0.0568951466)86:0.0203443807)59:0.0000026353,Pleurobranchus_nigropunctatus:0.0505037589)59:0.0084309936,Pleurobranchus_forskalii:0.0345397260)97:0.0182468421,(Pleurobranchus_mamillatus:0.0000027238,Pleurobranchus_testudinarius:0.0135432568)100:0.0517851496)59:0.0058560462,Pleurobranchus_hilli:0.0359091024)92:0.0110721133,Pleurobranchus_membranaceus:0.0954878410)99:0.0227533037)73:0.0104032357)66:0.0056774808,(((Berthellina_citrina:0.0289761544,Berthellina_delicata:0.0730666911)90:0.0093937899,Berthellina_edwardsii:0.0780713889)96:0.0267977717,Boreoberthella_chacei:0.0629767210)66:0.0125506093)59:0.0036854181,Pleurobranchaea_meckeli:0.1613826292)60:0.0052279698,(((Berthella_medietas:0.0625763897,(Berthella_platei:0.0162324755,Berthella_sideralis:0.0303580604)98:0.0155733362)99:0.0260189021,((Berthella_perforata:0.0238562742,Berthella_plumula:0.0271439785)100:0.0346576371,Berthella_ocellata:0.0618885292)96:0.0073511614)100:0.0946386266,(((((Pleurehdera_andromeda:0.0295647669,Pleurehdera_strongi:0.0620007609)44:0.0144458175,((Pleurehdera_nebula:0.0109159940,Pleurehdera_vialactea:0.0110733289)100:0.0339281817,Pleurehdera_stellata:0.0581971832)100:0.0558827568)100:0.1210059700,Pleurehdera_pellucida:0.0663884737)74:0.0473452116,Pleurehdera_haraldi:0.0888347754)93:0.0459520024,Tomoberthella_martensi:0.1918555713)100:0.0696698462)87:0.0248521582)87:0.0292924693,Tomthompsonia_antarctica:0.0851506915,Aplysia_parvula:0.5179832796);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -19481.905323
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+            +-------Bathyberthella_antarctica
+         +--| (66)
+         |  |       +----------Boreoberthella_californica
+         |  |  +----| (99)
+         |  |  |    +----Boreoberthella_augusta
+         |  +--| (73)
+         |     |                       +--Pleurobranchus_albiguttatus
+         |     |                    +--| (100)
+         |     |                    |  +--Pleurobranchus_varians
+         |     |                 +--| (83)
+         |     |                 |  +--Pleurobranchus_areolatus
+         |     |              +--| (59)
+         |     |              |  |        +--Pleurobranchus_grandis
+         |     |              |  |     +--| (90)
+         |     |              |  |     |  +--Pleurobranchus_weberi
+         |     |              |  |  +--| (97)
+         |     |              |  |  |  |  +--Pleurobranchus_peronii
+         |     |              |  |  |  +--| (93)
+         |     |              |  |  |     +--Pleurobranchus_reticulatus
+         |     |              |  +--| (86)
+         |     |              |     +-----Pleurobranchus_digueti
+         |     |           +--| (59)
+         |     |           |  +----Pleurobranchus_nigropunctatus
+         |     |        +--| (97)
+         |     |        |  +--Pleurobranchus_forskalii
+         |     |     +--| (59)
+         |     |     |  |    +--Pleurobranchus_mamillatus
+         |     |     |  +----| (100)
+         |     |     |       +--Pleurobranchus_testudinarius
+         |     |  +--| (92)
+         |     |  |  +---Pleurobranchus_hilli
+         |     +--| (99)
+         |        +----------Pleurobranchus_membranaceus
+      +--| (59)
+      |  |        +--Berthellina_citrina
+      |  |     +--| (90)
+      |  |     |  +-------Berthellina_delicata
+      |  |  +--| (96)
+      |  |  |  +--------Berthellina_edwardsii
+      |  +--| (66)
+      |     +------Boreoberthella_chacei
+   +--| (60)
+   |  +-----------------Pleurobranchaea_meckeli
++--| (87)
+|  |                +------Berthella_medietas
+|  |             +--| (99)
+|  |             |  |  +--Berthella_platei
+|  |             |  +--| (98)
+|  |             |     +--Berthella_sideralis
+|  |  +----------| (100)
+|  |  |          |      +--Berthella_perforata
+|  |  |          |  +---| (100)
+|  |  |          |  |   +--Berthella_plumula
+|  |  |          +--| (96)
+|  |  |             +------Berthella_ocellata
+|  +--| (87)
+|     |                                +--Pleurehdera_andromeda
+|     |                             +--| (56)
+|     |                             |  |          +--Pleurehdera_nebula
+|     |                             |  |       +--| (100)
+|     |                             |  |       |  +--Pleurehdera_vialactea
+|     |                             |  +-------| (100)
+|     |                             |          +-----Pleurehdera_stellata
+|     |               +-------------| (100)
+|     |               |             +----Pleurehdera_strongi
+|     |           +---| (74)
+|     |           |   +-------Pleurehdera_pellucida
+|     |       +---| (93)
+|     |       |   +---------Pleurehdera_haraldi
+|     +-------| (100)
+|             +---------------------Tomoberthella_martensi
+|
++--------Tomthompsonia_antarctica
+|
++-----------------------------------------------------------Aplysia_parvula
+
+
+Consensus tree in newick format: 
+
+(((((Bathyberthella_antarctica:0.0738292114,((Boreoberthella_californica:0.0968636082,Boreoberthella_augusta:0.0479479543)99:0.0471894599,((((((((Pleurobranchus_albiguttatus:0.0004017653,Pleurobranchus_varians:0.0013876658)100:0.0145625388,Pleurobranchus_areolatus:0.0032206780)83:0.0214622394,(((Pleurobranchus_grandis:0.0125741892,Pleurobranchus_weberi:0.0179408205)90:0.0179512553,(Pleurobranchus_peronii:0.0216874753,Pleurobranchus_reticulatus:0.0183089199)93:0.0062069080)97:0.0098674730,Pleurobranchus_digueti:0.0570021944)86:0.0203692317)59:0.0000020778,Pleurobranchus_nigropunctatus:0.0502460243)59:0.0083833089,Pleurobranchus_forskalii:0.0345022411)97:0.0183657594,(Pleurobranchus_mamillatus:0.0000022069,Pleurobranchus_testudinarius:0.0135277633)100:0.0517348775)59:0.0057993550,Pleurobranchus_hilli:0.0359319930)92:0.0110644774,Pleurobranchus_membranaceus:0.0955498887)99:0.0227916721)73:0.0103392213)66:0.0056784300,(((Berthellina_citrina:0.0289383632,Berthellina_delicata:0.0729901301)90:0.0093206955,Berthellina_edwardsii:0.0784109165)96:0.0268548901,Boreoberthella_chacei:0.0628073944)66:0.0125827712)59:0.0037082647,Pleurobranchaea_meckeli:0.1615002316)60:0.0051953711,(((Berthella_medietas:0.0625581800,(Berthella_platei:0.0162554330,Berthella_sideralis:0.0303485754)98:0.0154426675)99:0.0260717553,((Berthella_perforata:0.0238624453,Berthella_plumula:0.0270893722)100:0.0347106912,Berthella_ocellata:0.0619696265)96:0.0072533764)100:0.0951246572,(((((Pleurehdera_andromeda:0.0245067518,((Pleurehdera_nebula:0.0110593769,Pleurehdera_vialactea:0.0109447035)100:0.0329578851,Pleurehdera_stellata:0.0576766073)100:0.0726642905)56:0.0228123278,Pleurehdera_strongi:0.0488029419)100:0.1236065065,Pleurehdera_pellucida:0.0733814228)74:0.0376860696,Pleurehdera_haraldi:0.0930817227)93:0.0351193983,Tomoberthella_martensi:0.1921663395)100:0.0704401435)87:0.0247221811)87:0.0290098155,Tomthompsonia_antarctica:0.0854051104,Aplysia_parvula:0.5187337226);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 23:41:47 2026
+Total CPU time used: 41.0263 seconds (0h:0m:41s)
+Total wall-clock time used: 41.80123806 seconds (0h:0m:41s)
+

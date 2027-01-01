@@ -1,0 +1,868 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 178 taxa with 5 partitions and 3262 total sites (62.3459% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	154	492	399	238	146	146	ITS.fasta
+   2	DNA	13	248	58	18	205	205	PSBA.fasta
+   3	DNA	43	1428	306	89	937	937	RBCL.fasta
+   4	DNA	79	663	265	105	443	443	RPS4.fasta
+   5	DNA	60	431	199	70	284	284	TRNLF.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: HKY+F+G4:ITS.fasta,HKY+F+G4:PSBA.fasta,TN+F+R2:RBCL.fasta,TVM+F+R2:RPS4.fasta,TPM3u+F+I+R2:TRNLF.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  HKY+F+G4          -9072.771   18157.543 + 3.03e-314   18157.716 + 3.23e-314   18182.733 + 1.48e-323
+   2  HKY+F+G4           -701.861    1415.723 + 3.03e-314    1416.071 + 3.23e-314    1436.803 + 1.48e-323
+   3  TN+F+R2           -5147.599   10311.199 + 3.03e-314   10311.300 + 3.23e-314   10353.311 + 1.48e-323
+   4  TVM+F+R2          -3683.396    7386.791 + 3.03e-314    7387.129 + 3.23e-314    7431.759 + 1.48e-323
+   5  TPM3u+F+I+R2      -2343.265    4704.529 + 3.03e-314    4704.957 + 3.23e-314    4741.124 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  HKY+F+G4       3.0261  HKY{2.08239}+F{0.233491,0.288793,0.280508,0.197208}+G4{0.514423}
+   2  HKY+F+G4       0.9204  HKY{4.29246}+F{0.280857,0.211161,0.217575,0.290406}+G4{0.0921431}
+   3  TN+F+R2        0.6513  TN{1.56859,2.39961}+F{0.286556,0.187193,0.219883,0.306367}+R2{0.973713,0.785868,0.0262871,8.93175}
+   4  TVM+F+R2       0.5634  TVM{0.732077,3.32017,0.208285,1.10004}+F{0.401483,0.135582,0.137985,0.32495}+R2{0.774798,0.231118,0.225202,3.6453}
+   5  TPM3u+F+I+R2   0.5598  TPM3u{0.490012,4.16582}+F{0.367792,0.160946,0.178582,0.29268}+I{0.470148}+R2{0.463657,1.15832,0.0661945,6.99357}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -20866.7385 (s.e. 562.1239)
+Unconstrained log-likelihood (without tree): -13876.7566
+Number of free parameters (#branches + #model parameters): 391
+Akaike information criterion (AIC) score: 42515.4771
+Corrected Akaike information criterion (AICc) score: 42622.2868
+Bayesian information criterion (BIC) score: 44896.7045
+
+Marginal log-likelihood of the tree: -24866.7579
+Marginal Akaike information criterion (mAIC) score: 50515.5159
+
+Total tree length (sum of branch lengths): 2.0713
+Sum of internal branch lengths: 0.4100 (19.7953% of tree length)
+
+WARNING: 45 near-zero internal branches (<0.0003) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Hymenoloma_antarcticum' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                              +**Bucklandiella_angustifolia
+                           +**| (78)
+                           |  |        +**Bucklandiella_subsecunda
+                           |  |     +--| (98)
+                           |  |     |  +**Bucklandiella_crispula
+                           |  |  +--| (84)
+                           |  |  |  +--Bucklandiella_himalayana
+                           |  +--| (92)
+                           |     +--Bucklandiella_visnadiae
+                        +--| (55)
+                        |  |                 +--Bucklandiella_heterosticha
+                        |  |              +--| (96)
+                        |  |              |  +--Codriophorus_acicularis
+                        |  |           +--| (95)
+                        |  |           |  |     +**Bucklandiella_obesa
+                        |  |           |  |  +--| (100)
+                        |  |           |  |  |  +**Bucklandiella_obtusa
+                        |  |           |  +--| (98)
+                        |  |           |     +--Codriophorus_depressus
+                        |  |        +--| (68)
+                        |  |        |  |                       +--Bucklandiella_venusta
+                        |  |        |  |                    +--| (100)
+                        |  |        |  |                    |  +**Frisvollia_varia
+                        |  |        |  |                 +--| (77)
+                        |  |        |  |                 |  |  +--Niphotrichum_barbuloides
+                        |  |        |  |                 |  +--| (96)
+                        |  |        |  |                 |     +--Niphotrichum_japonicum
+                        |  |        |  |              +--| (78)
+                        |  |        |  |              |  +--Niphotrichum_ericoides
+                        |  |        |  |           +--| (75)
+                        |  |        |  |           |  +--Niphotrichum_canescens
+                        |  |        |  |        +--| (86)
+                        |  |        |  |        |  +--Niphotrichum_elongatum
+                        |  |        |  |     +--| (100)
+                        |  |        |  |     |  |  +--Niphotrichum_muticum
+                        |  |        |  |     |  +--| (86)
+                        |  |        |  |     |     +--Niphotrichum_pygmaeum
+                        |  |        |  |  +--| (94)
+                        |  |        |  |  |  +--Niphotrichum_panschii
+                        |  |        |  +--| (94)
+                        |  |        |     |  +**Dilutineuron_canaliculatum
+                        |  |        |     +--| (100)
+                        |  |        |        +**Codriophorus_carinatus
+                        |  |     +--| (55)
+                        |  |     |  +--Codriophorus_aquaticus
+                        |  |  +--| (54)
+                        |  |  |  +--Dilutineuron_laevigatum
+                        |  +--| (94)
+                        |     +--Dilutineuron_fasciculare
+                     +--| (34)
+                     |  |        +**Bucklandiella_heterostichoides
+                     |  |     +**| (25)
+                     |  |     |  +--Bucklandiella_laeta
+                     |  |  +--| (44)
+                     |  |  |  |  +**Bucklandiella_sudetica
+                     |  |  |  +--| (99)
+                     |  |  |     |  +--Bucklandiella_valdon-smithii
+                     |  |  |     +**| (97)
+                     |  |  |        +--Bucklandiella_joseph-hookeri
+                     |  +**| (31)
+                     |     +--Bucklandiella_crispipila
+                  +**| (24)
+                  |  |           +--Bucklandiella_chlorocarpa
+                  |  |        +**| (44)
+                  |  |        |  |     +--Bucklandiella_didyma
+                  |  |        |  |  +--| (59)
+                  |  |        |  |  |  +**Bucklandiella_emersa
+                  |  |        |  +**| (43)
+                  |  |        |     +---Bucklandiella_lepervanchei
+                  |  |     +--| (78)
+                  |  |     |  +**Bucklandiella_curiosissima
+                  |  |  +--| (61)
+                  |  |  |  +--Bucklandiella_orthotrichacea
+                  |  +--| (69)
+                  |     |  +--Bucklandiella_pachydictyon
+                  |     +--| (61)
+                  |        +--Bucklandiella_rupestris
+               +--| (48)
+               |  +--Bucklandiella_ochracea
+            +--| (96)
+            |  |  +--Bucklandiella_lamprocarpa
+            |  +**| (54)
+            |     +--Bucklandiella_striatipila
+         +--| (100)
+         |  |     +**Racomitrium_geronticum
+         |  |  +**| (93)
+         |  |  |  +**Racomitrium_lanuginosum
+         |  +--| (99)
+         |     +--Racomitrium_pruinosum
+      +--| (100)
+      |  |                                               +**Coscinodon_cribrosus
+      |  |                                            +**| (96)
+      |  |                                            |  +--Coscinodon_hartzii
+      |  |                                         +--| (93)
+      |  |                                         |  +**Coscinodon_pseudohartzii
+      |  |                                      +**| (42)
+      |  |                                      |  +--Coscinodon_horridus
+      |  |                                   +**| (18)
+      |  |                                   |  +--Coscinodon_yukonensis
+      |  |                                +**| (31)
+      |  |                                |  +--Coscinodon_humilis
+      |  |                             +**| (91)
+      |  |                             |  +**Coscinodon_monchiquensis
+      |  |                          +--| (96)
+      |  |                          |  +--Coscinodon_lawianus
+      |  |                       +**| (51)
+      |  |                       |  |  +--Grimmia_alpestris
+      |  |                       |  +--| (97)
+      |  |                       |     +--Grimmia_sessitana
+      |  |                    +--| (88)
+      |  |                    |  |     +--Grimmia_bicolor
+      |  |                    |  |  +**| (49)
+      |  |                    |  |  |  |        +--Grimmia_caespiticia
+      |  |                    |  |  |  |     +--| (79)
+      |  |                    |  |  |  |     |  |                 +--Grimmia_hamulosa
+      |  |                    |  |  |  |     |  |              +--| (75)
+      |  |                    |  |  |  |     |  |              |  |  +**Grimmia_nevadensis
+      |  |                    |  |  |  |     |  |              |  +**| (63)
+      |  |                    |  |  |  |     |  |              |     +**Grimmia_tergestina
+      |  |                    |  |  |  |     |  |           +--| (91)
+      |  |                    |  |  |  |     |  |           |  |  +**Grimmia_serrana
+      |  |                    |  |  |  |     |  |           |  +--| (98)
+      |  |                    |  |  |  |     |  |           |     +--Grimmia_trinervis
+      |  |                    |  |  |  |     |  |        +--| (81)
+      |  |                    |  |  |  |     |  |        |  +--Grimmia_calyptrata
+      |  |                    |  |  |  |     |  |     +--| (75)
+      |  |                    |  |  |  |     |  |     |  +--Grimmia_montana
+      |  |                    |  |  |  |     |  |  +**| (70)
+      |  |                    |  |  |  |     |  |  |  +--Grimmia_reflexidens
+      |  |                    |  |  |  |     |  +**| (67)
+      |  |                    |  |  |  |     |     |  +--Grimmia_mollis
+      |  |                    |  |  |  |     |     +**| (63)
+      |  |                    |  |  |  |     |        +**Grimmia_ungeri
+      |  |                    |  |  |  |  +**| (18)
+      |  |                    |  |  |  |  |  +--Grimmia_mariniana
+      |  |                    |  |  |  +**| (21)
+      |  |                    |  |  |     |  +--Grimmia_macroperichaetialis
+      |  |                    |  |  |     +--| (81)
+      |  |                    |  |  |        +--Grimmia_wilsonii
+      |  |                    |  +--| (55)
+      |  |                    |     +**Grimmia_kidderi
+      |  |                 +--| (85)
+      |  |                 |  |        +--Grimmia_donniana
+      |  |                 |  |     +--| (99)
+      |  |                 |  |     |  +--Grimmia_incrassicapsulis
+      |  |                 |  |  +--| (96)
+      |  |                 |  |  |  |     +--Grimmia_elongata
+      |  |                 |  |  |  |  +--| (99)
+      |  |                 |  |  |  |  |  +--Grimmia_atrata
+      |  |                 |  |  |  +--| (96)
+      |  |                 |  |  |     +--Grimmia_incurva
+      |  |                 |  +--| (97)
+      |  |                 |     +--Grimmia_funalis
+      |  |              +--| (58)
+      |  |              |  |     +---Grimmia_crinitoleucophaea
+      |  |              |  |  +--| (81)
+      |  |              |  |  |  |     +--Grimmia_elatior
+      |  |              |  |  |  |  +--| (98)
+      |  |              |  |  |  |  |  +--Grimmia_laevigata
+      |  |              |  |  |  +--| (51)
+      |  |              |  |  |     |     +--Grimmia_involucrata
+      |  |              |  |  |     |  +--| (48)
+      |  |              |  |  |     |  |  |        +--Grimmia_longirostris
+      |  |              |  |  |     |  |  |     +--| (84)
+      |  |              |  |  |     |  |  |     |  +--Grimmia_unicolor
+      |  |              |  |  |     |  |  |  +--| (48)
+      |  |              |  |  |     |  |  |  |  +--Grimmia_ovalis
+      |  |              |  |  |     |  |  +--| (43)
+      |  |              |  |  |     |  |     +--Grimmia_pilifera
+      |  |              |  |  |     +--| (60)
+      |  |              |  |  |        +--Grimmia_limprichtii
+      |  |              |  +--| (58)
+      |  |              |     |                 +--Schistidium_abrupticostatum
+      |  |              |     |              +**| (10)
+      |  |              |     |              |  |                    +--Schistidium_amblyophyllum
+      |  |              |     |              |  |                 +--| (92)
+      |  |              |     |              |  |                 |  +--Schistidium_leptoneurum
+      |  |              |     |              |  |              +--| (80)
+      |  |              |     |              |  |              |  |           +**Schistidium_apocarpum
+      |  |              |     |              |  |              |  |        +--| (100)
+      |  |              |     |              |  |              |  |        |  +**Schistidium_sibiricum
+      |  |              |     |              |  |              |  |     +**| (44)
+      |  |              |     |              |  |              |  |     |  +**Schistidium_sinensiapocarpum
+      |  |              |     |              |  |              |  |  +**| (43)
+      |  |              |     |              |  |              |  |  |  |           +--Schistidium_bakalinii
+      |  |              |     |              |  |              |  |  |  |        +--| (89)
+      |  |              |     |              |  |              |  |  |  |        |  +--Schistidium_tenuinerve
+      |  |              |     |              |  |              |  |  |  |     +--| (100)
+      |  |              |     |              |  |              |  |  |  |     |  +--Schistidium_obscurum
+      |  |              |     |              |  |              |  |  |  |  +**| (59)
+      |  |              |     |              |  |              |  |  |  |  |  |        +--Schistidium_crenatum
+      |  |              |     |              |  |              |  |  |  |  |  |     +--| (94)
+      |  |              |     |              |  |              |  |  |  |  |  |     |  +--Schistidium_sordidum
+      |  |              |     |              |  |              |  |  |  |  |  |  +--| (73)
+      |  |              |     |              |  |              |  |  |  |  |  |  |  |  +--Schistidium_grandirete
+      |  |              |     |              |  |              |  |  |  |  |  |  |  +--| (92)
+      |  |              |     |              |  |              |  |  |  |  |  |  |     +--Schistidium_platyphyllum
+      |  |              |     |              |  |              |  |  |  |  |  +**| (84)
+      |  |              |     |              |  |              |  |  |  |  |     +--Schistidium_occidentale
+      |  |              |     |              |  |              |  |  |  +--| (74)
+      |  |              |     |              |  |              |  |  |     |     +--Schistidium_cryptocarpum
+      |  |              |     |              |  |              |  |  |     |  +**| (95)
+      |  |              |     |              |  |              |  |  |     |  |  +--Schistidium_umbrosum
+      |  |              |     |              |  |              |  |  |     +--| (82)
+      |  |              |     |              |  |              |  |  |        +--Schistidium_tenerum
+      |  |              |     |              |  |              |  +**| (53)
+      |  |              |     |              |  |              |     +--Schistidium_frigidum
+      |  |              |     |              |  |           +**| (51)
+      |  |              |     |              |  |           |  |           +--Schistidium_andreaeopsis
+      |  |              |     |              |  |           |  |        +--| (80)
+      |  |              |     |              |  |           |  |        |  |           +--Schistidium_boreale
+      |  |              |     |              |  |           |  |        |  |        +--| (99)
+      |  |              |     |              |  |           |  |        |  |        |  +**Schistidium_trichodon
+      |  |              |     |              |  |           |  |        |  |     +--| (92)
+      |  |              |     |              |  |           |  |        |  |     |  |     +**Schistidium_holmenianum
+      |  |              |     |              |  |           |  |        |  |     |  |  +--| (91)
+      |  |              |     |              |  |           |  |        |  |     |  |  |  +--Schistidium_lancifolium
+      |  |              |     |              |  |           |  |        |  |     |  +**| (89)
+      |  |              |     |              |  |           |  |        |  |     |     +--Schistidium_subjulaceum
+      |  |              |     |              |  |           |  |        |  |  +--| (77)
+      |  |              |     |              |  |           |  |        |  |  |  +--Schistidium_pruinosum
+      |  |              |     |              |  |           |  |        |  +**| (54)
+      |  |              |     |              |  |           |  |        |     |  +--Schistidium_papillosum
+      |  |              |     |              |  |           |  |        |     +--| (84)
+      |  |              |     |              |  |           |  |        |        +--Schistidium_strictum
+      |  |              |     |              |  |           |  |     +--| (81)
+      |  |              |     |              |  |           |  |     |  |     +--Schistidium_cinclidodonteum
+      |  |              |     |              |  |           |  |     |  |  +--| (97)
+      |  |              |     |              |  |           |  |     |  |  |  +--Schistidium_rivulare
+      |  |              |     |              |  |           |  |     |  +--| (82)
+      |  |              |     |              |  |           |  |     |     |     +--Schistidium_confertum
+      |  |              |     |              |  |           |  |     |     |  +--| (100)
+      |  |              |     |              |  |           |  |     |     |  |  +--Schistidium_echinatum
+      |  |              |     |              |  |           |  |     |     +**| (96)
+      |  |              |     |              |  |           |  |     |        +**Schistidium_subflaccidum
+      |  |              |     |              |  |           |  |  +**| (65)
+      |  |              |     |              |  |           |  |  |  +--Schistidium_scandicum
+      |  |              |     |              |  |           |  +--| (63)
+      |  |              |     |              |  |           |     |  +--Schistidium_maritimum
+      |  |              |     |              |  |           |     +--| (96)
+      |  |              |     |              |  |           |        +--Schistidium_succulentum
+      |  |              |     |              |  |        +**| (68)
+      |  |              |     |              |  |        |  |           +**Schistidium_atrofuscum
+      |  |              |     |              |  |        |  |        +**| (99)
+      |  |              |     |              |  |        |  |        |  +--Schistidium_heribertii
+      |  |              |     |              |  |        |  |     +--| (99)
+      |  |              |     |              |  |        |  |     |  +--Schistidium_helveticum
+      |  |              |     |              |  |        |  |  +--| (98)
+      |  |              |     |              |  |        |  |  |  +--Schistidium_crassipilum
+      |  |              |     |              |  |        |  +--| (87)
+      |  |              |     |              |  |        |     |        +**Schistidium_brunnescens
+      |  |              |     |              |  |        |     |     +--| (100)
+      |  |              |     |              |  |        |     |     |  +--Schistidium_griseum
+      |  |              |     |              |  |        |     |  +--| (99)
+      |  |              |     |              |  |        |     |  |  |  +--Schistidium_elegantulum
+      |  |              |     |              |  |        |     |  |  +**| (94)
+      |  |              |     |              |  |        |     |  |     +--Schistidium_grande
+      |  |              |     |              |  |        |     +**| (63)
+      |  |              |     |              |  |        |        |  +--Schistidium_flaccidum
+      |  |              |     |              |  |        |        +--| (74)
+      |  |              |     |              |  |        |           |  +---Schistidium_teretinerve
+      |  |              |     |              |  |        |           +--| (71)
+      |  |              |     |              |  |        |              +--Schistidium_viride
+      |  |              |     |              |  |     +**| (12)
+      |  |              |     |              |  |     |  +--Schistidium_frisvollianum
+      |  |              |     |              |  |  +**| (8)
+      |  |              |     |              |  |  |  +**Schistidium_chenii
+      |  |              |     |              |  +**| (12)
+      |  |              |     |              |     +--Schistidium_convergens
+      |  |              |     |           +--| (68)
+      |  |              |     |           |  +--Schistidium_relictum
+      |  |              |     |        +**| (67)
+      |  |              |     |        |  +--Schistidium_antarctici
+      |  |              |     |     +--| (84)
+      |  |              |     |     |  |     +--Schistidium_liliputanum
+      |  |              |     |     |  |  +--| (79)
+      |  |              |     |     |  |  |  |  +--Schistidium_pulchrum
+      |  |              |     |     |  |  |  +--| (82)
+      |  |              |     |     |  |  |     +--Schistidium_scabripilum
+      |  |              |     |     |  +--| (80)
+      |  |              |     |     |     +--Schistidium_marginale
+      |  |              |     |  +--| (88)
+      |  |              |     |  |  |  +--Schistidium_andinum
+      |  |              |     |  |  +--| (98)
+      |  |              |     |  |     |  +--Schistidium_falcatum
+      |  |              |     |  |     +--| (100)
+      |  |              |     |  |        +**Schistidium_lewis-smithii
+      |  |              |     +--| (100)
+      |  |              |        |           +--Schistidium_agassizii
+      |  |              |        |        +--| (97)
+      |  |              |        |        |  |  +--Schistidium_dupretii
+      |  |              |        |        |  +--| (100)
+      |  |              |        |        |     +--Schistidium_pratense
+      |  |              |        |     +**| (96)
+      |  |              |        |     |  +--Schistidium_submuticum
+      |  |              |        |  +**| (95)
+      |  |              |        |  |  +**Schistidium_robustum
+      |  |              |        +--| (97)
+      |  |              |           +--Schistidium_foraminis-martini
+      |  |           +--| (88)
+      |  |           |  |  +---Grimmia_pulvinata
+      |  |           |  +--| (85)
+      |  |           |     +--Grimmia_khasiana
+      |  |        +--| (88)
+      |  |        |  |  +--Grimmia_anodon
+      |  |        |  +--| (98)
+      |  |        |     |        +**Grimmia_capillata
+      |  |        |     |     +--| (85)
+      |  |        |     |     |  +------------------------------------------------Grimmia_plagiopodia
+      |  |        |     |  +--| (86)
+      |  |        |     |  |  +--Grimmia_crinita
+      |  |        |     +**| (81)
+      |  |        |        +--Grimmia_orbicularis
+      |  |     +--| (89)
+      |  |     |  |  +-----------Schistidium_halinae
+      |  |     |  +--| (91)
+      |  |     |     +--Grimmia_nutans
+      |  |  +--| (78)
+      |  |  |  |              +--Grimmia_anomala
+      |  |  |  |           +--| (100)
+      |  |  |  |           |  +--Grimmia_hartmanii
+      |  |  |  |        +--| (100)
+      |  |  |  |        |  |  +--Grimmia_decipiens
+      |  |  |  |        |  +--| (100)
+      |  |  |  |        |     |  +--Grimmia_fuscolutea
+      |  |  |  |        |     +--| (95)
+      |  |  |  |        |        |  +--Grimmia_abyssinica
+      |  |  |  |        |        +--| (94)
+      |  |  |  |        |           +--Grimmia_muehlenbeckii
+      |  |  |  |     +--| (100)
+      |  |  |  |     |  |     +--Grimmia_leibergii
+      |  |  |  |     |  |  +--| (100)
+      |  |  |  |     |  |  |  +--Grimmia_ramondii
+      |  |  |  |     |  +--| (100)
+      |  |  |  |     |     +--Grimmia_trichophylla
+      |  |  |  |  +--| (98)
+      |  |  |  |  |  +--Grimmia_meridionalis
+      |  |  |  +--| (92)
+      |  |  |     |  +--Grimmia_dissimulata
+      |  |  |     +--| (94)
+      |  |  |        +--Grimmia_lisae
+      |  +--| (78)
+      |     |  +--Grimmia_austrofunalis
+      |     +--| (100)
+      |        +--Grimmia_torquata
+   +--| (100)
+   |  +----------Ptychomitrium_drummondii
++--| (100)
+|  +--Blindia_magellanica
+|
+|  +----Dicranum_scoparium
++--| (100)
+|  +-----------Syrrhopodon_gardneri
+|
++-----Hymenoloma_antarcticum
+
+Tree in newick format:
+
+(((((((((((Bucklandiella_angustifolia:0.0000025215,(((Bucklandiella_subsecunda:0.0000024309,Bucklandiella_crispula:0.0000010029)98:0.0045912346,Bucklandiella_himalayana:0.0031530989)84:0.0021071025,Bucklandiella_visnadiae:0.0048753779)92:0.0035675083)78:0.0000020624,((((((Bucklandiella_heterosticha:0.0137292019,Codriophorus_acicularis:0.0087003425)96:0.0023679883,((Bucklandiella_obesa:0.0000010029,Bucklandiella_obtusa:0.0000010029)100:0.0018095847,Codriophorus_depressus:0.0032954085)98:0.0043671837)95:0.0022837702,((((((((Bucklandiella_venusta:0.0032679359,Frisvollia_varia:0.0000025896)100:0.0047318611,(Niphotrichum_barbuloides:0.0050590916,Niphotrichum_japonicum:0.0086600269)96:0.0044246467)77:0.0012700823,Niphotrichum_ericoides:0.0069809491)78:0.0044845257,Niphotrichum_canescens:0.0041724861)75:0.0012845989,Niphotrichum_elongatum:0.0058721789)86:0.0009352509,(Niphotrichum_muticum:0.0008132824,Niphotrichum_pygmaeum:0.0008550918)86:0.0008334261)100:0.0006869130,Niphotrichum_panschii:0.0056017392)94:0.0026643913,(Dilutineuron_canaliculatum:0.0000028490,Codriophorus_carinatus:0.0000024284)100:0.0179108349)94:0.0009699630)68:0.0006328592,Codriophorus_aquaticus:0.0244284821)55:0.0029403029,Dilutineuron_laevigatum:0.0054096355)54:0.0009534742,Dilutineuron_fasciculare:0.0125360617)94:0.0065646026)55:0.0018020557,(((Bucklandiella_heterostichoides:0.0000418011,Bucklandiella_laeta:0.0093755962)25:0.0000021283,(Bucklandiella_sudetica:0.0000021058,(Bucklandiella_valdon-smithii:0.0007947717,Bucklandiella_joseph-hookeri:0.0036291637)97:0.0000028224)99:0.0032040291)44:0.0012194782,Bucklandiella_crispipila:0.0064109698)31:0.0000025617)34:0.0011965889,((((Bucklandiella_chlorocarpa:0.0016640191,((Bucklandiella_didyma:0.0023704361,Bucklandiella_emersa:0.0000024692)59:0.0020054033,Bucklandiella_lepervanchei:0.0334595485)43:0.0000021512)44:0.0000020511,Bucklandiella_curiosissima:0.0000024569)78:0.0016198259,Bucklandiella_orthotrichacea:0.0014373574)61:0.0032870870,(Bucklandiella_pachydictyon:0.0062311187,Bucklandiella_rupestris:0.0016090929)61:0.0007547170)69:0.0012279723)24:0.0000184483,Bucklandiella_ochracea:0.0180675580)48:0.0005418913,(Bucklandiella_lamprocarpa:0.0055359440,Bucklandiella_striatipila:0.0008125036)54:0.0000022970)96:0.0035878712,((Racomitrium_geronticum:0.0000010029,Racomitrium_lanuginosum:0.0000020812)93:0.0000026104,Racomitrium_pruinosum:0.0032573064)99:0.0094095746)100:0.0079298562,((((((((((((((((Coscinodon_cribrosus:0.0000020810,Coscinodon_hartzii:0.0007853947)96:0.0000014418,Coscinodon_pseudohartzii:0.0000010029)93:0.0018493774,Coscinodon_horridus:0.0009300535)42:0.0000017748,Coscinodon_yukonensis:0.0016807800)18:0.0000010285,Coscinodon_humilis:0.0060422770)31:0.0000021184,Coscinodon_monchiquensis:0.0000010029)91:0.0002329215,Coscinodon_lawianus:0.0028128548)96:0.0035498649,(Grimmia_alpestris:0.0018939422,Grimmia_sessitana:0.0109840468)97:0.0018375386)51:0.0000029421,((Grimmia_bicolor:0.0131801244,(((Grimmia_caespiticia:0.0040989454,((((((Grimmia_hamulosa:0.0067854187,(Grimmia_nevadensis:0.0000010029,Grimmia_tergestina:0.0000020877)63:0.0000021441)75:0.0031602323,(Grimmia_serrana:0.0000020331,Grimmia_trinervis:0.0086645870)98:0.0007856532)91:0.0026846994,Grimmia_calyptrata:0.0258220881)81:0.0006800084,Grimmia_montana:0.0017296094)75:0.0006769672,Grimmia_reflexidens:0.0008464111)70:0.0000023584,(Grimmia_mollis:0.0094119516,Grimmia_ungeri:0.0000010029)63:0.0000023585)67:0.0000021500)79:0.0013343019,Grimmia_mariniana:0.0040205266)18:0.0000026502,(Grimmia_macroperichaetialis:0.0018859041,Grimmia_wilsonii:0.0053062219)81:0.0006119947)21:0.0000023451)49:0.0000027244,Grimmia_kidderi:0.0000010029)55:0.0040079072)88:0.0064397834,(((Grimmia_donniana:0.0064354414,Grimmia_incrassicapsulis:0.0029872434)99:0.0073731665,((Grimmia_elongata:0.0106857805,Grimmia_atrata:0.0039678503)99:0.0099379702,Grimmia_incurva:0.0154129639)96:0.0102487660)96:0.0048921258,Grimmia_funalis:0.0176384830)97:0.0109577678)85:0.0042688989,((Grimmia_crinitoleucophaea:0.0340273177,((Grimmia_elatior:0.0088388841,Grimmia_laevigata:0.0125809873)98:0.0050933544,((Grimmia_involucrata:0.0076715893,(((Grimmia_longirostris:0.0079442788,Grimmia_unicolor:0.0062908448)84:0.0045906929,Grimmia_ovalis:0.0066953080)48:0.0011240087,Grimmia_pilifera:0.0090120227)43:0.0006149438)48:0.0011716449,Grimmia_limprichtii:0.0166094568)60:0.0016507028)51:0.0012629906)81:0.0051051323,((((((Schistidium_abrupticostatum:0.0122293587,(((((((Schistidium_amblyophyllum:0.0007394847,Schistidium_leptoneurum:0.0007474955)92:0.0014929978,((((Schistidium_apocarpum:0.0000026716,Schistidium_sibiricum:0.0000024996)100:0.0064961911,Schistidium_sinensiapocarpum:0.0000022239)44:0.0000020072,((((Schistidium_bakalinii:0.0020628053,Schistidium_tenuinerve:0.0077441364)89:0.0007119982,Schistidium_obscurum:0.0026384681)100:0.0059721465,(((Schistidium_crenatum:0.0017548862,Schistidium_sordidum:0.0061434845)94:0.0013088569,(Schistidium_grandirete:0.0026444233,Schistidium_platyphyllum:0.0034045780)92:0.0016530275)73:0.0009876267,Schistidium_occidentale:0.0033658984)84:0.0000022831)59:0.0000028116,((Schistidium_cryptocarpum:0.0016790931,Schistidium_umbrosum:0.0052577018)95:0.0000026498,Schistidium_tenerum:0.0061517706)82:0.0016677783)74:0.0009646985)43:0.0000022786,Schistidium_frigidum:0.0033915159)53:0.0000023379)80:0.0066845905,((((Schistidium_andreaeopsis:0.0017597322,((((Schistidium_boreale:0.0008449224,Schistidium_trichodon:0.0000021426)99:0.0023591147,((Schistidium_holmenianum:0.0000027937,Schistidium_lancifolium:0.0017406813)91:0.0008376791,Schistidium_subjulaceum:0.0206764137)89:0.0000024855)92:0.0011734595,Schistidium_pruinosum:0.0025014702)77:0.0006581353,(Schistidium_papillosum:0.0014581695,Schistidium_strictum:0.0017191340)84:0.0008123700)54:0.0000026834)80:0.0010028501,((Schistidium_cinclidodonteum:0.0079472888,Schistidium_rivulare:0.0039613608)97:0.0027031574,((Schistidium_confertum:0.0008403477,Schistidium_echinatum:0.0017510839)100:0.0008483831,Schistidium_subflaccidum:0.0000022443)96:0.0000022294)82:0.0006354320)81:0.0009094458,Schistidium_scandicum:0.0067981958)65:0.0000021756,(Schistidium_maritimum:0.0017000439,Schistidium_succulentum:0.0023931614)96:0.0007917857)63:0.0004582205)51:0.0000028811,((((Schistidium_atrofuscum:0.0000010029,Schistidium_heribertii:0.0008434431)99:0.0000028602,Schistidium_helveticum:0.0015125825)99:0.0011755427,Schistidium_crassipilum:0.0010633119)98:0.0034728479,(((Schistidium_brunnescens:0.0000023521,Schistidium_griseum:0.0006933039)100:0.0006907138,(Schistidium_elegantulum:0.0030638230,Schistidium_grande:0.0006877570)94:0.0000020504)99:0.0016323248,(Schistidium_flaccidum:0.0022275628,(Schistidium_teretinerve:0.0319505676,Schistidium_viride:0.0033410629)71:0.0008351378)74:0.0012156049)63:0.0000021341)87:0.0015600057)68:0.0000012435,Schistidium_frisvollianum:0.0008670570)12:0.0000024638,Schistidium_chenii:0.0000010029)8:0.0000016338,Schistidium_convergens:0.0021311911)12:0.0000010272)10:0.0000042074,Schistidium_relictum:0.0061248927)68:0.0012506316,Schistidium_antarctici:0.0029938547)67:0.0000023786,((Schistidium_liliputanum:0.0010322881,(Schistidium_pulchrum:0.0034153774,Schistidium_scabripilum:0.0009029293)82:0.0008554536)79:0.0010535664,Schistidium_marginale:0.0026740456)80:0.0010339108)84:0.0006016817,(Schistidium_andinum:0.0022732514,(Schistidium_falcatum:0.0061046407,Schistidium_lewis-smithii:0.0000010029)100:0.0017033831)98:0.0017358285)88:0.0009014225,((((Schistidium_agassizii:0.0025395771,(Schistidium_dupretii:0.0007843932,Schistidium_pratense:0.0008443109)100:0.0007826940)97:0.0007769720,Schistidium_submuticum:0.0008362129)96:0.0000025136,Schistidium_robustum:0.0000010029)95:0.0000022890,Schistidium_foraminis-martini:0.0006804088)97:0.0006799562)100:0.0061712203)58:0.0011576706)58:0.0034271776,(Grimmia_pulvinata:0.0312201328,Grimmia_khasiana:0.0077713814)85:0.0024280616)88:0.0027409989,(Grimmia_anodon:0.0044982306,(((Grimmia_capillata:0.0000020010,Grimmia_plagiopodia:0.3498084093)85:0.0114137158,Grimmia_crinita:0.0074351894)86:0.0163485579,Grimmia_orbicularis:0.0092577101)81:0.0000368156)98:0.0045796276)88:0.0024988011,(Schistidium_halinae:0.0908053785,Grimmia_nutans:0.0040512849)91:0.0133734135)89:0.0026987519,(((((Grimmia_anomala:0.0124214292,Grimmia_hartmanii:0.0075141996)100:0.0043014578,(Grimmia_decipiens:0.0147429394,(Grimmia_fuscolutea:0.0034387141,(Grimmia_abyssinica:0.0082976601,Grimmia_muehlenbeckii:0.0149844744)94:0.0005970780)95:0.0007253713)100:0.0048268829)100:0.0042182694,((Grimmia_leibergii:0.0040863215,Grimmia_ramondii:0.0085696682)100:0.0127088010,Grimmia_trichophylla:0.0170297569)100:0.0118529187)100:0.0032138628,Grimmia_meridionalis:0.0160589789)98:0.0011162048,(Grimmia_dissimulata:0.0180886054,Grimmia_lisae:0.0113087208)94:0.0063119377)92:0.0016259289)78:0.0014134817,(Grimmia_austrofunalis:0.0118215999,Grimmia_torquata:0.0165983029)100:0.0090968900)78:0.0022083497)100:0.0094398608,Ptychomitrium_drummondii:0.0796029466)100:0.0113667007,Blindia_magellanica:0.0225701785)100:0.0133448650,(Dicranum_scoparium:0.0379161611,Syrrhopodon_gardneri:0.0900722645)100:0.0060756462,Hymenoloma_antarcticum:0.0490182248);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -20869.685557
+Robinson-Foulds distance between ML tree and consensus tree: 18
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                              +--Bucklandiella_angustifolia
+                           +--| (78)
+                           |  |        +--Bucklandiella_subsecunda
+                           |  |     +--| (98)
+                           |  |     |  +--Bucklandiella_crispula
+                           |  |  +--| (84)
+                           |  |  |  +--Bucklandiella_himalayana
+                           |  +--| (92)
+                           |     +--Bucklandiella_visnadiae
+                        +--| (55)
+                        |  |                 +--Bucklandiella_heterosticha
+                        |  |              +--| (96)
+                        |  |              |  +--Codriophorus_acicularis
+                        |  |           +--| (95)
+                        |  |           |  |     +--Bucklandiella_obesa
+                        |  |           |  |  +--| (100)
+                        |  |           |  |  |  +--Bucklandiella_obtusa
+                        |  |           |  +--| (98)
+                        |  |           |     +--Codriophorus_depressus
+                        |  |        +--| (68)
+                        |  |        |  |                       +--Bucklandiella_venusta
+                        |  |        |  |                    +--| (100)
+                        |  |        |  |                    |  +--Frisvollia_varia
+                        |  |        |  |                 +--| (77)
+                        |  |        |  |                 |  |  +--Niphotrichum_barbuloides
+                        |  |        |  |                 |  +--| (96)
+                        |  |        |  |                 |     +--Niphotrichum_japonicum
+                        |  |        |  |              +--| (78)
+                        |  |        |  |              |  +--Niphotrichum_ericoides
+                        |  |        |  |           +--| (75)
+                        |  |        |  |           |  +--Niphotrichum_canescens
+                        |  |        |  |        +--| (86)
+                        |  |        |  |        |  +--Niphotrichum_elongatum
+                        |  |        |  |     +--| (100)
+                        |  |        |  |     |  |  +--Niphotrichum_muticum
+                        |  |        |  |     |  +--| (86)
+                        |  |        |  |     |     +--Niphotrichum_pygmaeum
+                        |  |        |  |  +--| (94)
+                        |  |        |  |  |  +--Niphotrichum_panschii
+                        |  |        |  +--| (94)
+                        |  |        |     |  +--Dilutineuron_canaliculatum
+                        |  |        |     +--| (100)
+                        |  |        |        +--Codriophorus_carinatus
+                        |  |     +--| (55)
+                        |  |     |  +--Codriophorus_aquaticus
+                        |  |  +--| (54)
+                        |  |  |  +--Dilutineuron_laevigatum
+                        |  +--| (94)
+                        |     +--Dilutineuron_fasciculare
+                     +--| (34)
+                     |  |        +--Bucklandiella_heterostichoides
+                     |  |     +--| (36)
+                     |  |     |  |  +--Bucklandiella_sudetica
+                     |  |     |  +--| (99)
+                     |  |     |     |  +--Bucklandiella_valdon-smithii
+                     |  |     |     +--| (97)
+                     |  |     |        +--Bucklandiella_joseph-hookeri
+                     |  |  +--| (44)
+                     |  |  |  +--Bucklandiella_laeta
+                     |  +--| (31)
+                     |     +--Bucklandiella_crispipila
+                  +**| (36)
+                  |  +--Bucklandiella_ochracea
+               +--| (48)
+               |  |           +--Bucklandiella_chlorocarpa
+               |  |        +--| (44)
+               |  |        |  |     +--Bucklandiella_didyma
+               |  |        |  |  +--| (59)
+               |  |        |  |  |  +--Bucklandiella_emersa
+               |  |        |  +--| (43)
+               |  |        |     +---Bucklandiella_lepervanchei
+               |  |     +--| (78)
+               |  |     |  +--Bucklandiella_curiosissima
+               |  |  +--| (61)
+               |  |  |  +--Bucklandiella_orthotrichacea
+               |  +--| (69)
+               |     |  +--Bucklandiella_pachydictyon
+               |     +--| (61)
+               |        +--Bucklandiella_rupestris
+            +--| (96)
+            |  |  +--Bucklandiella_lamprocarpa
+            |  +--| (54)
+            |     +--Bucklandiella_striatipila
+         +--| (100)
+         |  |     +--Racomitrium_geronticum
+         |  |  +--| (93)
+         |  |  |  +--Racomitrium_lanuginosum
+         |  +--| (99)
+         |     +--Racomitrium_pruinosum
+      +--| (100)
+      |  |                                               +--Coscinodon_cribrosus
+      |  |                                            +--| (96)
+      |  |                                            |  +--Coscinodon_hartzii
+      |  |                                         +--| (93)
+      |  |                                         |  +--Coscinodon_pseudohartzii
+      |  |                                      +--| (42)
+      |  |                                      |  +--Coscinodon_horridus
+      |  |                                   +--| (42)
+      |  |                                   |  +--Coscinodon_humilis
+      |  |                                +--| (31)
+      |  |                                |  +--Coscinodon_yukonensis
+      |  |                             +--| (91)
+      |  |                             |  +--Coscinodon_monchiquensis
+      |  |                          +--| (96)
+      |  |                          |  +--Coscinodon_lawianus
+      |  |                       +--| (51)
+      |  |                       |  |  +--Grimmia_alpestris
+      |  |                       |  +--| (97)
+      |  |                       |     +--Grimmia_sessitana
+      |  |                    +--| (88)
+      |  |                    |  |        +--Grimmia_bicolor
+      |  |                    |  |     +--| (43)
+      |  |                    |  |     |  |     +--Grimmia_caespiticia
+      |  |                    |  |     |  |  +--| (79)
+      |  |                    |  |     |  |  |  |                 +--Grimmia_hamulosa
+      |  |                    |  |     |  |  |  |              +--| (75)
+      |  |                    |  |     |  |  |  |              |  |  +--Grimmia_nevadensis
+      |  |                    |  |     |  |  |  |              |  +--| (63)
+      |  |                    |  |     |  |  |  |              |     +--Grimmia_tergestina
+      |  |                    |  |     |  |  |  |           +--| (91)
+      |  |                    |  |     |  |  |  |           |  |  +--Grimmia_serrana
+      |  |                    |  |     |  |  |  |           |  +--| (98)
+      |  |                    |  |     |  |  |  |           |     +--Grimmia_trinervis
+      |  |                    |  |     |  |  |  |        +--| (81)
+      |  |                    |  |     |  |  |  |        |  +--Grimmia_calyptrata
+      |  |                    |  |     |  |  |  |     +--| (75)
+      |  |                    |  |     |  |  |  |     |  +--Grimmia_montana
+      |  |                    |  |     |  |  |  |  +--| (70)
+      |  |                    |  |     |  |  |  |  |  +--Grimmia_reflexidens
+      |  |                    |  |     |  |  |  +--| (67)
+      |  |                    |  |     |  |  |     |  +--Grimmia_mollis
+      |  |                    |  |     |  |  |     +--| (63)
+      |  |                    |  |     |  |  |        +--Grimmia_ungeri
+      |  |                    |  |     |  +--| (41)
+      |  |                    |  |     |     |  +--Grimmia_macroperichaetialis
+      |  |                    |  |     |     +--| (81)
+      |  |                    |  |     |        +--Grimmia_wilsonii
+      |  |                    |  |  +--| (49)
+      |  |                    |  |  |  +--Grimmia_mariniana
+      |  |                    |  +--| (55)
+      |  |                    |     +--Grimmia_kidderi
+      |  |                 +--| (85)
+      |  |                 |  |        +--Grimmia_donniana
+      |  |                 |  |     +--| (99)
+      |  |                 |  |     |  +--Grimmia_incrassicapsulis
+      |  |                 |  |  +--| (96)
+      |  |                 |  |  |  |     +--Grimmia_elongata
+      |  |                 |  |  |  |  +--| (99)
+      |  |                 |  |  |  |  |  +--Grimmia_atrata
+      |  |                 |  |  |  +--| (96)
+      |  |                 |  |  |     +--Grimmia_incurva
+      |  |                 |  +--| (97)
+      |  |                 |     +--Grimmia_funalis
+      |  |              +--| (58)
+      |  |              |  |     +---Grimmia_crinitoleucophaea
+      |  |              |  |  +--| (81)
+      |  |              |  |  |  |     +--Grimmia_elatior
+      |  |              |  |  |  |  +--| (98)
+      |  |              |  |  |  |  |  +--Grimmia_laevigata
+      |  |              |  |  |  +--| (51)
+      |  |              |  |  |     |     +--Grimmia_involucrata
+      |  |              |  |  |     |  +--| (48)
+      |  |              |  |  |     |  |  |        +--Grimmia_longirostris
+      |  |              |  |  |     |  |  |     +--| (84)
+      |  |              |  |  |     |  |  |     |  +--Grimmia_unicolor
+      |  |              |  |  |     |  |  |  +--| (48)
+      |  |              |  |  |     |  |  |  |  +--Grimmia_ovalis
+      |  |              |  |  |     |  |  +--| (43)
+      |  |              |  |  |     |  |     +--Grimmia_pilifera
+      |  |              |  |  |     +--| (60)
+      |  |              |  |  |        +--Grimmia_limprichtii
+      |  |              |  +--| (58)
+      |  |              |     |                       +--Schistidium_abrupticostatum
+      |  |              |     |                    +--| (25)
+      |  |              |     |                    |  |              +--Schistidium_amblyophyllum
+      |  |              |     |                    |  |           +--| (92)
+      |  |              |     |                    |  |           |  +--Schistidium_leptoneurum
+      |  |              |     |                    |  |        +--| (80)
+      |  |              |     |                    |  |        |  |           +--Schistidium_apocarpum
+      |  |              |     |                    |  |        |  |        +--| (100)
+      |  |              |     |                    |  |        |  |        |  +--Schistidium_sibiricum
+      |  |              |     |                    |  |        |  |     +--| (44)
+      |  |              |     |                    |  |        |  |     |  +--Schistidium_sinensiapocarpum
+      |  |              |     |                    |  |        |  |  +--| (43)
+      |  |              |     |                    |  |        |  |  |  |           +--Schistidium_bakalinii
+      |  |              |     |                    |  |        |  |  |  |        +--| (89)
+      |  |              |     |                    |  |        |  |  |  |        |  +--Schistidium_tenuinerve
+      |  |              |     |                    |  |        |  |  |  |     +--| (100)
+      |  |              |     |                    |  |        |  |  |  |     |  +--Schistidium_obscurum
+      |  |              |     |                    |  |        |  |  |  |  +--| (59)
+      |  |              |     |                    |  |        |  |  |  |  |  |        +--Schistidium_crenatum
+      |  |              |     |                    |  |        |  |  |  |  |  |     +--| (94)
+      |  |              |     |                    |  |        |  |  |  |  |  |     |  +--Schistidium_sordidum
+      |  |              |     |                    |  |        |  |  |  |  |  |  +--| (73)
+      |  |              |     |                    |  |        |  |  |  |  |  |  |  |  +--Schistidium_grandirete
+      |  |              |     |                    |  |        |  |  |  |  |  |  |  +--| (92)
+      |  |              |     |                    |  |        |  |  |  |  |  |  |     +--Schistidium_platyphyllum
+      |  |              |     |                    |  |        |  |  |  |  |  +--| (84)
+      |  |              |     |                    |  |        |  |  |  |  |     +--Schistidium_occidentale
+      |  |              |     |                    |  |        |  |  |  +--| (74)
+      |  |              |     |                    |  |        |  |  |     |     +--Schistidium_cryptocarpum
+      |  |              |     |                    |  |        |  |  |     |  +--| (95)
+      |  |              |     |                    |  |        |  |  |     |  |  +--Schistidium_umbrosum
+      |  |              |     |                    |  |        |  |  |     +--| (82)
+      |  |              |     |                    |  |        |  |  |        +--Schistidium_tenerum
+      |  |              |     |                    |  |        |  +--| (53)
+      |  |              |     |                    |  |        |     +--Schistidium_frigidum
+      |  |              |     |                    |  |     +--| (51)
+      |  |              |     |                    |  |     |  |           +--Schistidium_andreaeopsis
+      |  |              |     |                    |  |     |  |        +--| (80)
+      |  |              |     |                    |  |     |  |        |  |           +--Schistidium_boreale
+      |  |              |     |                    |  |     |  |        |  |        +--| (99)
+      |  |              |     |                    |  |     |  |        |  |        |  +--Schistidium_trichodon
+      |  |              |     |                    |  |     |  |        |  |     +--| (92)
+      |  |              |     |                    |  |     |  |        |  |     |  |     +--Schistidium_holmenianum
+      |  |              |     |                    |  |     |  |        |  |     |  |  +--| (91)
+      |  |              |     |                    |  |     |  |        |  |     |  |  |  +--Schistidium_lancifolium
+      |  |              |     |                    |  |     |  |        |  |     |  +--| (89)
+      |  |              |     |                    |  |     |  |        |  |     |     +--Schistidium_subjulaceum
+      |  |              |     |                    |  |     |  |        |  |  +--| (77)
+      |  |              |     |                    |  |     |  |        |  |  |  +--Schistidium_pruinosum
+      |  |              |     |                    |  |     |  |        |  +--| (54)
+      |  |              |     |                    |  |     |  |        |     |  +--Schistidium_papillosum
+      |  |              |     |                    |  |     |  |        |     +--| (84)
+      |  |              |     |                    |  |     |  |        |        +--Schistidium_strictum
+      |  |              |     |                    |  |     |  |     +--| (81)
+      |  |              |     |                    |  |     |  |     |  |     +--Schistidium_cinclidodonteum
+      |  |              |     |                    |  |     |  |     |  |  +--| (97)
+      |  |              |     |                    |  |     |  |     |  |  |  +--Schistidium_rivulare
+      |  |              |     |                    |  |     |  |     |  +--| (82)
+      |  |              |     |                    |  |     |  |     |     |     +--Schistidium_confertum
+      |  |              |     |                    |  |     |  |     |     |  +--| (100)
+      |  |              |     |                    |  |     |  |     |     |  |  +--Schistidium_echinatum
+      |  |              |     |                    |  |     |  |     |     +--| (96)
+      |  |              |     |                    |  |     |  |     |        +--Schistidium_subflaccidum
+      |  |              |     |                    |  |     |  |  +--| (65)
+      |  |              |     |                    |  |     |  |  |  +--Schistidium_scandicum
+      |  |              |     |                    |  |     |  +--| (63)
+      |  |              |     |                    |  |     |     |  +--Schistidium_maritimum
+      |  |              |     |                    |  |     |     +--| (96)
+      |  |              |     |                    |  |     |        +--Schistidium_succulentum
+      |  |              |     |                    |  |  +--| (68)
+      |  |              |     |                    |  |  |  |           +--Schistidium_atrofuscum
+      |  |              |     |                    |  |  |  |        +--| (99)
+      |  |              |     |                    |  |  |  |        |  +--Schistidium_heribertii
+      |  |              |     |                    |  |  |  |     +--| (99)
+      |  |              |     |                    |  |  |  |     |  +--Schistidium_helveticum
+      |  |              |     |                    |  |  |  |  +--| (98)
+      |  |              |     |                    |  |  |  |  |  +--Schistidium_crassipilum
+      |  |              |     |                    |  |  |  +--| (87)
+      |  |              |     |                    |  |  |     |        +--Schistidium_brunnescens
+      |  |              |     |                    |  |  |     |     +--| (100)
+      |  |              |     |                    |  |  |     |     |  +--Schistidium_griseum
+      |  |              |     |                    |  |  |     |  +--| (99)
+      |  |              |     |                    |  |  |     |  |  |  +--Schistidium_elegantulum
+      |  |              |     |                    |  |  |     |  |  +--| (94)
+      |  |              |     |                    |  |  |     |  |     +--Schistidium_grande
+      |  |              |     |                    |  |  |     +--| (63)
+      |  |              |     |                    |  |  |        |  +--Schistidium_flaccidum
+      |  |              |     |                    |  |  |        +--| (74)
+      |  |              |     |                    |  |  |           |  +---Schistidium_teretinerve
+      |  |              |     |                    |  |  |           +--| (71)
+      |  |              |     |                    |  |  |              +--Schistidium_viride
+      |  |              |     |                    |  +--| (21)
+      |  |              |     |                    |     +--Schistidium_relictum
+      |  |              |     |                 +--| (19)
+      |  |              |     |                 |  +--Schistidium_convergens
+      |  |              |     |              +--| (36)
+      |  |              |     |              |  +--Schistidium_chenii
+      |  |              |     |           +--| (68)
+      |  |              |     |           |  +--Schistidium_frisvollianum
+      |  |              |     |        +--| (67)
+      |  |              |     |        |  +--Schistidium_antarctici
+      |  |              |     |     +--| (84)
+      |  |              |     |     |  |     +--Schistidium_liliputanum
+      |  |              |     |     |  |  +--| (79)
+      |  |              |     |     |  |  |  |  +--Schistidium_pulchrum
+      |  |              |     |     |  |  |  +--| (82)
+      |  |              |     |     |  |  |     +--Schistidium_scabripilum
+      |  |              |     |     |  +--| (80)
+      |  |              |     |     |     +--Schistidium_marginale
+      |  |              |     |  +--| (88)
+      |  |              |     |  |  |  +--Schistidium_andinum
+      |  |              |     |  |  +--| (98)
+      |  |              |     |  |     |  +--Schistidium_falcatum
+      |  |              |     |  |     +--| (100)
+      |  |              |     |  |        +--Schistidium_lewis-smithii
+      |  |              |     +--| (100)
+      |  |              |        |           +--Schistidium_agassizii
+      |  |              |        |        +--| (97)
+      |  |              |        |        |  |  +--Schistidium_dupretii
+      |  |              |        |        |  +--| (100)
+      |  |              |        |        |     +--Schistidium_pratense
+      |  |              |        |     +--| (96)
+      |  |              |        |     |  +--Schistidium_submuticum
+      |  |              |        |  +--| (95)
+      |  |              |        |  |  +--Schistidium_robustum
+      |  |              |        +--| (97)
+      |  |              |           +--Schistidium_foraminis-martini
+      |  |           +--| (88)
+      |  |           |  |  +---Grimmia_pulvinata
+      |  |           |  +--| (85)
+      |  |           |     +--Grimmia_khasiana
+      |  |        +--| (88)
+      |  |        |  |  +--Grimmia_anodon
+      |  |        |  +--| (98)
+      |  |        |     |        +--Grimmia_capillata
+      |  |        |     |     +--| (85)
+      |  |        |     |     |  +------------------------------------------------Grimmia_plagiopodia
+      |  |        |     |  +--| (86)
+      |  |        |     |  |  +--Grimmia_crinita
+      |  |        |     +--| (81)
+      |  |        |        +--Grimmia_orbicularis
+      |  |     +--| (89)
+      |  |     |  |  +-----------Schistidium_halinae
+      |  |     |  +--| (91)
+      |  |     |     +--Grimmia_nutans
+      |  |  +--| (78)
+      |  |  |  |              +--Grimmia_anomala
+      |  |  |  |           +--| (100)
+      |  |  |  |           |  +--Grimmia_hartmanii
+      |  |  |  |        +--| (100)
+      |  |  |  |        |  |  +--Grimmia_decipiens
+      |  |  |  |        |  +--| (100)
+      |  |  |  |        |     |  +--Grimmia_fuscolutea
+      |  |  |  |        |     +--| (95)
+      |  |  |  |        |        |  +--Grimmia_abyssinica
+      |  |  |  |        |        +--| (94)
+      |  |  |  |        |           +--Grimmia_muehlenbeckii
+      |  |  |  |     +--| (100)
+      |  |  |  |     |  |     +--Grimmia_leibergii
+      |  |  |  |     |  |  +--| (100)
+      |  |  |  |     |  |  |  +--Grimmia_ramondii
+      |  |  |  |     |  +--| (100)
+      |  |  |  |     |     +--Grimmia_trichophylla
+      |  |  |  |  +--| (98)
+      |  |  |  |  |  +--Grimmia_meridionalis
+      |  |  |  +--| (92)
+      |  |  |     |  +--Grimmia_dissimulata
+      |  |  |     +--| (94)
+      |  |  |        +--Grimmia_lisae
+      |  +--| (78)
+      |     |  +--Grimmia_austrofunalis
+      |     +--| (100)
+      |        +--Grimmia_torquata
+   +--| (100)
+   |  +----------Ptychomitrium_drummondii
++--| (100)
+|  +--Blindia_magellanica
+|
+|  +----Dicranum_scoparium
++--| (100)
+|  +-----------Syrrhopodon_gardneri
+|
++-----Hymenoloma_antarcticum
+
+
+Consensus tree in newick format: 
+
+(((((((((((Bucklandiella_angustifolia:0.0000029919,(((Bucklandiella_subsecunda:0.0000020426,Bucklandiella_crispula:0.0000023693)98:0.0045973267,Bucklandiella_himalayana:0.0031530392)84:0.0020977329,Bucklandiella_visnadiae:0.0048774211)92:0.0035776243)78:0.0000027843,((((((Bucklandiella_heterosticha:0.0137358007,Codriophorus_acicularis:0.0087043306)96:0.0023686894,((Bucklandiella_obesa:0.0000029919,Bucklandiella_obtusa:0.0000029919)100:0.0018110890,Codriophorus_depressus:0.0032973162)98:0.0043700805)95:0.0022855211,((((((((Bucklandiella_venusta:0.0032699456,Frisvollia_varia:0.0000021345)100:0.0047363375,(Niphotrichum_barbuloides:0.0050614888,Niphotrichum_japonicum:0.0086643300)96:0.0044265098)77:0.0012706500,Niphotrichum_ericoides:0.0069850532)78:0.0044855937,Niphotrichum_canescens:0.0041738708)75:0.0012851481,Niphotrichum_elongatum:0.0058756004)86:0.0009364403,(Niphotrichum_muticum:0.0008142053,Niphotrichum_pygmaeum:0.0008563967)86:0.0008345291)100:0.0006885701,Niphotrichum_panschii:0.0056046892)94:0.0026634973,(Dilutineuron_canaliculatum:0.0000024047,Codriophorus_carinatus:0.0000025747)100:0.0179159332)94:0.0009712418)68:0.0006312635,Codriophorus_aquaticus:0.0244364405)55:0.0029445342,Dilutineuron_laevigatum:0.0054129083)54:0.0009526606,Dilutineuron_fasciculare:0.0125392053)94:0.0065663880)55:0.0018025897,(((Bucklandiella_heterostichoides:0.0000664407,(Bucklandiella_sudetica:0.0000026664,(Bucklandiella_valdon-smithii:0.0002967946,Bucklandiella_joseph-hookeri:0.0031301765)97:0.0005018383)99:0.0032116480)36:0.0000023052,Bucklandiella_laeta:0.0093805705)44:0.0011975175,Bucklandiella_crispipila:0.0064126135)31:0.0000021225)34:0.0011958275,Bucklandiella_ochracea:0.0180796450)36:0.0000012481,((((Bucklandiella_chlorocarpa:0.0016658408,((Bucklandiella_didyma:0.0023719129,Bucklandiella_emersa:0.0000029919)59:0.0020040911,Bucklandiella_lepervanchei:0.0334635146)43:0.0000026304)44:0.0000026895,Bucklandiella_curiosissima:0.0000029919)78:0.0016208414,Bucklandiella_orthotrichacea:0.0014383638)61:0.0032866239,(Bucklandiella_pachydictyon:0.0062332680,Bucklandiella_rupestris:0.0016109992)61:0.0007550636)69:0.0012278509)48:0.0005605832,(Bucklandiella_lamprocarpa:0.0055378090,Bucklandiella_striatipila:0.0008141234)54:0.0000029919)96:0.0035880169,((Racomitrium_geronticum:0.0000029919,Racomitrium_lanuginosum:0.0000022196)93:0.0000022196,Racomitrium_pruinosum:0.0032601255)99:0.0094125779)100:0.0079279876,((((((((((((((((Coscinodon_cribrosus:0.0000029803,Coscinodon_hartzii:0.0007857517)96:0.0000024653,Coscinodon_pseudohartzii:0.0000029919)93:0.0000022859,Coscinodon_horridus:0.0009312619)42:0.0000023681,Coscinodon_humilis:0.0060466913)42:0.0000025470,Coscinodon_yukonensis:0.0016814931)31:0.0000025470,Coscinodon_monchiquensis:0.0000029919)91:0.0020939505,Coscinodon_lawianus:0.0028341526)96:0.0035351120,(Grimmia_alpestris:0.0018928443,Grimmia_sessitana:0.0109866307)97:0.0018364616)51:0.0000021303,(((Grimmia_bicolor:0.0131857453,((Grimmia_caespiticia:0.0041016883,((((((Grimmia_hamulosa:0.0067905200,(Grimmia_nevadensis:0.0000029919,Grimmia_tergestina:0.0000021131)63:0.0000023869)75:0.0030352609,(Grimmia_serrana:0.0000029919,Grimmia_trinervis:0.0086668415)98:0.0007864520)91:0.0028686049,Grimmia_calyptrata:0.0258283664)81:0.0006791023,Grimmia_montana:0.0017310998)75:0.0006775019,Grimmia_reflexidens:0.0008477154)70:0.0000023852,(Grimmia_mollis:0.0094101859,Grimmia_ungeri:0.0000026953)63:0.0000020401)67:0.0000022787)79:0.0013398313,(Grimmia_macroperichaetialis:0.0018892888,Grimmia_wilsonii:0.0053098441)81:0.0006135073)41:0.0000020406)43:0.0001023270,Grimmia_mariniana:0.0040212614)49:0.0000026630,Grimmia_kidderi:0.0000024752)55:0.0038839230)88:0.0064382845,(((Grimmia_donniana:0.0064378069,Grimmia_incrassicapsulis:0.0029887485)99:0.0073747845,((Grimmia_elongata:0.0106897757,Grimmia_atrata:0.0039692878)99:0.0099421141,Grimmia_incurva:0.0154208467)96:0.0102534252)96:0.0048941224,Grimmia_funalis:0.0176455762)97:0.0109612908)85:0.0042794169,((Grimmia_crinitoleucophaea:0.0340305567,((Grimmia_elatior:0.0088414692,Grimmia_laevigata:0.0125929483)98:0.0050988759,((Grimmia_involucrata:0.0076771247,(((Grimmia_longirostris:0.0079470220,Grimmia_unicolor:0.0062938521)84:0.0045927953,Grimmia_ovalis:0.0066990493)48:0.0011232262,Grimmia_pilifera:0.0090076849)43:0.0006146525)48:0.0011719389,Grimmia_limprichtii:0.0166118593)60:0.0016482806)51:0.0012637025)81:0.0051066106,((((((((Schistidium_abrupticostatum:0.0122371728,(((((Schistidium_amblyophyllum:0.0000029919,Schistidium_leptoneurum:0.0014887649)92:0.0014796158,((((Schistidium_apocarpum:0.0000027048,Schistidium_sibiricum:0.0000029919)100:0.0061041255,Schistidium_sinensiapocarpum:0.0000020192)44:0.0000028021,((((Schistidium_bakalinii:0.0020644682,Schistidium_tenuinerve:0.0077489273)89:0.0007116068,Schistidium_obscurum:0.0026406197)100:0.0059766866,(((Schistidium_crenatum:0.0017563173,Schistidium_sordidum:0.0061487480)94:0.0013099560,(Schistidium_grandirete:0.0026466291,Schistidium_platyphyllum:0.0034064667)92:0.0016540483)73:0.0009883014,Schistidium_occidentale:0.0033676240)84:0.0000027759)59:0.0000027759,((Schistidium_cryptocarpum:0.0016804132,Schistidium_umbrosum:0.0052616299)95:0.0000029919,Schistidium_tenerum:0.0061562876)82:0.0016686171)74:0.0009655718)43:0.0020252743,Schistidium_frigidum:0.0032558393)53:0.0024589260)80:0.0029123374,((((Schistidium_andreaeopsis:0.0017611066,((((Schistidium_boreale:0.0008461133,Schistidium_trichodon:0.0000026071)99:0.0023605334,((Schistidium_holmenianum:0.0000029919,Schistidium_lancifolium:0.0017420110)91:0.0008388521,Schistidium_subjulaceum:0.0206878797)89:0.0000029919)92:0.0011745831,Schistidium_pruinosum:0.0025236654)77:0.0006626308,(Schistidium_papillosum:0.0014723591,Schistidium_strictum:0.0017738412)84:0.0008445789)54:0.0000029888)80:0.0008146035,((Schistidium_cinclidodonteum:0.0079453677,Schistidium_rivulare:0.0040876406)97:0.0027926421,((Schistidium_confertum:0.0008415213,Schistidium_echinatum:0.0017524447)100:0.0008495801,Schistidium_subflaccidum:0.0000029919)96:0.0000029919)82:0.0006554161)81:0.0009465267,Schistidium_scandicum:0.0068029491)65:0.0000025886,(Schistidium_maritimum:0.0017026575,Schistidium_succulentum:0.0023905138)96:0.0007908852)63:0.0000020493)51:0.0005561438,((((Schistidium_atrofuscum:0.0000029919,Schistidium_heribertii:0.0008445587)99:0.0000029919,Schistidium_helveticum:0.0015130905)99:0.0011757244,Schistidium_crassipilum:0.0010643949)98:0.0034738258,(((Schistidium_brunnescens:0.0000029919,Schistidium_griseum:0.0006942066)100:0.0006916103,(Schistidium_elegantulum:0.0030651958,Schistidium_grande:0.0006883862)94:0.0000023141)99:0.0016331374,(Schistidium_flaccidum:0.0022284485,(Schistidium_teretinerve:0.0319586778,Schistidium_viride:0.0033443805)71:0.0008338673)74:0.0012164182)63:0.0000027795)87:0.0015642814)68:0.0012422837,Schistidium_relictum:0.0061294763)21:0.0000028966)25:0.0000028966,Schistidium_convergens:0.0021336277)19:0.0000028966,Schistidium_chenii:0.0000029919)36:0.0000028966,Schistidium_frisvollianum:0.0008682106)68:0.0000020444,Schistidium_antarctici:0.0029945669)67:0.0000026433,((Schistidium_liliputanum:0.0010336072,(Schistidium_pulchrum:0.0034182042,Schistidium_scabripilum:0.0009040396)82:0.0008565495)79:0.0010545226,Schistidium_marginale:0.0026763240)80:0.0010343501)84:0.0006024751,(Schistidium_andinum:0.0022743087,(Schistidium_falcatum:0.0061075476,Schistidium_lewis-smithii:0.0000029919)100:0.0017054688)98:0.0017360748)88:0.0009009025,((((Schistidium_agassizii:0.0025417210,(Schistidium_dupretii:0.0007856494,Schistidium_pratense:0.0008454295)100:0.0007839333)97:0.0007781898,Schistidium_submuticum:0.0008373176)96:0.0000029919,Schistidium_robustum:0.0000029919)95:0.0000029919,Schistidium_foraminis-martini:0.0006812350)97:0.0006809286)100:0.0061695963)58:0.0011570871)58:0.0034281815,(Grimmia_pulvinata:0.0312190143,Grimmia_khasiana:0.0077728911)85:0.0024268517)88:0.0027403090,(Grimmia_anodon:0.0045002190,(((Grimmia_capillata:0.0000025417,Grimmia_plagiopodia:0.3499110885)85:0.0114205426,Grimmia_crinita:0.0074377324)86:0.0163589604,Grimmia_orbicularis:0.0092560204)81:0.0000359403)98:0.0045771341)88:0.0025021767,(Schistidium_halinae:0.0908259783,Grimmia_nutans:0.0040551278)91:0.0133627643)89:0.0027016956,(((((Grimmia_anomala:0.0124244238,Grimmia_hartmanii:0.0075161770)100:0.0043019297,(Grimmia_decipiens:0.0147558425,(Grimmia_fuscolutea:0.0033087035,(Grimmia_abyssinica:0.0083007084,Grimmia_muehlenbeckii:0.0149890158)94:0.0003980238)95:0.0009260511)100:0.0048208523)100:0.0042171751,((Grimmia_leibergii:0.0040867385,Grimmia_ramondii:0.0085717750)100:0.0126621405,Grimmia_trichophylla:0.0170329068)100:0.0119224372)100:0.0032125485,Grimmia_meridionalis:0.0160631222)98:0.0011173219,(Grimmia_dissimulata:0.0180975732,Grimmia_lisae:0.0113107755)94:0.0063162300)92:0.0016253785)78:0.0014134190,(Grimmia_austrofunalis:0.0118274257,Grimmia_torquata:0.0166009788)100:0.0090993972)78:0.0022106427)100:0.0094440778,Ptychomitrium_drummondii:0.0796245885)100:0.0113705233,Blindia_magellanica:0.0225782145)100:0.0133505278,(Dicranum_scoparium:0.0379298579,Syrrhopodon_gardneri:0.0901085124)100:0.0060756908,Hymenoloma_antarcticum:0.0490274420);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 19:19:51 2026
+Total CPU time used: 710.956725 seconds (0h:11m:50s)
+Total wall-clock time used: 726.4927661 seconds (0h:12m:6s)
+

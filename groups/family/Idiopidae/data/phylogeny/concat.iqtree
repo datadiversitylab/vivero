@@ -1,0 +1,583 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 106 taxa with 6 partitions and 6314 total sites (52.3861% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	35	1760	83	14	1688	1688	18S.fasta
+   2	DNA	37	2175	322	161	1772	1772	28S.fasta
+   3	DNA	100	797	466	321	418	418	COI.fasta
+   4	DNA	76	387	243	192	168	168	CYTB.fasta
+   5	DNA	39	325	132	104	209	209	H3.fasta
+   6	DNA	63	870	322	178	472	472	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TN+I:18S.fasta,TIM3+F+I+G4:28S.fasta,TIM3+F+I+R5:COI.fasta,GTR+F+I+G4:CYTB.fasta,K2P+I+G4:H3.fasta,TN+R3:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TN+I              -3044.333    6096.667 + 3.04e-314    6096.690 + 3.23e-314    6118.559 + 1.48e-323
+   2  TIM3+F+I+G4       -6612.197   13242.395 + 3.04e-314   13242.478 + 3.23e-314   13293.558 + 1.48e-323
+   3  TIM3+F+I+R5      -18824.556   37681.111 + 3.04e-314   37681.809 + 3.23e-314   37756.005 + 1.48e-323
+   4  GTR+F+I+G4       -10317.827   20657.655 + 3.04e-314   20658.359 + 3.23e-314   20701.197 + 1.48e-323
+   5  K2P+I+G4          -2619.038    5246.077 + 3.04e-314    5246.202 + 3.23e-314    5261.212 + 1.48e-323
+   6  TN+R3             -5927.558   11869.116 + 3.04e-314   11869.246 + 3.23e-314   11902.495 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TN+F+I         0.0098  TN{0.756816,4.11031}+F{0.252303,0.230497,0.270427,0.246773}+I{0.902585}
+   2  TIM3+F+I+G4    0.0759  TIM3{0.475043,1.07997,2.40557}+F{0.211761,0.267261,0.327619,0.193359}+I{0.605805}+G4{0.7051}
+   3  TIM3+F+I+R5    4.4370  TIM3{0.277671,13.8749,3.76303}+F{0.215392,0.144478,0.249719,0.390411}+I{0.459752}+R5{0.186957,0.0880481,0.0806331,0.396088,0.124611,1.26503,0.0527171,2.73624,0.0953295,6.8155}
+   4  GTR+F+I+G4     5.4367  GTR{1.02734,22.4519,3.23484,0.874037,6.98957}+F{0.230605,0.152113,0.235282,0.382}+I{0.397232}+G4{0.511032}
+   5  K2P+I+G4       0.6144  K2P{5.95259}+FQ+I{0.627734}+G4{1.48117}
+   6  TN+F+R3        0.3353  TN{1.64111,2.25806}+F{0.196453,0.293309,0.290288,0.21995}+R3{0.823629,0.306983,0.149425,3.24401,0.0269469,9.73859}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -47297.4690 (s.e. 1356.1982)
+Unconstrained log-likelihood (without tree): -23041.8790
+Number of free parameters (#branches + #model parameters): 265
+Akaike information criterion (AIC) score: 95124.9379
+Corrected Akaike information criterion (AICc) score: 95148.2481
+Bayesian information criterion (BIC) score: 96913.8270
+
+Marginal log-likelihood of the tree: -54905.8124
+Marginal Akaike information criterion (mAIC) score: 110341.6248
+
+Total tree length (sum of branch lengths): 8.6688
+Sum of internal branch lengths: 1.7148 (19.7818% of tree length)
+
+WARNING: 2 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Cethegus_fugax' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                  +--Arbanitis_longipes
+               +--| (100)
+               |  +--Arbanitis_robertcollinsi
+            +--| (97)
+            |  +--Arbanitis_rapax
+         +--| (97)
+         |  +--Cantuaria_insulana
+      +--| (32)
+      |  |              +--Blakistonia_aurea
+      |  |           +--| (99)
+      |  |           |  +--Blakistonia_birksi
+      |  |        +--| (99)
+      |  |        |  +--Blakistonia_rooinsula
+      |  |     +--| (100)
+      |  |     |  |  +--Blakistonia_mainae
+      |  |     |  +--| (97)
+      |  |     |     |     +--Blakistonia_maryae
+      |  |     |     |  +--| (100)
+      |  |     |     |  |  +--Blakistonia_newtoni
+      |  |     |     +--| (99)
+      |  |     |        |  +--Blakistonia_nullarborensis
+      |  |     |        +--| (97)
+      |  |     |           +--Blakistonia_pidax
+      |  |  +--| (33)
+      |  |  |  +--Cantuaria_wanganuiensis
+      |  +--| (32)
+      |     |     +--Blakistonia_bassi
+      |     |  +--| (95)
+      |     |  |  +--Cantuaria_maxima
+      |     +--| (25)
+      |        +--Cantuaria_toddae
+   +--| (31)
+   |  |              +--Cataxia_bolganupensis
+   |  |           +--| (99)
+   |  |           |  +--Cataxia_colesi
+   |  |        +--| (100)
+   |  |        |  |        +--Cataxia_barrettae
+   |  |        |  |     +--| (99)
+   |  |        |  |     |  +--Cataxia_stirlingi
+   |  |        |  |  +--| (99)
+   |  |        |  |  |  +--Cataxia_sandsorum
+   |  |        |  +--| (100)
+   |  |        |     +--Cataxia_melindae
+   |  |     +--| (97)
+   |  |     |  |  +--Cataxia_pulleinei
+   |  |     |  +--| (96)
+   |  |     |     +--Cataxia_victoriae
+   |  |  +--| (97)
+   |  |  |  |     +--Cataxia_maculata
+   |  |  |  |  +--| (100)
+   |  |  |  |  |  +--Cataxia_spinipectoris
+   |  |  |  +--| (100)
+   |  |  |     +--Cataxia_pallida
+   |  +--| (52)
+   |     |           +--Eucyrtops_eremaeus
+   |     |        +--| (100)
+   |     |        |  +--Eucyrtops_latior
+   |     |     +--| (95)
+   |     |     |  |              +--Bungulla_bella
+   |     |     |  |           +--| (100)
+   |     |     |  |           |  |  +--Bungulla_bertmaini
+   |     |     |  |           |  +--| (100)
+   |     |     |  |           |     +--Bungulla_yeni
+   |     |     |  |        +--| (100)
+   |     |     |  |        |  +--Bungulla_biota
+   |     |     |  |     +--| (95)
+   |     |     |  |     |  +--Bungulla_hillyerae
+   |     |     |  |  +--| (88)
+   |     |     |  |  |  |  +--Gaius_austini
+   |     |     |  |  |  +--| (100)
+   |     |     |  |  |     +--Gaius_humphreysi
+   |     |     |  +**| (65)
+   |     |     |     |  +--Bungulla_disrupta
+   |     |     |     +--| (100)
+   |     |     |        +--Bungulla_gibba
+   |     |  +--| (95)
+   |     |  |  |           +--Gaius_villosus
+   |     |  |  |        +--| (97)
+   |     |  |  |        |  |     +--Gaius_cooperi
+   |     |  |  |        |  |  +--| (93)
+   |     |  |  |        |  |  |  +--Gaius_tealei
+   |     |  |  |        |  +--| (92)
+   |     |  |  |        |     +--Gaius_mainae
+   |     |  |  |     +--| (100)
+   |     |  |  |     |  +--Idiosoma_manstridgei
+   |     |  |  |  +--| (66)
+   |     |  |  |  |  +--Eucanippe_nemestrina
+   |     |  |  +--| (82)
+   |     |  |     |        +--Idiosoma_castellum
+   |     |  |     |     +--| (100)
+   |     |  |     |     |  |           +--Idiosoma_nigrum
+   |     |  |     |     |  |        +--| (77)
+   |     |  |     |     |  |        |  +--Idiosoma_schoknechtorum
+   |     |  |     |     |  |     +--| (60)
+   |     |  |     |     |  |     |  |     +--Idiosoma_sigillatum
+   |     |  |     |     |  |     |  |  +--| (99)
+   |     |  |     |     |  |     |  |  |  |  +--Idiosoma_jarrah
+   |     |  |     |     |  |     |  |  |  +--| (100)
+   |     |  |     |     |  |     |  |  |     +--Idiosoma_mcclementsorum
+   |     |  |     |     |  |     |  +--| (97)
+   |     |  |     |     |  |     |     +--Idiosoma_dandaragan
+   |     |  |     |     |  |  +--| (79)
+   |     |  |     |     |  |  |  |           +--Idiosoma_arenaceum
+   |     |  |     |     |  |  |  |        +--| (99)
+   |     |  |     |     |  |  |  |        |  +--Idiosoma_kwongan
+   |     |  |     |     |  |  |  |     +--| (95)
+   |     |  |     |     |  |  |  |     |  +--Idiosoma_kopejtkaorum
+   |     |  |     |     |  |  |  |  +--| (100)
+   |     |  |     |     |  |  |  |  |  +--Idiosoma_clypeatum
+   |     |  |     |     |  |  |  +--| (40)
+   |     |  |     |     |  |  |     |  +--Idiosoma_formosum
+   |     |  |     |     |  |  |     +--| (52)
+   |     |  |     |     |  |  |        +--Idiosoma_mcnamarai
+   |     |  |     |     |  +--| (100)
+   |     |  |     |     |     |  +--Idiosoma_gutharuka
+   |     |  |     |     |     +--| (100)
+   |     |  |     |     |        +--Idiosoma_intermedium
+   |     |  |     |  +--| (97)
+   |     |  |     |  |  +--Idiosoma_cupulifex
+   |     |  |     +--| (100)
+   |     |  |        |     +--Idiosoma_smeatoni
+   |     |  |        |  +--| (100)
+   |     |  |        |  |  +--Idiosoma_winsori
+   |     |  |        +--| (69)
+   |     |  |           +--Idiosoma_subtriste
+   |     +--| (61)
+   |        |              +--Euoplos_inornatus
+   |        |           +--| (100)
+   |        |           |  +--Euoplos_festivus
+   |        |        +--| (96)
+   |        |        |  |  +--Euoplos_mcmillani
+   |        |        |  +--| (100)
+   |        |        |     +--Euoplos_cornishi
+   |        |     +--| (86)
+   |        |     |  |  +--Euoplos_ornatus
+   |        |     |  +--| (91)
+   |        |     |     |              +--Euoplos_similaris
+   |        |     |     |           +--| (95)
+   |        |     |     |           |  +--Euoplos_booloumba
+   |        |     |     |        +--| (76)
+   |        |     |     |        |  +--Euoplos_schmidti
+   |        |     |     |     +--| (74)
+   |        |     |     |     |  |  +--Euoplos_variabilis
+   |        |     |     |     |  +--| (68)
+   |        |     |     |     |     |  +--Euoplos_jayneae
+   |        |     |     |     |     +--| (70)
+   |        |     |     |     |        +--Euoplos_raveni
+   |        |     |     |  +--| (98)
+   |        |     |     |  |  |  +--Euoplos_grandis
+   |        |     |     |  |  +--| (92)
+   |        |     |     |  |     +--Euoplos_regalis
+   |        |     |     +--| (99)
+   |        |     |        |  +--Euoplos_crenatus
+   |        |     |        +--| (96)
+   |        |     |           |     +--Euoplos_goomboorian
+   |        |     |           |  +--| (61)
+   |        |     |           |  |  +--Euoplos_thynnearum
+   |        |     |           +--| (96)
+   |        |     |              +--Euoplos_turrificus
+   |        |  +--| (99)
+   |        |  |  +--Euoplos_spinnipes
+   |        +--| (61)
+   |           |           +--Aphonopelma_seemanni
+   |           |        +--| (99)
+   |           |        |  +--Heligmomerus_barkudensis
+   |           |     +--| (99)
+   |           |     |  +-----Synothele_arrakis
+   |           |  +--| (72)
+   |           |  |  |     +--Stanwellia_nebulosa
+   |           |  |  |  +--| (100)
+   |           |  |  |  |  +---Kiama_lachrymoides
+   |           |  |  +--| (93)
+   |           |  |     +--Myrmekiaphila_fluviatilis
+   |           +--| (68)
+   |              |     +--Titanidiops_canariensis
+   |              |  +--| (100)
+   |              |  |  +--Titanidiops_maroccanus
+   |              +--| (100)
+   |                 +--Segregara_abrahami
++--| (70)
+|  |              +--Cantuaria_dendyi
+|  |           +--| (90)
+|  |           |  +--Cantuaria_kakahuensis
+|  |        +--| (91)
+|  |        |  |     +--Cantuaria_kakanuiensis
+|  |        |  |  +--| (98)
+|  |        |  |  |  +--Cantuaria_vellosa
+|  |        |  +--| (100)
+|  |        |     +--Cantuaria_napua
+|  |     +**| (69)
+|  |     |  |  +--Cantuaria_depressa
+|  |     |  +--| (100)
+|  |     |     +--Cantuaria_pilama
+|  |  +--| (58)
+|  |  |  +--Cantuaria_assimilis
+|  +--| (67)
+|     |     +--Cantuaria_johnsi
+|     |  +--| (100)
+|     |  |  |  +--Cantuaria_magna
+|     |  |  +--| (99)
+|     |  |     +--Cantuaria_prina
+|     +--| (70)
+|        +--Cantuaria_myersi
+|
+|     +**Cantuaria_stewarti
+|  +--| (92)
+|  |  +**Cantuaria_sylvatica
++--| (100)
+|  +**Cantuaria_isolata
+|
++-----------------------------------------------------------Cethegus_fugax
+
+Tree in newick format:
+
+(((((((Arbanitis_longipes:0.0366796854,Arbanitis_robertcollinsi:0.0348680006)100:0.0455332749,Arbanitis_rapax:0.0927158942)97:0.0024378263,Cantuaria_insulana:0.0624438433)97:0.0122468785,(((((Blakistonia_aurea:0.0331451002,Blakistonia_birksi:0.0375276260)99:0.0093927061,Blakistonia_rooinsula:0.0201247141)99:0.0124955387,(Blakistonia_mainae:0.0402363191,((Blakistonia_maryae:0.0341247290,Blakistonia_newtoni:0.0429701834)100:0.0204555645,(Blakistonia_nullarborensis:0.0351035449,Blakistonia_pidax:0.0512549298)97:0.0029996235)99:0.0074641464)97:0.0069193308)100:0.0236240709,Cantuaria_wanganuiensis:0.0427628625)33:0.0072407920,((Blakistonia_bassi:0.0652805827,Cantuaria_maxima:0.0342358562)95:0.0015913888,Cantuaria_toddae:0.0565181330)25:0.0088350179)32:0.0072949713)32:0.0088923311,(((((Cataxia_bolganupensis:0.0296873795,Cataxia_colesi:0.0359338349)99:0.0020669050,(((Cataxia_barrettae:0.0395008915,Cataxia_stirlingi:0.0289050002)99:0.0082652417,Cataxia_sandsorum:0.0227376529)99:0.0083195181,Cataxia_melindae:0.0346271439)100:0.0105636147)100:0.0186589777,(Cataxia_pulleinei:0.0391603509,Cataxia_victoriae:0.0459722121)96:0.0028978655)97:0.0074136062,((Cataxia_maculata:0.0259659279,Cataxia_spinipectoris:0.0274273442)100:0.0210148063,Cataxia_pallida:0.0720795153)100:0.0197842313)97:0.0130730051,((((Eucyrtops_eremaeus:0.0539491113,Eucyrtops_latior:0.0479107314)100:0.0316645197,(((((Bungulla_bella:0.0600229740,(Bungulla_bertmaini:0.0549933353,Bungulla_yeni:0.0400023046)100:0.0096649703)100:0.0127001605,Bungulla_biota:0.0405150662)100:0.0094123954,Bungulla_hillyerae:0.0419871055)95:0.0117186581,(Gaius_austini:0.0700507569,Gaius_humphreysi:0.0493664989)100:0.0266903986)88:0.0034429710,(Bungulla_disrupta:0.0440174078,Bungulla_gibba:0.0247150728)100:0.0188174978)65:0.0000024274)95:0.0080944916,((((Gaius_villosus:0.0297225126,((Gaius_cooperi:0.0441353828,Gaius_tealei:0.0422606127)93:0.0044822037,Gaius_mainae:0.0309800335)92:0.0135862903)97:0.0136863372,Idiosoma_manstridgei:0.0097334083)100:0.0227828240,Eucanippe_nemestrina:0.0894444536)66:0.0039089511,(((Idiosoma_castellum:0.0263806526,((((Idiosoma_nigrum:0.0164874070,Idiosoma_schoknechtorum:0.0141314070)77:0.0036270442,((Idiosoma_sigillatum:0.0116773022,(Idiosoma_jarrah:0.0140908222,Idiosoma_mcclementsorum:0.0164374570)100:0.0040035491)99:0.0040106261,Idiosoma_dandaragan:0.0170729964)97:0.0048806816)60:0.0025649325,((((Idiosoma_arenaceum:0.0137197461,Idiosoma_kwongan:0.0139006118)99:0.0043826209,Idiosoma_kopejtkaorum:0.0083685104)95:0.0022952315,Idiosoma_clypeatum:0.0125924111)100:0.0138239149,(Idiosoma_formosum:0.0171206291,Idiosoma_mcnamarai:0.0195737701)52:0.0038434553)40:0.0012426393)79:0.0035452458,(Idiosoma_gutharuka:0.0120788114,Idiosoma_intermedium:0.0228866641)100:0.0131315833)100:0.0101554409)100:0.0065590414,Idiosoma_cupulifex:0.0341138755)97:0.0046789118,((Idiosoma_smeatoni:0.0301731183,Idiosoma_winsori:0.0313849465)100:0.0133759666,Idiosoma_subtriste:0.0322374990)69:0.0044744612)100:0.0168359318)82:0.0077773155)95:0.0160975717,(((((Euoplos_inornatus:0.0243793093,Euoplos_festivus:0.0200478326)100:0.0107030464,(Euoplos_mcmillani:0.0256700076,Euoplos_cornishi:0.0232321281)100:0.0352178995)96:0.0049105843,(Euoplos_ornatus:0.0339539762,(((((Euoplos_similaris:0.0157274815,Euoplos_booloumba:0.0214054677)95:0.0061003152,Euoplos_schmidti:0.0293790730)76:0.0034888440,(Euoplos_variabilis:0.0187659151,(Euoplos_jayneae:0.0236100079,Euoplos_raveni:0.0210429513)70:0.0007638775)68:0.0018606002)74:0.0017007713,(Euoplos_grandis:0.0270321422,Euoplos_regalis:0.0267493271)92:0.0059991330)98:0.0118853883,(Euoplos_crenatus:0.0450998587,((Euoplos_goomboorian:0.0204549798,Euoplos_thynnearum:0.0353431914)61:0.0042723382,Euoplos_turrificus:0.0183663610)96:0.0048278250)96:0.0057862805)99:0.0066393022)91:0.0021327327)86:0.0021254576,Euoplos_spinnipes:0.0438319360)99:0.0353116854,((((Aphonopelma_seemanni:0.1338988273,Heligmomerus_barkudensis:0.0607820402)99:0.1778651433,Synothele_arrakis:0.3109270040)99:0.1126514449,((Stanwellia_nebulosa:0.1855497885,Kiama_lachrymoides:0.2276042436)100:0.0446674645,Myrmekiaphila_fluviatilis:0.1157812990)93:0.0272658364)72:0.0323783305,((Titanidiops_canariensis:0.0276351566,Titanidiops_maroccanus:0.0496582184)100:0.1099048922,Segregara_abrahami:0.0134246547)100:0.1491791285)68:0.0294434886)61:0.0110321190)61:0.0044880245)52:0.0014016519)31:0.0056936753,(((((Cantuaria_dendyi:0.0102487504,Cantuaria_kakahuensis:0.0459674904)90:0.0097530991,((Cantuaria_kakanuiensis:0.0009195789,Cantuaria_vellosa:0.0073906858)98:0.0006074344,Cantuaria_napua:0.0039854003)100:0.0286996869)91:0.0198137713,(Cantuaria_depressa:0.0061072703,Cantuaria_pilama:0.0054733038)100:0.0640725070)69:0.0000023638,Cantuaria_assimilis:0.0625040429)58:0.0055118995,((Cantuaria_johnsi:0.0100185898,(Cantuaria_magna:0.0159395451,Cantuaria_prina:0.0089899382)99:0.0059822500)100:0.0259767634,Cantuaria_myersi:0.0477926104)70:0.0091727086)67:0.0124324158)70:0.0209756001,((Cantuaria_stewarti:0.0000023212,Cantuaria_sylvatica:0.0000010224)92:0.0089450543,Cantuaria_isolata:0.0000023181)100:0.0407065893,Cethegus_fugax:2.8601009311);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -47297.683343
+Robinson-Foulds distance between ML tree and consensus tree: 10
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                  +--Arbanitis_longipes
+               +--| (100)
+               |  +--Arbanitis_robertcollinsi
+            +--| (97)
+            |  +--Arbanitis_rapax
+         +--| (97)
+         |  +--Cantuaria_insulana
+      +--| (60)
+      |  |           +--Blakistonia_aurea
+      |  |        +--| (99)
+      |  |        |  +--Blakistonia_birksi
+      |  |     +--| (99)
+      |  |     |  +--Blakistonia_rooinsula
+      |  |  +--| (100)
+      |  |  |  |  +--Blakistonia_mainae
+      |  |  |  +--| (97)
+      |  |  |     |     +--Blakistonia_maryae
+      |  |  |     |  +--| (100)
+      |  |  |     |  |  +--Blakistonia_newtoni
+      |  |  |     +--| (99)
+      |  |  |        |  +--Blakistonia_nullarborensis
+      |  |  |        +--| (97)
+      |  |  |           +--Blakistonia_pidax
+      |  +--| (66)
+      |     |  +--Blakistonia_bassi
+      |     +--| (95)
+      |        +--Cantuaria_maxima
+   +--| (31)
+   |  |              +--Cataxia_bolganupensis
+   |  |           +--| (99)
+   |  |           |  +--Cataxia_colesi
+   |  |        +--| (100)
+   |  |        |  |        +--Cataxia_barrettae
+   |  |        |  |     +--| (99)
+   |  |        |  |     |  +--Cataxia_stirlingi
+   |  |        |  |  +--| (99)
+   |  |        |  |  |  +--Cataxia_sandsorum
+   |  |        |  +--| (100)
+   |  |        |     +--Cataxia_melindae
+   |  |     +--| (97)
+   |  |     |  |  +--Cataxia_pulleinei
+   |  |     |  +--| (96)
+   |  |     |     +--Cataxia_victoriae
+   |  |  +--| (97)
+   |  |  |  |     +--Cataxia_maculata
+   |  |  |  |  +--| (100)
+   |  |  |  |  |  +--Cataxia_spinipectoris
+   |  |  |  +--| (100)
+   |  |  |     +--Cataxia_pallida
+   |  +--| (52)
+   |     |           +--Eucyrtops_eremaeus
+   |     |        +--| (100)
+   |     |        |  +--Eucyrtops_latior
+   |     |     +--| (95)
+   |     |     |  |              +--Bungulla_bella
+   |     |     |  |           +--| (100)
+   |     |     |  |           |  |  +--Bungulla_bertmaini
+   |     |     |  |           |  +--| (100)
+   |     |     |  |           |     +--Bungulla_yeni
+   |     |     |  |        +--| (100)
+   |     |     |  |        |  +--Bungulla_biota
+   |     |     |  |     +--| (95)
+   |     |     |  |     |  +--Bungulla_hillyerae
+   |     |     |  |  +--| (88)
+   |     |     |  |  |  |  +--Gaius_austini
+   |     |     |  |  |  +--| (100)
+   |     |     |  |  |     +--Gaius_humphreysi
+   |     |     |  +--| (65)
+   |     |     |     |  +--Bungulla_disrupta
+   |     |     |     +--| (100)
+   |     |     |        +--Bungulla_gibba
+   |     |  +--| (95)
+   |     |  |  |           +--Gaius_villosus
+   |     |  |  |        +--| (97)
+   |     |  |  |        |  |     +--Gaius_cooperi
+   |     |  |  |        |  |  +--| (93)
+   |     |  |  |        |  |  |  +--Gaius_tealei
+   |     |  |  |        |  +--| (92)
+   |     |  |  |        |     +--Gaius_mainae
+   |     |  |  |     +--| (100)
+   |     |  |  |     |  +--Idiosoma_manstridgei
+   |     |  |  |  +--| (66)
+   |     |  |  |  |  +--Eucanippe_nemestrina
+   |     |  |  +--| (82)
+   |     |  |     |        +--Idiosoma_castellum
+   |     |  |     |     +--| (100)
+   |     |  |     |     |  |           +--Idiosoma_nigrum
+   |     |  |     |     |  |        +--| (77)
+   |     |  |     |     |  |        |  +--Idiosoma_schoknechtorum
+   |     |  |     |     |  |     +--| (60)
+   |     |  |     |     |  |     |  |     +--Idiosoma_sigillatum
+   |     |  |     |     |  |     |  |  +--| (99)
+   |     |  |     |     |  |     |  |  |  |  +--Idiosoma_jarrah
+   |     |  |     |     |  |     |  |  |  +--| (100)
+   |     |  |     |     |  |     |  |  |     +--Idiosoma_mcclementsorum
+   |     |  |     |     |  |     |  +--| (97)
+   |     |  |     |     |  |     |     +--Idiosoma_dandaragan
+   |     |  |     |     |  |  +--| (79)
+   |     |  |     |     |  |  |  |           +--Idiosoma_arenaceum
+   |     |  |     |     |  |  |  |        +--| (99)
+   |     |  |     |     |  |  |  |        |  +--Idiosoma_kwongan
+   |     |  |     |     |  |  |  |     +--| (95)
+   |     |  |     |     |  |  |  |     |  +--Idiosoma_kopejtkaorum
+   |     |  |     |     |  |  |  |  +--| (100)
+   |     |  |     |     |  |  |  |  |  +--Idiosoma_clypeatum
+   |     |  |     |     |  |  |  +--| (40)
+   |     |  |     |     |  |  |     |  +--Idiosoma_formosum
+   |     |  |     |     |  |  |     +--| (52)
+   |     |  |     |     |  |  |        +--Idiosoma_mcnamarai
+   |     |  |     |     |  +--| (100)
+   |     |  |     |     |     |  +--Idiosoma_gutharuka
+   |     |  |     |     |     +--| (100)
+   |     |  |     |     |        +--Idiosoma_intermedium
+   |     |  |     |  +--| (97)
+   |     |  |     |  |  +--Idiosoma_cupulifex
+   |     |  |     +--| (100)
+   |     |  |        |     +--Idiosoma_smeatoni
+   |     |  |        |  +--| (100)
+   |     |  |        |  |  +--Idiosoma_winsori
+   |     |  |        +--| (69)
+   |     |  |           +--Idiosoma_subtriste
+   |     +--| (61)
+   |        |              +--Euoplos_inornatus
+   |        |           +--| (100)
+   |        |           |  +--Euoplos_festivus
+   |        |        +--| (96)
+   |        |        |  |  +--Euoplos_mcmillani
+   |        |        |  +--| (100)
+   |        |        |     +--Euoplos_cornishi
+   |        |     +--| (86)
+   |        |     |  |  +--Euoplos_ornatus
+   |        |     |  +--| (91)
+   |        |     |     |              +--Euoplos_similaris
+   |        |     |     |           +--| (95)
+   |        |     |     |           |  +--Euoplos_booloumba
+   |        |     |     |        +--| (76)
+   |        |     |     |        |  +--Euoplos_schmidti
+   |        |     |     |     +--| (74)
+   |        |     |     |     |  |  +--Euoplos_variabilis
+   |        |     |     |     |  +--| (68)
+   |        |     |     |     |     |  +--Euoplos_jayneae
+   |        |     |     |     |     +--| (70)
+   |        |     |     |     |        +--Euoplos_raveni
+   |        |     |     |  +--| (98)
+   |        |     |     |  |  |  +--Euoplos_grandis
+   |        |     |     |  |  +--| (92)
+   |        |     |     |  |     +--Euoplos_regalis
+   |        |     |     +--| (99)
+   |        |     |        |  +--Euoplos_crenatus
+   |        |     |        +--| (96)
+   |        |     |           |     +--Euoplos_goomboorian
+   |        |     |           |  +--| (61)
+   |        |     |           |  |  +--Euoplos_thynnearum
+   |        |     |           +--| (96)
+   |        |     |              +--Euoplos_turrificus
+   |        |  +--| (99)
+   |        |  |  +--Euoplos_spinnipes
+   |        +--| (61)
+   |           |           +--Aphonopelma_seemanni
+   |           |        +--| (99)
+   |           |        |  +--Heligmomerus_barkudensis
+   |           |     +--| (99)
+   |           |     |  +-----Synothele_arrakis
+   |           |  +--| (72)
+   |           |  |  |     +--Stanwellia_nebulosa
+   |           |  |  |  +--| (100)
+   |           |  |  |  |  +---Kiama_lachrymoides
+   |           |  |  +--| (93)
+   |           |  |     +--Myrmekiaphila_fluviatilis
+   |           +--| (68)
+   |              |     +--Titanidiops_canariensis
+   |              |  +--| (100)
+   |              |  |  +--Titanidiops_maroccanus
+   |              +--| (100)
+   |                 +--Segregara_abrahami
++--| (70)
+|  |                    +--Cantuaria_dendyi
+|  |                 +--| (90)
+|  |                 |  +--Cantuaria_kakahuensis
+|  |              +--| (91)
+|  |              |  |     +--Cantuaria_kakanuiensis
+|  |              |  |  +--| (98)
+|  |              |  |  |  +--Cantuaria_vellosa
+|  |              |  +--| (100)
+|  |              |     +--Cantuaria_napua
+|  |           +--| (69)
+|  |           |  |  +--Cantuaria_depressa
+|  |           |  +--| (100)
+|  |           |     +--Cantuaria_pilama
+|  |        +--| (58)
+|  |        |  +--Cantuaria_assimilis
+|  |     +--| (67)
+|  |     |  |     +--Cantuaria_johnsi
+|  |     |  |  +--| (100)
+|  |     |  |  |  |  +--Cantuaria_magna
+|  |     |  |  |  +--| (99)
+|  |     |  |  |     +--Cantuaria_prina
+|  |     |  +--| (70)
+|  |     |     +--Cantuaria_myersi
+|  |  +--| (38)
+|  |  |  +--Cantuaria_wanganuiensis
+|  +--| (51)
+|     +--Cantuaria_toddae
+|
+|     +--Cantuaria_stewarti
+|  +--| (92)
+|  |  +--Cantuaria_sylvatica
++--| (100)
+|  +--Cantuaria_isolata
+|
++-----------------------------------------------------------Cethegus_fugax
+
+
+Consensus tree in newick format: 
+
+(((((((Arbanitis_longipes:0.0361082709,Arbanitis_robertcollinsi:0.0354270158)100:0.0453505365,Arbanitis_rapax:0.0928977714)97:0.0023564422,Cantuaria_insulana:0.0611686099)97:0.0119936195,((((Blakistonia_aurea:0.0334558355,Blakistonia_birksi:0.0375328178)99:0.0097006999,Blakistonia_rooinsula:0.0176911212)99:0.0120059976,(Blakistonia_mainae:0.0403243836,((Blakistonia_maryae:0.0338160634,Blakistonia_newtoni:0.0429284197)100:0.0200528657,(Blakistonia_nullarborensis:0.0359314993,Blakistonia_pidax:0.0500438223)97:0.0029881533)99:0.0076633384)97:0.0076386340)100:0.0281405449,(Blakistonia_bassi:0.0598930339,Cantuaria_maxima:0.0351884649)95:0.0086600723)66:0.0099855666)60:0.0088601400,(((((Cataxia_bolganupensis:0.0296907121,Cataxia_colesi:0.0359526760)99:0.0020499598,(((Cataxia_barrettae:0.0395136242,Cataxia_stirlingi:0.0289060438)99:0.0082830437,Cataxia_sandsorum:0.0227441301)99:0.0082376300,Cataxia_melindae:0.0347453508)100:0.0105853405)100:0.0188127611,(Cataxia_pulleinei:0.0390781225,Cataxia_victoriae:0.0458940810)96:0.0028540569)97:0.0071791659,((Cataxia_maculata:0.0259140590,Cataxia_spinipectoris:0.0274927194)100:0.0211450024,Cataxia_pallida:0.0718910568)100:0.0198247702)97:0.0128157395,((((Eucyrtops_eremaeus:0.0539637560,Eucyrtops_latior:0.0478545175)100:0.0317254048,(((((Bungulla_bella:0.0600269965,(Bungulla_bertmaini:0.0549658602,Bungulla_yeni:0.0399786575)100:0.0096791727)100:0.0127254247,Bungulla_biota:0.0404113933)100:0.0095008647,Bungulla_hillyerae:0.0419316592)95:0.0116800732,(Gaius_austini:0.0700367717,Gaius_humphreysi:0.0492875721)100:0.0266968974)88:0.0033620831,(Bungulla_disrupta:0.0441348493,Bungulla_gibba:0.0246464979)100:0.0188961973)65:0.0000021225)95:0.0078683574,((((Gaius_villosus:0.0296804700,((Gaius_cooperi:0.0441621588,Gaius_tealei:0.0422918557)93:0.0044568381,Gaius_mainae:0.0309718649)92:0.0136064473)97:0.0137030597,Idiosoma_manstridgei:0.0096637958)100:0.0225736266,Eucanippe_nemestrina:0.0895875025)66:0.0038626860,(((Idiosoma_castellum:0.0263784633,((((Idiosoma_nigrum:0.0164941491,Idiosoma_schoknechtorum:0.0141266748)77:0.0036370700,((Idiosoma_sigillatum:0.0116747830,(Idiosoma_jarrah:0.0140959124,Idiosoma_mcclementsorum:0.0164290373)100:0.0039952384)99:0.0040074672,Idiosoma_dandaragan:0.0170791091)97:0.0048840190)60:0.0025496806,((((Idiosoma_arenaceum:0.0137144375,Idiosoma_kwongan:0.0139025122)99:0.0043793083,Idiosoma_kopejtkaorum:0.0083678442)95:0.0022979866,Idiosoma_clypeatum:0.0126018513)100:0.0138160573,(Idiosoma_formosum:0.0171161129,Idiosoma_mcnamarai:0.0195745289)52:0.0038349089)40:0.0012459199)79:0.0035437736,(Idiosoma_gutharuka:0.0120492596,Idiosoma_intermedium:0.0228995838)100:0.0131436403)100:0.0101599951)100:0.0065598828,Idiosoma_cupulifex:0.0340673090)97:0.0045894313,((Idiosoma_smeatoni:0.0302467323,Idiosoma_winsori:0.0313452014)100:0.0133404161,Idiosoma_subtriste:0.0323350139)69:0.0045122573)100:0.0170623090)82:0.0078799437)95:0.0160809685,(((((Euoplos_inornatus:0.0244839965,Euoplos_festivus:0.0197882247)100:0.0106753039,(Euoplos_mcmillani:0.0257718593,Euoplos_cornishi:0.0230540857)100:0.0352167549)96:0.0049235623,(Euoplos_ornatus:0.0338816977,(((((Euoplos_similaris:0.0157388940,Euoplos_booloumba:0.0214151661)95:0.0061005437,Euoplos_schmidti:0.0293462565)76:0.0034975140,(Euoplos_variabilis:0.0187712027,(Euoplos_jayneae:0.0236120634,Euoplos_raveni:0.0210533054)70:0.0007565208)68:0.0018625672)74:0.0016953206,(Euoplos_grandis:0.0270306446,Euoplos_regalis:0.0268005804)92:0.0060033884)98:0.0118804495,(Euoplos_crenatus:0.0450812148,((Euoplos_goomboorian:0.0204497912,Euoplos_thynnearum:0.0353306264)61:0.0042860428,Euoplos_turrificus:0.0183593845)96:0.0048141098)96:0.0057951498)99:0.0067850248)91:0.0020828550)86:0.0021505453,Euoplos_spinnipes:0.0437095255)99:0.0350188448,((((Aphonopelma_seemanni:0.1351512033,Heligmomerus_barkudensis:0.0598182290)99:0.1762130868,Synothele_arrakis:0.3112060362)99:0.1125977012,((Stanwellia_nebulosa:0.1853836928,Kiama_lachrymoides:0.2277397282)100:0.0445613391,Myrmekiaphila_fluviatilis:0.1165853040)93:0.0273916329)72:0.0325756770,((Titanidiops_canariensis:0.0275575968,Titanidiops_maroccanus:0.0496824893)100:0.1076552785,Segregara_abrahami:0.0137001168)100:0.1521969909)68:0.0298023456)61:0.0111968262)61:0.0045751093)52:0.0014841784)31:0.0052301180,(((((((Cantuaria_dendyi:0.0102034522,Cantuaria_kakahuensis:0.0451529606)90:0.0095800857,((Cantuaria_kakanuiensis:0.0009223434,Cantuaria_vellosa:0.0073708888)98:0.0006703792,Cantuaria_napua:0.0039086318)100:0.0283885133)91:0.0194109073,(Cantuaria_depressa:0.0060288956,Cantuaria_pilama:0.0055131964)100:0.0655456215)69:0.0000023652,Cantuaria_assimilis:0.0618821130)58:0.0068766455,((Cantuaria_johnsi:0.0099024347,(Cantuaria_magna:0.0156960712,Cantuaria_prina:0.0091139123)99:0.0059312574)100:0.0262592033,Cantuaria_myersi:0.0471249935)70:0.0092043856)67:0.0028017023,Cantuaria_wanganuiensis:0.0524990875)38:0.0057943806,Cantuaria_toddae:0.0690385694)51:0.0053658040)70:0.0222293474,((Cantuaria_stewarti:0.0090040485,Cantuaria_sylvatica:0.0000021232)92:0.0000022768,Cantuaria_isolata:0.0000021232)100:0.0400167843,Cethegus_fugax:2.8606411039);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 19:53:10 2026
+Total CPU time used: 610.933091 seconds (0h:10m:10s)
+Total wall-clock time used: 621.349436 seconds (0h:10m:21s)
+

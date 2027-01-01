@@ -1,0 +1,578 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 107 taxa with 3 partitions and 2544 total sites (51.3931% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	33	465	244	80	171	171	16S.fasta
+   2	DNA	89	661	380	279	341	341	COI.fasta
+   3	DNA	41	1418	594	364	813	813	RAG1.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM2u+R2:16S.fasta,K3Pu+F+R5:COI.fasta,TIM2+F+R3:RAG1.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM2u+R2          -3103.336    6216.672 + 3.01e-314    6216.803 + 3.23e-314    6237.382 + 1.48e-323
+   2  K3Pu+F+R5        -17022.926   34073.851 + 3.01e-314   34074.502 + 3.23e-314   34136.764 + 1.48e-323
+   3  TIM2+F+R3         -9725.368   19472.736 + 3.01e-314   19472.924 + 3.23e-314   19530.563 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM2u+F+R2     0.5012  TPM2u{1.63959,2.35695}+F{0.275457,0.247503,0.246826,0.230214}+R2{0.935605,0.651049,0.0643951,6.06996}
+   2  K3Pu+F+R5      2.6886  K3Pu{6.03238,0.663269}+F{0.233451,0.294043,0.188202,0.284304}+R5{0.578978,0.00856865,0.0670456,0.207274,0.115856,0.993786,0.142399,2.36466,0.0957213,5.52939}
+   3  TIM2+F+R3      0.3764  TIM2{1.56038,3.73169,6.42037}+F{0.247897,0.246053,0.283064,0.222986}+R3{0.642772,0.129705,0.330365,2.09826,0.0268625,8.31786}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -29740.9070 (s.e. 977.7248)
+Unconstrained log-likelihood (without tree): -12789.9686
+Number of free parameters (#branches + #model parameters): 243
+Akaike information criterion (AIC) score: 59967.8140
+Corrected Akaike information criterion (AICc) score: 60019.3723
+Bayesian information criterion (BIC) score: 61387.2968
+
+Marginal log-likelihood of the tree: -32207.5753
+Marginal Akaike information criterion (mAIC) score: 64901.1507
+
+Total tree length (sum of branch lengths): 6.3498
+Sum of internal branch lengths: 1.8527 (29.1775% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0004) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Dinematichthys_iluocoeteoides' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                        +--Apagesoma_australe
+                                     +--| (87)
+                                     |  |  +--Bassozetus_compressus
+                                     |  +--| (86)
+                                     |     +--Bassozetus_robustus
+                                  +--| (99)
+                                  |  |     +--Bassozetus_galatheae
+                                  |  |  +--| (99)
+                                  |  |  |  +--Bassozetus_glutinosus
+                                  |  +--| (100)
+                                  |     +--Bassozetus_zenkevitchi
+                               +--| (61)
+                               |  |     +--Bassogigas_walkeri
+                               |  |  +--| (21)
+                               |  |  |  +--Ventichthys_biospeedoi
+                               |  +**| (11)
+                               |     |     +--Barathrites_iris
+                               |     |  +--| (96)
+                               |     |  |  +--Spectrunculus_grandis
+                               |     +--| (31)
+                               |        +--Epetriodus_freddyi
+                            +--| (77)
+                            |  +--Holcomycteronus_brucei
+                         +--| (26)
+                         |  |        +--Porogadus_miles
+                         |  |     +--| (100)
+                         |  |     |  +--Porogadus_guentheri
+                         |  |  +--| (73)
+                         |  |  |  +--Bathyonus_caudalis
+                         |  +--| (41)
+                         |     +--Typhlonus_nasus
+                      +--| (69)
+                      |  |  +--Penopus_japonicus
+                      |  +--| (100)
+                      |     +--Penopus_microphthalmus
+                   +--| (99)
+                   |  +--Leucicorus_atlanticus
+                +--| (42)
+                |  |        +--Dannevigia_tusca
+                |  |     +--| (43)
+                |  |     |  |     +--Monomitopus_garmani
+                |  |     |  |  +--| (88)
+                |  |     |  |  |  |              +--Neobythites_analis
+                |  |     |  |  |  |           +--| (99)
+                |  |     |  |  |  |           |  |  +--Neobythites_fasciatus
+                |  |     |  |  |  |           |  +--| (88)
+                |  |     |  |  |  |           |     +--Neobythites_stigmosus
+                |  |     |  |  |  |        +--| (91)
+                |  |     |  |  |  |        |  |        +--Neobythites_bimaculatus
+                |  |     |  |  |  |        |  |     +--| (100)
+                |  |     |  |  |  |        |  |     |  +--Neobythites_soelae
+                |  |     |  |  |  |        |  |  +--| (86)
+                |  |     |  |  |  |        |  |  |  |     +--Neobythites_gilli
+                |  |     |  |  |  |        |  |  |  |  +--| (98)
+                |  |     |  |  |  |        |  |  |  |  |  +--Neobythites_stelliferoides
+                |  |     |  |  |  |        |  |  |  +--| (90)
+                |  |     |  |  |  |        |  |  |     +--Neobythites_multistriatus
+                |  |     |  |  |  |        |  +--| (89)
+                |  |     |  |  |  |        |     +--Neobythites_marginatus
+                |  |     |  |  |  |     +--| (50)
+                |  |     |  |  |  |     |  |         +--Neobythites_steatiticus
+                |  |     |  |  |  |     |  |  +------| (100)
+                |  |     |  |  |  |     |  |  |      +**Neobythites_stefanovi
+                |  |     |  |  |  |     |  +--| (48)
+                |  |     |  |  |  |     |     +--Neobythites_longipes
+                |  |     |  |  |  |  +--| (99)
+                |  |     |  |  |  |  |  |  +**Neobythites_sivicola
+                |  |     |  |  |  |  |  +--| (100)
+                |  |     |  |  |  |  |     +--Neobythites_australiensis
+                |  |     |  |  |  +--| (99)
+                |  |     |  |  |     +-----Neobythites_bimarginatus
+                |  |     |  +--| (26)
+                |  |     |     |     +--Pycnocraspedum_squamipinne
+                |  |     |     +-----| (100)
+                |  |     |           +-----Pycnocraspedum_phyllosoma
+                |  |  +--| (42)
+                |  |  |  +---Homostolus_acer
+                |  +--| (43)
+                |     |           +--Dicrolene_introniger
+                |     |        +--| (100)
+                |     |        |  |     +--Dicrolene_tristis
+                |     |        |  |  +--| (98)
+                |     |        |  |  |  +--Dicrolene_filamentosa
+                |     |        |  +--| (99)
+                |     |        |     +--Dicrolene_longimana
+                |     |     +--| (99)
+                |     |     |  +--Dicrolene_quinquarius
+                |     |  +--| (95)
+                |     |  |  +--Dicrolene_nigricaudis
+                |     +--| (54)
+                |        |           +--Monomitopus_agassizii
+                |        |        +--| (73)
+                |        |        |  +--Monomitopus_kumae
+                |        |     +--| (73)
+                |        |     |  +--Monomitopus_conjugator
+                |        |  +--| (83)
+                |        |  |  +--Monomitopus_malispinosus
+                |        +--| (100)
+                |           +--Monomitopus_pallidus
+             +--| (63)
+             |  |                                +--Chilara_taylori
+             |  |                             +--| (91)
+             |  |                             |  +--Ophidion_asiro
+             |  |                          +--| (100)
+             |  |                          |  +--Ophidion_imitator
+             |  |                       +--| (98)
+             |  |                       |  |     +--Ophidion_smithi
+             |  |                       |  |  +--| (96)
+             |  |                       |  |  |  +--Ophidion_genyopus
+             |  |                       |  +--| (100)
+             |  |                       |     +--Ophidion_muraenolepis
+             |  |                    +--| (85)
+             |  |                    |  |     +--Ophidion_scrippsae
+             |  |                    |  |  +--| (82)
+             |  |                    |  |  |  +--Ophidion_grayi
+             |  |                    |  +--| (100)
+             |  |                    |     |  +--Ophidion_josephi
+             |  |                    |     +--| (100)
+             |  |                    |        +--Ophidion_marginatum
+             |  |                 +--| (86)
+             |  |                 |  |     +--Ophidion_antipholus
+             |  |                 |  |  +--| (83)
+             |  |                 |  |  |  +-------Ophidion_holbrookii
+             |  |                 |  +--| (88)
+             |  |                 |     +---Ophidion_dromio
+             |  |              +--| (75)
+             |  |              |  +------Parophidion_schmidti
+             |  |           +--| (70)
+             |  |           |  |                       +--Genypterus_blacodes
+             |  |           |  |                    +--| (99)
+             |  |           |  |                    |  +--Genypterus_tigerinus
+             |  |           |  |                 +--| (99)
+             |  |           |  |                 |  +--Genypterus_capensis
+             |  |           |  |              +--| (98)
+             |  |           |  |              |  |  +--Genypterus_chilensis
+             |  |           |  |              |  +--| (94)
+             |  |           |  |              |     +---Genypterus_maculatus
+             |  |           |  |           +--| (100)
+             |  |           |  |           |  +--Genypterus_brasiliensis
+             |  |           |  |        +--| (96)
+             |  |           |  |        |  +--Cherublemma_emmelas
+             |  |           |  |     +--| (95)
+             |  |           |  |     |  |  +--Lepophidium_profundorum
+             |  |           |  |     |  +--| (100)
+             |  |           |  |     |     |     +---Lepophidium_brevibarbe
+             |  |           |  |     |     |  +--| (100)
+             |  |           |  |     |     |  |  +--Lepophidium_negropinna
+             |  |           |  |     |     +--| (100)
+             |  |           |  |     |        |  +--Lepophidium_entomelan
+             |  |           |  |     |        +--| (99)
+             |  |           |  |     |           |  +--Lepophidium_jeannae
+             |  |           |  |     |           +--| (100)
+             |  |           |  |     |              +--Lepophidium_pheromystax
+             |  |           |  |  +--| (89)
+             |  |           |  |  |  +---Raneya_brasiliensis
+             |  |           |  +--| (74)
+             |  |           |     |         +--------------------------------Carapus_mourlani
+             |  |           |     |     +---| (85)
+             |  |           |     |     |   +--Otophidium_dormitator
+             |  |           |     |  +--| (85)
+             |  |           |     |  |  +---Otophidium_omostigma
+             |  |           |     +--| (83)
+             |  |           |        +------Ophidion_selenops
+             |  |        +--| (87)
+             |  |        |  +------------Glyptophidium_longipes
+             |  |     +--| (73)
+             |  |     |  |  +**Hoplobrotula_armata
+             |  |     |  +--| (87)
+             |  |     |     +--Neobythites_unimaculatus
+             |  |  +--| (26)
+             |  |  |  |  +--Glyptophidium_macropus
+             |  |  |  +--| (90)
+             |  |  |     |        +--Glyptophidium_argenteum
+             |  |  |     |     +--| (77)
+             |  |  |     |     |  +**Glyptophidium_japonicum
+             |  |  |     |  +--| (97)
+             |  |  |     |  |  +--Glyptophidium_oceanium
+             |  |  |     +--| (97)
+             |  |  |        +---Glyptophidium_lucidum
+             |  +--| (34)
+             |     |           +--Hoplobrotula_gnathopus
+             |     |        +--| (64)
+             |     |        |  +--Sirembo_imberbis
+             |     |     +--| (65)
+             |     |     |  +--Spottobrotula_mahodadi
+             |     |  +--| (77)
+             |     |  |  +-----Sirembo_jerdoni
+             |     +--| (61)
+             |        +---Pycnocraspedum_microlepis
+          +--| (54)
+          |  |  +**Brotulotaenia_crassa
+          |  +--| (100)
+          |     +--Brotulotaenia_nigra
+       +--| (53)
+       |  |  +--Luciobrotula_bartschi
+       |  +--| (100)
+       |     |  +--Luciobrotula_corethromycter
+       |     +--| (99)
+       |        +--Luciobrotula_polylepis
+    +--| (63)
+    |  |     +--Lamprogrammus_fragilis
+    |  |  +--| (10)
+    |  |  |  +--Lamprogrammus_brunswigi
+    |  +--| (100)
+    |     +--Lamprogrammus_niger
++---| (100)
+|   |  +----------------------------------------------Brotula_multibarbata
+|   +--| (40)
+|      +**Selachophidium_guentheri
+|
++----Diplacanthopoma_brachysoma
+|
++---Dinematichthys_iluocoeteoides
+
+Tree in newick format:
+
+((((((((((((((Apagesoma_australe:0.0157220527,(Bassozetus_compressus:0.0148068978,Bassozetus_robustus:0.0189634629)86:0.0068842466)87:0.0032186283,((Bassozetus_galatheae:0.0006450262,Bassozetus_glutinosus:0.0006108714)99:0.0008136737,Bassozetus_zenkevitchi:0.0060761933)100:0.0336081940)99:0.0164115739,((Bassogigas_walkeri:0.0177056791,Ventichthys_biospeedoi:0.0329677663)21:0.0038056517,((Barathrites_iris:0.0533610456,Spectrunculus_grandis:0.0376652788)96:0.0096262523,Epetriodus_freddyi:0.0501631317)31:0.0035155811)11:0.0000024389)61:0.0027978712,Holcomycteronus_brucei:0.0263461212)77:0.0049301789,(((Porogadus_miles:0.0082605982,Porogadus_guentheri:0.0188461720)100:0.0471769381,Bathyonus_caudalis:0.0507901228)73:0.0040031527,Typhlonus_nasus:0.0312752753)41:0.0046802809)26:0.0004633286,(Penopus_japonicus:0.0324842631,Penopus_microphthalmus:0.0228499871)100:0.0287822072)69:0.0044817617,Leucicorus_atlanticus:0.0442421264)99:0.0109340971,(((Dannevigia_tusca:0.0323348872,((Monomitopus_garmani:0.0491068468,(((((Neobythites_analis:0.0085095916,(Neobythites_fasciatus:0.0076506322,Neobythites_stigmosus:0.0078542767)88:0.0015432079)99:0.0139822970,(((Neobythites_bimaculatus:0.0048663962,Neobythites_soelae:0.0070902719)100:0.0153087662,((Neobythites_gilli:0.0217270348,Neobythites_stelliferoides:0.0385399422)98:0.0171796463,Neobythites_multistriatus:0.0191958980)90:0.0030684210)86:0.0020618178,Neobythites_marginatus:0.0320143347)89:0.0104681489)91:0.0144909254,((Neobythites_steatiticus:0.0026473370,Neobythites_stefanovi:0.0000021880)100:0.1100037894,Neobythites_longipes:0.0423350018)48:0.0114552590)50:0.0062458175,(Neobythites_sivicola:0.0000026816,Neobythites_australiensis:0.0018845030)100:0.0443846502)99:0.0118670906,Neobythites_bimarginatus:0.0944184460)99:0.0196248045)88:0.0043183210,(Pycnocraspedum_squamipinne:0.0502150472,Pycnocraspedum_phyllosoma:0.0916579267)100:0.0867022632)26:0.0024611229)43:0.0039949166,Homostolus_acer:0.0616623745)42:0.0124464533,((((Dicrolene_introniger:0.0046013933,((Dicrolene_tristis:0.0361893594,Dicrolene_filamentosa:0.0008441590)98:0.0006017196,Dicrolene_longimana:0.0137359927)99:0.0009062265)100:0.0248119558,Dicrolene_quinquarius:0.0368934347)99:0.0086894987,Dicrolene_nigricaudis:0.0328036195)95:0.0054252940,((((Monomitopus_agassizii:0.0205613355,Monomitopus_kumae:0.0366777287)73:0.0033710394,Monomitopus_conjugator:0.0149310517)73:0.0020366211,Monomitopus_malispinosus:0.0165588575)83:0.0021730529,Monomitopus_pallidus:0.0281109894)100:0.0435039177)54:0.0082357743)43:0.0082054027)42:0.0040900387,(((((((((((Chilara_taylori:0.0174086849,Ophidion_asiro:0.0216162532)91:0.0033253501,Ophidion_imitator:0.0550271306)100:0.0427967435,((Ophidion_smithi:0.0160914383,Ophidion_genyopus:0.0259284085)96:0.0201884255,Ophidion_muraenolepis:0.0294751339)100:0.0282121896)98:0.0217874200,((Ophidion_scrippsae:0.0360865959,Ophidion_grayi:0.0393262655)82:0.0158928023,(Ophidion_josephi:0.0158738929,Ophidion_marginatum:0.0204300270)100:0.0356695659)100:0.0487572328)85:0.0054759447,((Ophidion_antipholus:0.0418684285,Ophidion_holbrookii:0.1162517786)83:0.0099335487,Ophidion_dromio:0.0580641917)88:0.0233209923)86:0.0108285696,Parophidion_schmidti:0.1068225043)75:0.0118984775,((((((((Genypterus_blacodes:0.0133502089,Genypterus_tigerinus:0.0042796252)99:0.0023073086,Genypterus_capensis:0.0042793124)99:0.0055622641,(Genypterus_chilensis:0.0107934631,Genypterus_maculatus:0.0702232584)94:0.0013453121)98:0.0035130264,Genypterus_brasiliensis:0.0137697202)100:0.0251045598,Cherublemma_emmelas:0.0391364663)96:0.0105444119,(Lepophidium_profundorum:0.0347401106,((Lepophidium_brevibarbe:0.0609780460,Lepophidium_negropinna:0.0262919588)100:0.0193945605,(Lepophidium_entomelan:0.0360588465,(Lepophidium_jeannae:0.0163194418,Lepophidium_pheromystax:0.0192815081)100:0.0262962596)99:0.0087057043)100:0.0306005304)100:0.0160129016)95:0.0033316333,Raneya_brasiliensis:0.0600748156)89:0.0107667603,(((Carapus_mourlani:0.4732216665,Otophidium_dormitator:0.0284401623)85:0.0653284746,Otophidium_omostigma:0.0588391300)85:0.0367834401,Ophidion_selenops:0.1019409040)83:0.0454891539)74:0.0265411923)70:0.0126403439,Glyptophidium_longipes:0.1871314586)87:0.0404299751,(Hoplobrotula_armata:0.0000027716,Neobythites_unimaculatus:0.0036573561)87:0.0467976856)73:0.0250254033,(Glyptophidium_macropus:0.0313729607,(((Glyptophidium_argenteum:0.0027772114,Glyptophidium_japonicum:0.0000023333)77:0.0022419035,Glyptophidium_oceanium:0.0380770956)97:0.0235592534,Glyptophidium_lucidum:0.0609792501)97:0.0151823634)90:0.0200300169)26:0.0039840880,((((Hoplobrotula_gnathopus:0.0333891334,Sirembo_imberbis:0.0325118654)64:0.0125980978,Spottobrotula_mahodadi:0.0196541253)65:0.0105769463,Sirembo_jerdoni:0.0850468914)77:0.0424453384,Pycnocraspedum_microlepis:0.0572218599)61:0.0024674042)34:0.0065885231)63:0.0035861136,(Brotulotaenia_crassa:0.0000026539,Brotulotaenia_nigra:0.0014775266)100:0.0521137849)54:0.0039246188,(Luciobrotula_bartschi:0.0164764133,(Luciobrotula_corethromycter:0.0231525376,Luciobrotula_polylepis:0.0240780878)99:0.0067271691)100:0.0449944377)53:0.0052721961,((Lamprogrammus_fragilis:0.0370350800,Lamprogrammus_brunswigi:0.0335870752)10:0.0013089157,Lamprogrammus_niger:0.0190786069)100:0.0311420534)63:0.0287560628,(Brotula_multibarbata:0.6745010095,Selachophidium_guentheri:0.0000023263)40:0.0389832923)100:0.0658138190,Diplacanthopoma_brachysoma:0.0749385584,Dinematichthys_iluocoeteoides:0.0692106923);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -29743.001879
+Robinson-Foulds distance between ML tree and consensus tree: 14
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                           +--Apagesoma_australe
+                                        +--| (87)
+                                        |  |  +--Bassozetus_compressus
+                                        |  +--| (86)
+                                        |     +--Bassozetus_robustus
+                                     +--| (99)
+                                     |  |     +--Bassozetus_galatheae
+                                     |  |  +--| (99)
+                                     |  |  |  +--Bassozetus_glutinosus
+                                     |  +--| (100)
+                                     |     +--Bassozetus_zenkevitchi
+                                  +--| (59)
+                                  |  |     +--Bassogigas_walkeri
+                                  |  |  +--| (59)
+                                  |  |  |  +--Epetriodus_freddyi
+                                  |  +--| (60)
+                                  |     |  +--Barathrites_iris
+                                  |     +--| (96)
+                                  |        +--Spectrunculus_grandis
+                               +--| (61)
+                               |  +--Ventichthys_biospeedoi
+                            +--| (77)
+                            |  +--Holcomycteronus_brucei
+                         +--| (26)
+                         |  |        +--Porogadus_miles
+                         |  |     +--| (100)
+                         |  |     |  +--Porogadus_guentheri
+                         |  |  +--| (73)
+                         |  |  |  +--Bathyonus_caudalis
+                         |  +--| (41)
+                         |     +--Typhlonus_nasus
+                      +--| (69)
+                      |  |  +--Penopus_japonicus
+                      |  +--| (100)
+                      |     +--Penopus_microphthalmus
+                   +--| (99)
+                   |  +--Leucicorus_atlanticus
+                +--| (42)
+                |  |           +--Dannevigia_tusca
+                |  |        +--| (68)
+                |  |        |  |  +--Monomitopus_garmani
+                |  |        |  +--| (88)
+                |  |        |     |                 +--Neobythites_analis
+                |  |        |     |              +--| (99)
+                |  |        |     |              |  |  +--Neobythites_fasciatus
+                |  |        |     |              |  +--| (88)
+                |  |        |     |              |     +--Neobythites_stigmosus
+                |  |        |     |           +--| (91)
+                |  |        |     |           |  |        +--Neobythites_bimaculatus
+                |  |        |     |           |  |     +--| (100)
+                |  |        |     |           |  |     |  +--Neobythites_soelae
+                |  |        |     |           |  |  +--| (86)
+                |  |        |     |           |  |  |  |     +--Neobythites_gilli
+                |  |        |     |           |  |  |  |  +--| (98)
+                |  |        |     |           |  |  |  |  |  +--Neobythites_stelliferoides
+                |  |        |     |           |  |  |  +--| (90)
+                |  |        |     |           |  |  |     +--Neobythites_multistriatus
+                |  |        |     |           |  +--| (89)
+                |  |        |     |           |     +--Neobythites_marginatus
+                |  |        |     |        +--| (51)
+                |  |        |     |        |  |       +--Neobythites_steatiticus
+                |  |        |     |        |  +-------| (100)
+                |  |        |     |        |          +--Neobythites_stefanovi
+                |  |        |     |     +--| (50)
+                |  |        |     |     |  +--Neobythites_longipes
+                |  |        |     |  +--| (99)
+                |  |        |     |  |  |  +--Neobythites_sivicola
+                |  |        |     |  |  +--| (100)
+                |  |        |     |  |     +--Neobythites_australiensis
+                |  |        |     +--| (99)
+                |  |        |        +-----Neobythites_bimarginatus
+                |  |     +--| (43)
+                |  |     |  |     +--Pycnocraspedum_squamipinne
+                |  |     |  +-----| (100)
+                |  |     |        +-----Pycnocraspedum_phyllosoma
+                |  |  +--| (42)
+                |  |  |  +---Homostolus_acer
+                |  +--| (43)
+                |     |           +--Dicrolene_introniger
+                |     |        +--| (100)
+                |     |        |  |     +--Dicrolene_tristis
+                |     |        |  |  +--| (98)
+                |     |        |  |  |  +--Dicrolene_filamentosa
+                |     |        |  +--| (99)
+                |     |        |     +--Dicrolene_longimana
+                |     |     +--| (99)
+                |     |     |  +--Dicrolene_quinquarius
+                |     |  +--| (95)
+                |     |  |  +--Dicrolene_nigricaudis
+                |     +--| (54)
+                |        |           +--Monomitopus_agassizii
+                |        |        +--| (73)
+                |        |        |  +--Monomitopus_kumae
+                |        |     +--| (73)
+                |        |     |  +--Monomitopus_conjugator
+                |        |  +--| (83)
+                |        |  |  +--Monomitopus_malispinosus
+                |        +--| (100)
+                |           +--Monomitopus_pallidus
+             +--| (63)
+             |  |                                +--Chilara_taylori
+             |  |                             +--| (91)
+             |  |                             |  +--Ophidion_asiro
+             |  |                          +--| (100)
+             |  |                          |  +--Ophidion_imitator
+             |  |                       +--| (98)
+             |  |                       |  |     +--Ophidion_smithi
+             |  |                       |  |  +--| (96)
+             |  |                       |  |  |  +--Ophidion_genyopus
+             |  |                       |  +--| (100)
+             |  |                       |     +--Ophidion_muraenolepis
+             |  |                    +--| (85)
+             |  |                    |  |     +--Ophidion_scrippsae
+             |  |                    |  |  +--| (82)
+             |  |                    |  |  |  +--Ophidion_grayi
+             |  |                    |  +--| (100)
+             |  |                    |     |  +--Ophidion_josephi
+             |  |                    |     +--| (100)
+             |  |                    |        +--Ophidion_marginatum
+             |  |                 +--| (86)
+             |  |                 |  |     +--Ophidion_antipholus
+             |  |                 |  |  +--| (83)
+             |  |                 |  |  |  +-------Ophidion_holbrookii
+             |  |                 |  +--| (88)
+             |  |                 |     +---Ophidion_dromio
+             |  |              +--| (75)
+             |  |              |  +------Parophidion_schmidti
+             |  |           +--| (70)
+             |  |           |  |                       +--Genypterus_blacodes
+             |  |           |  |                    +--| (99)
+             |  |           |  |                    |  +--Genypterus_tigerinus
+             |  |           |  |                 +--| (99)
+             |  |           |  |                 |  +--Genypterus_capensis
+             |  |           |  |              +--| (98)
+             |  |           |  |              |  |  +--Genypterus_chilensis
+             |  |           |  |              |  +--| (94)
+             |  |           |  |              |     +---Genypterus_maculatus
+             |  |           |  |           +--| (100)
+             |  |           |  |           |  +--Genypterus_brasiliensis
+             |  |           |  |        +--| (96)
+             |  |           |  |        |  +--Cherublemma_emmelas
+             |  |           |  |     +--| (95)
+             |  |           |  |     |  |  +--Lepophidium_profundorum
+             |  |           |  |     |  +--| (100)
+             |  |           |  |     |     |     +---Lepophidium_brevibarbe
+             |  |           |  |     |     |  +--| (100)
+             |  |           |  |     |     |  |  +--Lepophidium_negropinna
+             |  |           |  |     |     +--| (100)
+             |  |           |  |     |        |  +--Lepophidium_entomelan
+             |  |           |  |     |        +--| (99)
+             |  |           |  |     |           |  +--Lepophidium_jeannae
+             |  |           |  |     |           +--| (100)
+             |  |           |  |     |              +--Lepophidium_pheromystax
+             |  |           |  |  +--| (89)
+             |  |           |  |  |  +---Raneya_brasiliensis
+             |  |           |  +--| (74)
+             |  |           |     |         +--------------------------------Carapus_mourlani
+             |  |           |     |     +---| (85)
+             |  |           |     |     |   +--Otophidium_dormitator
+             |  |           |     |  +--| (85)
+             |  |           |     |  |  +---Otophidium_omostigma
+             |  |           |     +--| (83)
+             |  |           |        +------Ophidion_selenops
+             |  |        +--| (87)
+             |  |        |  +------------Glyptophidium_longipes
+             |  |     +--| (73)
+             |  |     |  |  +--Hoplobrotula_armata
+             |  |     |  +--| (87)
+             |  |     |     +--Neobythites_unimaculatus
+             |  |  +--| (39)
+             |  |  |  |           +--Hoplobrotula_gnathopus
+             |  |  |  |        +--| (64)
+             |  |  |  |        |  +--Sirembo_imberbis
+             |  |  |  |     +--| (65)
+             |  |  |  |     |  +--Spottobrotula_mahodadi
+             |  |  |  |  +--| (77)
+             |  |  |  |  |  +-----Sirembo_jerdoni
+             |  |  |  +--| (61)
+             |  |  |     +--Pycnocraspedum_microlepis
+             |  +--| (34)
+             |     |  +--Glyptophidium_macropus
+             |     +--| (90)
+             |        |        +--Glyptophidium_argenteum
+             |        |     +--| (77)
+             |        |     |  +--Glyptophidium_japonicum
+             |        |  +--| (97)
+             |        |  |  +--Glyptophidium_oceanium
+             |        +--| (97)
+             |           +---Glyptophidium_lucidum
+          +--| (54)
+          |  |  +--Brotulotaenia_crassa
+          |  +--| (100)
+          |     +--Brotulotaenia_nigra
+       +--| (53)
+       |  |  +--Luciobrotula_bartschi
+       |  +--| (100)
+       |     |  +--Luciobrotula_corethromycter
+       |     +--| (99)
+       |        +--Luciobrotula_polylepis
+    +--| (63)
+    |  |     +--Lamprogrammus_fragilis
+    |  |  +--| (72)
+    |  |  |  +--Lamprogrammus_niger
+    |  +--| (100)
+    |     +--Lamprogrammus_brunswigi
++---| (100)
+|   |  +----------------------------------------------Brotula_multibarbata
+|   +--| (40)
+|      +--Selachophidium_guentheri
+|
++----Diplacanthopoma_brachysoma
+|
++---Dinematichthys_iluocoeteoides
+
+
+Consensus tree in newick format: 
+
+(((((((((((((((Apagesoma_australe:0.0156871741,(Bassozetus_compressus:0.0146993126,Bassozetus_robustus:0.0188996468)86:0.0068778871)87:0.0031797992,((Bassozetus_galatheae:0.0006483564,Bassozetus_glutinosus:0.0006132753)99:0.0008294328,Bassozetus_zenkevitchi:0.0060865788)100:0.0340379724)99:0.0164215628,((Bassogigas_walkeri:0.0175033205,Epetriodus_freddyi:0.0480311922)59:0.0024302778,(Barathrites_iris:0.0535000481,Spectrunculus_grandis:0.0377673378)96:0.0114143580)60:0.0015551178)59:0.0014053945,Ventichthys_biospeedoi:0.0353233108)61:0.0014706420,Holcomycteronus_brucei:0.0262204088)77:0.0048965523,(((Porogadus_miles:0.0082537706,Porogadus_guentheri:0.0188981452)100:0.0471475277,Bathyonus_caudalis:0.0506478042)73:0.0041917460,Typhlonus_nasus:0.0316671407)41:0.0044656636)26:0.0000029402,(Penopus_japonicus:0.0327717026,Penopus_microphthalmus:0.0227787979)100:0.0295356219)69:0.0049300347,Leucicorus_atlanticus:0.0441401762)99:0.0110177657,((((Dannevigia_tusca:0.0320489961,(Monomitopus_garmani:0.0489668704,((((((Neobythites_analis:0.0079554159,(Neobythites_fasciatus:0.0074714113,Neobythites_stigmosus:0.0076841679)88:0.0023118586)99:0.0140881487,(((Neobythites_bimaculatus:0.0048800817,Neobythites_soelae:0.0071295954)100:0.0154446745,((Neobythites_gilli:0.0217808389,Neobythites_stelliferoides:0.0388327827)98:0.0172350193,Neobythites_multistriatus:0.0191913461)90:0.0030696633)86:0.0021430245,Neobythites_marginatus:0.0323963076)89:0.0096440842)91:0.0132929899,(Neobythites_steatiticus:0.0026864478,Neobythites_stefanovi:0.0000022041)100:0.1181902549)51:0.0036148798,Neobythites_longipes:0.0508379654)50:0.0046084609,(Neobythites_sivicola:0.0000025136,Neobythites_australiensis:0.0018780596)100:0.0444563443)99:0.0122689139,Neobythites_bimarginatus:0.0945206847)99:0.0183030398)88:0.0060412987)68:0.0013153640,(Pycnocraspedum_squamipinne:0.0503657700,Pycnocraspedum_phyllosoma:0.0921835335)100:0.0862775153)43:0.0051622539,Homostolus_acer:0.0619253438)42:0.0122134124,((((Dicrolene_introniger:0.0046260556,((Dicrolene_tristis:0.0362707083,Dicrolene_filamentosa:0.0008359534)98:0.0005868408,Dicrolene_longimana:0.0136859980)99:0.0009095002)100:0.0247013850,Dicrolene_quinquarius:0.0367789622)99:0.0091526918,Dicrolene_nigricaudis:0.0328852955)95:0.0047751493,((((Monomitopus_agassizii:0.0206289373,Monomitopus_kumae:0.0368517304)73:0.0034020421,Monomitopus_conjugator:0.0149990044)73:0.0020335888,Monomitopus_malispinosus:0.0166276830)83:0.0021815814,Monomitopus_pallidus:0.0282533598)100:0.0444243082)54:0.0082978019)43:0.0084143841)42:0.0036078030,(((((((((((Chilara_taylori:0.0174144958,Ophidion_asiro:0.0216153970)91:0.0028438417,Ophidion_imitator:0.0558443210)100:0.0428409513,((Ophidion_smithi:0.0161828057,Ophidion_genyopus:0.0259846185)96:0.0203555315,Ophidion_muraenolepis:0.0295633531)100:0.0287220924)98:0.0216190299,((Ophidion_scrippsae:0.0361898567,Ophidion_grayi:0.0395865497)82:0.0162105456,(Ophidion_josephi:0.0159932386,Ophidion_marginatum:0.0204630804)100:0.0354976395)100:0.0489043358)85:0.0048822089,((Ophidion_antipholus:0.0418368337,Ophidion_holbrookii:0.1170320081)83:0.0101733465,Ophidion_dromio:0.0582560855)88:0.0239173947)86:0.0105373361,Parophidion_schmidti:0.1080461175)75:0.0134001058,((((((((Genypterus_blacodes:0.0134052274,Genypterus_tigerinus:0.0042936455)99:0.0023207122,Genypterus_capensis:0.0042946094)99:0.0055717651,(Genypterus_chilensis:0.0096587484,Genypterus_maculatus:0.0703508814)94:0.0025268818)98:0.0035691525,Genypterus_brasiliensis:0.0137998137)100:0.0250217316,Cherublemma_emmelas:0.0395166271)96:0.0104645531,(Lepophidium_profundorum:0.0346710442,((Lepophidium_brevibarbe:0.0613907389,Lepophidium_negropinna:0.0263591363)100:0.0196090515,(Lepophidium_entomelan:0.0363288685,(Lepophidium_jeannae:0.0163564889,Lepophidium_pheromystax:0.0193947543)100:0.0263540821)99:0.0087043395)100:0.0309454907)100:0.0163473331)95:0.0034007691,Raneya_brasiliensis:0.0606967171)89:0.0104033683,(((Carapus_mourlani:0.4716356827,Otophidium_dormitator:0.0277817802)85:0.0671531268,Otophidium_omostigma:0.0587187322)85:0.0370184773,Ophidion_selenops:0.1019900326)83:0.0454398961)74:0.0261416513)70:0.0110999342,Glyptophidium_longipes:0.1883111486)87:0.0440203182,(Hoplobrotula_armata:0.0000026208,Neobythites_unimaculatus:0.0036921428)87:0.0392927741)73:0.0218528722,((((Hoplobrotula_gnathopus:0.0371172976,Sirembo_imberbis:0.0324577061)64:0.0046319734,Spottobrotula_mahodadi:0.0199804228)65:0.0090967775,Sirembo_jerdoni:0.0914206274)77:0.0365214153,Pycnocraspedum_microlepis:0.0555840671)61:0.0021030602)39:0.0133153114,(Glyptophidium_macropus:0.0296578471,(((Glyptophidium_argenteum:0.0027887209,Glyptophidium_japonicum:0.0000027541)77:0.0018812996,Glyptophidium_oceanium:0.0388795689)97:0.0196730969,Glyptophidium_lucidum:0.0627641580)97:0.0225686871)90:0.0199997162)34:0.0058698037)63:0.0038026615,(Brotulotaenia_crassa:0.0000021834,Brotulotaenia_nigra:0.0014812331)100:0.0519344293)54:0.0038937690,(Luciobrotula_bartschi:0.0164505455,(Luciobrotula_corethromycter:0.0234079859,Luciobrotula_polylepis:0.0239834449)99:0.0068838906)100:0.0449270862)53:0.0050479911,((Lamprogrammus_fragilis:0.0382093148,Lamprogrammus_niger:0.0189995204)72:0.0017503507,Lamprogrammus_brunswigi:0.0337176550)100:0.0315613001)63:0.0287377400,(Brotula_multibarbata:0.6741616717,Selachophidium_guentheri:0.0000027294)40:0.0386297775)100:0.0658837454,Diplacanthopoma_brachysoma:0.0747237008,Dinematichthys_iluocoeteoides:0.0695984415);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 22:40:35 2026
+Total CPU time used: 858.802125 seconds (0h:14m:18s)
+Total wall-clock time used: 882.0294619 seconds (0h:14m:42s)
+

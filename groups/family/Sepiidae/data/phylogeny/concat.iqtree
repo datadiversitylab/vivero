@@ -1,0 +1,420 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 66 taxa with 5 partitions and 2323 total sites (45.6659% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	30	397	291	173	104	104	12S.fasta
+   2	DNA	27	359	126	41	210	210	16S.fasta
+   3	DNA	63	641	331	247	314	314	COI.fasta
+   4	DNA	27	619	253	196	361	361	CYTB.fasta
+   5	DNA	15	307	128	52	206	206	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: K3Pu+F+R3:12S.fasta,K3Pu+F+R2:16S.fasta,GTR+F+R4:COI.fasta,GTR+F+I+G4:CYTB.fasta,HKY+I+R2:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  K3Pu+F+R3         -4270.417    8560.833 + 3.04e-314    8561.403 + 3.23e-314    8600.672 + 1.48e-323
+   2  K3Pu+F+R2         -1659.306    3334.612 + 3.04e-314    3335.023 + 3.23e-314    3365.678 + 1.48e-323
+   3  GTR+F+R4         -10565.545   21161.089 + 3.04e-314   21161.857 + 3.23e-314   21228.034 + 1.48e-323
+   4  GTR+F+I+G4        -4910.258    9842.516 + 3.04e-314    9842.951 + 3.23e-314    9891.225 + 1.48e-323
+   5  HKY+I+R2          -1459.458    2928.916 + 3.04e-314    2929.115 + 3.23e-314    2947.550 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  K3Pu+F+R3      1.1680  K3Pu{5.90962,2.54193}+F{0.341041,0.0924316,0.151853,0.414675}+R3{0.580439,0.141127,0.313781,1.24863,0.10578,4.97534}
+   2  K3Pu+F+R2      0.2630  K3Pu{4.67768,2.71592}+F{0.317526,0.141271,0.219547,0.321657}+R2{0.936305,0.458574,0.0636954,8.95881}
+   3  GTR+F+R4       1.3624  GTR{4.05834,15.315,11.8143,3.75195,50.9214}+F{0.291536,0.176608,0.159999,0.371857}+R4{0.626151,0.0406547,0.132794,0.759923,0.164086,2.50871,0.0769688,6.00225}
+   4  GTR+F+I+G4     1.1318  GTR{7.85125,33.3658,18.071,13.9703,100}+F{0.364702,0.206896,0.139027,0.289375}+I{0.506172}+G4{0.976905}
+   5  HKY+F+I+R2     0.6222  HKY{6.18727}+F{0.231683,0.282921,0.252454,0.232941}+I{0.611402}+R2{0.317434,0.974707,0.0711641,9.70427}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -22827.4813 (s.e. 620.7494)
+Unconstrained log-likelihood (without tree): -10163.3380
+Number of free parameters (#branches + #model parameters): 180
+Akaike information criterion (AIC) score: 46014.9627
+Corrected Akaike information criterion (AICc) score: 46045.3829
+Bayesian information criterion (BIC) score: 47050.0733
+
+Marginal log-likelihood of the tree: -25199.0526
+Marginal Akaike information criterion (mAIC) score: 50758.1051
+
+Total tree length (sum of branch lengths): 7.3690
+Sum of internal branch lengths: 1.4189 (19.2549% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0004) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Aplysia_punctata' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                        +--Acanthosepion_aculeatum
+                     +--| (98)
+                     |  |  +--Acanthosepion_ellipticum
+                     |  +--| (100)
+                     |     +--Acanthosepion_recurvirostrum
+                  +--| (51)
+                  |  |  +--Acanthosepion_smithi
+                  |  +--| (100)
+                  |     +--Acanthosepion_whitleyanum
+               +--| (45)
+               |  +--Acanthosepion_lycidas
+            +--| (29)
+            |  |     +--Acanthosepion_pharaonis
+            |  |  +--| (100)
+            |  |  |  |     +--Acanthosepion_ramani
+            |  |  |  |  +--| (91)
+            |  |  |  |  |  +--Rhombosepion_prashadi
+            |  |  |  +--| (98)
+            |  |  |     +--Sepia_gibba
+            |  +--| (51)
+            |     |  +--Rhombosepion_elegans
+            |     +--| (89)
+            |        +--Rhombosepion_orbignyanum
+         +--| (40)
+         |  |        +--Acanthosepion_esculentum
+         |  |     +--| (89)
+         |  |     |  +--Acanthosepion_stelliferum
+         |  |  +--| (50)
+         |  |  |  |              +--Sepia_officinalis
+         |  |  |  |           +--| (100)
+         |  |  |  |           |  +**Sepia_hierredda
+         |  |  |  |        +--| (100)
+         |  |  |  |        |  +--Sepia_vermiculata
+         |  |  |  |     +--| (79)
+         |  |  |  |     |  +--Sepia_bertheloti
+         |  |  |  |  +--| (94)
+         |  |  |  |  |  |     +--Sepiella_japonica
+         |  |  |  |  |  |  +--| (100)
+         |  |  |  |  |  |  |  +**Sepiella_maindroni
+         |  |  |  |  |  +--| (100)
+         |  |  |  |  |     +--Sepiella_inermis
+         |  |  |  +--| (82)
+         |  |  |     +----Sepia_prabahari
+         |  +--| (37)
+         |     |                 +--Ascarosepion_apama
+         |     |              +--| (97)
+         |     |              |  +--Ascarosepion_novaehollandiae
+         |     |           +--| (50)
+         |     |           |  +--Ascarosepion_rozella
+         |     |        +**| (23)
+         |     |        |  |  +--Ascarosepion_pfefferi
+         |     |        |  +--| (98)
+         |     |        |     +--Ascarosepion_tullbergi
+         |     |     +--| (72)
+         |     |     |  |  +-----------Ascarosepion_filibrachia
+         |     |     |  +--| (84)
+         |     |     |     |  +--Ascarosepion_papuense
+         |     |     |     +--| (99)
+         |     |     |        +--Ascarosepion_plangon
+         |     |  +--| (62)
+         |     |  |  |  +--Ascarosepion_latimanus
+         |     |  |  +--| (100)
+         |     |  |     +--Ascarosepion_mestus
+         |     +--| (99)
+         |        |  +---Ascarosepion_opiparum
+         |        +--| (58)
+         |           +--Ascarosepion_bandense
+      +--| (48)
+      |  |  +--Decorisepia_madokai
+      |  +--| (75)
+      |     +--Sepia_brevimana
+   +--| (53)
+   |  |                 +--Decorisepia_hedleyi
+   |  |              +--| (98)
+   |  |              |  +--Decorisepia_australis
+   |  |           +--| (70)
+   |  |           |  +--Spathidosepion_angulatum
+   |  |        +--| (56)
+   |  |        |  |     +--Digitosepia_barosei
+   |  |        |  |  +--| (98)
+   |  |        |  |  |  |  +--Digitosepia_dubia
+   |  |        |  |  |  +--| (32)
+   |  |        |  |  |     |        +--Digitosepia_faurei
+   |  |        |  |  |     |     +--| (100)
+   |  |        |  |  |     |     |  +--Digitosepia_roeleveldi
+   |  |        |  |  |     |  +--| (91)
+   |  |        |  |  |     |  |  +--Digitosepia_shazae
+   |  |        |  |  |     +--| (30)
+   |  |        |  |  |        +--Lusepia_hieronis
+   |  |        |  +--| (62)
+   |  |        |     +--Erythalassa_trygonina
+   |  |     +--| (92)
+   |  |     |  |     +--Doratosepion_kobiense
+   |  |     |  |  +--| (100)
+   |  |     |  |  |  |        +--Doratosepion_peterseni
+   |  |     |  |  |  |     +--| (88)
+   |  |     |  |  |  |     |  +--Doratosepion_andreanum
+   |  |     |  |  |  |  +--| (82)
+   |  |     |  |  |  |  |  |  +--Doratosepion_tokioense
+   |  |     |  |  |  |  |  +--| (87)
+   |  |     |  |  |  |  |     +--Sepia_furcata
+   |  |     |  |  |  +--| (97)
+   |  |     |  |  |     +--Sepia_hirunda
+   |  |     |  +--| (100)
+   |  |     |     |        +--Doratosepion_lorigerum
+   |  |     |     |     +--| (100)
+   |  |     |     |     |  |  +--Doratosepion_longipes
+   |  |     |     |     |  +--| (100)
+   |  |     |     |     |     +--Sepia_aureomaculata
+   |  |     |     |  +--| (97)
+   |  |     |     |  |  +--Doratosepion_pardex
+   |  |     |     +--| (83)
+   |  |     |        |  +--Doratosepion_braggi
+   |  |     |        +--| (98)
+   |  |     |           +--Doratosepion_limatum
+   |  |  +--| (81)
+   |  |  |  |     +--Aurosepina_arabica
+   |  |  |  |  +--| (100)
+   |  |  |  |  |  +--Rhombosepion_omani
+   |  |  |  +--| (96)
+   |  |  |     +--Sepia_vecchioni
+   |  +--| (59)
+   |     +--Doratosepion_tenuipes
++--| (86)
+|  +----Rossia_pacifica
+|
+|  +---------Amphioctopus_aegina
++--| (93)
+|  +--Sepia_subtenuipes
+|
++-----------------------------------------------------------Aplysia_punctata
+
+Tree in newick format:
+
+(((((((((Acanthosepion_aculeatum:0.0486157941,(Acanthosepion_ellipticum:0.0248825087,Acanthosepion_recurvirostrum:0.0209885932)100:0.0368645801)98:0.0178860507,(Acanthosepion_smithi:0.0285888994,Acanthosepion_whitleyanum:0.0586325009)100:0.0553602715)51:0.0142218146,Acanthosepion_lycidas:0.0570236736)45:0.0130871768,((Acanthosepion_pharaonis:0.0360834735,((Acanthosepion_ramani:0.0102558831,Rhombosepion_prashadi:0.0030716783)91:0.0065437218,Sepia_gibba:0.0417166535)98:0.0290777504)100:0.0312533974,(Rhombosepion_elegans:0.0454946533,Rhombosepion_orbignyanum:0.1161156792)89:0.0505230094)51:0.0212565803)29:0.0097218841,(((Acanthosepion_esculentum:0.1063659903,Acanthosepion_stelliferum:0.0526275126)89:0.0170289839,(((((Sepia_officinalis:0.0043935718,Sepia_hierredda:0.0000010104)100:0.0227605282,Sepia_vermiculata:0.0345560543)100:0.0666483012,Sepia_bertheloti:0.0551120545)79:0.0114721168,((Sepiella_japonica:0.0020693509,Sepiella_maindroni:0.0000649071)100:0.0312694492,Sepiella_inermis:0.0133264107)100:0.0420182868)94:0.0150807313,Sepia_prabahari:0.2033220633)82:0.0283606850)50:0.0092202005,((((((Ascarosepion_apama:0.0535512821,Ascarosepion_novaehollandiae:0.0645379456)97:0.0376859323,Ascarosepion_rozella:0.0871154649)50:0.0181031104,(Ascarosepion_pfefferi:0.1051649853,Ascarosepion_tullbergi:0.1030624705)98:0.0381984538)23:0.0000024035,(Ascarosepion_filibrachia:0.4496031578,(Ascarosepion_papuense:0.0034954912,Ascarosepion_plangon:0.0288914566)99:0.0381780709)84:0.0364838862)72:0.0214396997,(Ascarosepion_latimanus:0.0114905323,Ascarosepion_mestus:0.0288347395)100:0.0935034340)62:0.0078135580,(Ascarosepion_opiparum:0.1530312745,Ascarosepion_bandense:0.0830981222)58:0.0101870520)99:0.0428505017)37:0.0081497150)40:0.0110534701,(Decorisepia_madokai:0.0782821822,Sepia_brevimana:0.0729918879)75:0.0174279028)48:0.0206858097,((((((Decorisepia_hedleyi:0.0667088092,Decorisepia_australis:0.0424909463)98:0.0294093325,Spathidosepion_angulatum:0.0698434192)70:0.0055448939,((Digitosepia_barosei:0.0321805576,(Digitosepia_dubia:0.0418528052,(((Digitosepia_faurei:0.0429552860,Digitosepia_roeleveldi:0.0752844593)100:0.0407017746,Digitosepia_shazae:0.0314621899)91:0.0080968965,Lusepia_hieronis:0.0770420511)30:0.0154386647)32:0.0139791211)98:0.0322661466,Erythalassa_trygonina:0.0814509780)62:0.0208530693)56:0.0085083332,((Doratosepion_kobiense:0.0248168912,(((Doratosepion_peterseni:0.0139914204,Doratosepion_andreanum:0.0104310087)88:0.0030853998,(Doratosepion_tokioense:0.0129244569,Sepia_furcata:0.0097367979)87:0.0026533504)82:0.0010427932,Sepia_hirunda:0.0098991926)97:0.0105592974)100:0.0119194339,(((Doratosepion_lorigerum:0.0320046701,(Doratosepion_longipes:0.0033293925,Sepia_aureomaculata:0.0013312785)100:0.0100954854)100:0.0066330593,Doratosepion_pardex:0.0170816744)97:0.0064569427,(Doratosepion_braggi:0.0317767123,Doratosepion_limatum:0.0230893901)98:0.0091060258)83:0.0045349732)100:0.0229037273)92:0.0103988154,((Aurosepina_arabica:0.0026710272,Rhombosepion_omani:0.0009355871)100:0.0579512695,Sepia_vecchioni:0.0549741798)96:0.0422534909)81:0.0095168997,Doratosepion_tenuipes:0.0815244935)59:0.0069449534)53:0.0229677962,Rossia_pacifica:0.2068688081)86:0.0450391586,(Amphioctopus_aegina:0.3714760691,Sepia_subtenuipes:0.0188763750)93:0.0286197299,Aplysia_punctata:2.1746577139);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -22828.196707
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                        +--Acanthosepion_aculeatum
+                     +--| (98)
+                     |  |  +--Acanthosepion_ellipticum
+                     |  +--| (100)
+                     |     +--Acanthosepion_recurvirostrum
+                  +--| (51)
+                  |  |  +--Acanthosepion_smithi
+                  |  +--| (100)
+                  |     +--Acanthosepion_whitleyanum
+               +--| (45)
+               |  +--Acanthosepion_lycidas
+            +--| (29)
+            |  |     +--Acanthosepion_pharaonis
+            |  |  +--| (100)
+            |  |  |  |     +--Acanthosepion_ramani
+            |  |  |  |  +--| (91)
+            |  |  |  |  |  +--Rhombosepion_prashadi
+            |  |  |  +--| (98)
+            |  |  |     +--Sepia_gibba
+            |  +--| (51)
+            |     |  +--Rhombosepion_elegans
+            |     +--| (89)
+            |        +--Rhombosepion_orbignyanum
+         +--| (40)
+         |  |        +--Acanthosepion_esculentum
+         |  |     +--| (89)
+         |  |     |  +--Acanthosepion_stelliferum
+         |  |  +--| (50)
+         |  |  |  |              +--Sepia_officinalis
+         |  |  |  |           +--| (100)
+         |  |  |  |           |  +--Sepia_hierredda
+         |  |  |  |        +--| (100)
+         |  |  |  |        |  +--Sepia_vermiculata
+         |  |  |  |     +--| (79)
+         |  |  |  |     |  +--Sepia_bertheloti
+         |  |  |  |  +--| (94)
+         |  |  |  |  |  |     +--Sepiella_japonica
+         |  |  |  |  |  |  +--| (100)
+         |  |  |  |  |  |  |  +--Sepiella_maindroni
+         |  |  |  |  |  +--| (100)
+         |  |  |  |  |     +--Sepiella_inermis
+         |  |  |  +--| (82)
+         |  |  |     +----Sepia_prabahari
+         |  +--| (37)
+         |     |                 +--Ascarosepion_apama
+         |     |              +--| (97)
+         |     |              |  +--Ascarosepion_novaehollandiae
+         |     |           +--| (50)
+         |     |           |  +--Ascarosepion_rozella
+         |     |        +--| (25)
+         |     |        |  |  +-----------Ascarosepion_filibrachia
+         |     |        |  +--| (84)
+         |     |        |     |  +--Ascarosepion_papuense
+         |     |        |     +--| (99)
+         |     |        |        +--Ascarosepion_plangon
+         |     |     +--| (72)
+         |     |     |  |  +--Ascarosepion_pfefferi
+         |     |     |  +--| (98)
+         |     |     |     +--Ascarosepion_tullbergi
+         |     |  +--| (62)
+         |     |  |  |  +--Ascarosepion_latimanus
+         |     |  |  +--| (100)
+         |     |  |     +--Ascarosepion_mestus
+         |     +--| (99)
+         |        |  +---Ascarosepion_opiparum
+         |        +--| (58)
+         |           +--Ascarosepion_bandense
+      +--| (48)
+      |  |  +--Decorisepia_madokai
+      |  +--| (75)
+      |     +--Sepia_brevimana
+   +--| (53)
+   |  |                 +--Decorisepia_hedleyi
+   |  |              +--| (98)
+   |  |              |  +--Decorisepia_australis
+   |  |           +--| (70)
+   |  |           |  +--Spathidosepion_angulatum
+   |  |        +--| (56)
+   |  |        |  |        +--Digitosepia_barosei
+   |  |        |  |     +--| (67)
+   |  |        |  |     |  |  +--Digitosepia_dubia
+   |  |        |  |     |  +--| (62)
+   |  |        |  |     |     |     +--Digitosepia_faurei
+   |  |        |  |     |     |  +--| (100)
+   |  |        |  |     |     |  |  +--Digitosepia_roeleveldi
+   |  |        |  |     |     +--| (91)
+   |  |        |  |     |        +--Digitosepia_shazae
+   |  |        |  |  +--| (98)
+   |  |        |  |  |  +--Lusepia_hieronis
+   |  |        |  +--| (62)
+   |  |        |     +--Erythalassa_trygonina
+   |  |     +--| (92)
+   |  |     |  |     +--Doratosepion_kobiense
+   |  |     |  |  +--| (100)
+   |  |     |  |  |  |        +--Doratosepion_peterseni
+   |  |     |  |  |  |     +--| (88)
+   |  |     |  |  |  |     |  +--Doratosepion_andreanum
+   |  |     |  |  |  |  +--| (82)
+   |  |     |  |  |  |  |  |  +--Doratosepion_tokioense
+   |  |     |  |  |  |  |  +--| (87)
+   |  |     |  |  |  |  |     +--Sepia_furcata
+   |  |     |  |  |  +--| (97)
+   |  |     |  |  |     +--Sepia_hirunda
+   |  |     |  +--| (100)
+   |  |     |     |        +--Doratosepion_lorigerum
+   |  |     |     |     +--| (100)
+   |  |     |     |     |  |  +--Doratosepion_longipes
+   |  |     |     |     |  +--| (100)
+   |  |     |     |     |     +--Sepia_aureomaculata
+   |  |     |     |  +--| (97)
+   |  |     |     |  |  +--Doratosepion_pardex
+   |  |     |     +--| (83)
+   |  |     |        |  +--Doratosepion_braggi
+   |  |     |        +--| (98)
+   |  |     |           +--Doratosepion_limatum
+   |  |  +--| (81)
+   |  |  |  |     +--Aurosepina_arabica
+   |  |  |  |  +--| (100)
+   |  |  |  |  |  +--Rhombosepion_omani
+   |  |  |  +--| (96)
+   |  |  |     +--Sepia_vecchioni
+   |  +--| (59)
+   |     +--Doratosepion_tenuipes
++--| (86)
+|  +----Rossia_pacifica
+|
+|  +---------Amphioctopus_aegina
++--| (93)
+|  +--Sepia_subtenuipes
+|
++-----------------------------------------------------------Aplysia_punctata
+
+
+Consensus tree in newick format: 
+
+(((((((((Acanthosepion_aculeatum:0.0489350582,(Acanthosepion_ellipticum:0.0250148252,Acanthosepion_recurvirostrum:0.0211014970)100:0.0370255818)98:0.0178653633,(Acanthosepion_smithi:0.0287961729,Acanthosepion_whitleyanum:0.0587867235)100:0.0557780113)51:0.0145269149,Acanthosepion_lycidas:0.0572756771)45:0.0129705547,((Acanthosepion_pharaonis:0.0361930979,((Acanthosepion_ramani:0.0103331702,Rhombosepion_prashadi:0.0030917701)91:0.0065749944,Sepia_gibba:0.0420123145)98:0.0292856163)100:0.0313904410,(Rhombosepion_elegans:0.0455939044,Rhombosepion_orbignyanum:0.1171208665)89:0.0507351900)51:0.0213940000)29:0.0098291979,(((Acanthosepion_esculentum:0.1067752049,Acanthosepion_stelliferum:0.0530937212)89:0.0171418283,(((((Sepia_officinalis:0.0044175256,Sepia_hierredda:0.0000029580)100:0.0227582743,Sepia_vermiculata:0.0350607025)100:0.0671802353,Sepia_bertheloti:0.0554889403)79:0.0115073599,((Sepiella_japonica:0.0020768484,Sepiella_maindroni:0.0000660697)100:0.0315292016,Sepiella_inermis:0.0133455399)100:0.0422524432)94:0.0156341480,Sepia_prabahari:0.2047766506)82:0.0281477207)50:0.0093116450,((((((Ascarosepion_apama:0.0537513992,Ascarosepion_novaehollandiae:0.0652712170)97:0.0379256742,Ascarosepion_rozella:0.0881324517)50:0.0181704722,(Ascarosepion_filibrachia:0.4508591526,(Ascarosepion_papuense:0.0035067837,Ascarosepion_plangon:0.0289716986)99:0.0383958946)84:0.0365921716)25:0.0000024145,(Ascarosepion_pfefferi:0.1055748743,Ascarosepion_tullbergi:0.1036724089)98:0.0383558167)72:0.0214423851,(Ascarosepion_latimanus:0.0115524127,Ascarosepion_mestus:0.0290105115)100:0.0942763317)62:0.0078028397,(Ascarosepion_opiparum:0.1539747543,Ascarosepion_bandense:0.0842737010)58:0.0100712999)99:0.0430091244)37:0.0082768036)40:0.0110583993,(Decorisepia_madokai:0.0788425891,Sepia_brevimana:0.0736976596)75:0.0171515498)48:0.0211827423,((((((Decorisepia_hedleyi:0.0660767116,Decorisepia_australis:0.0445956947)98:0.0298819195,Spathidosepion_angulatum:0.0711727257)70:0.0059199169,(((Digitosepia_barosei:0.0366641690,(Digitosepia_dubia:0.0431635558,((Digitosepia_faurei:0.0456595529,Digitosepia_roeleveldi:0.0735387722)100:0.0403195760,Digitosepia_shazae:0.0336323498)91:0.0164275957)62:0.0116357392)67:0.0229730645,Lusepia_hieronis:0.0656011627)98:0.0209006789,Erythalassa_trygonina:0.0838764517)62:0.0159813396)56:0.0081103210,((Doratosepion_kobiense:0.0248581998,(((Doratosepion_peterseni:0.0140481663,Doratosepion_andreanum:0.0105000311)88:0.0030957007,(Doratosepion_tokioense:0.0129968002,Sepia_furcata:0.0098229799)87:0.0026714757)82:0.0011586498,Sepia_hirunda:0.0099114876)97:0.0106249023)100:0.0118472653,(((Doratosepion_lorigerum:0.0321639543,(Doratosepion_longipes:0.0033564918,Sepia_aureomaculata:0.0013512505)100:0.0100705265)100:0.0067617393,Doratosepion_pardex:0.0171244352)97:0.0067867559,(Doratosepion_braggi:0.0318367903,Doratosepion_limatum:0.0235654054)98:0.0091372590)83:0.0043219965)100:0.0228290160)92:0.0104315012,((Aurosepina_arabica:0.0029287493,Rhombosepion_omani:0.0006978815)100:0.0590808348,Sepia_vecchioni:0.0544799416)96:0.0423606200)81:0.0098353654,Doratosepion_tenuipes:0.0826917781)59:0.0065029804)53:0.0230351549,Rossia_pacifica:0.2083603902)86:0.0448512261,(Amphioctopus_aegina:0.3738237063,Sepia_subtenuipes:0.0185768115)93:0.0285679770,Aplysia_punctata:2.1749967523);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 00:57:34 2027
+Total CPU time used: 157.539463 seconds (0h:2m:37s)
+Total wall-clock time used: 160.209136 seconds (0h:2m:40s)
+

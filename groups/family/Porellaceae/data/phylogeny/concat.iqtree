@@ -1,0 +1,378 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 57 taxa with 3 partitions and 2814 total sites (15.4516% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	46	900	594	419	316	316	ITS.fasta
+   2	DNA	47	1382	467	255	738	738	RBCL.fasta
+   3	DNA	55	532	314	166	252	252	TRNLF.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM3+F+I+R3:ITS.fasta,TN+F+R2:RBCL.fasta,HKY+F+I+G4:TRNLF.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM3+F+I+R3      -11756.471   23536.942 + 3.01e-314   23537.294 + 3.23e-314   23594.571 + 1.48e-323
+   2  TN+F+R2           -7581.790   15179.580 + 3.01e-314   15179.685 + 3.23e-314   15221.430 + 1.48e-323
+   3  HKY+F+I+G4        -3971.343    7956.685 + 3.01e-314    7956.899 + 3.23e-314    7986.622 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM3+F+I+R3    2.2708  TIM3{0.724051,1.64218,4.57633}+F{0.198023,0.270035,0.309848,0.222095}+I{0.277339}+R3{0.395732,0.278836,0.238457,1.36361,0.088472,6.38049}
+   2  TN+F+R2        0.3371  TN{2.45786,5.69915}+F{0.292879,0.16995,0.227062,0.310109}+R2{0.845714,0.448959,0.154286,4.02051}
+   3  HKY+F+I+G4     0.5723  HKY{2.63885}+F{0.346522,0.153914,0.190326,0.309238}+I{0.382695}+G4{2.47827}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -23298.6893 (s.e. 470.0094)
+Unconstrained log-likelihood (without tree): -14486.3538
+Number of free parameters (#branches + #model parameters): 137
+Akaike information criterion (AIC) score: 46871.3786
+Corrected Akaike information criterion (AICc) score: 46885.5087
+Bayesian information criterion (BIC) score: 47685.4822
+
+Marginal log-likelihood of the tree: -25102.7405
+Marginal Akaike information criterion (mAIC) score: 50479.4810
+
+Total tree length (sum of branch lengths): 3.6006
+Sum of internal branch lengths: 0.6199 (17.2154% of tree length)
+
+WARNING: 6 near-zero internal branches (<0.0004) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Solenostoma_obovatum' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                 +------Ascidiota_blepharophylla
+             +---| (100)
+             |   |              +--Porella_abyssinica
+             |   |           +--| (100)
+             |   |           |  |  +--Porella_capensis
+             |   |           |  +--| (100)
+             |   |           |     +--Porella_subdentata
+             |   |        +--| (74)
+             |   |        |  |                    +--Porella_arboris-vitae
+             |   |        |  |                 +--| (52)
+             |   |        |  |                 |  |  +**Porella_canariensis
+             |   |        |  |                 |  +--| (56)
+             |   |        |  |                 |     |  +--Porella_obtusata
+             |   |        |  |                 |     +**| (45)
+             |   |        |  |                 |        +--Porella_viridissima
+             |   |        |  |              +--| (49)
+             |   |        |  |              |  |     +--Porella_gracillima
+             |   |        |  |              |  |  +--| (100)
+             |   |        |  |              |  |  |  +--Porella_spinulosa
+             |   |        |  |              |  +--| (89)
+             |   |        |  |              |     +--Porella_stephaniana
+             |   |        |  |           +--| (36)
+             |   |        |  |           |  |  +--Porella_roellii
+             |   |        |  |           |  +--| (73)
+             |   |        |  |           |     +--Porella_vernicosa
+             |   |        |  |        +**| (21)
+             |   |        |  |        |  +--Porella_crawfordii
+             |   |        |  |     +--| (26)
+             |   |        |  |     |  |  +--Porella_nitens
+             |   |        |  |     |  +--| (58)
+             |   |        |  |     |     |  +--Porella_amoena
+             |   |        |  |     |     +--| (86)
+             |   |        |  |     |        |     +--Porella_atroviridis
+             |   |        |  |     |        |  +**| (38)
+             |   |        |  |     |        |  |  +**Porella_elegantula
+             |   |        |  |     |        +**| (57)
+             |   |        |  |     |           |  +--Porella_pulcherrima
+             |   |        |  |     |           +**| (27)
+             |   |        |  |     |              +--Porella_robusta
+             |   |        |  |  +--| (70)
+             |   |        |  |  |  |     +--Porella_brachiata
+             |   |        |  |  |  |  +--| (96)
+             |   |        |  |  |  |  |  +--Porella_leiboldii
+             |   |        |  |  |  +--| (79)
+             |   |        |  |  |     |  +--Porella_densifolia
+             |   |        |  |  |     +--| (100)
+             |   |        |  |  |        +--Porella_oblongifolia
+             |   |        |  +--| (67)
+             |   |        |     |  +--Porella_brasiliensis
+             |   |        |     +--| (94)
+             |   |        |        |     +--Porella_crispata
+             |   |        |        |  +--| (99)
+             |   |        |        |  |  +--Porella_squamulifera
+             |   |        |        +--| (100)
+             |   |        |           +--Porella_saccata
+             |   |     +--| (84)
+             |   |     |  +--Porella_fauriei
+             |   |  +--| (85)
+             |   |  |  |  +--Porella_japonica
+             |   |  |  +--| (100)
+             |   |  |     +**Porella_chulii
+             |   +--| (99)
+             |      |                 +--Porella_acutifolia
+             |      |              +--| (100)
+             |      |              |  +--Porella_campylophylla
+             |      |           +--| (99)
+             |      |           |  +--Porella_perrottetiana
+             |      |        +--| (99)
+             |      |        |  |           +--Porella_caespitans
+             |      |        |  |        +--| (58)
+             |      |        |  |        |  +--Porella_subobtusa
+             |      |        |  |     +--| (100)
+             |      |        |  |     |  +--Porella_madagascariensis
+             |      |        |  |  +--| (96)
+             |      |        |  |  |  |  +--Porella_ulophylla
+             |      |        |  |  |  +**| (71)
+             |      |        |  |  |     +--Porella_koreana
+             |      |        |  +--| (82)
+             |      |        |     +--Porella_chinensis
+             |      |     +--| (76)
+             |      |     |  +--Porella_swartziana
+             |      |  +--| (69)
+             |      |  |  |              +--Porella_baueri
+             |      |  |  |           +--| (65)
+             |      |  |  |           |  +--Porella_cordaeana
+             |      |  |  |        +--| (58)
+             |      |  |  |        |  +--Porella_platyphylla
+             |      |  |  |     +--| (92)
+             |      |  |  |     |  +-------------------------------------Porella_platyphylloidea
+             |      |  |  |  +--| (67)
+             |      |  |  |  |  |  +--Porella_navicularis
+             |      |  |  |  |  +--| (73)
+             |      |  |  |  |     +--Porella_chilensis
+             |      |  |  +--| (60)
+             |      |  |     +---Porella_pinnata
+             |      +--| (78)
+             |         |  +--Porella_grandiloba
+             |         +--| (100)
+             |            +--Porella_inaequalis
+          +--| (99)
+          |  |            +--------------------------Lejeunea_japonica
+          |  +------------| (100)
+          |               +------------------Jubula_hutchinsiae
+   +------| (100)
+   |      |    +------------------------------------Aneura_pinguis
+   |      +----| (83)
+   |           +-----------------------------------Pellia_neesiana
++--| (82)
+|  +----------------------Lepidozia_setigera
+|
++--------------Anastrophyllum_michauxii
+|
++--------------Solenostoma_obovatum
+
+Tree in newick format:
+
+(((((Ascidiota_blepharophylla:0.0808592223,(((((Porella_abyssinica:0.0031273801,(Porella_capensis:0.0050431685,Porella_subdentata:0.0069308499)100:0.0007176676)100:0.0105631771,(((((((Porella_arboris-vitae:0.0069264184,(Porella_canariensis:0.0000020444,(Porella_obtusata:0.0003591214,Porella_viridissima:0.0173008515)45:0.0000022161)56:0.0150852997)52:0.0019179699,((Porella_gracillima:0.0003987380,Porella_spinulosa:0.0010997939)100:0.0084674300,Porella_stephaniana:0.0101156292)89:0.0034391786)49:0.0034366968,(Porella_roellii:0.0209035834,Porella_vernicosa:0.0122382371)73:0.0013491476)36:0.0011147880,Porella_crawfordii:0.0137793116)21:0.0000020838,(Porella_nitens:0.0085769520,(Porella_amoena:0.0106804721,((Porella_atroviridis:0.0034160498,Porella_elegantula:0.0000010016)38:0.0000010016,(Porella_pulcherrima:0.0068271925,Porella_robusta:0.0137656250)27:0.0000010016)57:0.0000026385)86:0.0033911767)58:0.0021506986)26:0.0004979121,((Porella_brachiata:0.0211021468,Porella_leiboldii:0.0197880808)96:0.0033713633,(Porella_densifolia:0.0067743456,Porella_oblongifolia:0.0048842281)100:0.0112192510)79:0.0027791424)70:0.0032001664,(Porella_brasiliensis:0.0207033324,((Porella_crispata:0.0065834539,Porella_squamulifera:0.0065695747)99:0.0044138053,Porella_saccata:0.0220088523)100:0.0096100133)94:0.0036546277)67:0.0016570235)74:0.0027078289,Porella_fauriei:0.0136128234)84:0.0041052890,(Porella_japonica:0.0097378801,Porella_chulii:0.0000025861)100:0.0201975606)85:0.0034953329,((((((Porella_acutifolia:0.0040158795,Porella_campylophylla:0.0040424497)100:0.0099492866,Porella_perrottetiana:0.0186668190)99:0.0026104325,((((Porella_caespitans:0.0013936760,Porella_subobtusa:0.0012935618)58:0.0017574441,Porella_madagascariensis:0.0049026192)100:0.0046194530,(Porella_ulophylla:0.0239895178,Porella_koreana:0.0034881028)71:0.0000023296)96:0.0027432751,Porella_chinensis:0.0207598497)82:0.0027673583)99:0.0076140018,Porella_swartziana:0.0264149628)76:0.0029669807,(((((Porella_baueri:0.0031068962,Porella_cordaeana:0.0106929917)65:0.0013809809,Porella_platyphylla:0.0095036021)58:0.0006997201,Porella_platyphylloidea:0.4267795900)92:0.0026765941,(Porella_navicularis:0.0108353482,Porella_chilensis:0.0225646607)73:0.0031343816)67:0.0046868725,Porella_pinnata:0.0544793827)60:0.0011390071)69:0.0032150589,(Porella_grandiloba:0.0172576657,Porella_inaequalis:0.0132487907)100:0.0038593486)78:0.0073349996)99:0.0342025611)100:0.0454208766,(Lejeunea_japonica:0.3050424087,Jubula_hutchinsiae:0.2150235587)100:0.1472664723)99:0.0399074227,(Aneura_pinguis:0.4185191287,Pellia_neesiana:0.4109318236)83:0.0615161791)100:0.0841936536,Lepidozia_setigera:0.2624580903)82:0.0216387116,Anastrophyllum_michauxii:0.1679077886,Solenostoma_obovatum:0.1692818349);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -23298.693885
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                 +------Ascidiota_blepharophylla
+             +---| (100)
+             |   |              +--Porella_abyssinica
+             |   |           +--| (100)
+             |   |           |  |  +--Porella_capensis
+             |   |           |  +--| (100)
+             |   |           |     +--Porella_subdentata
+             |   |        +--| (74)
+             |   |        |  |                    +--Porella_arboris-vitae
+             |   |        |  |                 +--| (52)
+             |   |        |  |                 |  |     +--Porella_canariensis
+             |   |        |  |                 |  |  +--| (53)
+             |   |        |  |                 |  |  |  +--Porella_obtusata
+             |   |        |  |                 |  +--| (56)
+             |   |        |  |                 |     +--Porella_viridissima
+             |   |        |  |              +--| (49)
+             |   |        |  |              |  |     +--Porella_gracillima
+             |   |        |  |              |  |  +--| (100)
+             |   |        |  |              |  |  |  +--Porella_spinulosa
+             |   |        |  |              |  +--| (89)
+             |   |        |  |              |     +--Porella_stephaniana
+             |   |        |  |           +--| (36)
+             |   |        |  |           |  |  +--Porella_roellii
+             |   |        |  |           |  +--| (73)
+             |   |        |  |           |     +--Porella_vernicosa
+             |   |        |  |        +--| (21)
+             |   |        |  |        |  +--Porella_crawfordii
+             |   |        |  |     +--| (26)
+             |   |        |  |     |  |  +--Porella_nitens
+             |   |        |  |     |  +--| (58)
+             |   |        |  |     |     |  +--Porella_amoena
+             |   |        |  |     |     +--| (86)
+             |   |        |  |     |        |     +--Porella_atroviridis
+             |   |        |  |     |        |  +--| (38)
+             |   |        |  |     |        |  |  +--Porella_elegantula
+             |   |        |  |     |        +--| (57)
+             |   |        |  |     |           |  +--Porella_pulcherrima
+             |   |        |  |     |           +--| (27)
+             |   |        |  |     |              +--Porella_robusta
+             |   |        |  |  +--| (70)
+             |   |        |  |  |  |     +--Porella_brachiata
+             |   |        |  |  |  |  +--| (96)
+             |   |        |  |  |  |  |  +--Porella_leiboldii
+             |   |        |  |  |  +--| (79)
+             |   |        |  |  |     |  +--Porella_densifolia
+             |   |        |  |  |     +--| (100)
+             |   |        |  |  |        +--Porella_oblongifolia
+             |   |        |  +--| (67)
+             |   |        |     |  +--Porella_brasiliensis
+             |   |        |     +--| (94)
+             |   |        |        |     +--Porella_crispata
+             |   |        |        |  +--| (99)
+             |   |        |        |  |  +--Porella_squamulifera
+             |   |        |        +--| (100)
+             |   |        |           +--Porella_saccata
+             |   |     +--| (84)
+             |   |     |  +--Porella_fauriei
+             |   |  +--| (85)
+             |   |  |  |  +--Porella_japonica
+             |   |  |  +--| (100)
+             |   |  |     +--Porella_chulii
+             |   +--| (99)
+             |      |                 +--Porella_acutifolia
+             |      |              +--| (100)
+             |      |              |  +--Porella_campylophylla
+             |      |           +--| (99)
+             |      |           |  +--Porella_perrottetiana
+             |      |        +--| (99)
+             |      |        |  |           +--Porella_caespitans
+             |      |        |  |        +--| (58)
+             |      |        |  |        |  +--Porella_subobtusa
+             |      |        |  |     +--| (100)
+             |      |        |  |     |  +--Porella_madagascariensis
+             |      |        |  |  +--| (96)
+             |      |        |  |  |  |  +--Porella_ulophylla
+             |      |        |  |  |  +--| (71)
+             |      |        |  |  |     +--Porella_koreana
+             |      |        |  +--| (82)
+             |      |        |     +--Porella_chinensis
+             |      |     +--| (76)
+             |      |     |  +--Porella_swartziana
+             |      |  +--| (69)
+             |      |  |  |              +--Porella_baueri
+             |      |  |  |           +--| (65)
+             |      |  |  |           |  +--Porella_cordaeana
+             |      |  |  |        +--| (58)
+             |      |  |  |        |  +--Porella_platyphylla
+             |      |  |  |     +--| (92)
+             |      |  |  |     |  +-------------------------------------Porella_platyphylloidea
+             |      |  |  |  +--| (67)
+             |      |  |  |  |  |  +--Porella_navicularis
+             |      |  |  |  |  +--| (73)
+             |      |  |  |  |     +--Porella_chilensis
+             |      |  |  +--| (60)
+             |      |  |     +---Porella_pinnata
+             |      +--| (78)
+             |         |  +--Porella_grandiloba
+             |         +--| (100)
+             |            +--Porella_inaequalis
+          +--| (99)
+          |  |            +--------------------------Lejeunea_japonica
+          |  +------------| (100)
+          |               +------------------Jubula_hutchinsiae
+   +------| (100)
+   |      |    +------------------------------------Aneura_pinguis
+   |      +----| (83)
+   |           +-----------------------------------Pellia_neesiana
++--| (82)
+|  +----------------------Lepidozia_setigera
+|
++--------------Anastrophyllum_michauxii
+|
++--------------Solenostoma_obovatum
+
+
+Consensus tree in newick format: 
+
+(((((Ascidiota_blepharophylla:0.0808522030,(((((Porella_abyssinica:0.0031260972,(Porella_capensis:0.0050425332,Porella_subdentata:0.0069298437)100:0.0007179437)100:0.0105626482,(((((((Porella_arboris-vitae:0.0069257909,((Porella_canariensis:0.0000020416,Porella_obtusata:0.0003612588)53:0.0000029332,Porella_viridissima:0.0172990152)56:0.0150812752)52:0.0019174743,((Porella_gracillima:0.0003986756,Porella_spinulosa:0.0010989740)100:0.0084640665,Porella_stephaniana:0.0101143390)89:0.0034401788)49:0.0034366259,(Porella_roellii:0.0209027374,Porella_vernicosa:0.0122369582)73:0.0013495249)36:0.0001539972,Porella_crawfordii:0.0137788826)21:0.0009619773,(Porella_nitens:0.0085755203,(Porella_amoena:0.0106789090,((Porella_atroviridis:0.0034154913,Porella_elegantula:0.0000028380)38:0.0000028380,(Porella_pulcherrima:0.0068260502,Porella_robusta:0.0137644235)27:0.0000028380)57:0.0016501485)86:0.0017270509)58:0.0021517915)26:0.0004975295,((Porella_brachiata:0.0211000678,Porella_leiboldii:0.0197860029)96:0.0033721599,(Porella_densifolia:0.0067733675,Porella_oblongifolia:0.0048837175)100:0.0112187975)79:0.0027795074)70:0.0031984554,(Porella_brasiliensis:0.0207021649,((Porella_crispata:0.0065819758,Porella_squamulifera:0.0065687441)99:0.0044130243,Porella_saccata:0.0220077620)100:0.0096104925)94:0.0036542916)67:0.0016578674)74:0.0027072987,Porella_fauriei:0.0136123898)84:0.0041067082,(Porella_japonica:0.0098125786,Porella_chulii:0.0000028380)100:0.0201072602)85:0.0034966590,((((((Porella_acutifolia:0.0040154406,Porella_campylophylla:0.0040413671)100:0.0099497470,Porella_perrottetiana:0.0186667452)99:0.0026101049,((((Porella_caespitans:0.0013921804,Porella_subobtusa:0.0012940600)58:0.0017579395,Porella_madagascariensis:0.0049017065)100:0.0046187262,(Porella_ulophylla:0.0239893246,Porella_koreana:0.0034874664)71:0.0000026639)96:0.0027441686,Porella_chinensis:0.0207592585)82:0.0027675569)99:0.0076131579,Porella_swartziana:0.0264145659)76:0.0029663693,(((((Porella_baueri:0.0031059890,Porella_cordaeana:0.0106924375)65:0.0013817360,Porella_platyphylla:0.0095030522)58:0.0007002459,Porella_platyphylloidea:0.4267695395)92:0.0026770955,(Porella_navicularis:0.0108332245,Porella_chilensis:0.0225640180)73:0.0031359931)67:0.0046868092,Porella_pinnata:0.0544774397)60:0.0011382819)69:0.0032155810,(Porella_grandiloba:0.0172564959,Porella_inaequalis:0.0132487230)100:0.0038598463)78:0.0073325859)99:0.0342070919)100:0.0454194050,(Lejeunea_japonica:0.3050288697,Jubula_hutchinsiae:0.2150132667)100:0.1472593000)99:0.0399045238,(Aneura_pinguis:0.4184997255,Pellia_neesiana:0.4109129381)83:0.0615139799)100:0.0841893587,Lepidozia_setigera:0.2624447660)82:0.0216407004,Anastrophyllum_michauxii:0.1679022371,Solenostoma_obovatum:0.1692741084);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 00:01:11 2027
+Total CPU time used: 105.534462 seconds (0h:1m:45s)
+Total wall-clock time used: 107.296123 seconds (0h:1m:47s)
+

@@ -1,0 +1,203 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 14 taxa with 2 partitions and 471 total sites (23.6579% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	14	211	71	45	129	129	COI.fasta
+   2	DNA	8	260	60	26	203	203	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM3u+I+R2:COI.fasta,HKY+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM3u+I+R2        -1142.220    2296.440 + 3.01e-314    2296.852 + 3.23e-314    2316.551 + 1.48e-323
+   2  HKY+G4             -775.594    1557.189 + 3.01e-314    1557.283 + 3.23e-314    1567.871 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM3u+F+I+R2   1.7308  TPM3u{0.184851,2.03599}+F{0.262695,0.225118,0.239336,0.27285}+I{0.540938}+R2{0.385278,0.760105,0.0737834,9.5841}
+   2  HKY+F+G4       0.4069  HKY{3.06922}+F{0.260636,0.285685,0.251829,0.201851}+G4{0.151095}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -1907.4368 (s.e. 95.7303)
+Unconstrained log-likelihood (without tree): -1345.4841
+Number of free parameters (#branches + #model parameters): 39
+Akaike information criterion (AIC) score: 3892.8736
+Corrected Akaike information criterion (AICc) score: 3900.1126
+Bayesian information criterion (BIC) score: 4054.9131
+
+Marginal log-likelihood of the tree: -2072.8343
+Marginal Akaike information criterion (mAIC) score: 4223.6685
+
+Total tree length (sum of branch lengths): 1.4845
+Sum of internal branch lengths: 0.1860 (12.5291% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0021) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Aplysia_punctata' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+            +--Bathylepeta_linseae
+         +--| (67)
+         |  +--Bathylepeta_wadatsumi
+      +--| (46)
+      |  |              +**Cryptolepeta_concentrica
+      |  |           +--| (32)
+      |  |           |  +----------------------------------------------Patelloida_saccharina
+      |  |        +--| (11)
+      |  |        |  +--Iothia_megalodon
+      |  |     +**| (7)
+      |  |     |  |     +--Cryptolepeta_kuragiensis
+      |  |     |  |  +--| (67)
+      |  |     |  |  |  +--Iothia_fulva
+      |  |     |  +--| (28)
+      |  |     |     +--Limalepeta_lima
+      |  |  +--| (21)
+      |  |  |  +--Lepeta_sagamiensis
+      |  +--| (33)
+      |     |  +-----Iothia_emarginuloides
+      |     +--| (58)
+      |        +**Lepeta_caeca
++-----| (79)
+|     +----Bathyacmaea_lactea
+|
++----------Cellana_grata
+|
++-----------------Aplysia_punctata
+
+Tree in newick format:
+
+((((Bathylepeta_linseae:0.0341758165,Bathylepeta_wadatsumi:0.0215300326)67:0.0085033897,(((((Cryptolepeta_concentrica:0.0000026572,Patelloida_saccharina:0.5747977998)32:0.0230740116,Iothia_megalodon:0.0360698471)11:0.0113018069,((Cryptolepeta_kuragiensis:0.0114524195,Iothia_fulva:0.0381851503)67:0.0124901227,Limalepeta_lima:0.0216839970)28:0.0033720429)7:0.0000020944,Lepeta_sagamiensis:0.0352527625)21:0.0135017354,(Iothia_emarginuloides:0.0810862738,Lepeta_caeca:0.0000021197)58:0.0138410478)33:0.0029596584)46:0.0219289685,Bathyacmaea_lactea:0.0720727607)79:0.0750241046,Cellana_grata:0.1439175849,Aplysia_punctata:0.2283134830);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -1907.987027
+Robinson-Foulds distance between ML tree and consensus tree: 8
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+            +--Bathylepeta_linseae
+         +--| (67)
+         |  +--Bathylepeta_wadatsumi
+      +--| (46)
+      |  |        +--Cryptolepeta_concentrica
+      |  |     +--| (40)
+      |  |     |  +--Iothia_megalodon
+      |  |  +--| (19)
+      |  |  |  |        +--Cryptolepeta_kuragiensis
+      |  |  |  |     +--| (67)
+      |  |  |  |     |  +--Iothia_fulva
+      |  |  |  |  +--| (28)
+      |  |  |  |  |  +--Limalepeta_lima
+      |  |  |  +--| (7)
+      |  |  |     +--Lepeta_sagamiensis
+      |  +--| (33)
+      |     |     +------Iothia_emarginuloides
+      |     |  +--| (58)
+      |     |  |  +--Lepeta_caeca
+      |     +--| (25)
+      |        +------------------------------------------------Patelloida_saccharina
++-----| (79)
+|     +-----Bathyacmaea_lactea
+|
++-----------Cellana_grata
+|
++------------------Aplysia_punctata
+
+
+Consensus tree in newick format: 
+
+((((Bathylepeta_linseae:0.0355293583,Bathylepeta_wadatsumi:0.0226102118)67:0.0078604744,(((Cryptolepeta_concentrica:0.0231217935,Iothia_megalodon:0.0373120797)40:0.0132158919,(((Cryptolepeta_kuragiensis:0.0110735143,Iothia_fulva:0.0404583573)67:0.0145297911,Limalepeta_lima:0.0221961354)28:0.0032980689,Lepeta_sagamiensis:0.0365939539)7:0.0000024703)19:0.0136023430,((Iothia_emarginuloides:0.0863054966,Lepeta_caeca:0.0000026642)58:0.0000023540,Patelloida_saccharina:0.5896971116)25:0.0140880532)33:0.0092229751)46:0.0163564613,Bathyacmaea_lactea:0.0736080199)79:0.0790122992,Cellana_grata:0.1458209016,Aplysia_punctata:0.2289395814);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 20:03:28 2026
+Total CPU time used: 7.228036 seconds (0h:0m:7s)
+Total wall-clock time used: 7.409595013 seconds (0h:0m:7s)
+

@@ -1,0 +1,873 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 180 taxa with 4 partitions and 2470 total sites (29.7472% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	46	290	144	65	97	97	12S.fasta
+   2	DNA	117	504	294	137	284	284	16S.fasta
+   3	DNA	166	1344	611	391	838	838	COI.fasta
+   4	DNA	51	332	114	58	247	247	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM2u+F+R2:12S.fasta,TIM+F+R4:16S.fasta,GTR+F+R5:COI.fasta,TN+F+I+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM2u+F+R2        -2295.006    4606.012 + 3.03e-314    4606.525 + 3.23e-314    4635.371 + 1.48e-323
+   2  TIM+F+R4          -5813.825   11653.650 + 3.03e-314   11654.392 + 3.23e-314   11708.543 + 1.48e-323
+   3  GTR+F+R5         -19688.197   39410.393 + 3.03e-314   39410.855 + 3.23e-314   39498.851 + 1.48e-323
+   4  TN+F+I+G4         -1759.030    3534.060 + 3.03e-314    3534.506 + 3.23e-314    3564.501 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM2u+F+R2     0.5717  TPM2u{2.16854,6.21229}+F{0.370153,0.139617,0.167057,0.323172}+R2{0.888938,0.532903,0.111062,4.73863}
+   2  TIM+F+R4       0.5402  TIM{12.6718,1.77399,6.05416}+F{0.35256,0.107757,0.182876,0.356807}+R4{0.621967,0.0678389,0.178069,0.669847,0.147522,2.68571,0.0524414,8.43466}
+   3  GTR+F+R5       1.4332  GTR{2.87366,17.1686,7.46879,1.28386,61.6688}+F{0.295458,0.158997,0.16619,0.379355}+R5{0.613887,0.0110005,0.088078,0.533889,0.0976606,1.62243,0.138931,3.16332,0.0614435,5.66851}
+   4  TN+F+I+G4      0.3185  TN{3.60532,9.05815}+F{0.201317,0.338395,0.27069,0.189598}+I{0.652246}+G4{1.27233}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -29461.4589 (s.e. 1015.1443)
+Unconstrained log-likelihood (without tree): -12105.7170
+Number of free parameters (#branches + #model parameters): 402
+Akaike information criterion (AIC) score: 59726.9179
+Corrected Akaike information criterion (AICc) score: 59883.6726
+Bayesian information criterion (BIC) score: 62063.3312
+
+Marginal log-likelihood of the tree: -32081.9991
+Marginal Akaike information criterion (mAIC) score: 64967.9981
+
+Total tree length (sum of branch lengths): 6.6472
+Sum of internal branch lengths: 1.8507 (27.8413% of tree length)
+
+WARNING: 9 near-zero internal branches (<0.0004) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Plagusia_squamosa' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                    +---Aratus_pisonii
+                                 +--| (100)
+                                 |  +--Aratus_pacificus
+                              +--| (98)
+                              |  |        +--Armases_angustipes
+                              |  |     +--| (99)
+                              |  |     |  +--Armases_miersii
+                              |  |  +--| (89)
+                              |  |  |  +--Armases_occidentale
+                              |  +--| (91)
+                              |     |     +--Armases_cinereum
+                              |     |  +--| (98)
+                              |     |  |  +--Armases_ricordi
+                              |     +**| (72)
+                              |        +--Armases_elegans
+                           +--| (99)
+                           |  |        +--Armases_americanum
+                           |  |     +**| (85)
+                           |  |     |  +--Armases_angustum
+                           |  |  +--| (100)
+                           |  |  |  +--Armases_roberti
+                           |  +--| (100)
+                           |     +--Armases_benedicti
+                        +--| (99)
+                        |  +-----Armases_rubripes
+                     +--| (41)
+                     |  |                                                  +--Bresedium_brevipes
+                     |  |                                               +--| (99)
+                     |  |                                               |  +--Bresedium_eurypleon
+                     |  |                                            +--| (100)
+                     |  |                                            |  +--Sesarmops_impressus
+                     |  |                                         +--| (100)
+                     |  |                                         |  +--Sesarmops_mora
+                     |  |                                      +--| (63)
+                     |  |                                      |  |     +--Manarma_moeschii
+                     |  |                                      |  +-----| (100)
+                     |  |                                      |        +**Pseudosesarma_crassimanum
+                     |  |                                   +--| (88)
+                     |  |                                   |  |     +--Contusarma_bocourti
+                     |  |                                   |  |  +--| (100)
+                     |  |                                   |  |  |  |  +--Pseudosesarma_edwardsii
+                     |  |                                   |  |  |  +--| (100)
+                     |  |                                   |  |  |     +--Pseudosesarma_glabrum
+                     |  |                                   |  +--| (91)
+                     |  |                                   |     |    +--Geosesarma_hagen
+                     |  |                                   |     +----| (100)
+                     |  |                                   |          +--Geosesarma_dennerle
+                     |  |                                +--| (93)
+                     |  |                                |  |           +**Orisarma_dehaani
+                     |  |                                |  |        +--| (96)
+                     |  |                                |  |        |  +----Pseudosesarma_boulengeri
+                     |  |                                |  |     +--| (97)
+                     |  |                                |  |     |  +--Orisarma_neglectum
+                     |  |                                |  |  +--| (97)
+                     |  |                                |  |  |  +--Orisarma_magnum
+                     |  |                                |  +--| (97)
+                     |  |                                |     |     +--Orisarma_intermedium
+                     |  |                                |     |  +--| (100)
+                     |  |                                |     |  |  +--Orisarma_sinense
+                     |  |                                |     +--| (100)
+                     |  |                                |        +--Orisarma_patshuni
+                     |  |                             +--| (93)
+                     |  |                             |  +---Sesarmops_atrorubens
+                     |  |                          +--| (86)
+                     |  |                          |  +--Chiromantes_haematocheir
+                     |  |                       +--| (64)
+                     |  |                       |  +------Karstarma_boholano
+                     |  |                    +--| (67)
+                     |  |                    |  +---Sinosesarma_tangi
+                     |  |                 +--| (61)
+                     |  |                 |  |     +--Guinearma_alberti
+                     |  |                 |  |  +--| (100)
+                     |  |                 |  |  |  |  +--Guinearma_huzardi
+                     |  |                 |  |  |  +--| (100)
+                     |  |                 |  |  |     +--Guinearma_kamermani
+                     |  |                 |  +--| (97)
+                     |  |                 |     +----Metagrapsus_curvatus
+                     |  |              +--| (61)
+                     |  |              |  |  +--Danarma_eurymerus
+                     |  |              |  +--| (100)
+                     |  |              |     +--Danarma_leptomerus
+                     |  |           +--| (65)
+                     |  |           |  +------Metasesarma_obesum
+                     |  |        +--| (35)
+                     |  |        |  |                    +**Leptarma_gazi
+                     |  |        |  |                 +--| (44)
+                     |  |        |  |                 |  |     +**Leptarma_bertrandi
+                     |  |        |  |                 |  |  +--| (100)
+                     |  |        |  |                 |  |  |  +**Leptarma_lenzii
+                     |  |        |  |                 |  +--| (47)
+                     |  |        |  |                 |     +--Leptarma_dispersum
+                     |  |        |  |              +--| (45)
+                     |  |        |  |              |  |           +--Leptarma_gecko
+                     |  |        |  |              |  |        +--| (100)
+                     |  |        |  |              |  |        |  +--Leptarma_tarantula
+                     |  |        |  |              |  |     +**| (88)
+                     |  |        |  |              |  |     |  +--Leptarma_gracilipes
+                     |  |        |  |              |  |  +**| (85)
+                     |  |        |  |              |  |  |  |  +**Leptarma_kui
+                     |  |        |  |              |  |  |  +--| (99)
+                     |  |        |  |              |  |  |     |  +**Leptarma_parvulum
+                     |  |        |  |              |  |  |     +**| (99)
+                     |  |        |  |              |  |  |        +**Leptarma_purpureum
+                     |  |        |  |              |  +--| (79)
+                     |  |        |  |              |     +--Leptarma_macaco
+                     |  |        |  |           +--| (100)
+                     |  |        |  |           |  +**Leptarma_leptosoma
+                     |  |        |  |        +--| (100)
+                     |  |        |  |        |  |     +**Leptarma_liho
+                     |  |        |  |        |  |  +--| (88)
+                     |  |        |  |        |  |  |  |        +--Leptarma_aurifrons
+                     |  |        |  |        |  |  |  |     +--| (100)
+                     |  |        |  |        |  |  |  |     |  +--Leptarma_schubarti
+                     |  |        |  |        |  |  |  |  +--| (99)
+                     |  |        |  |        |  |  |  |  |  +--Leptarma_reunionense
+                     |  |        |  |        |  |  |  +--| (71)
+                     |  |        |  |        |  |  |     |  +--Leptarma_moluccense
+                     |  |        |  |        |  |  |     +--| (98)
+                     |  |        |  |        |  |  |        +--Leptarma_paucitorum
+                     |  |        |  |        |  +--| (99)
+                     |  |        |  |        |     +--Leptarma_obliquifrons
+                     |  |        |  |     +--| (49)
+                     |  |        |  |     |  |     +**Stelgistra_stormi
+                     |  |        |  |     |  +-----| (92)
+                     |  |        |  |     |        +--Geosesarma_celebense
+                     |  |        |  |  +--| (86)
+                     |  |        |  |  |  |                                 +--Parasesarma_affine
+                     |  |        |  |  |  |                              +--| (94)
+                     |  |        |  |  |  |                              |  +--Parasesarma_bidens
+                     |  |        |  |  |  |                          +---| (100)
+                     |  |        |  |  |  |                          |   +--Parasesarma_plicatum
+                     |  |        |  |  |  |                       +**| (50)
+                     |  |        |  |  |  |                       |  +--Parasesarma_tuerkayi
+                     |  |        |  |  |  |                    +--| (100)
+                     |  |        |  |  |  |                    |  |                 +--Parasesarma_eumolpe
+                     |  |        |  |  |  |                    |  |              +--| (87)
+                     |  |        |  |  |  |                    |  |              |  +--Parasesarma_peninsulare
+                     |  |        |  |  |  |                    |  |           +--| (87)
+                     |  |        |  |  |  |                    |  |           |  +--Parasesarma_messa
+                     |  |        |  |  |  |                    |  |        +--| (100)
+                     |  |        |  |  |  |                    |  |        |  +--Parasesarma_indiarum
+                     |  |        |  |  |  |                    |  |     +--| (100)
+                     |  |        |  |  |  |                    |  |     |  |     +--Parasesarma_samawati
+                     |  |        |  |  |  |                    |  |     |  |  +--| (100)
+                     |  |        |  |  |  |                    |  |     |  |  |  +--Parasesarma_lividum
+                     |  |        |  |  |  |                    |  |     |  +--| (100)
+                     |  |        |  |  |  |                    |  |     |     +----Parasesarma_austrawati
+                     |  |        |  |  |  |                    |  |  +--| (96)
+                     |  |        |  |  |  |                    |  |  |  |           +--Parasesarma_guttatum
+                     |  |        |  |  |  |                    |  |  |  |        +--| (100)
+                     |  |        |  |  |  |                    |  |  |  |        |  +**Parasesarma_capensis
+                     |  |        |  |  |  |                    |  |  |  |     +--| (100)
+                     |  |        |  |  |  |                    |  |  |  |     |  +--Parasesarma_bengalense
+                     |  |        |  |  |  |                    |  |  |  |  +--| (100)
+                     |  |        |  |  |  |                    |  |  |  |  |  |        +--Parasesarma_cricotum
+                     |  |        |  |  |  |                    |  |  |  |  |  |     +--| (100)
+                     |  |        |  |  |  |                    |  |  |  |  |  |     |  |  +--Parasesarma_chiahsiang
+                     |  |        |  |  |  |                    |  |  |  |  |  |     |  +--| (100)
+                     |  |        |  |  |  |                    |  |  |  |  |  |     |     +--Parasesarma_continentale
+                     |  |        |  |  |  |                    |  |  |  |  |  |  +--| (100)
+                     |  |        |  |  |  |                    |  |  |  |  |  |  |  +--Parasesarma_sanguimanus
+                     |  |        |  |  |  |                    |  |  |  |  |  +--| (98)
+                     |  |        |  |  |  |                    |  |  |  |  |     +--Parasesarma_insulare
+                     |  |        |  |  |  |                    |  |  |  +--| (96)
+                     |  |        |  |  |  |                    |  |  |     |  +--Parasesarma_brevicristatum
+                     |  |        |  |  |  |                    |  |  |     +--| (100)
+                     |  |        |  |  |  |                    |  |  |        +**Parasesarma_darwinense
+                     |  |        |  |  |  |                    |  +--| (95)
+                     |  |        |  |  |  |                    |     |  +--Parasesarma_longicristatum
+                     |  |        |  |  |  |                    |     +--| (100)
+                     |  |        |  |  |  |                    |        +--Parasesarma_semperi
+                     |  |        |  |  |  |                 +--| (78)
+                     |  |        |  |  |  |                 |  |        +----Parasesarma_dumacense
+                     |  |        |  |  |  |                 |  |     +--| (93)
+                     |  |        |  |  |  |                 |  |     |  +--Parasesarma_holthuisi
+                     |  |        |  |  |  |                 |  |  +--| (91)
+                     |  |        |  |  |  |                 |  |  |  |  +---Nanosesarma_batavicum
+                     |  |        |  |  |  |                 |  |  |  +--| (96)
+                     |  |        |  |  |  |                 |  |  |     |  +--Parasesarma_batavianum
+                     |  |        |  |  |  |                 |  |  |     +--| (100)
+                     |  |        |  |  |  |                 |  |  |        +--Parasesarma_luomi
+                     |  |        |  |  |  |                 |  +--| (85)
+                     |  |        |  |  |  |                 |     +--Parasesarma_lanchesteri
+                     |  |        |  |  |  |              +--| (73)
+                     |  |        |  |  |  |              |  |  +---Parasesarma_hartogi
+                     |  |        |  |  |  |              |  +--| (82)
+                     |  |        |  |  |  |              |     +-----Parasesarma_maipoense
+                     |  |        |  |  |  |           +--| (65)
+                     |  |        |  |  |  |           |  +-----Parasesarma_persicum
+                     |  |        |  |  |  |        +--| (77)
+                     |  |        |  |  |  |        |  |  +--Parasesarma_melissa
+                     |  |        |  |  |  |        |  +--| (93)
+                     |  |        |  |  |  |        |     +---Parasesarma_onychophorum
+                     |  |        |  |  |  |     +--| (55)
+                     |  |        |  |  |  |     |  |          +**Parasesarma_corallicum
+                     |  |        |  |  |  |     |  |     +----| (100)
+                     |  |        |  |  |  |     |  |     |    +**Parasesarma_sigillatum
+                     |  |        |  |  |  |     |  |  +--| (75)
+                     |  |        |  |  |  |     |  |  |  +---Parasesarma_raouli
+                     |  |        |  |  |  |     |  +--| (65)
+                     |  |        |  |  |  |     |     +---Parasesarma_prashadi
+                     |  |        |  |  |  |  +--| (72)
+                     |  |        |  |  |  |  |  |        +------Parasesarma_catenatum
+                     |  |        |  |  |  |  |  |     +--| (98)
+                     |  |        |  |  |  |  |  |     |  |        +--Nanosesarma_minutum
+                     |  |        |  |  |  |  |  |     |  |     +--| (100)
+                     |  |        |  |  |  |  |  |     |  |     |  +--Nanosesarma_andersoni
+                     |  |        |  |  |  |  |  |     |  |  +--| (100)
+                     |  |        |  |  |  |  |  |     |  |  |  +--Nanosesarma_jousseaumei
+                     |  |        |  |  |  |  |  |     |  +--| (100)
+                     |  |        |  |  |  |  |  |     |     +--Nanosesarma_pontianacense
+                     |  |        |  |  |  |  |  |  +--| (87)
+                     |  |        |  |  |  |  |  |  |  |     +--Parasesarma_anambas
+                     |  |        |  |  |  |  |  |  |  |  +--| (99)
+                     |  |        |  |  |  |  |  |  |  |  |  +--Parasesarma_gemmatum
+                     |  |        |  |  |  |  |  |  |  +--| (100)
+                     |  |        |  |  |  |  |  |  |     +--Parasesarma_rahayuae
+                     |  |        |  |  |  |  |  +--| (71)
+                     |  |        |  |  |  |  |     |  +--Parasesarma_pictum
+                     |  |        |  |  |  |  |     +--| (100)
+                     |  |        |  |  |  |  |        +--Parasesarma_tripectinis
+                     |  |        |  |  |  +--| (92)
+                     |  |        |  |  |     |        +**Selatium_brockii
+                     |  |        |  |  |     |     +--| (100)
+                     |  |        |  |  |     |     |  +**Parasesarma_asperum
+                     |  |        |  |  |     |  +--| (93)
+                     |  |        |  |  |     |  |  |   +--Parasesarma_calypso
+                     |  |        |  |  |     |  |  +---| (100)
+                     |  |        |  |  |     |  |      |  +**Parasesarma_ellenae
+                     |  |        |  |  |     |  |      +--| (100)
+                     |  |        |  |  |     |  |         +--Parasesarma_kuekenthali
+                     |  |        |  |  |     +--| (76)
+                     |  |        |  |  |        |  +--Parasesarma_charis
+                     |  |        |  |  |        +--| (100)
+                     |  |        |  |  |           +--Parasesarma_lepidum
+                     |  |        |  +**| (29)
+                     |  |        |     +---Geosesarma_leprosum
+                     |  |     +--| (32)
+                     |  |     |  |              +--Clistocoeloma_merguiense
+                     |  |     |  |           +--| (100)
+                     |  |     |  |           |  +**Clistocoeloma_sinense
+                     |  |     |  |        +--| (100)
+                     |  |     |  |        |  +--Clistocoeloma_villosum
+                     |  |     |  |     +--| (83)
+                     |  |     |  |     |  |        +----Neosesarma_gemmiferum
+                     |  |     |  |     |  |     +--| (100)
+                     |  |     |  |     |  |     |  +---Neosesarma_rectipectinatum
+                     |  |     |  |     |  |  +**| (73)
+                     |  |     |  |     |  |  |  |     +--Lithoselatium_kusu
+                     |  |     |  |     |  |  |  +-----| (100)
+                     |  |     |  |     |  |  |        +**Lithoselatium_pulchrum
+                     |  |     |  |     |  +--| (86)
+                     |  |     |  |     |     +--Selatium_elongatum
+                     |  |     |  |  +--| (94)
+                     |  |     |  |  |  |           +**Episesarma_mederi
+                     |  |     |  |  |  |        +--| (97)
+                     |  |     |  |  |  |        |  +**Episesarma_chentongense
+                     |  |     |  |  |  |     +--| (93)
+                     |  |     |  |  |  |     |  +--Episesarma_singaporense
+                     |  |     |  |  |  |  +--| (97)
+                     |  |     |  |  |  |  |  |  +--Episesarma_palawanense
+                     |  |     |  |  |  |  |  +--| (94)
+                     |  |     |  |  |  |  |     +---Episesarma_lafondii
+                     |  |     |  |  |  +--| (96)
+                     |  |     |  |  |     |  +---Episesarma_versicolor
+                     |  |     |  |  |     +--| (98)
+                     |  |     |  |  |        +--Muradium_tetragonum
+                     |  |     |  +--| (32)
+                     |  |     |     |                       +--Metopaulias_depressus
+                     |  |     |     |                    +--| (84)
+                     |  |     |     |                    |  |  +--Sesarma_cookei
+                     |  |     |     |                    |  +--| (100)
+                     |  |     |     |                    |     |  +--Sesarma_ayatum
+                     |  |     |     |                    |     +--| (100)
+                     |  |     |     |                    |        +--Sesarma_bidentatum
+                     |  |     |     |                 +--| (65)
+                     |  |     |     |                 |  +--Sesarma_verleyi
+                     |  |     |     |              +--| (54)
+                     |  |     |     |              |  +--Sesarma_dolphinum
+                     |  |     |     |           +--| (44)
+                     |  |     |     |           |  |  +--Sesarma_fossarum
+                     |  |     |     |           |  +--| (49)
+                     |  |     |     |           |     +--Sesarma_jarvisi
+                     |  |     |     |        +--| (100)
+                     |  |     |     |        |  |  +--Sesarma_meridies
+                     |  |     |     |        |  +--| (100)
+                     |  |     |     |        |     +--Sesarma_windsor
+                     |  |     |     |     +--| (98)
+                     |  |     |     |     |  |        +--Sesarma_reticulatum
+                     |  |     |     |     |  |     +--| (96)
+                     |  |     |     |     |  |     |  +--Sesarma_schubarti
+                     |  |     |     |     |  |  +--| (99)
+                     |  |     |     |     |  |  |  +--Sesarma_curacaoense
+                     |  |     |     |     |  +--| (100)
+                     |  |     |     |     |     +--Sesarma_rhizophorae
+                     |  |     |     |  +--| (100)
+                     |  |     |     |  |  |        +--Sesarma_aequatoriale
+                     |  |     |     |  |  |     +**| (59)
+                     |  |     |     |  |  |     |  +--Sesarma_crassipes
+                     |  |     |     |  |  |  +--| (61)
+                     |  |     |     |  |  |  |  +--Sesarma_rubinofforum
+                     |  |     |     |  |  +--| (60)
+                     |  |     |     |  |     +--Sesarma_sulcatum
+                     |  |     |     +--| (96)
+                     |  |     |        +--Sesarma_rectum
+                     |  |  +--| (31)
+                     |  |  |  |                 +**Neosarmatium_africanum
+                     |  |  |  |              +--| (100)
+                     |  |  |  |              |  +--Neosarmatium_meinerti
+                     |  |  |  |           +--| (99)
+                     |  |  |  |           |  +--Neosarmatium_asiaticum
+                     |  |  |  |        +--| (69)
+                     |  |  |  |        |  +--Neosarmatium_rotundifrons
+                     |  |  |  |     +--| (100)
+                     |  |  |  |     |  +--Neosarmatium_fourmanoiri
+                     |  |  |  |  +--| (100)
+                     |  |  |  |  |  |  +---Neosarmatium_smithi
+                     |  |  |  |  |  +--| (99)
+                     |  |  |  |  |     |  +--Neosarmatium_indicum
+                     |  |  |  |  |     +--| (100)
+                     |  |  |  |  |        +----------Neosarmatium_malabaricum
+                     |  |  |  +--| (42)
+                     |  |  |     |  +---Tiomanium_indicum
+                     |  |  |     +--| (55)
+                     |  |  |        +-------Haberma_tingkok
+                     |  +--| (33)
+                     |     |        +--Sarmatium_crassum
+                     |     |     +--| (96)
+                     |     |     |  +--Sarmatium_striaticarpus
+                     |     |  +--| (99)
+                     |     |  |  +---Sarmatium_germaini
+                     |     +--| (75)
+                     |        +-----------Shinobium_trapezoideum
+                  +--| (21)
+                  |  +------Fasciarma_fasciatum
+               +--| (30)
+               |  +-----Sesarmops_mindanaoensis
+          +----| (100)
+          |    |     +--Cristarma_eulimene
+          |    |  +--| (100)
+          |    |  |  +--Cristarma_ortmanni
+          |    +--| (93)
+          |       +------Eneosesarma_azizi
+       +--| (69)
+       |  |   +----Sesarmoides_borneensis
+       |  +---| (99)
+       |      +-----Sesarmoides_longipes
+    +--| (68)
+    |  |      +--------------Hemigrapsus_sanguineus
+    |  +------| (100)
+    |         +-----------------------Macrophthalmus_milloti
++---| (69)
+|   |  +-------Gecarcoidea_lalandii
+|   +--| (69)
+|      +-----------------------------------------------------Cardisoma_carnifex
+|
++------------------------Dotilla_myctiroides
+|
++----------------Plagusia_squamosa
+
+Tree in newick format:
+
+((((((((((((Aratus_pisonii:0.0421595457,Aratus_pacificus:0.0116576471)100:0.0207151841,(((Armases_angustipes:0.0244208336,Armases_miersii:0.0278419086)99:0.0074560200,Armases_occidentale:0.0097173203)89:0.0064724249,((Armases_cinereum:0.0108091710,Armases_ricordi:0.0256438520)98:0.0037131895,Armases_elegans:0.0078925883)72:0.0000029384)91:0.0054474677)98:0.0114202132,(((Armases_americanum:0.0069335692,Armases_angustum:0.0043134418)85:0.0000024349,Armases_roberti:0.0315383784)100:0.0281741201,Armases_benedicti:0.0310276607)100:0.0147401893)99:0.0054553418,Armases_rubripes:0.0596539803)99:0.0121366928,(((((((((((((((((Bresedium_brevipes:0.0154100718,Bresedium_eurypleon:0.0070891046)99:0.0035620549,Sesarmops_impressus:0.0124948188)100:0.0170403705,Sesarmops_mora:0.0205332313)100:0.0138509652,(Manarma_moeschii:0.0020224128,Pseudosesarma_crassimanum:0.0000020706)100:0.0522848427)63:0.0011044253,((Contusarma_bocourti:0.0328208663,(Pseudosesarma_edwardsii:0.0141723727,Pseudosesarma_glabrum:0.0064764238)100:0.0106938107)100:0.0066261019,(Geosesarma_hagen:0.0159112306,Geosesarma_dennerle:0.0112394174)100:0.0496521420)91:0.0085875254)88:0.0017543831,((((Orisarma_dehaani:0.0000022709,Pseudosesarma_boulengeri:0.0500154766)96:0.0025746944,Orisarma_neglectum:0.0046137346)97:0.0034227222,Orisarma_magnum:0.0007942846)97:0.0182866274,((Orisarma_intermedium:0.0006737343,Orisarma_sinense:0.0015199191)100:0.0095267115,Orisarma_patshuni:0.0167458705)100:0.0054337286)97:0.0107136667)93:0.0050526945,Sesarmops_atrorubens:0.0370930834)93:0.0059247254,Chiromantes_haematocheir:0.0250100865)86:0.0028779506,Karstarma_boholano:0.0630497726)64:0.0027237527,Sinosesarma_tangi:0.0355174566)67:0.0036464104,((Guinearma_alberti:0.0130168857,(Guinearma_huzardi:0.0149115948,Guinearma_kamermani:0.0177589322)100:0.0061066862)100:0.0219576130,Metagrapsus_curvatus:0.0456709396)97:0.0095621781)61:0.0014577706,(Danarma_eurymerus:0.0307476844,Danarma_leptomerus:0.0249205975)100:0.0207772935)61:0.0015465858,Metasesarma_obesum:0.0668425451)65:0.0079662431,(((((((Leptarma_gazi:0.0000027857,((Leptarma_bertrandi:0.0000026435,Leptarma_lenzii:0.0000020526)100:0.0068510889,Leptarma_dispersum:0.0049830589)47:0.0083793498)44:0.0030877835,((((Leptarma_gecko:0.0011426706,Leptarma_tarantula:0.0010769776)100:0.0034422601,Leptarma_gracilipes:0.0011777113)88:0.0000023644,(Leptarma_kui:0.0000010102,(Leptarma_parvulum:0.0000010102,Leptarma_purpureum:0.0000010102)99:0.0000010101)99:0.0021132177)85:0.0000026570,Leptarma_macaco:0.0021811528)79:0.0021518824)45:0.0037091903,Leptarma_leptosoma:0.0000026517)100:0.0290374388,((Leptarma_liho:0.0000020108,(((Leptarma_aurifrons:0.0032713659,Leptarma_schubarti:0.0012988259)100:0.0046850994,Leptarma_reunionense:0.0105104626)99:0.0024318889,(Leptarma_moluccense:0.0026091526,Leptarma_paucitorum:0.0019137915)98:0.0068744923)71:0.0033937655)88:0.0087190298,Leptarma_obliquifrons:0.0177250258)99:0.0111998662)100:0.0330865359,(Stelgistra_stormi:0.0000025587,Geosesarma_celebense:0.0088026146)92:0.0558799051)49:0.0009393903,(((((((((((Parasesarma_affine:0.0041039041,Parasesarma_bidens:0.0088955263)94:0.0024371615,Parasesarma_plicatum:0.0052219623)100:0.0352139080,Parasesarma_tuerkayi:0.0289951915)50:0.0000025325,((((((Parasesarma_eumolpe:0.0025446808,Parasesarma_peninsulare:0.0164154179)87:0.0018040717,Parasesarma_messa:0.0009526625)87:0.0036942271,Parasesarma_indiarum:0.0017119203)100:0.0196872069,((Parasesarma_samawati:0.0052916536,Parasesarma_lividum:0.0071468770)100:0.0079123594,Parasesarma_austrawati:0.0511420886)100:0.0083876596)100:0.0025562033,((((Parasesarma_guttatum:0.0017381740,Parasesarma_capensis:0.0000010102)100:0.0086918432,Parasesarma_bengalense:0.0086832360)100:0.0037181702,(((Parasesarma_cricotum:0.0084218537,(Parasesarma_chiahsiang:0.0056965580,Parasesarma_continentale:0.0052595985)100:0.0093892731)100:0.0060361365,Parasesarma_sanguimanus:0.0029932273)100:0.0024734305,Parasesarma_insulare:0.0092471232)98:0.0033216917)100:0.0103487555,(Parasesarma_brevicristatum:0.0078726580,Parasesarma_darwinense:0.0000020027)100:0.0199719542)96:0.0067261823)96:0.0017828697,(Parasesarma_longicristatum:0.0035109672,Parasesarma_semperi:0.0100261867)100:0.0172902242)95:0.0029583946)100:0.0087285750,(((Parasesarma_dumacense:0.0479015190,Parasesarma_holthuisi:0.0229145252)93:0.0081923382,(Nanosesarma_batavicum:0.0378500697,(Parasesarma_batavianum:0.0116683747,Parasesarma_luomi:0.0040657882)100:0.0196203242)96:0.0105340076)91:0.0022028071,Parasesarma_lanchesteri:0.0183912953)85:0.0038875228)78:0.0010315177,(Parasesarma_hartogi:0.0395626105,Parasesarma_maipoense:0.0537650234)82:0.0114056402)73:0.0012468338,Parasesarma_persicum:0.0552966199)65:0.0012061011,(Parasesarma_melissa:0.0306732763,Parasesarma_onychophorum:0.0357387645)93:0.0042957250)77:0.0038637675,(((Parasesarma_corallicum:0.0000010102,Parasesarma_sigillatum:0.0000010102)100:0.0498024362,Parasesarma_raouli:0.0419443873)75:0.0082620497,Parasesarma_prashadi:0.0355920827)65:0.0043644114)55:0.0031885852,(((Parasesarma_catenatum:0.0659697357,(((Nanosesarma_minutum:0.0295756287,Nanosesarma_andersoni:0.0233158025)100:0.0068290167,Nanosesarma_jousseaumei:0.0199941120)100:0.0323767825,Nanosesarma_pontianacense:0.0183121869)100:0.0112590863)98:0.0051379883,((Parasesarma_anambas:0.0284825134,Parasesarma_gemmatum:0.0228523821)99:0.0032249740,Parasesarma_rahayuae:0.0155131953)100:0.0289173352)87:0.0091476549,(Parasesarma_pictum:0.0270691751,Parasesarma_tripectinis:0.0215690007)100:0.0231148351)71:0.0042862435)72:0.0082822122,(((Selatium_brockii:0.0000022809,Parasesarma_asperum:0.0000010102)100:0.0270368897,(Parasesarma_calypso:0.0031241180,(Parasesarma_ellenae:0.0000028062,Parasesarma_kuekenthali:0.0060150168)100:0.0051470150)100:0.0393424141)93:0.0110802526,(Parasesarma_charis:0.0193930465,Parasesarma_lepidum:0.0272367407)100:0.0245922683)76:0.0106040127)92:0.0094393844)86:0.0066852874,Geosesarma_leprosum:0.0389854524)29:0.0000021290)35:0.0024653821,(((((Clistocoeloma_merguiense:0.0012042915,Clistocoeloma_sinense:0.0000010102)100:0.0260277972,Clistocoeloma_villosum:0.0345753190)100:0.0166416362,(((Neosesarma_gemmiferum:0.0478660171,Neosesarma_rectipectinatum:0.0396519720)100:0.0297483546,(Lithoselatium_kusu:0.0043286207,Lithoselatium_pulchrum:0.0000010102)100:0.0589991520)73:0.0000025750,Selatium_elongatum:0.0313799045)86:0.0089893024)83:0.0018684706,((((Episesarma_mederi:0.0000027198,Episesarma_chentongense:0.0000010102)97:0.0159063662,Episesarma_singaporense:0.0161573845)93:0.0058773139,(Episesarma_palawanense:0.0211919220,Episesarma_lafondii:0.0360681697)94:0.0041134184)97:0.0037920982,(Episesarma_versicolor:0.0358378393,Muradium_tetragonum:0.0331170175)98:0.0093609125)96:0.0101294946)94:0.0204840617,((((((((Metopaulias_depressus:0.0258711957,(Sesarma_cookei:0.0275629818,(Sesarma_ayatum:0.0102378443,Sesarma_bidentatum:0.0140374479)100:0.0026924979)100:0.0049609588)84:0.0094798923,Sesarma_verleyi:0.0175473980)65:0.0034355250,Sesarma_dolphinum:0.0188299413)54:0.0052154085,(Sesarma_fossarum:0.0148153973,Sesarma_jarvisi:0.0243808881)49:0.0010473999)44:0.0037861540,(Sesarma_meridies:0.0081299677,Sesarma_windsor:0.0074415059)100:0.0177427336)100:0.0230513841,(((Sesarma_reticulatum:0.0196692992,Sesarma_schubarti:0.0132759588)96:0.0054198328,Sesarma_curacaoense:0.0142103510)99:0.0042257490,Sesarma_rhizophorae:0.0102728475)100:0.0141592628)98:0.0089075644,(((Sesarma_aequatoriale:0.0078821733,Sesarma_crassipes:0.0189700819)59:0.0000025752,Sesarma_rubinofforum:0.0190944662)61:0.0084232838,Sesarma_sulcatum:0.0175675570)60:0.0105565770)100:0.0074988161,Sesarma_rectum:0.0316289693)96:0.0060585593)32:0.0017268013)32:0.0043151192,((((((Neosarmatium_africanum:0.0000010102,Neosarmatium_meinerti:0.0008847989)100:0.0184322801,Neosarmatium_asiaticum:0.0227335744)99:0.0085907445,Neosarmatium_rotundifrons:0.0220616536)69:0.0023661160,Neosarmatium_fourmanoiri:0.0107347746)100:0.0065695835,(Neosarmatium_smithi:0.0397228870,(Neosarmatium_indicum:0.0215123768,Neosarmatium_malabaricum:0.1017256273)100:0.0165461450)99:0.0062134693)100:0.0161019627,(Tiomanium_indicum:0.0421251011,Haberma_tingkok:0.0717033757)55:0.0113956678)42:0.0057557073)31:0.0019891535,(((Sarmatium_crassum:0.0220463148,Sarmatium_striaticarpus:0.0112656563)96:0.0061176234,Sarmatium_germaini:0.0349586244)99:0.0031792282,Shinobium_trapezoideum:0.1109304821)75:0.0156076819)33:0.0019581981)41:0.0025152941,Fasciarma_fasciatum:0.0678048503)21:0.0016735435,Sesarmops_mindanaoensis:0.0567070433)30:0.0057367165,((Cristarma_eulimene:0.0294226744,Cristarma_ortmanni:0.0219280793)100:0.0325469713,Eneosesarma_azizi:0.0666625057)93:0.0101181541)100:0.0462213383,(Sesarmoides_borneensis:0.0498439302,Sesarmoides_longipes:0.0597029422)99:0.0415379929)69:0.0211877080,(Hemigrapsus_sanguineus:0.1362840415,Macrophthalmus_milloti:0.2109994331)100:0.0670078011)68:0.0084376295,(Gecarcoidea_lalandii:0.0777954218,Cardisoma_carnifex:0.4735200048)69:0.0115554438)69:0.0367218800,Dotilla_myctiroides:0.2219021195,Plagusia_squamosa:0.1509917075);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -29477.793317
+Robinson-Foulds distance between ML tree and consensus tree: 17
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                    +---Aratus_pisonii
+                                 +--| (100)
+                                 |  +--Aratus_pacificus
+                              +--| (98)
+                              |  |        +--Armases_angustipes
+                              |  |     +--| (99)
+                              |  |     |  +--Armases_miersii
+                              |  |  +--| (89)
+                              |  |  |  +--Armases_occidentale
+                              |  +--| (91)
+                              |     |     +--Armases_cinereum
+                              |     |  +--| (98)
+                              |     |  |  +--Armases_ricordi
+                              |     +--| (72)
+                              |        +--Armases_elegans
+                           +--| (99)
+                           |  |        +--Armases_americanum
+                           |  |     +--| (85)
+                           |  |     |  +--Armases_angustum
+                           |  |  +--| (100)
+                           |  |  |  +--Armases_roberti
+                           |  +--| (100)
+                           |     +--Armases_benedicti
+                        +--| (99)
+                        |  +-----Armases_rubripes
+                     +--| (41)
+                     |  |                                         +--Bresedium_brevipes
+                     |  |                                      +--| (99)
+                     |  |                                      |  +--Bresedium_eurypleon
+                     |  |                                   +--| (100)
+                     |  |                                   |  +--Sesarmops_impressus
+                     |  |                                +--| (100)
+                     |  |                                |  +--Sesarmops_mora
+                     |  |                             +--| (63)
+                     |  |                             |  |    +--Manarma_moeschii
+                     |  |                             |  +----| (100)
+                     |  |                             |       +--Pseudosesarma_crassimanum
+                     |  |                          +--| (88)
+                     |  |                          |  |     +--Contusarma_bocourti
+                     |  |                          |  |  +--| (100)
+                     |  |                          |  |  |  |  +--Pseudosesarma_edwardsii
+                     |  |                          |  |  |  +--| (100)
+                     |  |                          |  |  |     +--Pseudosesarma_glabrum
+                     |  |                          |  +--| (91)
+                     |  |                          |     |    +--Geosesarma_hagen
+                     |  |                          |     +----| (100)
+                     |  |                          |          +--Geosesarma_dennerle
+                     |  |                       +--| (93)
+                     |  |                       |  |           +--Orisarma_dehaani
+                     |  |                       |  |        +--| (96)
+                     |  |                       |  |        |  +----Pseudosesarma_boulengeri
+                     |  |                       |  |     +--| (97)
+                     |  |                       |  |     |  +--Orisarma_neglectum
+                     |  |                       |  |  +--| (97)
+                     |  |                       |  |  |  +--Orisarma_magnum
+                     |  |                       |  +--| (97)
+                     |  |                       |     |     +--Orisarma_intermedium
+                     |  |                       |     |  +--| (100)
+                     |  |                       |     |  |  +--Orisarma_sinense
+                     |  |                       |     +--| (100)
+                     |  |                       |        +--Orisarma_patshuni
+                     |  |                    +--| (93)
+                     |  |                    |  +---Sesarmops_atrorubens
+                     |  |                 +--| (86)
+                     |  |                 |  +--Chiromantes_haematocheir
+                     |  |              +--| (64)
+                     |  |              |  +------Karstarma_boholano
+                     |  |           +--| (67)
+                     |  |           |  +---Sinosesarma_tangi
+                     |  |        +--| (61)
+                     |  |        |  |     +--Guinearma_alberti
+                     |  |        |  |  +--| (100)
+                     |  |        |  |  |  |  +--Guinearma_huzardi
+                     |  |        |  |  |  +--| (100)
+                     |  |        |  |  |     +--Guinearma_kamermani
+                     |  |        |  +--| (97)
+                     |  |        |     +----Metagrapsus_curvatus
+                     |  |     +--| (61)
+                     |  |     |  |  +--Danarma_eurymerus
+                     |  |     |  +--| (100)
+                     |  |     |     +--Danarma_leptomerus
+                     |  |  +--| (65)
+                     |  |  |  +------Metasesarma_obesum
+                     |  +--| (33)
+                     |     |                 +--Clistocoeloma_merguiense
+                     |     |              +--| (100)
+                     |     |              |  +--Clistocoeloma_sinense
+                     |     |           +--| (100)
+                     |     |           |  +--Clistocoeloma_villosum
+                     |     |        +--| (83)
+                     |     |        |  |        +----Neosesarma_gemmiferum
+                     |     |        |  |     +--| (100)
+                     |     |        |  |     |  +---Neosesarma_rectipectinatum
+                     |     |        |  |  +--| (73)
+                     |     |        |  |  |  |     +--Lithoselatium_kusu
+                     |     |        |  |  |  +-----| (100)
+                     |     |        |  |  |        +--Lithoselatium_pulchrum
+                     |     |        |  +--| (86)
+                     |     |        |     +--Selatium_elongatum
+                     |     |     +--| (94)
+                     |     |     |  |           +--Episesarma_mederi
+                     |     |     |  |        +--| (97)
+                     |     |     |  |        |  +--Episesarma_chentongense
+                     |     |     |  |     +--| (93)
+                     |     |     |  |     |  +--Episesarma_singaporense
+                     |     |     |  |  +--| (97)
+                     |     |     |  |  |  |  +--Episesarma_palawanense
+                     |     |     |  |  |  +--| (94)
+                     |     |     |  |  |     +---Episesarma_lafondii
+                     |     |     |  +--| (96)
+                     |     |     |     |  +---Episesarma_versicolor
+                     |     |     |     +--| (98)
+                     |     |     |        +--Muradium_tetragonum
+                     |     |  +--| (32)
+                     |     |  |  |                       +--Metopaulias_depressus
+                     |     |  |  |                    +--| (84)
+                     |     |  |  |                    |  |  +--Sesarma_cookei
+                     |     |  |  |                    |  +--| (100)
+                     |     |  |  |                    |     |  +--Sesarma_ayatum
+                     |     |  |  |                    |     +--| (100)
+                     |     |  |  |                    |        +--Sesarma_bidentatum
+                     |     |  |  |                 +--| (65)
+                     |     |  |  |                 |  +--Sesarma_verleyi
+                     |     |  |  |              +--| (54)
+                     |     |  |  |              |  +--Sesarma_dolphinum
+                     |     |  |  |           +--| (44)
+                     |     |  |  |           |  |  +--Sesarma_fossarum
+                     |     |  |  |           |  +--| (49)
+                     |     |  |  |           |     +--Sesarma_jarvisi
+                     |     |  |  |        +--| (100)
+                     |     |  |  |        |  |  +--Sesarma_meridies
+                     |     |  |  |        |  +--| (100)
+                     |     |  |  |        |     +--Sesarma_windsor
+                     |     |  |  |     +--| (98)
+                     |     |  |  |     |  |        +--Sesarma_reticulatum
+                     |     |  |  |     |  |     +--| (96)
+                     |     |  |  |     |  |     |  +--Sesarma_schubarti
+                     |     |  |  |     |  |  +--| (99)
+                     |     |  |  |     |  |  |  +--Sesarma_curacaoense
+                     |     |  |  |     |  +--| (100)
+                     |     |  |  |     |     +--Sesarma_rhizophorae
+                     |     |  |  |  +--| (100)
+                     |     |  |  |  |  |        +--Sesarma_aequatoriale
+                     |     |  |  |  |  |     +--| (59)
+                     |     |  |  |  |  |     |  +--Sesarma_crassipes
+                     |     |  |  |  |  |  +--| (61)
+                     |     |  |  |  |  |  |  +--Sesarma_rubinofforum
+                     |     |  |  |  |  +--| (60)
+                     |     |  |  |  |     +--Sesarma_sulcatum
+                     |     |  |  +--| (96)
+                     |     |  |     +--Sesarma_rectum
+                     |     +--| (1)
+                     |     |  |                    +--Leptarma_gazi
+                     |     |  |                 +--| (36)
+                     |     |  |                 |  |           +--Leptarma_gecko
+                     |     |  |                 |  |        +--| (100)
+                     |     |  |                 |  |        |  +--Leptarma_tarantula
+                     |     |  |                 |  |     +--| (88)
+                     |     |  |                 |  |     |  +--Leptarma_gracilipes
+                     |     |  |                 |  |  +--| (85)
+                     |     |  |                 |  |  |  |  +--Leptarma_kui
+                     |     |  |                 |  |  |  +--| (99)
+                     |     |  |                 |  |  |     |  +--Leptarma_parvulum
+                     |     |  |                 |  |  |     +--| (99)
+                     |     |  |                 |  |  |        +--Leptarma_purpureum
+                     |     |  |                 |  +--| (79)
+                     |     |  |                 |     +--Leptarma_macaco
+                     |     |  |              +--| (53)
+                     |     |  |              |  +--Leptarma_leptosoma
+                     |     |  |           +--| (53)
+                     |     |  |           |  +--Leptarma_dispersum
+                     |     |  |        +--| (100)
+                     |     |  |        |  |  +--Leptarma_bertrandi
+                     |     |  |        |  +--| (100)
+                     |     |  |        |     +--Leptarma_lenzii
+                     |     |  |     +--| (100)
+                     |     |  |     |  |     +--Leptarma_liho
+                     |     |  |     |  |  +--| (88)
+                     |     |  |     |  |  |  |        +--Leptarma_aurifrons
+                     |     |  |     |  |  |  |     +--| (100)
+                     |     |  |     |  |  |  |     |  +--Leptarma_schubarti
+                     |     |  |     |  |  |  |  +--| (99)
+                     |     |  |     |  |  |  |  |  +--Leptarma_reunionense
+                     |     |  |     |  |  |  +--| (71)
+                     |     |  |     |  |  |     |  +--Leptarma_moluccense
+                     |     |  |     |  |  |     +--| (98)
+                     |     |  |     |  |  |        +--Leptarma_paucitorum
+                     |     |  |     |  +--| (99)
+                     |     |  |     |     +--Leptarma_obliquifrons
+                     |     |  |  +--| (49)
+                     |     |  |  |  |     +--Stelgistra_stormi
+                     |     |  |  |  +-----| (92)
+                     |     |  |  |        +--Geosesarma_celebense
+                     |     |  +--| (86)
+                     |     |     |                                 +--Parasesarma_affine
+                     |     |     |                              +--| (94)
+                     |     |     |                              |  +--Parasesarma_bidens
+                     |     |     |                          +---| (100)
+                     |     |     |                          |   +--Parasesarma_plicatum
+                     |     |     |                       +--| (50)
+                     |     |     |                       |  +--Parasesarma_tuerkayi
+                     |     |     |                    +--| (100)
+                     |     |     |                    |  |                 +--Parasesarma_eumolpe
+                     |     |     |                    |  |              +--| (87)
+                     |     |     |                    |  |              |  +--Parasesarma_peninsulare
+                     |     |     |                    |  |           +--| (87)
+                     |     |     |                    |  |           |  +--Parasesarma_messa
+                     |     |     |                    |  |        +--| (100)
+                     |     |     |                    |  |        |  +--Parasesarma_indiarum
+                     |     |     |                    |  |     +--| (100)
+                     |     |     |                    |  |     |  |     +--Parasesarma_samawati
+                     |     |     |                    |  |     |  |  +--| (100)
+                     |     |     |                    |  |     |  |  |  +--Parasesarma_lividum
+                     |     |     |                    |  |     |  +--| (100)
+                     |     |     |                    |  |     |     +----Parasesarma_austrawati
+                     |     |     |                    |  |  +--| (96)
+                     |     |     |                    |  |  |  |           +--Parasesarma_guttatum
+                     |     |     |                    |  |  |  |        +--| (100)
+                     |     |     |                    |  |  |  |        |  +--Parasesarma_capensis
+                     |     |     |                    |  |  |  |     +--| (100)
+                     |     |     |                    |  |  |  |     |  +--Parasesarma_bengalense
+                     |     |     |                    |  |  |  |  +--| (100)
+                     |     |     |                    |  |  |  |  |  |        +--Parasesarma_cricotum
+                     |     |     |                    |  |  |  |  |  |     +--| (100)
+                     |     |     |                    |  |  |  |  |  |     |  |  +--Parasesarma_chiahsiang
+                     |     |     |                    |  |  |  |  |  |     |  +--| (100)
+                     |     |     |                    |  |  |  |  |  |     |     +--Parasesarma_continentale
+                     |     |     |                    |  |  |  |  |  |  +--| (100)
+                     |     |     |                    |  |  |  |  |  |  |  +--Parasesarma_sanguimanus
+                     |     |     |                    |  |  |  |  |  +--| (98)
+                     |     |     |                    |  |  |  |  |     +--Parasesarma_insulare
+                     |     |     |                    |  |  |  +--| (96)
+                     |     |     |                    |  |  |     |  +--Parasesarma_brevicristatum
+                     |     |     |                    |  |  |     +--| (100)
+                     |     |     |                    |  |  |        +--Parasesarma_darwinense
+                     |     |     |                    |  +--| (95)
+                     |     |     |                    |     |  +--Parasesarma_longicristatum
+                     |     |     |                    |     +--| (100)
+                     |     |     |                    |        +--Parasesarma_semperi
+                     |     |     |                 +--| (78)
+                     |     |     |                 |  |        +----Parasesarma_dumacense
+                     |     |     |                 |  |     +--| (93)
+                     |     |     |                 |  |     |  +--Parasesarma_holthuisi
+                     |     |     |                 |  |  +--| (91)
+                     |     |     |                 |  |  |  |  +---Nanosesarma_batavicum
+                     |     |     |                 |  |  |  +--| (96)
+                     |     |     |                 |  |  |     |  +--Parasesarma_batavianum
+                     |     |     |                 |  |  |     +--| (100)
+                     |     |     |                 |  |  |        +--Parasesarma_luomi
+                     |     |     |                 |  +--| (85)
+                     |     |     |                 |     +--Parasesarma_lanchesteri
+                     |     |     |              +--| (73)
+                     |     |     |              |  |  +---Parasesarma_hartogi
+                     |     |     |              |  +--| (82)
+                     |     |     |              |     +-----Parasesarma_maipoense
+                     |     |     |           +--| (65)
+                     |     |     |           |  +-----Parasesarma_persicum
+                     |     |     |        +--| (77)
+                     |     |     |        |  |  +--Parasesarma_melissa
+                     |     |     |        |  +--| (93)
+                     |     |     |        |     +---Parasesarma_onychophorum
+                     |     |     |     +--| (55)
+                     |     |     |     |  |          +--Parasesarma_corallicum
+                     |     |     |     |  |     +----| (100)
+                     |     |     |     |  |     |    +--Parasesarma_sigillatum
+                     |     |     |     |  |  +--| (75)
+                     |     |     |     |  |  |  +---Parasesarma_raouli
+                     |     |     |     |  +--| (65)
+                     |     |     |     |     +---Parasesarma_prashadi
+                     |     |     |  +--| (72)
+                     |     |     |  |  |        +------Parasesarma_catenatum
+                     |     |     |  |  |     +--| (98)
+                     |     |     |  |  |     |  |        +--Nanosesarma_minutum
+                     |     |     |  |  |     |  |     +--| (100)
+                     |     |     |  |  |     |  |     |  +--Nanosesarma_andersoni
+                     |     |     |  |  |     |  |  +--| (100)
+                     |     |     |  |  |     |  |  |  +--Nanosesarma_jousseaumei
+                     |     |     |  |  |     |  +--| (100)
+                     |     |     |  |  |     |     +--Nanosesarma_pontianacense
+                     |     |     |  |  |  +--| (87)
+                     |     |     |  |  |  |  |     +--Parasesarma_anambas
+                     |     |     |  |  |  |  |  +--| (99)
+                     |     |     |  |  |  |  |  |  +--Parasesarma_gemmatum
+                     |     |     |  |  |  |  +--| (100)
+                     |     |     |  |  |  |     +--Parasesarma_rahayuae
+                     |     |     |  |  +--| (71)
+                     |     |     |  |     |  +--Parasesarma_pictum
+                     |     |     |  |     +--| (100)
+                     |     |     |  |        +--Parasesarma_tripectinis
+                     |     |     +--| (92)
+                     |     |        |        +--Selatium_brockii
+                     |     |        |     +--| (100)
+                     |     |        |     |  +--Parasesarma_asperum
+                     |     |        |  +--| (93)
+                     |     |        |  |  |   +--Parasesarma_calypso
+                     |     |        |  |  +---| (100)
+                     |     |        |  |      |  +--Parasesarma_ellenae
+                     |     |        |  |      +--| (100)
+                     |     |        |  |         +--Parasesarma_kuekenthali
+                     |     |        +--| (76)
+                     |     |           |  +--Parasesarma_charis
+                     |     |           +--| (100)
+                     |     |              +--Parasesarma_lepidum
+                     |     |
+                     |     |                    +--Neosarmatium_africanum
+                     |     |                 +--| (100)
+                     |     |                 |  +--Neosarmatium_meinerti
+                     |     |              +--| (99)
+                     |     |              |  +--Neosarmatium_asiaticum
+                     |     |           +--| (69)
+                     |     |           |  +--Neosarmatium_rotundifrons
+                     |     |        +--| (100)
+                     |     |        |  +--Neosarmatium_fourmanoiri
+                     |     |     +--| (100)
+                     |     |     |  |  +---Neosarmatium_smithi
+                     |     |     |  +--| (99)
+                     |     |     |     |  +--Neosarmatium_indicum
+                     |     |     |     +--| (100)
+                     |     |     |        +----------Neosarmatium_malabaricum
+                     |     |  +--| (42)
+                     |     |  |  |  +---Tiomanium_indicum
+                     |     |  |  +--| (55)
+                     |     |  |     +-------Haberma_tingkok
+                     |     +--| (20)
+                     |        |           +--Sarmatium_crassum
+                     |        |        +--| (96)
+                     |        |        |  +--Sarmatium_striaticarpus
+                     |        |     +--| (99)
+                     |        |     |  +--Sarmatium_germaini
+                     |        |  +--| (75)
+                     |        |  |  +-----------Shinobium_trapezoideum
+                     |        +--| (41)
+                     |           +--Geosesarma_leprosum
+                  +--| (31)
+                  |  +-----Sesarmops_mindanaoensis
+               +--| (62)
+               |  |     +--Cristarma_eulimene
+               |  |  +--| (100)
+               |  |  |  +--Cristarma_ortmanni
+               |  +--| (93)
+               |     +------Eneosesarma_azizi
+          +----| (100)
+          |    +-----Fasciarma_fasciatum
+       +--| (69)
+       |  |   +----Sesarmoides_borneensis
+       |  +---| (99)
+       |      +------Sesarmoides_longipes
+    +--| (68)
+    |  |      +--------------Hemigrapsus_sanguineus
+    |  +------| (100)
+    |         +-----------------------Macrophthalmus_milloti
++---| (69)
+|   |  +-------Gecarcoidea_lalandii
+|   +--| (69)
+|      +-----------------------------------------------------Cardisoma_carnifex
+|
++------------------------Dotilla_myctiroides
+|
++----------------Plagusia_squamosa
+
+
+Consensus tree in newick format: 
+
+((((((((((((Aratus_pisonii:0.0423921583,Aratus_pacificus:0.0116808910)100:0.0210598539,(((Armases_angustipes:0.0243727578,Armases_miersii:0.0281478348)99:0.0072619419,Armases_occidentale:0.0097614184)89:0.0064306105,((Armases_cinereum:0.0110580937,Armases_ricordi:0.0256737350)98:0.0037764083,Armases_elegans:0.0079152428)72:0.0000029303)91:0.0053119458)98:0.0108770551,(((Armases_americanum:0.0070326512,Armases_angustum:0.0043315132)85:0.0000027561,Armases_roberti:0.0316926705)100:0.0283188473,Armases_benedicti:0.0310574453)100:0.0155921708)99:0.0051052921,Armases_rubripes:0.0590730051)99:0.0142186182,((((((((((((((Bresedium_brevipes:0.0154912912,Bresedium_eurypleon:0.0071154007)99:0.0035941328,Sesarmops_impressus:0.0125612772)100:0.0170994595,Sesarmops_mora:0.0206736833)100:0.0139396491,(Manarma_moeschii:0.0020308535,Pseudosesarma_crassimanum:0.0000024901)100:0.0524878518)63:0.0011060733,((Contusarma_bocourti:0.0330444081,(Pseudosesarma_edwardsii:0.0142456570,Pseudosesarma_glabrum:0.0064776035)100:0.0106587936)100:0.0067604852,(Geosesarma_hagen:0.0160406499,Geosesarma_dennerle:0.0112565031)100:0.0500218333)91:0.0085800256)88:0.0017566864,((((Orisarma_dehaani:0.0000026451,Pseudosesarma_boulengeri:0.0502627527)96:0.0025819851,Orisarma_neglectum:0.0046353441)97:0.0034375722,Orisarma_magnum:0.0007977687)97:0.0183242105,((Orisarma_intermedium:0.0006755056,Orisarma_sinense:0.0015255834)100:0.0095011850,Orisarma_patshuni:0.0168904848)100:0.0055293390)97:0.0107816573)93:0.0052503367,Sesarmops_atrorubens:0.0370989519)93:0.0060849886,Chiromantes_haematocheir:0.0250643504)86:0.0030396400,Karstarma_boholano:0.0634672293)64:0.0029775274,Sinosesarma_tangi:0.0357333366)67:0.0039301409,((Guinearma_alberti:0.0131228133,(Guinearma_huzardi:0.0149175168,Guinearma_kamermani:0.0178971391)100:0.0061628431)100:0.0219743700,Metagrapsus_curvatus:0.0458934521)97:0.0095781074)61:0.0015457044,(Danarma_eurymerus:0.0309976984,Danarma_leptomerus:0.0249883817)100:0.0212442382)61:0.0005182420,Metasesarma_obesum:0.0683571099)65:0.0093865368,((((((Clistocoeloma_merguiense:0.0012016716,Clistocoeloma_sinense:0.0000025259)100:0.0265198401,Clistocoeloma_villosum:0.0346568816)100:0.0170012748,(((Neosesarma_gemmiferum:0.0481023133,Neosesarma_rectipectinatum:0.0397733282)100:0.0298745869,(Lithoselatium_kusu:0.0043456891,Lithoselatium_pulchrum:0.0000025259)100:0.0593883656)73:0.0000024651,Selatium_elongatum:0.0315255817)86:0.0090183025)83:0.0017561728,((((Episesarma_mederi:0.0000026314,Episesarma_chentongense:0.0000025259)97:0.0159354874,Episesarma_singaporense:0.0162255365)93:0.0058951125,(Episesarma_palawanense:0.0212657799,Episesarma_lafondii:0.0361602245)94:0.0042110703)97:0.0038229068,(Episesarma_versicolor:0.0358870558,Muradium_tetragonum:0.0334407460)98:0.0094338277)96:0.0102626876)94:0.0211668370,((((((((Metopaulias_depressus:0.0258822560,(Sesarma_cookei:0.0276905180,(Sesarma_ayatum:0.0102828165,Sesarma_bidentatum:0.0141171011)100:0.0027042030)100:0.0050636543)84:0.0094649922,Sesarma_verleyi:0.0176238367)65:0.0034487005,Sesarma_dolphinum:0.0189024009)54:0.0051933680,(Sesarma_fossarum:0.0148516413,Sesarma_jarvisi:0.0245309171)49:0.0010549280)44:0.0037436628,(Sesarma_meridies:0.0081587433,Sesarma_windsor:0.0074273236)100:0.0179905052)100:0.0236806184,(((Sesarma_reticulatum:0.0197259538,Sesarma_schubarti:0.0133485841)96:0.0053955899,Sesarma_curacaoense:0.0141253060)99:0.0042930342,Sesarma_rhizophorae:0.0103082115)100:0.0137127113)98:0.0090735389,(((Sesarma_aequatoriale:0.0077125142,Sesarma_crassipes:0.0191262754)59:0.0001794543,Sesarma_rubinofforum:0.0191662439)61:0.0084385281,Sesarma_sulcatum:0.0176132385)60:0.0104089494)100:0.0074793837,Sesarma_rectum:0.0321725738)96:0.0059650166)32:0.0020558035,(((((((Leptarma_gazi:0.0042685967,((((Leptarma_gecko:0.0011466439,Leptarma_tarantula:0.0010817272)100:0.0034561020,Leptarma_gracilipes:0.0011777740)88:0.0000025259,(Leptarma_kui:0.0000025259,(Leptarma_parvulum:0.0000025259,Leptarma_purpureum:0.0000025259)99:0.0000025259)99:0.0021211108)85:0.0000025259,Leptarma_macaco:0.0021898312)79:0.0017878709)36:0.0018104771,Leptarma_leptosoma:0.0011514786)53:0.0093561332,Leptarma_dispersum:0.0051679093)53:0.0043674585,(Leptarma_bertrandi:0.0000025259,Leptarma_lenzii:0.0000025259)100:0.0026306296)100:0.0221815542,((Leptarma_liho:0.0011570038,(((Leptarma_aurifrons:0.0032939828,Leptarma_schubarti:0.0012772545)100:0.0053732273,Leptarma_reunionense:0.0098696640)99:0.0024663357,(Leptarma_moluccense:0.0027381069,Leptarma_paucitorum:0.0018108391)98:0.0062422048)71:0.0027494695)88:0.0087826806,Leptarma_obliquifrons:0.0165751173)99:0.0132516951)100:0.0268432329,(Stelgistra_stormi:0.0000020354,Geosesarma_celebense:0.0090023123)92:0.0564585831)49:0.0015265531,(((((((((((Parasesarma_affine:0.0041162229,Parasesarma_bidens:0.0089629183)94:0.0024528443,Parasesarma_plicatum:0.0052404428)100:0.0354814380,Parasesarma_tuerkayi:0.0290560927)50:0.0000022996,((((((Parasesarma_eumolpe:0.0025563549,Parasesarma_peninsulare:0.0164867363)87:0.0018103411,Parasesarma_messa:0.0009562415)87:0.0037112402,Parasesarma_indiarum:0.0017185300)100:0.0197361664,((Parasesarma_samawati:0.0053217368,Parasesarma_lividum:0.0071822538)100:0.0079673269,Parasesarma_austrawati:0.0514428563)100:0.0084566484)100:0.0025661251,((((Parasesarma_guttatum:0.0017445965,Parasesarma_capensis:0.0000022423)100:0.0087325770,Parasesarma_bengalense:0.0087281111)100:0.0037319835,(((Parasesarma_cricotum:0.0084638778,(Parasesarma_chiahsiang:0.0057226689,Parasesarma_continentale:0.0052825198)100:0.0094278701)100:0.0060645874,Parasesarma_sanguimanus:0.0030092916)100:0.0024825589,Parasesarma_insulare:0.0093072300)98:0.0033390125)100:0.0104184821,(Parasesarma_brevicristatum:0.0079022381,Parasesarma_darwinense:0.0000025259)100:0.0200308204)96:0.0067637783)96:0.0017722272,(Parasesarma_longicristatum:0.0035134532,Parasesarma_semperi:0.0100809602)100:0.0173258953)95:0.0029855111)100:0.0082064701,(((Parasesarma_dumacense:0.0489646604,Parasesarma_holthuisi:0.0228550066)93:0.0084008913,(Nanosesarma_batavicum:0.0378914424,(Parasesarma_batavianum:0.0117839773,Parasesarma_luomi:0.0040266002)100:0.0197814394)96:0.0105659429)91:0.0022231016,Parasesarma_lanchesteri:0.0185484740)85:0.0040226716)78:0.0010445699,(Parasesarma_hartogi:0.0397351000,Parasesarma_maipoense:0.0540714450)82:0.0115877196)73:0.0012663316,Parasesarma_persicum:0.0545202206)65:0.0011850041,(Parasesarma_melissa:0.0314976298,Parasesarma_onychophorum:0.0359527740)93:0.0044026314)77:0.0039514303,(((Parasesarma_corallicum:0.0000025259,Parasesarma_sigillatum:0.0000025259)100:0.0499555393,Parasesarma_raouli:0.0419487676)75:0.0083604370,Parasesarma_prashadi:0.0353803946)65:0.0043827385)55:0.0032293888,(((Parasesarma_catenatum:0.0658822230,(((Nanosesarma_minutum:0.0298316113,Nanosesarma_andersoni:0.0233378899)100:0.0068451689,Nanosesarma_jousseaumei:0.0200777770)100:0.0324090785,Nanosesarma_pontianacense:0.0184221434)100:0.0113408261)98:0.0051137436,((Parasesarma_anambas:0.0285697491,Parasesarma_gemmatum:0.0229570457)99:0.0032556128,Parasesarma_rahayuae:0.0155818570)100:0.0290252465)87:0.0092193225,(Parasesarma_pictum:0.0271362194,Parasesarma_tripectinis:0.0217454922)100:0.0230679122)71:0.0042761723)72:0.0083618971,(((Selatium_brockii:0.0000020042,Parasesarma_asperum:0.0000025259)100:0.0267779260,(Parasesarma_calypso:0.0031256628,(Parasesarma_ellenae:0.0000025259,Parasesarma_kuekenthali:0.0060361748)100:0.0051789916)100:0.0395469391)93:0.0110071076,(Parasesarma_charis:0.0195545128,Parasesarma_lepidum:0.0273207529)100:0.0246926546)76:0.0102156921)92:0.0105996034)86:0.0068030844)1:0.0042314825,(((((((Neosarmatium_africanum:0.0000025259,Neosarmatium_meinerti:0.0008857571)100:0.0187457103,Neosarmatium_asiaticum:0.0228357669)99:0.0088124849,Neosarmatium_rotundifrons:0.0220959849)69:0.0024486946,Neosarmatium_fourmanoiri:0.0106482113)100:0.0069276075,(Neosarmatium_smithi:0.0401263605,(Neosarmatium_indicum:0.0215579754,Neosarmatium_malabaricum:0.1022303740)100:0.0163871020)99:0.0061381762)100:0.0168821710,(Tiomanium_indicum:0.0411793097,Haberma_tingkok:0.0737031810)55:0.0117812541)42:0.0038985556,((((Sarmatium_crassum:0.0219318169,Sarmatium_striaticarpus:0.0114862563)96:0.0056734928,Sarmatium_germaini:0.0346075259)99:0.0092722649,Shinobium_trapezoideum:0.1090141656)75:0.0013058017,Geosesarma_leprosum:0.0278728714)41:0.0108897833)20:0.0014558617)33:0.0055658326)41:0.0036150708,Sesarmops_mindanaoensis:0.0603096961)31:0.0000022825,((Cristarma_eulimene:0.0289520910,Cristarma_ortmanni:0.0226064937)100:0.0314317361,Eneosesarma_azizi:0.0688990713)93:0.0150939822)62:0.0087276932,Fasciarma_fasciatum:0.0582690512)100:0.0439468063,(Sesarmoides_borneensis:0.0472069848,Sesarmoides_longipes:0.0633768232)99:0.0400161669)69:0.0209904940,(Hemigrapsus_sanguineus:0.1363215036,Macrophthalmus_milloti:0.2136309469)100:0.0682791060)68:0.0087254049,(Gecarcoidea_lalandii:0.0766397297,Cardisoma_carnifex:0.4776053718)69:0.0117311200)69:0.0372053620,Dotilla_myctiroides:0.2220686835,Plagusia_squamosa:0.1519681732);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 01:09:15 2027
+Total CPU time used: 602.294961 seconds (0h:10m:2s)
+Total wall-clock time used: 612.904459 seconds (0h:10m:12s)
+

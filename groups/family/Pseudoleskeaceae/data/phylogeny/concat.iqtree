@@ -1,0 +1,202 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 13 taxa with 3 partitions and 1370 total sites (13.7002% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	13	466	106	16	408	408	ITS.fasta
+   2	DNA	9	512	44	6	482	482	RPS4.fasta
+   3	DNA	12	392	57	10	364	364	TRNLF.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: JC+G4:ITS.fasta,K3Pu+F+I:RPS4.fasta,K3Pu+F+I:TRNLF.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  JC+G4             -1129.407    2262.813 + 3.05e-314    2262.839 + 3.23e-314    2271.102 + 1.48e-323
+   2  K3Pu+F+I           -900.584    1815.168 + 3.05e-314    1815.390 + 3.23e-314    1844.836 + 1.48e-323
+   3  K3Pu+F+I           -753.948    1521.896 + 3.05e-314    1522.188 + 3.23e-314    1549.695 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  JC+G4          1.6265  JC+G4{0.110108}
+   2  K3Pu+F+I       0.6109  K3Pu{8.63527,4.70003e-05}+F{0.322925,0.161957,0.166749,0.348369}+I{0.815775}
+   3  K3Pu+F+I       0.7635  K3Pu{3.65961,0.0691843}+F{0.326989,0.15845,0.195827,0.318734}+I{0.797399}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -2783.7495 (s.e. 79.1842)
+Unconstrained log-likelihood (without tree): -3628.3748
+Number of free parameters (#branches + #model parameters): 38
+Akaike information criterion (AIC) score: 5643.4990
+Corrected Akaike information criterion (AICc) score: 5645.7259
+Bayesian information criterion (BIC) score: 5841.9565
+
+Marginal log-likelihood of the tree: -3381.2216
+Marginal Akaike information criterion (mAIC) score: 6838.4432
+
+Total tree length (sum of branch lengths): 0.1403
+Sum of internal branch lengths: 0.0199 (14.1716% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0007) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Hylocomium_splendens' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                             +------Lescuraea_incurvata
+                   +---------| (91)
+                   |         +---------------Lescuraea_patens
+                +--| (55)
+                |  |             +**Lescuraea_mutabilis
+                |  |      +------| (95)
+                |  |      |      +**Lescuraea_saxicola
+                |  +------| (75)
+                |         +-----------------------------------Lescuraea_radicosa
+           +----| (85)
+           |    |      +----Lescuraea_secunda
+           |    +------| (51)
+           |           +-----------Rigodiadelphus_robustus
+        +--| (54)
+        |  |   +-------------------------Taxiphyllum_taxirameum
+        |  +---| (65)
+        |      +-----------------------------------------------Rhynchostegium_serrulatum
+     +**| (29)
+     |  +------------Anomodon_viticulosus
++----| (71)
+|    +---------------------------------------Hypnum_cupressiforme
+|
++----------------------------Lescuraea_plicata
+|
++------------------------Hylocomium_splendens
+
+Tree in newick format:
+
+(((((((Lescuraea_incurvata:0.0033963321,Lescuraea_patens:0.0074557102)91:0.0047466628,((Lescuraea_mutabilis:0.0000025505,Lescuraea_saxicola:0.0000010000)95:0.0032465249,Lescuraea_radicosa:0.0161555624)75:0.0032705021)55:0.0009294846,(Lescuraea_secunda:0.0026503228,Rigodiadelphus_robustus:0.0054597776)51:0.0032480732)85:0.0023527682,(Taxiphyllum_taxirameum:0.0118439814,Rhynchostegium_serrulatum:0.0214097387)65:0.0020895197)54:0.0007514256,Anomodon_viticulosus:0.0061402232)29:0.0000010000,Hypnum_cupressiforme:0.0181997929)71:0.0024990739,Lescuraea_plicata:0.0130899236,Hylocomium_splendens:0.0114007082);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -2783.751345
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                             +------Lescuraea_incurvata
+                   +---------| (91)
+                   |         +---------------Lescuraea_patens
+                +--| (55)
+                |  |             +--Lescuraea_mutabilis
+                |  |      +------| (95)
+                |  |      |      +--Lescuraea_saxicola
+                |  +------| (75)
+                |         +-----------------------------------Lescuraea_radicosa
+           +----| (85)
+           |    |      +----Lescuraea_secunda
+           |    +------| (51)
+           |           +-----------Rigodiadelphus_robustus
+        +--| (54)
+        |  |   +-------------------------Taxiphyllum_taxirameum
+        |  +---| (65)
+        |      +-----------------------------------------------Rhynchostegium_serrulatum
+     +--| (29)
+     |  +------------Anomodon_viticulosus
++----| (71)
+|    +---------------------------------------Hypnum_cupressiforme
+|
++----------------------------Lescuraea_plicata
+|
++------------------------Hylocomium_splendens
+
+
+Consensus tree in newick format: 
+
+(((((((Lescuraea_incurvata:0.0033961587,Lescuraea_patens:0.0074560599)91:0.0047483980,((Lescuraea_mutabilis:0.0000020755,Lescuraea_saxicola:0.0000021470)95:0.0032464943,Lescuraea_radicosa:0.0161557281)75:0.0032696719)55:0.0009294675,(Lescuraea_secunda:0.0026499188,Rigodiadelphus_robustus:0.0054603915)51:0.0032469174)85:0.0023534148,(Taxiphyllum_taxirameum:0.0118436015,Rhynchostegium_serrulatum:0.0214095562)65:0.0020907182)54:0.0007508313,Anomodon_viticulosus:0.0061392630)29:0.0000024473,Hypnum_cupressiforme:0.0182001245)71:0.0024995115,Lescuraea_plicata:0.0130899565,Hylocomium_splendens:0.0114001219);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 00:21:41 2027
+Total CPU time used: 1.960377 seconds (0h:0m:1s)
+Total wall-clock time used: 2.007289886 seconds (0h:0m:2s)
+

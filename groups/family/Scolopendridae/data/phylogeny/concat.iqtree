@@ -1,0 +1,502 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 88 taxa with 4 partitions and 3935 total sites (29.1492% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	65	251	152	110	110	110	16S.fasta
+   2	DNA	53	1867	353	139	1564	1564	18S.fasta
+   3	DNA	64	1051	210	59	899	899	28S.fasta
+   4	DNA	82	766	453	336	394	394	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TVM+F+I+R4:16S.fasta,TN+I+R2:18S.fasta,TIM2+R3:28S.fasta,GTR+F+I+R5:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TVM+F+I+R4        -4077.666    8185.331 + 3.05e-314    8187.374 + 3.23e-314    8238.213 + 1.48e-323
+   2  TN+I+R2           -6594.223   13200.447 + 3.05e-314   13200.492 + 3.23e-314   13233.639 + 1.48e-323
+   3  TIM2+R3           -3498.098    7012.196 + 3.05e-314    7012.335 + 3.23e-314    7051.856 + 1.48e-323
+   4  GTR+F+I+R5       -20150.835   40337.671 + 3.05e-314   40338.586 + 3.23e-314   40421.212 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TVM+F+I+R4     0.4045  TVM{1.48074,15.0299,7.11517,1.47167}+F{0.307274,0.242819,0.161276,0.288631}+I{0.387165}+R4{0.293817,0.40131,0.175887,1.31521,0.122757,3.52253,0.0203741,10.7169}
+   2  TN+F+I+R2      0.0417  TN{2.21943,6.67521}+F{0.236654,0.248207,0.282721,0.232418}+I{0.707177}+R2{0.251618,1.7096,0.0412057,13.829}
+   3  TIM2+F+R3      0.0702  TIM2{2.66199,3.24583,12.2242}+F{0.243864,0.261618,0.32087,0.173649}+R3{0.820849,0.195106,0.164973,3.50113,0.0141775,18.498}
+   4  GTR+F+I+R5     4.8066  GTR{0.81206,3.83427,4.73072,0.931357,100}+F{0.305893,0.19106,0.174181,0.328866}+I{0.447476}+R5{0.104435,0.0131595,0.056161,0.164777,0.189777,0.518925,0.0904694,2.46146,0.111681,5.98314}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -34159.0941 (s.e. 1132.2746)
+Unconstrained log-likelihood (without tree): -15459.8346
+Number of free parameters (#branches + #model parameters): 225
+Akaike information criterion (AIC) score: 68768.1883
+Corrected Akaike information criterion (AICc) score: 68795.6081
+Bayesian information criterion (BIC) score: 70180.6632
+
+Marginal log-likelihood of the tree: -38072.0269
+Marginal Akaike information criterion (mAIC) score: 76594.0539
+
+Total tree length (sum of branch lengths): 13.9767
+Sum of internal branch lengths: 2.1791 (15.5911% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Newportia_longitarsis' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                     +----Alipes_crotalus
+                                +----| (100)
+                                |    +--Alipes_grandidieri
+                             +--| (90)
+                             |  +---Rhysida_longicornis
+                          +--| (80)
+                          |  |  +----------Digitipes_barnabasi
+                          |  +--| (98)
+                          |     |     +---Digitipes_coonoorensis
+                          |     |  +--| (65)
+                          |     |  |  +----Digitipes_indicus
+                          |     +--| (63)
+                          |        +----Otostigmus_nudus
+                       +--| (48)
+                       |  |     +-----Rhysida_afra
+                       |  |  +--| (87)
+                       |  |  |  |     +---Rhysida_immarginata
+                       |  |  |  |  +--| (66)
+                       |  |  |  |  |  +----Otostigmus_martensi
+                       |  |  |  +--| (80)
+                       |  |  |     |  +-----Rhysida_lithobioides
+                       |  |  |     +--| (63)
+                       |  |  |        +----Otostigmus_amballae
+                       |  +--| (70)
+                       |     |  +---Rhysida_celeris
+                       |     +--| (75)
+                       |        +----Rhysida_longipes
+                    +--| (72)
+                    |  |  +-----Otostigmus_caraibicus
+                    |  +--| (96)
+                    |     +-----Otostigmus_spinicaudus
+                 +--| (67)
+                 |  |        +--Otostigmus_multidens
+                 |  |     +--| (100)
+                 |  |     |  +---Otostigmus_rugulosus
+                 |  |  +--| (94)
+                 |  |  |  +------Otostigmus_sulcipes
+                 |  +--| (93)
+                 |     +-----Otostigmus_scaber
+              +--| (33)
+              |  |        +-------Ethmostigmus_coonooranus
+              |  |     +--| (70)
+              |  |     |  +----Ethmostigmus_tristis
+              |  |  +--| (66)
+              |  |  |  |  +----Ethmostigmus_curtipes
+              |  |  |  +--| (69)
+              |  |  |     +--Ethmostigmus_rubripes
+              |  +--| (50)
+              |     |  +----Otostigmus_aculeatus
+              |     +--| (56)
+              |        |     +---Rhysida_nuda
+              |        |  +--| (96)
+              |        |  |  +-----Rhysida_singaporiensis
+              |        +--| (99)
+              |           +----Rhysida_polyacantha
+           +--| (97)
+           |  |     +---------Edentistoma_octosulcatum
+           |  |  +--| (46)
+           |  |  |  |        +--Otostigmus_astenus
+           |  |  |  |     +--| (99)
+           |  |  |  |     |  +-----Otostigmus_voprosus
+           |  |  |  |  +--| (65)
+           |  |  |  |  |  |  +----Otostigmus_angusticeps
+           |  |  |  |  |  +--| (83)
+           |  |  |  |  |     +------Otostigmus_reservatus
+           |  |  |  +--| (75)
+           |  |  |     +-----Otostigmus_beroni
+           |  +--| (42)
+           |     |  +------------Otostigmus_politus
+           |     +--| (57)
+           |        +--Otostigmus_spinosus
+        +--| (100)
+        |  +-----Ethmostigmus_trigonopodus
+     +--| (100)
+     |  +---------Cormocephalus_nigrificatus
++----| (99)
+|    |                     +-----------Arthrorhabdus_formosus
+|    |                 +---| (98)
+|    |                 |   +---------------------------Scolopendra_afer
+|    |              +--| (86)
+|    |              |  +----Hemiscolopendra_marginata
+|    |           +--| (88)
+|    |           |  |     +-------------Scolopendra_alternans
+|    |           |  |  +--| (97)
+|    |           |  |  |  +--------------Scolopendra_valida
+|    |           |  +--| (90)
+|    |           |     |  +---Scolopendra_polymorpha
+|    |           |     +--| (68)
+|    |           |        +-----------Scolopendra_viridis
+|    |        +--| (86)
+|    |        |  |      +-----Scolopendra_canidens
+|    |        |  |   +--| (96)
+|    |        |  |   |  +------Scolopendra_cretica
+|    |        |  +---| (97)
+|    |        |      +----Scolopendra_oraniensis
+|    |     +--| (61)
+|    |     |  |                          +--Campylostigmus_orientalis
+|    |     |  |                       +--| (100)
+|    |     |  |                       |  +--Campylostigmus_decipiens
+|    |     |  |                    +--| (97)
+|    |     |  |                    |  +--Cormocephalus_longipes
+|    |     |  |                 +--| (57)
+|    |     |  |                 |  +----Cormocephalus_lissadellensis
+|    |     |  |              +--| (51)
+|    |     |  |              |  |     +-----Cormocephalus_aurantiipes
+|    |     |  |              |  |  +--| (95)
+|    |     |  |              |  |  |  +----Cormocephalus_kraepelini
+|    |     |  |              |  +--| (92)
+|    |     |  |              |     |  +--Cormocephalus_turneri
+|    |     |  |              |     +--| (93)
+|    |     |  |              |        +--Cormocephalus_westangelasensis
+|    |     |  |           +--| (96)
+|    |     |  |           |  +---Cormocephalus_neocaledonicus
+|    |     |  |        +--| (81)
+|    |     |  |        |  +----Notiasemus_glauerti
+|    |     |  |     +--| (91)
+|    |     |  |     |  |        +---Cormocephalus_hartmeyeri
+|    |     |  |     |  |     +--| (87)
+|    |     |  |     |  |     |  +-----Cormocephalus_nitidus
+|    |     |  |     |  |  +--| (92)
+|    |     |  |     |  |  |  +----Cormocephalus_westwoodi
+|    |     |  |     |  +--| (88)
+|    |     |  |     |     +-------------Cormocephalus_nudipes
+|    |     |  |  +--| (91)
+|    |     |  |  |  |  +-------Cormocephalus_gervaisianus
+|    |     |  |  |  +--| (93)
+|    |     |  |  |     +----------Cormocephalus_pseudopunctatus
+|    |     |  +--| (93)
+|    |     |     |  +---------Cormocephalus_bonaerius
+|    |     |     +--| (92)
+|    |     |        |     +-------Cormocephalus_monteithi
+|    |     |        |  +--| (86)
+|    |     |        |  |  +---Cormocephalus_multispinus
+|    |     |        +--| (79)
+|    |     |           +----Cormocephalus_strigosus
+|    |  +--| (60)
+|    |  |  +-----------------Scolopendra_mirabilis
+|    +--| (92)
+|       |                 +------Asanada_agharkari
+|       |              +--| (100)
+|       |              |  +----------Asanada_socotrana
+|       |           +--| (100)
+|       |           |  +-------Asanada_brevicornis
+|       |        +--| (71)
+|       |        |  |  +----Scolopendra_laeta
+|       |        |  +--| (99)
+|       |        |     +-----------Scolopendra_morsitans
+|       |     +--| (19)
+|       |     |  +-------------Scolopendra_mazbii
+|       |  +--| (92)
+|       |  |  |        +------Scolopendra_cingulata
+|       |  |  |     +--| (97)
+|       |  |  |     |  +----Scolopendra_negrocapitis
+|       |  |  |  +--| (90)
+|       |  |  |  |  +---Scolopendra_spinosissima
+|       |  |  +--| (37)
+|       |  |     |     +-----Scolopendra_hardwickei
+|       |  |     |  +--| (97)
+|       |  |     |  |  +-----Scolopendra_subspinipes
+|       |  |     +--| (45)
+|       |  |        +---Scolopendra_multidens
+|       +--| (95)
+|          |  +-----Scolopendra_calcarata
+|          +--| (96)
+|             |  +-----Scolopendra_pinguis
+|             +--| (97)
+|                +--------Scolopendra_gracillima
+|
+|          +---------------Craterostigmus_tasmanianus
+|     +----| (99)
+|     |    +-----------------------------------------------Scutigera_coleoptrata
++-----| (100)
+|     +--------------------Lithobius_forficatus
+|
++------------------------------Newportia_longitarsis
+
+Tree in newick format:
+
+((((((((((((Alipes_crotalus:0.0970893420,Alipes_grandidieri:0.0656464837)100:0.0839709647,Rhysida_longicornis:0.0794949858)90:0.0180677288,(Digitipes_barnabasi:0.1930929743,((Digitipes_coonoorensis:0.0727415825,Digitipes_indicus:0.0848665727)65:0.0255407621,Otostigmus_nudus:0.0860559303)63:0.0037196105)98:0.0083846695)80:0.0112473154,((Rhysida_afra:0.1079717312,((Rhysida_immarginata:0.0694435686,Otostigmus_martensi:0.0852250251)66:0.0107088455,(Rhysida_lithobioides:0.1065982455,Otostigmus_amballae:0.0893803904)63:0.0103949593)80:0.0249970011)87:0.0168278864,(Rhysida_celeris:0.0821993715,Rhysida_longipes:0.0984725299)75:0.0126164122)70:0.0069993262)48:0.0064294167,(Otostigmus_caraibicus:0.0995514237,Otostigmus_spinicaudus:0.1051837716)96:0.0347633759)72:0.0090869931,(((Otostigmus_multidens:0.0651569705,Otostigmus_rugulosus:0.0699832661)100:0.0343490888,Otostigmus_sulcipes:0.1259297410)94:0.0139540268,Otostigmus_scaber:0.1049642977)93:0.0159196798)67:0.0039005449,(((Ethmostigmus_coonooranus:0.1447277532,Ethmostigmus_tristis:0.0932516933)70:0.0542865508,(Ethmostigmus_curtipes:0.0922704966,Ethmostigmus_rubripes:0.0619854936)69:0.0312927024)66:0.0037526130,(Otostigmus_aculeatus:0.0945656215,((Rhysida_nuda:0.0791307882,Rhysida_singaporiensis:0.1049064930)96:0.0095198809,Rhysida_polyacantha:0.0914286542)99:0.0296751801)56:0.0156538948)50:0.0155821341)33:0.0019724041,((Edentistoma_octosulcatum:0.1710747106,(((Otostigmus_astenus:0.0544760742,Otostigmus_voprosus:0.1033905298)99:0.0330333337,(Otostigmus_angusticeps:0.0900628234,Otostigmus_reservatus:0.1185632854)83:0.0329390201)65:0.0018811378,Otostigmus_beroni:0.1041089109)75:0.0167554598)46:0.0114959647,(Otostigmus_politus:0.2243102857,Otostigmus_spinosus:0.0510465142)57:0.0340241920)42:0.0184538619)97:0.0147016477,Ethmostigmus_trigonopodus:0.1038576119)100:0.0259071207,Cormocephalus_nigrificatus:0.1741485930)100:0.0325152118,(((((((Arthrorhabdus_formosus:0.1988300941,Scolopendra_afer:0.4689065312)98:0.0785594839,Hemiscolopendra_marginata:0.0963752453)86:0.0461686534,((Scolopendra_alternans:0.2421609467,Scolopendra_valida:0.2486983167)97:0.0301841942,(Scolopendra_polymorpha:0.0666586103,Scolopendra_viridis:0.2017737381)68:0.0376758321)90:0.0325732626)88:0.0226395572,((Scolopendra_canidens:0.0999724006,Scolopendra_cretica:0.1250274479)96:0.0569753132,Scolopendra_oraniensis:0.0913638760)97:0.0713083411)86:0.0155914742,(((((((((Campylostigmus_orientalis:0.0155506244,Campylostigmus_decipiens:0.0154207501)100:0.0457542686,Cormocephalus_longipes:0.0294587402)97:0.0204515798,Cormocephalus_lissadellensis:0.0882015440)57:0.0061180279,((Cormocephalus_aurantiipes:0.1042740222,Cormocephalus_kraepelini:0.0835300279)95:0.0163851098,(Cormocephalus_turneri:0.0414944602,Cormocephalus_westangelasensis:0.0411579707)93:0.0276074192)92:0.0232438553)51:0.0074572629,Cormocephalus_neocaledonicus:0.0739661396)96:0.0239533511,Notiasemus_glauerti:0.0967872521)81:0.0053881210,(((Cormocephalus_hartmeyeri:0.0772557076,Cormocephalus_nitidus:0.1006428247)87:0.0158705242,Cormocephalus_westwoodi:0.0867853239)92:0.0095327872,Cormocephalus_nudipes:0.2387109422)88:0.0080540251)91:0.0084912940,(Cormocephalus_gervaisianus:0.1460623106,Cormocephalus_pseudopunctatus:0.1900341099)93:0.0278422841)91:0.0222422235,(Cormocephalus_bonaerius:0.1732038505,((Cormocephalus_monteithi:0.1415878758,Cormocephalus_multispinus:0.0796724941)86:0.0217674272,Cormocephalus_strigosus:0.0908092952)79:0.0103156129)92:0.0104559278)93:0.0413633758)61:0.0059706898,Scolopendra_mirabilis:0.3126461331)60:0.0035968522,((((((Asanada_agharkari:0.1221809984,Asanada_socotrana:0.1910979796)100:0.0326629833,Asanada_brevicornis:0.1399062252)100:0.0639982988,(Scolopendra_laeta:0.0938482223,Scolopendra_morsitans:0.2062921141)99:0.0433334580)71:0.0099460994,Scolopendra_mazbii:0.2416132123)19:0.0041218295,(((Scolopendra_cingulata:0.1312147223,Scolopendra_negrocapitis:0.0890787165)97:0.0158516824,Scolopendra_spinosissima:0.0802572805)90:0.0139999806,((Scolopendra_hardwickei:0.1001229205,Scolopendra_subspinipes:0.1056382975)97:0.0216587073,Scolopendra_multidens:0.0791346722)45:0.0098750394)37:0.0243262491)92:0.0284060063,(Scolopendra_calcarata:0.1087515728,(Scolopendra_pinguis:0.1001827576,Scolopendra_gracillima:0.1539054138)97:0.0478190277)96:0.0374222899)95:0.0301433129)92:0.0148956717)99:0.0976998568,((Craterostigmus_tasmanianus:0.2644133702,Scutigera_coleoptrata:0.7943628001)99:0.0873039066,Lithobius_forficatus:0.3557420031)100:0.1068024658,Newportia_longitarsis:0.5264554036);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -34159.140885
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                     +----Alipes_crotalus
+                                +----| (100)
+                                |    +--Alipes_grandidieri
+                             +--| (90)
+                             |  +---Rhysida_longicornis
+                          +--| (80)
+                          |  |  +----------Digitipes_barnabasi
+                          |  +--| (98)
+                          |     |     +---Digitipes_coonoorensis
+                          |     |  +--| (65)
+                          |     |  |  +----Digitipes_indicus
+                          |     +--| (63)
+                          |        +----Otostigmus_nudus
+                       +--| (48)
+                       |  |     +-----Rhysida_afra
+                       |  |  +--| (87)
+                       |  |  |  |     +---Rhysida_immarginata
+                       |  |  |  |  +--| (66)
+                       |  |  |  |  |  +----Otostigmus_martensi
+                       |  |  |  +--| (80)
+                       |  |  |     |  +-----Rhysida_lithobioides
+                       |  |  |     +--| (63)
+                       |  |  |        +----Otostigmus_amballae
+                       |  +--| (70)
+                       |     |  +---Rhysida_celeris
+                       |     +--| (75)
+                       |        +----Rhysida_longipes
+                    +--| (72)
+                    |  |  +-----Otostigmus_caraibicus
+                    |  +--| (96)
+                    |     +-----Otostigmus_spinicaudus
+                 +--| (67)
+                 |  |        +--Otostigmus_multidens
+                 |  |     +--| (100)
+                 |  |     |  +---Otostigmus_rugulosus
+                 |  |  +--| (94)
+                 |  |  |  +------Otostigmus_sulcipes
+                 |  +--| (93)
+                 |     +-----Otostigmus_scaber
+              +--| (33)
+              |  |        +-------Ethmostigmus_coonooranus
+              |  |     +--| (70)
+              |  |     |  +----Ethmostigmus_tristis
+              |  |  +--| (66)
+              |  |  |  |  +----Ethmostigmus_curtipes
+              |  |  |  +--| (69)
+              |  |  |     +--Ethmostigmus_rubripes
+              |  +--| (50)
+              |     |  +----Otostigmus_aculeatus
+              |     +--| (56)
+              |        |     +---Rhysida_nuda
+              |        |  +--| (96)
+              |        |  |  +-----Rhysida_singaporiensis
+              |        +--| (99)
+              |           +----Rhysida_polyacantha
+           +--| (97)
+           |  |     +---------Edentistoma_octosulcatum
+           |  |  +--| (46)
+           |  |  |  |        +--Otostigmus_astenus
+           |  |  |  |     +--| (99)
+           |  |  |  |     |  +-----Otostigmus_voprosus
+           |  |  |  |  +--| (65)
+           |  |  |  |  |  |  +----Otostigmus_angusticeps
+           |  |  |  |  |  +--| (83)
+           |  |  |  |  |     +------Otostigmus_reservatus
+           |  |  |  +--| (75)
+           |  |  |     +-----Otostigmus_beroni
+           |  +--| (42)
+           |     |  +------------Otostigmus_politus
+           |     +--| (57)
+           |        +--Otostigmus_spinosus
+        +--| (100)
+        |  +-----Ethmostigmus_trigonopodus
+     +--| (100)
+     |  +---------Cormocephalus_nigrificatus
++----| (99)
+|    |                     +-----------Arthrorhabdus_formosus
+|    |                 +---| (98)
+|    |                 |   +---------------------------Scolopendra_afer
+|    |              +--| (86)
+|    |              |  +----Hemiscolopendra_marginata
+|    |           +--| (88)
+|    |           |  |     +-------------Scolopendra_alternans
+|    |           |  |  +--| (97)
+|    |           |  |  |  +--------------Scolopendra_valida
+|    |           |  +--| (90)
+|    |           |     |  +---Scolopendra_polymorpha
+|    |           |     +--| (68)
+|    |           |        +-----------Scolopendra_viridis
+|    |        +--| (86)
+|    |        |  |      +-----Scolopendra_canidens
+|    |        |  |   +--| (96)
+|    |        |  |   |  +------Scolopendra_cretica
+|    |        |  +---| (97)
+|    |        |      +----Scolopendra_oraniensis
+|    |     +--| (61)
+|    |     |  |                          +--Campylostigmus_orientalis
+|    |     |  |                       +--| (100)
+|    |     |  |                       |  +--Campylostigmus_decipiens
+|    |     |  |                    +--| (97)
+|    |     |  |                    |  +--Cormocephalus_longipes
+|    |     |  |                 +--| (57)
+|    |     |  |                 |  +----Cormocephalus_lissadellensis
+|    |     |  |              +--| (51)
+|    |     |  |              |  |     +-----Cormocephalus_aurantiipes
+|    |     |  |              |  |  +--| (95)
+|    |     |  |              |  |  |  +----Cormocephalus_kraepelini
+|    |     |  |              |  +--| (92)
+|    |     |  |              |     |  +--Cormocephalus_turneri
+|    |     |  |              |     +--| (93)
+|    |     |  |              |        +--Cormocephalus_westangelasensis
+|    |     |  |           +--| (96)
+|    |     |  |           |  +---Cormocephalus_neocaledonicus
+|    |     |  |        +--| (81)
+|    |     |  |        |  +----Notiasemus_glauerti
+|    |     |  |     +--| (91)
+|    |     |  |     |  |        +---Cormocephalus_hartmeyeri
+|    |     |  |     |  |     +--| (87)
+|    |     |  |     |  |     |  +-----Cormocephalus_nitidus
+|    |     |  |     |  |  +--| (92)
+|    |     |  |     |  |  |  +----Cormocephalus_westwoodi
+|    |     |  |     |  +--| (88)
+|    |     |  |     |     +-------------Cormocephalus_nudipes
+|    |     |  |  +--| (91)
+|    |     |  |  |  |  +-------Cormocephalus_gervaisianus
+|    |     |  |  |  +--| (93)
+|    |     |  |  |     +----------Cormocephalus_pseudopunctatus
+|    |     |  +--| (93)
+|    |     |     |  +---------Cormocephalus_bonaerius
+|    |     |     +--| (92)
+|    |     |        |     +-------Cormocephalus_monteithi
+|    |     |        |  +--| (86)
+|    |     |        |  |  +---Cormocephalus_multispinus
+|    |     |        +--| (79)
+|    |     |           +----Cormocephalus_strigosus
+|    |  +--| (60)
+|    |  |  +-----------------Scolopendra_mirabilis
+|    +--| (92)
+|       |              +------Asanada_agharkari
+|       |           +--| (100)
+|       |           |  +----------Asanada_socotrana
+|       |        +--| (100)
+|       |        |  +-------Asanada_brevicornis
+|       |     +--| (71)
+|       |     |  |  +----Scolopendra_laeta
+|       |     |  +--| (99)
+|       |     |     +-----------Scolopendra_morsitans
+|       |  +--| (92)
+|       |  |  |        +------Scolopendra_cingulata
+|       |  |  |     +--| (97)
+|       |  |  |     |  +----Scolopendra_negrocapitis
+|       |  |  |  +--| (90)
+|       |  |  |  |  +---Scolopendra_spinosissima
+|       |  |  +--| (53)
+|       |  |     |        +----Scolopendra_hardwickei
+|       |  |     |     +--| (97)
+|       |  |     |     |  +-----Scolopendra_subspinipes
+|       |  |     |  +--| (51)
+|       |  |     |  |  +--------------Scolopendra_mazbii
+|       |  |     +--| (53)
+|       |  |        +---Scolopendra_multidens
+|       +--| (95)
+|          |  +-----Scolopendra_calcarata
+|          +--| (96)
+|             |  +-----Scolopendra_pinguis
+|             +--| (97)
+|                +--------Scolopendra_gracillima
+|
+|          +---------------Craterostigmus_tasmanianus
+|     +----| (99)
+|     |    +-----------------------------------------------Scutigera_coleoptrata
++-----| (100)
+|     +--------------------Lithobius_forficatus
+|
++------------------------------Newportia_longitarsis
+
+
+Consensus tree in newick format: 
+
+((((((((((((Alipes_crotalus:0.0970936168,Alipes_grandidieri:0.0656463299)100:0.0839396943,Rhysida_longicornis:0.0795140271)90:0.0180246047,(Digitipes_barnabasi:0.1932530262,((Digitipes_coonoorensis:0.0727158135,Digitipes_indicus:0.0848825777)65:0.0255541200,Otostigmus_nudus:0.0860731133)63:0.0037262165)98:0.0084015806)80:0.0112161595,((Rhysida_afra:0.1079870293,((Rhysida_immarginata:0.0693899159,Otostigmus_martensi:0.0851682660)66:0.0108644494,(Rhysida_lithobioides:0.1065953774,Otostigmus_amballae:0.0892904518)63:0.0103907549)80:0.0251469021)87:0.0166906271,(Rhysida_celeris:0.0822226951,Rhysida_longipes:0.0984015302)75:0.0126240220)70:0.0070172446)48:0.0065287954,(Otostigmus_caraibicus:0.0995350820,Otostigmus_spinicaudus:0.1051802109)96:0.0347787658)72:0.0090833333,(((Otostigmus_multidens:0.0651467216,Otostigmus_rugulosus:0.0699971462)100:0.0343910935,Otostigmus_sulcipes:0.1258369964)94:0.0139648080,Otostigmus_scaber:0.1049232782)93:0.0158880113)67:0.0039196648,(((Ethmostigmus_coonooranus:0.1445474832,Ethmostigmus_tristis:0.0932201238)70:0.0542869775,(Ethmostigmus_curtipes:0.0922996054,Ethmostigmus_rubripes:0.0619237330)69:0.0312995874)66:0.0038027240,(Otostigmus_aculeatus:0.0945262829,((Rhysida_nuda:0.0790001221,Rhysida_singaporiensis:0.1047731387)96:0.0096938224,Rhysida_polyacantha:0.0914181843)99:0.0296412617)56:0.0156839355)50:0.0155265478)33:0.0019528570,((Edentistoma_octosulcatum:0.1711358567,(((Otostigmus_astenus:0.0544135630,Otostigmus_voprosus:0.1033968650)99:0.0330537665,(Otostigmus_angusticeps:0.0899790099,Otostigmus_reservatus:0.1185314496)83:0.0329443166)65:0.0019102124,Otostigmus_beroni:0.1041478531)75:0.0167026886)46:0.0115347344,(Otostigmus_politus:0.2244205824,Otostigmus_spinosus:0.0509969859)57:0.0340613584)42:0.0184834984)97:0.0148825653,Ethmostigmus_trigonopodus:0.1036991543)100:0.0258147128,Cormocephalus_nigrificatus:0.1742381251)100:0.0327926530,(((((((Arthrorhabdus_formosus:0.1984447941,Scolopendra_afer:0.4687565715)98:0.0785353656,Hemiscolopendra_marginata:0.0962812287)86:0.0459114637,((Scolopendra_alternans:0.2420855915,Scolopendra_valida:0.2483054890)97:0.0301092798,(Scolopendra_polymorpha:0.0666783314,Scolopendra_viridis:0.2017881232)68:0.0375869065)90:0.0326603690)88:0.0225479234,((Scolopendra_canidens:0.0995999632,Scolopendra_cretica:0.1259302814)96:0.0569238305,Scolopendra_oraniensis:0.0914555132)97:0.0715456179)86:0.0156414516,(((((((((Campylostigmus_orientalis:0.0152651930,Campylostigmus_decipiens:0.0154260596)100:0.0465134219,Cormocephalus_longipes:0.0293873746)97:0.0200693459,Cormocephalus_lissadellensis:0.0880707811)57:0.0061615132,((Cormocephalus_aurantiipes:0.1043095613,Cormocephalus_kraepelini:0.0835381817)95:0.0163557745,(Cormocephalus_turneri:0.0415640784,Cormocephalus_westangelasensis:0.0411954533)93:0.0275940601)92:0.0231786256)51:0.0074548908,Cormocephalus_neocaledonicus:0.0740005702)96:0.0239271487,Notiasemus_glauerti:0.0969196263)81:0.0054358484,(((Cormocephalus_hartmeyeri:0.0771437793,Cormocephalus_nitidus:0.1007051327)87:0.0158491214,Cormocephalus_westwoodi:0.0868221258)92:0.0094850655,Cormocephalus_nudipes:0.2384543651)88:0.0080110034)91:0.0084371930,(Cormocephalus_gervaisianus:0.1460885971,Cormocephalus_pseudopunctatus:0.1899697545)93:0.0278239378)91:0.0220792807,(Cormocephalus_bonaerius:0.1733818207,((Cormocephalus_monteithi:0.1414977168,Cormocephalus_multispinus:0.0797050155)86:0.0217081460,Cormocephalus_strigosus:0.0912550530)79:0.0103400293)92:0.0105411122)93:0.0411717020)61:0.0058021990,Scolopendra_mirabilis:0.3126187468)60:0.0034759088,(((((Asanada_agharkari:0.1235803182,Asanada_socotrana:0.1911535306)100:0.0319033165,Asanada_brevicornis:0.1407026922)100:0.0657335465,(Scolopendra_laeta:0.0943275517,Scolopendra_morsitans:0.2067631881)99:0.0430677181)71:0.0133845304,(((Scolopendra_cingulata:0.1306895982,Scolopendra_negrocapitis:0.0894124060)97:0.0158851993,Scolopendra_spinosissima:0.0800000935)90:0.0148829548,(((Scolopendra_hardwickei:0.0988333887,Scolopendra_subspinipes:0.1062973370)97:0.0165113035,Scolopendra_mazbii:0.2514407140)51:0.0066465652,Scolopendra_multidens:0.0788090966)53:0.0099118170)53:0.0240944467)92:0.0276719096,(Scolopendra_calcarata:0.1091826892,(Scolopendra_pinguis:0.1009119431,Scolopendra_gracillima:0.1536360780)97:0.0479400715)96:0.0366076603)95:0.0307844665)92:0.0150175962)99:0.0977403626,((Craterostigmus_tasmanianus:0.2639837748,Scutigera_coleoptrata:0.7950537069)99:0.0872859219,Lithobius_forficatus:0.3555329612)100:0.1068873418,Newportia_longitarsis:0.5267307475);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 00:49:26 2027
+Total CPU time used: 438.342679 seconds (0h:7m:18s)
+Total wall-clock time used: 445.6810601 seconds (0h:7m:25s)
+

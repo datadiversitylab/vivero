@@ -1,0 +1,552 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 99 taxa with 5 partitions and 3636 total sites (56.1795% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	65	361	238	180	140	140	12S.fasta
+   2	DNA	52	607	270	151	393	393	16S.fasta
+   3	DNA	26	1621	127	51	1498	1498	18S.fasta
+   4	DNA	45	719	333	247	444	444	COI.fasta
+   5	DNA	86	328	178	100	213	213	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: K3Pu+F+I+G4:12S.fasta,TPM2u+F+R4:16S.fasta,TIM3+I+G4:18S.fasta,GTR+F+I+G4:COI.fasta,TN+I+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  K3Pu+F+I+G4       -6606.607   13229.214 + 3.01e-314   13229.623 + 3.23e-314   13260.325 + 1.48e-323
+   2  TPM2u+F+R4        -4449.636    8923.272 + 3.01e-314    8923.797 + 3.23e-314    8976.174 + 1.48e-323
+   3  TIM3+I+G4         -3635.951    7283.903 + 3.01e-314    7283.955 + 3.23e-314    7316.248 + 1.48e-323
+   4  GTR+F+I+G4        -8934.531   17891.062 + 3.01e-314   17891.435 + 3.23e-314   17941.418 + 1.48e-323
+   5  TN+I+G4           -3773.493    7556.987 + 3.01e-314    7557.173 + 3.23e-314    7575.952 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  K3Pu+F+I+G4    1.8787  K3Pu{12.0495,2.24382}+F{0.379829,0.0901394,0.149303,0.380728}+I{0.288684}+G4{0.628753}
+   2  TPM2u+F+R4     0.6926  TPM2u{3.53923,18.5934}+F{0.320084,0.120311,0.204752,0.354854}+R4{0.698808,0.0475735,0.196854,1.12196,0.0848665,4.62506,0.0194718,18.1483}
+   3  TIM3+F+I+G4    0.0801  TIM3{0.449031,0.656373,2.34418}+F{0.24893,0.247767,0.261953,0.24135}+I{0.844638}+G4{0.784786}
+   4  GTR+F+I+G4     3.1432  GTR{0.0001,7.98555,7.71476,0.480022,54.191}+F{0.280419,0.194358,0.181263,0.343961}+I{0.548195}+G4{0.589089}
+   5  TN+F+I+G4      0.4500  TN{3.43667,5.7128}+F{0.20251,0.334828,0.278268,0.184393}+I{0.631828}+G4{1.93408}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -27347.7092 (s.e. 758.6260)
+Unconstrained log-likelihood (without tree): -14412.8977
+Number of free parameters (#branches + #model parameters): 242
+Akaike information criterion (AIC) score: 55179.4183
+Corrected Akaike information criterion (AICc) score: 55214.0815
+Bayesian information criterion (BIC) score: 56679.4891
+
+Marginal log-likelihood of the tree: -31337.6151
+Marginal Akaike information criterion (mAIC) score: 63159.2302
+
+Total tree length (sum of branch lengths): 6.2137
+Sum of internal branch lengths: 1.5377 (24.7465% of tree length)
+
+WARNING: 5 near-zero internal branches (<0.0003) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Parasesarma_bidens' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                              +--Afropinnotheres_monodi
+                          +---| (91)
+                          |   |                          +--Amusiotheres_obtusidentatus
+                          |   |                       +--| (85)
+                          |   |                       |  |     +-----Holotheres_semperi
+                          |   |                       |  |  +--| (98)
+                          |   |                       |  |  |  +---------Tridacnatheres_whitei
+                          |   |                       |  +--| (84)
+                          |   |                       |     +--Nepinnotheres_affinis
+                          |   |                    +**| (18)
+                          |   |                    |  |  +--Pinnotheres_pectunculi
+                          |   |                    |  +**| (30)
+                          |   |                    |     |                        +--Arcotheres_exiguus
+                          |   |                    |     |               +--------| (100)
+                          |   |                    |     |               |        +**Arcotheres_rayi
+                          |   |                    |     |            +--| (98)
+                          |   |                    |     |            |  +------------Magnotheres_globosus
+                          |   |                    |     |         +--| (41)
+                          |   |                    |     |         |  |        +--Arcotheres_sinensis
+                          |   |                    |     |         |  |     +--| (99)
+                          |   |                    |     |         |  |     |  +--Arcotheres_placunicola
+                          |   |                    |     |         |  |  +--| (51)
+                          |   |                    |     |         |  |  |  +--Arcotheres_similis
+                          |   |                    |     |         |  +--| (97)
+                          |   |                    |     |         |     +---Arcotheres_purpureus
+                          |   |                    |     |      +--| (95)
+                          |   |                    |     |      |  +---Plenotheres_coarctatus
+                          |   |                    |     |  +---| (99)
+                          |   |                    |     |  |   +-----Buergeres_choprai
+                          |   |                    |     +--| (91)
+                          |   |                    |        +--Pinnotheres_bicristatus
+                          |   |                 +**| (57)
+                          |   |                 |  +--Xanthasia_murigera
+                          |   |              +--| (60)
+                          |   |              |  |  +--Discorsotheres_camposi
+                          |   |              |  +--| (97)
+                          |   |              |     +--Discorsotheres_subquadratus
+                          |   |           +--| (71)
+                          |   |           |  +---Solenotheres_prolixus
+                          |   |        +--| (86)
+                          |   |        |  |  +--Nepinnotheres_novaezelandiae
+                          |   |        |  +--| (99)
+                          |   |        |     +**Nepinnotheres_atrinicola
+                          |   |     +--| (96)
+                          |   |     |  +--Pinnotheres_pisum
+                          |   |  +--| (90)
+                          |   |  |  |   +------------------Celotheres_villosulus
+                          |   |  |  +---| (90)
+                          |   |  |      +--------------Serenotheres_besutensis
+                          |   +--| (86)
+                          |      +------------Mesotheres_barbatus
+                       +--| (81)
+                       |  |          +---Austinotheres_angelicus
+                       |  |     +----| (100)
+                       |  |     |    +------------Limotheres_nasutus
+                       |  |  +**| (43)
+                       |  |  |  +------Serenotheres_janus
+                       |  +--| (51)
+                       |     +--------Zaops_ostreum
+                    +--| (20)
+                    |  |                  +--Calyptraeotheres_garthi
+                    |  |               +--| (100)
+                    |  |               |  +--Calyptraeotheres_granti
+                    |  |           +---| (100)
+                    |  |           |   +-----Calyptraeotheres_politus
+                    |  |        +--| (88)
+                    |  |        |  |  +----Fabia_emiliai
+                    |  |        |  +--| (96)
+                    |  |        |     +--Fabia_subquadrata
+                    |  |     +--| (90)
+                    |  |     |  |                          +--Clypeasterophilus_juvenilis
+                    |  |     |  |                       +--| (100)
+                    |  |     |  |                       |  |  +--Clypeasterophilus_stebbingi
+                    |  |     |  |                       |  +--| (100)
+                    |  |     |  |                       |     +--Dissodactylus_latus
+                    |  |     |  |                    +--| (77)
+                    |  |     |  |                    |  +-----------Dissodactylus_mellitae
+                    |  |     |  |                 +--| (77)
+                    |  |     |  |                 |  |  +--Dissodactylus_crinitichelis
+                    |  |     |  |                 |  +--| (100)
+                    |  |     |  |                 |     +---Dissodactylus_nitidus
+                    |  |     |  |              +--| (94)
+                    |  |     |  |              |  +---------Clypeasterophilus_rugatus
+                    |  |     |  |           +--| (100)
+                    |  |     |  |           |  +---Dissodactylus_schmitti
+                    |  |     |  |        +--| (96)
+                    |  |     |  |        |  |     +--Tumidotheres_maculatus
+                    |  |     |  |        |  |  +--| (100)
+                    |  |     |  |        |  |  |  +--Tumidotheres_margarita
+                    |  |     |  |        |  +--| (93)
+                    |  |     |  |        |     +---------Tunicotheres_moseri
+                    |  |     |  |     +--| (89)
+                    |  |     |  |     |  +---Opisthopus_transversus
+                    |  |     |  |  +--| (84)
+                    |  |     |  |  |  +---------Juxtafabia_muliniarum
+                    |  |     |  +--| (63)
+                    |  |     |     +--Pinnaxodes_major
+                    |  |  +--| (83)
+                    |  |  |  |     +---Holothuriophilus_pacificus
+                    |  |  |  |  +--| (99)
+                    |  |  |  |  |  +--Pinnaxodes_chilensis
+                    |  |  |  +--| (92)
+                    |  |  |     +--Holothuriophilus_trapeziformis
+                    |  +--| (38)
+                    |     +------------Alarconia_guinotae
+                 +--| (21)
+                 |  |                    +----Austinixa_aidae
+                 |  |                 +--| (99)
+                 |  |                 |  +-----Austinixa_gorei
+                 |  |              +--| (99)
+                 |  |              |  +---Austinixa_cristata
+                 |  |           +--| (100)
+                 |  |           |  |       +--Austinixa_behreae
+                 |  |           |  |  +----| (100)
+                 |  |           |  |  |    +--Austinixa_chacei
+                 |  |           |  +--| (99)
+                 |  |           |     |  +----Austinixa_felipensis
+                 |  |           |     +**| (66)
+                 |  |           |        +------------------Austinixa_leptodactyla
+                 |  |        +--| (99)
+                 |  |        |  +----Austinixa_patagoniensis
+                 |  |     +--| (96)
+                 |  |     |  |                             +--Pinnixa_scamit
+                 |  |     |  |                          +--| (99)
+                 |  |     |  |                          |  +--Scleroplax_schmitti
+                 |  |     |  |                       +--| (98)
+                 |  |     |  |                       |  |  +--Scleroplax_faba
+                 |  |     |  |                       |  +--| (100)
+                 |  |     |  |                       |     +--Scleroplax_littoralis
+                 |  |     |  |                    +--| (97)
+                 |  |     |  |                    |  +--Scleroplax_granulata
+                 |  |     |  |                 +--| (100)
+                 |  |     |  |                 |  +--Scleroplax_tubicola
+                 |  |     |  |              +--| (86)
+                 |  |     |  |              |  |  +--Scleroplax_franciscana
+                 |  |     |  |              |  +--| (78)
+                 |  |     |  |              |     +--Pinnixa_banzu
+                 |  |     |  |           +--| (54)
+                 |  |     |  |           |  +--Pinnixa_rathbuni
+                 |  |     |  |        +--| (39)
+                 |  |     |  |        |  |  +---Pinnixa_lata
+                 |  |     |  |        |  +--| (77)
+                 |  |     |  |        |     +-------Pinnixa_longipes
+                 |  |     |  |     +--| (91)
+                 |  |     |  |     |  |     +--Rathbunixa_affinis
+                 |  |     |  |     |  |  +--| (99)
+                 |  |     |  |     |  |  |  |  +--Rathbunixa_pearsei
+                 |  |     |  |     |  |  |  +--| (100)
+                 |  |     |  |     |  |  |     +--Rathbunixa_sayana
+                 |  |     |  |     |  +--| (36)
+                 |  |     |  |     |     +--Rathbunixa_occidentalis
+                 |  |     |  |  +--| (96)
+                 |  |     |  |  |  +------Pinnixa_valdiviensis
+                 |  |     |  +--| (84)
+                 |  |     |     |       +--Tubicolixa_chaetopterana
+                 |  |     |     +-------| (100)
+                 |  |     |             +--Tubicolixa_rapax
+                 |  |  +--| (100)
+                 |  |  |  |  +--Pinnixa_cylindrica
+                 |  |  |  +--| (99)
+                 |  |  |     +--Sayixa_monodactyla
+                 |  +--| (90)
+                 |     |             +--Glassella_abbotti
+                 |     |          +--| (99)
+                 |     |          |  |  +--Glassella_faxoni
+                 |     |          |  +--| (100)
+                 |     |          |     +--Glassella_miamiensis
+                 |     |       +--| (99)
+                 |     |       |  +--Glassella_floridana
+                 |     |  +----| (100)
+                 |     |  |    |  +----Glassella_arenicola
+                 |     |  |    +--| (99)
+                 |     |  |       +--Glassella_costaricana
+                 |     +--| (99)
+                 |        |     +--Indopinnixa_kumejima
+                 |        |  +--| (100)
+                 |        |  |  +--Indopinnixa_haematosticta
+                 |        +--| (100)
+                 |           +----Indopinnixa_moosai
+              +--| (33)
+              |  |   +--Pinnixulala_petersi
+              |  +---| (100)
+              |      |  +--Pinnixulala_retinens
+              |      +--| (97)
+              |         +---Pinnixulala_valerii
+       +------| (95)
+       |      |  +----Alain_raymondi
+       |      +--| (30)
+       |         +--------Nepinnotheres_pinnotheres
+    +--| (89)
+    |  +---------------------------------------------------Xenophthalmus_pinnotheroides
++---| (97)
+|   +-------------------------Ocypode_ceratophthalmus
+|
++----------------------------------Platychirograpsus_spectabilis
+|
++---------Parasesarma_bidens
+
+Tree in newick format:
+
+(((((((((Afropinnotheres_monodi:0.0228766122,(((((((((Amusiotheres_obtusidentatus:0.0124924075,((Holotheres_semperi:0.0570121769,Tridacnatheres_whitei:0.0918815319)98:0.0281368932,Nepinnotheres_affinis:0.0091473879)84:0.0079942538)85:0.0098944232,(Pinnotheres_pectunculi:0.0223032149,((((((Arcotheres_exiguus:0.0052784123,Arcotheres_rayi:0.0000010036)100:0.0831229507,Magnotheres_globosus:0.1153952461)98:0.0186328158,(((Arcotheres_sinensis:0.0190005017,Arcotheres_placunicola:0.0067982821)99:0.0067990533,Arcotheres_similis:0.0329658170)51:0.0155153131,Arcotheres_purpureus:0.0388946178)97:0.0235449162)41:0.0087319466,Plenotheres_coarctatus:0.0347899370)95:0.0052377023,Buergeres_choprai:0.0551538354)99:0.0360711322,Pinnotheres_bicristatus:0.0142128801)91:0.0101826017)30:0.0000021119)18:0.0000020176,Xanthasia_murigera:0.0302820687)57:0.0000020339,(Discorsotheres_camposi:0.0096766823,Discorsotheres_subquadratus:0.0080220271)97:0.0163202468)60:0.0160413718,Solenotheres_prolixus:0.0339408317)71:0.0158628434,(Nepinnotheres_novaezelandiae:0.0086999941,Nepinnotheres_atrinicola:0.0000022307)99:0.0253658521)86:0.0307103681,Pinnotheres_pisum:0.0109224843)96:0.0250289356,(Celotheres_villosulus:0.1663201014,Serenotheres_besutensis:0.1268692610)90:0.0368535875)90:0.0057059659,Mesotheres_barbatus:0.1153963732)86:0.0026797232)91:0.0392104636,(((Austinotheres_angelicus:0.0419871764,Limotheres_nasutus:0.1153840688)100:0.0500305050,Serenotheres_janus:0.0626642536)43:0.0000026856,Zaops_ostreum:0.0808849824)51:0.0053759390)81:0.0122453208,((((((Calyptraeotheres_garthi:0.0127492691,Calyptraeotheres_granti:0.0301492568)100:0.0240794278,Calyptraeotheres_politus:0.0535562743)100:0.0340443381,(Fabia_emiliai:0.0485517767,Fabia_subquadrata:0.0330566069)96:0.0129733204)88:0.0072103026,(((((((((Clypeasterophilus_juvenilis:0.0133090270,(Clypeasterophilus_stebbingi:0.0177795407,Dissodactylus_latus:0.0134862238)100:0.0138434159)100:0.0149356333,Dissodactylus_mellitae:0.1021475091)77:0.0089277244,(Dissodactylus_crinitichelis:0.0127225525,Dissodactylus_nitidus:0.0375846730)100:0.0151990077)77:0.0060217998,Clypeasterophilus_rugatus:0.0862620315)94:0.0107563908,Dissodactylus_schmitti:0.0355743937)100:0.0288566540,((Tumidotheres_maculatus:0.0194747458,Tumidotheres_margarita:0.0334929472)100:0.0225908893,Tunicotheres_moseri:0.0910205533)93:0.0130412803)96:0.0063064029,Opisthopus_transversus:0.0354767605)89:0.0026007217,Juxtafabia_muliniarum:0.0913421806)84:0.0049431197,Pinnaxodes_major:0.0246829921)63:0.0004808938)90:0.0074766454,((Holothuriophilus_pacificus:0.0350301352,Pinnaxodes_chilensis:0.0227703376)99:0.0099785516,Holothuriophilus_trapeziformis:0.0335153004)92:0.0132396739)83:0.0051907125,Alarconia_guinotae:0.1134214877)38:0.0041632738)20:0.0012686164,(((((((Austinixa_aidae:0.0479080423,Austinixa_gorei:0.0574590755)99:0.0091730777,Austinixa_cristata:0.0415494049)99:0.0107794869,((Austinixa_behreae:0.0179275701,Austinixa_chacei:0.0242725349)100:0.0497371776,(Austinixa_felipensis:0.0496940565,Austinixa_leptodactyla:0.1635891301)66:0.0000020433)99:0.0143991832)100:0.0136314504,Austinixa_patagoniensis:0.0428273577)99:0.0131180520,((((((((((Pinnixa_scamit:0.0088735512,Scleroplax_schmitti:0.0026882754)99:0.0038490775,(Scleroplax_faba:0.0015149373,Scleroplax_littoralis:0.0084501387)100:0.0038080423)98:0.0021481127,Scleroplax_granulata:0.0159964160)97:0.0018194352,Scleroplax_tubicola:0.0042278247)100:0.0156359291,(Scleroplax_franciscana:0.0225215686,Pinnixa_banzu:0.0174898439)78:0.0049899540)86:0.0054186772,Pinnixa_rathbuni:0.0235334464)54:0.0048464372,(Pinnixa_lata:0.0358332482,Pinnixa_longipes:0.0729782816)77:0.0114454326)39:0.0068584940,((Rathbunixa_affinis:0.0131204416,(Rathbunixa_pearsei:0.0039709938,Rathbunixa_sayana:0.0317317863)100:0.0092228522)99:0.0210221741,Rathbunixa_occidentalis:0.0248885616)36:0.0122269842)91:0.0143813837,Pinnixa_valdiviensis:0.0608913641)96:0.0119435672,(Tubicolixa_chaetopterana:0.0042910796,Tubicolixa_rapax:0.0157636557)100:0.0748055310)84:0.0068810614)96:0.0071314399,(Pinnixa_cylindrica:0.0263578631,Sayixa_monodactyla:0.0295554945)99:0.0214879894)100:0.0331116427,((((Glassella_abbotti:0.0198596262,(Glassella_faxoni:0.0047839040,Glassella_miamiensis:0.0113058417)100:0.0163631559)99:0.0038098230,Glassella_floridana:0.0239733855)99:0.0071115954,(Glassella_arenicola:0.0464971272,Glassella_costaricana:0.0277549552)99:0.0057400139)100:0.0438679991,((Indopinnixa_kumejima:0.0091166104,Indopinnixa_haematosticta:0.0118635704)100:0.0208615204,Indopinnixa_moosai:0.0476257033)100:0.0151228103)99:0.0274503006)90:0.0149421743)21:0.0063140814,(Pinnixulala_petersi:0.0238239766,(Pinnixulala_retinens:0.0261239305,Pinnixulala_valerii:0.0376615789)97:0.0074685264)100:0.0379469847)33:0.0133487294,(Alain_raymondi:0.0465281326,Nepinnotheres_pinnotheres:0.0771686823)30:0.0033829854)95:0.0596203284,Xenophthalmus_pinnotheroides:0.4376714256)89:0.0251050974,Ocypode_ceratophthalmus:0.2188946707)97:0.0419179459,Platychirograpsus_spectabilis:0.3012723075,Parasesarma_bidens:0.0877982361);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -27348.759984
+Robinson-Foulds distance between ML tree and consensus tree: 14
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                 +--Afropinnotheres_monodi
+                             +---| (91)
+                             |   |                       +--Amusiotheres_obtusidentatus
+                             |   |                    +--| (85)
+                             |   |                    |  |     +-----Holotheres_semperi
+                             |   |                    |  |  +--| (98)
+                             |   |                    |  |  |  +----------Tridacnatheres_whitei
+                             |   |                    |  +--| (84)
+                             |   |                    |     +--Nepinnotheres_affinis
+                             |   |                 +--| (57)
+                             |   |                 |  |     +--Pinnotheres_pectunculi
+                             |   |                 |  |  +--| (36)
+                             |   |                 |  |  |  +--Xanthasia_murigera
+                             |   |                 |  +--| (28)
+                             |   |                 |     |                     +--Arcotheres_exiguus
+                             |   |                 |     |            +--------| (100)
+                             |   |                 |     |            |        +--Arcotheres_rayi
+                             |   |                 |     |         +--| (98)
+                             |   |                 |     |         |  +------------Magnotheres_globosus
+                             |   |                 |     |      +--| (95)
+                             |   |                 |     |      |  |           +--Arcotheres_sinensis
+                             |   |                 |     |      |  |        +--| (99)
+                             |   |                 |     |      |  |        |  +--Arcotheres_placunicola
+                             |   |                 |     |      |  |     +--| (51)
+                             |   |                 |     |      |  |     |  +--Arcotheres_similis
+                             |   |                 |     |      |  |  +--| (97)
+                             |   |                 |     |      |  |  |  +----Arcotheres_purpureus
+                             |   |                 |     |      |  +--| (59)
+                             |   |                 |     |      |     +--Plenotheres_coarctatus
+                             |   |                 |     |  +---| (99)
+                             |   |                 |     |  |   +------Buergeres_choprai
+                             |   |                 |     +--| (91)
+                             |   |                 |        +--Pinnotheres_bicristatus
+                             |   |              +--| (60)
+                             |   |              |  |  +--Discorsotheres_camposi
+                             |   |              |  +--| (97)
+                             |   |              |     +--Discorsotheres_subquadratus
+                             |   |           +--| (71)
+                             |   |           |  +---Solenotheres_prolixus
+                             |   |        +--| (86)
+                             |   |        |  |  +--Nepinnotheres_novaezelandiae
+                             |   |        |  +--| (99)
+                             |   |        |     +--Nepinnotheres_atrinicola
+                             |   |     +--| (96)
+                             |   |     |  +--Pinnotheres_pisum
+                             |   |  +--| (90)
+                             |   |  |  |   +------------------Celotheres_villosulus
+                             |   |  |  +---| (90)
+                             |   |  |      +--------------Serenotheres_besutensis
+                             |   +--| (86)
+                             |      +------------Mesotheres_barbatus
+                          +--| (81)
+                          |  |          +----Austinotheres_angelicus
+                          |  |     +----| (100)
+                          |  |     |    +-------------Limotheres_nasutus
+                          |  |  +--| (43)
+                          |  |  |  +------Serenotheres_janus
+                          |  +--| (51)
+                          |     +--------Zaops_ostreum
+                       +--| (49)
+                       |  +----------Nepinnotheres_pinnotheres
+                    +--| (44)
+                    |  |                    +----Austinixa_aidae
+                    |  |                 +--| (99)
+                    |  |                 |  +-----Austinixa_gorei
+                    |  |              +--| (99)
+                    |  |              |  +---Austinixa_cristata
+                    |  |           +--| (100)
+                    |  |           |  |       +--Austinixa_behreae
+                    |  |           |  |  +----| (100)
+                    |  |           |  |  |    +--Austinixa_chacei
+                    |  |           |  +--| (99)
+                    |  |           |     |  +----Austinixa_felipensis
+                    |  |           |     +--| (66)
+                    |  |           |        +------------------Austinixa_leptodactyla
+                    |  |        +--| (99)
+                    |  |        |  +----Austinixa_patagoniensis
+                    |  |     +--| (96)
+                    |  |     |  |                             +--Pinnixa_scamit
+                    |  |     |  |                          +--| (99)
+                    |  |     |  |                          |  +--Scleroplax_schmitti
+                    |  |     |  |                       +--| (98)
+                    |  |     |  |                       |  |  +--Scleroplax_faba
+                    |  |     |  |                       |  +--| (100)
+                    |  |     |  |                       |     +--Scleroplax_littoralis
+                    |  |     |  |                    +--| (97)
+                    |  |     |  |                    |  +--Scleroplax_granulata
+                    |  |     |  |                 +--| (100)
+                    |  |     |  |                 |  +--Scleroplax_tubicola
+                    |  |     |  |              +--| (86)
+                    |  |     |  |              |  |  +--Scleroplax_franciscana
+                    |  |     |  |              |  +--| (78)
+                    |  |     |  |              |     +--Pinnixa_banzu
+                    |  |     |  |           +--| (54)
+                    |  |     |  |           |  +--Pinnixa_rathbuni
+                    |  |     |  |        +--| (39)
+                    |  |     |  |        |  |  +---Pinnixa_lata
+                    |  |     |  |        |  +--| (77)
+                    |  |     |  |        |     +-------Pinnixa_longipes
+                    |  |     |  |     +--| (91)
+                    |  |     |  |     |  |     +--Rathbunixa_affinis
+                    |  |     |  |     |  |  +--| (99)
+                    |  |     |  |     |  |  |  |  +--Rathbunixa_pearsei
+                    |  |     |  |     |  |  |  +--| (100)
+                    |  |     |  |     |  |  |     +--Rathbunixa_sayana
+                    |  |     |  |     |  +--| (36)
+                    |  |     |  |     |     +--Rathbunixa_occidentalis
+                    |  |     |  |  +--| (96)
+                    |  |     |  |  |  +------Pinnixa_valdiviensis
+                    |  |     |  +--| (84)
+                    |  |     |     |       +--Tubicolixa_chaetopterana
+                    |  |     |     +-------| (100)
+                    |  |     |             +--Tubicolixa_rapax
+                    |  |  +--| (100)
+                    |  |  |  |  +--Pinnixa_cylindrica
+                    |  |  |  +--| (99)
+                    |  |  |     +--Sayixa_monodactyla
+                    |  +--| (90)
+                    |     |             +--Glassella_abbotti
+                    |     |          +--| (99)
+                    |     |          |  |  +--Glassella_faxoni
+                    |     |          |  +--| (100)
+                    |     |          |     +--Glassella_miamiensis
+                    |     |       +--| (99)
+                    |     |       |  +--Glassella_floridana
+                    |     |  +----| (100)
+                    |     |  |    |  +----Glassella_arenicola
+                    |     |  |    +--| (99)
+                    |     |  |       +--Glassella_costaricana
+                    |     +--| (99)
+                    |        |     +--Indopinnixa_kumejima
+                    |        |  +--| (100)
+                    |        |  |  +--Indopinnixa_haematosticta
+                    |        +--| (100)
+                    |           +----Indopinnixa_moosai
+                 +--| (37)
+                 |  +-----Alain_raymondi
+              +--| (38)
+              |  |                  +--Calyptraeotheres_garthi
+              |  |               +--| (100)
+              |  |               |  +--Calyptraeotheres_granti
+              |  |           +---| (100)
+              |  |           |   +-----Calyptraeotheres_politus
+              |  |        +--| (88)
+              |  |        |  |  +----Fabia_emiliai
+              |  |        |  +--| (96)
+              |  |        |     +--Fabia_subquadrata
+              |  |     +--| (90)
+              |  |     |  |                          +--Clypeasterophilus_juvenilis
+              |  |     |  |                       +--| (100)
+              |  |     |  |                       |  |  +--Clypeasterophilus_stebbingi
+              |  |     |  |                       |  +--| (100)
+              |  |     |  |                       |     +--Dissodactylus_latus
+              |  |     |  |                    +--| (77)
+              |  |     |  |                    |  +-----------Dissodactylus_mellitae
+              |  |     |  |                 +--| (77)
+              |  |     |  |                 |  |  +--Dissodactylus_crinitichelis
+              |  |     |  |                 |  +--| (100)
+              |  |     |  |                 |     +---Dissodactylus_nitidus
+              |  |     |  |              +--| (94)
+              |  |     |  |              |  +---------Clypeasterophilus_rugatus
+              |  |     |  |           +--| (100)
+              |  |     |  |           |  +---Dissodactylus_schmitti
+              |  |     |  |        +--| (96)
+              |  |     |  |        |  |     +--Tumidotheres_maculatus
+              |  |     |  |        |  |  +--| (100)
+              |  |     |  |        |  |  |  +--Tumidotheres_margarita
+              |  |     |  |        |  +--| (93)
+              |  |     |  |        |     +---------Tunicotheres_moseri
+              |  |     |  |     +--| (89)
+              |  |     |  |     |  +---Opisthopus_transversus
+              |  |     |  |  +--| (84)
+              |  |     |  |  |  +---------Juxtafabia_muliniarum
+              |  |     |  +--| (63)
+              |  |     |     +--Pinnaxodes_major
+              |  |  +--| (83)
+              |  |  |  |     +---Holothuriophilus_pacificus
+              |  |  |  |  +--| (99)
+              |  |  |  |  |  +--Pinnaxodes_chilensis
+              |  |  |  +--| (92)
+              |  |  |     +--Holothuriophilus_trapeziformis
+              |  +--| (38)
+              |     +------------Alarconia_guinotae
+       +------| (95)
+       |      |  +--Pinnixulala_petersi
+       |      +--| (100)
+       |         |  +--Pinnixulala_retinens
+       |         +--| (97)
+       |            +---Pinnixulala_valerii
+    +--| (89)
+    |  +--------------------------------------------------Xenophthalmus_pinnotheroides
++---| (97)
+|   +------------------------Ocypode_ceratophthalmus
+|
++----------------------------------Platychirograpsus_spectabilis
+|
++---------Parasesarma_bidens
+
+
+Consensus tree in newick format: 
+
+((((((((((Afropinnotheres_monodi:0.0220800223,((((((((Amusiotheres_obtusidentatus:0.0125256504,((Holotheres_semperi:0.0571881394,Tridacnatheres_whitei:0.0922337276)98:0.0282338986,Nepinnotheres_affinis:0.0091663920)84:0.0080286226)85:0.0099876774,((Pinnotheres_pectunculi:0.0221577874,Xanthasia_murigera:0.0304176859)36:0.0000028005,(((((Arcotheres_exiguus:0.0053311872,Arcotheres_rayi:0.0000024929)100:0.0830500914,Magnotheres_globosus:0.1170305854)98:0.0148370513,((((Arcotheres_sinensis:0.0179571515,Arcotheres_placunicola:0.0068632524)99:0.0063107573,Arcotheres_similis:0.0331886282)51:0.0109551865,Arcotheres_purpureus:0.0439770497)97:0.0211220513,Plenotheres_coarctatus:0.0314272176)59:0.0123057998)95:0.0111792988,Buergeres_choprai:0.0603480453)99:0.0343772043,Pinnotheres_bicristatus:0.0142456803)91:0.0099218976)28:0.0000023572)57:0.0050590218,(Discorsotheres_camposi:0.0096991506,Discorsotheres_subquadratus:0.0080437696)97:0.0163123163)60:0.0109905981,Solenotheres_prolixus:0.0341812719)71:0.0158892568,(Nepinnotheres_novaezelandiae:0.0087934909,Nepinnotheres_atrinicola:0.0000029264)99:0.0253223932)86:0.0304713373,Pinnotheres_pisum:0.0109364159)96:0.0255168791,(Celotheres_villosulus:0.1661332417,Serenotheres_besutensis:0.1285599688)90:0.0371133573)90:0.0055640678,Mesotheres_barbatus:0.1159881653)86:0.0030114041)91:0.0403051199,(((Austinotheres_angelicus:0.0419902213,Limotheres_nasutus:0.1174017294)100:0.0476527214,Serenotheres_janus:0.0620568288)43:0.0014120472,Zaops_ostreum:0.0814264076)51:0.0052916251)81:0.0056838379,Nepinnotheres_pinnotheres:0.0927813509)49:0.0055117130,(((((((Austinixa_aidae:0.0478330395,Austinixa_gorei:0.0574970039)99:0.0092495051,Austinixa_cristata:0.0415852434)99:0.0107259483,((Austinixa_behreae:0.0179275375,Austinixa_chacei:0.0242644858)100:0.0495156611,(Austinixa_felipensis:0.0496626198,Austinixa_leptodactyla:0.1651234194)66:0.0000029642)99:0.0143978740)100:0.0139899069,Austinixa_patagoniensis:0.0424213285)99:0.0131078932,((((((((((Pinnixa_scamit:0.0089284142,Scleroplax_schmitti:0.0026984642)99:0.0038686901,(Scleroplax_faba:0.0015089389,Scleroplax_littoralis:0.0084850276)100:0.0037927868)98:0.0021389423,Scleroplax_granulata:0.0160677601)97:0.0018118726,Scleroplax_tubicola:0.0042080526)100:0.0155943794,(Scleroplax_franciscana:0.0224398871,Pinnixa_banzu:0.0173434061)78:0.0049676672)86:0.0054432324,Pinnixa_rathbuni:0.0232517286)54:0.0048030922,(Pinnixa_lata:0.0357638083,Pinnixa_longipes:0.0721684014)77:0.0112793314)39:0.0067860432,((Rathbunixa_affinis:0.0132227345,(Rathbunixa_pearsei:0.0040154155,Rathbunixa_sayana:0.0316703813)100:0.0092451698)99:0.0210735834,Rathbunixa_occidentalis:0.0246931771)36:0.0121294120)91:0.0144252106,Pinnixa_valdiviensis:0.0602285547)96:0.0120765499,(Tubicolixa_chaetopterana:0.0042908974,Tubicolixa_rapax:0.0158278542)100:0.0746064174)84:0.0068443604)96:0.0071639325,(Pinnixa_cylindrica:0.0265865993,Sayixa_monodactyla:0.0293928753)99:0.0212050288)100:0.0328093420,((((Glassella_abbotti:0.0199500899,(Glassella_faxoni:0.0048039332,Glassella_miamiensis:0.0113787324)100:0.0165052098)99:0.0038500351,Glassella_floridana:0.0241217370)99:0.0062458680,(Glassella_arenicola:0.0467804628,Glassella_costaricana:0.0280264959)99:0.0066239160)100:0.0448935546,((Indopinnixa_kumejima:0.0091892156,Indopinnixa_haematosticta:0.0119087572)100:0.0193366587,Indopinnixa_moosai:0.0492981488)100:0.0149381749)99:0.0283854710)90:0.0147861851)44:0.0025573677,Alain_raymondi:0.0579931877)37:0.0055359027,((((((Calyptraeotheres_garthi:0.0126649494,Calyptraeotheres_granti:0.0301289555)100:0.0243230875,Calyptraeotheres_politus:0.0528593537)100:0.0342243483,(Fabia_emiliai:0.0491824503,Fabia_subquadrata:0.0324841069)96:0.0130811202)88:0.0079755143,(((((((((Clypeasterophilus_juvenilis:0.0133064549,(Clypeasterophilus_stebbingi:0.0178430909,Dissodactylus_latus:0.0135825295)100:0.0139464202)100:0.0150841937,Dissodactylus_mellitae:0.1029321825)77:0.0088553966,(Dissodactylus_crinitichelis:0.0127165739,Dissodactylus_nitidus:0.0378162462)100:0.0152540252)77:0.0058435999,Clypeasterophilus_rugatus:0.0867980424)94:0.0110385051,Dissodactylus_schmitti:0.0351380921)100:0.0290897561,((Tumidotheres_maculatus:0.0193902556,Tumidotheres_margarita:0.0334048088)100:0.0226852619,Tunicotheres_moseri:0.0910323796)93:0.0127501540)96:0.0064958934,Opisthopus_transversus:0.0345556683)89:0.0024264071,Juxtafabia_muliniarum:0.0920696646)84:0.0046788623,Pinnaxodes_major:0.0246526999)63:0.0003104352)90:0.0077112604,((Holothuriophilus_pacificus:0.0352947266,Pinnaxodes_chilensis:0.0227100924)99:0.0104582830,Holothuriophilus_trapeziformis:0.0327990322)92:0.0128832362)83:0.0044434875,Alarconia_guinotae:0.1157686465)38:0.0000023199)38:0.0133381226,(Pinnixulala_petersi:0.0226785136,(Pinnixulala_retinens:0.0282465391,Pinnixulala_valerii:0.0370016591)97:0.0082099287)100:0.0259014317)95:0.0608935989,Xenophthalmus_pinnotheroides:0.4344859081)89:0.0295107968,Ocypode_ceratophthalmus:0.2151884345)97:0.0389335032,Platychirograpsus_spectabilis:0.3009718749,Parasesarma_bidens:0.0912207459);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 23:30:52 2026
+Total CPU time used: 398.88714 seconds (0h:6m:38s)
+Total wall-clock time used: 405.0559049 seconds (0h:6m:45s)
+

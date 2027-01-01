@@ -1,0 +1,347 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 50 taxa with 2 partitions and 5019 total sites (55.694% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	12	3678	265	78	3370	3370	28S.fasta
+   2	DNA	50	1341	623	483	742	742	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: GTR+F+I+G4:28S.fasta,GTR+F+R4:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  GTR+F+I+G4        -7557.504   15137.009 + 3.01e-314   15137.081 + 3.23e-314   15205.320 + 1.48e-323
+   2  GTR+F+R4         -16849.368   33728.736 + 3.01e-314   33729.098 + 3.23e-314   33806.753 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  GTR+F+I+G4     0.0941  GTR{0.717856,2.63624,2.54285,0.267963,5.16437}+F{0.228772,0.2597,0.303711,0.207818}+I{0.669472}+G4{0.395537}
+   2  GTR+F+R4       3.4846  GTR{14.9428,7.1021,8.67153,1.34352,100}+F{0.315795,0.240571,0.18003,0.263604}+R4{0.582687,0.008932,0.123906,0.547405,0.176785,1.61975,0.116622,5.49315}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -24356.2964 (s.e. 637.8622)
+Unconstrained log-likelihood (without tree): -20418.5881
+Number of free parameters (#branches + #model parameters): 122
+Akaike information criterion (AIC) score: 48956.5928
+Corrected Akaike information criterion (AICc) score: 48962.7227
+Bayesian information criterion (BIC) score: 49752.1531
+
+Marginal log-likelihood of the tree: -26360.1543
+Marginal Akaike information criterion (mAIC) score: 52964.3086
+
+Total tree length (sum of branch lengths): 3.0681
+Sum of internal branch lengths: 0.5923 (19.3042% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Gorgonocephalus_pustulatum' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+   +----Bathypectinura_heros
++--| (89)
+|  |              +--------Ophiocypris_tuberculosa
+|  |           +--| (66)
+|  |           |  +----Ophiopsammus_angustus
+|  |        +--| (51)
+|  |        |  |        +--Ophiopsammus_maculatus
+|  |        |  |     +--| (100)
+|  |        |  |     |  +--Ophiopsammus_assimilis
+|  |        |  |  +--| (96)
+|  |        |  |  |  +--Ophiopsammus_yoldii
+|  |        |  +--| (54)
+|  |        |     |  +--Cryptopelta_granulifera
+|  |        |     +--| (100)
+|  |        |        |  +--Cryptopelta_longibrachialis
+|  |        |        +--| (97)
+|  |        |           +---Cryptopelta_tarltoni
+|  |     +--| (27)
+|  |     |  |              +--Ophioderma_appressum
+|  |     |  |           +--| (50)
+|  |     |  |           |  |  +--Ophioderma_anitae
+|  |     |  |           |  +--| (57)
+|  |     |  |           |     +----Ophioderma_ensiferum
+|  |     |  |        +--| (19)
+|  |     |  |        |  |     +---Ophioderma_devaneyi
+|  |     |  |        |  |  +--| (42)
+|  |     |  |        |  |  |  +---Ophioderma_wahlbergii
+|  |     |  |        |  +--| (79)
+|  |     |  |        |     +---Ophioderma_elaps
+|  |     |  |     +--| (20)
+|  |     |  |     |  |        +--Ophioderma_brevispinum
+|  |     |  |     |  |     +--| (100)
+|  |     |  |     |  |     |  +--Ophioderma_januarii
+|  |     |  |     |  |  +--| (99)
+|  |     |  |     |  |  |  +--Ophioderma_variegatum
+|  |     |  |     |  +--| (39)
+|  |     |  |     |     |           +--Ophioderma_cinereum
+|  |     |  |     |     |        +--| (61)
+|  |     |  |     |     |        |  +--Ophioderma_phoenium
+|  |     |  |     |     |     +--| (60)
+|  |     |  |     |     |     |  |     +**Ophioderma_aija
+|  |     |  |     |     |     |  |  +--| (100)
+|  |     |  |     |     |     |  |  |  +**Ophioderma_holmesii
+|  |     |  |     |     |     |  +--| (100)
+|  |     |  |     |     |     |     +--Ophioderma_teres
+|  |     |  |     |     |  +--| (55)
+|  |     |  |     |     |  |  +--Ophioderma_rubicundum
+|  |     |  |     |     +--| (56)
+|  |     |  |     |        |                 +--Ophioderma_longicaudum
+|  |     |  |     |        |              +--| (71)
+|  |     |  |     |        |              |  +--Ophioderma_africanum
+|  |     |  |     |        |           +--| (46)
+|  |     |  |     |        |           |  +---Ophioderma_guineense
+|  |     |  |     |        |        +**| (38)
+|  |     |  |     |        |        |  +--Ophioderma_zibrowii
+|  |     |  |     |        |     +--| (59)
+|  |     |  |     |        |     |  +--Ophioderma_hybridum
+|  |     |  |     |        |  +--| (57)
+|  |     |  |     |        |  |  +--Ophioderma_brevicaudum
+|  |     |  |     |        +--| (46)
+|  |     |  |     |           |  +--Ophioderma_occultum
+|  |     |  |     |           +--| (99)
+|  |     |  |     |              +--Ophioderma_panamense
+|  |     |  |  +--| (68)
+|  |     |  |  |  |     +--Ophioderma_guttatum
+|  |     |  |  |  |  +--| (33)
+|  |     |  |  |  |  |  +--Ophioderma_hendleri
+|  |     |  |  |  +--| (81)
+|  |     |  |  |     +--Ophioderma_squamosissimum
+|  |     |  +--| (33)
+|  |     |     |        +--------Ophiomyxa_flaccida
+|  |     |     |     +--| (85)
+|  |     |     |     |  |     +-----Ophiopeza_cylindrica
+|  |     |     |     |  |  +--| (91)
+|  |     |     |     |  |  |  |     +------Ophiarachnella_infernalis
+|  |     |     |     |  |  |  +-----| (100)
+|  |     |     |     |  |  |        +------Ophiarachnella_sphenisci
+|  |     |     |     |  +--| (96)
+|  |     |     |     |     +--------Ophiarachnella_similis
+|  |     |     |  +--| (69)
+|  |     |     |  |  |       +--Ophiarachnella_paucigranula
+|  |     |     |  |  |    +--| (97)
+|  |     |     |  |  |    |  +--Ophiarachnella_septemspinosa
+|  |     |     |  |  +----| (98)
+|  |     |     |  |       +--Ophiarachnella_stabilis
+|  |     |     +--| (74)
+|  |     |        |  +-----------------Ophiomastix_wendtii
+|  |     |        +--| (70)
+|  |     |           +-----Ophiarachnella_petersi
+|  |  +--| (36)
+|  |  |  |  +--Ophiarachnella_gorgonia
+|  |  |  +--| (98)
+|  |  |     +--Ophiarachnella_ramsayi
+|  +--| (69)
+|     +---Ophiochasma_stellatum
+|
++-----------------------------------------------------------Ophioplinthaca_plicata
+|
++---------------------Gorgonocephalus_pustulatum
+
+Tree in newick format:
+
+((Bathypectinura_heros:0.0476921482,(((((Ophiocypris_tuberculosa:0.0860741615,Ophiopsammus_angustus:0.0481059668)66:0.0061935973,(((Ophiopsammus_maculatus:0.0219281511,Ophiopsammus_assimilis:0.0323011775)100:0.0178017937,Ophiopsammus_yoldii:0.0323401883)96:0.0153392691,(Cryptopelta_granulifera:0.0286141215,(Cryptopelta_longibrachialis:0.0252067684,Cryptopelta_tarltoni:0.0437093436)97:0.0088742603)100:0.0238050356)54:0.0025262673)51:0.0066916064,(((((Ophioderma_appressum:0.0339309466,(Ophioderma_anitae:0.0339488420,Ophioderma_ensiferum:0.0544109220)57:0.0118097000)50:0.0022749743,((Ophioderma_devaneyi:0.0429078002,Ophioderma_wahlbergii:0.0451917365)42:0.0099076075,Ophioderma_elaps:0.0455379470)79:0.0146144077)19:0.0043211056,(((Ophioderma_brevispinum:0.0004747111,Ophioderma_januarii:0.0012098821)100:0.0276955961,Ophioderma_variegatum:0.0320644572)99:0.0274537410,((((Ophioderma_cinereum:0.0184458458,Ophioderma_phoenium:0.0094099779)61:0.0080675842,((Ophioderma_aija:0.0000010329,Ophioderma_holmesii:0.0000010329)100:0.0058779873,Ophioderma_teres:0.0060365918)100:0.0132558710)60:0.0085129099,Ophioderma_rubicundum:0.0345027941)55:0.0038978467,((((((Ophioderma_longicaudum:0.0057606006,Ophioderma_africanum:0.0084986088)71:0.0010328943,Ophioderma_guineense:0.0449667435)46:0.0014885364,Ophioderma_zibrowii:0.0045046180)38:0.0000025240,Ophioderma_hybridum:0.0022412530)59:0.0169505196,Ophioderma_brevicaudum:0.0345982755)57:0.0099519513,(Ophioderma_occultum:0.0173906302,Ophioderma_panamense:0.0272807890)99:0.0160180745)46:0.0035345232)56:0.0053469644)39:0.0029511160)20:0.0032295974,((Ophioderma_guttatum:0.0345832304,Ophioderma_hendleri:0.0287852460)33:0.0029259308,Ophioderma_squamosissimum:0.0314989511)81:0.0061880904)68:0.0147268569,(((Ophiomyxa_flaccida:0.0872408927,((Ophiopeza_cylindrica:0.0629598859,(Ophiarachnella_infernalis:0.0739187931,Ophiarachnella_sphenisci:0.0742376581)100:0.0618237209)91:0.0146954152,Ophiarachnella_similis:0.0921075166)96:0.0277944877)85:0.0123436595,((Ophiarachnella_paucigranula:0.0026328622,Ophiarachnella_septemspinosa:0.0042517452)97:0.0014414571,Ophiarachnella_stabilis:0.0047339084)98:0.0558308950)69:0.0089206469,(Ophiomastix_wendtii:0.1715569893,Ophiarachnella_petersi:0.0561775581)70:0.0318576645)74:0.0156229472)33:0.0050128572)27:0.0032141693,(Ophiarachnella_gorgonia:0.0286615275,Ophiarachnella_ramsayi:0.0273342478)98:0.0073001992)36:0.0118245100,Ophiochasma_stellatum:0.0453371793)69:0.0144997501)89:0.0226952701,Ophioplinthaca_plicata:0.5604114108,Gorgonocephalus_pustulatum:0.2142188468);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -24357.389884
+Robinson-Foulds distance between ML tree and consensus tree: 12
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+   +----Bathypectinura_heros
++--| (89)
+|  |              +--------Ophiocypris_tuberculosa
+|  |           +--| (66)
+|  |           |  +----Ophiopsammus_angustus
+|  |        +--| (51)
+|  |        |  |        +--Ophiopsammus_maculatus
+|  |        |  |     +--| (100)
+|  |        |  |     |  +--Ophiopsammus_assimilis
+|  |        |  |  +--| (96)
+|  |        |  |  |  +--Ophiopsammus_yoldii
+|  |        |  +--| (54)
+|  |        |     |  +--Cryptopelta_granulifera
+|  |        |     +--| (100)
+|  |        |        |  +--Cryptopelta_longibrachialis
+|  |        |        +--| (97)
+|  |        |           +---Cryptopelta_tarltoni
+|  |     +--| (27)
+|  |     |  |           +--Ophioderma_appressum
+|  |     |  |        +--| (50)
+|  |     |  |        |  |  +--Ophioderma_anitae
+|  |     |  |        |  +--| (57)
+|  |     |  |        |     +----Ophioderma_ensiferum
+|  |     |  |     +--| (35)
+|  |     |  |     |  |           +--Ophioderma_brevispinum
+|  |     |  |     |  |        +--| (100)
+|  |     |  |     |  |        |  +--Ophioderma_januarii
+|  |     |  |     |  |     +--| (99)
+|  |     |  |     |  |     |  +--Ophioderma_variegatum
+|  |     |  |     |  |  +--| (39)
+|  |     |  |     |  |  |  |           +--Ophioderma_cinereum
+|  |     |  |     |  |  |  |        +--| (61)
+|  |     |  |     |  |  |  |        |  +--Ophioderma_phoenium
+|  |     |  |     |  |  |  |     +--| (60)
+|  |     |  |     |  |  |  |     |  |     +--Ophioderma_aija
+|  |     |  |     |  |  |  |     |  |  +--| (100)
+|  |     |  |     |  |  |  |     |  |  |  +--Ophioderma_holmesii
+|  |     |  |     |  |  |  |     |  +--| (100)
+|  |     |  |     |  |  |  |     |     +--Ophioderma_teres
+|  |     |  |     |  |  |  |  +--| (55)
+|  |     |  |     |  |  |  |  |  +--Ophioderma_rubicundum
+|  |     |  |     |  |  |  +--| (56)
+|  |     |  |     |  |  |     |                 +--Ophioderma_longicaudum
+|  |     |  |     |  |  |     |              +--| (71)
+|  |     |  |     |  |  |     |              |  +--Ophioderma_africanum
+|  |     |  |     |  |  |     |           +--| (43)
+|  |     |  |     |  |  |     |           |  +--Ophioderma_zibrowii
+|  |     |  |     |  |  |     |        +--| (46)
+|  |     |  |     |  |  |     |        |  +--Ophioderma_hybridum
+|  |     |  |     |  |  |     |     +--| (59)
+|  |     |  |     |  |  |     |     |  +---Ophioderma_guineense
+|  |     |  |     |  |  |     |  +--| (57)
+|  |     |  |     |  |  |     |  |  +--Ophioderma_brevicaudum
+|  |     |  |     |  |  |     +--| (46)
+|  |     |  |     |  |  |        |  +--Ophioderma_occultum
+|  |     |  |     |  |  |        +--| (99)
+|  |     |  |     |  |  |           +--Ophioderma_panamense
+|  |     |  |     |  +--| (27)
+|  |     |  |     |     |     +--Ophioderma_guttatum
+|  |     |  |     |     |  +--| (63)
+|  |     |  |     |     |  |  +--Ophioderma_squamosissimum
+|  |     |  |     |     +--| (81)
+|  |     |  |     |        +--Ophioderma_hendleri
+|  |     |  |  +--| (68)
+|  |     |  |  |  |  +---Ophioderma_devaneyi
+|  |     |  |  |  +--| (79)
+|  |     |  |  |     |  +---Ophioderma_elaps
+|  |     |  |  |     +--| (54)
+|  |     |  |  |        +----Ophioderma_wahlbergii
+|  |     |  +--| (33)
+|  |     |     |        +--------Ophiomyxa_flaccida
+|  |     |     |     +--| (85)
+|  |     |     |     |  |     +-----Ophiopeza_cylindrica
+|  |     |     |     |  |  +--| (91)
+|  |     |     |     |  |  |  |     +------Ophiarachnella_infernalis
+|  |     |     |     |  |  |  +-----| (100)
+|  |     |     |     |  |  |        +------Ophiarachnella_sphenisci
+|  |     |     |     |  +--| (96)
+|  |     |     |     |     +--------Ophiarachnella_similis
+|  |     |     |  +--| (69)
+|  |     |     |  |  |        +--Ophiarachnella_paucigranula
+|  |     |     |  |  |     +--| (97)
+|  |     |     |  |  |     |  +--Ophiarachnella_septemspinosa
+|  |     |     |  |  +-----| (98)
+|  |     |     |  |        +--Ophiarachnella_stabilis
+|  |     |     +--| (74)
+|  |     |        |  +-----------------Ophiomastix_wendtii
+|  |     |        +--| (70)
+|  |     |           +-----Ophiarachnella_petersi
+|  |  +--| (36)
+|  |  |  |  +--Ophiarachnella_gorgonia
+|  |  |  +--| (98)
+|  |  |     +--Ophiarachnella_ramsayi
+|  +--| (69)
+|     +---Ophiochasma_stellatum
+|
++-----------------------------------------------------------Ophioplinthaca_plicata
+|
++---------------------Gorgonocephalus_pustulatum
+
+
+Consensus tree in newick format: 
+
+((Bathypectinura_heros:0.0481835303,(((((Ophiocypris_tuberculosa:0.0861763994,Ophiopsammus_angustus:0.0486804190)66:0.0060268577,(((Ophiopsammus_maculatus:0.0220953805,Ophiopsammus_assimilis:0.0322268938)100:0.0177396813,Ophiopsammus_yoldii:0.0325896248)96:0.0151957929,(Cryptopelta_granulifera:0.0286722264,(Cryptopelta_longibrachialis:0.0252500462,Cryptopelta_tarltoni:0.0438094106)97:0.0088783048)100:0.0238519078)54:0.0026155239)51:0.0069337208,((((Ophioderma_appressum:0.0342797773,(Ophioderma_anitae:0.0343578888,Ophioderma_ensiferum:0.0546965869)57:0.0126581964)50:0.0045354850,((((Ophioderma_brevispinum:0.0004688737,Ophioderma_januarii:0.0012064523)100:0.0271513995,Ophioderma_variegatum:0.0326577838)99:0.0277517204,((((Ophioderma_cinereum:0.0183141137,Ophioderma_phoenium:0.0094214183)61:0.0080337553,((Ophioderma_aija:0.0000029528,Ophioderma_holmesii:0.0000026591)100:0.0059609330,Ophioderma_teres:0.0059686707)100:0.0132127784)60:0.0083996257,Ophioderma_rubicundum:0.0348269470)55:0.0039673938,((((((Ophioderma_longicaudum:0.0055593475,Ophioderma_africanum:0.0083120551)71:0.0023641746,Ophioderma_zibrowii:0.0044047461)43:0.0025153840,Ophioderma_hybridum:0.0000024560)46:0.0000028488,Ophioderma_guineense:0.0442714744)59:0.0149950006,Ophioderma_brevicaudum:0.0343527891)57:0.0105041847,(Ophioderma_occultum:0.0181869292,Ophioderma_panamense:0.0265861062)99:0.0160676781)46:0.0035187615)56:0.0050796642)39:0.0024579381,((Ophioderma_guttatum:0.0352926615,Ophioderma_squamosissimum:0.0311619487)63:0.0028810460,Ophioderma_hendleri:0.0300429118)81:0.0055997711)27:0.0038082429)35:0.0038507423,(Ophioderma_devaneyi:0.0462417320,(Ophioderma_elaps:0.0440560573,Ophioderma_wahlbergii:0.0492236614)54:0.0049379484)79:0.0142895636)68:0.0133850998,(((Ophiomyxa_flaccida:0.0867346273,((Ophiopeza_cylindrica:0.0625731923,(Ophiarachnella_infernalis:0.0740596808,Ophiarachnella_sphenisci:0.0743588632)100:0.0618754840)91:0.0144707674,Ophiarachnella_similis:0.0924862950)96:0.0277977710)85:0.0119648133,((Ophiarachnella_paucigranula:0.0026259058,Ophiarachnella_septemspinosa:0.0042471286)97:0.0014079550,Ophiarachnella_stabilis:0.0047619632)98:0.0566333388)69:0.0089905365,(Ophiomastix_wendtii:0.1728679762,Ophiarachnella_petersi:0.0571679768)70:0.0309142187)74:0.0171703535)33:0.0037677157)27:0.0028982984,(Ophiarachnella_gorgonia:0.0285005299,Ophiarachnella_ramsayi:0.0276975528)98:0.0074521269)36:0.0115782367,Ophiochasma_stellatum:0.0458222928)69:0.0141004154)89:0.0225766241,Ophioplinthaca_plicata:0.5612960521,Gorgonocephalus_pustulatum:0.2142499116);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 22:29:07 2026
+Total CPU time used: 159.784646 seconds (0h:2m:39s)
+Total wall-clock time used: 164.3872721 seconds (0h:2m:44s)
+

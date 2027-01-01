@@ -1,0 +1,337 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 46 taxa with 4 partitions and 1839 total sites (43.8932% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	10	498	234	102	222	222	16S.fasta
+   2	DNA	45	652	310	247	347	347	COI.fasta
+   3	DNA	25	375	162	130	222	222	CYTB.fasta
+   4	DNA	12	314	68	16	145	145	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TVM+F+G4:16S.fasta,TIM2+F+I+G4:COI.fasta,TPM3u+F+G4:CYTB.fasta,F81+R2:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TVM+F+G4          -2489.948    4997.897 + 3.04e-314    4998.265 + 3.23e-314    5035.792 + 1.48e-323
+   2  TIM2+F+I+G4       -6552.205   13122.410 + 3.04e-314   13122.690 + 3.23e-314   13162.730 + 1.48e-323
+   3  TPM3u+F+G4        -2306.444    4626.888 + 3.04e-314    4627.193 + 3.23e-314    4654.377 + 1.48e-323
+   4  F81+R2            -1084.109    2174.219 + 3.04e-314    2174.296 + 3.23e-314    2185.467 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TVM+F+G4       0.3982  TVM{2.98521,10.0482,9.52504,0.620859}+F{0.332528,0.164726,0.202114,0.300633}+G4{0.576392}
+   2  TIM2+F+I+G4    1.2474  TIM2{1.90631,13.0823,18.6117}+F{0.273642,0.192795,0.189874,0.34369}+I{0.483282}+G4{0.728365}
+   3  TPM3u+F+G4     1.5567  TPM3u{3.75454,34.8089}+F{0.305741,0.205755,0.144208,0.344296}+G4{0.228952}
+   4  F81+F+R2       0.7759  F81+F{0.226447,0.247736,0.257769,0.268047}+R2{0.940329,0.378529,0.0596706,10.7936}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -12430.1722 (s.e. 336.1841)
+Unconstrained log-likelihood (without tree): -7609.2470
+Number of free parameters (#branches + #model parameters): 119
+Akaike information criterion (AIC) score: 25098.3443
+Corrected Akaike information criterion (AICc) score: 25114.9587
+Bayesian information criterion (BIC) score: 25754.8646
+
+Marginal log-likelihood of the tree: -13932.2683
+Marginal Akaike information criterion (mAIC) score: 28102.5367
+
+Total tree length (sum of branch lengths): 6.3031
+Sum of internal branch lengths: 1.0801 (17.1353% of tree length)
+
+WARNING: 2 near-zero internal branches (<0.0005) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Aplysia_punctata' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                             +**Benedictia_baicalensis
+                                          +--| (100)
+                                          |  +--Benedictia_michnoi
+                                       +--| (97)
+                                       |  |  +--Benedictia_maxima
+                                       |  +--| (98)
+                                       |     +--Benedictia_pumyla
+                                    +--| (94)
+                                    |  |  +**Benedictia_distinguenda
+                                    |  +--| (99)
+                                    |     +--Benedictia_fragilis
+                                 +--| (93)
+                                 |  +--Yaroslawiella_eximia
+                              +--| (82)
+                              |  |     +--Kobeltocochlea_lindholmiana
+                              |  |  +--| (100)
+                              |  |  |  +--Kobeltocochlea_olchonensis
+                              |  +--| (100)
+                              |     +--Kobeltocochlea_martensiana
+                           +--| (80)
+                           |  +--Kobeltocochlea_falsipumyla
+                        +--| (94)
+                        |  +--Benedictia_nana
+                     +--| (83)
+                     |  |  +--Lithoglyphus_naticoides
+                     |  +--| (99)
+                     |     +--Lithoglyphus_prasinus
+                  +--| (64)
+                  |  |        +--Fluminicola_coloradoensis
+                  |  |     +--| (100)
+                  |  |     |  +--Fluminicola_fuscus
+                  |  |  +--| (100)
+                  |  |  |  +--Fluminicola_insolitus
+                  |  +--| (78)
+                  |     |                    +--Fluminicola_ahjumawi
+                  |     |                 +--| (94)
+                  |     |                 |  |     +--Fluminicola_caballensis
+                  |     |                 |  |  +--| (96)
+                  |     |                 |  |  |  +--Fluminicola_erosus
+                  |     |                 |  +--| (99)
+                  |     |                 |     +--Fluminicola_favillaceus
+                  |     |              +--| (95)
+                  |     |              |  +--Fluminicola_lunsfordensis
+                  |     |           +--| (91)
+                  |     |           |  +--Fluminicola_neritoides
+                  |     |        +--| (94)
+                  |     |        |  |  +--Fluminicola_modoci
+                  |     |        |  +--| (93)
+                  |     |        |     +--Fluminicola_seminalis
+                  |     |     +--| (79)
+                  |     |     |  +--Fluminicola_klamathensis
+                  |     |  +--| (86)
+                  |     |  |  |           +--Fluminicola_anserinus
+                  |     |  |  |        +--| (78)
+                  |     |  |  |        |  |     +--Fluminicola_fremonti
+                  |     |  |  |        |  |  +**| (59)
+                  |     |  |  |        |  |  |  +--Fluminicola_multifarius
+                  |     |  |  |        |  +--| (78)
+                  |     |  |  |        |     +--Fluminicola_scopulinus
+                  |     |  |  |     +--| (69)
+                  |     |  |  |     |  |  +--Fluminicola_dalli
+                  |     |  |  |     |  +--| (97)
+                  |     |  |  |     |     +--Fluminicola_virginius
+                  |     |  |  |  +--| (98)
+                  |     |  |  |  |  |  +--Fluminicola_potemicus
+                  |     |  |  |  |  +**| (67)
+                  |     |  |  |  |     +--Fluminicola_umbilicatus
+                  |     |  |  +--| (87)
+                  |     |  |     |  +--Fluminicola_turbiniformis
+                  |     |  |     +--| (100)
+                  |     |  |        +--Fluminicola_warnerensis
+                  |     +--| (67)
+                  |        +--Fluminicola_fresti
+               +--| (81)
+               |  +------Gillia_altilis
+            +--| (92)
+            |  |  +--Fluminicola_umpquaensis
+            |  +--| (90)
+            |     +--Fluminicola_virens
+         +--| (69)
+         |  +-----Coxiella_striata
+      +--| (75)
+      |  +------Pyrgulopsis_peculiaris
+   +--| (50)
+   |  +---------Crepidula_unguiformis
++--| (56)
+|  +-------Pristinicola_hemphilli
+|
++----------------Melanella_acicula
+|
++----------------------------------------------------------Aplysia_punctata
+
+Tree in newick format:
+
+((((((((((((((((Benedictia_baicalensis:0.0000012290,Benedictia_michnoi:0.0033247405)100:0.0029202666,(Benedictia_maxima:0.0035824160,Benedictia_pumyla:0.0040886548)98:0.0031606997)97:0.0026355183,(Benedictia_distinguenda:0.0000021185,Benedictia_fragilis:0.0048549490)99:0.0064878992)94:0.0053494167,Yaroslawiella_eximia:0.0259275063)93:0.0032112882,((Kobeltocochlea_lindholmiana:0.0026677652,Kobeltocochlea_olchonensis:0.0065827111)100:0.0108542413,Kobeltocochlea_martensiana:0.0156293472)100:0.0214131490)82:0.0039903722,Kobeltocochlea_falsipumyla:0.0338311038)80:0.0075143002,Benedictia_nana:0.0120498504)94:0.0146774156,(Lithoglyphus_naticoides:0.0200237153,Lithoglyphus_prasinus:0.0071614554)99:0.0551117469)83:0.0330681888,(((Fluminicola_coloradoensis:0.0171473168,Fluminicola_fuscus:0.0184641645)100:0.0451445591,Fluminicola_insolitus:0.0516701070)100:0.0361888369,(((((((Fluminicola_ahjumawi:0.0104845853,((Fluminicola_caballensis:0.0114046437,Fluminicola_erosus:0.0084535029)96:0.0022143738,Fluminicola_favillaceus:0.0056080492)99:0.0106880586)94:0.0023449543,Fluminicola_lunsfordensis:0.0070607623)95:0.0108802164,Fluminicola_neritoides:0.0377511095)91:0.0102264386,(Fluminicola_modoci:0.0348497418,Fluminicola_seminalis:0.0278009572)93:0.0139174331)94:0.0160584991,Fluminicola_klamathensis:0.0427320577)79:0.0029148655,((((Fluminicola_anserinus:0.0194251546,((Fluminicola_fremonti:0.0233936678,Fluminicola_multifarius:0.0286426767)59:0.0000021024,Fluminicola_scopulinus:0.0188068584)78:0.0028296210)78:0.0014914379,(Fluminicola_dalli:0.0153665864,Fluminicola_virginius:0.0354970996)97:0.0097734477)69:0.0021241652,(Fluminicola_potemicus:0.0231992032,Fluminicola_umbilicatus:0.0165798571)67:0.0000022548)98:0.0183707027,(Fluminicola_turbiniformis:0.0140122572,Fluminicola_warnerensis:0.0100264939)100:0.0414499024)87:0.0090189672)86:0.0223313864,Fluminicola_fresti:0.0494012231)67:0.0164015684)78:0.0862434779)64:0.0369865057,Gillia_altilis:0.2689713200)81:0.0517420513,(Fluminicola_umpquaensis:0.0159135283,Fluminicola_virens:0.0145089260)90:0.0937887418)92:0.0694355497,Coxiella_striata:0.2545829064)69:0.0442210185,Pyrgulopsis_peculiaris:0.2979051620)75:0.0707665302,Crepidula_unguiformis:0.4074682416)50:0.0539698722,Pristinicola_hemphilli:0.3444947353)56:0.1281374448,Melanella_acicula:0.6522120049,Aplysia_punctata:2.2995183470);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -12430.173846
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                             +--Benedictia_baicalensis
+                                          +--| (100)
+                                          |  +--Benedictia_michnoi
+                                       +--| (97)
+                                       |  |  +--Benedictia_maxima
+                                       |  +--| (98)
+                                       |     +--Benedictia_pumyla
+                                    +--| (94)
+                                    |  |  +--Benedictia_distinguenda
+                                    |  +--| (99)
+                                    |     +--Benedictia_fragilis
+                                 +--| (93)
+                                 |  +--Yaroslawiella_eximia
+                              +--| (82)
+                              |  |     +--Kobeltocochlea_lindholmiana
+                              |  |  +--| (100)
+                              |  |  |  +--Kobeltocochlea_olchonensis
+                              |  +--| (100)
+                              |     +--Kobeltocochlea_martensiana
+                           +--| (80)
+                           |  +--Kobeltocochlea_falsipumyla
+                        +--| (94)
+                        |  +--Benedictia_nana
+                     +--| (83)
+                     |  |  +--Lithoglyphus_naticoides
+                     |  +--| (99)
+                     |     +--Lithoglyphus_prasinus
+                  +--| (64)
+                  |  |        +--Fluminicola_coloradoensis
+                  |  |     +--| (100)
+                  |  |     |  +--Fluminicola_fuscus
+                  |  |  +--| (100)
+                  |  |  |  +--Fluminicola_insolitus
+                  |  +--| (78)
+                  |     |                    +--Fluminicola_ahjumawi
+                  |     |                 +--| (94)
+                  |     |                 |  |     +--Fluminicola_caballensis
+                  |     |                 |  |  +--| (96)
+                  |     |                 |  |  |  +--Fluminicola_erosus
+                  |     |                 |  +--| (99)
+                  |     |                 |     +--Fluminicola_favillaceus
+                  |     |              +--| (95)
+                  |     |              |  +--Fluminicola_lunsfordensis
+                  |     |           +--| (91)
+                  |     |           |  +--Fluminicola_neritoides
+                  |     |        +--| (94)
+                  |     |        |  |  +--Fluminicola_modoci
+                  |     |        |  +--| (93)
+                  |     |        |     +--Fluminicola_seminalis
+                  |     |     +--| (79)
+                  |     |     |  +--Fluminicola_klamathensis
+                  |     |  +--| (86)
+                  |     |  |  |           +--Fluminicola_anserinus
+                  |     |  |  |        +--| (78)
+                  |     |  |  |        |  |     +--Fluminicola_fremonti
+                  |     |  |  |        |  |  +--| (59)
+                  |     |  |  |        |  |  |  +--Fluminicola_multifarius
+                  |     |  |  |        |  +--| (78)
+                  |     |  |  |        |     +--Fluminicola_scopulinus
+                  |     |  |  |     +--| (69)
+                  |     |  |  |     |  |  +--Fluminicola_dalli
+                  |     |  |  |     |  +--| (97)
+                  |     |  |  |     |     +--Fluminicola_virginius
+                  |     |  |  |  +--| (98)
+                  |     |  |  |  |  |  +--Fluminicola_potemicus
+                  |     |  |  |  |  +--| (67)
+                  |     |  |  |  |     +--Fluminicola_umbilicatus
+                  |     |  |  +--| (87)
+                  |     |  |     |  +--Fluminicola_turbiniformis
+                  |     |  |     +--| (100)
+                  |     |  |        +--Fluminicola_warnerensis
+                  |     +--| (67)
+                  |        +--Fluminicola_fresti
+               +--| (81)
+               |  +------Gillia_altilis
+            +--| (92)
+            |  |  +--Fluminicola_umpquaensis
+            |  +--| (90)
+            |     +--Fluminicola_virens
+         +--| (69)
+         |  +-----Coxiella_striata
+      +--| (75)
+      |  +------Pyrgulopsis_peculiaris
+   +--| (50)
+   |  +---------Crepidula_unguiformis
++--| (56)
+|  +-------Pristinicola_hemphilli
+|
++----------------Melanella_acicula
+|
++-----------------------------------------------------------Aplysia_punctata
+
+
+Consensus tree in newick format: 
+
+((((((((((((((((Benedictia_baicalensis:0.0000026724,Benedictia_michnoi:0.0033242624)100:0.0029196062,(Benedictia_maxima:0.0035815596,Benedictia_pumyla:0.0040878379)98:0.0031606157)97:0.0026366565,(Benedictia_distinguenda:0.0000020139,Benedictia_fragilis:0.0048544342)99:0.0064880460)94:0.0053504456,Yaroslawiella_eximia:0.0259263441)93:0.0032116469,((Kobeltocochlea_lindholmiana:0.0026679916,Kobeltocochlea_olchonensis:0.0065822885)100:0.0108531191,Kobeltocochlea_martensiana:0.0156286249)100:0.0214123283)82:0.0039896458,Kobeltocochlea_falsipumyla:0.0338305891)80:0.0075146633,Benedictia_nana:0.0120508800)94:0.0146653974,(Lithoglyphus_naticoides:0.0200230971,Lithoglyphus_prasinus:0.0071611456)99:0.0551243571)83:0.0330415206,(((Fluminicola_coloradoensis:0.0171516129,Fluminicola_fuscus:0.0184596704)100:0.0451453517,Fluminicola_insolitus:0.0516660043)100:0.0362024094,(((((((Fluminicola_ahjumawi:0.0104852807,((Fluminicola_caballensis:0.0114047102,Fluminicola_erosus:0.0084528369)96:0.0022155491,Fluminicola_favillaceus:0.0056071638)99:0.0106880196)94:0.0023441108,Fluminicola_lunsfordensis:0.0070602906)95:0.0108786130,Fluminicola_neritoides:0.0377494047)91:0.0102275439,(Fluminicola_modoci:0.0348469093,Fluminicola_seminalis:0.0278007970)93:0.0139166316)94:0.0160587933,Fluminicola_klamathensis:0.0427283261)79:0.0029140874,((((Fluminicola_anserinus:0.0194244099,((Fluminicola_fremonti:0.0233927724,Fluminicola_multifarius:0.0286418885)59:0.0000020119,Fluminicola_scopulinus:0.0188057549)78:0.0028293754)78:0.0014914357,(Fluminicola_dalli:0.0153663726,Fluminicola_virginius:0.0354954840)97:0.0097725310)69:0.0021234879,(Fluminicola_potemicus:0.0231981416,Fluminicola_umbilicatus:0.0165788763)67:0.0000026950)98:0.0183717440,(Fluminicola_turbiniformis:0.0140104961,Fluminicola_warnerensis:0.0100264014)100:0.0414469049)87:0.0090200868)86:0.0223202714,Fluminicola_fresti:0.0494070275)67:0.0163846539)78:0.0862541678)64:0.0376732542,Gillia_altilis:0.2687272602)81:0.0511766603,(Fluminicola_umpquaensis:0.0159678431,Fluminicola_virens:0.0144339818)90:0.0937314615)92:0.0695204080,Coxiella_striata:0.2545923372)69:0.0442104154,Pyrgulopsis_peculiaris:0.2979338711)75:0.0707173540,Crepidula_unguiformis:0.4074360754)50:0.0540671194,Pristinicola_hemphilli:0.3444324782)56:0.1279010144,Melanella_acicula:0.6523558971,Aplysia_punctata:2.2995608261);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 20:24:35 2026
+Total CPU time used: 29.070056 seconds (0h:0m:29s)
+Total wall-clock time used: 29.6724658 seconds (0h:0m:29s)
+

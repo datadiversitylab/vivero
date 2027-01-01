@@ -1,0 +1,247 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 25 taxa with 3 partitions and 1336 total sites (26.7964% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	16	254	40	14	193	193	16S.fasta
+   2	DNA	11	476	69	21	347	347	28S.fasta
+   3	DNA	25	606	253	184	341	341	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM2u+F+I:16S.fasta,TN+F:28S.fasta,TIM+F+I+R3:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM2u+F+I          -684.661    1383.323 + 3.01e-314    1383.778 + 3.23e-314    1408.084 + 1.48e-323
+   2  TN+F              -1306.573    2625.147 + 3.01e-314    2625.326 + 3.23e-314    2650.139 + 1.48e-323
+   3  TIM+F+I+R3        -4149.311    8322.623 + 3.01e-314    8323.149 + 3.23e-314    8375.505 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM2u+F+I      0.1520  TPM2u{5.71224,13.9934}+F{0.292394,0.152149,0.231268,0.32419}+I{0.49742}
+   2  TN+F           0.1604  TN{3.58134,6.25433}+F{0.228949,0.293307,0.322017,0.155728}
+   3  TIM+F+I+R3     2.0149  TIM{15.804,6.4858,36.3634}+F{0.287181,0.165406,0.180602,0.366811}+I{0.483281}+R3{0.2813,0.30584,0.2236,3.01582,0.0118188,20.2754}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -6138.1149 (s.e. 196.8203)
+Unconstrained log-likelihood (without tree): -4447.5734
+Number of free parameters (#branches + #model parameters): 71
+Akaike information criterion (AIC) score: 12418.2298
+Corrected Akaike information criterion (AICc) score: 12426.3184
+Bayesian information criterion (BIC) score: 12787.2477
+
+Marginal log-likelihood of the tree: -6830.2642
+Marginal Akaike information criterion (mAIC) score: 13802.5285
+
+Total tree length (sum of branch lengths): 2.5128
+Sum of internal branch lengths: 0.6177 (24.5822% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Aplysia_californica' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+             +--Megalovalvata_piligera
+          +--| (93)
+          |  +--Megalovalvata_baicalensis
++---------| (99)
+|         |              +**Valvata_aliena
+|         |           +--| (100)
+|         |           |  +**Valvata_sorensis
+|         |        +--| (63)
+|         |        |  |        +--Valvata_montenegrina
+|         |        |  |     +--| (97)
+|         |        |  |     |  +--Valvata_piscinalis
+|         |        |  |  +--| (87)
+|         |        |  |  |  |  +--Valvata_stenotrema
+|         |        |  |  |  +--| (95)
+|         |        |  |  |     +--Valvata_klemmi
+|         |        |  +--| (75)
+|         |        |     +--Valvata_rhabdota
+|         |     +--| (54)
+|         |     |  |  +--Valvata_biwaensis
+|         |     |  +--| (93)
+|         |     |     |  +--Valvata_confusa
+|         |     |     +--| (89)
+|         |     |        |  +--Valvata_japonica
+|         |     |        +--| (91)
+|         |     |           +--Valvata_kizakikoensis
+|         |  +--| (87)
+|         |  |  |           +--Valvata_hokkaidoensis
+|         |  |  |        +--| (100)
+|         |  |  |        |  +--Valvata_sibirica
+|         |  |  |     +--| (96)
+|         |  |  |     |  +--Valvata_middendorffi
+|         |  |  |  +--| (67)
+|         |  |  |  |  |  +--Valvata_lewisi
+|         |  |  |  |  +--| (98)
+|         |  |  |  |     +--Valvata_sincera
+|         |  |  +--| (40)
+|         |  |     |  +--Valvata_humeralis
+|         |  |     +--| (87)
+|         |  |        |  +--Valvata_tricarinata
+|         |  |        +--| (89)
+|         |  |           +--Valvata_utahensis
+|         +--| (78)
+|            |      +--Valvata_relicta
+|            +------| (100)
+|                   +--Valvata_cristata
+|
++------------------------------Cornirostra_pellucida
+|
++-----------------------------------------------------------Aplysia_californica
+
+Tree in newick format:
+
+(((Megalovalvata_piligera:0.0274858695,Megalovalvata_baicalensis:0.0514290766)93:0.0469819195,(((((Valvata_aliena:0.0000020966,Valvata_sorensis:0.0000010000)100:0.0359984896,(((Valvata_montenegrina:0.0097301061,Valvata_piscinalis:0.0111428625)97:0.0109763034,(Valvata_stenotrema:0.0120312478,Valvata_klemmi:0.0024845701)95:0.0081473325)87:0.0055056059,Valvata_rhabdota:0.0266915034)75:0.0071976182)63:0.0084863961,(Valvata_biwaensis:0.0102533410,(Valvata_confusa:0.0159967561,(Valvata_japonica:0.0066618616,Valvata_kizakikoensis:0.0073766444)91:0.0042566429)89:0.0021324661)93:0.0098938363)54:0.0059440118,((((Valvata_hokkaidoensis:0.0027297703,Valvata_sibirica:0.0074170054)100:0.0209377416,Valvata_middendorffi:0.0228964163)96:0.0237617310,(Valvata_lewisi:0.0056301971,Valvata_sincera:0.0147181241)98:0.0222084575)67:0.0078168508,(Valvata_humeralis:0.0171098971,(Valvata_tricarinata:0.0269394672,Valvata_utahensis:0.0138919854)89:0.0243102045)87:0.0210797797)40:0.0073091770)87:0.0506720050,(Valvata_relicta:0.0381714038,Valvata_cristata:0.0225237897)100:0.1199190153)78:0.0315504546)99:0.1786185331,Cornirostra_pellucida:0.5227380212,Aplysia_californica:0.9830654973);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -6138.117109
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+             +--Megalovalvata_piligera
+          +--| (93)
+          |  +--Megalovalvata_baicalensis
++---------| (99)
+|         |              +--Valvata_aliena
+|         |           +--| (100)
+|         |           |  +--Valvata_sorensis
+|         |        +--| (63)
+|         |        |  |        +--Valvata_montenegrina
+|         |        |  |     +--| (97)
+|         |        |  |     |  +--Valvata_piscinalis
+|         |        |  |  +--| (87)
+|         |        |  |  |  |  +--Valvata_stenotrema
+|         |        |  |  |  +--| (95)
+|         |        |  |  |     +--Valvata_klemmi
+|         |        |  +--| (75)
+|         |        |     +--Valvata_rhabdota
+|         |     +--| (54)
+|         |     |  |  +--Valvata_biwaensis
+|         |     |  +--| (93)
+|         |     |     |  +--Valvata_confusa
+|         |     |     +--| (89)
+|         |     |        |  +--Valvata_japonica
+|         |     |        +--| (91)
+|         |     |           +--Valvata_kizakikoensis
+|         |  +--| (87)
+|         |  |  |           +--Valvata_hokkaidoensis
+|         |  |  |        +--| (100)
+|         |  |  |        |  +--Valvata_sibirica
+|         |  |  |     +--| (96)
+|         |  |  |     |  +--Valvata_middendorffi
+|         |  |  |  +--| (67)
+|         |  |  |  |  |  +--Valvata_lewisi
+|         |  |  |  |  +--| (98)
+|         |  |  |  |     +--Valvata_sincera
+|         |  |  +--| (40)
+|         |  |     |  +--Valvata_humeralis
+|         |  |     +--| (87)
+|         |  |        |  +--Valvata_tricarinata
+|         |  |        +--| (89)
+|         |  |           +--Valvata_utahensis
+|         +--| (78)
+|            |      +--Valvata_relicta
+|            +------| (100)
+|                   +--Valvata_cristata
+|
++------------------------------Cornirostra_pellucida
+|
++-----------------------------------------------------------Aplysia_californica
+
+
+Consensus tree in newick format: 
+
+(((Megalovalvata_piligera:0.0274318460,Megalovalvata_baicalensis:0.0515810756)93:0.0472002900,(((((Valvata_aliena:0.0000027065,Valvata_sorensis:0.0000026142)100:0.0360880400,(((Valvata_montenegrina:0.0097404200,Valvata_piscinalis:0.0111724447)97:0.0109928529,(Valvata_stenotrema:0.0120597932,Valvata_klemmi:0.0024942115)95:0.0081605600)87:0.0054929860,Valvata_rhabdota:0.0267616361)75:0.0071946395)63:0.0084978148,(Valvata_biwaensis:0.0102754152,(Valvata_confusa:0.0160277989,(Valvata_japonica:0.0066695943,Valvata_kizakikoensis:0.0073920021)91:0.0042654576)89:0.0021304366)93:0.0099242174)54:0.0059413936,((((Valvata_hokkaidoensis:0.0027150413,Valvata_sibirica:0.0074323680)100:0.0209512070,Valvata_middendorffi:0.0229007534)96:0.0237821809,(Valvata_lewisi:0.0056178277,Valvata_sincera:0.0147414504)98:0.0222326731)67:0.0077894517,(Valvata_humeralis:0.0171091561,(Valvata_tricarinata:0.0269419232,Valvata_utahensis:0.0139193500)89:0.0243350400)87:0.0210972230)40:0.0073055232)87:0.0506003805,(Valvata_relicta:0.0379855880,Valvata_cristata:0.0227190594)100:0.1203168822)78:0.0314591835)99:0.1781767974,Cornirostra_pellucida:0.5235233192,Aplysia_californica:0.9836198159);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 01:39:39 2027
+Total CPU time used: 8.81989 seconds (0h:0m:8s)
+Total wall-clock time used: 9.003678083 seconds (0h:0m:9s)
+

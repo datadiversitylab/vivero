@@ -1,0 +1,388 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 58 taxa with 5 partitions and 3954 total sites (38.6379% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	37	324	113	46	240	240	12S.fasta
+   2	DNA	42	325	76	28	268	268	16S.fasta
+   3	DNA	27	1925	185	83	1757	1757	28S.fasta
+   4	DNA	54	1054	431	316	664	664	COI.fasta
+   5	DNA	19	326	141	97	208	208	CYTB.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM3u+F+R2:12S.fasta,HKY+F+R2:16S.fasta,TVM+I+G4:28S.fasta,GTR+F+I+G4:COI.fasta,GTR+F+I+G4:CYTB.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM3u+F+R2        -1526.880    3069.760 + 3.03e-314    3070.217 + 3.23e-314    3100.006 + 1.48e-323
+   2  HKY+F+R2          -1183.850    2381.700 + 3.03e-314    2382.054 + 3.23e-314    2408.187 + 1.48e-323
+   3  TVM+I+G4          -4427.745    8869.490 + 3.03e-314    8869.548 + 3.23e-314    8908.429 + 1.48e-323
+   4  GTR+F+I+G4       -10120.292   20262.583 + 3.03e-314   20262.836 + 3.23e-314   20317.147 + 1.48e-323
+   5  GTR+F+I+G4        -2185.176    4392.352 + 3.03e-314    4393.193 + 3.23e-314    4434.008 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM3u+F+R2     0.3531  TPM3u{0.159523,2.65926}+F{0.348418,0.118086,0.162166,0.371329}+R2{0.862037,0.23366,0.137963,5.78836}
+   2  HKY+F+R2       0.2333  HKY{3.73833}+F{0.373918,0.0952108,0.177091,0.35378}+R2{0.910932,0.262319,0.0890682,8.54452}
+   3  TVM+F+I+G4     0.1753  TVM{1.05029,4.47907,2.89563,0.03838}+F{0.271175,0.212938,0.243806,0.272081}+I{0.612635}+G4{0.575374}
+   4  GTR+F+I+G4     2.6198  GTR{0.201832,26.2929,25.3807,3.70529,99.977}+F{0.290611,0.176506,0.186995,0.345888}+I{0.562776}+G4{0.729144}
+   5  GTR+F+I+G4     2.0402  GTR{0.0001,18.8384,32.7437,2.5803,99.7679}+F{0.332616,0.225096,0.185666,0.256623}+I{0.442421}+G4{0.456298}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -19424.3581 (s.e. 530.1355)
+Unconstrained log-likelihood (without tree): -14470.6859
+Number of free parameters (#branches + #model parameters): 159
+Akaike information criterion (AIC) score: 39166.7162
+Corrected Akaike information criterion (AICc) score: 39180.1268
+Bayesian information criterion (BIC) score: 40165.6310
+
+Marginal log-likelihood of the tree: -23082.7027
+Marginal Akaike information criterion (mAIC) score: 46483.4054
+
+Total tree length (sum of branch lengths): 2.8032
+Sum of internal branch lengths: 0.7339 (26.1817% of tree length)
+
+WARNING: 2 near-zero internal branches (<0.0003) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Apystomyia_elinguis' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                     +------------Agathomyia_elegantula
+                  +--| (94)
+                  |  |       +---Agathomyia_woodella
+                  |  |  +----| (81)
+                  |  |  |    +---------Agathomyia_wankowiczii
+                  |  +--| (80)
+                  |     +---------Agathomyia_cinerea
+               +--| (95)
+               |  |  +-----Agathomyia_lundbecki
+               |  +--| (98)
+               |     +-------Agathomyia_zetterstedti
+            +--| (63)
+            |  +--------------Agathomyia_sexmaculata
+         +--| (77)
+         |  |        +-----------Agathomyia_falleni
+         |  |     +--| (67)
+         |  |     |  +------------Agathomyia_unicolor
+         |  |  +--| (59)
+         |  |  |  +--------------Bertamyia_notata
+         |  +--| (55)
+         |     |    +------Agathomyia_antennata
+         |     +----| (98)
+         |          +--------Agathomyia_vernalis
+      +--| (79)
+      |  |              +-------------Callomyia_admirabilis
+      |  |           +--| (84)
+      |  |           |  |     +-----Callomyia_amoena
+      |  |           |  |  +--| (84)
+      |  |           |  |  |  +--Callomyia_velutina
+      |  |           |  +--| (74)
+      |  |           |     |     +------Callomyia_argentea
+      |  |           |     |  +--| (96)
+      |  |           |     |  |  +-----Callomyia_venusta
+      |  |           |     +--| (92)
+      |  |           |        +------Callomyia_calla
+      |  |        +--| (82)
+      |  |        |  |    +------Callomyia_corvina
+      |  |        |  +----| (98)
+      |  |        |       +-------Callomyia_speciosa
+      |  |     +--| (90)
+      |  |     |  |            +--Callomyia_liardia
+      |  |     |  +------------| (100)
+      |  |     |               +--Callomyia_proxima
+      |  +-----| (99)
+      |        |     +-------Callomyia_dives
+      |        +-----| (99)
+      |              +-------------Callomyia_arnaudi
+   +--| (92)
+   |  |     +---------------Agathomyia_viduella
+   |  |  +--| (60)
+   |  |  |  |               +-----Grossoseta_pacifica
+   |  |  |  +---------------| (100)
+   |  |  |                  |       +--Platypezina_connexa
+   |  |  |                  +-------| (100)
+   |  |  |                          +--Platypezina_diversa
+   |  +--| (37)
+   |     |           +-----------Calotarsa_pallipes
+   |     |        +--| (87)
+   |     |        |  |       +-------Protoclythia_modesta
+   |     |        |  +-------| (97)
+   |     |        |          +-----------Protoclythia_rufa
+   |     |     +--| (76)
+   |     |     |  +----------------------------Seri_obscuripennis
+   |     |  +--| (80)
+   |     |  |  |               +----------------Lindneromyia_argentifascia
+   |     |  |  |            +--| (96)
+   |     |  |  |            |  |  +---Lindneromyia_hungarica
+   |     |  |  |            |  +--| (96)
+   |     |  |  |            |     |  +**Platypeza_inornata
+   |     |  |  |            |     +--| (99)
+   |     |  |  |            |        +---Lindneromyia_dorsalis
+   |     |  |  |         +**| (63)
+   |     |  |  |         |  +--------Lindneromyia_denticulata
+   |     |  |  |     +---| (97)
+   |     |  |  |     |   |              +--Paraplatypeza_atra
+   |     |  |  |     |   |   +----------| (100)
+   |     |  |  |     |   |   |          +--Paraplatypeza_velutina
+   |     |  |  |     |   +---| (90)
+   |     |  |  |     |       +---------Paraplatypeza_bicincta
+   |     |  |  |  +--| (89)
+   |     |  |  |  |  |  +-----------------Paraplatypeza_chandleri
+   |     |  |  |  |  +--| (89)
+   |     |  |  |  |     |           +-----Platypeza_aterrima
+   |     |  |  |  |     |       +---| (92)
+   |     |  |  |  |     |       |   |  +**Platypeza_fasciata
+   |     |  |  |  |     |       |   +**| (49)
+   |     |  |  |  |     |       |      +-----Platypeza_hirticeps
+   |     |  |  |  |     +-------| (98)
+   |     |  |  |  |             +------------Platypeza_consobrina
+   |     |  |  +--| (57)
+   |     |  |     +---------------------------Protoclythia_californica
+   |     +--| (94)
+   |        |                   +-------------Polyporivora_boletina
+   |        |       +-----------| (97)
+   |        |       |           |                +--Polyporivora_ornata
+   |        |       |           |  +-------------| (100)
+   |        |       |           |  |             +--Polyporivora_polypori
+   |        |       |           +--| (56)
+   |        |       |              +--------------------------Polyporivora_picta
+   |        |  +----| (85)
+   |        |  |    +---------------Metaclythia_currani
+   |        +--| (79)
+   |           +------------Bolopus_furcatus
++--| (97)
+|  +----------------------Melanderomyia_kahli
+|
+|      +---------------------------------Megaselia_scalaris
+|  +---| (99)
+|  |   |        +----------------Exorista_larvarum
+|  |   +--------| (100)
+|  |            +-----------------------------------Lamprogaster_nigripes
++--| (92)
+|  +----------------------Lonchoptera_uniseta
+|
++------------------------------------Apystomyia_elinguis
+
+Tree in newick format:
+
+((((((((Agathomyia_elegantula:0.0410078400,((Agathomyia_woodella:0.0125003696,Agathomyia_wankowiczii:0.0309356067)81:0.0180143302,Agathomyia_cinerea:0.0308863721)80:0.0102196774)94:0.0064823558,(Agathomyia_lundbecki:0.0191052300,Agathomyia_zetterstedti:0.0271939045)98:0.0101241362)95:0.0064172384,Agathomyia_sexmaculata:0.0466318159)63:0.0067896690,(((Agathomyia_falleni:0.0378121217,Agathomyia_unicolor:0.0397676895)67:0.0089701797,Bertamyia_notata:0.0474109211)59:0.0071525650,(Agathomyia_antennata:0.0236536827,Agathomyia_vernalis:0.0285507247)98:0.0179626519)55:0.0078144138)77:0.0080914287,((((Callomyia_admirabilis:0.0432157819,((Callomyia_amoena:0.0208307104,Callomyia_velutina:0.0089167882)84:0.0052492038,((Callomyia_argentea:0.0231136100,Callomyia_venusta:0.0189161465)96:0.0060952067,Callomyia_calla:0.0225766279)92:0.0095858884)74:0.0035434867)84:0.0098217037,(Callomyia_corvina:0.0237288334,Callomyia_speciosa:0.0254739218)98:0.0164874066)82:0.0030771197,(Callomyia_liardia:0.0019751176,Callomyia_proxima:0.0040929157)100:0.0416007586)90:0.0065429858,(Callomyia_dives:0.0261132763,Callomyia_arnaudi:0.0441677156)99:0.0200606010)99:0.0185596218)79:0.0083249387,((Agathomyia_viduella:0.0513707623,(Grossoseta_pacifica:0.0208360370,(Platypezina_connexa:0.0059493475,Platypezina_diversa:0.0055135407)100:0.0266058282)100:0.0514248158)60:0.0068828111,((((Calotarsa_pallipes:0.0372405267,(Protoclythia_modesta:0.0245996289,Protoclythia_rufa:0.0365408357)97:0.0248269763)87:0.0036319836,Seri_obscuripennis:0.0901703717)76:0.0089432481,(((((Lindneromyia_argentifascia:0.0521653122,(Lindneromyia_hungarica:0.0138410774,(Platypeza_inornata:0.0000020140,Lindneromyia_dorsalis:0.0144806899)99:0.0094767226)96:0.0073649331)96:0.0076844966,Lindneromyia_denticulata:0.0284476487)63:0.0000025430,((Paraplatypeza_atra:0.0072288810,Paraplatypeza_velutina:0.0113837028)100:0.0344797603,Paraplatypeza_bicincta:0.0320597551)90:0.0151063610)97:0.0146699246,(Paraplatypeza_chandleri:0.0570509981,((Platypeza_aterrima:0.0205602611,(Platypeza_fasciata:0.0000010015,Platypeza_hirticeps:0.0190835130)49:0.0000020191)92:0.0151047462,Platypeza_consobrina:0.0413306910)98:0.0271884655)89:0.0085856185)89:0.0066119477,Protoclythia_californica:0.0861797603)57:0.0019996042)80:0.0107239191,(((Polyporivora_boletina:0.0446295085,((Polyporivora_ornata:0.0069622576,Polyporivora_polypori:0.0110178082)100:0.0441355510,Polyporivora_picta:0.0827607153)56:0.0106103165)97:0.0367172747,Metaclythia_currani:0.0501589858)85:0.0154997239,Bolopus_furcatus:0.0408357292)79:0.0038972042)94:0.0113181096)37:0.0011835546)92:0.0092053947,Melanderomyia_kahli:0.0710220576)97:0.0112602218,((Megaselia_scalaris:0.1046060231,(Exorista_larvarum:0.0541457548,Lamprogaster_nigripes:0.1108758773)100:0.0291110291)99:0.0125080093,Lonchoptera_uniseta:0.0727671843)92:0.0101698501,Apystomyia_elinguis:0.1148624602);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -19424.367542
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                     +------------Agathomyia_elegantula
+                  +--| (94)
+                  |  |       +---Agathomyia_woodella
+                  |  |  +----| (81)
+                  |  |  |    +---------Agathomyia_wankowiczii
+                  |  +--| (80)
+                  |     +---------Agathomyia_cinerea
+               +--| (95)
+               |  |  +-----Agathomyia_lundbecki
+               |  +--| (98)
+               |     +-------Agathomyia_zetterstedti
+            +--| (63)
+            |  +--------------Agathomyia_sexmaculata
+         +--| (77)
+         |  |        +-----------Agathomyia_falleni
+         |  |     +--| (67)
+         |  |     |  +------------Agathomyia_unicolor
+         |  |  +--| (59)
+         |  |  |  +--------------Bertamyia_notata
+         |  +--| (55)
+         |     |    +------Agathomyia_antennata
+         |     +----| (98)
+         |          +--------Agathomyia_vernalis
+      +--| (79)
+      |  |              +-------------Callomyia_admirabilis
+      |  |           +--| (84)
+      |  |           |  |     +-----Callomyia_amoena
+      |  |           |  |  +--| (84)
+      |  |           |  |  |  +--Callomyia_velutina
+      |  |           |  +--| (74)
+      |  |           |     |     +------Callomyia_argentea
+      |  |           |     |  +--| (96)
+      |  |           |     |  |  +-----Callomyia_venusta
+      |  |           |     +--| (92)
+      |  |           |        +------Callomyia_calla
+      |  |        +--| (82)
+      |  |        |  |    +------Callomyia_corvina
+      |  |        |  +----| (98)
+      |  |        |       +-------Callomyia_speciosa
+      |  |     +--| (90)
+      |  |     |  |            +--Callomyia_liardia
+      |  |     |  +------------| (100)
+      |  |     |               +--Callomyia_proxima
+      |  +-----| (99)
+      |        |     +-------Callomyia_dives
+      |        +-----| (99)
+      |              +-------------Callomyia_arnaudi
+   +--| (92)
+   |  |     +---------------Agathomyia_viduella
+   |  |  +--| (60)
+   |  |  |  |               +-----Grossoseta_pacifica
+   |  |  |  +---------------| (100)
+   |  |  |                  |       +--Platypezina_connexa
+   |  |  |                  +-------| (100)
+   |  |  |                          +--Platypezina_diversa
+   |  +--| (37)
+   |     |           +-----------Calotarsa_pallipes
+   |     |        +--| (87)
+   |     |        |  |       +-------Protoclythia_modesta
+   |     |        |  +-------| (97)
+   |     |        |          +-----------Protoclythia_rufa
+   |     |     +--| (76)
+   |     |     |  +----------------------------Seri_obscuripennis
+   |     |  +--| (80)
+   |     |  |  |               +----------------Lindneromyia_argentifascia
+   |     |  |  |            +--| (96)
+   |     |  |  |            |  |  +---Lindneromyia_hungarica
+   |     |  |  |            |  +--| (96)
+   |     |  |  |            |     |  +--Platypeza_inornata
+   |     |  |  |            |     +--| (99)
+   |     |  |  |            |        +---Lindneromyia_dorsalis
+   |     |  |  |         +--| (63)
+   |     |  |  |         |  +--------Lindneromyia_denticulata
+   |     |  |  |     +---| (97)
+   |     |  |  |     |   |              +--Paraplatypeza_atra
+   |     |  |  |     |   |   +----------| (100)
+   |     |  |  |     |   |   |          +--Paraplatypeza_velutina
+   |     |  |  |     |   +---| (90)
+   |     |  |  |     |       +---------Paraplatypeza_bicincta
+   |     |  |  |  +--| (89)
+   |     |  |  |  |  |  +-----------------Paraplatypeza_chandleri
+   |     |  |  |  |  +--| (89)
+   |     |  |  |  |     |           +-----Platypeza_aterrima
+   |     |  |  |  |     |       +---| (92)
+   |     |  |  |  |     |       |   |   +--Platypeza_fasciata
+   |     |  |  |  |     |       |   +---| (49)
+   |     |  |  |  |     |       |       +--Platypeza_hirticeps
+   |     |  |  |  |     +-------| (98)
+   |     |  |  |  |             +------------Platypeza_consobrina
+   |     |  |  +--| (57)
+   |     |  |     +---------------------------Protoclythia_californica
+   |     +--| (94)
+   |        |                   +-------------Polyporivora_boletina
+   |        |       +-----------| (97)
+   |        |       |           |                +--Polyporivora_ornata
+   |        |       |           |  +-------------| (100)
+   |        |       |           |  |             +--Polyporivora_polypori
+   |        |       |           +--| (56)
+   |        |       |              +--------------------------Polyporivora_picta
+   |        |  +----| (85)
+   |        |  |    +---------------Metaclythia_currani
+   |        +--| (79)
+   |           +------------Bolopus_furcatus
++--| (97)
+|  +----------------------Melanderomyia_kahli
+|
+|      +---------------------------------Megaselia_scalaris
+|  +---| (99)
+|  |   |        +----------------Exorista_larvarum
+|  |   +--------| (100)
+|  |            +-----------------------------------Lamprogaster_nigripes
++--| (92)
+|  +----------------------Lonchoptera_uniseta
+|
++------------------------------------Apystomyia_elinguis
+
+
+Consensus tree in newick format: 
+
+((((((((Agathomyia_elegantula:0.0410040369,((Agathomyia_woodella:0.0129625804,Agathomyia_wankowiczii:0.0313204428)81:0.0174148496,Agathomyia_cinerea:0.0308483158)80:0.0103479506)94:0.0064674908,(Agathomyia_lundbecki:0.0190897373,Agathomyia_zetterstedti:0.0271830946)98:0.0101282340)95:0.0064181411,Agathomyia_sexmaculata:0.0466304084)63:0.0067873349,(((Agathomyia_falleni:0.0378048136,Agathomyia_unicolor:0.0397618819)67:0.0089715207,Bertamyia_notata:0.0474040225)59:0.0071520689,(Agathomyia_antennata:0.0236493489,Agathomyia_vernalis:0.0285466188)98:0.0179601203)55:0.0078103257)77:0.0080874951,((((Callomyia_admirabilis:0.0431946567,((Callomyia_amoena:0.0208298385,Callomyia_velutina:0.0089146103)84:0.0052499741,((Callomyia_argentea:0.0231109355,Callomyia_venusta:0.0189122637)96:0.0060949879,Callomyia_calla:0.0225745601)92:0.0095844375)74:0.0035304940)84:0.0098340901,(Callomyia_corvina:0.0237250434,Callomyia_speciosa:0.0254706353)98:0.0164840622)82:0.0030778470,(Callomyia_liardia:0.0019748944,Callomyia_proxima:0.0040928400)100:0.0415928510)90:0.0065415696,(Callomyia_dives:0.0261099750,Callomyia_arnaudi:0.0441630557)99:0.0200601625)99:0.0185593434)79:0.0083257841,((Agathomyia_viduella:0.0513696786,(Grossoseta_pacifica:0.0208372216,(Platypezina_connexa:0.0059508118,Platypezina_diversa:0.0055119826)100:0.0265977160)100:0.0514062921)60:0.0068848854,((((Calotarsa_pallipes:0.0372262579,(Protoclythia_modesta:0.0246015102,Protoclythia_rufa:0.0365300704)97:0.0248239263)87:0.0036477886,Seri_obscuripennis:0.0901518141)76:0.0089547681,(((((Lindneromyia_argentifascia:0.0521322034,(Lindneromyia_hungarica:0.0138579265,(Platypeza_inornata:0.0000021331,Lindneromyia_dorsalis:0.0145572476)99:0.0093754948)96:0.0074295587)96:0.0077250208,Lindneromyia_denticulata:0.0284246464)63:0.0000021419,((Paraplatypeza_atra:0.0072261706,Paraplatypeza_velutina:0.0113832217)100:0.0344722486,Paraplatypeza_bicincta:0.0320526514)90:0.0151039756)97:0.0147297722,(Paraplatypeza_chandleri:0.0570498392,((Platypeza_aterrima:0.0205648837,(Platypeza_fasciata:0.0000025109,Platypeza_hirticeps:0.0066595099)49:0.0123611283)92:0.0151286712,Platypeza_consobrina:0.0413146274)98:0.0271679130)89:0.0085979448)89:0.0055125794,Protoclythia_californica:0.0860239280)57:0.0030363370)80:0.0106452024,(((Polyporivora_boletina:0.0445597373,((Polyporivora_ornata:0.0069622201,Polyporivora_polypori:0.0110147527)100:0.0441346442,Polyporivora_picta:0.0827543074)56:0.0106463087)97:0.0366644091,Metaclythia_currani:0.0501312347)85:0.0155297829,Bolopus_furcatus:0.0408321769)79:0.0038943807)94:0.0113077218)37:0.0011818493)92:0.0091984223,Melanderomyia_kahli:0.0710258600)97:0.0112549550,((Megaselia_scalaris:0.1045938182,(Exorista_larvarum:0.0541317243,Lamprogaster_nigripes:0.1108563214)100:0.0291023520)99:0.0125046430,Lonchoptera_uniseta:0.0727497782)92:0.0101652824,Apystomyia_elinguis:0.1148489360);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 23:36:45 2026
+Total CPU time used: 63.023696 seconds (0h:1m:3s)
+Total wall-clock time used: 64.02834797 seconds (0h:1m:4s)
+

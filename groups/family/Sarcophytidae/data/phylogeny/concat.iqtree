@@ -1,0 +1,495 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 90 taxa with 2 partitions and 1701 total sites (18.3827% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	58	803	293	152	485	485	28S.fasta
+   2	DNA	78	898	226	126	690	690	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM3+I+R2:28S.fasta,HKY+F+R2:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM3+I+R2         -4097.725    8209.449 + 3.03e-314    8209.590 + 3.23e-314    8242.268 + 1.48e-323
+   2  HKY+F+R2          -3303.067    6620.135 + 3.03e-314    6620.260 + 3.23e-314    6653.736 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM3+F+I+R2    1.4604  TIM3{0.388893,2.14527,4.228}+F{0.215044,0.271554,0.318666,0.194736}+I{0.394054}+R2{0.499419,0.834993,0.106527,5.4727}
+   2  HKY+F+R2       0.5883  HKY{9.94171}+F{0.272835,0.175648,0.184918,0.366599}+R2{0.85544,0.230753,0.14456,5.55204}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -7383.1263 (s.e. 208.2892)
+Unconstrained log-likelihood (without tree): -7146.3325
+Number of free parameters (#branches + #model parameters): 181
+Akaike information criterion (AIC) score: 15128.2525
+Corrected Akaike information criterion (AICc) score: 15171.6258
+Bayesian information criterion (BIC) score: 16112.7064
+
+Marginal log-likelihood of the tree: -8552.7809
+Marginal Akaike information criterion (mAIC) score: 17467.5618
+
+Total tree length (sum of branch lengths): 0.9867
+Sum of internal branch lengths: 0.2391 (24.2332% of tree length)
+
+WARNING: 25 near-zero internal branches (<0.0006) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Callogorgia_verticillata' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+               +--Anastromvos_aldersladei
+            +**| (52)
+            |  |              +--Lobophytum_catalai
+            |  |           +--| (85)
+            |  |           |  |  +--Lobophytum_verum
+            |  |           |  +**| (44)
+            |  |           |     +**Lobophytum_legitimum
+            |  |        +--| (90)
+            |  |        |  +--Lobophytum_pauciflorum
+            |  |     +--| (100)
+            |  |     |  |  +--Lobophytum_crassum
+            |  |     |  +--| (93)
+            |  |     |     +--Lobophytum_hirsutum
+            |  |  +--| (90)
+            |  |  |  |         +--Sarcophyton_cinereum
+            |  |  |  |      +--| (78)
+            |  |  |  |      |  |     +**Sarcophyton_glaucum
+            |  |  |  |      |  |  +--| (100)
+            |  |  |  |      |  |  |  +--Sarcophyton_cherbonnieri
+            |  |  |  |      |  +--| (78)
+            |  |  |  |      |     |  +--Sarcophyton_trocheliophorum
+            |  |  |  |      |     +--| (100)
+            |  |  |  |      |        +**Sarcophyton_gemmatum
+            |  |  |  |   +--| (93)
+            |  |  |  |   |  |  +--Sarcophyton_crassum
+            |  |  |  |   |  +**| (66)
+            |  |  |  |   |     +**Sarcophyton_nanwanensis
+            |  |  |  +---| (100)
+            |  |  |      |  +--Sarcophyton_elegans
+            |  |  |      +--| (79)
+            |  |  |         +--Sarcophyton_tortuosum
+            |  +--| (93)
+            |     +----Sarcophyton_tumulosum
+         +--| (99)
+         |  |  +--Lobophytum_rigidum
+         |  +--| (100)
+         |     +**Sarcophyton_crassocaule
+      +--| (100)
+      |  |     +**Lobophytum_sarcophytoides
+      |  |  +--| (93)
+      |  |  |  |     +--Lobophytum_schoedei
+      |  |  |  |  +**| (90)
+      |  |  |  |  |  +**Sarcophyton_mililatensis
+      |  |  |  +--| (91)
+      |  |  |     +**Lobophytum_hsiehi
+      |  +--| (100)
+      |     |  +--Sarcophyton_ehrenbergi
+      |     +--| (97)
+      |        +--Sarcophyton_auritum
+   +--| (95)
+   |  |                                   +--Sclerophytum_abruptum
+   |  |                                +**| (41)
+   |  |                                |  |  +--Sclerophytum_australiense
+   |  |                                |  +**| (60)
+   |  |                                |     +**Sclerophytum_macrodactyla
+   |  |                             +**| (42)
+   |  |                             |  |  +**Sclerophytum_densum
+   |  |                             |  +**| (67)
+   |  |                             |     +**Sclerophytum_leptoclados
+   |  |                          +**| (28)
+   |  |                          |  |  +--Sclerophytum_lochmodes
+   |  |                          |  +**| (20)
+   |  |                          |     +**Sclerophytum_capillosum
+   |  |                       +--| (34)
+   |  |                       |  +--Sclerophytum_exile
+   |  |                    +--| (32)
+   |  |                    |  |        +--Sclerophytum_acutum
+   |  |                    |  |     +--| (100)
+   |  |                    |  |     |  +--Sclerophytum_longulum
+   |  |                    |  |  +--| (80)
+   |  |                    |  |  |  |  +**Sclerophytum_corpulentissimum
+   |  |                    |  |  |  +--| (100)
+   |  |                    |  |  |     +**Sclerophytum_maximum
+   |  |                    |  +--| (19)
+   |  |                    |     |           +--Sclerophytum_bisulcum
+   |  |                    |     |        +**| (39)
+   |  |                    |     |        |  +**Sclerophytum_molestum
+   |  |                    |     |     +--| (50)
+   |  |                    |     |     |  +**Sclerophytum_penghuense
+   |  |                    |     |  +--| (45)
+   |  |                    |     |  |  |     +**Sclerophytum_digitatum
+   |  |                    |     |  |  |  +**| (75)
+   |  |                    |     |  |  |  |  +**Sclerophytum_slieringsi
+   |  |                    |     |  |  +--| (99)
+   |  |                    |     |  |     +**Sclerophytum_robustum
+   |  |                    |     +**| (21)
+   |  |                    |        |        +--Sclerophytum_eilatense
+   |  |                    |        |     +--| (78)
+   |  |                    |        |     |  +--Sclerophytum_verseveldti
+   |  |                    |        |  +**| (60)
+   |  |                    |        |  |  +--Sclerophytum_erectum
+   |  |                    |        +--| (82)
+   |  |                    |           +**Sclerophytum_wanannense
+   |  |                 +--| (96)
+   |  |                 |  +--Sclerophytum_daii
+   |  |              +--| (99)
+   |  |              |  +--Sclerophytum_terspilli
+   |  |           +--| (100)
+   |  |           |  +--Sclerophytum_humesi
+   |  |        +--| (46)
+   |  |        |  |  +--Sclerophytum_fungoides
+   |  |        |  +--| (77)
+   |  |        |     +--Sclerophytum_pocilloporaeforme
+   |  |     +--| (64)
+   |  |     |  |                       +**Sclerophytum_ceramense
+   |  |     |  |                    +--| (100)
+   |  |     |  |                    |  +**Sclerophytum_gibberosum
+   |  |     |  |                 +--| (76)
+   |  |     |  |                 |  |                    +**Sclerophytum_finitimum
+   |  |     |  |                 |  |                 +**| (66)
+   |  |     |  |                 |  |                 |  +--Sclerophytum_tumulosum
+   |  |     |  |                 |  |              +**| (42)
+   |  |     |  |                 |  |              |  |     +**Sclerophytum_gaweli
+   |  |     |  |                 |  |              |  |  +--| (77)
+   |  |     |  |                 |  |              |  |  |  +**Sclerophytum_peculiare
+   |  |     |  |                 |  |              |  +--| (77)
+   |  |     |  |                 |  |              |     +--Sclerophytum_verrucum
+   |  |     |  |                 |  |           +**| (16)
+   |  |     |  |                 |  |           |  +**Sclerophytum_ornatum
+   |  |     |  |                 |  |        +**| (8)
+   |  |     |  |                 |  |        |  +**Sclerophytum_grave
+   |  |     |  |                 |  |     +**| (7)
+   |  |     |  |                 |  |     |  +**Sclerophytum_confusum
+   |  |     |  |                 |  |  +**| (29)
+   |  |     |  |                 |  |  |  +**Sclerophytum_bremerense
+   |  |     |  |                 |  +--| (63)
+   |  |     |  |                 |     +--Sclerophytum_scabrum
+   |  |     |  |              +--| (100)
+   |  |     |  |              |  +--Sclerophytum_pavidum
+   |  |     |  |           +--| (63)
+   |  |     |  |           |  |                 +--Sclerophytum_humile
+   |  |     |  |           |  |              +--| (96)
+   |  |     |  |           |  |              |  +**Sclerophytum_curvatum
+   |  |     |  |           |  |           +**| (82)
+   |  |     |  |           |  |           |  +**Sclerophytum_ultimum
+   |  |     |  |           |  |        +**| (49)
+   |  |     |  |           |  |        |  +**Sclerophytum_sublime
+   |  |     |  |           |  |     +**| (73)
+   |  |     |  |           |  |     |  +**Sclerophytum_cruciatum
+   |  |     |  |           |  |  +--| (48)
+   |  |     |  |           |  |  |  +--Sclerophytum_levi
+   |  |     |  |           |  +--| (74)
+   |  |     |  |           |     +--Sclerophytum_polydactylum
+   |  |     |  |        +--| (78)
+   |  |     |  |        |  |  +--Sclerophytum_heterospiculatum
+   |  |     |  |        |  +--| (74)
+   |  |     |  |        |     +--Sclerophytum_notandum
+   |  |     |  |     +**| (80)
+   |  |     |  |     |  +--Sclerophytum_variabile
+   |  |     |  |  +**| (87)
+   |  |     |  |  |  +--Sclerophytum_flexibile
+   |  |     |  +--| (99)
+   |  |     |     +--Sclerophytum_querciforme
+   |  |  +--| (84)
+   |  |  |  +--Sclerophytum_mesophoticum
+   |  +--| (89)
+   |     |     +**Sclerophytum_grandilobatum
+   |     |  +--| (100)
+   |     |  |  +**Sclerophytum_soongi
+   |     +--| (99)
+   |        +--Sclerophytum_loyai
++--| (90)
+|  +----------------------Ovabunda_biseriata
+|
++-------Acanthogorgia_aspera
+|
++-----------------------------------------------------------Callogorgia_verticillata
+
+Tree in newick format:
+
+((((((Anastromvos_aldersladei:0.0184139871,(((((Lobophytum_catalai:0.0040301890,(Lobophytum_verum:0.0013175542,Lobophytum_legitimum:0.0000010000)44:0.0000014123)85:0.0006183356,Lobophytum_pauciflorum:0.0031153297)90:0.0021138454,(Lobophytum_crassum:0.0115838516,Lobophytum_hirsutum:0.0028082666)93:0.0029025555)100:0.0145033664,(((Sarcophyton_cinereum:0.0009887352,((Sarcophyton_glaucum:0.0000010000,Sarcophyton_cherbonnieri:0.0021267814)100:0.0111946317,(Sarcophyton_trocheliophorum:0.0013842184,Sarcophyton_gemmatum:0.0000010000)100:0.0041548851)78:0.0008251279)78:0.0013898431,(Sarcophyton_crassum:0.0028857942,Sarcophyton_nanwanensis:0.0000029387)66:0.0000026534)93:0.0061063010,(Sarcophyton_elegans:0.0049942234,Sarcophyton_tortuosum:0.0019128324)79:0.0039363253)100:0.0285565985)90:0.0018054463,Sarcophyton_tumulosum:0.0295016029)93:0.0049279127)52:0.0005452569,(Lobophytum_rigidum:0.0021189402,Sarcophyton_crassocaule:0.0000010000)100:0.0139481033)99:0.0131828299,((Lobophytum_sarcophytoides:0.0000010000,((Lobophytum_schoedei:0.0006387270,Sarcophyton_mililatensis:0.0000010000)90:0.0000020031,Lobophytum_hsiehi:0.0000010000)91:0.0006566663)93:0.0008740114,(Sarcophyton_ehrenbergi:0.0018233154,Sarcophyton_auritum:0.0024877863)97:0.0058705830)100:0.0135656613)100:0.0134908127,((((((((((((Sclerophytum_abruptum:0.0018296072,(Sclerophytum_australiense:0.0012187981,Sclerophytum_macrodactyla:0.0000010000)60:0.0000026435)41:0.0000010000,(Sclerophytum_densum:0.0000010000,Sclerophytum_leptoclados:0.0000010000)67:0.0000010000)42:0.0000010000,(Sclerophytum_lochmodes:0.0006185097,Sclerophytum_capillosum:0.0000010000)20:0.0000026339)28:0.0000010369,Sclerophytum_exile:0.0012484831)34:0.0006107883,(((Sclerophytum_acutum:0.0005930040,Sclerophytum_longulum:0.0024524015)100:0.0037259564,(Sclerophytum_corpulentissimum:0.0000010000,Sclerophytum_maximum:0.0000010000)100:0.0018525849)80:0.0005880540,((((Sclerophytum_bisulcum:0.0005982680,Sclerophytum_molestum:0.0000026628)39:0.0000095903,Sclerophytum_penghuense:0.0000010000)50:0.0006045103,((Sclerophytum_digitatum:0.0000010000,Sclerophytum_slieringsi:0.0000010000)75:0.0000010000,Sclerophytum_robustum:0.0000010000)99:0.0012109596)45:0.0012156134,(((Sclerophytum_eilatense:0.0006075183,Sclerophytum_verseveldti:0.0006080742)78:0.0006084010,Sclerophytum_erectum:0.0018299335)60:0.0000025100,Sclerophytum_wanannense:0.0000010000)82:0.0012157843)21:0.0000020593)19:0.0006099302)32:0.0006701437,Sclerophytum_daii:0.0036423340)96:0.0023674417,Sclerophytum_terspilli:0.0045234432)99:0.0027854745,Sclerophytum_humesi:0.0078264646)100:0.0120078248,(Sclerophytum_fungoides:0.0026128216,Sclerophytum_pocilloporaeforme:0.0006169323)77:0.0017447608)46:0.0012444752,((((((((Sclerophytum_ceramense:0.0000020452,Sclerophytum_gibberosum:0.0000010000)100:0.0051886609,(((((((Sclerophytum_finitimum:0.0000010000,Sclerophytum_tumulosum:0.0006289761)66:0.0000010000,((Sclerophytum_gaweli:0.0000010000,Sclerophytum_peculiare:0.0000010000)77:0.0006639014,Sclerophytum_verrucum:0.0019683250)77:0.0006469159)42:0.0000021912,Sclerophytum_ornatum:0.0000010000)16:0.0000021177,Sclerophytum_grave:0.0000010000)8:0.0000026142,Sclerophytum_confusum:0.0000010000)7:0.0000026107,Sclerophytum_bremerense:0.0000010000)29:0.0000026463,Sclerophytum_scabrum:0.0018961147)63:0.0012501985)76:0.0010416588,Sclerophytum_pavidum:0.0008762885)100:0.0065033769,((((((Sclerophytum_humile:0.0009260234,Sclerophytum_curvatum:0.0000010000)96:0.0009257501,Sclerophytum_ultimum:0.0000021399)82:0.0000023419,Sclerophytum_sublime:0.0000010000)49:0.0000029729,Sclerophytum_cruciatum:0.0000010000)73:0.0000027933,Sclerophytum_levi:0.0126094174)48:0.0053424879,Sclerophytum_polydactylum:0.0032122509)74:0.0043490733)63:0.0018694064,(Sclerophytum_heterospiculatum:0.0025682315,Sclerophytum_notandum:0.0041288270)74:0.0016830865)78:0.0012291940,Sclerophytum_variabile:0.0037166489)80:0.0000025496,Sclerophytum_flexibile:0.0038912054)87:0.0005776368,Sclerophytum_querciforme:0.0024599877)99:0.0036081055)64:0.0011382685,Sclerophytum_mesophoticum:0.0155562195)84:0.0016854603,((Sclerophytum_grandilobatum:0.0000029332,Sclerophytum_soongi:0.0000010000)100:0.0093697829,Sclerophytum_loyai:0.0157728909)99:0.0056301193)89:0.0056301653)95:0.0131971783,Ovabunda_biseriata:0.1383032210)90:0.0075920218,Acanthogorgia_aspera:0.0481520334,Callogorgia_verticillata:0.3496714198);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -7383.251097
+Robinson-Foulds distance between ML tree and consensus tree: 16
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+               +--Anastromvos_aldersladei
+            +--| (52)
+            |  |                 +--Lobophytum_catalai
+            |  |              +--| (53)
+            |  |              |  +--Lobophytum_verum
+            |  |           +--| (85)
+            |  |           |  +--Lobophytum_legitimum
+            |  |        +--| (90)
+            |  |        |  +--Lobophytum_pauciflorum
+            |  |     +--| (100)
+            |  |     |  |  +--Lobophytum_crassum
+            |  |     |  +--| (93)
+            |  |     |     +--Lobophytum_hirsutum
+            |  |  +--| (90)
+            |  |  |  |         +--Sarcophyton_cinereum
+            |  |  |  |      +--| (78)
+            |  |  |  |      |  |     +--Sarcophyton_glaucum
+            |  |  |  |      |  |  +--| (100)
+            |  |  |  |      |  |  |  +--Sarcophyton_cherbonnieri
+            |  |  |  |      |  +--| (78)
+            |  |  |  |      |     |  +--Sarcophyton_trocheliophorum
+            |  |  |  |      |     +--| (100)
+            |  |  |  |      |        +--Sarcophyton_gemmatum
+            |  |  |  |   +--| (93)
+            |  |  |  |   |  |  +--Sarcophyton_crassum
+            |  |  |  |   |  +--| (66)
+            |  |  |  |   |     +--Sarcophyton_nanwanensis
+            |  |  |  +---| (100)
+            |  |  |      |  +--Sarcophyton_elegans
+            |  |  |      +--| (79)
+            |  |  |         +--Sarcophyton_tortuosum
+            |  +--| (93)
+            |     +----Sarcophyton_tumulosum
+         +--| (99)
+         |  |  +--Lobophytum_rigidum
+         |  +--| (100)
+         |     +--Sarcophyton_crassocaule
+      +--| (100)
+      |  |     +--Lobophytum_sarcophytoides
+      |  |  +--| (93)
+      |  |  |  |     +--Lobophytum_schoedei
+      |  |  |  |  +--| (90)
+      |  |  |  |  |  +--Sarcophyton_mililatensis
+      |  |  |  +--| (91)
+      |  |  |     +--Lobophytum_hsiehi
+      |  +--| (100)
+      |     |  +--Sarcophyton_ehrenbergi
+      |     +--| (97)
+      |        +--Sarcophyton_auritum
+   +--| (95)
+   |  |                                      +--Sclerophytum_abruptum
+   |  |                                   +--| (41)
+   |  |                                   |  |  +--Sclerophytum_australiense
+   |  |                                   |  +--| (60)
+   |  |                                   |     +--Sclerophytum_macrodactyla
+   |  |                                +--| (42)
+   |  |                                |  |  +--Sclerophytum_densum
+   |  |                                |  +--| (67)
+   |  |                                |     +--Sclerophytum_leptoclados
+   |  |                             +--| (64)
+   |  |                             |  +--Sclerophytum_lochmodes
+   |  |                          +--| (42)
+   |  |                          |  +--Sclerophytum_exile
+   |  |                       +--| (34)
+   |  |                       |  +--Sclerophytum_capillosum
+   |  |                    +--| (32)
+   |  |                    |  |        +--Sclerophytum_acutum
+   |  |                    |  |     +--| (100)
+   |  |                    |  |     |  +--Sclerophytum_longulum
+   |  |                    |  |  +--| (80)
+   |  |                    |  |  |  |  +--Sclerophytum_corpulentissimum
+   |  |                    |  |  |  +--| (100)
+   |  |                    |  |  |     +--Sclerophytum_maximum
+   |  |                    |  +--| (19)
+   |  |                    |     |           +--Sclerophytum_bisulcum
+   |  |                    |     |        +--| (44)
+   |  |                    |     |        |  +--Sclerophytum_penghuense
+   |  |                    |     |     +--| (50)
+   |  |                    |     |     |  +--Sclerophytum_molestum
+   |  |                    |     |  +--| (45)
+   |  |                    |     |  |  |     +--Sclerophytum_digitatum
+   |  |                    |     |  |  |  +--| (75)
+   |  |                    |     |  |  |  |  +--Sclerophytum_slieringsi
+   |  |                    |     |  |  +--| (99)
+   |  |                    |     |  |     +--Sclerophytum_robustum
+   |  |                    |     +--| (21)
+   |  |                    |        |        +--Sclerophytum_eilatense
+   |  |                    |        |     +--| (78)
+   |  |                    |        |     |  +--Sclerophytum_verseveldti
+   |  |                    |        |  +--| (60)
+   |  |                    |        |  |  +--Sclerophytum_erectum
+   |  |                    |        +--| (82)
+   |  |                    |           +--Sclerophytum_wanannense
+   |  |                 +--| (96)
+   |  |                 |  +--Sclerophytum_daii
+   |  |              +--| (99)
+   |  |              |  +--Sclerophytum_terspilli
+   |  |           +--| (100)
+   |  |           |  +--Sclerophytum_humesi
+   |  |        +--| (46)
+   |  |        |  |  +--Sclerophytum_fungoides
+   |  |        |  +--| (77)
+   |  |        |     +--Sclerophytum_pocilloporaeforme
+   |  |     +--| (64)
+   |  |     |  |                       +--Sclerophytum_ceramense
+   |  |     |  |                    +--| (100)
+   |  |     |  |                    |  +--Sclerophytum_gibberosum
+   |  |     |  |                 +--| (76)
+   |  |     |  |                 |  |                    +--Sclerophytum_finitimum
+   |  |     |  |                 |  |                 +--| (66)
+   |  |     |  |                 |  |                 |  +--Sclerophytum_tumulosum
+   |  |     |  |                 |  |              +--| (42)
+   |  |     |  |                 |  |              |  |     +--Sclerophytum_gaweli
+   |  |     |  |                 |  |              |  |  +--| (77)
+   |  |     |  |                 |  |              |  |  |  +--Sclerophytum_peculiare
+   |  |     |  |                 |  |              |  +--| (77)
+   |  |     |  |                 |  |              |     +--Sclerophytum_verrucum
+   |  |     |  |                 |  |           +--| (19)
+   |  |     |  |                 |  |           |  |                 +**Sclerophytum_bremerense
+   |  |     |  |                 |  |           |  |              +**|
+   |  |     |  |                 |  |           |  |              |  +**Sclerophytum_diffusum
+   |  |     |  |                 |  |           |  |           +**|
+   |  |     |  |                 |  |           |  |           |  +**Sclerophytum_papulum
+   |  |     |  |                 |  |           |  |        +**|
+   |  |     |  |                 |  |           |  |        |  +**Sclerophytum_linnei
+   |  |     |  |                 |  |           |  |     +**|
+   |  |     |  |                 |  |           |  |     |  +**Sclerophytum_ovispiculatum
+   |  |     |  |                 |  |           |  |  +**|
+   |  |     |  |                 |  |           |  |  |  +**Sclerophytum_mammiferum
+   |  |     |  |                 |  |           |  +--|
+   |  |     |  |                 |  |           |     +**Sclerophytum_woodyense
+   |  |     |  |                 |  |        +--| (19)
+   |  |     |  |                 |  |        |  +--Sclerophytum_ornatum
+   |  |     |  |                 |  |     +--| (20)
+   |  |     |  |                 |  |     |  +--Sclerophytum_grave
+   |  |     |  |                 |  |  +--| (29)
+   |  |     |  |                 |  |  |  +--Sclerophytum_confusum
+   |  |     |  |                 |  +--| (63)
+   |  |     |  |                 |     +--Sclerophytum_scabrum
+   |  |     |  |              +--| (100)
+   |  |     |  |              |  +--Sclerophytum_pavidum
+   |  |     |  |           +--| (63)
+   |  |     |  |           |  |                 +--Sclerophytum_humile
+   |  |     |  |           |  |              +--| (96)
+   |  |     |  |           |  |              |  +--Sclerophytum_curvatum
+   |  |     |  |           |  |           +--| (82)
+   |  |     |  |           |  |           |  +--Sclerophytum_ultimum
+   |  |     |  |           |  |        +--| (49)
+   |  |     |  |           |  |        |  +--Sclerophytum_sublime
+   |  |     |  |           |  |     +--| (73)
+   |  |     |  |           |  |     |  +--Sclerophytum_cruciatum
+   |  |     |  |           |  |  +--| (51)
+   |  |     |  |           |  |  |  +--Sclerophytum_polydactylum
+   |  |     |  |           |  +--| (74)
+   |  |     |  |           |     +--Sclerophytum_levi
+   |  |     |  |        +--| (78)
+   |  |     |  |        |  |  +--Sclerophytum_heterospiculatum
+   |  |     |  |        |  +--| (74)
+   |  |     |  |        |     +--Sclerophytum_notandum
+   |  |     |  |     +--| (80)
+   |  |     |  |     |  +--Sclerophytum_variabile
+   |  |     |  |  +--| (87)
+   |  |     |  |  |  +--Sclerophytum_flexibile
+   |  |     |  +--| (99)
+   |  |     |     +--Sclerophytum_querciforme
+   |  |  +--| (84)
+   |  |  |  +--Sclerophytum_mesophoticum
+   |  +--| (89)
+   |     |     +--Sclerophytum_grandilobatum
+   |     |  +--| (100)
+   |     |  |  +--Sclerophytum_soongi
+   |     +--| (99)
+   |        +--Sclerophytum_loyai
++--| (90)
+|  +----------------------Ovabunda_biseriata
+|
++-------Acanthogorgia_aspera
+|
++-----------------------------------------------------------Callogorgia_verticillata
+
+
+Consensus tree in newick format: 
+
+((((((Anastromvos_aldersladei:0.0184274960,((((((Lobophytum_catalai:0.0040311110,Lobophytum_verum:0.0013190612)53:0.0006083282,Lobophytum_legitimum:0.0000020882)85:0.0000099146,Lobophytum_pauciflorum:0.0031166583)90:0.0021133167,(Lobophytum_crassum:0.0115865488,Lobophytum_hirsutum:0.0028095586)93:0.0029033964)100:0.0145076743,(((Sarcophyton_cinereum:0.0009889777,((Sarcophyton_glaucum:0.0000027231,Sarcophyton_cherbonnieri:0.0021262338)100:0.0111965336,(Sarcophyton_trocheliophorum:0.0013833114,Sarcophyton_gemmatum:0.0000020882)100:0.0041556104)78:0.0008246086)78:0.0013903325,(Sarcophyton_crassum:0.0017587857,Sarcophyton_nanwanensis:0.0000020882)66:0.0011262620)93:0.0061060136,(Sarcophyton_elegans:0.0049924366,Sarcophyton_tortuosum:0.0019114234)79:0.0039405465)100:0.0285595695)90:0.0018028345,Sarcophyton_tumulosum:0.0294890857)93:0.0049363166)52:0.0005333376,(Lobophytum_rigidum:0.0021177993,Sarcophyton_crassocaule:0.0000020882)100:0.0139425278)99:0.0131942615,((Lobophytum_sarcophytoides:0.0000022172,((Lobophytum_schoedei:0.0006382069,Sarcophyton_mililatensis:0.0000021491)90:0.0003949259,Lobophytum_hsiehi:0.0000020882)91:0.0002431010)93:0.0008714647,(Sarcophyton_ehrenbergi:0.0018574530,Sarcophyton_auritum:0.0024400772)97:0.0058544827)100:0.0135843443)100:0.0134937521,(((((((((((((Sclerophytum_abruptum:0.0018297911,(Sclerophytum_australiense:0.0012189282,Sclerophytum_macrodactyla:0.0000022172)60:0.0000024624)41:0.0000021491,(Sclerophytum_densum:0.0000021491,Sclerophytum_leptoclados:0.0000021491)67:0.0000021491)42:0.0000021491,Sclerophytum_lochmodes:0.0006209840)64:0.0006059238,Sclerophytum_exile:0.0012455176)42:0.0000027231,Sclerophytum_capillosum:0.0000020882)34:0.0000027231,(((Sclerophytum_acutum:0.0005929063,Sclerophytum_longulum:0.0024533704)100:0.0037274147,(Sclerophytum_corpulentissimum:0.0000021491,Sclerophytum_maximum:0.0000021491)100:0.0018538509)80:0.0005896077,((((Sclerophytum_bisulcum:0.0006078484,Sclerophytum_penghuense:0.0000021491)44:0.0000027231,Sclerophytum_molestum:0.0000020882)50:0.0006068364,((Sclerophytum_digitatum:0.0000021491,Sclerophytum_slieringsi:0.0000021491)75:0.0000021491,Sclerophytum_robustum:0.0000021491)99:0.0012093548)45:0.0012160073,(((Sclerophytum_eilatense:0.0006073054,Sclerophytum_verseveldti:0.0006078944)78:0.0006081874,Sclerophytum_erectum:0.0018300921)60:0.0000021491,Sclerophytum_wanannense:0.0000021491)82:0.0012133408)21:0.0000021491)19:0.0006078005)32:0.0006720770,Sclerophytum_daii:0.0036457810)96:0.0023684851,Sclerophytum_terspilli:0.0045263352)99:0.0027864997,Sclerophytum_humesi:0.0078322478)100:0.0120115104,(Sclerophytum_fungoides:0.0026146419,Sclerophytum_pocilloporaeforme:0.0006182640)77:0.0017439217)46:0.0012443474,((((((((Sclerophytum_ceramense:0.0000020065,Sclerophytum_gibberosum:0.0000020882)100:0.0051887122,(((((((Sclerophytum_finitimum:0.0000021491,Sclerophytum_tumulosum:0.0006291191)66:0.0000021491,((Sclerophytum_gaweli:0.0000027231,Sclerophytum_peculiare:0.0000020882)77:0.0006640609,Sclerophytum_verrucum:0.0019680044)77:0.0006475744)42:0.0000025321,((((((Sclerophytum_bremerense:0.0000000000,Sclerophytum_diffusum:0.0000000000):0.0000000000,Sclerophytum_papulum:0.0000000000):0.0000000000,Sclerophytum_linnei:0.0000000000):0.0000000000,Sclerophytum_ovispiculatum:0.0000000000):0.0000000000,Sclerophytum_mammiferum:0.0000000000):0.0000000000,Sclerophytum_woodyense:0.0000000000):0.0000020882)19:0.0000025321,Sclerophytum_ornatum:0.0000020882)19:0.0000025321,Sclerophytum_grave:0.0000020882)20:0.0000025321,Sclerophytum_confusum:0.0000020882)29:0.0004011393,Sclerophytum_scabrum:0.0018951767)63:0.0008567285)76:0.0009119152,Sclerophytum_pavidum:0.0010039663)100:0.0072295109,((((((Sclerophytum_humile:0.0009268722,Sclerophytum_curvatum:0.0000020882)96:0.0009259368,Sclerophytum_ultimum:0.0000021491)82:0.0000022210,Sclerophytum_sublime:0.0000020882)49:0.0000023582,Sclerophytum_cruciatum:0.0000020882)73:0.0046927365,Sclerophytum_polydactylum:0.0039375878)51:0.0041974941,Sclerophytum_levi:0.0115315462)74:0.0000020112)63:0.0014578386,(Sclerophytum_heterospiculatum:0.0023103946,Sclerophytum_notandum:0.0042715036)74:0.0014572893)78:0.0017196219,Sclerophytum_variabile:0.0037179314)80:0.0000021491,Sclerophytum_flexibile:0.0038928733)87:0.0005776664,Sclerophytum_querciforme:0.0024597449)99:0.0036112773)64:0.0011369446,Sclerophytum_mesophoticum:0.0155535361)84:0.0016866769,((Sclerophytum_grandilobatum:0.0000024589,Sclerophytum_soongi:0.0000020882)100:0.0093748610,Sclerophytum_loyai:0.0157683868)99:0.0056316729)89:0.0056326204)95:0.0131979211,Ovabunda_biseriata:0.1383544840)90:0.0075866824,Acanthogorgia_aspera:0.0481769895,Callogorgia_verticillata:0.3497883542);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 00:37:50 2027
+Total CPU time used: 123.329973 seconds (0h:2m:3s)
+Total wall-clock time used: 125.978899 seconds (0h:2m:5s)
+

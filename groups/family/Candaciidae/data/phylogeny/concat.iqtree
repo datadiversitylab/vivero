@@ -1,0 +1,218 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 17 taxa with 3 partitions and 2201 total sites (30.5503% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	12	1481	216	88	1241	1241	18S.fasta
+   2	DNA	9	431	266	165	151	151	28S.fasta
+   3	DNA	15	289	105	71	185	185	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TN+R3:18S.fasta,TIM2+F+G4:28S.fasta,TIM2+F+I+G4:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TN+R3             -3834.948    7683.896 + 3.01e-314    7683.972 + 3.23e-314    7721.000 + 1.48e-323
+   2  TIM2+F+G4         -2754.398    5524.795 + 3.01e-314    5525.137 + 3.23e-314    5557.324 + 1.48e-323
+   3  TIM2+F+I+G4       -1709.987    3437.974 + 3.01e-314    3438.619 + 3.23e-314    3470.972 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TN+F+R3        0.0668  TN{1.85457,4.59298}+F{0.281549,0.202257,0.258635,0.25756}+R3{0.700293,0.0106624,0.2851,2.05812,0.0146065,27.7796}
+   2  TIM2+F+G4      0.7237  TIM2{0.599715,1.11508,2.70701}+F{0.213886,0.240541,0.312896,0.232676}+G4{0.625064}
+   3  TIM2+F+I+G4    6.1944  TIM2{3.2858,4.39012,100}+F{0.29288,0.178615,0.255689,0.272816}+I{0.266212}+G4{0.1151}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -8275.1898 (s.e. 187.1254)
+Unconstrained log-likelihood (without tree): -8765.3181
+Number of free parameters (#branches + #model parameters): 57
+Akaike information criterion (AIC) score: 16664.3796
+Corrected Akaike information criterion (AICc) score: 16667.4650
+Bayesian information criterion (BIC) score: 16989.0896
+
+Marginal log-likelihood of the tree: -9586.3517
+Marginal Akaike information criterion (mAIC) score: 19286.7034
+
+Total tree length (sum of branch lengths): 6.2114
+Sum of internal branch lengths: 1.3892 (22.3647% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0005) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Apis_mellifera' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                            +**Candacia_armata
+                         +--| (79)
+                         |  +**Candacia_columbiae
+                      +--| (35)
+                      |  |   +--Candacia_bispinosa
+                      |  +---| (97)
+                      |      +--Candacia_truncata
+                   +**| (42)
+                   |  |        +--Candacia_bipinnata
+                   |  |     +--| (52)
+                   |  |     |  +---Candacia_longimana
+                   |  |  +--| (39)
+                   |  |  |  +--Candacia_simplex
+                   |  +--| (27)
+                   |     |        +--Candacia_discaudata
+                   |     |     +--| (92)
+                   |     |     |  +--Candacia_bradyi
+                   |     |  +--| (29)
+                   |     |  |  |     +--Candacia_pachydactyla
+                   |     |  |  |  +--| (91)
+                   |     |  |  |  |  +**Candacia_curta
+                   |     |  |  +--| (88)
+                   |     |  |     +--Candacia_ethiopica
+                   |     +--| (39)
+                   |        +--Candacia_catula
+                +--| (86)
+                |  +**Candacia_norvegica
++---------------| (100)
+|               +-------------Eurytemora_affinis
+|
++---------------Paralaophonte_congenera
+|
++-----------------------------------------------------------Apis_mellifera
+
+Tree in newick format:
+
+((((((Candacia_armata:0.0000010078,Candacia_columbiae:0.0000024602)79:0.0446721362,(Candacia_bispinosa:0.1096785256,Candacia_truncata:0.1489751504)97:0.1741898984)35:0.0318645619,(((Candacia_bipinnata:0.0489288694,Candacia_longimana:0.1932555365)52:0.0778647341,Candacia_simplex:0.1425092544)39:0.0703136460,(((Candacia_discaudata:0.0096424764,Candacia_bradyi:0.0788133456)92:0.0699929072,((Candacia_pachydactyla:0.0017740400,Candacia_curta:0.0000022758)91:0.0457752495,Candacia_ethiopica:0.1379277104)88:0.0517784258)29:0.0226019087,Candacia_catula:0.1231868627)39:0.0242837867)27:0.0474825433)42:0.0000020240,Candacia_norvegica:0.0000010078)86:0.0991368226,Eurytemora_affinis:0.6029343185)100:0.6738837576,Paralaophonte_congenera:0.7009806437,Apis_mellifera:2.4789803397);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -8275.220228
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                            +--Candacia_armata
+                         +--| (79)
+                         |  +--Candacia_columbiae
+                      +--| (35)
+                      |  |   +--Candacia_bispinosa
+                      |  +---| (97)
+                      |      +--Candacia_truncata
+                   +--| (42)
+                   |  |        +--Candacia_bipinnata
+                   |  |     +--| (52)
+                   |  |     |  +---Candacia_longimana
+                   |  |  +--| (39)
+                   |  |  |  +--Candacia_simplex
+                   |  +--| (27)
+                   |     |     +--Candacia_discaudata
+                   |     |  +--| (92)
+                   |     |  |  +--Candacia_bradyi
+                   |     +--| (39)
+                   |        |        +--Candacia_pachydactyla
+                   |        |     +--| (91)
+                   |        |     |  +--Candacia_curta
+                   |        |  +--| (88)
+                   |        |  |  +--Candacia_ethiopica
+                   |        +--| (32)
+                   |           +--Candacia_catula
+                +--| (86)
+                |  +--Candacia_norvegica
++---------------| (100)
+|               +-------------Eurytemora_affinis
+|
++---------------Paralaophonte_congenera
+|
++-----------------------------------------------------------Apis_mellifera
+
+
+Consensus tree in newick format: 
+
+((((((Candacia_armata:0.0000023180,Candacia_columbiae:0.0000029825)79:0.0471831763,(Candacia_bispinosa:0.1102706819,Candacia_truncata:0.1495763279)97:0.1732767380)35:0.0329237401,(((Candacia_bipinnata:0.0473327509,Candacia_longimana:0.2002703876)52:0.0805852670,Candacia_simplex:0.1426295765)39:0.0716429391,((Candacia_discaudata:0.0104811723,Candacia_bradyi:0.0790358875)92:0.0687709391,(((Candacia_pachydactyla:0.0017760765,Candacia_curta:0.0000024005)91:0.0452217639,Candacia_ethiopica:0.1406595909)88:0.0485887311,Candacia_catula:0.1431760637)32:0.0056748308)39:0.0440766858)27:0.0485573404)42:0.0000024587,Candacia_norvegica:0.0000023180)86:0.0992430204,Eurytemora_affinis:0.6034108100)100:0.6764071705,Paralaophonte_congenera:0.7021391655,Apis_mellifera:2.4834282889);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 17:49:47 2026
+Total CPU time used: 13.970054 seconds (0h:0m:13s)
+Total wall-clock time used: 14.17949796 seconds (0h:0m:14s)
+

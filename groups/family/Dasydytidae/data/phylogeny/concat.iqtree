@@ -1,0 +1,195 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 12 taxa with 3 partitions and 3701 total sites (15.1851% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	10	1504	100	74	1238	1238	18S.fasta
+   2	DNA	10	1539	160	81	1256	1256	28S.fasta
+   3	DNA	11	658	383	316	228	228	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2+G4:18S.fasta,TIM2+F+R3:28S.fasta,K3Pu+F+I+R3:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2+G4           -3664.609    7339.218 + 3.05e-314    7339.258 + 3.23e-314    7365.797 + 1.48e-323
+   2  TIM2+F+R3         -3812.614    7647.227 + 3.05e-314    7647.400 + 3.23e-314    7705.955 + 1.48e-323
+   3  K3Pu+F+I+R3       -5474.256   10970.512 + 3.05e-314   10970.921 + 3.23e-314   11019.893 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F+G4      0.0795  TIM2{2.10641,3.44057,7.09248}+F{0.263523,0.215694,0.273581,0.247202}+G4{0.273282}
+   2  TIM2+F+R3      0.1298  TIM2{1.88867,2.57479,7.161}+F{0.270371,0.222033,0.288514,0.219082}+R3{0.578765,0.0745735,0.410384,1.22379,0.0108509,41.8964}
+   3  K3Pu+F+I+R3    5.1393  K3Pu{5.8088,2.09055}+F{0.205447,0.231688,0.232836,0.330029}+I{0.240236}+R3{0.331499,0.0743668,0.322832,1.2102,0.105433,5.5453}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -12939.5400 (s.e. 228.1748)
+Unconstrained log-likelihood (without tree): -11956.2474
+Number of free parameters (#branches + #model parameters): 50
+Akaike information criterion (AIC) score: 25979.0801
+Corrected Akaike information criterion (AICc) score: 25980.4773
+Bayesian information criterion (BIC) score: 26289.8980
+
+Marginal log-likelihood of the tree: -14222.8362
+Marginal Akaike information criterion (mAIC) score: 28545.6725
+
+Total tree length (sum of branch lengths): 3.4362
+Sum of internal branch lengths: 0.7676 (22.3384% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Tetranchyroderma_quadritentaculatum' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                 +--Dasydytes_carvalhoae
+                              +--| (46)
+                              |  |     +--Dasydytes_elongatus
+                              |  |  +--| (100)
+                              |  |  |  +--Dasydytes_papaveroi
+                              |  +--| (82)
+                              |     |  +--Stylochaeta_fusiformis
+                              |     +--| (100)
+                              |        +--Stylochaeta_scirtetica
+                           +--| (86)
+                           |  |  +--Haltidytes_squamosus
+                           |  +--| (76)
+                           |     |  +--Ornamentula_paraensis
+                           |     +--| (53)
+                           |        +--Setopus_tongiorgii
+                        +--| (87)
+                        |  +--Dasydytes_lamellatus
++-----------------------| (100)
+|                       +--Chaetonotus_neptuni
+|
++--------------------------------Draculiciteria_tesselata
+|
++-----------------------------------------------------------Tetranchyroderma_quadritentaculatum
+
+Tree in newick format:
+
+(((((Dasydytes_carvalhoae:0.0904981251,((Dasydytes_elongatus:0.0531539416,Dasydytes_papaveroi:0.0293477151)100:0.0363694565,(Stylochaeta_fusiformis:0.0225211722,Stylochaeta_scirtetica:0.0150610342)100:0.0266238800)82:0.0109460937)46:0.0073046615,(Haltidytes_squamosus:0.0283836194,(Ornamentula_paraensis:0.0422795954,Setopus_tongiorgii:0.0475072393)53:0.0047839234)76:0.0292181061)86:0.0353804378,Dasydytes_lamellatus:0.0490348024)87:0.0316476678,Chaetonotus_neptuni:0.0570227555)100:0.5853213410,Draculiciteria_tesselata:0.7954426106,Tetranchyroderma_quadritentaculatum:1.4383608509);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -12939.540123
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                 +--Dasydytes_carvalhoae
+                              +--| (46)
+                              |  |     +--Dasydytes_elongatus
+                              |  |  +--| (100)
+                              |  |  |  +--Dasydytes_papaveroi
+                              |  +--| (82)
+                              |     |  +--Stylochaeta_fusiformis
+                              |     +--| (100)
+                              |        +--Stylochaeta_scirtetica
+                           +--| (86)
+                           |  |  +--Haltidytes_squamosus
+                           |  +--| (76)
+                           |     |  +--Ornamentula_paraensis
+                           |     +--| (53)
+                           |        +--Setopus_tongiorgii
+                        +--| (87)
+                        |  +--Dasydytes_lamellatus
++-----------------------| (100)
+|                       +--Chaetonotus_neptuni
+|
++--------------------------------Draculiciteria_tesselata
+|
++-----------------------------------------------------------Tetranchyroderma_quadritentaculatum
+
+
+Consensus tree in newick format: 
+
+(((((Dasydytes_carvalhoae:0.0905875547,((Dasydytes_elongatus:0.0532003835,Dasydytes_papaveroi:0.0293796438)100:0.0364058963,(Stylochaeta_fusiformis:0.0225304540,Stylochaeta_scirtetica:0.0150805502)100:0.0266442027)82:0.0109424987)46:0.0073199659,(Haltidytes_squamosus:0.0284169887,(Ornamentula_paraensis:0.0422711355,Setopus_tongiorgii:0.0475559324)53:0.0048995559)76:0.0291057335)86:0.0352736344,Dasydytes_lamellatus:0.0490848469)87:0.0317876150,Chaetonotus_neptuni:0.0570101806)100:0.5850837936,Draculiciteria_tesselata:0.7957761766,Tetranchyroderma_quadritentaculatum:1.4384988601);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 18:10:40 2026
+Total CPU time used: 5.454009 seconds (0h:0m:5s)
+Total wall-clock time used: 5.586699963 seconds (0h:0m:5s)
+

@@ -1,0 +1,203 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 14 taxa with 3 partitions and 1326 total sites (19.15% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	10	495	183	124	295	295	16S.fasta
+   2	DNA	14	306	103	69	208	208	COI.fasta
+   3	DNA	11	525	153	100	388	388	EF1A.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TVM+F+G4:16S.fasta,SYM+G4:COI.fasta,TIM2e+G4:EF1A.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TVM+F+G4          -2076.307    4170.614 + 3.03e-314    4170.985 + 3.23e-314    4208.455 + 1.48e-323
+   2  SYM+G4            -1618.484    3250.969 + 3.03e-314    3251.345 + 3.23e-314    3277.034 + 1.48e-323
+   3  TIM2e+G4          -2046.602    4103.205 + 3.03e-314    4103.320 + 3.23e-314    4124.522 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TVM+F+G4       1.1087  TVM{0.42139,9.27303,12.3125,0.614563}+F{0.386928,0.0760184,0.129551,0.407502}+G4{0.361256}
+   2  SYM+G4         1.1779  SYM{0.0001,3.93574,13.2656,1.60306,14.6507}+FQ+G4{0.181398}
+   3  TIM2e+G4       0.7938  TIM2e{2.62223,5.37325,15.6801}+FQ+G4{0.157083}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -5738.1818 (s.e. 157.6546)
+Unconstrained log-likelihood (without tree): -4819.0270
+Number of free parameters (#branches + #model parameters): 45
+Akaike information criterion (AIC) score: 11566.3636
+Corrected Akaike information criterion (AICc) score: 11569.5980
+Bayesian information criterion (BIC) score: 11799.9101
+
+Marginal log-likelihood of the tree: -6316.8461
+Marginal Akaike information criterion (mAIC) score: 12723.6923
+
+Total tree length (sum of branch lengths): 1.2900
+Sum of internal branch lengths: 0.3550 (27.5194% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Helicopsyche_borealis' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                           +--------Alloecella_grisea
+            +--------------| (99)
+            |              +-------Alloecella_longispina
+         +--| (47)
+         |  |            +--Eosericostoma_aequispinum
+         |  |     +------| (95)
+         |  |     |      +--Eosericostoma_inaequispinum
+         |  +-----| (73)
+         |        +----------------------Alloecentrellodes_obliquus
+     +---| (47)
+     |   |                        +---Austrocentrus_griseus
+     |   |       +----------------| (100)
+     |   |       |                +--Austrocentrus_valgiformis
+     |   +-------| (77)
+     |           |               +-------------Zelolessica_cheira
+     |           +---------------| (98)
+     |                           +-----------Zelolessica_meizon
++----| (68)
+|    |     +--------------------------------------Sericostoma_clypeatum
+|    +-----| (49)
+|          +---------------------------------------Tasimia_palpata
+|
+|        +----------------------Caloca_saneva
++--------| (82)
+|        +---------------------Beraeamyia_squamosa
+|
++----------------------------------------------------------Helicopsyche_borealis
+
+Tree in newick format:
+
+(((((Alloecella_grisea:0.0349457621,Alloecella_longispina:0.0290515673)99:0.0552492168,((Eosericostoma_aequispinum:0.0060655345,Eosericostoma_inaequispinum:0.0070006093)95:0.0266199143,Alloecentrellodes_obliquus:0.0837174845)73:0.0214869313)47:0.0133798974,((Austrocentrus_griseus:0.0142382844,Austrocentrus_valgiformis:0.0114753446)100:0.0617548313,(Zelolessica_cheira:0.0498698941,Zelolessica_meizon:0.0443180295)98:0.0571274613)77:0.0307323537)47:0.0141977750,(Sericostoma_clypeatum:0.1384987274,Tasimia_palpata:0.1419228685)49:0.0224756314)68:0.0201130463,(Caloca_saneva:0.0813788793,Beraeamyia_squamosa:0.0803811968)82:0.0318752259,Helicopsyche_borealis:0.2121693903);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -5738.181624
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                           +--------Alloecella_grisea
+            +--------------| (99)
+            |              +-------Alloecella_longispina
+         +--| (47)
+         |  |            +--Eosericostoma_aequispinum
+         |  |     +------| (95)
+         |  |     |      +--Eosericostoma_inaequispinum
+         |  +-----| (73)
+         |        +----------------------Alloecentrellodes_obliquus
+     +---| (47)
+     |   |                        +---Austrocentrus_griseus
+     |   |       +----------------| (100)
+     |   |       |                +--Austrocentrus_valgiformis
+     |   +-------| (77)
+     |           |               +-------------Zelolessica_cheira
+     |           +---------------| (98)
+     |                           +-----------Zelolessica_meizon
++----| (68)
+|    |     +--------------------------------------Sericostoma_clypeatum
+|    +-----| (49)
+|          +---------------------------------------Tasimia_palpata
+|
+|        +----------------------Caloca_saneva
++--------| (82)
+|        +---------------------Beraeamyia_squamosa
+|
++-----------------------------------------------------------Helicopsyche_borealis
+
+
+Consensus tree in newick format: 
+
+(((((Alloecella_grisea:0.0349880934,Alloecella_longispina:0.0290148929)99:0.0552659251,((Eosericostoma_aequispinum:0.0060653265,Eosericostoma_inaequispinum:0.0070010724)95:0.0260460059,Alloecentrellodes_obliquus:0.0839195160)73:0.0219174049)47:0.0133741483,((Austrocentrus_griseus:0.0142073498,Austrocentrus_valgiformis:0.0114881360)100:0.0617999385,(Zelolessica_cheira:0.0498743800,Zelolessica_meizon:0.0442798767)98:0.0571227440)77:0.0307565557)47:0.0141751490,(Sericostoma_clypeatum:0.1384616415,Tasimia_palpata:0.1418714816)49:0.0225222931)68:0.0201148183,(Caloca_saneva:0.0813754288,Beraeamyia_squamosa:0.0803704346)82:0.0318692040,Helicopsyche_borealis:0.2121509946);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 19:14:41 2026
+Total CPU time used: 4.958484 seconds (0h:0m:4s)
+Total wall-clock time used: 5.170532942 seconds (0h:0m:5s)
+

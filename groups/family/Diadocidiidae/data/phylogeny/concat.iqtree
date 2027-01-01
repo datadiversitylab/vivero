@@ -1,0 +1,219 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 15 taxa with 7 partitions and 3828 total sites (28.7078% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	14	353	177	117	145	145	12S.fasta
+   2	DNA	15	342	168	136	147	147	16S.fasta
+   3	DNA	7	1343	69	9	1272	1272	18S.fasta
+   4	DNA	15	447	121	47	289	289	28S.fasta
+   5	DNA	12	242	86	52	167	167	COI.fasta
+   6	DNA	10	679	292	188	371	371	CYTB.fasta
+   7	DNA	12	422	239	149	93	93	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM3u+F+G4:12S.fasta,TVM+F+G4:16S.fasta,HKY+F+I:18S.fasta,TPM2u+F+G4:28S.fasta,GTR+G4:COI.fasta,TIM+F+I+G4:CYTB.fasta,K3Pu+F+R2:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM3u+F+G4        -2120.599    4255.198 + 3.01e-314    4255.523 + 3.23e-314    4282.264 + 1.48e-323
+   2  TVM+F+G4          -2271.068    4560.136 + 3.01e-314    4560.678 + 3.23e-314    4594.649 + 1.48e-323
+   3  HKY+F+I           -2357.108    4726.215 + 3.01e-314    4726.278 + 3.23e-314    4757.431 + 1.48e-323
+   4  TPM2u+F+G4        -1597.584    3209.167 + 3.01e-314    3209.423 + 3.23e-314    3237.885 + 1.48e-323
+   5  GTR+G4            -1213.793    2441.585 + 3.01e-314    2442.064 + 3.23e-314    2466.008 + 1.48e-323
+   6  TIM+F+I+G4        -3515.866    7049.731 + 3.01e-314    7050.000 + 3.23e-314    7090.417 + 1.48e-323
+   7  K3Pu+F+R2         -2805.872    5627.744 + 3.01e-314    5628.093 + 3.23e-314    5660.104 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM3u+F+G4     0.9569  TPM3u{0.131427,1.82996}+F{0.42619,0.0613913,0.110207,0.402212}+G4{0.37065}
+   2  TVM+F+G4       1.2959  TVM{3.79538,28.6207,40.6822,0.0001}+F{0.395161,0.0656963,0.11428,0.424862}+G4{0.288273}
+   3  HKY+F+I        0.0182  HKY{2.75159}+F{0.279619,0.205181,0.245059,0.270141}+I{0.831159}
+   4  TPM2u+F+G4     0.1608  TPM2u{2.19789,5.37897}+F{0.304872,0.177944,0.206812,0.310371}+G4{0.583844}
+   5  GTR+F+G4       0.7397  GTR{0.0001,4.66893,17.2272,0.0001,19.1347}+F{0.289174,0.217949,0.235043,0.257835}+G4{0.117138}
+   6  TIM+F+I+G4     3.2433  TIM{16.5156,7.58055,47.6246}+F{0.301212,0.166386,0.106639,0.425763}+I{0.326576}+G4{0.437891}
+   7  K3Pu+F+R2      1.3497  K3Pu{1.64372,1.95234}+F{0.350316,0.115614,0.141806,0.392264}+R2{0.834364,0.470934,0.165636,3.66509}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -15871.0341 (s.e. 250.4722)
+Unconstrained log-likelihood (without tree): -14091.4436
+Number of free parameters (#branches + #model parameters): 82
+Akaike information criterion (AIC) score: 31906.0682
+Corrected Akaike information criterion (AICc) score: 31909.7029
+Bayesian information criterion (BIC) score: 32418.5762
+
+Marginal log-likelihood of the tree: -18756.8075
+Marginal Akaike information criterion (mAIC) score: 37677.6150
+
+Total tree length (sum of branch lengths): 4.2064
+Sum of internal branch lengths: 0.3430 (8.1536% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Asphondylia_sarothamni' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+               +--Diadocidia_borealis
+            +--| (100)
+            |  +--Diadocidia_trispinosa
+         +--| (39)
+         |  +--Diadocidia_hybrida
+      +--| (18)
+      |  |           +--Diadocidia_bruneicola
+      |  |        +--| (100)
+      |  |        |  +--Diadocidia_cizeki
+      |  |     +--| (100)
+      |  |     |  |  +--Diadocidia_ferruginosa
+      |  |     |  +--| (51)
+      |  |     |     +--Diadocidia_spinosula
+      |  |  +--| (46)
+      |  |  |  +--Diadocidia_queenslandensis
+      |  +--| (18)
+      |     |  +--Diadocidia_valida
+      |     +--| (55)
+      |        +---Diadocidia_fissa
+   +--| (87)
+   |  +--Diadocidia_stanfordensis
++--| (60)
+|  +-------------------Manota_unifurcata
+|
+|  +-----Diadocidia_globosa
++--| (49)
+|  +-------------------------------------------------Hyperoscelis_veternosa
+|
++-----------------------------------------------------------Asphondylia_sarothamni
+
+Tree in newick format:
+
+((((((Diadocidia_borealis:0.0135024350,Diadocidia_trispinosa:0.0309605394)100:0.0462190088,Diadocidia_hybrida:0.0695199586)39:0.0144361637,((((Diadocidia_bruneicola:0.0549213210,Diadocidia_cizeki:0.0558978051)100:0.0536313320,(Diadocidia_ferruginosa:0.0579876158,Diadocidia_spinosula:0.0843357703)51:0.0092989266)100:0.0400962805,Diadocidia_queenslandensis:0.0702831684)46:0.0044694411,(Diadocidia_valida:0.0231721055,Diadocidia_fissa:0.1017571066)55:0.0517790525)18:0.0057339295)18:0.0018947710,Diadocidia_stanfordensis:0.0354836961)87:0.0441852752,Manota_unifurcata:0.4930908070)60:0.0256436806,(Diadocidia_globosa:0.1530737059,Hyperoscelis_veternosa:1.1920158260)49:0.0455805076,Asphondylia_sarothamni:1.4273894341);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -15871.034554
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+               +--Diadocidia_borealis
+            +--| (100)
+            |  +--Diadocidia_trispinosa
+         +--| (39)
+         |  +--Diadocidia_hybrida
+      +--| (18)
+      |  |           +--Diadocidia_bruneicola
+      |  |        +--| (100)
+      |  |        |  +--Diadocidia_cizeki
+      |  |     +--| (100)
+      |  |     |  |  +--Diadocidia_ferruginosa
+      |  |     |  +--| (51)
+      |  |     |     +--Diadocidia_spinosula
+      |  |  +--| (46)
+      |  |  |  +--Diadocidia_queenslandensis
+      |  +--| (18)
+      |     |  +--Diadocidia_valida
+      |     +--| (55)
+      |        +---Diadocidia_fissa
+   +--| (87)
+   |  +--Diadocidia_stanfordensis
++--| (60)
+|  +-------------------Manota_unifurcata
+|
+|  +-----Diadocidia_globosa
++--| (49)
+|  +-------------------------------------------------Hyperoscelis_veternosa
+|
++-----------------------------------------------------------Asphondylia_sarothamni
+
+
+Consensus tree in newick format: 
+
+((((((Diadocidia_borealis:0.0134987031,Diadocidia_trispinosa:0.0309620366)100:0.0462191019,Diadocidia_hybrida:0.0695199007)39:0.0144327417,((((Diadocidia_bruneicola:0.0549193510,Diadocidia_cizeki:0.0558990798)100:0.0536312347,(Diadocidia_ferruginosa:0.0579865452,Diadocidia_spinosula:0.0843337034)51:0.0092983679)100:0.0400957717,Diadocidia_queenslandensis:0.0702814778)46:0.0044688755,(Diadocidia_valida:0.0231736384,Diadocidia_fissa:0.1017527858)55:0.0517757708)18:0.0057344127)18:0.0018949646,Diadocidia_stanfordensis:0.0354825446)87:0.0442345140,Manota_unifurcata:0.4930530704)60:0.0251625113,(Diadocidia_globosa:0.1526097558,Hyperoscelis_veternosa:1.1917426864)49:0.0464986940,Asphondylia_sarothamni:1.4276357152);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 18:12:29 2026
+Total CPU time used: 17.381536 seconds (0h:0m:17s)
+Total wall-clock time used: 18.28941202 seconds (0h:0m:18s)
+

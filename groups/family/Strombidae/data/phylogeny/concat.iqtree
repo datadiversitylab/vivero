@@ -1,0 +1,443 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 74 taxa with 2 partitions and 1027 total sites (16.6425% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	74	655	305	248	350	350	COI.fasta
+   2	DNA	40	372	126	69	277	277	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM+F+I+R4:COI.fasta,TN+F+I+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM+F+I+R4       -11968.523   23965.045 + 3.03e-314   23965.701 + 3.23e-314   24027.830 + 1.48e-323
+   2  TN+F+I+G4         -1927.539    3871.078 + 3.03e-314    3871.475 + 3.23e-314    3902.430 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM+F+I+R4     1.4692  TIM{47.9542,4.34526,37.9692}+F{0.24051,0.185456,0.20204,0.371994}+I{0.45199}+R4{0.205287,0.0858175,0.102258,1.11124,0.192457,2.87608,0.0480077,6.56621}
+   2  TN+F+I+G4      0.1739  TN{1.80628,4.83895}+F{0.224752,0.322971,0.28105,0.171228}+I{0.623337}+G4{0.937843}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -13878.6138 (s.e. 623.6726)
+Unconstrained log-likelihood (without tree): -4204.5887
+Number of free parameters (#branches + #model parameters): 166
+Akaike information criterion (AIC) score: 28089.2276
+Corrected Akaike information criterion (AICc) score: 28153.6973
+Bayesian information criterion (BIC) score: 28908.3375
+
+Marginal log-likelihood of the tree: -14243.6579
+Marginal Akaike information criterion (mAIC) score: 28819.3159
+
+Total tree length (sum of branch lengths): 7.8610
+Sum of internal branch lengths: 2.0354 (25.8924% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0010) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Aplysia_punctata' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                                             +--Aliger_gallus
+                                                          +--| (100)
+                                                          |  |  +--Aliger_gigas
+                                                          |  +--| (97)
+                                                          |     +--Macrostrombus_costatus
+                                                       +--| (99)
+                                                       |  |  +--Lobatus_peruvianus
+                                                       |  +--| (99)
+                                                       |     +--Lobatus_raninus
+                                                    +--| (100)
+                                                    |  +--Titanostrombus_galeatus
+                                                 +--| (99)
+                                                 |  |     +---Persististrombus_granulatus
+                                                 |  |  +--| (64)
+                                                 |  |  |  |  +--Strombus_gracilior
+                                                 |  |  |  +--| (100)
+                                                 |  |  |     +--Strombus_pugilis
+                                                 |  +--| (63)
+                                                 |     +--Thetystrombus_latus
+                                              +--| (97)
+                                              |  |  +---Barneystrombus_kleckhamae
+                                              |  +--| (96)
+                                              |     |     +--Euprotomus_aratrum
+                                              |     |  +--| (77)
+                                              |     |  |  |  +--Euprotomus_bulla
+                                              |     |  |  +--| (72)
+                                              |     |  |     +--Euprotomus_vomer
+                                              |     +--| (100)
+                                              |        +--Euprotomus_aurisdianae
+                                           +--| (21)
+                                           |  |        +--Lentigo_lentiginosus
+                                           |  |     +--| (97)
+                                           |  |     |  +--Lentigo_thersites
+                                           |  |  +--| (97)
+                                           |  |  |  +--Lentigo_pipus
+                                           |  +--| (51)
+                                           |     +--Maculastrombus_mutabilis
+                                        +--| (25)
+                                        |  |        +**Conomurex_decorus
+                                        |  |     +--| (96)
+                                        |  |     |  |  +--Conomurex_luhuanus
+                                        |  |     |  +--| (100)
+                                        |  |     |     +--Conomurex_persicus
+                                        |  |  +--| (100)
+                                        |  |  |  +**Conomurex_fasciatus
+                                        |  +--| (100)
+                                        |     |  +--Gibberulus_gibberulus
+                                        |     +--| (100)
+                                        |        +--Gibberulus_gibbosus
+                                     +--| (99)
+                                     |  |              +--Harpago_chiragra
+                                     |  |           +--| (100)
+                                     |  |           |  +--Harpago_rugosus
+                                     |  |        +--| (82)
+                                     |  |        |  +--Ophioglossolambis_digitata
+                                     |  |     +--| (85)
+                                     |  |     |  +--Tricornis_tricornis
+                                     |  |  +--| (99)
+                                     |  |  |  |     +--Lambis_crocata
+                                     |  |  |  |  +--| (82)
+                                     |  |  |  |  |  +--Lambis_robusta
+                                     |  |  |  +--| (99)
+                                     |  |  |     |     +--Lambis_lambis
+                                     |  |  |     |  +--| (64)
+                                     |  |  |     |  |  +--Lambis_scorpius
+                                     |  |  |     +--| (72)
+                                     |  |  |        |  +--Lambis_millepeda
+                                     |  |  |        +--| (90)
+                                     |  |  |           |  +--Lambis_sowerbyi
+                                     |  |  |           +--| (97)
+                                     |  |  |              +--Lambis_truncata
+                                     |  +--| (95)
+                                     |     |     +--Latissistrombus_latissimus
+                                     |     |  +--| (98)
+                                     |     |  |  +--Latissistrombus_taurus
+                                     |     +--| (100)
+                                     |        +--Latissistrombus_sinuatus
+                                  +--| (89)
+                                  |  |     +--Canarium_wilsonorum
+                                  |  |  +--| (97)
+                                  |  |  |  |  +--Fusistrombus_fusiformis
+                                  |  |  |  +--| (100)
+                                  |  |  |     +--Hawaiistrombus_scalariformis
+                                  |  +--| (79)
+                                  |     |                 +--Dolomena_dilatata
+                                  |     |              +--| (100)
+                                  |     |              |  +--Dolomena_swainsoni
+                                  |     |           +--| (92)
+                                  |     |           |  +--Ministrombus_variabilis
+                                  |     |        +--| (63)
+                                  |     |        |  |  +--Dolomena_marginata
+                                  |     |        |  +--| (100)
+                                  |     |        |     +--Dolomena_robusta
+                                  |     |     +--| (59)
+                                  |     |     |  |  +--Dolomena_epidromis
+                                  |     |     |  +--| (98)
+                                  |     |     |     +--Dolomena_vittata
+                                  |     |  +--| (57)
+                                  |     |  |  |     +--Dolomena_pulchella
+                                  |     |  |  |  +--| (65)
+                                  |     |  |  |  |  |     +--Dolomena_taeniata
+                                  |     |  |  |  |  |  +--| (100)
+                                  |     |  |  |  |  |  |  |  +--Dolomena_vanikorensis
+                                  |     |  |  |  |  |  |  +--| (100)
+                                  |     |  |  |  |  |  |     +**Laevistrombus_guidoi
+                                  |     |  |  |  |  +--| (99)
+                                  |     |  |  |  |     |  +--Dolomena_turturella
+                                  |     |  |  |  |     +--| (98)
+                                  |     |  |  |  |        +--Laevistrombus_canarium
+                                  |     |  |  +**| (28)
+                                  |     |  |     +--Dominus_labiosus
+                                  |     +--| (88)
+                                  |        +--Ministrombus_minimus
+                               +--| (42)
+                               |  |  +--Maculastrombus_maculatus
+                               |  +--| (98)
+                               |     +--Maculastrombus_microurceus
+                            +--| (35)
+                            |  |  +--Terestrombus_fragilis
+                            |  +--| (55)
+                            |     +--Terestrombus_terebellatus
+                         +--| (56)
+                         |  +--Tridentarius_dentatus
+                      +--| (55)
+                      |  +--Canarium_radians
+                   +--| (79)
+                   |  |     +--Canarium_darwinense
+                   |  |  +--| (99)
+                   |  |  |  +--Canarium_manintveldi
+                   |  +--| (66)
+                   |     |  +--Canarium_incisum
+                   |     +--| (100)
+                   |        +--Canarium_urceus
+               +---| (99)
+               |   |  +--Canarium_erythrinum
+               |   +--| (96)
+               |      +--Canarium_olydium
+        +------| (99)
+        |      |  +--------Onustus_indicus
+        |      +--| (78)
+        |         +-----Aporrhais_pespelecani
++-------| (100)
+|       +--------Crepidula_onyx
+|
++-----------------------Melanella_acicula
+|
++-----------------------------------------------------------Aplysia_punctata
+
+Tree in newick format:
+
+((((((((((((((((((Aliger_gallus:0.0392563929,(Aliger_gigas:0.0402044757,Macrostrombus_costatus:0.0603099741)97:0.0034546699)100:0.0277553390,(Lobatus_peruvianus:0.0302599099,Lobatus_raninus:0.0268100542)99:0.0192850732)99:0.0197714620,Titanostrombus_galeatus:0.0411628945)100:0.0649885966,((Persististrombus_granulatus:0.1056702435,(Strombus_gracilior:0.0472543956,Strombus_pugilis:0.0490364825)100:0.0462617298)64:0.0193457550,Thetystrombus_latus:0.0657597175)63:0.0077824124)99:0.0399852025,(Barneystrombus_kleckhamae:0.1190421864,((Euprotomus_aratrum:0.0385028754,(Euprotomus_bulla:0.0436239703,Euprotomus_vomer:0.0455262871)72:0.0118482086)77:0.0235050411,Euprotomus_aurisdianae:0.0374999411)100:0.0982631239)96:0.0179635406)97:0.0372756427,(((Lentigo_lentiginosus:0.0831613314,Lentigo_thersites:0.0428367224)97:0.0436507591,Lentigo_pipus:0.0640499365)97:0.0211833273,Maculastrombus_mutabilis:0.0759807497)51:0.0171266423)21:0.0033125479,(((Conomurex_decorus:0.0000020386,(Conomurex_luhuanus:0.0356420913,Conomurex_persicus:0.0153082574)100:0.0113599816)96:0.0011117092,Conomurex_fasciatus:0.0000020685)100:0.0689026385,(Gibberulus_gibberulus:0.0215722677,Gibberulus_gibbosus:0.0641768379)100:0.0720278147)100:0.0691229316)25:0.0068024510,(((((Harpago_chiragra:0.0413180474,Harpago_rugosus:0.0398304958)100:0.0559314425,Ophioglossolambis_digitata:0.0606647055)82:0.0065418102,Tricornis_tricornis:0.0227392185)85:0.0090807098,((Lambis_crocata:0.0743148988,Lambis_robusta:0.0716125545)82:0.0036808697,((Lambis_lambis:0.0829212251,Lambis_scorpius:0.0566595270)64:0.0035225920,(Lambis_millepeda:0.0389265848,(Lambis_sowerbyi:0.0137867190,Lambis_truncata:0.0157270876)97:0.0129398595)90:0.0098814628)72:0.0038905093)99:0.0368013838)99:0.0217467172,((Latissistrombus_latissimus:0.0287491950,Latissistrombus_taurus:0.0405017296)98:0.0142441568,Latissistrombus_sinuatus:0.0616305081)100:0.0348515337)95:0.0160806156)99:0.0364776263,((Canarium_wilsonorum:0.0616780693,(Fusistrombus_fusiformis:0.0331050688,Hawaiistrombus_scalariformis:0.0983493862)100:0.0374385773)97:0.0152281120,((((((Dolomena_dilatata:0.0164749589,Dolomena_swainsoni:0.0082540515)100:0.0595166192,Ministrombus_variabilis:0.0791711946)92:0.0047927370,(Dolomena_marginata:0.0092099750,Dolomena_robusta:0.0254753293)100:0.0254770477)63:0.0043575358,(Dolomena_epidromis:0.0272585621,Dolomena_vittata:0.0459217171)98:0.0147334031)59:0.0047833304,((Dolomena_pulchella:0.0484961548,((Dolomena_taeniata:0.0049089683,(Dolomena_vanikorensis:0.0011001492,Laevistrombus_guidoi:0.0000010042)100:0.0255975330)100:0.0498326904,(Dolomena_turturella:0.0249545215,Laevistrombus_canarium:0.0473056529)98:0.0048608614)99:0.0225969882)65:0.0044442673,Dominus_labiosus:0.0406074051)28:0.0005576004)57:0.0049464298,Ministrombus_minimus:0.0938768687)88:0.0088248218)79:0.0046560155)89:0.0257984681,(Maculastrombus_maculatus:0.0681756438,Maculastrombus_microurceus:0.0370923840)98:0.0164748596)42:0.0084251987,(Terestrombus_fragilis:0.0805316480,Terestrombus_terebellatus:0.0314765599)55:0.0199863480)35:0.0059158325,Tridentarius_dentatus:0.0581168397)56:0.0118164323,Canarium_radians:0.0373685909)55:0.0081918434,((Canarium_darwinense:0.0193617530,Canarium_manintveldi:0.0216650004)99:0.0143879350,(Canarium_incisum:0.0031257259,Canarium_urceus:0.0015465136)100:0.0303460595)66:0.0071647782)79:0.0067540984,(Canarium_erythrinum:0.0326215332,Canarium_olydium:0.0244861073)96:0.0035898251)99:0.1065393468,(Onustus_indicus:0.2511143054,Aporrhais_pespelecani:0.1734945057)78:0.0581819159)99:0.1844489344,Crepidula_onyx:0.2571412026)100:0.2169755557,Melanella_acicula:0.6483521795,Aplysia_punctata:1.5717491840);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -13878.765003
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                                             +--Aliger_gallus
+                                                          +--| (100)
+                                                          |  |  +--Aliger_gigas
+                                                          |  +--| (97)
+                                                          |     +--Macrostrombus_costatus
+                                                       +--| (99)
+                                                       |  |  +--Lobatus_peruvianus
+                                                       |  +--| (99)
+                                                       |     +--Lobatus_raninus
+                                                    +--| (100)
+                                                    |  +--Titanostrombus_galeatus
+                                                 +--| (99)
+                                                 |  |     +--Persististrombus_granulatus
+                                                 |  |  +--| (64)
+                                                 |  |  |  |  +--Strombus_gracilior
+                                                 |  |  |  +--| (100)
+                                                 |  |  |     +--Strombus_pugilis
+                                                 |  +--| (63)
+                                                 |     +--Thetystrombus_latus
+                                              +--| (97)
+                                              |  |  +---Barneystrombus_kleckhamae
+                                              |  +--| (96)
+                                              |     |     +--Euprotomus_aratrum
+                                              |     |  +--| (77)
+                                              |     |  |  |  +--Euprotomus_bulla
+                                              |     |  |  +--| (72)
+                                              |     |  |     +--Euprotomus_vomer
+                                              |     +--| (100)
+                                              |        +--Euprotomus_aurisdianae
+                                           +--| (36)
+                                           |  |              +--Harpago_chiragra
+                                           |  |           +--| (100)
+                                           |  |           |  +--Harpago_rugosus
+                                           |  |        +--| (82)
+                                           |  |        |  +--Ophioglossolambis_digitata
+                                           |  |     +--| (85)
+                                           |  |     |  +--Tricornis_tricornis
+                                           |  |  +--| (99)
+                                           |  |  |  |     +--Lambis_crocata
+                                           |  |  |  |  +--| (82)
+                                           |  |  |  |  |  +--Lambis_robusta
+                                           |  |  |  +--| (99)
+                                           |  |  |     |     +--Lambis_lambis
+                                           |  |  |     |  +--| (64)
+                                           |  |  |     |  |  +--Lambis_scorpius
+                                           |  |  |     +--| (72)
+                                           |  |  |        |  +--Lambis_millepeda
+                                           |  |  |        +--| (90)
+                                           |  |  |           |  +--Lambis_sowerbyi
+                                           |  |  |           +--| (97)
+                                           |  |  |              +--Lambis_truncata
+                                           |  +--| (95)
+                                           |     |     +--Latissistrombus_latissimus
+                                           |     |  +--| (98)
+                                           |     |  |  +--Latissistrombus_taurus
+                                           |     +--| (100)
+                                           |        +--Latissistrombus_sinuatus
+                                        +--| (24)
+                                        |  |        +--Lentigo_lentiginosus
+                                        |  |     +--| (97)
+                                        |  |     |  +--Lentigo_thersites
+                                        |  |  +--| (97)
+                                        |  |  |  +--Lentigo_pipus
+                                        |  +--| (51)
+                                        |     +--Maculastrombus_mutabilis
+                                     +--| (99)
+                                     |  |        +--Conomurex_decorus
+                                     |  |     +--| (96)
+                                     |  |     |  |  +--Conomurex_luhuanus
+                                     |  |     |  +--| (100)
+                                     |  |     |     +--Conomurex_persicus
+                                     |  |  +--| (100)
+                                     |  |  |  +--Conomurex_fasciatus
+                                     |  +--| (100)
+                                     |     |  +--Gibberulus_gibberulus
+                                     |     +--| (100)
+                                     |        +--Gibberulus_gibbosus
+                                  +--| (89)
+                                  |  |     +--Canarium_wilsonorum
+                                  |  |  +--| (97)
+                                  |  |  |  |  +--Fusistrombus_fusiformis
+                                  |  |  |  +--| (100)
+                                  |  |  |     +--Hawaiistrombus_scalariformis
+                                  |  +--| (79)
+                                  |     |                 +--Dolomena_dilatata
+                                  |     |              +--| (100)
+                                  |     |              |  +--Dolomena_swainsoni
+                                  |     |           +--| (92)
+                                  |     |           |  +--Ministrombus_variabilis
+                                  |     |        +--| (63)
+                                  |     |        |  |  +--Dolomena_marginata
+                                  |     |        |  +--| (100)
+                                  |     |        |     +--Dolomena_robusta
+                                  |     |     +--| (59)
+                                  |     |     |  |  +--Dolomena_epidromis
+                                  |     |     |  +--| (98)
+                                  |     |     |     +--Dolomena_vittata
+                                  |     |  +--| (57)
+                                  |     |  |  |     +--Dolomena_pulchella
+                                  |     |  |  |  +--| (65)
+                                  |     |  |  |  |  |     +--Dolomena_taeniata
+                                  |     |  |  |  |  |  +--| (100)
+                                  |     |  |  |  |  |  |  |  +--Dolomena_vanikorensis
+                                  |     |  |  |  |  |  |  +--| (100)
+                                  |     |  |  |  |  |  |     +--Laevistrombus_guidoi
+                                  |     |  |  |  |  +--| (99)
+                                  |     |  |  |  |     |  +--Dolomena_turturella
+                                  |     |  |  |  |     +--| (98)
+                                  |     |  |  |  |        +--Laevistrombus_canarium
+                                  |     |  |  +--| (28)
+                                  |     |  |     +--Dominus_labiosus
+                                  |     +--| (88)
+                                  |        +--Ministrombus_minimus
+                               +--| (42)
+                               |  |  +--Maculastrombus_maculatus
+                               |  +--| (98)
+                               |     +--Maculastrombus_microurceus
+                            +--| (35)
+                            |  |  +--Terestrombus_fragilis
+                            |  +--| (55)
+                            |     +--Terestrombus_terebellatus
+                         +--| (56)
+                         |  +--Tridentarius_dentatus
+                      +--| (55)
+                      |  +--Canarium_radians
+                   +--| (79)
+                   |  |     +--Canarium_darwinense
+                   |  |  +--| (99)
+                   |  |  |  +--Canarium_manintveldi
+                   |  +--| (66)
+                   |     |  +--Canarium_incisum
+                   |     +--| (100)
+                   |        +--Canarium_urceus
+               +---| (99)
+               |   |  +--Canarium_erythrinum
+               |   +--| (96)
+               |      +--Canarium_olydium
+        +------| (99)
+        |      |  +--------Onustus_indicus
+        |      +--| (78)
+        |         +-----Aporrhais_pespelecani
++-------| (100)
+|       +--------Crepidula_onyx
+|
++-----------------------Melanella_acicula
+|
++----------------------------------------------------------Aplysia_punctata
+
+
+Consensus tree in newick format: 
+
+((((((((((((((((((Aliger_gallus:0.0393282545,(Aliger_gigas:0.0402563338,Macrostrombus_costatus:0.0604119115)97:0.0034441581)100:0.0277613381,(Lobatus_peruvianus:0.0302828577,Lobatus_raninus:0.0268674228)99:0.0193009138)99:0.0194755776,Titanostrombus_galeatus:0.0414971840)100:0.0645137203,((Persististrombus_granulatus:0.1045535979,(Strombus_gracilior:0.0471382476,Strombus_pugilis:0.0493988823)100:0.0472769548)64:0.0183502858,Thetystrombus_latus:0.0671432985)63:0.0079674989)99:0.0409402445,(Barneystrombus_kleckhamae:0.1200011993,((Euprotomus_aratrum:0.0385216981,(Euprotomus_bulla:0.0436929433,Euprotomus_vomer:0.0455305851)72:0.0118961186)77:0.0237253652,Euprotomus_aurisdianae:0.0373284060)100:0.0963808639)96:0.0166104647)97:0.0316452488,(((((Harpago_chiragra:0.0418395538,Harpago_rugosus:0.0393902889)100:0.0567726040,Ophioglossolambis_digitata:0.0606337226)82:0.0063619271,Tricornis_tricornis:0.0221196389)85:0.0109027005,((Lambis_crocata:0.0743162728,Lambis_robusta:0.0714814815)82:0.0035494742,((Lambis_lambis:0.0831879155,Lambis_scorpius:0.0569649182)64:0.0036379856,(Lambis_millepeda:0.0389258783,(Lambis_sowerbyi:0.0138244647,Lambis_truncata:0.0157446381)97:0.0130350460)90:0.0097190616)72:0.0039434324)99:0.0359707338)99:0.0201971984,((Latissistrombus_latissimus:0.0289676203,Latissistrombus_taurus:0.0408564448)98:0.0145169768,Latissistrombus_sinuatus:0.0613040597)100:0.0329374992)95:0.0182886093)36:0.0120936854,(((Lentigo_lentiginosus:0.0838537171,Lentigo_thersites:0.0417482989)97:0.0470898156,Lentigo_pipus:0.0617463402)97:0.0241444580,Maculastrombus_mutabilis:0.0697703007)51:0.0189587257)24:0.0058293606,(((Conomurex_decorus:0.0000024967,(Conomurex_luhuanus:0.0356327912,Conomurex_persicus:0.0153103837)100:0.0113460008)96:0.0011099373,Conomurex_fasciatus:0.0000024967)100:0.0665265135,(Gibberulus_gibberulus:0.0235895232,Gibberulus_gibbosus:0.0618089656)100:0.0728302841)100:0.0667400796)99:0.0320194935,((Canarium_wilsonorum:0.0624612709,(Fusistrombus_fusiformis:0.0333521106,Hawaiistrombus_scalariformis:0.0986019284)100:0.0366773245)97:0.0151128637,((((((Dolomena_dilatata:0.0164583698,Dolomena_swainsoni:0.0082844308)100:0.0595812760,Ministrombus_variabilis:0.0792434208)92:0.0048170532,(Dolomena_marginata:0.0091664760,Dolomena_robusta:0.0255433319)100:0.0254477719)63:0.0046455951,(Dolomena_epidromis:0.0272751781,Dolomena_vittata:0.0460224665)98:0.0143989680)59:0.0048071341,((Dolomena_pulchella:0.0485264173,((Dolomena_taeniata:0.0049063942,(Dolomena_vanikorensis:0.0010998379,Laevistrombus_guidoi:0.0000024931)100:0.0256125543)100:0.0498547153,(Dolomena_turturella:0.0249667642,Laevistrombus_canarium:0.0474222092)98:0.0048632626)99:0.0227028050)65:0.0046621199,Dominus_labiosus:0.0405173791)28:0.0004793673)57:0.0046236049,Ministrombus_minimus:0.0945534066)88:0.0100965002)79:0.0045775698)89:0.0250085872,(Maculastrombus_maculatus:0.0682555900,Maculastrombus_microurceus:0.0372378409)98:0.0163446282)42:0.0085716062,(Terestrombus_fragilis:0.0806148217,Terestrombus_terebellatus:0.0315433204)55:0.0200546180)35:0.0059495233,Tridentarius_dentatus:0.0581503246)56:0.0117804308,Canarium_radians:0.0373839399)55:0.0081949177,((Canarium_darwinense:0.0193440167,Canarium_manintveldi:0.0216926566)99:0.0143928774,(Canarium_incisum:0.0031272201,Canarium_urceus:0.0015469053)100:0.0304008345)66:0.0071865021)79:0.0067634349,(Canarium_erythrinum:0.0325862391,Canarium_olydium:0.0245689371)96:0.0035356376)99:0.1070814771,(Onustus_indicus:0.2524149585,Aporrhais_pespelecani:0.1739661133)78:0.0586709300)99:0.1851789520,Crepidula_onyx:0.2586230530)100:0.2186172536,Melanella_acicula:0.6505174942,Aplysia_punctata:1.5731395728);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 01:26:19 2027
+Total CPU time used: 88.581918 seconds (0h:1m:28s)
+Total wall-clock time used: 89.938761 seconds (0h:1m:29s)
+

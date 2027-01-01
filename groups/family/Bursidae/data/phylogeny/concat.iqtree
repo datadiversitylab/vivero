@@ -1,0 +1,299 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 35 taxa with 6 partitions and 4321 total sites (38.6551% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	21	350	150	47	168	168	12S.fasta
+   2	DNA	22	543	140	49	383	383	16S.fasta
+   3	DNA	18	1732	152	9	1529	1529	18S.fasta
+   4	DNA	20	719	143	50	547	547	28S.fasta
+   5	DNA	34	624	274	211	339	339	COI.fasta
+   6	DNA	19	353	103	45	266	266	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: HKY+F+I+R2:12S.fasta,TPM2u+F+I+R2:16S.fasta,TN+G4:18S.fasta,TN+F+R2:28S.fasta,TIM+F+I+R3:COI.fasta,TIM+I+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  HKY+F+I+R2        -1766.154    3548.309 + 3.01e-314    3548.731 + 3.23e-314    3579.172 + 1.48e-323
+   2  TPM2u+F+I+R2      -1852.947    3723.893 + 3.01e-314    3724.231 + 3.23e-314    3762.567 + 1.48e-323
+   3  TN+G4             -3536.560    7081.120 + 3.01e-314    7081.143 + 3.23e-314    7102.948 + 1.48e-323
+   4  TN+F+R2           -2170.984    4357.967 + 3.01e-314    4358.170 + 3.23e-314    4394.590 + 1.48e-323
+   5  TIM+F+I+R3        -5940.335   11904.670 + 3.01e-314   11905.181 + 3.23e-314   11957.904 + 1.48e-323
+   6  TIM+I+G4          -1296.579    2605.157 + 3.01e-314    2605.400 + 3.23e-314    2628.356 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  HKY+F+I+R2     1.3033  HKY{4.83782}+F{0.306772,0.180509,0.235861,0.276858}+I{0.331762}+R2{0.61533,0.670132,0.0529079,11.107}
+   2  TPM2u+F+I+R2   0.6310  TPM2u{2.89286,10.4237}+F{0.31114,0.174537,0.230615,0.283707}+I{0.53847}+R2{0.446206,1.13492,0.0153242,32.21}
+   3  TN+F+G4        0.0551  TN{1.32503,3.68526}+F{0.240977,0.22997,0.278944,0.25011}+G4{0.280564}
+   4  TN+F+R2        0.2573  TN{2.66408,9.60023}+F{0.191169,0.289828,0.342641,0.176362}+R2{0.875382,0.214158,0.124618,6.52018}
+   5  TIM+F+I+R3     4.7683  TIM{40.2921,2.7108,29.4623}+F{0.251606,0.169464,0.202407,0.376522}+I{0.487061}+R3{0.194233,0.109219,0.206315,1.89129,0.112392,5.23691}
+   6  TIM+F+I+G4     0.7546  TIM{4.44491,2.80579,11.1645}+F{0.221747,0.312494,0.285776,0.179982}+I{0.613745}+G4{0.462209}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -16529.8053 (s.e. 355.5927)
+Unconstrained log-likelihood (without tree): -16418.6411
+Number of free parameters (#branches + #model parameters): 119
+Akaike information criterion (AIC) score: 33297.6105
+Corrected Akaike information criterion (AICc) score: 33304.4089
+Bayesian information criterion (BIC) score: 34055.7883
+
+Marginal log-likelihood of the tree: -21402.3413
+Marginal Akaike information criterion (mAIC) score: 43042.6826
+
+Total tree length (sum of branch lengths): 3.3478
+Sum of internal branch lengths: 0.2334 (6.9703% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Aplysia_parvula' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                              +--Bufonaria_granosa
+                           +--| (98)
+                           |  +--Bufonaria_rana
+                        +--| (29)
+                        |  |        +--Bursina_gnorima
+                        |  |     +--| (93)
+                        |  |     |  +--Bursina_margaritula
+                        |  |  +--| (82)
+                        |  |  |  +--Bufonaria_crumena
+                        |  +--| (57)
+                        |     |  +--Bursina_ignobilis
+                        |     +--| (100)
+                        |        +--Bursina_nobilis
+                     +--| (53)
+                     |  |     +--Korrigania_quirihorai
+                     |  |  +--| (100)
+                     |  |  |  +--Korrigania_fijiensis
+                     |  +--| (65)
+                     |     |  +--Korrigania_awatii
+                     |     +--| (94)
+                     |        +--Korrigania_fosteri
+                  +--| (71)
+                  |  |  +--Tritonoranella_latitudo
+                  |  +--| (97)
+                  |     +--Tritonoranella_ranelloides
+               +--| (82)
+               |  |                 +--Bursa_bufonia
+               |  |              +--| (99)
+               |  |              |  +--Bursa_lamarckii
+               |  |           +--| (99)
+               |  |           |  +--Bursa_rosa
+               |  |        +--| (97)
+               |  |        |  +--Bursa_tuberosissima
+               |  |     +--| (94)
+               |  |     |  +--Dulcerana_granularis
+               |  |  +--| (68)
+               |  |  |  +--Talisman_scrobilator
+               |  +--| (25)
+               |     |     +--Lampasopsis_cruentata
+               |     |  +--| (100)
+               |     |  |  +--Lampasopsis_rhodostoma
+               |     +--| (76)
+               |        |  +--Marsupina_bufo
+               |        +--| (100)
+               |           +--Marsupina_nana
+            +--| (62)
+            |  |     +--Tutufa_bubo
+            |  |  +**| (58)
+            |  |  |  +--Tutufa_tenuigranosa
+            |  +--| (92)
+            |     |     +--Tutufa_oyamai
+            |     |  +--| (81)
+            |     |  |  +--Tutufa_bufo
+            |     +--| (86)
+            |        +--Tutufa_rubeta
+         +--| (76)
+         |  +--Alanbeuella_corrugata
+      +--| (86)
+      |  +--Aspa_marginata
+   +--| (79)
+   |  +--Monoplex_pilearis
++--| (64)
+|  |  +------Calyptraea_yokoyamai
+|  +--| (77)
+|     +------Coxiella_striata
+|
++--Semicassis_bisulcata
+|
++-----------------------------------------------------------Aplysia_parvula
+
+Tree in newick format:
+
+(((((((((((Bufonaria_granosa:0.0107032826,Bufonaria_rana:0.0226390301)98:0.0109593312,(((Bursina_gnorima:0.0031326218,Bursina_margaritula:0.0081429595)93:0.0088864925,Bufonaria_crumena:0.0150692656)82:0.0039588505,(Bursina_ignobilis:0.0010224991,Bursina_nobilis:0.0003602460)100:0.0146252005)57:0.0006877961)29:0.0027880767,((Korrigania_quirihorai:0.0026435600,Korrigania_fijiensis:0.0025163147)100:0.0124482414,(Korrigania_awatii:0.0121081357,Korrigania_fosteri:0.0157138260)94:0.0026046188)65:0.0022897073)53:0.0023940908,(Tritonoranella_latitudo:0.0131879773,Tritonoranella_ranelloides:0.0089730874)97:0.0030465903)71:0.0037425228,((((((Bursa_bufonia:0.0186252682,Bursa_lamarckii:0.0070464435)99:0.0024393998,Bursa_rosa:0.0122416048)99:0.0011509648,Bursa_tuberosissima:0.0164608478)97:0.0041967954,Dulcerana_granularis:0.0248420124)94:0.0024017496,Talisman_scrobilator:0.0164056395)68:0.0016418319,((Lampasopsis_cruentata:0.0084726662,Lampasopsis_rhodostoma:0.0064124693)100:0.0110819554,(Marsupina_bufo:0.0029430084,Marsupina_nana:0.0055606060)100:0.0096513155)76:0.0029217003)25:0.0012525701)82:0.0054881192,((Tutufa_bubo:0.0173759164,Tutufa_tenuigranosa:0.0113811961)58:0.0000021640,((Tutufa_oyamai:0.0124821844,Tutufa_bufo:0.0111664590)81:0.0037697170,Tutufa_rubeta:0.0091484921)86:0.0041609255)92:0.0078699072)62:0.0011502879,Alanbeuella_corrugata:0.0288548358)76:0.0030012482,Aspa_marginata:0.0241040503)86:0.0118624221,Monoplex_pilearis:0.0860573183)79:0.0209797994,(Calyptraea_yokoyamai:0.2621363493,Coxiella_striata:0.2648553035)77:0.0573142095)64:0.0125829223,Semicassis_bisulcata:0.0379407319,Aplysia_parvula:2.1136999693);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -16530.059673
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                 +--Bufonaria_granosa
+                              +--| (98)
+                              |  +--Bufonaria_rana
+                           +--| (29)
+                           |  |        +--Bursina_gnorima
+                           |  |     +--| (93)
+                           |  |     |  +--Bursina_margaritula
+                           |  |  +--| (82)
+                           |  |  |  +--Bufonaria_crumena
+                           |  +--| (57)
+                           |     |  +--Bursina_ignobilis
+                           |     +--| (100)
+                           |        +--Bursina_nobilis
+                        +--| (53)
+                        |  |     +--Korrigania_quirihorai
+                        |  |  +--| (100)
+                        |  |  |  +--Korrigania_fijiensis
+                        |  +--| (65)
+                        |     |  +--Korrigania_awatii
+                        |     +--| (94)
+                        |        +--Korrigania_fosteri
+                     +--| (71)
+                     |  |  +--Tritonoranella_latitudo
+                     |  +--| (97)
+                     |     +--Tritonoranella_ranelloides
+                  +--| (26)
+                  |  |              +--Bursa_bufonia
+                  |  |           +--| (99)
+                  |  |           |  +--Bursa_lamarckii
+                  |  |        +--| (99)
+                  |  |        |  +--Bursa_rosa
+                  |  |     +--| (97)
+                  |  |     |  +--Bursa_tuberosissima
+                  |  |  +--| (94)
+                  |  |  |  +--Dulcerana_granularis
+                  |  +--| (68)
+                  |     +--Talisman_scrobilator
+               +--| (82)
+               |  |     +--Lampasopsis_cruentata
+               |  |  +--| (100)
+               |  |  |  +--Lampasopsis_rhodostoma
+               |  +--| (76)
+               |     |  +--Marsupina_bufo
+               |     +--| (100)
+               |        +--Marsupina_nana
+            +--| (62)
+            |  |     +--Tutufa_bubo
+            |  |  +--| (58)
+            |  |  |  +--Tutufa_tenuigranosa
+            |  +--| (92)
+            |     |     +--Tutufa_oyamai
+            |     |  +--| (81)
+            |     |  |  +--Tutufa_bufo
+            |     +--| (86)
+            |        +--Tutufa_rubeta
+         +--| (76)
+         |  +--Alanbeuella_corrugata
+      +--| (86)
+      |  +--Aspa_marginata
+   +--| (79)
+   |  +--Monoplex_pilearis
++--| (64)
+|  |  +------Calyptraea_yokoyamai
+|  +--| (77)
+|     +------Coxiella_striata
+|
++--Semicassis_bisulcata
+|
++-----------------------------------------------------------Aplysia_parvula
+
+
+Consensus tree in newick format: 
+
+((((((((((((Bufonaria_granosa:0.0107605275,Bufonaria_rana:0.0224903732)98:0.0109993071,(((Bursina_gnorima:0.0043842910,Bursina_margaritula:0.0070219809)93:0.0077562233,Bufonaria_crumena:0.0150527340)82:0.0038612756,(Bursina_ignobilis:0.0010346353,Bursina_nobilis:0.0003458970)100:0.0147230193)57:0.0009770338)29:0.0024586813,((Korrigania_quirihorai:0.0026772721,Korrigania_fijiensis:0.0024598353)100:0.0123649489,(Korrigania_awatii:0.0120964469,Korrigania_fosteri:0.0156392355)94:0.0025402227)65:0.0025714430)53:0.0023309643,(Tritonoranella_latitudo:0.0131096664,Tritonoranella_ranelloides:0.0090027284)97:0.0030910997)71:0.0041178616,(((((Bursa_bufonia:0.0186096916,Bursa_lamarckii:0.0070307751)99:0.0024339903,Bursa_rosa:0.0121705511)99:0.0011093589,Bursa_tuberosissima:0.0164294218)97:0.0038151459,Dulcerana_granularis:0.0250970151)94:0.0024672430,Talisman_scrobilator:0.0165415462)68:0.0017344142)26:0.0009951710,((Lampasopsis_cruentata:0.0086352592,Lampasopsis_rhodostoma:0.0062070531)100:0.0114053300,(Marsupina_bufo:0.0028289196,Marsupina_nana:0.0056158196)100:0.0091427160)76:0.0029072161)82:0.0056735757,((Tutufa_bubo:0.0173775966,Tutufa_tenuigranosa:0.0114356150)58:0.0000026634,((Tutufa_oyamai:0.0124235969,Tutufa_bufo:0.0111340111)81:0.0038587371,Tutufa_rubeta:0.0090581539)86:0.0040996753)92:0.0078757909)62:0.0011628597,Alanbeuella_corrugata:0.0286119657)76:0.0030057754,Aspa_marginata:0.0240299778)86:0.0118830898,Monoplex_pilearis:0.0862152445)79:0.0207849838,(Calyptraea_yokoyamai:0.2618949019,Coxiella_striata:0.2645483429)77:0.0573246245)64:0.0137496937,Semicassis_bisulcata:0.0368968232,Aplysia_parvula:2.1134540802);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 17:41:57 2026
+Total CPU time used: 26.517418 seconds (0h:0m:26s)
+Total wall-clock time used: 26.9688189 seconds (0h:0m:26s)
+

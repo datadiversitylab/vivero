@@ -1,0 +1,214 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 16 taxa with 3 partitions and 2399 total sites (3.49885% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	15	995	121	57	864	864	28S.fasta
+   2	DNA	16	1056	132	38	934	934	RBCL.fasta
+   3	DNA	15	348	65	23	294	294	TRNLF.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: K3Pu+F+I:28S.fasta,TIM2+F+I:RBCL.fasta,TPM2u+F+I:TRNLF.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  K3Pu+F+I          -2410.229    4834.459 + 3.03e-314    4834.572 + 3.23e-314    4868.778 + 1.48e-323
+   2  TIM2+F+I          -2434.470    4884.940 + 3.03e-314    4885.078 + 3.23e-314    4924.638 + 1.48e-323
+   3  TPM2u+F+I          -907.195    1828.390 + 3.03e-314    1828.720 + 3.23e-314    1855.356 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  K3Pu+F+I       1.0459  K3Pu{2.38752,0.367752}+F{0.241228,0.249612,0.33382,0.17534}+I{0.797732}
+   2  TIM2+F+I       0.8844  TIM2{2.16578,3.87071,8.46948}+F{0.292919,0.171041,0.21995,0.316091}+I{0.802084}
+   3  TPM2u+F+I      1.2197  TPM2u{3.39575,6.70998}+F{0.324961,0.17033,0.216444,0.288265}+I{0.770523}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -5750.7873 (s.e. 127.0964)
+Unconstrained log-likelihood (without tree): -6540.5736
+Number of free parameters (#branches + #model parameters): 50
+Akaike information criterion (AIC) score: 11601.5746
+Corrected Akaike information criterion (AICc) score: 11603.7466
+Bayesian information criterion (BIC) score: 11890.7149
+
+Marginal log-likelihood of the tree: -6448.6201
+Marginal Akaike information criterion (mAIC) score: 12997.2403
+
+Total tree length (sum of branch lengths): 0.2331
+Sum of internal branch lengths: 0.0494 (21.2021% of tree length)
+
+WARNING: 2 near-zero internal branches (<0.0004) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Blasia_pusilla' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                                   +-------Austroriella_salta
+                                                +--| (72)
+                                                |  +--Riella_americana
+                                             +--| (46)
+                                             |  |   +**Riella_bialata
+                                             |  +---| (95)
+                                             |      +**Riella_notarisii
+               +-----------------------------| (100)
+               |                             |        +--Riella_alatospora
+               |                             |     +--| (87)
+               |                             |     |  |  +--Riella_purpureospora
+               |                             |     |  +--| (85)
+               |                             |     |     +--Riella_trigonospora
+               |                             |  +**| (53)
+               |                             |  |  |  +--Riella_helicophylla
+               |                             |  |  +--| (71)
+               |                             |  |     +--Riella_macrocarpa
+               |                             +**| (74)
+               |                                +--Riella_choconensis
+            +--| (27)
+            |  +---------------------Monocarpus_sphaerocarpus
+        +---| (37)
+        |   +-----------------------------------Sphaerocarpos_texanus
++-------| (89)
+|       |       +-----------------------------------Reboulia_hemisphaerica
+|       +-------| (68)
+|               +-------------------Marchantia_pinnata
+|
++--------------------Neohodgsonia_mirabilis
+|
++-----------------------------------------------------------Blasia_pusilla
+
+Tree in newick format:
+
+(((((((Austroriella_salta:0.0070210986,Riella_americana:0.0007527979)72:0.0006832716,(Riella_bialata:0.0000010000,Riella_notarisii:0.0000010000)95:0.0040037283)46:0.0013063816,(((Riella_alatospora:0.0004911889,(Riella_purpureospora:0.0009854233,Riella_trigonospora:0.0014851708)85:0.0004839957)87:0.0009786895,(Riella_helicophylla:0.0014861048,Riella_macrocarpa:0.0014751715)71:0.0009774339)53:0.0000010000,Riella_choconensis:0.0004881035)74:0.0002341132)100:0.0257135432,Monocarpus_sphaerocarpus:0.0186342417)27:0.0008831527,Sphaerocarpos_texanus:0.0304007816)37:0.0040271433,(Reboulia_hemisphaerica:0.0308028370,Marchantia_pinnata:0.0170795699)68:0.0074065810)89:0.0067310543,Neohodgsonia_mirabilis:0.0181869380,Blasia_pusilla:0.0503988147);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -5750.794123
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                                   +-------Austroriella_salta
+                                                +--| (72)
+                                                |  +--Riella_americana
+                                             +--| (46)
+                                             |  |   +--Riella_bialata
+                                             |  +---| (95)
+                                             |      +--Riella_notarisii
+               +-----------------------------| (100)
+               |                             |        +--Riella_alatospora
+               |                             |     +--| (87)
+               |                             |     |  |  +--Riella_purpureospora
+               |                             |     |  +--| (85)
+               |                             |     |     +--Riella_trigonospora
+               |                             |  +--| (53)
+               |                             |  |  |  +--Riella_helicophylla
+               |                             |  |  +--| (71)
+               |                             |  |     +--Riella_macrocarpa
+               |                             +--| (74)
+               |                                +--Riella_choconensis
+            +--| (27)
+            |  +---------------------Monocarpus_sphaerocarpus
+        +---| (37)
+        |   +-----------------------------------Sphaerocarpos_texanus
++-------| (89)
+|       |       +-----------------------------------Reboulia_hemisphaerica
+|       +-------| (68)
+|               +-------------------Marchantia_pinnata
+|
++--------------------Neohodgsonia_mirabilis
+|
++----------------------------------------------------------Blasia_pusilla
+
+
+Consensus tree in newick format: 
+
+(((((((Austroriella_salta:0.0070208740,Riella_americana:0.0007526367)72:0.0006837105,(Riella_bialata:0.0000022216,Riella_notarisii:0.0000022216)95:0.0040040896)46:0.0013073777,(((Riella_alatospora:0.0004919871,(Riella_purpureospora:0.0009855788,Riella_trigonospora:0.0014846790)85:0.0004853478)87:0.0009781991,(Riella_helicophylla:0.0014869685,Riella_macrocarpa:0.0014745202)71:0.0009771326)53:0.0000022216,Riella_choconensis:0.0004878869)74:0.0002318131)100:0.0257156245,Monocarpus_sphaerocarpus:0.0186340376)27:0.0008852897,Sphaerocarpos_texanus:0.0304037730)37:0.0040244925,(Reboulia_hemisphaerica:0.0308043389,Marchantia_pinnata:0.0170804938)68:0.0074080469)89:0.0067300666,Neohodgsonia_mirabilis:0.0181876840,Blasia_pusilla:0.0504006144);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 00:33:58 2027
+Total CPU time used: 3.231976 seconds (0h:0m:3s)
+Total wall-clock time used: 3.291637897 seconds (0h:0m:3s)
+

@@ -1,0 +1,421 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 67 taxa with 5 partitions and 4456 total sites (50.0412% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	14	1003	81	20	873	873	28S.fasta
+   2	DNA	51	886	453	198	502	502	ITS.fasta
+   3	DNA	27	1422	313	163	1127	1127	RBCL.fasta
+   4	DNA	33	671	248	141	425	425	RPS4.fasta
+   5	DNA	62	474	297	141	233	233	TRNLF.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TN+F+I:28S.fasta,TN+F+I+R2:ITS.fasta,TIM3+F+I+R2:RBCL.fasta,TVM+F+G4:RPS4.fasta,HKY+F+G4:TRNLF.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TN+F+I            -2244.723    4503.446 + 3.02e-314    4503.558 + 3.23e-314    4537.821 + 1.48e-323
+   2  TN+F+I+R2         -6130.872   12279.744 + 3.02e-314   12279.950 + 3.23e-314   12322.825 + 1.48e-323
+   3  TIM3+F+I+R2       -4983.972    9987.943 + 3.02e-314    9988.099 + 3.23e-314   10040.542 + 1.48e-323
+   4  TVM+F+G4          -3677.317    7372.634 + 3.02e-314    7372.907 + 3.23e-314    7413.213 + 1.48e-323
+   5  HKY+F+G4          -4152.689    8317.379 + 3.02e-314    8317.559 + 3.23e-314    8342.346 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TN+F+I         0.2043  TN{2.38989,5.10663}+F{0.236552,0.243274,0.317591,0.202583}+I{0.517472}
+   2  TN+F+I+R2      1.6391  TN{1.68279,4.62628}+F{0.181905,0.308637,0.333417,0.176041}+I{0.347129}+R2{0.511441,0.83409,0.14143,4.05439}
+   3  TIM3+F+I+R2    0.7352  TIM3{2.6549,11.7811,32.3773}+F{0.287975,0.173695,0.227537,0.310793}+I{0.683172}+R2{0.255522,1.63769,0.0613063,9.48574}
+   4  TVM+F+G4       1.3846  TVM{1.49282,8.91147,0.24494,1.68828}+F{0.36442,0.150399,0.178203,0.306978}+G4{0.25832}
+   5  HKY+F+G4       1.7390  HKY{4.51724}+F{0.340288,0.156953,0.193469,0.30929}+G4{0.392176}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -21143.1296 (s.e. 410.1060)
+Unconstrained log-likelihood (without tree): -17739.2822
+Number of free parameters (#branches + #model parameters): 171
+Akaike information criterion (AIC) score: 42628.2592
+Corrected Akaike information criterion (AICc) score: 42641.9903
+Bayesian information criterion (BIC) score: 43723.0024
+
+Marginal log-likelihood of the tree: -26780.5543
+Marginal Akaike information criterion (mAIC) score: 53903.1085
+
+Total tree length (sum of branch lengths): 1.2598
+Sum of internal branch lengths: 0.3323 (26.3784% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Barbilophozia_sudetica' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--------Acrolophozia_fuegiana
+|
+|                                                  +--Gymnomitrion_alpinum
+|                                               +--| (92)
+|                                               |  +--Gymnomitrion_brevissimum
+|                                            +--| (93)
+|                                            |  |  +--Gymnomitrion_kamchaticum
+|                                            |  +--| (100)
+|                                            |     +--Gymnomitrion_pacificum
+|                                         +--| (91)
+|                                         |  +--Gymnomitrion_crenulatum
+|                                      +--| (100)
+|                                      |  |        +--Gymnomitrion_concinnatum
+|                                      |  |     +--| (97)
+|                                      |  |     |  +--Gymnomitrion_obtusum
+|                                      |  |  +--| (29)
+|                                      |  |  |  |              +--Gymnomitrion_verrucosum
+|                                      |  |  |  |           +--| (78)
+|                                      |  |  |  |           |  +--Gymnomitrion_revolutum
+|                                      |  |  |  |        +--| (95)
+|                                      |  |  |  |        |  |        +**Gymnomitrion_blankae
+|                                      |  |  |  |        |  |     +--| (82)
+|                                      |  |  |  |        |  |     |  +**Gymnomitrion_sichuanicum
+|                                      |  |  |  |        |  |  +--| (80)
+|                                      |  |  |  |        |  |  |  +--Gymnomitrion_africanum
+|                                      |  |  |  |        |  +--| (81)
+|                                      |  |  |  |        |     +--Gymnomitrion_vietnamicum
+|                                      |  |  |  |     +--| (89)
+|                                      |  |  |  |     |  |        +---Gymnomitrion_commutatum
+|                                      |  |  |  |     |  |     +--| (93)
+|                                      |  |  |  |     |  |     |  +--Gymnomitrion_crystallocaulon
+|                                      |  |  |  |     |  |  +--| (94)
+|                                      |  |  |  |     |  |  |  +--Gymnomitrion_fissum
+|                                      |  |  |  |     |  +--| (61)
+|                                      |  |  |  |     |     |  +--Gymnomitrion_mucronulatum
+|                                      |  |  |  |     |     +--| (71)
+|                                      |  |  |  |     |        +--Gymnomitrion_parvitextum
+|                                      |  |  |  |  +--| (83)
+|                                      |  |  |  |  |  +--Gymnomitrion_rubidum
+|                                      |  |  |  +--| (28)
+|                                      |  |  |     |  +--Gymnomitrion_corallioides
+|                                      |  |  |     +--| (24)
+|                                      |  |  |        +---Marsupella_miniata
+|                                      |  +--| (92)
+|                                      |     +--Gymnomitrion_bolivianum
+|                                   +--| (76)
+|                                   |  |  +--Prasanthus_suecicus
+|                                   |  +--| (100)
+|                                   |     +--Cryptocoleopsis_imbricata
+|                                +--| (90)
+|                                |  |                          +--Marsupella_aquatica
+|                                |  |                       +--| (99)
+|                                |  |                       |  +--Marsupella_apertifolia
+|                                |  |                    +--| (94)
+|                                |  |                    |  |  +--Marsupella_aleutica
+|                                |  |                    |  +--| (96)
+|                                |  |                    |     |  +--Marsupella_emarginata
+|                                |  |                    |     +--| (99)
+|                                |  |                    |        +--Marsupella_subemarginata
+|                                |  |                 +--| (92)
+|                                |  |                 |  |        +-----Marsupella_alata
+|                                |  |                 |  |     +--| (100)
+|                                |  |                 |  |     |  +--Marsupella_yakushimensis
+|                                |  |                 |  |  +--| (99)
+|                                |  |                 |  |  |  +--Marsupella_koreana
+|                                |  |                 |  +--| (98)
+|                                |  |                 |     |  +--Marsupella_patens
+|                                |  |                 |     +--| (97)
+|                                |  |                 |        +--Marsupella_pseudofunckii
+|                                |  |              +--| (98)
+|                                |  |              |  +--Marsupella_vietnamica
+|                                |  |           +--| (100)
+|                                |  |           |  +--Marsupella_arctica
+|                                |  |        +--| (99)
+|                                |  |        |  +--Marsupella_boeckii
+|                                |  |     +--| (92)
+|                                |  |     |  |  +--Marsupella_anastrophylloides
+|                                |  |     |  +--| (100)
+|                                |  |     |     |  +--Marsupella_stoloniformis
+|                                |  |     |     +--| (99)
+|                                |  |     |        |  +--Marsupella_taiwanica
+|                                |  |     |        +--| (100)
+|                                |  |     |           +---Marsupella_vermiformis
+|                                |  |  +--| (98)
+|                                |  |  |  |     +--Marsupella_apiculata
+|                                |  |  |  |  +--| (100)
+|                                |  |  |  |  |  +--Marsupella_condensata
+|                                |  |  |  +--| (92)
+|                                |  |  |     |              +--Marsupella_bolanderi
+|                                |  |  |     |           +--| (99)
+|                                |  |  |     |           |  +--Marsupella_lusitanica
+|                                |  |  |     |        +--| (99)
+|                                |  |  |     |        |  +--Marsupella_sprucei
+|                                |  |  |     |     +--| (98)
+|                                |  |  |     |     |  +--Marsupella_sphacelata
+|                                |  |  |     |  +--| (91)
+|                                |  |  |     |  |  +--Marsupella_funckii
+|                                |  |  |     +--| (100)
+|                                |  |  |        |  +--Marsupella_disticha
+|                                |  |  |        +--| (93)
+|                                |  |  |           +--Marsupella_minutissima
+|                                |  +--| (92)
+|                                |     +---Poeltia_campylata
+|                             +--| (98)
+|                             |  |  +-------------------------Nardia_assamica
+|                             |  +--| (89)
+|                             |     |              +--Nardia_scalaris
+|                             |     |           +--| (98)
+|                             |     |           |  +--Nardia_breidleri
+|                             |     |        +--| (51)
+|                             |     |        |  |  +--Nardia_geoscyphus
+|                             |     |        |  +--| (100)
+|                             |     |        |     +--Nardia_lescurii
+|                             |     |     +--| (99)
+|                             |     |     |  |  +--Nardia_compressa
+|                             |     |     |  +--| (98)
+|                             |     |     |     |  +**Nardia_japonica
+|                             |     |     |     +--| (100)
+|                             |     |     |        +--Nardia_pacifica
+|                             |     |  +--| (83)
+|                             |     |  |  +--Nardia_insecta
+|                             |     +--| (95)
+|                             |        +-----Nardia_succulenta
+|                          +--| (57)
+|                          |  |     +--------------Jungermannia_atrovirens
+|                          |  |  +--| (82)
+|                          |  |  |  +---------Geocalyx_graveolens
+|                          |  +--| (56)
+|                          |     +-------------------Calypogeia_muelleriana
++--------------------------| (100)
+|                          +------------Harpanthus_scutatus
+|
++**Barbilophozia_sudetica
+
+Tree in newick format:
+
+(Acrolophozia_fuegiana:0.0462713171,(((((((((Gymnomitrion_alpinum:0.0107817727,Gymnomitrion_brevissimum:0.0078532352)92:0.0005288270,(Gymnomitrion_kamchaticum:0.0035800635,Gymnomitrion_pacificum:0.0012960771)100:0.0029996478)93:0.0016199783,Gymnomitrion_crenulatum:0.0153273893)91:0.0018038885,(((Gymnomitrion_concinnatum:0.0059073906,Gymnomitrion_obtusum:0.0028226096)97:0.0033474129,(((((Gymnomitrion_verrucosum:0.0052630292,Gymnomitrion_revolutum:0.0035130948)78:0.0020447683,(((Gymnomitrion_blankae:0.0000020262,Gymnomitrion_sichuanicum:0.0000029583)82:0.0016259429,Gymnomitrion_africanum:0.0013967967)80:0.0030617291,Gymnomitrion_vietnamicum:0.0073299971)81:0.0077484664)95:0.0036716275,(((Gymnomitrion_commutatum:0.0195353375,Gymnomitrion_crystallocaulon:0.0046039910)93:0.0055849088,Gymnomitrion_fissum:0.0077814939)94:0.0031116420,(Gymnomitrion_mucronulatum:0.0077579461,Gymnomitrion_parvitextum:0.0108480803)71:0.0020404922)61:0.0014125473)89:0.0031167247,Gymnomitrion_rubidum:0.0113869881)83:0.0016917575,(Gymnomitrion_corallioides:0.0064748273,Marsupella_miniata:0.0194892685)24:0.0009605869)28:0.0003207046)29:0.0007308266,Gymnomitrion_bolivianum:0.0059301259)92:0.0017106743)100:0.0073051285,(Prasanthus_suecicus:0.0107748863,Cryptocoleopsis_imbricata:0.0090874821)100:0.0079499101)76:0.0002398892,(((((((((Marsupella_aquatica:0.0018750133,Marsupella_apertifolia:0.0035404246)99:0.0009277776,(Marsupella_aleutica:0.0085206716,(Marsupella_emarginata:0.0019931905,Marsupella_subemarginata:0.0059759610)99:0.0004005791)96:0.0005394679)94:0.0030539871,(((Marsupella_alata:0.0317454859,Marsupella_yakushimensis:0.0027614058)100:0.0023981396,Marsupella_koreana:0.0022115020)99:0.0009281267,(Marsupella_patens:0.0046548707,Marsupella_pseudofunckii:0.0011393883)97:0.0005187739)98:0.0006524373)92:0.0018353445,Marsupella_vietnamica:0.0058548177)98:0.0031797347,Marsupella_arctica:0.0049993275)100:0.0031445750,Marsupella_boeckii:0.0095626662)99:0.0023584483,(Marsupella_anastrophylloides:0.0101793869,(Marsupella_stoloniformis:0.0063043010,(Marsupella_taiwanica:0.0066284039,Marsupella_vermiformis:0.0197883466)100:0.0066687765)99:0.0039032332)100:0.0059452006)92:0.0004957951,((Marsupella_apiculata:0.0026626294,Marsupella_condensata:0.0010405412)100:0.0052502915,(((((Marsupella_bolanderi:0.0062524810,Marsupella_lusitanica:0.0030595139)99:0.0005006014,Marsupella_sprucei:0.0040408000)99:0.0015337897,Marsupella_sphacelata:0.0044713281)98:0.0005716575,Marsupella_funckii:0.0061596544)91:0.0013041922,(Marsupella_disticha:0.0094847398,Marsupella_minutissima:0.0043477514)93:0.0020841124)100:0.0081485423)92:0.0005332663)98:0.0021584979,Poeltia_campylata:0.0210874711)92:0.0025435080)90:0.0029767802,(Nardia_assamica:0.1288124955,(((((Nardia_scalaris:0.0121622178,Nardia_breidleri:0.0107883392)98:0.0026428685,(Nardia_geoscyphus:0.0081758765,Nardia_lescurii:0.0054872920)100:0.0085733066)51:0.0016709042,(Nardia_compressa:0.0071992603,(Nardia_japonica:0.0000022435,Nardia_pacifica:0.0030047640)100:0.0071148622)98:0.0035561989)99:0.0044850108,Nardia_insecta:0.0146864222)83:0.0026619978,Nardia_succulenta:0.0307772110)95:0.0036865257)89:0.0061270993)98:0.0162148756,((Jungermannia_atrovirens:0.0764181751,Geocalyx_graveolens:0.0489100797)82:0.0082404948,Calypogeia_muelleriana:0.0972021491)56:0.0025619822)57:0.0035448008,Harpanthus_scutatus:0.0668931960)100:0.1336841994,Barbilophozia_sudetica:0.0000021167);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -21143.176874
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--------Acrolophozia_fuegiana
+|
+|                                                  +--Gymnomitrion_alpinum
+|                                               +--| (92)
+|                                               |  +--Gymnomitrion_brevissimum
+|                                            +--| (93)
+|                                            |  |  +--Gymnomitrion_kamchaticum
+|                                            |  +--| (100)
+|                                            |     +--Gymnomitrion_pacificum
+|                                         +--| (91)
+|                                         |  +--Gymnomitrion_crenulatum
+|                                      +--| (100)
+|                                      |  |           +--Gymnomitrion_concinnatum
+|                                      |  |        +--| (97)
+|                                      |  |        |  +--Gymnomitrion_obtusum
+|                                      |  |     +--| (60)
+|                                      |  |     |  |              +--Gymnomitrion_verrucosum
+|                                      |  |     |  |           +--| (78)
+|                                      |  |     |  |           |  +--Gymnomitrion_revolutum
+|                                      |  |     |  |        +--| (95)
+|                                      |  |     |  |        |  |        +--Gymnomitrion_blankae
+|                                      |  |     |  |        |  |     +--| (82)
+|                                      |  |     |  |        |  |     |  +--Gymnomitrion_sichuanicum
+|                                      |  |     |  |        |  |  +--| (80)
+|                                      |  |     |  |        |  |  |  +--Gymnomitrion_africanum
+|                                      |  |     |  |        |  +--| (81)
+|                                      |  |     |  |        |     +--Gymnomitrion_vietnamicum
+|                                      |  |     |  |     +--| (89)
+|                                      |  |     |  |     |  |        +---Gymnomitrion_commutatum
+|                                      |  |     |  |     |  |     +--| (93)
+|                                      |  |     |  |     |  |     |  +--Gymnomitrion_crystallocaulon
+|                                      |  |     |  |     |  |  +--| (94)
+|                                      |  |     |  |     |  |  |  +--Gymnomitrion_fissum
+|                                      |  |     |  |     |  +--| (61)
+|                                      |  |     |  |     |     |  +--Gymnomitrion_mucronulatum
+|                                      |  |     |  |     |     +--| (71)
+|                                      |  |     |  |     |        +--Gymnomitrion_parvitextum
+|                                      |  |     |  |  +--| (83)
+|                                      |  |     |  |  |  +--Gymnomitrion_rubidum
+|                                      |  |     |  +--| (57)
+|                                      |  |     |     +--Gymnomitrion_corallioides
+|                                      |  |  +--| (61)
+|                                      |  |  |  +--Gymnomitrion_bolivianum
+|                                      |  +--| (92)
+|                                      |     +---Marsupella_miniata
+|                                   +--| (76)
+|                                   |  |  +--Prasanthus_suecicus
+|                                   |  +--| (100)
+|                                   |     +--Cryptocoleopsis_imbricata
+|                                +--| (90)
+|                                |  |                          +--Marsupella_aquatica
+|                                |  |                       +--| (99)
+|                                |  |                       |  +--Marsupella_apertifolia
+|                                |  |                    +--| (94)
+|                                |  |                    |  |  +--Marsupella_aleutica
+|                                |  |                    |  +--| (96)
+|                                |  |                    |     |  +--Marsupella_emarginata
+|                                |  |                    |     +--| (99)
+|                                |  |                    |        +--Marsupella_subemarginata
+|                                |  |                 +--| (92)
+|                                |  |                 |  |        +-----Marsupella_alata
+|                                |  |                 |  |     +--| (100)
+|                                |  |                 |  |     |  +--Marsupella_yakushimensis
+|                                |  |                 |  |  +--| (99)
+|                                |  |                 |  |  |  +--Marsupella_koreana
+|                                |  |                 |  +--| (98)
+|                                |  |                 |     |  +--Marsupella_patens
+|                                |  |                 |     +--| (97)
+|                                |  |                 |        +--Marsupella_pseudofunckii
+|                                |  |              +--| (98)
+|                                |  |              |  +--Marsupella_vietnamica
+|                                |  |           +--| (100)
+|                                |  |           |  +--Marsupella_arctica
+|                                |  |        +--| (99)
+|                                |  |        |  +--Marsupella_boeckii
+|                                |  |     +--| (92)
+|                                |  |     |  |  +--Marsupella_anastrophylloides
+|                                |  |     |  +--| (100)
+|                                |  |     |     |  +--Marsupella_stoloniformis
+|                                |  |     |     +--| (99)
+|                                |  |     |        |  +--Marsupella_taiwanica
+|                                |  |     |        +--| (100)
+|                                |  |     |           +---Marsupella_vermiformis
+|                                |  |  +--| (98)
+|                                |  |  |  |     +--Marsupella_apiculata
+|                                |  |  |  |  +--| (100)
+|                                |  |  |  |  |  +--Marsupella_condensata
+|                                |  |  |  +--| (92)
+|                                |  |  |     |              +--Marsupella_bolanderi
+|                                |  |  |     |           +--| (99)
+|                                |  |  |     |           |  +--Marsupella_lusitanica
+|                                |  |  |     |        +--| (99)
+|                                |  |  |     |        |  +--Marsupella_sprucei
+|                                |  |  |     |     +--| (98)
+|                                |  |  |     |     |  +--Marsupella_sphacelata
+|                                |  |  |     |  +--| (91)
+|                                |  |  |     |  |  +--Marsupella_funckii
+|                                |  |  |     +--| (100)
+|                                |  |  |        |  +--Marsupella_disticha
+|                                |  |  |        +--| (93)
+|                                |  |  |           +--Marsupella_minutissima
+|                                |  +--| (92)
+|                                |     +---Poeltia_campylata
+|                             +--| (98)
+|                             |  |  +-------------------------Nardia_assamica
+|                             |  +--| (89)
+|                             |     |              +--Nardia_scalaris
+|                             |     |           +--| (98)
+|                             |     |           |  +--Nardia_breidleri
+|                             |     |        +--| (51)
+|                             |     |        |  |  +--Nardia_geoscyphus
+|                             |     |        |  +--| (100)
+|                             |     |        |     +--Nardia_lescurii
+|                             |     |     +--| (99)
+|                             |     |     |  |  +--Nardia_compressa
+|                             |     |     |  +--| (98)
+|                             |     |     |     |  +--Nardia_japonica
+|                             |     |     |     +--| (100)
+|                             |     |     |        +--Nardia_pacifica
+|                             |     |  +--| (83)
+|                             |     |  |  +--Nardia_insecta
+|                             |     +--| (95)
+|                             |        +-----Nardia_succulenta
+|                          +--| (57)
+|                          |  |     +--------------Jungermannia_atrovirens
+|                          |  |  +--| (82)
+|                          |  |  |  +---------Geocalyx_graveolens
+|                          |  +--| (56)
+|                          |     +-------------------Calypogeia_muelleriana
++--------------------------| (100)
+|                          +------------Harpanthus_scutatus
+|
++--Barbilophozia_sudetica
+
+
+Consensus tree in newick format: 
+
+(Acrolophozia_fuegiana:0.0462618198,(((((((((Gymnomitrion_alpinum:0.0107684307,Gymnomitrion_brevissimum:0.0078407291)92:0.0005289485,(Gymnomitrion_kamchaticum:0.0035745408,Gymnomitrion_pacificum:0.0012929745)100:0.0029952830)93:0.0016161638,Gymnomitrion_crenulatum:0.0153133913)91:0.0018035174,((((Gymnomitrion_concinnatum:0.0058986433,Gymnomitrion_obtusum:0.0028199568)97:0.0033450741,(((((Gymnomitrion_verrucosum:0.0052564324,Gymnomitrion_revolutum:0.0035073213)78:0.0020462995,(((Gymnomitrion_blankae:0.0000026605,Gymnomitrion_sichuanicum:0.0000028148)82:0.0016257606,Gymnomitrion_africanum:0.0013922251)80:0.0030574107,Gymnomitrion_vietnamicum:0.0073144375)81:0.0077343335)95:0.0036656615,(((Gymnomitrion_commutatum:0.0194989589,Gymnomitrion_crystallocaulon:0.0045950116)93:0.0055894696,Gymnomitrion_fissum:0.0077683404)94:0.0031115633,(Gymnomitrion_mucronulatum:0.0077454701,Gymnomitrion_parvitextum:0.0108301721)71:0.0020360023)61:0.0014121142)89:0.0031137497,Gymnomitrion_rubidum:0.0113711497)83:0.0016888130,Gymnomitrion_corallioides:0.0074284837)57:0.0003187556)60:0.0007348862,Gymnomitrion_bolivianum:0.0059235323)61:0.0003765453,Marsupella_miniata:0.0193745808)92:0.0013305195)100:0.0072822420,(Prasanthus_suecicus:0.0107570657,Cryptocoleopsis_imbricata:0.0090773040)100:0.0079468058)76:0.0002403590,(((((((((Marsupella_aquatica:0.0018720814,Marsupella_apertifolia:0.0035372201)99:0.0009262055,(Marsupella_aleutica:0.0085070039,(Marsupella_emarginata:0.0019911594,Marsupella_subemarginata:0.0059677898)99:0.0003989871)96:0.0005379290)94:0.0030506318,(((Marsupella_alata:0.0317207575,Marsupella_yakushimensis:0.0027582132)100:0.0023952820,Marsupella_koreana:0.0022094871)99:0.0009261884,(Marsupella_patens:0.0046505790,Marsupella_pseudofunckii:0.0011369458)97:0.0005176459)98:0.0006511466)92:0.0018324129,Marsupella_vietnamica:0.0058493216)98:0.0031785584,Marsupella_arctica:0.0049941051)100:0.0031414437,Marsupella_boeckii:0.0095500343)99:0.0023565800,(Marsupella_anastrophylloides:0.0101650253,(Marsupella_stoloniformis:0.0062958294,(Marsupella_taiwanica:0.0066188153,Marsupella_vermiformis:0.0197728843)100:0.0066602323)99:0.0038978768)100:0.0059365636)92:0.0004946508,((Marsupella_apiculata:0.0026584367,Marsupella_condensata:0.0010383178)100:0.0052429685,(((((Marsupella_bolanderi:0.0062437812,Marsupella_lusitanica:0.0030551190)99:0.0004996735,Marsupella_sprucei:0.0040344534)99:0.0015309008,Marsupella_sphacelata:0.0044659325)98:0.0005713254,Marsupella_funckii:0.0061534696)91:0.0013022969,(Marsupella_disticha:0.0094713810,Marsupella_minutissima:0.0043436163)93:0.0020812732)100:0.0081405867)92:0.0005329155)98:0.0021548819,Poeltia_campylata:0.0210650091)92:0.0025429211)90:0.0029737563,(Nardia_assamica:0.1286433948,(((((Nardia_scalaris:0.0121473357,Nardia_breidleri:0.0107724461)98:0.0026415849,(Nardia_geoscyphus:0.0081663322,Nardia_lescurii:0.0054819176)100:0.0085634216)51:0.0016697615,(Nardia_compressa:0.0071897352,(Nardia_japonica:0.0000027472,Nardia_pacifica:0.0029968219)100:0.0071039238)98:0.0035554512)99:0.0044811354,Nardia_insecta:0.0146690142)83:0.0026581625,Nardia_succulenta:0.0307361166)95:0.0036809357)89:0.0061256390)98:0.0161972921,((Jungermannia_atrovirens:0.0763004371,Geocalyx_graveolens:0.0488253989)82:0.0082532465,Calypogeia_muelleriana:0.0970628576)56:0.0025598165)57:0.0035689245,Harpanthus_scutatus:0.0667673915)100:0.1334827105,Barbilophozia_sudetica:0.0000025855);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 19:11:14 2026
+Total CPU time used: 79.402493 seconds (0h:1m:19s)
+Total wall-clock time used: 80.90690613 seconds (0h:1m:20s)
+

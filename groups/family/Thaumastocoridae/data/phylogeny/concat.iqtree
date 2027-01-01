@@ -1,0 +1,199 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 13 taxa with 3 partitions and 3120 total sites (12.569% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	12	1372	255	110	1037	1037	18S.fasta
+   2	DNA	11	1518	103	40	1430	1430	28S.fasta
+   3	DNA	10	230	77	50	164	164	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: K2P+G4:18S.fasta,K2P+I:28S.fasta,GTR+G4:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  K2P+G4            -4299.582    8605.163 + 3.05e-314    8605.181 + 3.23e-314    8620.835 + 1.48e-323
+   2  K2P+I             -2869.799    5745.599 + 3.05e-314    5745.615 + 3.23e-314    5761.574 + 1.48e-323
+   3  GTR+G4            -1039.900    2093.800 + 3.05e-314    2094.305 + 3.23e-314    2117.867 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  K2P+G4         1.0522  K2P{2.67861}+FQ+G4{0.61203}
+   2  K2P+I          0.4427  K2P{4.16635}+FQ+I{0.878353}
+   3  GTR+F+G4       4.3665  GTR{0.0001,15.0127,42.5574,4.81892,99.982}+F{0.282714,0.220915,0.263233,0.233138}+G4{0.0993954}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -8208.2648 (s.e. 156.1132)
+Unconstrained log-likelihood (without tree): -10574.4612
+Number of free parameters (#branches + #model parameters): 38
+Akaike information criterion (AIC) score: 16492.5297
+Corrected Akaike information criterion (AICc) score: 16493.4917
+Bayesian information criterion (BIC) score: 16722.2620
+
+Marginal log-likelihood of the tree: -9082.2379
+Marginal Akaike information criterion (mAIC) score: 18240.4759
+
+Total tree length (sum of branch lengths): 0.3591
+Sum of internal branch lengths: 0.0977 (27.2195% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Saldula_saltatoria' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                        +-----------------Baclozygum_brachypterum
+       +--------------------------------| (100)
+       |                                +-----Thaumastocoris_safordi
+    +--| (64)
+    |  +---------------------------Reuteroscopus_ornatus
++---| (80)
+|   |                +-----Discocoris_drakei
+|   |     +----------| (100)
+|   |     |          +----Xylastodoris_luteolus
+|   |  +--| (23)
+|   |  |  +-----------------Arilus_cristatus
+|   +--| (41)
+|      +----------Corythucha_ciliata
+|
+|     +-----------------------------------------------Onymocoris_izzardi
+|  +--| (92)
+|  |  |    +------Anasa_bellator
+|  |  +----| (97)
+|  |       +--Elasmucha_laeviventris
++--| (40)
+|  |  +---------Jalysus_spinosus
+|  +--| (35)
+|     +------Thaumastocoris_peregrinus
+|
++-----------------Saldula_saltatoria
+
+Tree in newick format:
+
+((((Baclozygum_brachypterum:0.0256904054,Thaumastocoris_safordi:0.0091795366)100:0.0463284540,Reuteroscopus_ornatus:0.0398079657)64:0.0046748820,(((Discocoris_drakei:0.0085548397,Xylastodoris_luteolus:0.0070588492)100:0.0155691653,Arilus_cristatus:0.0250972323)23:0.0011375342,Corythucha_ciliata:0.0162472553)41:0.0022911529)80:0.0063514713,((Onymocoris_izzardi:0.0676364708,(Anasa_bellator:0.0099092212,Elasmucha_laeviventris:0.0019285204)97:0.0075090153)92:0.0050981915,(Jalysus_spinosus:0.0150069772,Thaumastocoris_peregrinus:0.0099198776)35:0.0041820198)40:0.0045990834,Saldula_saltatoria:0.0253066133);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -8208.600407
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                        +-----------------Baclozygum_brachypterum
+       +--------------------------------| (100)
+       |                                +-----Thaumastocoris_safordi
+    +--| (64)
+    |  +---------------------------Reuteroscopus_ornatus
++---| (80)
+|   |                +-----Discocoris_drakei
+|   |     +----------| (100)
+|   |     |          +----Xylastodoris_luteolus
+|   |  +--| (23)
+|   |  |  +-----------------Arilus_cristatus
+|   +--| (41)
+|      +----------Corythucha_ciliata
+|
+|        +------------------------------------------------Onymocoris_izzardi
+|     +--| (92)
+|     |  |    +------Anasa_bellator
+|     |  +----| (97)
+|     |       +--Elasmucha_laeviventris
+|  +--| (52)
+|  |  +------------Jalysus_spinosus
++--| (40)
+|  +------Thaumastocoris_peregrinus
+|
++-----------------Saldula_saltatoria
+
+
+Consensus tree in newick format: 
+
+((((Baclozygum_brachypterum:0.0257001968,Thaumastocoris_safordi:0.0091835308)100:0.0463469893,Reuteroscopus_ornatus:0.0397894327)64:0.0046474647,(((Discocoris_drakei:0.0085739455,Xylastodoris_luteolus:0.0070634866)100:0.0156092137,Arilus_cristatus:0.0252629841)23:0.0011703711,Corythucha_ciliata:0.0161245339)41:0.0023951956)80:0.0065413548,(((Onymocoris_izzardi:0.0680166026,(Anasa_bellator:0.0099115689,Elasmucha_laeviventris:0.0019040651)97:0.0072887878)92:0.0052741340,Jalysus_spinosus:0.0184216319)52:0.0047446603,Thaumastocoris_peregrinus:0.0110206599)40:0.0000022711,Saldula_saltatoria:0.0252615989);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 01:31:04 2027
+Total CPU time used: 3.664442 seconds (0h:0m:3s)
+Total wall-clock time used: 3.743077993 seconds (0h:0m:3s)
+

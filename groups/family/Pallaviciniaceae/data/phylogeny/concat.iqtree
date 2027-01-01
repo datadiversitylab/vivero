@@ -1,0 +1,291 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 33 taxa with 6 partitions and 5482 total sites (37.8489% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	14	1795	99	27	1687	1687	18S.fasta
+   2	DNA	22	1044	187	72	876	876	28S.fasta
+   3	DNA	27	295	220	153	94	94	ITS.fasta
+   4	DNA	25	1401	502	367	613	613	RBCL.fasta
+   5	DNA	23	513	255	162	258	258	RPS4.fasta
+   6	DNA	22	434	194	76	260	260	TRNLF.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TN+R3:18S.fasta,TN+F+R3:28S.fasta,TN+F+I+G4:ITS.fasta,TN+F+R2:RBCL.fasta,TPM3u+F+G4:RPS4.fasta,TPM3u+R2:TRNLF.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TN+R3             -3425.652    6865.305 + 3.04e-314    6865.367 + 3.23e-314    6903.754 + 1.48e-323
+   2  TN+F+R3           -3215.866    6451.732 + 3.04e-314    6451.945 + 3.23e-314    6501.240 + 1.48e-323
+   3  TN+F+I+G4         -3305.060    6626.119 + 3.04e-314    6626.623 + 3.23e-314    6655.615 + 1.48e-323
+   4  TN+F+R2           -9080.384   18176.769 + 3.04e-314   18176.872 + 3.23e-314   18218.728 + 1.48e-323
+   5  TPM3u+F+G4        -3276.303    6566.605 + 3.04e-314    6566.827 + 3.23e-314    6596.287 + 1.48e-323
+   6  TPM3u+R2          -2224.713    4459.426 + 3.04e-314    4459.566 + 3.23e-314    4479.791 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TN+F+R3        0.1175  TN{2.59084,8.95388}+F{0.253271,0.206241,0.271527,0.268961}+R3{0.616154,1.0483e-15,0.366057,1.29981,0.017788,29.469}
+   2  TN+F+R3        0.3351  TN{2.53079,8.34523}+F{0.23777,0.248494,0.331242,0.182494}+R3{0.73506,1.42417e-15,0.236239,1.79587,0.028701,20.0601}
+   3  TN+F+I+G4      5.8003  TN{2.08076,4.06639}+F{0.178753,0.274416,0.351061,0.195769}+I{0.234198}+G4{1.09206}
+   4  TN+F+R2        1.4379  TN{4.24692,7.90777}+F{0.277782,0.201952,0.241591,0.278675}+R2{0.78223,0.345597,0.21777,3.35061}
+   5  TPM3u+F+G4     1.5416  TPM3u{2.64083,27.195}+F{0.323951,0.163386,0.20286,0.309803}+G4{0.316717}
+   6  TPM3u+F+R2     0.9327  TPM3u{0.477364,7.39583}+F{0.282631,0.208974,0.254487,0.253908}+R2{0.81449,0.28478,0.18551,4.14021}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -24510.7360 (s.e. 385.1780)
+Unconstrained log-likelihood (without tree): -19581.2631
+Number of free parameters (#branches + #model parameters): 113
+Akaike information criterion (AIC) score: 49247.4719
+Corrected Akaike information criterion (AICc) score: 49252.2715
+Bayesian information criterion (BIC) score: 49994.3144
+
+Marginal log-likelihood of the tree: -30474.1408
+Marginal Akaike information criterion (mAIC) score: 61174.2816
+
+Total tree length (sum of branch lengths): 1.6391
+Sum of internal branch lengths: 0.2657 (16.2103% of tree length)
+
+WARNING: 3 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Pellia_epiphylla' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                              +--Jensenia_connivens
+                           +--| (100)
+                           |  +--Jensenia_decipiens
+                        +--| (71)
+                        |  +--Jensenia_spinosa
+                     +**| (63)
+                     |  +--Jensenia_difformis
+                  +--| (100)
+                  |  +--Jensenia_wallisii
+               +--| (99)
+               |  +--Pallavicinia_rubristipa
+            +--| (84)
+            |  |        +--Pallavicinia_lyellii
+            |  |     +--| (55)
+            |  |     |  +--Pallavicinia_ambigua
+            |  |  +--| (100)
+            |  |  |  +--Pallavicinia_levieri
+            |  +--| (76)
+            |     |     +--Podomitrium_phyllanthus
+            |     |  +--| (100)
+            |     |  |  +--Podomitrium_malaccense
+            |     +--| (99)
+            |        +--Prionothallus_xiphoides
+         +--| (100)
+         |  |              +**Symphyogyna_brongniartii
+         |  |           +--| (54)
+         |  |           |  +--Symphyogyna_apiculispina
+         |  |        +--| (69)
+         |  |        |  +--Symphyogyna_aspera
+         |  |     +--| (99)
+         |  |     |  |  +**Symphyogyna_hochstetteri
+         |  |     |  +--| (83)
+         |  |     |     +--Symphyogyna_rubritincta
+         |  |  +--| (100)
+         |  |  |  |     +--Symphyogyna_hymenophyllum
+         |  |  |  |  +--| (97)
+         |  |  |  |  |  +--Symphyogyna_podophylla
+         |  |  |  +--| (93)
+         |  |  |     +--Symphyogyna_tenuinervis
+         |  +--| (100)
+         |     |              +--Symphyogyna_circinata
+         |     |           +--| (78)
+         |     |           |  +--Symphyogyna_brasiliensis
+         |     |        +**| (59)
+         |     |        |  +--Xenothallus_vulcanicola
+         |     |     +--| (86)
+         |     |     |  +--Symphyogyna_undulata
+         |     |  +**| (56)
+         |     |  |  +--Greeneothallus_gemmiparus
+         |     +--| (95)
+         |        +---------------------------------------------------Symphyogyna_marginata
+      +--| (100)
+      |  |  +---Moerckia_flotoviana
+      |  +--| (100)
+      |     +--Symphyogynopsis_gottscheana
+   +--| (95)
+   |  |  +----Fossombronia_australis
+   |  +--| (100)
+   |     +---Petalophyllum_ralfsii
++--| (86)
+|  +----------Aneura_pinguis
+|
++------------Lejeunea_cavifolia
+|
++-----Pellia_epiphylla
+
+Tree in newick format:
+
+(((((((((((Jensenia_connivens:0.0007017668,Jensenia_decipiens:0.0012383806)100:0.0043468012,Jensenia_spinosa:0.0031932286)71:0.0007088408,Jensenia_difformis:0.0015830742)63:0.0001063285,Jensenia_wallisii:0.0020041872)100:0.0108761236,Pallavicinia_rubristipa:0.0186714195)99:0.0061353986,(((Pallavicinia_lyellii:0.0124229204,Pallavicinia_ambigua:0.0112966831)55:0.0033140702,Pallavicinia_levieri:0.0136972627)100:0.0405311840,((Podomitrium_phyllanthus:0.0151982853,Podomitrium_malaccense:0.0291402786)100:0.0129409305,Prionothallus_xiphoides:0.0241884391)99:0.0062481943)76:0.0030395252)84:0.0050883543,(((((Symphyogyna_brongniartii:0.0000025549,Symphyogyna_apiculispina:0.0038100720)54:0.0005640263,Symphyogyna_aspera:0.0051205515)69:0.0046948963,(Symphyogyna_hochstetteri:0.0000028074,Symphyogyna_rubritincta:0.0013920362)83:0.0012894514)99:0.0113624924,((Symphyogyna_hymenophyllum:0.0019061490,Symphyogyna_podophylla:0.0014628711)97:0.0019439781,Symphyogyna_tenuinervis:0.0068675635)93:0.0024179919)100:0.0111017688,(((((Symphyogyna_circinata:0.0070154491,Symphyogyna_brasiliensis:0.0029976286)78:0.0016675754,Xenothallus_vulcanicola:0.0081311149)59:0.0000026159,Symphyogyna_undulata:0.0044457754)86:0.0014911771,Greeneothallus_gemmiparus:0.0070435323)56:0.0000022704,Symphyogyna_marginata:0.6300061288)95:0.0062188444)100:0.0149557125)100:0.0244070575,(Moerckia_flotoviana:0.0536359217,Symphyogynopsis_gottscheana:0.0151319188)100:0.0279463439)100:0.0213944603,(Fossombronia_australis:0.0655278449,Petalophyllum_ralfsii:0.0544826291)100:0.0181717007)95:0.0140532380,Aneura_pinguis:0.1391531170)86:0.0086740078,Lejeunea_cavifolia:0.1567430536,Pellia_epiphylla:0.0751446505);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -24510.751141
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                              +--Jensenia_connivens
+                           +--| (100)
+                           |  +--Jensenia_decipiens
+                        +--| (71)
+                        |  +--Jensenia_spinosa
+                     +--| (63)
+                     |  +--Jensenia_difformis
+                  +--| (100)
+                  |  +--Jensenia_wallisii
+               +--| (99)
+               |  +--Pallavicinia_rubristipa
+            +--| (84)
+            |  |        +--Pallavicinia_lyellii
+            |  |     +--| (55)
+            |  |     |  +--Pallavicinia_ambigua
+            |  |  +--| (100)
+            |  |  |  +--Pallavicinia_levieri
+            |  +--| (76)
+            |     |     +--Podomitrium_phyllanthus
+            |     |  +--| (100)
+            |     |  |  +--Podomitrium_malaccense
+            |     +--| (99)
+            |        +--Prionothallus_xiphoides
+         +--| (100)
+         |  |              +--Symphyogyna_brongniartii
+         |  |           +--| (54)
+         |  |           |  +--Symphyogyna_apiculispina
+         |  |        +--| (69)
+         |  |        |  +--Symphyogyna_aspera
+         |  |     +--| (99)
+         |  |     |  |  +--Symphyogyna_hochstetteri
+         |  |     |  +--| (83)
+         |  |     |     +--Symphyogyna_rubritincta
+         |  |  +--| (100)
+         |  |  |  |     +--Symphyogyna_hymenophyllum
+         |  |  |  |  +--| (97)
+         |  |  |  |  |  +--Symphyogyna_podophylla
+         |  |  |  +--| (93)
+         |  |  |     +--Symphyogyna_tenuinervis
+         |  +--| (100)
+         |     |              +--Symphyogyna_circinata
+         |     |           +--| (78)
+         |     |           |  +--Symphyogyna_brasiliensis
+         |     |        +--| (59)
+         |     |        |  +--Xenothallus_vulcanicola
+         |     |     +--| (86)
+         |     |     |  +--Symphyogyna_undulata
+         |     |  +--| (56)
+         |     |  |  +--Greeneothallus_gemmiparus
+         |     +--| (95)
+         |        +---------------------------------------------------Symphyogyna_marginata
+      +--| (100)
+      |  |  +---Moerckia_flotoviana
+      |  +--| (100)
+      |     +--Symphyogynopsis_gottscheana
+   +--| (95)
+   |  |  +----Fossombronia_australis
+   |  +--| (100)
+   |     +---Petalophyllum_ralfsii
++--| (86)
+|  +----------Aneura_pinguis
+|
++------------Lejeunea_cavifolia
+|
++-----Pellia_epiphylla
+
+
+Consensus tree in newick format: 
+
+(((((((((((Jensenia_connivens:0.0007013756,Jensenia_decipiens:0.0012381462)100:0.0043471736,Jensenia_spinosa:0.0031931888)71:0.0006944446,Jensenia_difformis:0.0015835513)63:0.0001205563,Jensenia_wallisii:0.0020025784)100:0.0108730228,Pallavicinia_rubristipa:0.0186705220)99:0.0061349925,(((Pallavicinia_lyellii:0.0124203182,Pallavicinia_ambigua:0.0112973189)55:0.0033171840,Pallavicinia_levieri:0.0136912863)100:0.0405251173,((Podomitrium_phyllanthus:0.0151991961,Podomitrium_malaccense:0.0291381511)100:0.0129392351,Prionothallus_xiphoides:0.0241866751)99:0.0062480894)76:0.0030404410)84:0.0050876402,(((((Symphyogyna_brongniartii:0.0004497337,Symphyogyna_apiculispina:0.0038086158)54:0.0001032831,Symphyogyna_aspera:0.0051326485)69:0.0046880046,(Symphyogyna_hochstetteri:0.0000022229,Symphyogyna_rubritincta:0.0013919693)83:0.0012853144)99:0.0113823707,((Symphyogyna_hymenophyllum:0.0019082122,Symphyogyna_podophylla:0.0014614960)97:0.0019459366,Symphyogyna_tenuinervis:0.0068660592)93:0.0024130337)100:0.0111035747,(((((Symphyogyna_circinata:0.0070026057,Symphyogyna_brasiliensis:0.0030024858)78:0.0016865530,Xenothallus_vulcanicola:0.0081310300)59:0.0000024479,Symphyogyna_undulata:0.0044455830)86:0.0014892198,Greeneothallus_gemmiparus:0.0070448795)56:0.0000020043,Symphyogyna_marginata:0.6299986586)95:0.0062097241)100:0.0149568563)100:0.0244072847,(Moerckia_flotoviana:0.0536324591,Symphyogynopsis_gottscheana:0.0151329508)100:0.0279467267)100:0.0213940259,(Fossombronia_australis:0.0655262152,Petalophyllum_ralfsii:0.0544799357)100:0.0181724660)95:0.0140552660,Aneura_pinguis:0.1391479825)86:0.0086769179,Lejeunea_cavifolia:0.1567385444,Pellia_epiphylla:0.0751425363);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 22:43:08 2026
+Total CPU time used: 38.306023 seconds (0h:0m:38s)
+Total wall-clock time used: 38.9285779 seconds (0h:0m:38s)
+

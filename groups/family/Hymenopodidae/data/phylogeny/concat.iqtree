@@ -1,0 +1,426 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 65 taxa with 8 partitions and 7310 total sites (23.8506% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	44	377	246	141	144	144	12S.fasta
+   2	DNA	45	395	173	84	256	256	16S.fasta
+   3	DNA	49	1833	224	16	1569	1569	18S.fasta
+   4	DNA	52	2179	473	140	1739	1739	28S.fasta
+   5	DNA	54	1298	666	476	698	698	COI.fasta
+   6	DNA	45	504	273	202	245	245	COII.fasta
+   7	DNA	46	376	175	95	252	252	H3.fasta
+   8	DNA	41	348	193	114	157	157	WG.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM3+F+I+G4:12S.fasta,TVM+F+I+G4:16S.fasta,TN:18S.fasta,GTR+F+I+R2:28S.fasta,GTR+F+I+G4:COI.fasta,GTR+F+I+G4:COII.fasta,TPM3u+F+I+G4:H3.fasta,TN+F+I+G4:WG.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM3+F+I+G4       -4524.879    9067.757 + 3.03e-314    9068.248 + 3.23e-314    9103.148 + 1.48e-323
+   2  TVM+F+I+G4        -2800.359    5620.718 + 3.03e-314    5621.291 + 3.23e-314    5660.506 + 1.48e-323
+   3  TN                -3726.310    7458.620 + 3.03e-314    7458.634 + 3.23e-314    7475.162 + 1.48e-323
+   4  GTR+F+I+R2        -7200.985   14425.970 + 3.03e-314   14426.114 + 3.23e-314   14494.209 + 1.48e-323
+   5  GTR+F+I+G4       -16948.896   33919.793 + 3.03e-314   33919.998 + 3.23e-314   33976.647 + 1.48e-323
+   6  GTR+F+I+G4        -6625.273   13272.547 + 3.03e-314   13273.083 + 3.23e-314   13318.995 + 1.48e-323
+   7  TPM3u+F+I+G4      -2764.838    5545.675 + 3.03e-314    5546.067 + 3.23e-314    5577.112 + 1.48e-323
+   8  TN+F+I+G4         -2994.085    6004.169 + 3.03e-314    6004.594 + 3.23e-314    6034.987 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM3+F+I+G4    1.5965  TIM3{0.191262,3.60003,2.11332}+F{0.356497,0.087441,0.144399,0.411663}+I{0.226233}+G4{0.432487}
+   2  TVM+F+I+G4     0.7100  TVM{0.14215,12.7413,3.18056,0.0001}+F{0.31541,0.125017,0.218943,0.34063}+I{0.577711}+G4{0.522183}
+   3  TN+F           0.0394  TN{1.04423,1.9774}+F{0.23577,0.248237,0.282749,0.233245}
+   4  GTR+F+I+R2     0.1184  GTR{0.677903,1.64864,2.37528,0.552253,4.41292}+F{0.203968,0.275398,0.344488,0.176145}+I{0.459479}+R2{0.486441,0.74258,0.0540796,11.8118}
+   5  GTR+F+I+G4     3.5042  GTR{3.65381,8.43682,12.046,2.08358,100}+F{0.314314,0.170168,0.160569,0.35495}+I{0.495227}+G4{0.518356}
+   6  GTR+F+I+G4     2.2431  GTR{1.53492,8.05551,9.09926,1.80464,50.3478}+F{0.354639,0.162081,0.147115,0.336165}+I{0.452595}+G4{0.679989}
+   7  TPM3u+F+I+G4   0.5447  TPM3u{0.521534,3.58349}+F{0.237052,0.300891,0.298648,0.163409}+I{0.6524}+G4{1.91242}
+   8  TN+F+I+G4      0.6140  TN{3.50886,8.8046}+F{0.24989,0.256236,0.321314,0.17256}+I{0.374321}+G4{0.979044}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -47477.1005 (s.e. 875.0714)
+Unconstrained log-likelihood (without tree): -34731.0530
+Number of free parameters (#branches + #model parameters): 201
+Akaike information criterion (AIC) score: 95356.2010
+Corrected Akaike information criterion (AICc) score: 95367.6253
+Bayesian information criterion (BIC) score: 96742.4977
+
+Marginal log-likelihood of the tree: -53920.8053
+Marginal Akaike information criterion (mAIC) score: 108243.6105
+
+Total tree length (sum of branch lengths): 13.1619
+Sum of internal branch lengths: 0.7392 (5.6165% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0001) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+WARNING: 1 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon 'Mantis_religiosa' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                              +--Acromantis_insularis
+                           +--| (100)
+                           |  |           +--Acromantis_montana
+                           |  |        +--| (100)
+                           |  |        |  +--Rhomantis_moultoni
+                           |  |     +--| (98)
+                           |  |     |  +--Acromantis_japonica
+                           |  |  +--| (99)
+                           |  |  |  +--Acromantis_indica
+                           |  +--| (96)
+                           |     |  +--Acromantis_moultoni
+                           |     +--| (97)
+                           |        +--Citharomantis_falcata
+                        +--| (95)
+                        |  +--Psychomantis_borneensis
+                     +--| (74)
+                     |  |        +--Anasigerpes_bifasciata
+                     |  |     +--| (97)
+                     |  |     |  +--Anasigerpes_heydeni
+                     |  |  +--| (100)
+                     |  |  |  |     +--Chrysomantis_cachani
+                     |  |  |  |  +--| (100)
+                     |  |  |  |  |  +--Chrysomantis_speciosa
+                     |  |  |  +--| (100)
+                     |  |  |     |     +--Oxypiloidea_camerunensis
+                     |  |  |     |  +--| (100)
+                     |  |  |     |  |  +--Oxypiloidea_margarethae
+                     |  |  |     +--| (100)
+                     |  |  |        +--Oxypiloidea_tridens
+                     |  +--| (94)
+                     |     |  +--Otomantis_rendalli
+                     |     +--| (100)
+                     |        +--Otomantis_scutigera
+                  +--| (62)
+                  |  +--Ceratomantis_kimberlae
+               +--| (64)
+               |  |        +--Hestiasula_masoni
+               |  |     +--| (100)
+               |  |     |  +--Ephestiasula_rogenhoferi
+               |  |  +--| (96)
+               |  |  |  +--Ceratomantis_ghatei
+               |  +--| (77)
+               |     |  +--Junodia_amoena
+               |     +--| (98)
+               |        |  +--Oxypilus_hamatus
+               |        +--| (100)
+               |           |  +--Oxypilus_meruensis
+               |           +--| (100)
+               |              +--Oxypilus_transvalensis
+            +--| (77)
+            |  |     +--Pachymantis_bicingulata
+            |  |  +--| (71)
+            |  |  |  +--Ceratocrania_macra
+            |  +--| (65)
+            |     |     +--Phyllothelys_decipiens
+            |     |  +--| (100)
+            |     |  |  |  +--Phyllothelys_breve
+            |     |  |  +--| (98)
+            |     |  |     +--Phyllothelys_werneri
+            |     +--| (100)
+            |        +--Phyllothelys_westwoodi
+         +--| (25)
+         |  |        +--Sibylla_dives
+         |  |     +--| (100)
+         |  |     |  +--Sibylla_pretiosa
+         |  |  +--| (97)
+         |  |  |  |     +--Sibylla_operosa
+         |  |  |  |  +**| (42)
+         |  |  |  |  |  +--Presibylla_speciosa
+         |  |  |  +--| (90)
+         |  |  |     |     +--Sibylla_griffinii
+         |  |  |     |  +--| (87)
+         |  |  |     |  |  +--Sibylla_pannulata
+         |  |  |     +--| (92)
+         |  |  |        +--Sibylla_vanderplaetseni
+         |  +--| (100)
+         |     +--Sibylla_dolosa
+      +--| (61)
+      |  |        +--Anaxarcha_intermedia
+      |  |     +--| (100)
+      |  |     |  +--Anaxarcha_limbata
+      |  |  +--| (89)
+      |  |  |  |  +--Odontomantis_pulchra
+      |  |  |  +--| (100)
+      |  |  |     |  +**Odontomantis_micans
+      |  |  |     +--| (100)
+      |  |  |        +--Odontomantis_ornata
+      |  +--| (86)
+      |     |           +--Chloroharpax_modesta
+      |     |        +--| (100)
+      |     |        |  |        +--Panurgica_compressicollis
+      |     |        |  |     +--| (100)
+      |     |        |  |     |  +--Panurgica_feae
+      |     |        |  |  +--| (96)
+      |     |        |  |  |  +--Panurgica_fratercula
+      |     |        |  +--| (100)
+      |     |        |     +--Panurgica_rehni
+      |     |     +--| (97)
+      |     |     |  |  +--Pseudocreobotra_ocellata
+      |     |     |  +--| (96)
+      |     |     |     +--Chlidonoptera_vexillum
+      |     |  +--| (63)
+      |     |  |  |     +**Creobroter_apicalis
+      |     |  |  |  +--| (100)
+      |     |  |  |  |  +--Creobroter_gemmatus
+      |     |  |  +--| (100)
+      |     |  |     |  +--Creobroter_labuanae
+      |     |  |     +--| (100)
+      |     |  |        |  +--Creobroter_laevicollis
+      |     |  |        +--| (70)
+      |     |  |           +--Creobroter_pictipennis
+      |     +--| (100)
+      |        |  +--Hymenopus_coronatus
+      |        +--| (100)
+      |           +--Theopropus_elegans
+   +--| (66)
+   |  +--Phyllocrania_paradoxa
++--| (90)
+|  +--Dactylopteryx_flexuosa
+|
+|     +----------------------------------------------------------Spodoptera_frugiperda
+|  +--| (97)
+|  |  +--Cliomantis_obscura
++--| (94)
+|  |  +--Tarachodes_afzelii
+|  +--| (100)
+|     +--Toxoderopsis_taurus
+|
++--Mantis_religiosa
+
+Tree in newick format:
+
+(((((((((((Acromantis_insularis:0.0290589046,((((Acromantis_montana:0.0033341053,Rhomantis_moultoni:0.0120799406)100:0.0109797407,Acromantis_japonica:0.0124029925)98:0.0037608655,Acromantis_indica:0.0126861511)99:0.0115446444,(Acromantis_moultoni:0.0376997553,Citharomantis_falcata:0.0264917382)97:0.0051681227)96:0.0036085674)100:0.0184961263,Psychomantis_borneensis:0.0486727583)95:0.0053203684,(((Anasigerpes_bifasciata:0.0212592104,Anasigerpes_heydeni:0.0245792323)97:0.0065221367,((Chrysomantis_cachani:0.0290523276,Chrysomantis_speciosa:0.0322051421)100:0.0025754265,((Oxypiloidea_camerunensis:0.0154678594,Oxypiloidea_margarethae:0.0105040671)100:0.0094163221,Oxypiloidea_tridens:0.0223256179)100:0.0136382058)100:0.0128830774)100:0.0116924775,(Otomantis_rendalli:0.0310150192,Otomantis_scutigera:0.0382569721)100:0.0180030343)94:0.0056756174)74:0.0021936273,Ceratomantis_kimberlae:0.0588022557)62:0.0018209189,(((Hestiasula_masoni:0.0195319627,Ephestiasula_rogenhoferi:0.0282158762)100:0.0359644332,Ceratomantis_ghatei:0.0723386656)96:0.0055280080,(Junodia_amoena:0.0588178300,(Oxypilus_hamatus:0.0721852779,(Oxypilus_meruensis:0.0416574434,Oxypilus_transvalensis:0.0506184456)100:0.0242025772)100:0.0395551770)98:0.0120154957)77:0.0042775458)64:0.0019829087,((Pachymantis_bicingulata:0.1015084699,Ceratocrania_macra:0.0565549768)71:0.0114723688,((Phyllothelys_decipiens:0.0304110705,(Phyllothelys_breve:0.0468044141,Phyllothelys_werneri:0.0606054953)98:0.0039387807)100:0.0120278653,Phyllothelys_westwoodi:0.0449223355)100:0.0170443227)65:0.0058831119)77:0.0028531370,(((Sibylla_dives:0.0045102579,Sibylla_pretiosa:0.0065526420)100:0.0198400479,((Sibylla_operosa:0.0099611792,Presibylla_speciosa:0.0096009832)42:0.0000048664,((Sibylla_griffinii:0.0127347724,Sibylla_pannulata:0.0212300169)87:0.0024237471,Sibylla_vanderplaetseni:0.0252990276)92:0.0040083040)90:0.0066817801)97:0.0123426543,Sibylla_dolosa:0.0144447459)100:0.0289085332)25:0.0018067196,(((Anaxarcha_intermedia:0.0278080628,Anaxarcha_limbata:0.0400329078)100:0.0285668514,(Odontomantis_pulchra:0.0168294707,(Odontomantis_micans:0.0000028577,Odontomantis_ornata:0.0116913594)100:0.0141658716)100:0.0662206794)89:0.0097690094,((((Chloroharpax_modesta:0.0295575863,(((Panurgica_compressicollis:0.0114653291,Panurgica_feae:0.0129731411)100:0.0232284449,Panurgica_fratercula:0.0362911811)96:0.0013849988,Panurgica_rehni:0.0151300366)100:0.0094315606)100:0.0107226945,(Pseudocreobotra_ocellata:0.0602041992,Chlidonoptera_vexillum:0.0457315698)96:0.0042393904)97:0.0066371735,((Creobroter_apicalis:0.0000025072,Creobroter_gemmatus:0.0172850797)100:0.0276206332,(Creobroter_labuanae:0.0602083108,(Creobroter_laevicollis:0.0151341260,Creobroter_pictipennis:0.0255635526)70:0.0068229418)100:0.0164050256)100:0.0174823065)63:0.0012014276,(Hymenopus_coronatus:0.0364879249,Theopropus_elegans:0.0372749246)100:0.0234748088)100:0.0116960576)86:0.0034408028)61:0.0033417849,Phyllocrania_paradoxa:0.0979641347)66:0.0022444623,Dactylopteryx_flexuosa:0.0856756627)90:0.0083595235,((Spodoptera_frugiperda:10.0687613830,Cliomantis_obscura:0.1693447109)97:0.0141486379,(Tarachodes_afzelii:0.0591128841,Toxoderopsis_taurus:0.0726307754)100:0.0261247876)94:0.0064480896,Mantis_religiosa:0.1151045542);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -47477.518859
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                           +--Acromantis_insularis
+                        +--| (100)
+                        |  |           +--Acromantis_montana
+                        |  |        +--| (100)
+                        |  |        |  +--Rhomantis_moultoni
+                        |  |     +--| (98)
+                        |  |     |  +--Acromantis_japonica
+                        |  |  +--| (99)
+                        |  |  |  +--Acromantis_indica
+                        |  +--| (96)
+                        |     |  +--Acromantis_moultoni
+                        |     +--| (97)
+                        |        +--Citharomantis_falcata
+                     +--| (95)
+                     |  +--Psychomantis_borneensis
+                  +--| (74)
+                  |  |        +--Anasigerpes_bifasciata
+                  |  |     +--| (97)
+                  |  |     |  +--Anasigerpes_heydeni
+                  |  |  +--| (100)
+                  |  |  |  |     +--Chrysomantis_cachani
+                  |  |  |  |  +--| (100)
+                  |  |  |  |  |  +--Chrysomantis_speciosa
+                  |  |  |  +--| (100)
+                  |  |  |     |     +--Oxypiloidea_camerunensis
+                  |  |  |     |  +--| (100)
+                  |  |  |     |  |  +--Oxypiloidea_margarethae
+                  |  |  |     +--| (100)
+                  |  |  |        +--Oxypiloidea_tridens
+                  |  +--| (94)
+                  |     |  +--Otomantis_rendalli
+                  |     +--| (100)
+                  |        +--Otomantis_scutigera
+               +--| (62)
+               |  +--Ceratomantis_kimberlae
+            +--| (64)
+            |  |        +--Hestiasula_masoni
+            |  |     +--| (100)
+            |  |     |  +--Ephestiasula_rogenhoferi
+            |  |  +--| (96)
+            |  |  |  +--Ceratomantis_ghatei
+            |  +--| (77)
+            |     |  +--Junodia_amoena
+            |     +--| (98)
+            |        |  +--Oxypilus_hamatus
+            |        +--| (100)
+            |           |  +--Oxypilus_meruensis
+            |           +--| (100)
+            |              +--Oxypilus_transvalensis
+         +--| (77)
+         |  |     +--Pachymantis_bicingulata
+         |  |  +--| (71)
+         |  |  |  +--Ceratocrania_macra
+         |  +--| (65)
+         |     |     +--Phyllothelys_decipiens
+         |     |  +--| (100)
+         |     |  |  |  +--Phyllothelys_breve
+         |     |  |  +--| (98)
+         |     |  |     +--Phyllothelys_werneri
+         |     +--| (100)
+         |        +--Phyllothelys_westwoodi
+      +--| (61)
+      |  |           +--Anaxarcha_intermedia
+      |  |        +--| (100)
+      |  |        |  +--Anaxarcha_limbata
+      |  |     +--| (89)
+      |  |     |  |  +--Odontomantis_pulchra
+      |  |     |  +--| (100)
+      |  |     |     |  +--Odontomantis_micans
+      |  |     |     +--| (100)
+      |  |     |        +--Odontomantis_ornata
+      |  |  +--| (86)
+      |  |  |  |           +--Chloroharpax_modesta
+      |  |  |  |        +--| (100)
+      |  |  |  |        |  |        +--Panurgica_compressicollis
+      |  |  |  |        |  |     +--| (100)
+      |  |  |  |        |  |     |  +--Panurgica_feae
+      |  |  |  |        |  |  +--| (96)
+      |  |  |  |        |  |  |  +--Panurgica_fratercula
+      |  |  |  |        |  +--| (100)
+      |  |  |  |        |     +--Panurgica_rehni
+      |  |  |  |     +--| (97)
+      |  |  |  |     |  |  +--Pseudocreobotra_ocellata
+      |  |  |  |     |  +--| (96)
+      |  |  |  |     |     +--Chlidonoptera_vexillum
+      |  |  |  |  +--| (63)
+      |  |  |  |  |  |     +--Creobroter_apicalis
+      |  |  |  |  |  |  +--| (100)
+      |  |  |  |  |  |  |  +--Creobroter_gemmatus
+      |  |  |  |  |  +--| (100)
+      |  |  |  |  |     |  +--Creobroter_labuanae
+      |  |  |  |  |     +--| (100)
+      |  |  |  |  |        |  +--Creobroter_laevicollis
+      |  |  |  |  |        +--| (70)
+      |  |  |  |  |           +--Creobroter_pictipennis
+      |  |  |  +--| (100)
+      |  |  |     |  +--Hymenopus_coronatus
+      |  |  |     +--| (100)
+      |  |  |        +--Theopropus_elegans
+      |  +--| (28)
+      |     |        +--Sibylla_dives
+      |     |     +--| (100)
+      |     |     |  +--Sibylla_pretiosa
+      |     |  +--| (97)
+      |     |  |  |     +--Sibylla_operosa
+      |     |  |  |  +--| (42)
+      |     |  |  |  |  +--Presibylla_speciosa
+      |     |  |  +--| (90)
+      |     |  |     |     +--Sibylla_griffinii
+      |     |  |     |  +--| (87)
+      |     |  |     |  |  +--Sibylla_pannulata
+      |     |  |     +--| (92)
+      |     |  |        +--Sibylla_vanderplaetseni
+      |     +--| (100)
+      |        +--Sibylla_dolosa
+   +--| (66)
+   |  +--Phyllocrania_paradoxa
++--| (90)
+|  +--Dactylopteryx_flexuosa
+|
+|     +----------------------------------------------------------Spodoptera_frugiperda
+|  +--| (97)
+|  |  +--Cliomantis_obscura
++--| (94)
+|  |  +--Tarachodes_afzelii
+|  +--| (100)
+|     +--Toxoderopsis_taurus
+|
++--Mantis_religiosa
+
+
+Consensus tree in newick format: 
+
+((((((((((Acromantis_insularis:0.0284814105,((((Acromantis_montana:0.0048530695,Rhomantis_moultoni:0.0117531164)100:0.0092809182,Acromantis_japonica:0.0123170252)98:0.0034278191,Acromantis_indica:0.0125094334)99:0.0115174745,(Acromantis_moultoni:0.0369645657,Citharomantis_falcata:0.0258753194)97:0.0052363121)96:0.0035713763)100:0.0181545740,Psychomantis_borneensis:0.0477575919)95:0.0052525548,(((Anasigerpes_bifasciata:0.0212250892,Anasigerpes_heydeni:0.0241751976)97:0.0060172428,((Chrysomantis_cachani:0.0285307619,Chrysomantis_speciosa:0.0315807596)100:0.0025303720,((Oxypiloidea_camerunensis:0.0152199658,Oxypiloidea_margarethae:0.0103499615)100:0.0092491660,Oxypiloidea_tridens:0.0219217685)100:0.0133418142)100:0.0126581413)100:0.0113907900,(Otomantis_rendalli:0.0303666579,Otomantis_scutigera:0.0376259449)100:0.0177086665)94:0.0055617044)74:0.0021872508,Ceratomantis_kimberlae:0.0577664472)62:0.0016706206,(((Hestiasula_masoni:0.0192226051,Ephestiasula_rogenhoferi:0.0276363276)100:0.0353537285,Ceratomantis_ghatei:0.0708386682)96:0.0054305970,(Junodia_amoena:0.0577438446,(Oxypilus_hamatus:0.0707984120,(Oxypilus_meruensis:0.0408907819,Oxypilus_transvalensis:0.0497101973)100:0.0237630865)100:0.0387534895)98:0.0117574403)77:0.0042588001)64:0.0018816348,((Pachymantis_bicingulata:0.0997316370,Ceratocrania_macra:0.0558361115)71:0.0111068141,((Phyllothelys_decipiens:0.0301058013,(Phyllothelys_breve:0.0460207375,Phyllothelys_werneri:0.0593995917)98:0.0038509521)100:0.0115384335,Phyllothelys_westwoodi:0.0442077882)100:0.0166579906)65:0.0057556586)77:0.0034100178,((((Anaxarcha_intermedia:0.0273134812,Anaxarcha_limbata:0.0392523010)100:0.0277004854,(Odontomantis_pulchra:0.0164744306,(Odontomantis_micans:0.0000027785,Odontomantis_ornata:0.0114590526)100:0.0139125222)100:0.0653097688)89:0.0094614178,((((Chloroharpax_modesta:0.0290146220,(((Panurgica_compressicollis:0.0113422264,Panurgica_feae:0.0127424363)100:0.0227375140,Panurgica_fratercula:0.0356377565)96:0.0015946059,Panurgica_rehni:0.0146731804)100:0.0090275134)100:0.0105106869,(Pseudocreobotra_ocellata:0.0590655030,Chlidonoptera_vexillum:0.0448759172)96:0.0042574936)97:0.0063977095,((Creobroter_apicalis:0.0000027328,Creobroter_gemmatus:0.0169520110)100:0.0271292477,(Creobroter_labuanae:0.0591023901,(Creobroter_laevicollis:0.0149110757,Creobroter_pictipennis:0.0250124805)70:0.0066760605)100:0.0160660841)100:0.0173495747)63:0.0012263573,(Hymenopus_coronatus:0.0357711116,Theopropus_elegans:0.0366427661)100:0.0229499085)100:0.0119213615)86:0.0025123614,(((Sibylla_dives:0.0044546817,Sibylla_pretiosa:0.0064512383)100:0.0195306115,((Sibylla_operosa:0.0057765173,Presibylla_speciosa:0.0094140227)42:0.0039870719,((Sibylla_griffinii:0.0125894551,Sibylla_pannulata:0.0207818972)87:0.0023789607,Sibylla_vanderplaetseni:0.0248649953)92:0.0039749120)90:0.0064921476)97:0.0116781985,Sibylla_dolosa:0.0144280306)100:0.0281631654)28:0.0015606010)61:0.0036276636,Phyllocrania_paradoxa:0.0965214861)66:0.0021726196,Dactylopteryx_flexuosa:0.0837427147)90:0.0083277248,((Spodoptera_frugiperda:9.9999982167,Cliomantis_obscura:0.1644796697)97:0.0151909597,(Tarachodes_afzelii:0.0582662990,Toxoderopsis_taurus:0.0710085957)100:0.0256366052)94:0.0063878462,Mantis_religiosa:0.1134950380);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 19:35:14 2026
+Total CPU time used: 169.506983 seconds (0h:2m:49s)
+Total wall-clock time used: 172.3565071 seconds (0h:2m:52s)
+

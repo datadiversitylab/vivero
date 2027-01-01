@@ -1,0 +1,291 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 36 taxa with 3 partitions and 2523 total sites (49.3846% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	29	401	331	259	49	49	16S.fasta
+   2	DNA	12	1678	158	49	1516	1516	28S.fasta
+   3	DNA	32	444	261	164	206	206	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: GTR+F+G4:16S.fasta,K2P+I:28S.fasta,K3Pu+F+I+R3:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  GTR+F+G4          -7073.586   14167.172 + 3.04e-314   14167.736 + 3.23e-314   14207.112 + 1.48e-323
+   2  K2P+I             -3461.619    6929.237 + 3.04e-314    6929.252 + 3.23e-314    6945.513 + 1.48e-323
+   3  K3Pu+F+I+R3       -5423.329   10868.657 + 3.04e-314   10869.268 + 3.23e-314   10913.711 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  GTR+F+G4       2.0940  GTR{0.337901,3.53071,2.03052,0.417489,5.59224}+F{0.306928,0.12778,0.241725,0.323566}+G4{0.545091}
+   2  K2P+I          0.0236  K2P{3.53751}+FQ+I{0.813477}
+   3  K3Pu+F+I+R3    3.7021  K3Pu{11.9642,2.5985}+F{0.248537,0.191026,0.234647,0.32579}+I{0.39897}+R3{0.331238,0.0851658,0.155678,1.0484,0.114114,7.08572}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -15936.7458 (s.e. 484.7418)
+Unconstrained log-likelihood (without tree): -10358.6921
+Number of free parameters (#branches + #model parameters): 92
+Akaike information criterion (AIC) score: 32057.4915
+Corrected Akaike information criterion (AICc) score: 32064.5335
+Bayesian information criterion (BIC) score: 32594.1463
+
+Marginal log-likelihood of the tree: -17620.4359
+Marginal Akaike information criterion (mAIC) score: 35424.8717
+
+Total tree length (sum of branch lengths): 9.7452
+Sum of internal branch lengths: 2.0705 (21.2468% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Mytilus_galloprovincialis' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                  +--Donax_bipartitus
+               +--| (75)
+               |  |                 +--Donax_californicus
+               |  |              +--| (91)
+               |  |              |  |     +--Donax_variegatus
+               |  |              |  |  +--| (84)
+               |  |              |  |  |  +--Tentidonax_veruinus
+               |  |              |  +--| (84)
+               |  |              |     +--Tentidonax_burnupi
+               |  |           +--| (51)
+               |  |           |  +--Donax_asper
+               |  |        +--| (44)
+               |  |        |  +--Donax_fossor
+               |  |     +--| (45)
+               |  |     |  +--Donax_obesulus
+               |  |  +--| (28)
+               |  |  |  |  +--Donax_hanleyanus
+               |  |  |  +--| (81)
+               |  |  |     |  +--Donax_semistriatus
+               |  |  |     +--| (100)
+               |  |  |        +--Donax_vittatus
+               |  +--| (75)
+               |     |  +--Donax_denticulatus
+               |     +--| (18)
+               |        |  +--Donax_striatus
+               |        +--| (97)
+               |           +--Donax_variabilis
+            +--| (54)
+            |  |     +**Galatea_paradoxa
+            |  |  +--| (100)
+            |  |  |  +--Galatea_schwabi
+            |  +--| (97)
+            |     +--Iphigenia_brasiliensis
+         +--| (61)
+         |  |  +--Donax_trunculus
+         |  +--| (81)
+         |     +--Tentidonax_kiusiuensis
+      +--| (66)
+      |  |     +--Latona_dysoni
+      |  |  +--| (100)
+      |  |  |  +--Latona_incarnata
+      |  +--| (82)
+      |     |        +--Latona_madagascariensis
+      |     |     +--| (93)
+      |     |     |  +--Latona_sordida
+      |     |  +--| (94)
+      |     |  |  +--Latona_spinosa
+      |     +--| (88)
+      |        +--Donax_semisulcatus
++-----| (67)
+|     |           +--Latona_columbella
+|     |        +--| (87)
+|     |        |  +--Latona_victoris
+|     |     +--| (83)
+|     |     |  +--Latona_faba
+|     |  +--| (87)
+|     |  |  |  +--Latona_cuneata
+|     |  |  +--| (94)
+|     |  |     +--Latona_siliqua
+|     +--| (61)
+|        |     +--Macoma_balthica
+|        |  +--| (100)
+|        |  |  +--Abra_alba
+|        +--| (65)
+|           +--Hecuba_scortum
+|
+|          +---------Donax_longissimus
++----------| (95)
+|          +-------------------------Laevicardium_serratum
+|
++-----------------------------------------------------------Mytilus_galloprovincialis
+
+Tree in newick format:
+
+((((((Donax_bipartitus:0.1278672962,((((((Donax_californicus:0.0139516575,((Donax_variegatus:0.0828165471,Tentidonax_veruinus:0.1047544046)84:0.0280988909,Tentidonax_burnupi:0.0117031502)84:0.0225937631)91:0.0162072101,Donax_asper:0.0270649659)51:0.0051846806,Donax_fossor:0.0693089664)44:0.0192373350,Donax_obesulus:0.0405022628)45:0.0230586240,(Donax_hanleyanus:0.0529983714,(Donax_semistriatus:0.0206097348,Donax_vittatus:0.0297391977)100:0.0588149975)81:0.0156034614)28:0.0112220993,(Donax_denticulatus:0.1002966825,(Donax_striatus:0.0475478830,Donax_variabilis:0.0805988340)97:0.0434250814)18:0.0026381834)75:0.0319298841)75:0.0199165166,((Galatea_paradoxa:0.0000023913,Galatea_schwabi:0.0081874990)100:0.0623961557,Iphigenia_brasiliensis:0.0730107706)97:0.1172448200)54:0.0170107310,(Donax_trunculus:0.1018773765,Tentidonax_kiusiuensis:0.1172416329)81:0.0312418749)61:0.0259511055,((Latona_dysoni:0.0023094821,Latona_incarnata:0.0109003258)100:0.0761072726,(((Latona_madagascariensis:0.1008445653,Latona_sordida:0.0747999546)93:0.0295575501,Latona_spinosa:0.1271937173)94:0.0261422389,Donax_semisulcatus:0.0201655810)88:0.0402092441)82:0.0375509358)66:0.0267101580,((((Latona_columbella:0.0902028785,Latona_victoris:0.0571007232)87:0.0232312145,Latona_faba:0.0950735106)83:0.0191318173,(Latona_cuneata:0.0389014395,Latona_siliqua:0.0467798355)94:0.0206693408)87:0.0785934669,((Macoma_balthica:0.1992295492,Abra_alba:0.0541342664)100:0.0768704387,Hecuba_scortum:0.0341215098)65:0.0333997250)61:0.0138530024)67:0.3751140090,(Donax_longissimus:0.5844034978,Laevicardium_serratum:1.5448808862)95:0.6416301633,Mytilus_galloprovincialis:3.4835544693);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -15936.744414
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                  +--Donax_bipartitus
+               +--| (75)
+               |  |                 +--Donax_californicus
+               |  |              +--| (91)
+               |  |              |  |     +--Donax_variegatus
+               |  |              |  |  +--| (84)
+               |  |              |  |  |  +--Tentidonax_veruinus
+               |  |              |  +--| (84)
+               |  |              |     +--Tentidonax_burnupi
+               |  |           +--| (51)
+               |  |           |  +--Donax_asper
+               |  |        +--| (44)
+               |  |        |  +--Donax_fossor
+               |  |     +--| (45)
+               |  |     |  +--Donax_obesulus
+               |  |  +--| (28)
+               |  |  |  |  +--Donax_hanleyanus
+               |  |  |  +--| (81)
+               |  |  |     |  +--Donax_semistriatus
+               |  |  |     +--| (100)
+               |  |  |        +--Donax_vittatus
+               |  +--| (75)
+               |     |  +--Donax_denticulatus
+               |     +--| (18)
+               |        |  +--Donax_striatus
+               |        +--| (97)
+               |           +--Donax_variabilis
+            +--| (54)
+            |  |     +--Galatea_paradoxa
+            |  |  +--| (100)
+            |  |  |  +--Galatea_schwabi
+            |  +--| (97)
+            |     +--Iphigenia_brasiliensis
+         +--| (61)
+         |  |  +--Donax_trunculus
+         |  +--| (81)
+         |     +--Tentidonax_kiusiuensis
+      +--| (66)
+      |  |     +--Latona_dysoni
+      |  |  +--| (100)
+      |  |  |  +--Latona_incarnata
+      |  +--| (82)
+      |     |        +--Latona_madagascariensis
+      |     |     +--| (93)
+      |     |     |  +--Latona_sordida
+      |     |  +--| (94)
+      |     |  |  +--Latona_spinosa
+      |     +--| (88)
+      |        +--Donax_semisulcatus
++-----| (67)
+|     |           +--Latona_columbella
+|     |        +--| (87)
+|     |        |  +--Latona_victoris
+|     |     +--| (83)
+|     |     |  +--Latona_faba
+|     |  +--| (87)
+|     |  |  |  +--Latona_cuneata
+|     |  |  +--| (94)
+|     |  |     +--Latona_siliqua
+|     +--| (61)
+|        |     +--Macoma_balthica
+|        |  +--| (100)
+|        |  |  +--Abra_alba
+|        +--| (65)
+|           +--Hecuba_scortum
+|
+|          +---------Donax_longissimus
++----------| (95)
+|          +-------------------------Laevicardium_serratum
+|
++-----------------------------------------------------------Mytilus_galloprovincialis
+
+
+Consensus tree in newick format: 
+
+((((((Donax_bipartitus:0.1278502030,((((((Donax_californicus:0.0139188501,((Donax_variegatus:0.0828272451,Tentidonax_veruinus:0.1048280841)84:0.0280722795,Tentidonax_burnupi:0.0117129975)84:0.0226335503)91:0.0162407570,Donax_asper:0.0270312975)51:0.0052249514,Donax_fossor:0.0692925365)44:0.0194554996,Donax_obesulus:0.0404781253)45:0.0228611230,(Donax_hanleyanus:0.0529824980,(Donax_semistriatus:0.0206030771,Donax_vittatus:0.0297577546)100:0.0588528604)81:0.0156122643)28:0.0111410093,(Donax_denticulatus:0.1003219804,(Donax_striatus:0.0475565069,Donax_variabilis:0.0806031720)97:0.0434232318)18:0.0027160074)75:0.0319663406)75:0.0199237709,((Galatea_paradoxa:0.0000020758,Galatea_schwabi:0.0081902946)100:0.0624631819,Iphigenia_brasiliensis:0.0729441302)97:0.1172044348)54:0.0170422358,(Donax_trunculus:0.1018091994,Tentidonax_kiusiuensis:0.1173210017)81:0.0312035827)61:0.0258510372,((Latona_dysoni:0.0023596117,Latona_incarnata:0.0108466785)100:0.0763280410,(((Latona_madagascariensis:0.1004977295,Latona_sordida:0.0749492004)93:0.0294441000,Latona_spinosa:0.1272643815)94:0.0282716926,Donax_semisulcatus:0.0207520571)88:0.0378019790)82:0.0376124368)66:0.0268171157,((((Latona_columbella:0.0901811702,Latona_victoris:0.0571141648)87:0.0232297392,Latona_faba:0.0951007374)83:0.0191696886,(Latona_cuneata:0.0389051666,Latona_siliqua:0.0467681415)94:0.0205980045)87:0.0785976431,((Macoma_balthica:0.1991974149,Abra_alba:0.0541409458)100:0.0768160527,Hecuba_scortum:0.0341599791)65:0.0333956592)61:0.0138469746)67:0.3743852248,(Donax_longissimus:0.5843137414,Laevicardium_serratum:1.5440405491)95:0.6434887242,Mytilus_galloprovincialis:3.4846861734);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 18:18:10 2026
+Total CPU time used: 41.786065 seconds (0h:0m:41s)
+Total wall-clock time used: 42.47697997 seconds (0h:0m:42s)
+

@@ -1,0 +1,423 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 68 taxa with 3 partitions and 4755 total sites (63.7425% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	16	1726	205	102	1475	1475	18S.fasta
+   2	DNA	21	2451	296	118	2147	2147	28S.fasta
+   3	DNA	66	578	387	417	129	129	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM2u+R3:18S.fasta,TPM3u+I+G4:28S.fasta,GTR+F+I+G4:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM2u+R3          -4744.922    9503.843 + 3.03e-314    9503.908 + 3.23e-314    9542.018 + 1.48e-323
+   2  TPM3u+I+G4        -6228.965   12467.931 + 3.03e-314   12467.955 + 3.23e-314   12496.952 + 1.48e-323
+   3  GTR+F+I+G4       -14068.916   28159.833 + 3.03e-314   28160.299 + 3.23e-314   28207.788 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM2u+F+R3     0.2002  TPM2u{1.99953,6.61496}+F{0.249934,0.220644,0.272398,0.257024}+R3{0.749122,8.08306e-16,0.227735,2.53252,0.0231431,18.2887}
+   2  TPM3u+F+I+G4   0.1682  TPM3u{0.127935,2.29309}+F{0.256023,0.233636,0.264876,0.245466}+I{0.378007}+G4{0.105054}
+   3  GTR+F+I+G4     6.9154  GTR{1.57764,8.32401,8.46802,3.52975,47.7925}+F{0.28688,0.187145,0.193524,0.33245}+I{0.145951}+G4{0.396456}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -24877.5073 (s.e. 830.4293)
+Unconstrained log-likelihood (without tree): -17384.8428
+Number of free parameters (#branches + #model parameters): 161
+Akaike information criterion (AIC) score: 50077.0146
+Corrected Akaike information criterion (AICc) score: 50088.3718
+Bayesian information criterion (BIC) score: 51118.1938
+
+Marginal log-likelihood of the tree: -27531.6145
+Marginal Akaike information criterion (mAIC) score: 55385.2291
+
+Total tree length (sum of branch lengths): 14.1760
+Sum of internal branch lengths: 10.6487 (75.1178% of tree length)
+
+WARNING: 3 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+WARNING: 1 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon 'Lepidocyrtus_paradoxus' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+      +--Lepidophorella_unadentata
+   +--| (59)
+   |  |     +--Tetrodontophora_bielanensis
+   |  |  +--| (97)
+   |  |  |  +--Megalothorax_minimus
+   |  +--| (62)
+   |     +--Novacerus_tasmanicus
++--| (100)
+|  |              +--Pogonognathellus_flavescens
+|  |           +--| (98)
+|  |           |  +--Pogonognathellus_heterochrosatus
+|  |        +--| (95)
+|  |        |  |     +--Pogonognathellus_longicornis
+|  |        |  |  +--| (65)
+|  |        |  |  |  +--Pogonognathellus_mystax
+|  |        |  +--| (36)
+|  |        |     +--Pogonognathellus_mai
+|  |     +--| (97)
+|  |     |  +--Tomocerus_sibiricus
+|  |  +--| (93)
+|  |  |  |              +--Tomocerina_varia
+|  |  |  |           +--| (53)
+|  |  |  |           |  |     +--Tomocerus_botanicus
+|  |  |  |           |  |  +**| (15)
+|  |  |  |           |  |  |  |                                                         +--Plutomurus_revazi
+|  |  |  |           |  |  |  +---------------------------------------------------------| (100)
+|  |  |  |           |  |  |                                                            |     +--Pogonognathellus_elongatus
+|  |  |  |           |  |  |                                                            |  +--| (100)
+|  |  |  |           |  |  |                                                            |  |  +--Plutomurus_ortobalaganensis
+|  |  |  |           |  |  |                                                            +--| (96)
+|  |  |  |           |  |  |                                                               +--Plutomurus_eristoi
+|  |  |  |           |  +--| (55)
+|  |  |  |           |     |  +--Tomocerus_problematicus
+|  |  |  |           |     +--| (92)
+|  |  |  |           |        +--Tritomurus_falcifer
+|  |  |  |        +--| (40)
+|  |  |  |        |  |                 +--Tomocerus_nigrus
+|  |  |  |        |  |              +--| (94)
+|  |  |  |        |  |              |  |  +--Tomocerus_laxalamellus
+|  |  |  |        |  |              |  +--| (98)
+|  |  |  |        |  |              |     +--Tomocerus_punctatus
+|  |  |  |        |  |           +--| (63)
+|  |  |  |        |  |           |  +--Tomocerus_fopingensis
+|  |  |  |        |  |        +--| (27)
+|  |  |  |        |  |        |  +--Tomocerus_maculatus
+|  |  |  |        |  |     +--| (30)
+|  |  |  |        |  |     |  |  +--Tomocerus_vulgaris
+|  |  |  |        |  |     |  +--| (31)
+|  |  |  |        |  |     |     +--Tomocerus_changbaishanensis
+|  |  |  |        |  |  +**| (12)
+|  |  |  |        |  |  |  |           +--Yoshiicerus_kinoshitai
+|  |  |  |        |  |  |  |        +--| (96)
+|  |  |  |        |  |  |  |        |  +--Yoshiicerus_similis
+|  |  |  |        |  |  |  |     +--| (51)
+|  |  |  |        |  |  |  |     |  +--Tomocerina_fuxii
+|  |  |  |        |  |  |  |  +--| (52)
+|  |  |  |        |  |  |  |  |  +--Tomocerus_maximus
+|  |  |  |        |  |  |  +--| (41)
+|  |  |  |        |  |  |     |           +--Tomocerus_folsomi
+|  |  |  |        |  |  |     |        +--| (54)
+|  |  |  |        |  |  |     |        |  |  +--Tomocerus_paraspinulus
+|  |  |  |        |  |  |     |        |  +--| (59)
+|  |  |  |        |  |  |     |        |     +--Tomocerus_zayuensis
+|  |  |  |        |  |  |     |     +--| (46)
+|  |  |  |        |  |  |     |     |  |  +--Tomocerus_pseudocreatus
+|  |  |  |        |  |  |     |     |  +--| (74)
+|  |  |  |        |  |  |     |     |     +--Tomocerus_spinulus
+|  |  |  |        |  |  |     |  +--| (46)
+|  |  |  |        |  |  |     |  |  |     +--Tomocerus_conagensis
+|  |  |  |        |  |  |     |  |  |  +--| (32)
+|  |  |  |        |  |  |     |  |  |  |  |  +--Tomocerus_tropicus
+|  |  |  |        |  |  |     |  |  |  |  +--| (92)
+|  |  |  |        |  |  |     |  |  |  |     +--Tomocerus_zhuque
+|  |  |  |        |  |  |     |  |  +--| (43)
+|  |  |  |        |  |  |     |  |     |  +--Tomocerus_huangi
+|  |  |  |        |  |  |     |  |     +--| (98)
+|  |  |  |        |  |  |     |  |        +--Tomocerus_pseudospinulus
+|  |  |  |        |  |  |     +--| (49)
+|  |  |  |        |  |  |        |  +--Tomocerina_nuwaae
+|  |  |  |        |  |  |        +--| (95)
+|  |  |  |        |  |  |           +--Tomocerus_qixiaensis
+|  |  |  |        |  +--| (45)
+|  |  |  |        |     |     +--Tomocerus_nabanensis
+|  |  |  |        |     |  +--| (62)
+|  |  |  |        |     |  |  +--Tomocerus_yueluensis
+|  |  |  |        |     +--| (47)
+|  |  |  |        |        |     +--Yoshiicerus_dissimilis
+|  |  |  |        |        |  +--| (98)
+|  |  |  |        |        |  |  +--Yoshiicerus_tiani
+|  |  |  |        |        +--| (92)
+|  |  |  |        |           +--Yoshiicerus_persimilis
+|  |  |  |     +--| (83)
+|  |  |  |     |  |        +--Tomocerus_ocreatus
+|  |  |  |     |  |     +--| (100)
+|  |  |  |     |  |     |  +--Tomocerus_qinae
+|  |  |  |     |  |  +--| (67)
+|  |  |  |     |  |  |  +--Tomocerus_caputiviolaceus
+|  |  |  |     |  +--| (67)
+|  |  |  |     |     +--Tomocerus_baudoti
+|  |  |  |  +--| (97)
+|  |  |  |  |  |        +--Tomocerus_jilinensis
+|  |  |  |  |  |     +--| (91)
+|  |  |  |  |  |     |  +--Tomocerus_minor
+|  |  |  |  |  |  +--| (83)
+|  |  |  |  |  |  |  |     +--Tomocerus_bimaculatus
+|  |  |  |  |  |  |  |  +--| (90)
+|  |  |  |  |  |  |  |  |  +--Tomocerus_jordanai
+|  |  |  |  |  |  |  +**| (61)
+|  |  |  |  |  |  |     +--Tomocerus_virgatus
+|  |  |  |  |  +--| (85)
+|  |  |  |  |     |        +--Monodontocerus_leqingensis
+|  |  |  |  |     |     +--| (99)
+|  |  |  |  |     |     |  +--Monodontocerus_modificatus
+|  |  |  |  |     |  +--| (81)
+|  |  |  |  |     |  |  +--Tritomurus_veles
+|  |  |  |  |     +--| (69)
+|  |  |  |  |        |  +--Tomocerina_minuta
+|  |  |  |  |        +--| (97)
+|  |  |  |  |           +--Tritomurus_scutellatus
+|  |  |  +--| (76)
+|  |  |     |        +--Plutomurus_gul
+|  |  |     |     +--| (98)
+|  |  |     |     |  +--Plutomurus_jangamensis
+|  |  |     |  +--| (82)
+|  |  |     |  |  |  +--Plutomurus_suzukaensis
+|  |  |     |  |  +--| (98)
+|  |  |     |  |     +--Plutomurus_yamatensis
+|  |  |     +--| (100)
+|  |  |        +--Plutomurus_unidentatus
+|  +--| (63)
+|     +--Sminthurinus_bimaculatus
+|
++--Folsomia_candida
+|
++--Lepidocyrtus_paradoxus
+
+Tree in newick format:
+
+(((Lepidophorella_unadentata:0.1093139348,((Tetrodontophora_bielanensis:0.1608912847,Megalothorax_minimus:0.3286420311)97:0.0092820950,Novacerus_tasmanicus:0.0681299143)62:0.0166463968)59:0.0024042341,(((((Pogonognathellus_flavescens:0.0327269311,Pogonognathellus_heterochrosatus:0.0395789587)98:0.0182123999,((Pogonognathellus_longicornis:0.0298880020,Pogonognathellus_mystax:0.0576434226)65:0.0093863281,Pogonognathellus_mai:0.0454181733)36:0.0052101953)95:0.0142899777,Tomocerus_sibiricus:0.0411628444)97:0.0111806337,(((((Tomocerina_varia:0.0344906450,((Tomocerus_botanicus:0.0336684226,(Plutomurus_revazi:0.0083891559,((Pogonognathellus_elongatus:0.1279682668,Plutomurus_ortobalaganensis:0.1227308477)100:0.0590965163,Plutomurus_eristoi:0.0280966257)96:0.0160348621)100:10.0043125100)15:0.0000012451,(Tomocerus_problematicus:0.0354614577,Tritomurus_falcifer:0.0245906515)92:0.0136741492)55:0.0095797652)53:0.0163820359,((((((Tomocerus_nigrus:0.0124524616,(Tomocerus_laxalamellus:0.0420771158,Tomocerus_punctatus:0.0191590893)98:0.0039763841)94:0.0037900496,Tomocerus_fopingensis:0.0324430599)63:0.0035190104,Tomocerus_maculatus:0.0427934123)27:0.0011443935,(Tomocerus_vulgaris:0.0388292877,Tomocerus_changbaishanensis:0.0331844499)31:0.0121667123)30:0.0075161807,((((Yoshiicerus_kinoshitai:0.0119205217,Yoshiicerus_similis:0.0426257588)96:0.0122069007,Tomocerina_fuxii:0.0412062292)51:0.0029690369,Tomocerus_maximus:0.0537206216)52:0.0016670037,((((Tomocerus_folsomi:0.0337804024,(Tomocerus_paraspinulus:0.0256726913,Tomocerus_zayuensis:0.0444349934)59:0.0097707225)54:0.0036537945,(Tomocerus_pseudocreatus:0.0339414953,Tomocerus_spinulus:0.0315124656)74:0.0081929999)46:0.0024755957,((Tomocerus_conagensis:0.0327061964,(Tomocerus_tropicus:0.0411226951,Tomocerus_zhuque:0.0351194108)92:0.0091637544)32:0.0006290022,(Tomocerus_huangi:0.0351683305,Tomocerus_pseudospinulus:0.0326308690)98:0.0216138954)43:0.0038006678)46:0.0037534165,(Tomocerina_nuwaae:0.0229257420,Tomocerus_qixiaensis:0.0480805215)95:0.0095730364)49:0.0045411615)41:0.0044675779)12:0.0000020772,((Tomocerus_nabanensis:0.0337036961,Tomocerus_yueluensis:0.0321952929)62:0.0017319958,((Yoshiicerus_dissimilis:0.0166075754,Yoshiicerus_tiani:0.0539495642)98:0.0055559318,Yoshiicerus_persimilis:0.0463091512)92:0.0093128834)47:0.0038988471)45:0.0042861195)40:0.0036187758,(((Tomocerus_ocreatus:0.0068125128,Tomocerus_qinae:0.0246473124)100:0.0168642688,Tomocerus_caputiviolaceus:0.0401637223)67:0.0010141084,Tomocerus_baudoti:0.0609770534)67:0.0078155328)83:0.0036110159,(((Tomocerus_jilinensis:0.0265198844,Tomocerus_minor:0.0316152904)91:0.0081556458,((Tomocerus_bimaculatus:0.0379758345,Tomocerus_jordanai:0.0524006668)90:0.0215430432,Tomocerus_virgatus:0.0451374874)61:0.0000021731)83:0.0064211339,(((Monodontocerus_leqingensis:0.0578848436,Monodontocerus_modificatus:0.0438187698)99:0.0368779902,Tritomurus_veles:0.0387368467)81:0.0120369808,(Tomocerina_minuta:0.0615589556,Tritomurus_scutellatus:0.0430452108)97:0.0069383269)69:0.0024192426)85:0.0032351485)97:0.0102954095,(((Plutomurus_gul:0.0654373898,Plutomurus_jangamensis:0.0397425142)98:0.0183657949,(Plutomurus_suzukaensis:0.0370683645,Plutomurus_yamatensis:0.0378515589)98:0.0120072812)82:0.0049185223,Plutomurus_unidentatus:0.0508085493)100:0.0185137912)76:0.0048689583)93:0.0218417624,Sminthurinus_bimaculatus:0.1572036700)63:0.0183945346)100:0.0478524223,Folsomia_candida:0.0913988896,Lepidocyrtus_paradoxus:0.1774269144);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -24878.273512
+Robinson-Foulds distance between ML tree and consensus tree: 10
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+      +--Lepidophorella_unadentata
+   +--| (59)
+   |  |     +--Tetrodontophora_bielanensis
+   |  |  +--| (97)
+   |  |  |  +--Megalothorax_minimus
+   |  +--| (62)
+   |     +--Novacerus_tasmanicus
++--| (100)
+|  |              +--Pogonognathellus_flavescens
+|  |           +--| (98)
+|  |           |  +--Pogonognathellus_heterochrosatus
+|  |        +--| (95)
+|  |        |  |     +--Pogonognathellus_longicornis
+|  |        |  |  +--| (65)
+|  |        |  |  |  +--Pogonognathellus_mystax
+|  |        |  +--| (36)
+|  |        |     +--Pogonognathellus_mai
+|  |     +--| (97)
+|  |     |  +--Tomocerus_sibiricus
+|  |  +--| (93)
+|  |  |  |              +--Tomocerina_varia
+|  |  |  |           +--| (53)
+|  |  |  |           |  |     +--Tomocerus_botanicus
+|  |  |  |           |  |  +--| (50)
+|  |  |  |           |  |  |  |  +--Tomocerus_problematicus
+|  |  |  |           |  |  |  +--| (92)
+|  |  |  |           |  |  |     +--Tritomurus_falcifer
+|  |  |  |           |  +--| (55)
+|  |  |  |           |     |                                                         +--Plutomurus_revazi
+|  |  |  |           |     +---------------------------------------------------------| (100)
+|  |  |  |           |                                                               |     +--Pogonognathellus_elongatus
+|  |  |  |           |                                                               |  +--| (100)
+|  |  |  |           |                                                               |  |  +--Plutomurus_ortobalaganensis
+|  |  |  |           |                                                               +--| (96)
+|  |  |  |           |                                                                  +--Plutomurus_eristoi
+|  |  |  |        +--| (40)
+|  |  |  |        |  |                 +--Tomocerus_nigrus
+|  |  |  |        |  |              +--| (94)
+|  |  |  |        |  |              |  |  +--Tomocerus_laxalamellus
+|  |  |  |        |  |              |  +--| (98)
+|  |  |  |        |  |              |     +--Tomocerus_punctatus
+|  |  |  |        |  |           +--| (63)
+|  |  |  |        |  |           |  +--Tomocerus_fopingensis
+|  |  |  |        |  |        +--| (60)
+|  |  |  |        |  |        |  |  +--Tomocerus_vulgaris
+|  |  |  |        |  |        |  +--| (32)
+|  |  |  |        |  |        |     +--Tomocerus_maculatus
+|  |  |  |        |  |     +--| (30)
+|  |  |  |        |  |     |  +--Tomocerus_changbaishanensis
+|  |  |  |        |  |  +--| (13)
+|  |  |  |        |  |  |  |     +--Tomocerus_nabanensis
+|  |  |  |        |  |  |  |  +--| (62)
+|  |  |  |        |  |  |  |  |  +--Tomocerus_yueluensis
+|  |  |  |        |  |  |  +--| (47)
+|  |  |  |        |  |  |     |     +--Yoshiicerus_dissimilis
+|  |  |  |        |  |  |     |  +--| (98)
+|  |  |  |        |  |  |     |  |  +--Yoshiicerus_tiani
+|  |  |  |        |  |  |     +--| (92)
+|  |  |  |        |  |  |        +--Yoshiicerus_persimilis
+|  |  |  |        |  +--| (45)
+|  |  |  |        |     |           +--Yoshiicerus_kinoshitai
+|  |  |  |        |     |        +--| (96)
+|  |  |  |        |     |        |  +--Yoshiicerus_similis
+|  |  |  |        |     |     +--| (51)
+|  |  |  |        |     |     |  +--Tomocerina_fuxii
+|  |  |  |        |     |  +--| (52)
+|  |  |  |        |     |  |  +--Tomocerus_maximus
+|  |  |  |        |     +--| (41)
+|  |  |  |        |        |           +--Tomocerus_folsomi
+|  |  |  |        |        |        +--| (54)
+|  |  |  |        |        |        |  |  +--Tomocerus_paraspinulus
+|  |  |  |        |        |        |  +--| (59)
+|  |  |  |        |        |        |     +--Tomocerus_zayuensis
+|  |  |  |        |        |     +--| (46)
+|  |  |  |        |        |     |  |  +--Tomocerus_pseudocreatus
+|  |  |  |        |        |     |  +--| (74)
+|  |  |  |        |        |     |     +--Tomocerus_spinulus
+|  |  |  |        |        |  +--| (46)
+|  |  |  |        |        |  |  |  +--Tomocerus_conagensis
+|  |  |  |        |        |  |  +--| (43)
+|  |  |  |        |        |  |     |     +--Tomocerus_huangi
+|  |  |  |        |        |  |     |  +--| (98)
+|  |  |  |        |        |  |     |  |  +--Tomocerus_pseudospinulus
+|  |  |  |        |        |  |     +--| (40)
+|  |  |  |        |        |  |        |  +--Tomocerus_tropicus
+|  |  |  |        |        |  |        +--| (92)
+|  |  |  |        |        |  |           +--Tomocerus_zhuque
+|  |  |  |        |        +--| (49)
+|  |  |  |        |           |  +--Tomocerina_nuwaae
+|  |  |  |        |           +--| (95)
+|  |  |  |        |              +--Tomocerus_qixiaensis
+|  |  |  |     +--| (83)
+|  |  |  |     |  |        +--Tomocerus_ocreatus
+|  |  |  |     |  |     +--| (100)
+|  |  |  |     |  |     |  +--Tomocerus_qinae
+|  |  |  |     |  |  +--| (67)
+|  |  |  |     |  |  |  +--Tomocerus_caputiviolaceus
+|  |  |  |     |  +--| (67)
+|  |  |  |     |     +--Tomocerus_baudoti
+|  |  |  |  +--| (97)
+|  |  |  |  |  |        +--Tomocerus_jilinensis
+|  |  |  |  |  |     +--| (91)
+|  |  |  |  |  |     |  +--Tomocerus_minor
+|  |  |  |  |  |  +--| (83)
+|  |  |  |  |  |  |  |     +--Tomocerus_bimaculatus
+|  |  |  |  |  |  |  |  +--| (90)
+|  |  |  |  |  |  |  |  |  +--Tomocerus_jordanai
+|  |  |  |  |  |  |  +--| (61)
+|  |  |  |  |  |  |     +--Tomocerus_virgatus
+|  |  |  |  |  +--| (85)
+|  |  |  |  |     |        +--Monodontocerus_leqingensis
+|  |  |  |  |     |     +--| (99)
+|  |  |  |  |     |     |  +--Monodontocerus_modificatus
+|  |  |  |  |     |  +--| (81)
+|  |  |  |  |     |  |  +--Tritomurus_veles
+|  |  |  |  |     +--| (69)
+|  |  |  |  |        |  +--Tomocerina_minuta
+|  |  |  |  |        +--| (97)
+|  |  |  |  |           +--Tritomurus_scutellatus
+|  |  |  +--| (76)
+|  |  |     |        +--Plutomurus_gul
+|  |  |     |     +--| (98)
+|  |  |     |     |  +--Plutomurus_jangamensis
+|  |  |     |  +--| (82)
+|  |  |     |  |  |  +--Plutomurus_suzukaensis
+|  |  |     |  |  +--| (98)
+|  |  |     |  |     +--Plutomurus_yamatensis
+|  |  |     +--| (100)
+|  |  |        +--Plutomurus_unidentatus
+|  +--| (63)
+|     +--Sminthurinus_bimaculatus
+|
++--Folsomia_candida
+|
++--Lepidocyrtus_paradoxus
+
+
+Consensus tree in newick format: 
+
+(((Lepidophorella_unadentata:0.1091894144,((Tetrodontophora_bielanensis:0.1611117032,Megalothorax_minimus:0.3287682693)97:0.0092896075,Novacerus_tasmanicus:0.0683992194)62:0.0167141145)59:0.0024154461,(((((Pogonognathellus_flavescens:0.0327840300,Pogonognathellus_heterochrosatus:0.0395714525)98:0.0181558458,((Pogonognathellus_longicornis:0.0299721053,Pogonognathellus_mystax:0.0575911296)65:0.0094193067,Pogonognathellus_mai:0.0455697506)36:0.0052393903)95:0.0144906054,Tomocerus_sibiricus:0.0410057158)97:0.0112508677,(((((Tomocerina_varia:0.0344437130,((Tomocerus_botanicus:0.0339123754,(Tomocerus_problematicus:0.0355043428,Tritomurus_falcifer:0.0246041323)92:0.0136058916)50:0.0000025153,(Plutomurus_revazi:0.0055436301,((Pogonognathellus_elongatus:0.1276355903,Plutomurus_ortobalaganensis:0.1231285979)100:0.0595299857,Plutomurus_eristoi:0.0281589002)96:0.0188067242)100:9.9999988139)55:0.0092932996)53:0.0164777485,((((((Tomocerus_nigrus:0.0124956529,(Tomocerus_laxalamellus:0.0417603542,Tomocerus_punctatus:0.0193597594)98:0.0040046395)94:0.0034575868,Tomocerus_fopingensis:0.0327648000)63:0.0032964278,(Tomocerus_vulgaris:0.0462826669,Tomocerus_maculatus:0.0389184859)32:0.0035262562)60:0.0060116029,Tomocerus_changbaishanensis:0.0430977592)30:0.0033074653,((Tomocerus_nabanensis:0.0341548300,Tomocerus_yueluensis:0.0322638952)62:0.0015651802,((Yoshiicerus_dissimilis:0.0166479082,Yoshiicerus_tiani:0.0541418207)98:0.0054829388,Yoshiicerus_persimilis:0.0465085892)92:0.0092918780)47:0.0040519809)13:0.0000028247,((((Yoshiicerus_kinoshitai:0.0119049828,Yoshiicerus_similis:0.0428616734)96:0.0121559098,Tomocerina_fuxii:0.0413016660)51:0.0029341787,Tomocerus_maximus:0.0540979893)52:0.0017453651,((((Tomocerus_folsomi:0.0336936300,(Tomocerus_paraspinulus:0.0256320272,Tomocerus_zayuensis:0.0446259833)59:0.0101001834)54:0.0036567987,(Tomocerus_pseudocreatus:0.0339186849,Tomocerus_spinulus:0.0313117056)74:0.0084243880)46:0.0024050941,(Tomocerus_conagensis:0.0330397616,((Tomocerus_huangi:0.0348827213,Tomocerus_pseudospinulus:0.0328655234)98:0.0217260683,(Tomocerus_tropicus:0.0412201761,Tomocerus_zhuque:0.0351382181)92:0.0092466816)40:0.0004666875)43:0.0038708356)46:0.0038697722,(Tomocerina_nuwaae:0.0228295206,Tomocerus_qixiaensis:0.0484960680)95:0.0095043160)49:0.0046253868)41:0.0044297133)45:0.0043019597)40:0.0037199607,(((Tomocerus_ocreatus:0.0068698926,Tomocerus_qinae:0.0246419020)100:0.0167825153,Tomocerus_caputiviolaceus:0.0401383089)67:0.0010343299,Tomocerus_baudoti:0.0611410740)67:0.0075776389)83:0.0036713017,(((Tomocerus_jilinensis:0.0266529790,Tomocerus_minor:0.0316752179)91:0.0081445703,((Tomocerus_bimaculatus:0.0380034508,Tomocerus_jordanai:0.0526891680)90:0.0214556342,Tomocerus_virgatus:0.0453290201)61:0.0000025357)83:0.0064420185,(((Monodontocerus_leqingensis:0.0582200494,Monodontocerus_modificatus:0.0437642858)99:0.0367987049,Tritomurus_veles:0.0387394038)81:0.0119827003,(Tomocerina_minuta:0.0618441053,Tritomurus_scutellatus:0.0430635080)97:0.0071174553)69:0.0024168926)85:0.0033003945)97:0.0102984607,(((Plutomurus_gul:0.0656637703,Plutomurus_jangamensis:0.0398047864)98:0.0183965335,(Plutomurus_suzukaensis:0.0369692005,Plutomurus_yamatensis:0.0377944450)98:0.0123599295)82:0.0049263384,Plutomurus_unidentatus:0.0507408874)100:0.0185815746)76:0.0048786722)93:0.0217323057,Sminthurinus_bimaculatus:0.1571803345)63:0.0183735803)100:0.0478153394,Folsomia_candida:0.0913694967,Lepidocyrtus_paradoxus:0.1772817180);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 01:35:38 2027
+Total CPU time used: 244.800734 seconds (0h:4m:4s)
+Total wall-clock time used: 249.7925849 seconds (0h:4m:9s)
+

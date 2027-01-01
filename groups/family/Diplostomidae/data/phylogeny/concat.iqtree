@@ -1,0 +1,829 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 169 taxa with 4 partitions and 5197 total sites (59.1583% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	44	1858	601	246	1265	1265	18S.fasta
+   2	DNA	40	1306	619	311	763	763	28S.fasta
+   3	DNA	144	860	619	382	416	416	COI.fasta
+   4	DNA	86	1173	839	451	381	381	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM3u+I+R2:18S.fasta,TPM3u+R3:28S.fasta,TIM+F+I+R5:COI.fasta,TVMe+I+R2:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM3u+I+R2        -8259.054   16530.108 + 3.03e-314   16530.153 + 3.23e-314   16563.271 + 1.48e-323
+   2  TPM3u+R3          -7836.146   15686.292 + 3.03e-314   15686.379 + 3.23e-314   15722.515 + 1.48e-323
+   3  TIM+F+I+R5       -23337.867   46707.734 + 3.03e-314   46708.380 + 3.23e-314   46783.845 + 1.48e-323
+   4  TVMe+I+R2        -12732.369   25480.738 + 3.03e-314   25480.862 + 3.23e-314   25521.276 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM3u+F+I+R2   0.2585  TPM3u{0.601736,2.55683}+F{0.245055,0.231289,0.273284,0.250372}+I{0.516804}+R2{0.461118,1.46719,0.0220784,14.6503}
+   2  TPM3u+F+R3     0.4164  TPM3u{0.285063,3.55947}+F{0.218551,0.226062,0.304465,0.250922}+R3{0.64812,0.117147,0.281829,1.63801,0.0700514,6.60137}
+   3  TIM+F+I+R5     4.0491  TIM{13.328,2.1951,3.98561}+F{0.201514,0.141499,0.235482,0.421505}+I{0.422367}+R5{0.187084,0.0834198,0.09722,0.341113,0.0767376,0.913674,0.146131,2.26703,0.0704597,7.80351}
+   4  TVMe+I+R2      0.5888  TVMe{0.832159,2.55416,1.2491,0.442007}+FQ+I{0.0882492}+R2{0.739374,0.577339,0.172377,3.32488}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -52052.4059 (s.e. 1332.6852)
+Unconstrained log-likelihood (without tree): -29666.5408
+Number of free parameters (#branches + #model parameters): 377
+Akaike information criterion (AIC) score: 104858.8117
+Corrected Akaike information criterion (AICc) score: 104917.9551
+Bayesian information criterion (BIC) score: 107330.3622
+
+Marginal log-likelihood of the tree: -58308.6155
+Marginal Akaike information criterion (mAIC) score: 117371.2311
+
+Total tree length (sum of branch lengths): 10.0428
+Sum of internal branch lengths: 2.5357 (25.2486% of tree length)
+
+WARNING: 4 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Steringophorus_margolisi' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                     +--Alaria_alata
+                                  +--| (99)
+                                  |  |  +--Alaria_americana
+                                  |  +--| (100)
+                                  |     +--Alaria_arisaemoides
+                               +--| (100)
+                               |  +--Alaria_marcianae
+                            +--| (78)
+                            |  +--Paralaria_mustelae
+                         +--| (76)
+                         |  +--Alaria_trashpandae
+                      +--| (98)
+                      |  |     +--Alaria_adenocephala
+                      |  |  +--| (100)
+                      |  |  |  |  +**Alaria_procyonis
+                      |  |  |  +--| (100)
+                      |  |  |     +**Alaria_pseudoprocyonis
+                      |  +--| (98)
+                      |     +--Alaria_ovalis
+                   +--| (73)
+                   |  |        +--Austrodiplostomum_compactum
+                   |  |     +--| (97)
+                   |  |     |  |     +--Tylodelphys_aztecae
+                   |  |     |  |  +--| (89)
+                   |  |     |  |  |  |        +--Tylodelphys_podicipina
+                   |  |     |  |  |  |     +--| (96)
+                   |  |     |  |  |  |     |  +--Tylodelphys_darbyi
+                   |  |     |  |  |  |  +--| (70)
+                   |  |     |  |  |  |  |  |  +--Tylodelphys_conifera
+                   |  |     |  |  |  |  |  +--| (80)
+                   |  |     |  |  |  |  |     +--Tylodelphys_jenynsiae
+                   |  |     |  |  |  +--| (82)
+                   |  |     |  |  |     |  +--Tylodelphys_robrauschi
+                   |  |     |  |  |     +--| (86)
+                   |  |     |  |  |        +--Tylodelphys_scheuringi
+                   |  |     |  +--| (87)
+                   |  |     |     +--Tylodelphys_variabilis
+                   |  |  +--| (100)
+                   |  |  |  |     +--Tylodelphys_circibuteonis
+                   |  |  |  |  +--| (93)
+                   |  |  |  |  |  |        +--Tylodelphys_clavata
+                   |  |  |  |  |  |     +--| (85)
+                   |  |  |  |  |  |     |  +----Tylodelphys_mashonensis
+                   |  |  |  |  |  |  +--| (85)
+                   |  |  |  |  |  |  |  +--Tylodelphys_excavata
+                   |  |  |  |  |  +--| (83)
+                   |  |  |  |  |     +--Tylodelphys_cerebralis
+                   |  |  |  +--| (91)
+                   |  |  |     |  +--Diplostomum_ardeae
+                   |  |  |     +--| (100)
+                   |  |  |        +--Diplostomum_lunaschiae
+                   |  +--| (100)
+                   |     |           +--Diplostomum_baeri
+                   |     |        +--| (93)
+                   |     |        |  |     +--Diplostomum_gavium
+                   |     |        |  |  +--| (100)
+                   |     |        |  |  |  +--Diplostomum_pseudospathaceum
+                   |     |        |  +--| (97)
+                   |     |        |     +--Diplostomum_marshalli
+                   |     |     +--| (95)
+                   |     |     |  |           +--Diplostomum_phoxini
+                   |     |     |  |        +--| (100)
+                   |     |     |  |        |  |  +--Diplostomum_numericum
+                   |     |     |  |        |  +--| (100)
+                   |     |     |  |        |     +--Diplostomum_petromyzifluviatilis
+                   |     |     |  |     +--| (99)
+                   |     |     |  |     |  +--Diplostomum_alascense
+                   |     |     |  |  +--| (97)
+                   |     |     |  |  |  +--Diplostomum_scudderi
+                   |     |     |  +--| (97)
+                   |     |     |     +--Paralaria_alarioides
+                   |     |  +--| (99)
+                   |     |  |  |  +--Diplostomum_mergi
+                   |     |  |  +--| (100)
+                   |     |  |     +--Diplostomum_parviventosum
+                   |     +--| (100)
+                   |        |        +--Diplostomum_spathaceum
+                   |        |     +--| (100)
+                   |        |     |  +--Diplostomum_paracaudum
+                   |        |  +--| (96)
+                   |        |  |  +--Diplostomum_vanelli
+                   |        +--| (97)
+                   |           |     +--Diplostomum_helveticum
+                   |           |  +--| (100)
+                   |           |  |  +--Diplostomum_rauschi
+                   |           +--| (99)
+                   |              +--Diplostomum_huronense
+                +--| (81)
+                |  |              +--Neodiplostomum_spathula
+                |  |           +--| (82)
+                |  |           |  +**Neodiplostomum_attenuatum
+                |  |        +--| (44)
+                |  |        |  +--Pharyngostomum_cordatum
+                |  |     +**| (36)
+                |  |     |  +--Neodiplostomum_reflexum
+                |  |  +--| (77)
+                |  |  |  +--Neodiplostomum_seoulense
+                |  +--| (90)
+                |     |  +--Neodiplostomum_microcotyle
+                |     +--| (74)
+                |        +--Neodiplostomum_vaucheri
+             +--| (77)
+             |  |  +--Dolichorchis_lacombeensis
+             |  +--| (85)
+             |     |  +--Sphincterodiplostomum_joaopinhoi
+             |     +--| (100)
+             |        +--Sphincterodiplostomum_musculosum
+          +--| (83)
+          |  |                       +**Apatemon_fuligulae
+          |  |                    +**| (66)
+          |  |                    |  +--Australapatemon_minor
+          |  |                 +--| (95)
+          |  |                 |  +--Australapatemon_fuhrmanni
+          |  |              +--| (100)
+          |  |              |  |     +--Australapatemon_burti
+          |  |              |  |  +--| (97)
+          |  |              |  |  |  +--Australapatemon_mclaughlini
+          |  |              |  +--| (90)
+          |  |              |     +--Australapatemon_niewiadomskae
+          |  |           +--| (92)
+          |  |           |  |  +**Apatemon_gracilis
+          |  |           |  +--| (100)
+          |  |           |     +**Apatemon_annuligerum
+          |  |        +--| (100)
+          |  |        |  |           +--Apharyngostrigea_pipientis
+          |  |        |  |        +--| (98)
+          |  |        |  |        |  |  +--Apharyngostrigea_brasiliana
+          |  |        |  |        |  +--| (97)
+          |  |        |  |        |     +--Apharyngostrigea_simplex
+          |  |        |  |     +--| (96)
+          |  |        |  |     |  |        +--Parastrigea_diovadena
+          |  |        |  |     |  |     +--| (94)
+          |  |        |  |     |  |     |  +--Parastrigea_plataleae
+          |  |        |  |     |  |  +--| (100)
+          |  |        |  |     |  |  |  +--Parastrigea_cincta
+          |  |        |  |     |  +--| (96)
+          |  |        |  |     |     |  +--Strigea_robusta
+          |  |        |  |     |     +--| (96)
+          |  |        |  |     |        +--Strigea_strigis
+          |  |        |  |  +--| (96)
+          |  |        |  |  |  |     +--Strigea_falconis
+          |  |        |  |  |  |  +--| (100)
+          |  |        |  |  |  |  |  +--Strigea_magnirostris
+          |  |        |  |  |  +--| (100)
+          |  |        |  |  |     +--Strigea_macrobursa
+          |  |        |  +--| (94)
+          |  |        |     |  +--Parastrigea_flexilis
+          |  |        |     +--| (92)
+          |  |        |        +--Strigea_sphaerula
+          |  |     +--| (80)
+          |  |     |  |     +--Bolbophorus_damnificus
+          |  |     |  |  +--| (100)
+          |  |     |  |  |  +--Bolbophorus_levantinus
+          |  |     |  +--| (97)
+          |  |     |     |     +--------------Diplostomulum_minutum
+          |  |     |     |  +--| (96)
+          |  |     |     |  |  |           +--Uvulifer_spinatus
+          |  |     |     |  |  |        +--| (84)
+          |  |     |     |  |  |        |  |     +--Pseudocrassiphiala_tulipifera
+          |  |     |     |  |  |        |  |  +**| (48)
+          |  |     |     |  |  |        |  |  |  |        +--Uvulifer_ambloplitis
+          |  |     |     |  |  |        |  |  |  |     +--| (100)
+          |  |     |     |  |  |        |  |  |  |     |  +--Uvulifer_semicircumcisus
+          |  |     |     |  |  |        |  |  |  |  +--| (94)
+          |  |     |     |  |  |        |  |  |  |  |  +--Uvulifer_weberi
+          |  |     |     |  |  |        |  |  |  +--| (95)
+          |  |     |     |  |  |        |  |  |     |  +--Uvulifer_elongatus
+          |  |     |     |  |  |        |  |  |     +--| (78)
+          |  |     |     |  |  |        |  |  |        +--Uvulifer_prosocotyle
+          |  |     |     |  |  |        |  +--| (77)
+          |  |     |     |  |  |        |     +--Subuvulifer_glandulaxiculus
+          |  |     |     |  |  |     +--| (82)
+          |  |     |     |  |  |     |  |  +--Crassiphiala_bulboglossa
+          |  |     |     |  |  |     |  +--| (100)
+          |  |     |     |  |  |     |     +--Crassiphiala_wecksteini
+          |  |     |     |  |  |  +--| (62)
+          |  |     |     |  |  |  |  |  +--Uvulifer_batesi
+          |  |     |     |  |  |  |  +--| (86)
+          |  |     |     |  |  |  |     +--Uvulifer_pequenae
+          |  |     |     |  |  +**| (64)
+          |  |     |     |  |     +--Uvulifer_denticulatus
+          |  |     |     +--| (92)
+          |  |     |        |     +--Posthodiplostomum_cuticola
+          |  |     |        |  +--| (81)
+          |  |     |        |  |  |  +---Neascus_gussevi
+          |  |     |        |  |  +--| (87)
+          |  |     |        |  |     +-----------------------------------------------Neascus_xenentodoni
+          |  |     |        +--| (99)
+          |  |     |           |        +**Posthodiplostomum_minimum
+          |  |     |           |     +--| (100)
+          |  |     |           |     |  +**Posthodiplostomum_vancleavei
+          |  |     |           |  +--| (38)
+          |  |     |           |  |  |  +--Neascus_hanumanthai
+          |  |     |           |  |  +--| (48)
+          |  |     |           |  |     |     +--Posthodiplostomum_brevicaudatum
+          |  |     |           |  |     |  +--| (45)
+          |  |     |           |  |     |  |  |     +--Posthodiplostomum_scardinii
+          |  |     |           |  |     |  |  |  +--| (100)
+          |  |     |           |  |     |  |  |  |  +--Posthodiplostomum_ptychocheilus
+          |  |     |           |  |     |  |  +--| (45)
+          |  |     |           |  |     |  |     +--Posthodiplostomum_orchilongum
+          |  |     |           |  |     +--| (54)
+          |  |     |           |  |        |           +--Cercocotyla_rhodesiensis
+          |  |     |           |  |        |        +--| (98)
+          |  |     |           |  |        |        |  +--Posthodiplostomum_anterovarium
+          |  |     |           |  |        |     +--| (97)
+          |  |     |           |  |        |     |  +--Posthodiplostomum_centrarchi
+          |  |     |           |  |        |  +--| (89)
+          |  |     |           |  |        |  |  |  +--Posthodiplostomum_dawnsherryae
+          |  |     |           |  |        |  |  +--| (97)
+          |  |     |           |  |        |  |     +--Posthodiplostomum_seminolense
+          |  |     |           |  |        +--| (87)
+          |  |     |           |  |           +--Posthodiplostomum_pricei
+          |  |     |           +--| (97)
+          |  |     |              |  +--Posthodiplostomum_macrocotyle
+          |  |     |              +--| (57)
+          |  |     |                 +--Posthodiplostomum_nanum
+          |  |  +--| (91)
+          |  |  |  |              +--Cardiocephaloides_longicollis
+          |  |  |  |           +--| (99)
+          |  |  |  |           |  +--Cardiocephaloides_medioconiger
+          |  |  |  |        +--| (100)
+          |  |  |  |        |  +--Cardiocephaloides_physalis
+          |  |  |  |     +--| (97)
+          |  |  |  |     |  |     +--Tetracotyle_fausti
+          |  |  |  |     |  |  +--| (97)
+          |  |  |  |     |  |  |  |       +------Tetracotyle_lucknowensis
+          |  |  |  |     |  |  |  |    +--| (100)
+          |  |  |  |     |  |  |  |    |  +--Tetracotyle_xenentodoni
+          |  |  |  |     |  |  |  +----| (97)
+          |  |  |  |     |  |  |       |      +----Tetracotyle_muscularis
+          |  |  |  |     |  |  |       +------| (97)
+          |  |  |  |     |  |  |              +--Tetracotyle_mathuraensis
+          |  |  |  |     |  +--| (97)
+          |  |  |  |     |     +--Tetracotyle_glossogobii
+          |  |  |  |  +--| (96)
+          |  |  |  |  |  |                 +--Cotylurus_cornutus
+          |  |  |  |  |  |              +--| (94)
+          |  |  |  |  |  |              |  +--Cotylurus_hebraicus
+          |  |  |  |  |  |           +--| (99)
+          |  |  |  |  |  |           |  |  +--Cotylurus_gallinulae
+          |  |  |  |  |  |           |  +--| (100)
+          |  |  |  |  |  |           |     +--Cotylurus_strigeoides
+          |  |  |  |  |  |        +--| (78)
+          |  |  |  |  |  |        |  |  +--Cotylurus_syrius
+          |  |  |  |  |  |        |  +--| (83)
+          |  |  |  |  |  |        |     +--Cotylurus_brandivitellatus
+          |  |  |  |  |  |     +--| (100)
+          |  |  |  |  |  |     |  |  +--Cotylurus_flabelliformis
+          |  |  |  |  |  |     |  +--| (96)
+          |  |  |  |  |  |     |     +--Cotylurus_marcogliesei
+          |  |  |  |  |  |  +--| (95)
+          |  |  |  |  |  |  |  +--Diplostomum_pileatum
+          |  |  |  |  |  +--| (99)
+          |  |  |  |  |     |     +--Ichthyocotylurus_erraticus
+          |  |  |  |  |     |  +--| (100)
+          |  |  |  |  |     |  |  +--Ichthyocotylurus_pileatus
+          |  |  |  |  |     +--| (99)
+          |  |  |  |  |        |  +--Ichthyocotylurus_platycephalus
+          |  |  |  |  |        +--| (100)
+          |  |  |  |  |           +--Ichthyocotylurus_variegatus
+          |  |  |  +--| (55)
+          |  |  |     |     +--Nematostrigea_serpens
+          |  |  |     |  +--| (100)
+          |  |  |     |  |  +**Nematostrigea_annulata
+          |  |  |     +--| (54)
+          |  |  |        +--Codonocephalus_urniger
+          |  +--| (83)
+          |     |        +--Neodiplostomum_americanum
+          |     |     +--| (100)
+          |     |     |  |  +--Neodiplostomum_banghami
+          |     |     |  +--| (100)
+          |     |     |     +--Neodiplostomum_sparverius
+          |     |  +--| (42)
+          |     |  |  |  +--Anhingatrema_cararai
+          |     |  |  +--| (97)
+          |     |  |     +--Anhingatrema_overstreeti
+          |     +--| (85)
+          |        |                                      +--Archaeodiplostomum_overstreeti
+          |        |                                   +--| (98)
+          |        |                                   |  +--Pseudocrocodilicola_americaniensis
+          |        |                                +--| (100)
+          |        |                                |  +--Neocrocodilicola_georgianus
+          |        |                             +--| (100)
+          |        |                             |  +--Polycotyle_ornata
+          |        |                          +--| (84)
+          |        |                          |  +--Paraproterodiplostomum_currani
+          |        |                       +--| (70)
+          |        |                       |  |  +--Nattererodiplostomum_medusae
+          |        |                       |  +--| (100)
+          |        |                       |     +--Proterodiplostomum_longum
+          |        |                    +--| (60)
+          |        |                    |  |  +--Pseudoneodiplostomoides_crocodilarum
+          |        |                    |  +--| (87)
+          |        |                    |     |  +--Pseudoneodiplostomum_bifurcatum
+          |        |                    |     +--| (100)
+          |        |                    |        +--Pseudoneodiplostomum_thomasi
+          |        |                 +--| (73)
+          |        |                 |  |  +--Dungalabatrema_kostadinovae
+          |        |                 |  +--| (100)
+          |        |                 |     +--Dungalabatrema_snyderi
+          |        |              +--| (64)
+          |        |              |  +--Heterodiplostomum_lanceolatum
+          |        |           +--| (71)
+          |        |           |  |  +--Herpetodiplostomum_vogti
+          |        |           |  +--| (94)
+          |        |           |     +--Proteroduboisia_globulare
+          |        |        +--| (85)
+          |        |        |  |  +--Cystodiplostomum_hollyi
+          |        |        |  +--| (100)
+          |        |        |     +--Prolecithodiplostomum_constrictum
+          |        |     +--| (96)
+          |        |     |  +--Paradiplostomum_abbreviatum
+          |        |  +--| (96)
+          |        |  |  +---Neofibricola_smiti
+          |        +--| (93)
+          |           |  +--Neodiplostomum_fastigatum
+          |           +--| (99)
+          |              +--Strigea_elliptica
+       +--| (88)
+       |  +--Pseudapatemon_aldousi
+   +---| (99)
+   |   |  +--Hysteromorpha_triloba
+   |   +--| (100)
+   |      |  +--Hysteromorpha_corti
+   |      +--| (99)
+   |         +--Hysteromorpha_ostrowskiae
++--| (91)
+|  |   +---Mesostephanus_microbursa
+|  +---| (100)
+|      +------Sagaratrema_indicum
+|
+|     +-------------Trichobilharzia_szidati
++-----| (100)
+|     +-------------------Psettarium_sinense
+|
++---------------Steringophorus_margolisi
+
+Tree in newick format:
+
+(((((((((((((Alaria_alata:0.0099891702,(Alaria_americana:0.0043940045,Alaria_arisaemoides:0.0027638803)100:0.0197572625)99:0.0061882672,Alaria_marcianae:0.0168489735)100:0.0054262451,Paralaria_mustelae:0.0166532207)78:0.0044591119,Alaria_trashpandae:0.0521504573)76:0.0035256049,((Alaria_adenocephala:0.0055804328,(Alaria_procyonis:0.0000028592,Alaria_pseudoprocyonis:0.0000010006)100:0.0113720735)100:0.0081470550,Alaria_ovalis:0.0291424189)98:0.0072382112)98:0.0195209879,(((Austrodiplostomum_compactum:0.0320147030,((Tylodelphys_aztecae:0.0330785825,(((Tylodelphys_podicipina:0.0092336312,Tylodelphys_darbyi:0.0561434084)96:0.0081170482,(Tylodelphys_conifera:0.0251509306,Tylodelphys_jenynsiae:0.0257528319)80:0.0042711419)70:0.0038968151,(Tylodelphys_robrauschi:0.0164272189,Tylodelphys_scheuringi:0.0118064517)86:0.0027196917)82:0.0027961483)89:0.0041914923,Tylodelphys_variabilis:0.0199565511)87:0.0009484071)97:0.0090605315,((Tylodelphys_circibuteonis:0.0162537524,(((Tylodelphys_clavata:0.0076780474,Tylodelphys_mashonensis:0.1205482926)85:0.0136567722,Tylodelphys_excavata:0.0258043194)85:0.0048485048,Tylodelphys_cerebralis:0.0291145710)83:0.0115953973)93:0.0109645351,(Diplostomum_ardeae:0.0185031410,Diplostomum_lunaschiae:0.0174386375)100:0.0155452348)91:0.0069494668)100:0.0160439206,((((Diplostomum_baeri:0.0242955493,((Diplostomum_gavium:0.0039025460,Diplostomum_pseudospathaceum:0.0040659148)100:0.0195025556,Diplostomum_marshalli:0.0334101660)97:0.0014592617)93:0.0024922367,((((Diplostomum_phoxini:0.0120058767,(Diplostomum_numericum:0.0055032451,Diplostomum_petromyzifluviatilis:0.0118204273)100:0.0102029647)100:0.0059013388,Diplostomum_alascense:0.0172585507)99:0.0060497207,Diplostomum_scudderi:0.0387378986)97:0.0011082041,Paralaria_alarioides:0.0398605740)97:0.0031123670)95:0.0048494060,(Diplostomum_mergi:0.0059019265,Diplostomum_parviventosum:0.0074949686)100:0.0125844357)99:0.0073674270,(((Diplostomum_spathaceum:0.0034107121,Diplostomum_paracaudum:0.0020057762)100:0.0080241720,Diplostomum_vanelli:0.0205180314)96:0.0021419661,((Diplostomum_helveticum:0.0158135951,Diplostomum_rauschi:0.0189126960)100:0.0038148782,Diplostomum_huronense:0.0196668328)99:0.0024413399)97:0.0067622747)100:0.0233510938)100:0.0135411356)73:0.0028539673,(((((Neodiplostomum_spathula:0.0132085901,Neodiplostomum_attenuatum:0.0000027340)82:0.0043510261,Pharyngostomum_cordatum:0.0433680892)44:0.0065784668,Neodiplostomum_reflexum:0.0203558831)36:0.0000029622,Neodiplostomum_seoulense:0.0695602904)77:0.0107868672,(Neodiplostomum_microcotyle:0.0280628115,Neodiplostomum_vaucheri:0.0212284303)74:0.0066334442)90:0.0087130122)81:0.0013551518,(Dolichorchis_lacombeensis:0.0366410438,(Sphincterodiplostomum_joaopinhoi:0.0172267391,Sphincterodiplostomum_musculosum:0.0329371498)100:0.0352443453)85:0.0075900666)77:0.0024657190,((((((((Apatemon_fuligulae:0.0000020936,Australapatemon_minor:0.0060160698)66:0.0000024538,Australapatemon_fuhrmanni:0.0060025829)95:0.0106933031,((Australapatemon_burti:0.0111162534,Australapatemon_mclaughlini:0.0233349092)97:0.0073335672,Australapatemon_niewiadomskae:0.0205514153)90:0.0039018105)100:0.0209283500,(Apatemon_gracilis:0.0000024686,Apatemon_annuligerum:0.0000025470)100:0.0401019923)92:0.0105989430,((((Apharyngostrigea_pipientis:0.0121310612,(Apharyngostrigea_brasiliana:0.0134029716,Apharyngostrigea_simplex:0.0365191787)97:0.0090835494)98:0.0103649934,(((Parastrigea_diovadena:0.0082959717,Parastrigea_plataleae:0.0137670205)94:0.0016049782,Parastrigea_cincta:0.0101723125)100:0.0267814426,(Strigea_robusta:0.0203942857,Strigea_strigis:0.0122811979)96:0.0112967100)96:0.0044708754)96:0.0102684555,((Strigea_falconis:0.0243024184,Strigea_magnirostris:0.0242517274)100:0.0182024337,Strigea_macrobursa:0.0293010470)100:0.0115530693)96:0.0063048165,(Parastrigea_flexilis:0.0298845111,Strigea_sphaerula:0.0379676247)92:0.0094648121)94:0.0050095762)100:0.0264306395,((Bolbophorus_damnificus:0.0416577268,Bolbophorus_levantinus:0.0144944161)100:0.0141061765,((Diplostomulum_minutum:0.3726115808,((((Uvulifer_spinatus:0.0420644938,((Pseudocrassiphiala_tulipifera:0.0531330496,(((Uvulifer_ambloplitis:0.0236774698,Uvulifer_semicircumcisus:0.0222541069)100:0.0043763045,Uvulifer_weberi:0.0245241402)94:0.0042911854,(Uvulifer_elongatus:0.0469513636,Uvulifer_prosocotyle:0.0068349287)78:0.0069197986)95:0.0132563293)48:0.0001879209,Subuvulifer_glandulaxiculus:0.0280902870)77:0.0039251476)84:0.0070723210,(Crassiphiala_bulboglossa:0.0192351922,Crassiphiala_wecksteini:0.0237162774)100:0.0342468739)82:0.0064099115,(Uvulifer_batesi:0.0188295464,Uvulifer_pequenae:0.0090338760)86:0.0017608358)62:0.0033355349,Uvulifer_denticulatus:0.0277922245)64:0.0000020379)96:0.0073081187,((Posthodiplostomum_cuticola:0.0273316973,(Neascus_gussevi:0.0952449447,Neascus_xenentodoni:1.1286933905)87:0.0370065612)81:0.0083761817,(((Posthodiplostomum_minimum:0.0000020274,Posthodiplostomum_vancleavei:0.0000028555)100:0.0219241863,(Neascus_hanumanthai:0.0777184307,((Posthodiplostomum_brevicaudatum:0.0330084959,((Posthodiplostomum_scardinii:0.0210815003,Posthodiplostomum_ptychocheilus:0.0082731622)100:0.0218665603,Posthodiplostomum_orchilongum:0.0736642587)45:0.0008527579)45:0.0071189438,((((Cercocotyla_rhodesiensis:0.0420389899,Posthodiplostomum_anterovarium:0.0300829363)98:0.0036955526,Posthodiplostomum_centrarchi:0.0207787282)97:0.0077095759,(Posthodiplostomum_dawnsherryae:0.0298750714,Posthodiplostomum_seminolense:0.0324946743)97:0.0150779874)89:0.0039912889,Posthodiplostomum_pricei:0.0326853456)87:0.0062375846)54:0.0052065968)48:0.0020073295)38:0.0020201768,(Posthodiplostomum_macrocotyle:0.0376479472,Posthodiplostomum_nanum:0.0163562230)57:0.0349866488)97:0.0108678050)99:0.0286541786)92:0.0064183342)97:0.0052220971)80:0.0078300254,(((((Cardiocephaloides_longicollis:0.0220477107,Cardiocephaloides_medioconiger:0.0255317700)99:0.0068541331,Cardiocephaloides_physalis:0.0199900620)100:0.0184235222,((Tetracotyle_fausti:0.0169416200,((Tetracotyle_lucknowensis:0.1813399481,Tetracotyle_xenentodoni:0.0424129776)100:0.0499984862,(Tetracotyle_muscularis:0.1366311799,Tetracotyle_mathuraensis:0.0765309430)97:0.1825191510)97:0.1386965670)97:0.0126848708,Tetracotyle_glossogobii:0.0589231696)97:0.0614055069)97:0.0169880427,((((((Cotylurus_cornutus:0.0101127760,Cotylurus_hebraicus:0.0210156341)94:0.0063326841,(Cotylurus_gallinulae:0.0046431151,Cotylurus_strigeoides:0.0008084466)100:0.0168235172)99:0.0034327917,(Cotylurus_syrius:0.0154652571,Cotylurus_brandivitellatus:0.0329771115)83:0.0087087399)78:0.0083265442,(Cotylurus_flabelliformis:0.0098980121,Cotylurus_marcogliesei:0.0261725769)96:0.0101160270)100:0.0273937003,Diplostomum_pileatum:0.0125757422)95:0.0022912529,((Ichthyocotylurus_erraticus:0.0084297678,Ichthyocotylurus_pileatus:0.0071061748)100:0.0050612159,(Ichthyocotylurus_platycephalus:0.0317424774,Ichthyocotylurus_variegatus:0.0146898865)100:0.0160800143)99:0.0221672996)99:0.0186429985)96:0.0085005581,((Nematostrigea_serpens:0.0150242505,Nematostrigea_annulata:0.0000023512)100:0.0374246691,Codonocephalus_urniger:0.0276287052)54:0.0018635675)55:0.0023909937)91:0.0063027094,(((Neodiplostomum_americanum:0.0525026431,(Neodiplostomum_banghami:0.0235826082,Neodiplostomum_sparverius:0.0166348975)100:0.0035289913)100:0.0098671500,(Anhingatrema_cararai:0.0325044449,Anhingatrema_overstreeti:0.0341557059)97:0.0191149592)42:0.0043251133,(((((((((((((Archaeodiplostomum_overstreeti:0.0497047808,Pseudocrocodilicola_americaniensis:0.0200533669)98:0.0055832879,Neocrocodilicola_georgianus:0.0212843161)100:0.0153986876,Polycotyle_ornata:0.0588711302)100:0.0178959986,Paraproterodiplostomum_currani:0.0686818396)84:0.0093073256,(Nattererodiplostomum_medusae:0.0329176453,Proterodiplostomum_longum:0.0376775315)100:0.0580653314)70:0.0044740040,(Pseudoneodiplostomoides_crocodilarum:0.0537106751,(Pseudoneodiplostomum_bifurcatum:0.0075283930,Pseudoneodiplostomum_thomasi:0.0150204851)100:0.0214944561)87:0.0170204501)60:0.0052169077,(Dungalabatrema_kostadinovae:0.0052663429,Dungalabatrema_snyderi:0.0190862923)100:0.0327158369)73:0.0090060610,Heterodiplostomum_lanceolatum:0.0698387997)64:0.0056788576,(Herpetodiplostomum_vogti:0.0353391080,Proteroduboisia_globulare:0.0730716000)94:0.0153491205)71:0.0121193501,(Cystodiplostomum_hollyi:0.0165762948,Prolecithodiplostomum_constrictum:0.0317774599)100:0.0430051925)85:0.0118593425,Paradiplostomum_abbreviatum:0.0759572793)96:0.0217560209,Neofibricola_smiti:0.1131554342)96:0.0255451666,(Neodiplostomum_fastigatum:0.0234110856,Strigea_elliptica:0.0423706698)99:0.0071641909)93:0.0067998040)85:0.0040872159)83:0.0032723876)83:0.0132779205,Pseudapatemon_aldousi:0.0561333927)88:0.0098704885,(Hysteromorpha_triloba:0.0149142581,(Hysteromorpha_corti:0.0097552895,Hysteromorpha_ostrowskiae:0.0138368191)99:0.0024961353)100:0.0729261578)99:0.1055396353,(Mesostephanus_microbursa:0.1056813891,Sagaratrema_indicum:0.1773677133)100:0.1097479601)91:0.0435551559,(Trichobilharzia_szidati:0.3496891760,Psettarium_sinense:0.4729817162)100:0.1613682898,Steringophorus_margolisi:0.3928385219);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -52054.431622
+Robinson-Foulds distance between ML tree and consensus tree: 10
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                     +--Alaria_alata
+                                  +--| (99)
+                                  |  |  +--Alaria_americana
+                                  |  +--| (100)
+                                  |     +--Alaria_arisaemoides
+                               +--| (100)
+                               |  +--Alaria_marcianae
+                            +--| (78)
+                            |  +--Paralaria_mustelae
+                         +--| (76)
+                         |  +--Alaria_trashpandae
+                      +--| (98)
+                      |  |     +--Alaria_adenocephala
+                      |  |  +--| (100)
+                      |  |  |  |  +--Alaria_procyonis
+                      |  |  |  +--| (100)
+                      |  |  |     +--Alaria_pseudoprocyonis
+                      |  +--| (98)
+                      |     +--Alaria_ovalis
+                   +--| (73)
+                   |  |        +--Austrodiplostomum_compactum
+                   |  |     +--| (97)
+                   |  |     |  |     +--Tylodelphys_aztecae
+                   |  |     |  |  +--| (89)
+                   |  |     |  |  |  |        +--Tylodelphys_podicipina
+                   |  |     |  |  |  |     +--| (96)
+                   |  |     |  |  |  |     |  +--Tylodelphys_darbyi
+                   |  |     |  |  |  |  +--| (70)
+                   |  |     |  |  |  |  |  |  +--Tylodelphys_conifera
+                   |  |     |  |  |  |  |  +--| (80)
+                   |  |     |  |  |  |  |     +--Tylodelphys_jenynsiae
+                   |  |     |  |  |  +--| (82)
+                   |  |     |  |  |     |  +--Tylodelphys_robrauschi
+                   |  |     |  |  |     +--| (86)
+                   |  |     |  |  |        +--Tylodelphys_scheuringi
+                   |  |     |  +--| (87)
+                   |  |     |     +--Tylodelphys_variabilis
+                   |  |  +--| (100)
+                   |  |  |  |     +--Tylodelphys_circibuteonis
+                   |  |  |  |  +--| (93)
+                   |  |  |  |  |  |        +--Tylodelphys_clavata
+                   |  |  |  |  |  |     +--| (85)
+                   |  |  |  |  |  |     |  +----Tylodelphys_mashonensis
+                   |  |  |  |  |  |  +--| (85)
+                   |  |  |  |  |  |  |  +--Tylodelphys_excavata
+                   |  |  |  |  |  +--| (83)
+                   |  |  |  |  |     +--Tylodelphys_cerebralis
+                   |  |  |  +--| (91)
+                   |  |  |     |  +--Diplostomum_ardeae
+                   |  |  |     +--| (100)
+                   |  |  |        +--Diplostomum_lunaschiae
+                   |  +--| (100)
+                   |     |           +--Diplostomum_baeri
+                   |     |        +--| (93)
+                   |     |        |  |     +--Diplostomum_gavium
+                   |     |        |  |  +--| (100)
+                   |     |        |  |  |  +--Diplostomum_pseudospathaceum
+                   |     |        |  +--| (97)
+                   |     |        |     +--Diplostomum_marshalli
+                   |     |     +--| (95)
+                   |     |     |  |           +--Diplostomum_phoxini
+                   |     |     |  |        +--| (100)
+                   |     |     |  |        |  |  +--Diplostomum_numericum
+                   |     |     |  |        |  +--| (100)
+                   |     |     |  |        |     +--Diplostomum_petromyzifluviatilis
+                   |     |     |  |     +--| (99)
+                   |     |     |  |     |  +--Diplostomum_alascense
+                   |     |     |  |  +--| (97)
+                   |     |     |  |  |  +--Diplostomum_scudderi
+                   |     |     |  +--| (97)
+                   |     |     |     +--Paralaria_alarioides
+                   |     |  +--| (99)
+                   |     |  |  |  +--Diplostomum_mergi
+                   |     |  |  +--| (100)
+                   |     |  |     +--Diplostomum_parviventosum
+                   |     +--| (100)
+                   |        |        +--Diplostomum_spathaceum
+                   |        |     +--| (100)
+                   |        |     |  +--Diplostomum_paracaudum
+                   |        |  +--| (96)
+                   |        |  |  +--Diplostomum_vanelli
+                   |        +--| (97)
+                   |           |     +--Diplostomum_helveticum
+                   |           |  +--| (100)
+                   |           |  |  +--Diplostomum_rauschi
+                   |           +--| (99)
+                   |              +--Diplostomum_huronense
+                +--| (81)
+                |  |           +--Neodiplostomum_spathula
+                |  |        +--| (82)
+                |  |        |  +--Neodiplostomum_attenuatum
+                |  |     +--| (36)
+                |  |     |  |  +--Pharyngostomum_cordatum
+                |  |     |  +--| (55)
+                |  |     |     +--Neodiplostomum_reflexum
+                |  |  +--| (77)
+                |  |  |  +--Neodiplostomum_seoulense
+                |  +--| (90)
+                |     |  +--Neodiplostomum_microcotyle
+                |     +--| (74)
+                |        +--Neodiplostomum_vaucheri
+             +--| (77)
+             |  |  +--Dolichorchis_lacombeensis
+             |  +--| (85)
+             |     |  +--Sphincterodiplostomum_joaopinhoi
+             |     +--| (100)
+             |        +--Sphincterodiplostomum_musculosum
+          +--| (83)
+          |  |                       +--Apatemon_fuligulae
+          |  |                    +--| (66)
+          |  |                    |  +--Australapatemon_minor
+          |  |                 +--| (95)
+          |  |                 |  +--Australapatemon_fuhrmanni
+          |  |              +--| (100)
+          |  |              |  |     +--Australapatemon_burti
+          |  |              |  |  +--| (97)
+          |  |              |  |  |  +--Australapatemon_mclaughlini
+          |  |              |  +--| (90)
+          |  |              |     +--Australapatemon_niewiadomskae
+          |  |           +--| (92)
+          |  |           |  |  +--Apatemon_gracilis
+          |  |           |  +--| (100)
+          |  |           |     +--Apatemon_annuligerum
+          |  |        +--| (100)
+          |  |        |  |           +--Apharyngostrigea_pipientis
+          |  |        |  |        +--| (98)
+          |  |        |  |        |  |  +--Apharyngostrigea_brasiliana
+          |  |        |  |        |  +--| (97)
+          |  |        |  |        |     +--Apharyngostrigea_simplex
+          |  |        |  |     +--| (96)
+          |  |        |  |     |  |        +--Parastrigea_diovadena
+          |  |        |  |     |  |     +--| (94)
+          |  |        |  |     |  |     |  +--Parastrigea_plataleae
+          |  |        |  |     |  |  +--| (100)
+          |  |        |  |     |  |  |  +--Parastrigea_cincta
+          |  |        |  |     |  +--| (96)
+          |  |        |  |     |     |  +--Strigea_robusta
+          |  |        |  |     |     +--| (96)
+          |  |        |  |     |        +--Strigea_strigis
+          |  |        |  |  +--| (96)
+          |  |        |  |  |  |     +--Strigea_falconis
+          |  |        |  |  |  |  +--| (100)
+          |  |        |  |  |  |  |  +--Strigea_magnirostris
+          |  |        |  |  |  +--| (100)
+          |  |        |  |  |     +--Strigea_macrobursa
+          |  |        |  +--| (94)
+          |  |        |     |  +--Parastrigea_flexilis
+          |  |        |     +--| (92)
+          |  |        |        +--Strigea_sphaerula
+          |  |     +--| (80)
+          |  |     |  |     +--Bolbophorus_damnificus
+          |  |     |  |  +--| (100)
+          |  |     |  |  |  +--Bolbophorus_levantinus
+          |  |     |  +--| (97)
+          |  |     |     |     +--------------Diplostomulum_minutum
+          |  |     |     |  +--| (96)
+          |  |     |     |  |  |           +--Uvulifer_spinatus
+          |  |     |     |  |  |        +--| (84)
+          |  |     |     |  |  |        |  |     +--Pseudocrassiphiala_tulipifera
+          |  |     |     |  |  |        |  |  +--| (48)
+          |  |     |     |  |  |        |  |  |  |        +--Uvulifer_ambloplitis
+          |  |     |     |  |  |        |  |  |  |     +--| (100)
+          |  |     |     |  |  |        |  |  |  |     |  +--Uvulifer_semicircumcisus
+          |  |     |     |  |  |        |  |  |  |  +--| (94)
+          |  |     |     |  |  |        |  |  |  |  |  +--Uvulifer_weberi
+          |  |     |     |  |  |        |  |  |  +--| (95)
+          |  |     |     |  |  |        |  |  |     |  +--Uvulifer_elongatus
+          |  |     |     |  |  |        |  |  |     +--| (78)
+          |  |     |     |  |  |        |  |  |        +--Uvulifer_prosocotyle
+          |  |     |     |  |  |        |  +--| (77)
+          |  |     |     |  |  |        |     +--Subuvulifer_glandulaxiculus
+          |  |     |     |  |  |     +--| (82)
+          |  |     |     |  |  |     |  |  +--Crassiphiala_bulboglossa
+          |  |     |     |  |  |     |  +--| (100)
+          |  |     |     |  |  |     |     +--Crassiphiala_wecksteini
+          |  |     |     |  |  |  +--| (62)
+          |  |     |     |  |  |  |  |  +--Uvulifer_batesi
+          |  |     |     |  |  |  |  +--| (86)
+          |  |     |     |  |  |  |     +--Uvulifer_pequenae
+          |  |     |     |  |  +--| (64)
+          |  |     |     |  |     +--Uvulifer_denticulatus
+          |  |     |     +--| (92)
+          |  |     |        |     +--Posthodiplostomum_cuticola
+          |  |     |        |  +--| (81)
+          |  |     |        |  |  |  +---Neascus_gussevi
+          |  |     |        |  |  +--| (87)
+          |  |     |        |  |     +-----------------------------------------------Neascus_xenentodoni
+          |  |     |        +--| (99)
+          |  |     |           |     +--Posthodiplostomum_minimum
+          |  |     |           |  +--| (100)
+          |  |     |           |  |  +--Posthodiplostomum_vancleavei
+          |  |     |           +--| (97)
+          |  |     |              |     +--Neascus_hanumanthai
+          |  |     |              |  +--| (48)
+          |  |     |              |  |  |        +--Posthodiplostomum_brevicaudatum
+          |  |     |              |  |  |     +--| (37)
+          |  |     |              |  |  |     |  |  +--Posthodiplostomum_scardinii
+          |  |     |              |  |  |     |  +--| (100)
+          |  |     |              |  |  |     |     +--Posthodiplostomum_ptychocheilus
+          |  |     |              |  |  |  +--| (50)
+          |  |     |              |  |  |  |  |           +--Cercocotyla_rhodesiensis
+          |  |     |              |  |  |  |  |        +--| (98)
+          |  |     |              |  |  |  |  |        |  +--Posthodiplostomum_anterovarium
+          |  |     |              |  |  |  |  |     +--| (97)
+          |  |     |              |  |  |  |  |     |  +--Posthodiplostomum_centrarchi
+          |  |     |              |  |  |  |  |  +--| (89)
+          |  |     |              |  |  |  |  |  |  |  +--Posthodiplostomum_dawnsherryae
+          |  |     |              |  |  |  |  |  |  +--| (97)
+          |  |     |              |  |  |  |  |  |     +--Posthodiplostomum_seminolense
+          |  |     |              |  |  |  |  +--| (87)
+          |  |     |              |  |  |  |     +--Posthodiplostomum_pricei
+          |  |     |              |  |  +--| (54)
+          |  |     |              |  |     +--Posthodiplostomum_orchilongum
+          |  |     |              +--| (50)
+          |  |     |                 |  +--Posthodiplostomum_macrocotyle
+          |  |     |                 +--| (57)
+          |  |     |                    +--Posthodiplostomum_nanum
+          |  |  +--| (91)
+          |  |  |  |              +--Cardiocephaloides_longicollis
+          |  |  |  |           +--| (99)
+          |  |  |  |           |  +--Cardiocephaloides_medioconiger
+          |  |  |  |        +--| (100)
+          |  |  |  |        |  +--Cardiocephaloides_physalis
+          |  |  |  |     +--| (97)
+          |  |  |  |     |  |     +--Tetracotyle_fausti
+          |  |  |  |     |  |  +--| (97)
+          |  |  |  |     |  |  |  |       +------Tetracotyle_lucknowensis
+          |  |  |  |     |  |  |  |    +--| (100)
+          |  |  |  |     |  |  |  |    |  +--Tetracotyle_xenentodoni
+          |  |  |  |     |  |  |  +----| (97)
+          |  |  |  |     |  |  |       |      +----Tetracotyle_muscularis
+          |  |  |  |     |  |  |       +------| (97)
+          |  |  |  |     |  |  |              +--Tetracotyle_mathuraensis
+          |  |  |  |     |  +--| (97)
+          |  |  |  |     |     +--Tetracotyle_glossogobii
+          |  |  |  |  +--| (96)
+          |  |  |  |  |  |                 +--Cotylurus_cornutus
+          |  |  |  |  |  |              +--| (94)
+          |  |  |  |  |  |              |  +--Cotylurus_hebraicus
+          |  |  |  |  |  |           +--| (99)
+          |  |  |  |  |  |           |  |  +--Cotylurus_gallinulae
+          |  |  |  |  |  |           |  +--| (100)
+          |  |  |  |  |  |           |     +--Cotylurus_strigeoides
+          |  |  |  |  |  |        +--| (78)
+          |  |  |  |  |  |        |  |  +--Cotylurus_syrius
+          |  |  |  |  |  |        |  +--| (83)
+          |  |  |  |  |  |        |     +--Cotylurus_brandivitellatus
+          |  |  |  |  |  |     +--| (100)
+          |  |  |  |  |  |     |  |  +--Cotylurus_flabelliformis
+          |  |  |  |  |  |     |  +--| (96)
+          |  |  |  |  |  |     |     +--Cotylurus_marcogliesei
+          |  |  |  |  |  |  +--| (95)
+          |  |  |  |  |  |  |  +--Diplostomum_pileatum
+          |  |  |  |  |  +--| (99)
+          |  |  |  |  |     |     +--Ichthyocotylurus_erraticus
+          |  |  |  |  |     |  +--| (100)
+          |  |  |  |  |     |  |  +--Ichthyocotylurus_pileatus
+          |  |  |  |  |     +--| (99)
+          |  |  |  |  |        |  +--Ichthyocotylurus_platycephalus
+          |  |  |  |  |        +--| (100)
+          |  |  |  |  |           +--Ichthyocotylurus_variegatus
+          |  |  |  +--| (55)
+          |  |  |     |     +--Nematostrigea_serpens
+          |  |  |     |  +--| (100)
+          |  |  |     |  |  +--Nematostrigea_annulata
+          |  |  |     +--| (54)
+          |  |  |        +--Codonocephalus_urniger
+          |  +--| (83)
+          |     |     +--Neodiplostomum_americanum
+          |     |  +--| (100)
+          |     |  |  |  +--Neodiplostomum_banghami
+          |     |  |  +--| (100)
+          |     |  |     +--Neodiplostomum_sparverius
+          |     +--| (85)
+          |        |     +--Anhingatrema_cararai
+          |        |  +--| (97)
+          |        |  |  +--Anhingatrema_overstreeti
+          |        +--| (46)
+          |           |                                      +--Archaeodiplostomum_overstreeti
+          |           |                                   +--| (98)
+          |           |                                   |  +--Pseudocrocodilicola_americaniensis
+          |           |                                +--| (100)
+          |           |                                |  +--Neocrocodilicola_georgianus
+          |           |                             +--| (100)
+          |           |                             |  +--Polycotyle_ornata
+          |           |                          +--| (84)
+          |           |                          |  +--Paraproterodiplostomum_currani
+          |           |                       +--| (70)
+          |           |                       |  |  +--Nattererodiplostomum_medusae
+          |           |                       |  +--| (100)
+          |           |                       |     +--Proterodiplostomum_longum
+          |           |                    +--| (60)
+          |           |                    |  |  +--Pseudoneodiplostomoides_crocodilarum
+          |           |                    |  +--| (87)
+          |           |                    |     |  +--Pseudoneodiplostomum_bifurcatum
+          |           |                    |     +--| (100)
+          |           |                    |        +--Pseudoneodiplostomum_thomasi
+          |           |                 +--| (73)
+          |           |                 |  |  +--Dungalabatrema_kostadinovae
+          |           |                 |  +--| (100)
+          |           |                 |     +--Dungalabatrema_snyderi
+          |           |              +--| (64)
+          |           |              |  +--Heterodiplostomum_lanceolatum
+          |           |           +--| (71)
+          |           |           |  |  +--Herpetodiplostomum_vogti
+          |           |           |  +--| (94)
+          |           |           |     +--Proteroduboisia_globulare
+          |           |        +--| (85)
+          |           |        |  |  +--Cystodiplostomum_hollyi
+          |           |        |  +--| (100)
+          |           |        |     +--Prolecithodiplostomum_constrictum
+          |           |     +--| (96)
+          |           |     |  +--Paradiplostomum_abbreviatum
+          |           |  +--| (96)
+          |           |  |  +---Neofibricola_smiti
+          |           +--| (93)
+          |              |  +--Neodiplostomum_fastigatum
+          |              +--| (99)
+          |                 +--Strigea_elliptica
+       +--| (88)
+       |  +--Pseudapatemon_aldousi
+   +---| (99)
+   |   |  +--Hysteromorpha_triloba
+   |   +--| (100)
+   |      |  +--Hysteromorpha_corti
+   |      +--| (99)
+   |         +--Hysteromorpha_ostrowskiae
++--| (91)
+|  |   +---Mesostephanus_microbursa
+|  +---| (100)
+|      +------Sagaratrema_indicum
+|
+|     +-------------Trichobilharzia_szidati
++-----| (100)
+|     +-------------------Psettarium_sinense
+|
++---------------Steringophorus_margolisi
+
+
+Consensus tree in newick format: 
+
+(((((((((((((Alaria_alata:0.0100121323,(Alaria_americana:0.0043778759,Alaria_arisaemoides:0.0027517115)100:0.0195917441)99:0.0061919188,Alaria_marcianae:0.0167650402)100:0.0054695239,Paralaria_mustelae:0.0165197608)78:0.0043561067,Alaria_trashpandae:0.0521114670)76:0.0035307529,((Alaria_adenocephala:0.0055540474,(Alaria_procyonis:0.0000021364,Alaria_pseudoprocyonis:0.0000021364)100:0.0113127077)100:0.0082386285,Alaria_ovalis:0.0291306919)98:0.0070576839)98:0.0195008663,(((Austrodiplostomum_compactum:0.0319305223,((Tylodelphys_aztecae:0.0329721226,(((Tylodelphys_podicipina:0.0085824903,Tylodelphys_darbyi:0.0561563968)96:0.0087781636,(Tylodelphys_conifera:0.0250725880,Tylodelphys_jenynsiae:0.0256599917)80:0.0042651481)70:0.0038906914,(Tylodelphys_robrauschi:0.0163165135,Tylodelphys_scheuringi:0.0117678032)86:0.0027490793)82:0.0026573759)89:0.0041997224,Tylodelphys_variabilis:0.0199126110)87:0.0010082965)97:0.0090697587,((Tylodelphys_circibuteonis:0.0161911201,(((Tylodelphys_clavata:0.0077754918,Tylodelphys_mashonensis:0.1207565337)85:0.0133295884,Tylodelphys_excavata:0.0258426365)85:0.0048369116,Tylodelphys_cerebralis:0.0291343375)83:0.0119832527)93:0.0101385908,(Diplostomum_ardeae:0.0181957601,Diplostomum_lunaschiae:0.0175256303)100:0.0154693948)91:0.0073479168)100:0.0160344848,((((Diplostomum_baeri:0.0242659981,((Diplostomum_gavium:0.0038886440,Diplostomum_pseudospathaceum:0.0040568246)100:0.0193824615,Diplostomum_marshalli:0.0332726462)97:0.0015328431)93:0.0024894725,((((Diplostomum_phoxini:0.0119480184,(Diplostomum_numericum:0.0054034959,Diplostomum_petromyzifluviatilis:0.0118668572)100:0.0102653797)100:0.0059050235,Diplostomum_alascense:0.0171418888)99:0.0060486201,Diplostomum_scudderi:0.0387162664)97:0.0011087024,Paralaria_alarioides:0.0397945771)97:0.0031114952)95:0.0048734215,(Diplostomum_mergi:0.0059332477,Diplostomum_parviventosum:0.0074237941)100:0.0125333512)99:0.0072713895,(((Diplostomum_spathaceum:0.0034018672,Diplostomum_paracaudum:0.0019974825)100:0.0080169310,Diplostomum_vanelli:0.0203539087)96:0.0021113030,((Diplostomum_helveticum:0.0157738383,Diplostomum_rauschi:0.0188032094)100:0.0037956002,Diplostomum_huronense:0.0196370763)99:0.0024449128)97:0.0067808418)100:0.0233347357)100:0.0136117835)73:0.0028708441,((((Neodiplostomum_spathula:0.0139462941,Neodiplostomum_attenuatum:0.0000026650)82:0.0096755970,(Pharyngostomum_cordatum:0.0475654493,Neodiplostomum_reflexum:0.0155351017)55:0.0128466059)36:0.0000023303,Neodiplostomum_seoulense:0.0704913904)77:0.0046379850,(Neodiplostomum_microcotyle:0.0275844296,Neodiplostomum_vaucheri:0.0216251524)74:0.0066525279)90:0.0091086538)81:0.0013404281,(Dolichorchis_lacombeensis:0.0363855739,(Sphincterodiplostomum_joaopinhoi:0.0172154746,Sphincterodiplostomum_musculosum:0.0327616719)100:0.0351496176)85:0.0075633553)77:0.0024309495,((((((((Apatemon_fuligulae:0.0000023015,Australapatemon_minor:0.0060101786)66:0.0000021313,Australapatemon_fuhrmanni:0.0059967305)95:0.0106947438,((Australapatemon_burti:0.0111054115,Australapatemon_mclaughlini:0.0232328084)97:0.0073327694,Australapatemon_niewiadomskae:0.0205121256)90:0.0039136575)100:0.0209216820,(Apatemon_gracilis:0.0000021252,Apatemon_annuligerum:0.0000020467)100:0.0401744456)92:0.0105306606,((((Apharyngostrigea_pipientis:0.0120837692,(Apharyngostrigea_brasiliana:0.0133591618,Apharyngostrigea_simplex:0.0364434884)97:0.0090804052)98:0.0104127768,(((Parastrigea_diovadena:0.0082859379,Parastrigea_plataleae:0.0137822466)94:0.0013876293,Parastrigea_cincta:0.0103548616)100:0.0268187281,(Strigea_robusta:0.0203959352,Strigea_strigis:0.0122703448)96:0.0112979624)96:0.0044681811)96:0.0102636765,((Strigea_falconis:0.0242780909,Strigea_magnirostris:0.0242262371)100:0.0181715485,Strigea_macrobursa:0.0292483560)100:0.0115034812)96:0.0062868937,(Parastrigea_flexilis:0.0298286852,Strigea_sphaerula:0.0379324710)92:0.0094535226)94:0.0049956867)100:0.0264790286,((Bolbophorus_damnificus:0.0415841449,Bolbophorus_levantinus:0.0144555529)100:0.0140863362,((Diplostomulum_minutum:0.3722697978,((((Uvulifer_spinatus:0.0419643598,((Pseudocrassiphiala_tulipifera:0.0527550228,(((Uvulifer_ambloplitis:0.0234695664,Uvulifer_semicircumcisus:0.0221777879)100:0.0043788507,Uvulifer_weberi:0.0243570613)94:0.0042503660,(Uvulifer_elongatus:0.0466818727,Uvulifer_prosocotyle:0.0068352688)78:0.0069186918)95:0.0131757838)48:0.0000022016,Subuvulifer_glandulaxiculus:0.0280901289)77:0.0042562913)84:0.0070202237,(Crassiphiala_bulboglossa:0.0188551549,Crassiphiala_wecksteini:0.0236548209)100:0.0342672745)82:0.0064843135,(Uvulifer_batesi:0.0186382664,Uvulifer_pequenae:0.0091420628)86:0.0013705492)62:0.0035319845,Uvulifer_denticulatus:0.0277920299)64:0.0000025446)96:0.0072846633,((Posthodiplostomum_cuticola:0.0274870250,(Neascus_gussevi:0.0953107893,Neascus_xenentodoni:1.1286688998)87:0.0370076281)81:0.0083526973,((Posthodiplostomum_minimum:0.0000020263,Posthodiplostomum_vancleavei:0.0000021364)100:0.0225701548,((Neascus_hanumanthai:0.0778706546,(((Posthodiplostomum_brevicaudatum:0.0333021299,(Posthodiplostomum_scardinii:0.0214115206,Posthodiplostomum_ptychocheilus:0.0078490541)100:0.0224014035)37:0.0054386575,((((Cercocotyla_rhodesiensis:0.0422598824,Posthodiplostomum_anterovarium:0.0296347003)98:0.0035300799,Posthodiplostomum_centrarchi:0.0205643626)97:0.0080050336,(Posthodiplostomum_dawnsherryae:0.0301823894,Posthodiplostomum_seminolense:0.0322827886)97:0.0143083645)89:0.0050360731,Posthodiplostomum_pricei:0.0318270233)87:0.0062804135)50:0.0052305684,Posthodiplostomum_orchilongum:0.0731230403)54:0.0003462410)48:0.0039456338,(Posthodiplostomum_macrocotyle:0.0373542736,Posthodiplostomum_nanum:0.0165700699)57:0.0344302832)50:0.0031461455)97:0.0094491621)99:0.0288260593)92:0.0063805772)97:0.0052092174)80:0.0078287000,(((((Cardiocephaloides_longicollis:0.0220803892,Cardiocephaloides_medioconiger:0.0255642810)99:0.0066506796,Cardiocephaloides_physalis:0.0200611011)100:0.0184004246,((Tetracotyle_fausti:0.0169373077,((Tetracotyle_lucknowensis:0.1813247025,Tetracotyle_xenentodoni:0.0424084398)100:0.0499875593,(Tetracotyle_muscularis:0.1366325198,Tetracotyle_mathuraensis:0.0766313272)97:0.1824970050)97:0.1386672482)97:0.0126790473,Tetracotyle_glossogobii:0.0589086281)97:0.0613815952)97:0.0169662394,((((((Cotylurus_cornutus:0.0101051704,Cotylurus_hebraicus:0.0210598462)94:0.0063418639,(Cotylurus_gallinulae:0.0046047546,Cotylurus_strigeoides:0.0008093815)100:0.0168427951)99:0.0034406545,(Cotylurus_syrius:0.0154710549,Cotylurus_brandivitellatus:0.0330215731)83:0.0087010825)78:0.0081168406,(Cotylurus_flabelliformis:0.0098223877,Cotylurus_marcogliesei:0.0261161018)96:0.0101286352)100:0.0276225471,Diplostomum_pileatum:0.0125720908)95:0.0022752344,((Ichthyocotylurus_erraticus:0.0084488087,Ichthyocotylurus_pileatus:0.0070558166)100:0.0050438139,(Ichthyocotylurus_platycephalus:0.0317477927,Ichthyocotylurus_variegatus:0.0146903898)100:0.0160797608)99:0.0220974405)99:0.0187165027)96:0.0084474335,((Nematostrigea_serpens:0.0149429212,Nematostrigea_annulata:0.0000027496)100:0.0373362394,Codonocephalus_urniger:0.0274563039)54:0.0018765908)55:0.0023882453)91:0.0060411841,((Neodiplostomum_americanum:0.0532779542,(Neodiplostomum_banghami:0.0237617255,Neodiplostomum_sparverius:0.0160712910)100:0.0047745412)100:0.0128259380,((Anhingatrema_cararai:0.0326449399,Anhingatrema_overstreeti:0.0342477349)97:0.0191954252,(((((((((((((Archaeodiplostomum_overstreeti:0.0498753585,Pseudocrocodilicola_americaniensis:0.0195867882)98:0.0056870732,Neocrocodilicola_georgianus:0.0214189634)100:0.0153271695,Polycotyle_ornata:0.0590727958)100:0.0176736063,Paraproterodiplostomum_currani:0.0680369802)84:0.0093330804,(Nattererodiplostomum_medusae:0.0324070014,Proterodiplostomum_longum:0.0377894218)100:0.0580136173)70:0.0044828533,(Pseudoneodiplostomoides_crocodilarum:0.0532748240,(Pseudoneodiplostomum_bifurcatum:0.0074765318,Pseudoneodiplostomum_thomasi:0.0149348507)100:0.0216138515)87:0.0167590282)60:0.0052551321,(Dungalabatrema_kostadinovae:0.0053085909,Dungalabatrema_snyderi:0.0189218734)100:0.0323642744)73:0.0089780675,Heterodiplostomum_lanceolatum:0.0697872339)64:0.0060558175,(Herpetodiplostomum_vogti:0.0354357846,Proteroduboisia_globulare:0.0726381525)94:0.0147471137)71:0.0124994321,(Cystodiplostomum_hollyi:0.0165632664,Prolecithodiplostomum_constrictum:0.0316373877)100:0.0425000196)85:0.0117489267,Paradiplostomum_abbreviatum:0.0763165754)96:0.0211710316,Neofibricola_smiti:0.1118964069)96:0.0251584895,(Neodiplostomum_fastigatum:0.0229308492,Strigea_elliptica:0.0429389065)99:0.0058563739)93:0.0065735052)46:0.0019352503)85:0.0040912390)83:0.0033884667)83:0.0138028021,Pseudapatemon_aldousi:0.0559140346)88:0.0093843967,(Hysteromorpha_triloba:0.0147856266,(Hysteromorpha_corti:0.0097272510,Hysteromorpha_ostrowskiae:0.0138065674)99:0.0025518247)100:0.0731831219)99:0.1054754224,(Mesostephanus_microbursa:0.1054747786,Sagaratrema_indicum:0.1756541540)100:0.1098952328)91:0.0435233129,(Trichobilharzia_szidati:0.3494172424,Psettarium_sinense:0.4727163642)100:0.1612758471,Steringophorus_margolisi:0.3924174985);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 18:33:17 2026
+Total CPU time used: 1122.245153 seconds (0h:18m:42s)
+Total wall-clock time used: 1143.111365 seconds (0h:19m:3s)
+

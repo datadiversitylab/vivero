@@ -1,0 +1,1025 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 218 taxa with 4 partitions and 3970 total sites (47.0953% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	137	424	281	155	208	208	16S.fasta
+   2	DNA	91	1597	193	91	1426	1426	28S.fasta
+   3	DNA	156	1427	813	554	767	767	COI.fasta
+   4	DNA	61	522	221	144	335	335	EF1A.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TVM+F+R4:16S.fasta,TN+R3:28S.fasta,GTR+F+R6:COI.fasta,TIM2e+I+G4:EF1A.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TVM+F+R4          -6305.581   12639.163 + 3.03e-314   12640.190 + 3.23e-314   12695.859 + 1.48e-323
+   2  TN+R3             -4897.619    9809.237 + 3.03e-314    9809.308 + 3.23e-314    9846.869 + 1.48e-323
+   3  GTR+F+R6         -29050.084   58138.169 + 3.03e-314   58138.709 + 3.23e-314   58238.172 + 1.48e-323
+   4  TIM2e+I+G4        -3881.288    7774.577 + 3.03e-314    7774.740 + 3.23e-314    7800.123 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TVM+F+R4       0.4498  TVM{0.963238,5.67199,2.83892,0.700401}+F{0.306228,0.112787,0.180731,0.400255}+R4{0.547018,0.0521925,0.293213,0.911513,0.124113,3.2846,0.0356553,8.31629}
+   2  TN+F+R3        0.0980  TN{2.53542,5.27361}+F{0.240755,0.252724,0.284593,0.221927}+R3{0.854351,0.253472,0.120341,3.4392,0.0253072,14.6033}
+   3  GTR+F+R6       2.3075  GTR{1.9392,10.1866,11.7319,3.37162,100}+F{0.329188,0.169493,0.160387,0.340931}+R6{0.567174,0.00851417,0.0631052,0.224013,0.110853,0.67322,0.131892,1.52242,0.0870955,3.91994,0.0398801,9.13242}
+   4  TIM2e+I+G4     0.6322  TIM2e{3.07928,5.05627,17.9667}+FQ+I{0.513336}+G4{0.939527}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -43779.1052 (s.e. 1315.4438)
+Unconstrained log-likelihood (without tree): -17536.9775
+Number of free parameters (#branches + #model parameters): 481
+Akaike information criterion (AIC) score: 88520.2104
+Corrected Akaike information criterion (AICc) score: 88653.1473
+Bayesian information criterion (BIC) score: 91544.0271
+
+Marginal log-likelihood of the tree: -47389.7825
+Marginal Akaike information criterion (mAIC) score: 95741.5650
+
+Total tree length (sum of branch lengths): 13.8031
+Sum of internal branch lengths: 3.6109 (26.1601% of tree length)
+
+WARNING: 7 near-zero internal branches (<0.0003) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Arilus_cristatus' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                      +-----Amemboides_sexualis
+                                   +--| (97)
+                                   |  +------Eurygerris_fuscinervis
+                                +--| (50)
+                                |  +----Brachymetra_unca
+                             +**| (19)
+                             |  |                          +--Aquarius_adelaidis
+                             |  |                       +--| (99)
+                             |  |                       |  +--Aquarius_philippinensis
+                             |  |                    +--| (100)
+                             |  |                    |  +--Aquarius_lili
+                             |  |                 +--| (99)
+                             |  |                 |  |     +--Aquarius_antigone
+                             |  |                 |  |  +--| (100)
+                             |  |                 |  |  |  +--Aquarius_fabricii
+                             |  |                 |  +--| (100)
+                             |  |                 |     +--Aquarius_distanti
+                             |  |              +--| (100)
+                             |  |              |  +--Aquarius_paludum
+                             |  |           +--| (98)
+                             |  |           |  |      +--Aquarius_conformis
+                             |  |           |  |  +---| (100)
+                             |  |           |  |  |   +**Aquarius_nebularis
+                             |  |           |  +--| (100)
+                             |  |           |     +--Aquarius_elongatus
+                             |  |        +--| (70)
+                             |  |        |  |          +**Aquarius_cinereus
+                             |  |        |  |     +----| (100)
+                             |  |        |  |     |    +--Aquarius_najas
+                             |  |        |  |  +--| (91)
+                             |  |        |  |  |  +---Aquarius_ventralis
+                             |  |        |  +--| (61)
+                             |  |        |     |     +-----Andersenius_dentifer
+                             |  |        |     |  +--| (98)
+                             |  |        |     |  |  |     +-----Rhyacobates_constrictus
+                             |  |        |     |  |  |  +--| (99)
+                             |  |        |     |  |  |  |  +--Rhyacobates_zetteli
+                             |  |        |     |  |  +--| (99)
+                             |  |        |     |  |     +-----Rhyacobates_gongvo
+                             |  |        |     +--| (89)
+                             |  |        |        +---------Ventidius_longitarsus
+                             |  |     +--| (63)
+                             |  |     |  |     +--Limnoporus_canaliculatus
+                             |  |     |  |  +--| (98)
+                             |  |     |  |  |  |  +--Limnoporus_dissortis
+                             |  |     |  |  |  +--| (100)
+                             |  |     |  |  |     |     +--Limnoporus_genitalis
+                             |  |     |  |  |     |  +--| (100)
+                             |  |     |  |  |     |  |  +--Limnoporus_rufoscutellatus
+                             |  |     |  |  |     +--| (99)
+                             |  |     |  |  |        +--Limnoporus_notabilis
+                             |  |     |  +--| (100)
+                             |  |     |     +----Limnoporus_esakii
+                             |  |  +--| (61)
+                             |  |  |  |                             +--Gerris_alacris
+                             |  |  |  |                          +--| (100)
+                             |  |  |  |                          |  |     +--Gerris_comatus
+                             |  |  |  |                          |  |  +**| (89)
+                             |  |  |  |                          |  |  |  |  +**Gerris_insperatus
+                             |  |  |  |                          |  |  |  +--| (100)
+                             |  |  |  |                          |  |  |     +--Gerris_marginatus
+                             |  |  |  |                          |  +--| (100)
+                             |  |  |  |                          |     +--Gerris_incurvatus
+                             |  |  |  |                       +**| (81)
+                             |  |  |  |                       |  +--Gerris_sahlbergi
+                             |  |  |  |                    +--| (94)
+                             |  |  |  |                    |  +----Gerris_swakopensis
+                             |  |  |  |                 +--| (98)
+                             |  |  |  |                 |  |        +--Gerris_brasili
+                             |  |  |  |                 |  |     +--| (100)
+                             |  |  |  |                 |  |     |  +--Gerris_gibbifer
+                             |  |  |  |                 |  |  +--| (100)
+                             |  |  |  |                 |  |  |  +--Gerris_maculatus
+                             |  |  |  |                 |  +--| (99)
+                             |  |  |  |                 |     +--Gerris_lacustris
+                             |  |  |  |              +--| (97)
+                             |  |  |  |              |  |  +--Gerris_costae
+                             |  |  |  |              |  +--| (98)
+                             |  |  |  |              |     +--Gerris_thoracicus
+                             |  |  |  |           +--| (89)
+                             |  |  |  |           |  |  +---Gerris_argenticollis
+                             |  |  |  |           |  +--| (91)
+                             |  |  |  |           |     +--Gerris_latiabdominis
+                             |  |  |  |        +--| (91)
+                             |  |  |  |        |  |  +--Gerris_argentatus
+                             |  |  |  |        |  +--| (100)
+                             |  |  |  |        |     |        +--Gerris_babai
+                             |  |  |  |        |     |     +**| (94)
+                             |  |  |  |        |     |     |  +--Gerris_caucasicus
+                             |  |  |  |        |     |  +--| (92)
+                             |  |  |  |        |     |  |  +--Gerris_odontogaster
+                             |  |  |  |        |     +--| (100)
+                             |  |  |  |        |        +--Gerris_buenoi
+                             |  |  |  |     +--| (100)
+                             |  |  |  |     |  +----Gerris_nepalensis
+                             |  |  |  |  +--| (99)
+                             |  |  |  |  |  |        +--Gerris_gillettei
+                             |  |  |  |  |  |     +--| (100)
+                             |  |  |  |  |  |     |  +--Gerris_pingreensis
+                             |  |  |  |  |  |  +--| (100)
+                             |  |  |  |  |  |  |  +--Gerris_incognitus
+                             |  |  |  |  |  +--| (100)
+                             |  |  |  |  |     +--Gerris_sphagnetorum
+                             |  |  |  +--| (99)
+                             |  |  |     |      +--Gerris_asper
+                             |  |  |     |  +---| (100)
+                             |  |  |     |  |   +--Gerris_lateralis
+                             |  |  |     +--| (97)
+                             |  |  |        |     +--Gerris_gracilicornis
+                             |  |  |        |  +--| (100)
+                             |  |  |        |  |  +--Gerris_yezoensis
+                             |  |  |        +--| (100)
+                             |  |  |           +--Gerris_insularis
+                             |  +--| (58)
+                             |     |                        +--Aquarius_amplus
+                             |     |                     +--| (91)
+                             |     |                     |  +**Aquarius_nyctalis
+                             |     |                  +--| (92)
+                             |     |                  |  +--Aquarius_remigis
+                             |     |              +---| (100)
+                             |     |              |   +--Aquarius_remigoides
+                             |     |           +--| (100)
+                             |     |           |  +----Chimarrhometra_orientalis
+                             |     |        +--| (71)
+                             |     |        |  +----------Tachygerris_celocis
+                             |     |     +--| (54)
+                             |     |     |  |  +---------Ptilomera_himalayensis
+                             |     |     |  +--| (74)
+                             |     |     |     |  +-----Ventidius_aquarius
+                             |     |     |     +--| (99)
+                             |     |     |        |  +--Ventidius_karen
+                             |     |     |        +--| (100)
+                             |     |     |           +---Ventidius_pulai
+                             |     |  +--| (61)
+                             |     |  |  |  +-------Aquarius_chilensis
+                             |     |  |  +--| (71)
+                             |     |  |     +--------Eotrechus_petraeus
+                             |     +--| (53)
+                             |        +------------Potamobates_sumaco
+                          +--| (32)
+                          |  |     +--------Eurygerris_flavolineatus
+                          |  |  +--| (89)
+                          |  |  |  +---Onychotrechus_esakii
+                          |  +--| (83)
+                          |     |              +---------------Hynesionella_capensis
+                          |     |           +--| (96)
+                          |     |           |  +-------Thetibates_serena
+                          |     |        +--| (91)
+                          |     |        |  |     +----Rheumatometra_dimorpha
+                          |     |        |  +-----| (100)
+                          |     |        |        +-----Rheumatometra_philarete
+                          |     |     +--| (72)
+                          |     |     |  |     +---Ciliometra_setosa
+                          |     |     |  |  +--| (100)
+                          |     |     |  |  |  +-----Ciliometra_waigeo
+                          |     |     |  +--| (96)
+                          |     |     |     +-------Iobates_affinis
+                          |     |  +--| (92)
+                          |     |  |  +---------------Rheumatometroides_insularis
+                          |     +--| (64)
+                          |        |           +----Metrobates_hesperius
+                          |        |        +--| (89)
+                          |        |        |  +-------Metrobates_amblydonti
+                          |        |     +--| (87)
+                          |        |     |  +---------Telmatometra_whitei
+                          |        |  +--| (89)
+                          |        |  |  |            +-----Trepobates_subnitidus
+                          |        |  |  |     +------| (100)
+                          |        |  |  |     |      +--Trepobates_panamensis
+                          |        |  |  |  +--| (94)
+                          |        |  |  |  |  +----------Ovatametra_obesa
+                          |        |  |  +--| (71)
+                          |        |  |     +-------Rheumatobates_crassifemur
+                          |        +--| (96)
+                          |           +---------Rheumatobates_rileyi
+                       +--| (34)
+                       |  |              +----Cylindrostethus_costalis
+                       |  |           +--| (40)
+                       |  |           |  |  +-------Cylindrostethus_palmaris
+                       |  |           |  +--| (71)
+                       |  |           |     +-----------Eurymetra_natalensis
+                       |  |        +--| (89)
+                       |  |        |  |  +----Cylindrostethus_productus
+                       |  |        |  +--| (86)
+                       |  |        |     +--------Potamobates_williamsi
+                       |  |     +--| (44)
+                       |  |     |  |     +--------Gigantometra_gigas
+                       |  |     |  |  +--| (39)
+                       |  |     |  |  |  |        +--Eotrechus_pumat
+                       |  |     |  |  |  +--------| (98)
+                       |  |     |  |  |           +--Eotrechus_vietnamensis
+                       |  |     |  +--| (39)
+                       |  |     |     |         +---------Rhagadotarsus_kraepelini
+                       |  |     |     +---------| (99)
+                       |  |     |               +------------Rhagadotarsus_anomalus
+                       |  |  +--| (43)
+                       |  |  |  |        +--Amemboa_brevifasciata
+                       |  |  |  |  +-----| (100)
+                       |  |  |  |  |     |  +--Amemboa_intermedia
+                       |  |  |  |  |     +--| (80)
+                       |  |  |  |  |        +--Amemboa_kumari
+                       |  |  |  +--| (99)
+                       |  |  |     +------Amemboides_vasarhelyii
+                       |  +--| (33)
+                       |     |      +--Tachygerris_adamsoni
+                       |     |   +--| (100)
+                       |     |   |  +--Tachygerris_quadrilineatus
+                       |     +---| (99)
+                       |         +------Tachygerris_opacus
+                    +--| (92)
+                    |  |                                +--Limnogonus_aduncus
+                    |  |                             +--| (98)
+                    |  |                             |  +--Limnogonus_ignotus
+                    |  |                          +--| (98)
+                    |  |                          |  |  +--Limnogonus_profugus
+                    |  |                          |  +--| (100)
+                    |  |                          |     +--Limnogonus_recens
+                    |  |                       +--| (88)
+                    |  |                       |  +--Limnogonus_nitidus
+                    |  |                    +**| (30)
+                    |  |                    |  |     +--Limnogonus_capensis
+                    |  |                    |  |  +--| (94)
+                    |  |                    |  |  |  |  +--Limnogonus_nigrescens
+                    |  |                    |  |  |  +--| (95)
+                    |  |                    |  |  |     +--Limnogonus_poissoni
+                    |  |                    |  +--| (69)
+                    |  |                    |     +--Limnogonus_hypoleucus
+                    |  |                 +--| (39)
+                    |  |                 |  |      +--Limnogonus_cereiventris
+                    |  |                 |  |  +---| (99)
+                    |  |                 |  |  |   +----Limnogonus_franciscanus
+                    |  |                 |  +--| (89)
+                    |  |                 |     +--Limnogonus_pectoralis
+                    |  |              +--| (73)
+                    |  |              |  +----------Esakia_johorensis
+                    |  |           +--| (95)
+                    |  |           |  |     +-------Limnogonus_fossarum
+                    |  |           |  |  +--| (89)
+                    |  |           |  |  |  |   +--Limnogonus_hungerfordi
+                    |  |           |  |  |  +---| (100)
+                    |  |           |  |  |      +**Limnogonus_luctuosus
+                    |  |           |  +--| (82)
+                    |  |           |     |  +--Limnogonus_intermedius
+                    |  |           |     +--| (98)
+                    |  |           |        +--Limnogonus_windi
+                    |  |        +--| (86)
+                    |  |        |  |      +**Neogerris_boninensis
+                    |  |        |  +------| (100)
+                    |  |        |         +--Neogerris_parvulus
+                    |  |     +--| (69)
+                    |  |     |  |                  +--Limnometra_borneensis
+                    |  |     |  |               +--| (100)
+                    |  |     |  |               |  +--Limnometra_pseudoinsularis
+                    |  |     |  |            +--| (91)
+                    |  |     |  |            |  +--Limnometra_cursitans
+                    |  |     |  |         +--| (91)
+                    |  |     |  |         |  +--Limnometra_pulchra
+                    |  |     |  |      +--| (77)
+                    |  |     |  |      |  +--Limnometra_palauana
+                    |  |     |  |   +--| (100)
+                    |  |     |  |   |  |  +--Limnometra_femorata
+                    |  |     |  |   |  +--| (83)
+                    |  |     |  |   |     +---Limnometra_nigripennis
+                    |  |     |  +---| (99)
+                    |  |     |      |  +--Limnometra_lipovskyi
+                    |  |     |      +--| (92)
+                    |  |     |         |              +--Tenagogerris_euphrosyne
+                    |  |     |         |           +--| (100)
+                    |  |     |         |           |  +**Tenagogerris_pallidus
+                    |  |     |         |        +--| (98)
+                    |  |     |         |        |  +---Tenagogerris_femoratus
+                    |  |     |         |     +--| (100)
+                    |  |     |         |     |  +--Tenagogonus_australiensis
+                    |  |     |         |  +--| (90)
+                    |  |     |         |  |  +-----Tenagogonus_fijiensis
+                    |  |     |         +--| (98)
+                    |  |     |            |  +----Tenagogonus_madagascariensis
+                    |  |     |            +--| (92)
+                    |  |     |               +-----Tenagogonus_zambezinus
+                    |  |  +--| (82)
+                    |  |  |  +-----Limnometra_ciliata
+                    |  +--| (61)
+                    |     |             +--Limnometra_fluviorum
+                    |     |        +----| (97)
+                    |     |        |    |     +-------Neogerris_hesione
+                    |     |        |    |  +--| (100)
+                    |     |        |    |  |  +--Neogerris_lubricus
+                    |     |        |    +--| (100)
+                    |     |        |       +-----------Neogerris_visendus
+                    |     |  +-----| (97)
+                    |     |  |     |  +--Limnometra_matsudai
+                    |     |  |     +--| (60)
+                    |     |  |        +--Tenagogonus_bergrothi
+                    |     +--| (67)
+                    |        |   +--Ptilomera_agriodes
+                    |        +---| (100)
+                    |            +--Ptilomera_tigrina
+            +-------| (100)
+            |       |                                +-----Asclepios_annandalei
+            |       |                             +--| (99)
+            |       |                             |  +----Halobates_matsumurai
+            |       |                          +--| (97)
+            |       |                          |  +----Halobates_peronis
+            |       |                       +--| (84)
+            |       |                       |  |           +-----Asclepios_shiranui
+            |       |                       |  |        +--| (95)
+            |       |                       |  |        |  |           +--Halobates_germanus
+            |       |                       |  |        |  |        +--| (100)
+            |       |                       |  |        |  |        |  +--Halobates_sericeus
+            |       |                       |  |        |  |     +--| (100)
+            |       |                       |  |        |  |     |  +--Halobates_hayanus
+            |       |                       |  |        |  |  +--| (98)
+            |       |                       |  |        |  |  |  +--Halobates_calyptus
+            |       |                       |  |        |  +--| (93)
+            |       |                       |  |        |     |     +--Halobates_flaviventris
+            |       |                       |  |        |     |  +--| (96)
+            |       |                       |  |        |     |  |  |  +--Halobates_hawaiiensis
+            |       |                       |  |        |     |  |  +--| (95)
+            |       |                       |  |        |     |  |     |  +--Halobates_sobrinus
+            |       |                       |  |        |     |  |     +--| (97)
+            |       |                       |  |        |     |  |        +--Halobates_splendens
+            |       |                       |  |        |     +--| (95)
+            |       |                       |  |        |        +----Halobates_whiteleggei
+            |       |                       |  |     +--| (33)
+            |       |                       |  |     |  |        +--Halobates_micans
+            |       |                       |  |     |  |     +--| (96)
+            |       |                       |  |     |  |     |  +-------Halobates_mjobergi
+            |       |                       |  |     |  |  +--| (58)
+            |       |                       |  |     |  |  |  +----Halobates_mariannarum
+            |       |                       |  |     |  +--| (39)
+            |       |                       |  |     |     +----Halobates_proavus
+            |       |                       |  |  +--| (55)
+            |       |                       |  |  |  +---Halobates_maculatus
+            |       |                       |  +--| (54)
+            |       |                       |     |        +------Halobates_alluaudi
+            |       |                       |     |     +--| (72)
+            |       |                       |     |     |  +---Halobates_bryani
+            |       |                       |     |  +--| (72)
+            |       |                       |     |  |  +--------Halobates_nereis
+            |       |                       |     +--| (66)
+            |       |                       |        |  +------Halobates_poseidon
+            |       |                       |        +--| (67)
+            |       |                       |           |  +----Halobates_robustus
+            |       |                       |           +--| (84)
+            |       |                       |              +-----Halobates_salotae
+            |       |                    +--| (84)
+            |       |                    |  |      +**Eotrechus_fansipan
+            |       |                    |  |  +---| (100)
+            |       |                    |  |  |   +--Eotrechus_pingae
+            |       |                    |  +--| (80)
+            |       |                    |     +-----------Ventidius_sushmae
+            |       |                 +--| (87)
+            |       |                 |  +-------------Eurygerris_dominicus
+            |       |              +--| (97)
+            |       |              |  +-----Halobates_sexualis
+            |       |           +--| (37)
+            |       |           |  |                  +--Metrocoris_esakii
+            |       |           |  |              +---| (99)
+            |       |           |  |              |   |        +--Metrocoris_sichuanensis
+            |       |           |  |              |   |     +--| (85)
+            |       |           |  |              |   |     |  +----Metrocoris_strictus
+            |       |           |  |              |   |  +--| (92)
+            |       |           |  |              |   |  |  |  +---Metrocoris_communis
+            |       |           |  |              |   |  |  +--| (97)
+            |       |           |  |              |   |  |     +--Metrocoris_indicus
+            |       |           |  |              |   +**| (34)
+            |       |           |  |              |      |        +--Metrocoris_acutus
+            |       |           |  |              |      |     +--| (96)
+            |       |           |  |              |      |     |  +--Metrocoris_deceptor
+            |       |           |  |              |      |  +--| (98)
+            |       |           |  |              |      |  |  +--Metrocoris_quynhi
+            |       |           |  |              |      +--| (91)
+            |       |           |  |              |         |        +--Metrocoris_bilobatoides
+            |       |           |  |              |         |     +--| (99)
+            |       |           |  |              |         |     |  +--Metrocoris_johnpolhemi
+            |       |           |  |              |         |  +--| (98)
+            |       |           |  |              |         |  |  +--Metrocoris_stranguloides
+            |       |           |  |              |         +**| (87)
+            |       |           |  |              |            +--Metrocoris_vietnamensis
+            |       |           |  |           +--| (98)
+            |       |           |  |           |  |     +--Austrobates_rivularis
+            |       |           |  |           |  |  +--| (71)
+            |       |           |  |           |  |  |  +-----Metrocoris_dinendrai
+            |       |           |  |           |  +--| (94)
+            |       |           |  |           |     +---Metrocoris_monticola
+            |       |           |  |        +--| (89)
+            |       |           |  |        |  +----Metrocoris_histrio
+            |       |           |  |     +--| (98)
+            |       |           |  |     |  +--------Eurymetropsielloides_milloti
+            |       |           |  |  +--| (98)
+            |       |           |  |  |  +--------Metrocoris_triangulatus
+            |       |           |  +--| (95)
+            |       |           |     +----------Metrocoris_philippinensis
+            |       |        +--| (63)
+            |       |        |  |  +----Brachymetra_albinerva
+            |       |        |  +--| (34)
+            |       |        |     +-------------Rheumatobates_imitator
+            |       |     +--| (95)
+            |       |     |  +-----Ventidius_usingeri
+            |       |  +--| (92)
+            |       |  |  |     +-------------Velia_affinis
+            |       |  |  |  +--| (94)
+            |       |  |  |  |  +------------Tenagometra_lanuginea
+            |       |  |  +--| (92)
+            |       |  |     |      +--Limnometra_anadyomene
+            |       |  |     |  +---| (100)
+            |       |  |     |  |   +--Onychotrechus_rhexenor
+            |       |  |     +--| (94)
+            |       |  |        |           +--Potamometra_berezowskii
+            |       |  |        |     +-----| (100)
+            |       |  |        |     |     |  +--Potamometra_linnavuorii
+            |       |  |        |     |     +--| (100)
+            |       |  |        |     |        +--Potamometra_tibetensis
+            |       |  |        +-----| (99)
+            |       |  |              +-------Potamometra_montandoni
+            |       +--| (94)
+            |          |             +--------------Potamometroides_madagascariensis
+            |          |     +-------| (99)
+            |          |     |       |   +--Potamometropsis_ikarus
+            |          |     |       +---| (100)
+            |          |     |           +--Potamometropsis_sumaldei
+            |          |  +--| (39)
+            |          |  |  |    +---Ptilomera_hemmingseni
+            |          |  |  +----| (100)
+            |          |  |       +--Ptilomera_kirkaldyi
+            |          +--| (94)
+            |             +--------------Rheumatogonus_luzonicus
++-----------| (96)
+|           |    +-----------------Mesovelia_furcata
+|           +----| (96)
+|                +-------------------------------------Hydrometra_gracilenta
+|
++-------------------------------------------Ceratocombus_coleoptratus
+|
++-----------------------------------------------------------Arilus_cristatus
+
+Tree in newick format:
+
+(((((((((Amemboides_sexualis:0.0621679079,Eurygerris_fuscinervis:0.0735691853)97:0.0089510526,Brachymetra_unca:0.0539618399)50:0.0177479526,(((((((((Aquarius_adelaidis:0.0052249031,Aquarius_philippinensis:0.0063977776)99:0.0055898151,Aquarius_lili:0.0044483849)100:0.0315849615,((Aquarius_antigone:0.0050859738,Aquarius_fabricii:0.0060271348)100:0.0125596859,Aquarius_distanti:0.0156462567)100:0.0046393538)99:0.0091714698,Aquarius_paludum:0.0319049432)100:0.0154936962,((Aquarius_conformis:0.0046960366,Aquarius_nebularis:0.0000020990)100:0.0430388886,Aquarius_elongatus:0.0342327074)100:0.0083270046)98:0.0127520402,(((Aquarius_cinereus:0.0000021407,Aquarius_najas:0.0087896257)100:0.0480138725,Aquarius_ventralis:0.0391783801)91:0.0049084707,((Andersenius_dentifer:0.0596384127,((Rhyacobates_constrictus:0.0613889493,Rhyacobates_zetteli:0.0278770682)99:0.0177735275,Rhyacobates_gongvo:0.0637424492)99:0.0156061127)98:0.0128672038,Ventidius_longitarsus:0.0983075921)89:0.0173668741)61:0.0049616062)70:0.0049144236,((Limnoporus_canaliculatus:0.0354485074,(Limnoporus_dissortis:0.0025579898,((Limnoporus_genitalis:0.0005702723,Limnoporus_rufoscutellatus:0.0032306792)100:0.0029898461,Limnoporus_notabilis:0.0039441630)99:0.0011674520)100:0.0128528761)98:0.0108153844,Limnoporus_esakii:0.0521945011)100:0.0284016544)63:0.0069066788,((((((((((Gerris_alacris:0.0092031558,((Gerris_comatus:0.0021201601,(Gerris_insperatus:0.0000025430,Gerris_marginatus:0.0255403107)100:0.0015020163)89:0.0000024609,Gerris_incurvatus:0.0041742026)100:0.0055169071)100:0.0241275007,Gerris_sahlbergi:0.0210733503)81:0.0001405349,Gerris_swakopensis:0.0472256383)94:0.0037741890,(((Gerris_brasili:0.0126272671,Gerris_gibbifer:0.0092415561)100:0.0044998429,Gerris_maculatus:0.0184080933)100:0.0156663268,Gerris_lacustris:0.0240265182)99:0.0059305625)98:0.0043410087,(Gerris_costae:0.0224451370,Gerris_thoracicus:0.0251436029)98:0.0037636704)97:0.0050392470,(Gerris_argenticollis:0.0398018642,Gerris_latiabdominis:0.0149144317)91:0.0060181049)89:0.0026167133,(Gerris_argentatus:0.0240986519,(((Gerris_babai:0.0103767958,Gerris_caucasicus:0.0041955750)94:0.0000020631,Gerris_odontogaster:0.0032532610)92:0.0037231842,Gerris_buenoi:0.0103547120)100:0.0149644882)100:0.0099124609)91:0.0046003718,Gerris_nepalensis:0.0490495545)100:0.0083246852,(((Gerris_gillettei:0.0031695811,Gerris_pingreensis:0.0044945266)100:0.0226047531,Gerris_incognitus:0.0165890766)100:0.0126836342,Gerris_sphagnetorum:0.0208993123)100:0.0098693016)99:0.0098084898,((Gerris_asper:0.0008372814,Gerris_lateralis:0.0012621601)100:0.0436837680,((Gerris_gracilicornis:0.0154147090,Gerris_yezoensis:0.0019289365)100:0.0169969733,Gerris_insularis:0.0201865467)100:0.0256643726)97:0.0082676931)99:0.0137301903)61:0.0031957210,((((((((Aquarius_amplus:0.0092092531,Aquarius_nyctalis:0.0000013874)91:0.0044640879,Aquarius_remigis:0.0024957968)92:0.0024521376,Aquarius_remigoides:0.0016717907)100:0.0427935054,Chimarrhometra_orientalis:0.0505527673)100:0.0188444091,Tachygerris_celocis:0.1025470057)71:0.0064968462,(Ptilomera_himalayensis:0.1019494159,(Ventidius_aquarius:0.0608230059,(Ventidius_karen:0.0249400232,Ventidius_pulai:0.0377965120)100:0.0302774918)99:0.0062451673)74:0.0171928528)54:0.0017769087,(Aquarius_chilensis:0.0785583267,Eotrechus_petraeus:0.0873283701)71:0.0107609139)61:0.0017865859,Potamobates_sumaco:0.1231086434)53:0.0043156511)58:0.0104075074)19:0.0000028339,((Eurygerris_flavolineatus:0.0919211553,Onychotrechus_esakii:0.0395763681)89:0.0099673449,(((((Hynesionella_capensis:0.1487361036,Thetibates_serena:0.0769925020)96:0.0169966954,(Rheumatometra_dimorpha:0.0495816335,Rheumatometra_philarete:0.0570916919)100:0.0570952465)91:0.0123245815,((Ciliometra_setosa:0.0460599917,Ciliometra_waigeo:0.0622016154)100:0.0146657180,Iobates_affinis:0.0832592182)96:0.0212628218)72:0.0092599789,Rheumatometroides_insularis:0.1553237313)92:0.0098158493,((((Metrobates_hesperius:0.0528206730,Metrobates_amblydonti:0.0805527834)89:0.0370606272,Telmatometra_whitei:0.0939546027)87:0.0289829314,(((Trepobates_subnitidus:0.0624224099,Trepobates_panamensis:0.0179300788)100:0.0704226078,Ovatametra_obesa:0.1047042447)94:0.0185058702,Rheumatobates_crassifemur:0.0812966039)71:0.0215129091)89:0.0170639872,Rheumatobates_rileyi:0.0953370631)96:0.0097125461)64:0.0053131017)83:0.0123212152)32:0.0047757811,(((((Cylindrostethus_costalis:0.0538522210,(Cylindrostethus_palmaris:0.0830760384,Eurymetra_natalensis:0.1135947344)71:0.0042495745)40:0.0027074872,(Cylindrostethus_productus:0.0525596261,Potamobates_williamsi:0.0895330618)86:0.0124074549)89:0.0109318992,((Gigantometra_gigas:0.0851343470,(Eotrechus_pumat:0.0215379668,Eotrechus_vietnamensis:0.0035873443)98:0.0875939655)39:0.0200827642,(Rhagadotarsus_kraepelini:0.0963599219,Rhagadotarsus_anomalus:0.1280642745)99:0.0972551452)39:0.0075282473)44:0.0074016559,((Amemboa_brevifasciata:0.0079664492,(Amemboa_intermedia:0.0022158402,Amemboa_kumari:0.0035706694)80:0.0032293856)100:0.0624651069,Amemboides_vasarhelyii:0.0695843936)99:0.0175362374)43:0.0061439806,((Tachygerris_adamsoni:0.0360560401,Tachygerris_quadrilineatus:0.0239414833)100:0.0361023372,Tachygerris_opacus:0.0733702989)99:0.0441736851)33:0.0040515230)34:0.0026736061,(((((((((((Limnogonus_aduncus:0.0235317427,Limnogonus_ignotus:0.0115353030)98:0.0042852791,(Limnogonus_profugus:0.0325064360,Limnogonus_recens:0.0113309757)100:0.0047519341)98:0.0145699724,Limnogonus_nitidus:0.0194045214)88:0.0224731059,((Limnogonus_capensis:0.0111454056,(Limnogonus_nigrescens:0.0115957522,Limnogonus_poissoni:0.0250523645)95:0.0087258335)94:0.0066900669,Limnogonus_hypoleucus:0.0181062775)69:0.0043532114)30:0.0000027672,((Limnogonus_cereiventris:0.0010653924,Limnogonus_franciscanus:0.0536630788)99:0.0408121032,Limnogonus_pectoralis:0.0036690237)89:0.0118601078)39:0.0006425760,Esakia_johorensis:0.1044057804)73:0.0115809577,((Limnogonus_fossarum:0.0750750988,(Limnogonus_hungerfordi:0.0043078248,Limnogonus_luctuosus:0.0000026113)100:0.0433747600)89:0.0021626472,(Limnogonus_intermedius:0.0086211779,Limnogonus_windi:0.0226843479)98:0.0088204513)82:0.0120047923)95:0.0100103868,(Neogerris_boninensis:0.0000027937,Neogerris_parvulus:0.0167395628)100:0.0702332571)86:0.0079675057,((((((Limnometra_borneensis:0.0101836853,Limnometra_pseudoinsularis:0.0248121008)100:0.0108588725,Limnometra_cursitans:0.0148051910)91:0.0051473527,Limnometra_pulchra:0.0246293720)91:0.0224358973,Limnometra_palauana:0.0290514786)77:0.0030606166,(Limnometra_femorata:0.0083830075,Limnometra_nigripennis:0.0433381338)83:0.0092075150)100:0.0157006634,(Limnometra_lipovskyi:0.0370524413,(((((Tenagogerris_euphrosyne:0.0020450846,Tenagogerris_pallidus:0.0000010170)100:0.0048117327,Tenagogerris_femoratus:0.0388483291)98:0.0039475001,Tenagogonus_australiensis:0.0105067045)100:0.0058658142,Tenagogonus_fijiensis:0.0565620297)90:0.0025012116,(Tenagogonus_madagascariensis:0.0516996197,Tenagogonus_zambezinus:0.0587435075)92:0.0331214593)98:0.0055277324)92:0.0015788800)99:0.0431468448)69:0.0031248863,Limnometra_ciliata:0.0625136630)82:0.0072873771,(((Limnometra_fluviorum:0.0190186083,((Neogerris_hesione:0.0751625523,Neogerris_lubricus:0.0159580108)100:0.0345018290,Neogerris_visendus:0.1202899197)100:0.0309320882)97:0.0534389350,(Limnometra_matsudai:0.0278818327,Tenagogonus_bergrothi:0.0239078181)60:0.0283901805)97:0.0633967462,(Ptilomera_agriodes:0.0280352053,Ptilomera_tigrina:0.0293564733)100:0.0380014486)67:0.0158628231)61:0.0067656695)92:0.0079919258,(((((((((((Asclepios_annandalei:0.0602551114,Halobates_matsumurai:0.0471376540)99:0.0258210567,Halobates_peronis:0.0497823445)97:0.0189221747,((((Asclepios_shiranui:0.0618026985,((((Halobates_germanus:0.0176223280,Halobates_sericeus:0.0315511700)100:0.0081371757,Halobates_hayanus:0.0161133539)100:0.0056923420,Halobates_calyptus:0.0257153566)98:0.0155597414,((Halobates_flaviventris:0.0218553370,(Halobates_hawaiiensis:0.0324986156,(Halobates_sobrinus:0.0360693822,Halobates_splendens:0.0279027448)97:0.0067353433)95:0.0073890824)96:0.0136971365,Halobates_whiteleggei:0.0544392399)95:0.0115137482)93:0.0090529629)95:0.0083349575,(((Halobates_micans:0.0291335128,Halobates_mjobergi:0.0813084183)96:0.0075939575,Halobates_mariannarum:0.0546574840)58:0.0069500607,Halobates_proavus:0.0492523021)39:0.0095210745)33:0.0012699764,Halobates_maculatus:0.0435532658)55:0.0137982232,(((Halobates_alluaudi:0.0682232378,Halobates_bryani:0.0417948962)72:0.0129807850,Halobates_nereis:0.0859389852)72:0.0078163030,(Halobates_poseidon:0.0721580001,(Halobates_robustus:0.0542943445,Halobates_salotae:0.0637734690)84:0.0052096633)67:0.0095601278)66:0.0087331594)54:0.0117004616)84:0.0204009300,((Eotrechus_fansipan:0.0000927757,Eotrechus_pingae:0.0037232760)100:0.0440663338,Ventidius_sushmae:0.1140999712)80:0.0176156806)84:0.0015372375,Eurygerris_dominicus:0.1346316771)87:0.0014507534,Halobates_sexualis:0.0602522224)97:0.0196793989,((((((Metrocoris_esakii:0.0197821459,(((Metrocoris_sichuanensis:0.0226428074,Metrocoris_strictus:0.0474123161)85:0.0080903641,(Metrocoris_communis:0.0402052479,Metrocoris_indicus:0.0194186400)97:0.0284569289)92:0.0053084431,(((Metrocoris_acutus:0.0103541665,Metrocoris_deceptor:0.0012763946)96:0.0016353914,Metrocoris_quynhi:0.0052420392)98:0.0033561709,(((Metrocoris_bilobatoides:0.0027466439,Metrocoris_johnpolhemi:0.0009276003)99:0.0051077319,Metrocoris_stranguloides:0.0023725890)98:0.0043675824,Metrocoris_vietnamensis:0.0159302346)87:0.0000025428)91:0.0213502071)34:0.0000023873)99:0.0383476617,((Austrobates_rivularis:0.0102348943,Metrocoris_dinendrai:0.0593381509)71:0.0071778536,Metrocoris_monticola:0.0446889489)94:0.0129909932)98:0.0099468992,Metrocoris_histrio:0.0533759626)89:0.0016878244,Eurymetropsielloides_milloti:0.0909840917)98:0.0060030850,Metrocoris_triangulatus:0.0873834929)98:0.0119884500,Metrocoris_philippinensis:0.1045875338)95:0.0110081933)37:0.0104900902,(Brachymetra_albinerva:0.0554498144,Rheumatobates_imitator:0.1373622841)34:0.0094652830)63:0.0067678171,Ventidius_usingeri:0.0634374327)95:0.0190464291,((Velia_affinis:0.1350764749,Tenagometra_lanuginea:0.1250755563)94:0.0123737864,((Limnometra_anadyomene:0.0231607581,Onychotrechus_rhexenor:0.0304773649)100:0.0433796620,((Potamometra_berezowskii:0.0040778375,(Potamometra_linnavuorii:0.0047090097,Potamometra_tibetensis:0.0194272406)100:0.0069038182)100:0.0562909406,Potamometra_montandoni:0.0814337264)99:0.0591960217)94:0.0086860483)92:0.0243108807)92:0.0087703990,(((Potamometroides_madagascariensis:0.1418229724,(Potamometropsis_ikarus:0.0343050300,Potamometropsis_sumaldei:0.0316545172)100:0.0416606671)99:0.0830293112,(Ptilomera_hemmingseni:0.0391703834,Ptilomera_kirkaldyi:0.0241327112)100:0.0543658400)39:0.0253043348,Rheumatogonus_luzonicus:0.1439876377)94:0.0314195843)94:0.0037869175)100:0.0776764552,(Mesovelia_furcata:0.1725112260,Hydrometra_gracilenta:0.3616314980)96:0.0475984173)96:0.1191006281,Ceratocombus_coleoptratus:0.4128527264,Arilus_cristatus:0.5576108312);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -43787.116155
+Robinson-Foulds distance between ML tree and consensus tree: 20
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                   +-----Amemboides_sexualis
+                                +--| (97)
+                                |  +------Eurygerris_fuscinervis
+                             +--| (50)
+                             |  +----Brachymetra_unca
+                          +--| (19)
+                          |  |                          +--Aquarius_adelaidis
+                          |  |                       +--| (99)
+                          |  |                       |  +--Aquarius_philippinensis
+                          |  |                    +--| (100)
+                          |  |                    |  +--Aquarius_lili
+                          |  |                 +--| (99)
+                          |  |                 |  |     +--Aquarius_antigone
+                          |  |                 |  |  +--| (100)
+                          |  |                 |  |  |  +--Aquarius_fabricii
+                          |  |                 |  +--| (100)
+                          |  |                 |     +--Aquarius_distanti
+                          |  |              +--| (100)
+                          |  |              |  +--Aquarius_paludum
+                          |  |           +--| (98)
+                          |  |           |  |      +--Aquarius_conformis
+                          |  |           |  |  +---| (100)
+                          |  |           |  |  |   +--Aquarius_nebularis
+                          |  |           |  +--| (100)
+                          |  |           |     +--Aquarius_elongatus
+                          |  |        +--| (70)
+                          |  |        |  |          +--Aquarius_cinereus
+                          |  |        |  |     +----| (100)
+                          |  |        |  |     |    +--Aquarius_najas
+                          |  |        |  |  +--| (91)
+                          |  |        |  |  |  +---Aquarius_ventralis
+                          |  |        |  +--| (61)
+                          |  |        |     |     +-----Andersenius_dentifer
+                          |  |        |     |  +--| (98)
+                          |  |        |     |  |  |     +-----Rhyacobates_constrictus
+                          |  |        |     |  |  |  +--| (99)
+                          |  |        |     |  |  |  |  +--Rhyacobates_zetteli
+                          |  |        |     |  |  +--| (99)
+                          |  |        |     |  |     +-----Rhyacobates_gongvo
+                          |  |        |     +--| (89)
+                          |  |        |        +---------Ventidius_longitarsus
+                          |  |     +--| (63)
+                          |  |     |  |     +--Limnoporus_canaliculatus
+                          |  |     |  |  +--| (98)
+                          |  |     |  |  |  |  +--Limnoporus_dissortis
+                          |  |     |  |  |  +--| (100)
+                          |  |     |  |  |     |     +--Limnoporus_genitalis
+                          |  |     |  |  |     |  +--| (100)
+                          |  |     |  |  |     |  |  +--Limnoporus_rufoscutellatus
+                          |  |     |  |  |     +--| (99)
+                          |  |     |  |  |        +--Limnoporus_notabilis
+                          |  |     |  +--| (100)
+                          |  |     |     +----Limnoporus_esakii
+                          |  |  +--| (61)
+                          |  |  |  |                             +--Gerris_alacris
+                          |  |  |  |                          +--| (100)
+                          |  |  |  |                          |  |     +--Gerris_comatus
+                          |  |  |  |                          |  |  +--| (89)
+                          |  |  |  |                          |  |  |  |  +--Gerris_insperatus
+                          |  |  |  |                          |  |  |  +--| (100)
+                          |  |  |  |                          |  |  |     +--Gerris_marginatus
+                          |  |  |  |                          |  +--| (100)
+                          |  |  |  |                          |     +--Gerris_incurvatus
+                          |  |  |  |                       +--| (81)
+                          |  |  |  |                       |  +--Gerris_sahlbergi
+                          |  |  |  |                    +--| (94)
+                          |  |  |  |                    |  +----Gerris_swakopensis
+                          |  |  |  |                 +--| (98)
+                          |  |  |  |                 |  |        +--Gerris_brasili
+                          |  |  |  |                 |  |     +--| (100)
+                          |  |  |  |                 |  |     |  +--Gerris_gibbifer
+                          |  |  |  |                 |  |  +--| (100)
+                          |  |  |  |                 |  |  |  +--Gerris_maculatus
+                          |  |  |  |                 |  +--| (99)
+                          |  |  |  |                 |     +--Gerris_lacustris
+                          |  |  |  |              +--| (97)
+                          |  |  |  |              |  |  +--Gerris_costae
+                          |  |  |  |              |  +--| (98)
+                          |  |  |  |              |     +--Gerris_thoracicus
+                          |  |  |  |           +--| (89)
+                          |  |  |  |           |  |  +---Gerris_argenticollis
+                          |  |  |  |           |  +--| (91)
+                          |  |  |  |           |     +--Gerris_latiabdominis
+                          |  |  |  |        +--| (91)
+                          |  |  |  |        |  |  +--Gerris_argentatus
+                          |  |  |  |        |  +--| (100)
+                          |  |  |  |        |     |        +--Gerris_babai
+                          |  |  |  |        |     |     +--| (94)
+                          |  |  |  |        |     |     |  +--Gerris_caucasicus
+                          |  |  |  |        |     |  +--| (92)
+                          |  |  |  |        |     |  |  +--Gerris_odontogaster
+                          |  |  |  |        |     +--| (100)
+                          |  |  |  |        |        +--Gerris_buenoi
+                          |  |  |  |     +--| (100)
+                          |  |  |  |     |  +----Gerris_nepalensis
+                          |  |  |  |  +--| (99)
+                          |  |  |  |  |  |        +--Gerris_gillettei
+                          |  |  |  |  |  |     +--| (100)
+                          |  |  |  |  |  |     |  +--Gerris_pingreensis
+                          |  |  |  |  |  |  +--| (100)
+                          |  |  |  |  |  |  |  +--Gerris_incognitus
+                          |  |  |  |  |  +--| (100)
+                          |  |  |  |  |     +--Gerris_sphagnetorum
+                          |  |  |  +--| (99)
+                          |  |  |     |      +--Gerris_asper
+                          |  |  |     |  +---| (100)
+                          |  |  |     |  |   +--Gerris_lateralis
+                          |  |  |     +--| (97)
+                          |  |  |        |     +--Gerris_gracilicornis
+                          |  |  |        |  +--| (100)
+                          |  |  |        |  |  +--Gerris_yezoensis
+                          |  |  |        +--| (100)
+                          |  |  |           +--Gerris_insularis
+                          |  +--| (58)
+                          |     |                        +--Aquarius_amplus
+                          |     |                     +--| (91)
+                          |     |                     |  +--Aquarius_nyctalis
+                          |     |                  +--| (92)
+                          |     |                  |  +--Aquarius_remigis
+                          |     |              +---| (100)
+                          |     |              |   +--Aquarius_remigoides
+                          |     |           +--| (100)
+                          |     |           |  +----Chimarrhometra_orientalis
+                          |     |        +--| (71)
+                          |     |        |  +---------Tachygerris_celocis
+                          |     |     +--| (54)
+                          |     |     |  |  +---------Ptilomera_himalayensis
+                          |     |     |  +--| (74)
+                          |     |     |     |  +-----Ventidius_aquarius
+                          |     |     |     +--| (99)
+                          |     |     |        |  +--Ventidius_karen
+                          |     |     |        +--| (100)
+                          |     |     |           +---Ventidius_pulai
+                          |     |  +--| (61)
+                          |     |  |  |  +-------Aquarius_chilensis
+                          |     |  |  +--| (71)
+                          |     |  |     +--------Eotrechus_petraeus
+                          |     +--| (53)
+                          |        +------------Potamobates_sumaco
+                       +--| (37)
+                       |  |                    +-----Cylindrostethus_costalis
+                       |  |                 +--| (40)
+                       |  |                 |  |  +--------Cylindrostethus_palmaris
+                       |  |                 |  +--| (71)
+                       |  |                 |     +-----------Eurymetra_natalensis
+                       |  |              +--| (89)
+                       |  |              |  |  +----Cylindrostethus_productus
+                       |  |              |  +--| (86)
+                       |  |              |     +--------Potamobates_williamsi
+                       |  |           +--| (59)
+                       |  |           |  |         +--Eotrechus_pumat
+                       |  |           |  +---------| (98)
+                       |  |           |            +--Eotrechus_vietnamensis
+                       |  |        +--| (51)
+                       |  |        |  |          +--------Rhagadotarsus_kraepelini
+                       |  |        |  +----------| (99)
+                       |  |        |             +------------Rhagadotarsus_anomalus
+                       |  |     +--| (52)
+                       |  |     |  |        +--Amemboa_brevifasciata
+                       |  |     |  |  +-----| (100)
+                       |  |     |  |  |     |  +--Amemboa_intermedia
+                       |  |     |  |  |     +--| (80)
+                       |  |     |  |  |        +--Amemboa_kumari
+                       |  |     |  +--| (99)
+                       |  |     |     +------Amemboides_vasarhelyii
+                       |  |  +--| (43)
+                       |  |  |  +-----------Gigantometra_gigas
+                       |  +--| (4)
+                       |     |                                +--Limnogonus_aduncus
+                       |     |                             +--| (98)
+                       |     |                             |  +--Limnogonus_ignotus
+                       |     |                          +--| (98)
+                       |     |                          |  |  +--Limnogonus_profugus
+                       |     |                          |  +--| (100)
+                       |     |                          |     +--Limnogonus_recens
+                       |     |                       +--| (88)
+                       |     |                       |  +--Limnogonus_nitidus
+                       |     |                    +--| (30)
+                       |     |                    |  |     +--Limnogonus_capensis
+                       |     |                    |  |  +--| (94)
+                       |     |                    |  |  |  |  +--Limnogonus_nigrescens
+                       |     |                    |  |  |  +--| (95)
+                       |     |                    |  |  |     +--Limnogonus_poissoni
+                       |     |                    |  +--| (69)
+                       |     |                    |     +--Limnogonus_hypoleucus
+                       |     |                 +--| (39)
+                       |     |                 |  |      +--Limnogonus_cereiventris
+                       |     |                 |  |  +---| (99)
+                       |     |                 |  |  |   +----Limnogonus_franciscanus
+                       |     |                 |  +--| (89)
+                       |     |                 |     +--Limnogonus_pectoralis
+                       |     |              +--| (73)
+                       |     |              |  +----------Esakia_johorensis
+                       |     |           +--| (95)
+                       |     |           |  |     +-------Limnogonus_fossarum
+                       |     |           |  |  +--| (89)
+                       |     |           |  |  |  |   +--Limnogonus_hungerfordi
+                       |     |           |  |  |  +---| (100)
+                       |     |           |  |  |      +--Limnogonus_luctuosus
+                       |     |           |  +--| (82)
+                       |     |           |     |  +--Limnogonus_intermedius
+                       |     |           |     +--| (98)
+                       |     |           |        +--Limnogonus_windi
+                       |     |        +--| (86)
+                       |     |        |  |      +--Neogerris_boninensis
+                       |     |        |  +------| (100)
+                       |     |        |         +--Neogerris_parvulus
+                       |     |     +--| (69)
+                       |     |     |  |                  +--Limnometra_borneensis
+                       |     |     |  |               +--| (100)
+                       |     |     |  |               |  +--Limnometra_pseudoinsularis
+                       |     |     |  |            +--| (91)
+                       |     |     |  |            |  +--Limnometra_cursitans
+                       |     |     |  |         +--| (91)
+                       |     |     |  |         |  +--Limnometra_pulchra
+                       |     |     |  |      +--| (77)
+                       |     |     |  |      |  +--Limnometra_palauana
+                       |     |     |  |   +--| (100)
+                       |     |     |  |   |  |  +--Limnometra_femorata
+                       |     |     |  |   |  +--| (83)
+                       |     |     |  |   |     +---Limnometra_nigripennis
+                       |     |     |  +---| (99)
+                       |     |     |      |  +--Limnometra_lipovskyi
+                       |     |     |      +--| (92)
+                       |     |     |         |              +--Tenagogerris_euphrosyne
+                       |     |     |         |           +--| (100)
+                       |     |     |         |           |  +--Tenagogerris_pallidus
+                       |     |     |         |        +--| (98)
+                       |     |     |         |        |  +---Tenagogerris_femoratus
+                       |     |     |         |     +--| (100)
+                       |     |     |         |     |  +--Tenagogonus_australiensis
+                       |     |     |         |  +--| (90)
+                       |     |     |         |  |  +-----Tenagogonus_fijiensis
+                       |     |     |         +--| (98)
+                       |     |     |            |  +----Tenagogonus_madagascariensis
+                       |     |     |            +--| (92)
+                       |     |     |               +-----Tenagogonus_zambezinus
+                       |     |  +--| (82)
+                       |     |  |  +-----Limnometra_ciliata
+                       |     +--| (61)
+                       |        |             +--Limnometra_fluviorum
+                       |        |        +----| (97)
+                       |        |        |    |     +------Neogerris_hesione
+                       |        |        |    |  +--| (100)
+                       |        |        |    |  |  +--Neogerris_lubricus
+                       |        |        |    +--| (100)
+                       |        |        |       +-----------Neogerris_visendus
+                       |        |  +-----| (97)
+                       |        |  |     |  +--Limnometra_matsudai
+                       |        |  |     +--| (60)
+                       |        |  |        +--Tenagogonus_bergrothi
+                       |        +--| (67)
+                       |           |   +--Ptilomera_agriodes
+                       |           +---| (100)
+                       |               +--Ptilomera_tigrina
+                    +--| (92)
+                    |  |        +--------Eurygerris_flavolineatus
+                    |  |     +--| (89)
+                    |  |     |  +---Onychotrechus_esakii
+                    |  |  +--| (83)
+                    |  |  |  |              +--------------Hynesionella_capensis
+                    |  |  |  |           +--| (96)
+                    |  |  |  |           |  +-------Thetibates_serena
+                    |  |  |  |        +--| (91)
+                    |  |  |  |        |  |    +----Rheumatometra_dimorpha
+                    |  |  |  |        |  +----| (100)
+                    |  |  |  |        |       +-----Rheumatometra_philarete
+                    |  |  |  |     +--| (72)
+                    |  |  |  |     |  |     +---Ciliometra_setosa
+                    |  |  |  |     |  |  +--| (100)
+                    |  |  |  |     |  |  |  +-----Ciliometra_waigeo
+                    |  |  |  |     |  +--| (96)
+                    |  |  |  |     |     +-------Iobates_affinis
+                    |  |  |  |  +--| (92)
+                    |  |  |  |  |  +---------------Rheumatometroides_insularis
+                    |  |  |  +--| (64)
+                    |  |  |     |           +----Metrobates_hesperius
+                    |  |  |     |        +--| (89)
+                    |  |  |     |        |  +-------Metrobates_amblydonti
+                    |  |  |     |     +--| (87)
+                    |  |  |     |     |  +--------Telmatometra_whitei
+                    |  |  |     |  +--| (89)
+                    |  |  |     |  |  |            +-----Trepobates_subnitidus
+                    |  |  |     |  |  |     +------| (100)
+                    |  |  |     |  |  |     |      +--Trepobates_panamensis
+                    |  |  |     |  |  |  +--| (94)
+                    |  |  |     |  |  |  |  +----------Ovatametra_obesa
+                    |  |  |     |  |  +--| (71)
+                    |  |  |     |  |     +-------Rheumatobates_crassifemur
+                    |  |  |     +--| (96)
+                    |  |  |        +---------Rheumatobates_rileyi
+                    |  +--| (44)
+                    |     |      +--Tachygerris_adamsoni
+                    |     |   +--| (100)
+                    |     |   |  +--Tachygerris_quadrilineatus
+                    |     +---| (99)
+                    |         +------Tachygerris_opacus
+            +-------| (100)
+            |       |                                +-----Asclepios_annandalei
+            |       |                             +--| (99)
+            |       |                             |  +----Halobates_matsumurai
+            |       |                          +--| (97)
+            |       |                          |  +----Halobates_peronis
+            |       |                       +--| (84)
+            |       |                       |  |           +-----Asclepios_shiranui
+            |       |                       |  |        +--| (95)
+            |       |                       |  |        |  |           +--Halobates_germanus
+            |       |                       |  |        |  |        +--| (100)
+            |       |                       |  |        |  |        |  +--Halobates_sericeus
+            |       |                       |  |        |  |     +--| (100)
+            |       |                       |  |        |  |     |  +--Halobates_hayanus
+            |       |                       |  |        |  |  +--| (98)
+            |       |                       |  |        |  |  |  +--Halobates_calyptus
+            |       |                       |  |        |  +--| (93)
+            |       |                       |  |        |     |     +--Halobates_flaviventris
+            |       |                       |  |        |     |  +--| (96)
+            |       |                       |  |        |     |  |  |  +--Halobates_hawaiiensis
+            |       |                       |  |        |     |  |  +--| (95)
+            |       |                       |  |        |     |  |     |  +--Halobates_sobrinus
+            |       |                       |  |        |     |  |     +--| (97)
+            |       |                       |  |        |     |  |        +--Halobates_splendens
+            |       |                       |  |        |     +--| (95)
+            |       |                       |  |        |        +----Halobates_whiteleggei
+            |       |                       |  |     +--| (33)
+            |       |                       |  |     |  |        +--Halobates_micans
+            |       |                       |  |     |  |     +--| (96)
+            |       |                       |  |     |  |     |  +-------Halobates_mjobergi
+            |       |                       |  |     |  |  +--| (58)
+            |       |                       |  |     |  |  |  +----Halobates_mariannarum
+            |       |                       |  |     |  +--| (39)
+            |       |                       |  |     |     +----Halobates_proavus
+            |       |                       |  |  +--| (55)
+            |       |                       |  |  |  +---Halobates_maculatus
+            |       |                       |  +--| (54)
+            |       |                       |     |        +------Halobates_alluaudi
+            |       |                       |     |     +--| (72)
+            |       |                       |     |     |  +---Halobates_bryani
+            |       |                       |     |  +--| (72)
+            |       |                       |     |  |  +--------Halobates_nereis
+            |       |                       |     +--| (66)
+            |       |                       |        |  +------Halobates_poseidon
+            |       |                       |        +--| (67)
+            |       |                       |           |  +----Halobates_robustus
+            |       |                       |           +--| (84)
+            |       |                       |              +-----Halobates_salotae
+            |       |                    +--| (84)
+            |       |                    |  |      +--Eotrechus_fansipan
+            |       |                    |  |  +---| (100)
+            |       |                    |  |  |   +--Eotrechus_pingae
+            |       |                    |  +--| (80)
+            |       |                    |     +-----------Ventidius_sushmae
+            |       |                 +--| (87)
+            |       |                 |  +-------------Eurygerris_dominicus
+            |       |              +--| (97)
+            |       |              |  +-----Halobates_sexualis
+            |       |           +--| (59)
+            |       |           |  |                        +--Metrocoris_esakii
+            |       |           |  |                     +--| (38)
+            |       |           |  |                     |  |     +--Metrocoris_sichuanensis
+            |       |           |  |                     |  |  +--| (85)
+            |       |           |  |                     |  |  |  +----Metrocoris_strictus
+            |       |           |  |                     |  +--| (92)
+            |       |           |  |                     |     |  +---Metrocoris_communis
+            |       |           |  |                     |     +--| (97)
+            |       |           |  |                     |        +--Metrocoris_indicus
+            |       |           |  |                 +---| (99)
+            |       |           |  |                 |   |        +--Metrocoris_acutus
+            |       |           |  |                 |   |     +--| (96)
+            |       |           |  |                 |   |     |  +--Metrocoris_deceptor
+            |       |           |  |                 |   |  +--| (98)
+            |       |           |  |                 |   |  |  +--Metrocoris_quynhi
+            |       |           |  |                 |   +--| (91)
+            |       |           |  |                 |      |        +--Metrocoris_bilobatoides
+            |       |           |  |                 |      |     +--| (99)
+            |       |           |  |                 |      |     |  +--Metrocoris_johnpolhemi
+            |       |           |  |                 |      |  +--| (98)
+            |       |           |  |                 |      |  |  +--Metrocoris_stranguloides
+            |       |           |  |                 |      +--| (87)
+            |       |           |  |                 |         +--Metrocoris_vietnamensis
+            |       |           |  |              +--| (98)
+            |       |           |  |              |  |     +--Austrobates_rivularis
+            |       |           |  |              |  |  +--| (71)
+            |       |           |  |              |  |  |  +----Metrocoris_dinendrai
+            |       |           |  |              |  +--| (94)
+            |       |           |  |              |     +---Metrocoris_monticola
+            |       |           |  |           +--| (89)
+            |       |           |  |           |  +----Metrocoris_histrio
+            |       |           |  |        +--| (98)
+            |       |           |  |        |  +--------Eurymetropsielloides_milloti
+            |       |           |  |     +--| (98)
+            |       |           |  |     |  +--------Metrocoris_triangulatus
+            |       |           |  |  +--| (95)
+            |       |           |  |  |  +----------Metrocoris_philippinensis
+            |       |           |  +--| (62)
+            |       |           |     +--------------Rheumatobates_imitator
+            |       |        +--| (63)
+            |       |        |  +-----Brachymetra_albinerva
+            |       |     +--| (95)
+            |       |     |  +-----Ventidius_usingeri
+            |       |  +--| (92)
+            |       |  |  |     +-------------Velia_affinis
+            |       |  |  |  +--| (94)
+            |       |  |  |  |  +------------Tenagometra_lanuginea
+            |       |  |  +--| (92)
+            |       |  |     |      +--Limnometra_anadyomene
+            |       |  |     |  +---| (100)
+            |       |  |     |  |   +--Onychotrechus_rhexenor
+            |       |  |     +--| (94)
+            |       |  |        |          +--Potamometra_berezowskii
+            |       |  |        |     +----| (100)
+            |       |  |        |     |    |  +--Potamometra_linnavuorii
+            |       |  |        |     |    +--| (100)
+            |       |  |        |     |       +--Potamometra_tibetensis
+            |       |  |        +-----| (99)
+            |       |  |              +--------Potamometra_montandoni
+            |       +--| (94)
+            |          |           +-------------Potamometroides_madagascariensis
+            |          |  +--------| (99)
+            |          |  |        |    +--Potamometropsis_ikarus
+            |          |  |        +----| (100)
+            |          |  |             +--Potamometropsis_sumaldei
+            |          +--| (94)
+            |             |        +--Ptilomera_hemmingseni
+            |             |  +-----| (100)
+            |             |  |     +--Ptilomera_kirkaldyi
+            |             +--| (59)
+            |                +--------------Rheumatogonus_luzonicus
++-----------| (96)
+|           |   +-----------------Mesovelia_furcata
+|           +---| (96)
+|               +-------------------------------------Hydrometra_gracilenta
+|
++------------------------------------------Ceratocombus_coleoptratus
+|
++-----------------------------------------------------------Arilus_cristatus
+
+
+Consensus tree in newick format: 
+
+((((((((Amemboides_sexualis:0.0634297382,Eurygerris_fuscinervis:0.0727702677)97:0.0095718620,Brachymetra_unca:0.0537777852)50:0.0179156833,(((((((((Aquarius_adelaidis:0.0052142253,Aquarius_philippinensis:0.0063797268)99:0.0055811572,Aquarius_lili:0.0044342457)100:0.0314890222,((Aquarius_antigone:0.0051088074,Aquarius_fabricii:0.0060063406)100:0.0126110420,Aquarius_distanti:0.0155946535)100:0.0046603734)99:0.0092365930,Aquarius_paludum:0.0318822550)100:0.0154526664,((Aquarius_conformis:0.0046833171,Aquarius_nebularis:0.0000020349)100:0.0428870087,Aquarius_elongatus:0.0345363042)100:0.0083343038)98:0.0128092262,(((Aquarius_cinereus:0.0000023567,Aquarius_najas:0.0087503989)100:0.0478703768,Aquarius_ventralis:0.0390753979)91:0.0048831976,((Andersenius_dentifer:0.0591271676,((Rhyacobates_constrictus:0.0613393413,Rhyacobates_zetteli:0.0280023179)99:0.0180661542,Rhyacobates_gongvo:0.0635562973)99:0.0156117133)98:0.0136945091,Ventidius_longitarsus:0.0979419737)89:0.0173496102)61:0.0050133871)70:0.0047150764,((Limnoporus_canaliculatus:0.0355085969,(Limnoporus_dissortis:0.0025688008,((Limnoporus_genitalis:0.0005716387,Limnoporus_rufoscutellatus:0.0032360861)100:0.0029925829,Limnoporus_notabilis:0.0039566397)99:0.0011614289)100:0.0126889305)98:0.0108155771,Limnoporus_esakii:0.0522208915)100:0.0284538065)63:0.0070791649,((((((((((Gerris_alacris:0.0091758150,((Gerris_comatus:0.0021102872,(Gerris_insperatus:0.0000026492,Gerris_marginatus:0.0255850056)100:0.0015050591)89:0.0000025420,Gerris_incurvatus:0.0041638680)100:0.0055236454)100:0.0241286565,Gerris_sahlbergi:0.0209733342)81:0.0001545349,Gerris_swakopensis:0.0471030177)94:0.0037623253,(((Gerris_brasili:0.0125701857,Gerris_gibbifer:0.0092413113)100:0.0045030529,Gerris_maculatus:0.0183676313)100:0.0155621015,Gerris_lacustris:0.0240379255)99:0.0059133899)98:0.0043287820,(Gerris_costae:0.0224188641,Gerris_thoracicus:0.0251316873)98:0.0037640016)97:0.0050220070,(Gerris_argenticollis:0.0398046744,Gerris_latiabdominis:0.0149535124)91:0.0059592834)89:0.0026047440,(Gerris_argentatus:0.0240860342,(((Gerris_babai:0.0103533455,Gerris_caucasicus:0.0041848178)94:0.0000024041,Gerris_odontogaster:0.0032795980)92:0.0037650636,Gerris_buenoi:0.0103203594)100:0.0149394307)100:0.0099461280)91:0.0045431685,Gerris_nepalensis:0.0490954074)100:0.0084978871,(((Gerris_gillettei:0.0031685356,Gerris_pingreensis:0.0044731842)100:0.0225619822,Gerris_incognitus:0.0166207800)100:0.0126302077,Gerris_sphagnetorum:0.0208415825)100:0.0098339579)99:0.0097561980,((Gerris_asper:0.0008224479,Gerris_lateralis:0.0012669005)100:0.0435266060,((Gerris_gracilicornis:0.0154681353,Gerris_yezoensis:0.0019226298)100:0.0170720385,Gerris_insularis:0.0201649800)100:0.0257036794)97:0.0082156959)99:0.0135464800)61:0.0033395958,((((((((Aquarius_amplus:0.0091839917,Aquarius_nyctalis:0.0000020008)91:0.0044703541,Aquarius_remigis:0.0024940875)92:0.0024672536,Aquarius_remigoides:0.0016590162)100:0.0428738972,Chimarrhometra_orientalis:0.0513093444)100:0.0187832522,Tachygerris_celocis:0.1013393946)71:0.0064518968,(Ptilomera_himalayensis:0.1020432721,(Ventidius_aquarius:0.0608277525,(Ventidius_karen:0.0248427816,Ventidius_pulai:0.0378964875)100:0.0302624765)99:0.0060649462)74:0.0172307737)54:0.0017205663,(Aquarius_chilensis:0.0781189351,Eotrechus_petraeus:0.0869962387)71:0.0108567271)61:0.0017228599,Potamobates_sumaco:0.1234829982)53:0.0042957084)58:0.0136525574)19:0.0000021113,(((((((Cylindrostethus_costalis:0.0567360465,(Cylindrostethus_palmaris:0.0863903093,Eurymetra_natalensis:0.1133097633)71:0.0000024771)40:0.0000024857,(Cylindrostethus_productus:0.0524862882,Potamobates_williamsi:0.0897549272)86:0.0114716715)89:0.0039281825,(Eotrechus_pumat:0.0218521275,Eotrechus_vietnamensis:0.0032788369)98:0.1018821663)59:0.0093322697,(Rhagadotarsus_kraepelini:0.0928515969,Rhagadotarsus_anomalus:0.1289412298)99:0.1030914174)51:0.0021196411,((Amemboa_brevifasciata:0.0083336968,(Amemboa_intermedia:0.0022302604,Amemboa_kumari:0.0035784210)80:0.0028773390)100:0.0619394878,Amemboides_vasarhelyii:0.0697736182)99:0.0173694970)52:0.0055169373,Gigantometra_gigas:0.1162760351)43:0.0081613456,(((((((((((Limnogonus_aduncus:0.0234698496,Limnogonus_ignotus:0.0115074476)98:0.0042749633,(Limnogonus_profugus:0.0324433113,Limnogonus_recens:0.0112838851)100:0.0047566339)98:0.0145280809,Limnogonus_nitidus:0.0197007906)88:0.0221440863,((Limnogonus_capensis:0.0111136468,(Limnogonus_nigrescens:0.0115611976,Limnogonus_poissoni:0.0250054921)95:0.0087078547)94:0.0067093261,Limnogonus_hypoleucus:0.0180922074)69:0.0043151368)30:0.0000024952,((Limnogonus_cereiventris:0.0011077885,Limnogonus_franciscanus:0.0532704850)99:0.0404952411,Limnogonus_pectoralis:0.0036685457)89:0.0117745628)39:0.0008026817,Esakia_johorensis:0.1039904925)73:0.0113253075,((Limnogonus_fossarum:0.0750614013,(Limnogonus_hungerfordi:0.0042956677,Limnogonus_luctuosus:0.0000022391)100:0.0436576398)89:0.0021535551,(Limnogonus_intermedius:0.0086517529,Limnogonus_windi:0.0226256422)98:0.0087508680)82:0.0120430356)95:0.0113370507,(Neogerris_boninensis:0.0000024556,Neogerris_parvulus:0.0169880899)100:0.0687793679)86:0.0077454553,((((((Limnometra_borneensis:0.0101539525,Limnometra_pseudoinsularis:0.0247344981)100:0.0108508365,Limnometra_cursitans:0.0147513823)91:0.0051233495,Limnometra_pulchra:0.0245728606)91:0.0224661324,Limnometra_palauana:0.0286718139)77:0.0030239912,(Limnometra_femorata:0.0084132727,Limnometra_nigripennis:0.0431497595)83:0.0092340505)100:0.0153006295,(Limnometra_lipovskyi:0.0359705780,(((((Tenagogerris_euphrosyne:0.0020428563,Tenagogerris_pallidus:0.0000029350)100:0.0048074815,Tenagogerris_femoratus:0.0387398256)98:0.0039426640,Tenagogonus_australiensis:0.0104696611)100:0.0059334367,Tenagogonus_fijiensis:0.0565749146)90:0.0028598396,(Tenagogonus_madagascariensis:0.0515364015,Tenagogonus_zambezinus:0.0585816376)92:0.0321228498)98:0.0055141583)92:0.0016035938)99:0.0426923172)69:0.0031882387,Limnometra_ciliata:0.0621572755)82:0.0064470960,(((Limnometra_fluviorum:0.0147139430,((Neogerris_hesione:0.0725704007,Neogerris_lubricus:0.0167863362)100:0.0339784450,Neogerris_visendus:0.1210887272)100:0.0340590396)97:0.0559549444,(Limnometra_matsudai:0.0326432920,Tenagogonus_bergrothi:0.0204184336)60:0.0247815469)97:0.0630962932,(Ptilomera_agriodes:0.0278995191,Ptilomera_tigrina:0.0295595549)100:0.0379756021)67:0.0153144231)61:0.0080522112)4:0.0045479967)37:0.0028777318,(((Eurygerris_flavolineatus:0.0922934354,Onychotrechus_esakii:0.0406588352)89:0.0115815689,(((((Hynesionella_capensis:0.1497712376,Thetibates_serena:0.0754022176)96:0.0191626723,(Rheumatometra_dimorpha:0.0493008263,Rheumatometra_philarete:0.0572929711)100:0.0553908549)91:0.0126650337,((Ciliometra_setosa:0.0443568065,Ciliometra_waigeo:0.0634825943)100:0.0176531427,Iobates_affinis:0.0822051607)96:0.0192953363)72:0.0078536898,Rheumatometroides_insularis:0.1563739584)92:0.0111330974,((((Metrobates_hesperius:0.0531313246,Metrobates_amblydonti:0.0810146874)89:0.0371665709,Telmatometra_whitei:0.0933728067)87:0.0289825478,(((Trepobates_subnitidus:0.0618557880,Trepobates_panamensis:0.0181925338)100:0.0707206837,Ovatametra_obesa:0.1037112775)94:0.0192174478,Rheumatobates_crassifemur:0.0803423966)71:0.0216873754)89:0.0165740487,Rheumatobates_rileyi:0.0968441401)96:0.0097219162)64:0.0034036150)83:0.0099589705,((Tachygerris_adamsoni:0.0356600987,Tachygerris_quadrilineatus:0.0239444241)100:0.0353826756,Tachygerris_opacus:0.0692355723)99:0.0458213901)44:0.0024568601)92:0.0075681355,(((((((((((Asclepios_annandalei:0.0596179658,Halobates_matsumurai:0.0471088283)99:0.0259395293,Halobates_peronis:0.0496125682)97:0.0191766266,((((Asclepios_shiranui:0.0616566472,((((Halobates_germanus:0.0176950065,Halobates_sericeus:0.0314714204)100:0.0081033357,Halobates_hayanus:0.0161237605)100:0.0057038104,Halobates_calyptus:0.0257519310)98:0.0155016252,((Halobates_flaviventris:0.0218479974,(Halobates_hawaiiensis:0.0322762635,(Halobates_sobrinus:0.0360851992,Halobates_splendens:0.0278693291)97:0.0067106982)95:0.0073994601)96:0.0135434224,Halobates_whiteleggei:0.0543950945)95:0.0115649668)93:0.0094594365)95:0.0079497706,(((Halobates_micans:0.0292298488,Halobates_mjobergi:0.0811998218)96:0.0081283230,Halobates_mariannarum:0.0549237374)58:0.0063647089,Halobates_proavus:0.0493339233)39:0.0096812542)33:0.0009119465,Halobates_maculatus:0.0438697357)55:0.0143584162,(((Halobates_alluaudi:0.0680690867,Halobates_bryani:0.0419390983)72:0.0129186071,Halobates_nereis:0.0857164183)72:0.0077499308,(Halobates_poseidon:0.0722907987,(Halobates_robustus:0.0544250131,Halobates_salotae:0.0639550682)84:0.0045272013)67:0.0097179089)66:0.0087478020)54:0.0113578047)84:0.0194909727,((Eotrechus_fansipan:0.0002614890,Eotrechus_pingae:0.0035603485)100:0.0438602611,Ventidius_sushmae:0.1144201061)80:0.0186485000)84:0.0023258245,Eurygerris_dominicus:0.1352632132)87:0.0019723911,Halobates_sexualis:0.0602407948)97:0.0192134007,((((((((Metrocoris_esakii:0.0199170412,((Metrocoris_sichuanensis:0.0225003195,Metrocoris_strictus:0.0476863091)85:0.0085464749,(Metrocoris_communis:0.0401971633,Metrocoris_indicus:0.0194090044)97:0.0282714208)92:0.0042387726)38:0.0011366935,(((Metrocoris_acutus:0.0103584205,Metrocoris_deceptor:0.0012757846)96:0.0016372823,Metrocoris_quynhi:0.0052419630)98:0.0033541530,(((Metrocoris_bilobatoides:0.0027410264,Metrocoris_johnpolhemi:0.0009332890)99:0.0051075534,Metrocoris_stranguloides:0.0023712442)98:0.0043689697,Metrocoris_vietnamensis:0.0159430355)87:0.0000027187)91:0.0214019822)99:0.0382864092,((Austrobates_rivularis:0.0000027895,Metrocoris_dinendrai:0.0481739654)71:0.0191160337,Metrocoris_monticola:0.0447138023)94:0.0124460575)98:0.0095139141,Metrocoris_histrio:0.0533608582)89:0.0024006335,Eurymetropsielloides_milloti:0.0897056976)98:0.0057018934,Metrocoris_triangulatus:0.0877581470)98:0.0113245354,Metrocoris_philippinensis:0.1042432712)95:0.0039308507,Rheumatobates_imitator:0.1457828170)62:0.0069669269)59:0.0149590190,Brachymetra_albinerva:0.0631662722)63:0.0010266472,Ventidius_usingeri:0.0640495917)95:0.0176395019,((Velia_affinis:0.1318658176,Tenagometra_lanuginea:0.1258642065)94:0.0139981966,((Limnometra_anadyomene:0.0228124259,Onychotrechus_rhexenor:0.0305007291)100:0.0380595945,((Potamometra_berezowskii:0.0041160347,(Potamometra_linnavuorii:0.0047267215,Potamometra_tibetensis:0.0195299689)100:0.0069242101)100:0.0545227531,Potamometra_montandoni:0.0843307898)99:0.0642156791)94:0.0111460122)92:0.0263080341)92:0.0080234383,((Potamometroides_madagascariensis:0.1316430665,(Potamometropsis_ikarus:0.0340179665,Potamometropsis_sumaldei:0.0320034869)100:0.0524887374)99:0.0863372071,((Ptilomera_hemmingseni:0.0363730887,Ptilomera_kirkaldyi:0.0280437284)100:0.0574092294,Rheumatogonus_luzonicus:0.1408728115)59:0.0149748759)94:0.0307246981)94:0.0068410956)100:0.0755058405,(Mesovelia_furcata:0.1723983006,Hydrometra_gracilenta:0.3594435773)96:0.0457138788)96:0.1192563175,Ceratocombus_coleoptratus:0.4101577973,Arilus_cristatus:0.5618192063);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 19:59:33 2026
+Total CPU time used: 3892.774402 seconds (1h:4m:52s)
+Total wall-clock time used: 3964.234051 seconds (1h:6m:4s)
+

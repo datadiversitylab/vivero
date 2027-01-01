@@ -1,0 +1,230 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 20 taxa with 3 partitions and 2576 total sites (49.9088% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	6	1222	40	5	1124	1124	18S.fasta
+   2	DNA	10	649	484	401	168	168	COI.fasta
+   3	DNA	17	705	434	375	260	260	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2:18S.fasta,TIM+F+I+G4:COI.fasta,TIM3+F+I+R3:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2              -2209.531    4427.063 + 3.04e-314    4427.095 + 3.23e-314    4447.496 + 1.48e-323
+   2  TIM+F+I+G4        -5964.668   11947.336 + 3.04e-314   11947.618 + 3.23e-314   11987.615 + 1.48e-323
+   3  TIM3+F+I+R3       -6408.096   12840.191 + 3.04e-314   12840.642 + 3.23e-314   12894.890 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F         0.0445  TIM2{2.68536,3.5452,8.59706}+F{0.267904,0.207322,0.266406,0.258368}
+   2  TIM+F+I+G4     1.7170  TIM{20.1213,7.37746,10.0059}+F{0.256569,0.187239,0.175367,0.380825}+I{0.190131}+G4{1.18911}
+   3  TIM3+F+I+R3    1.9961  TIM3{0.571266,1.15948,2.95135}+F{0.312345,0.17511,0.24993,0.262615}+I{0.251435}+R3{0.426154,0.191709,0.230705,1.18621,0.0917055,7.02944}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -14536.3186 (s.e. 286.8707)
+Unconstrained log-likelihood (without tree): -9922.3212
+Number of free parameters (#branches + #model parameters): 64
+Akaike information criterion (AIC) score: 29200.6372
+Corrected Akaike information criterion (AICc) score: 29203.9506
+Bayesian information criterion (BIC) score: 29575.2928
+
+Marginal log-likelihood of the tree: -16582.2682
+Marginal Akaike information criterion (mAIC) score: 33292.5365
+
+Total tree length (sum of branch lengths): 4.5071
+Sum of internal branch lengths: 1.7803 (39.5008% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0004) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Gallus_gallus' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                                    +**Bathochordaeus_charon
+                                                 +--| (77)
+                                                 |  |  +--Megalocercus_huxleyi
+                                                 |  +**| (19)
+                                                 |     |     +--Oikopleura_labradoriensis
+                                                 |     |  +--| (90)
+                                                 |     |  |  |  +---Folia_mediterranea
+                                                 |     |  |  +--| (100)
+                                                 |     |  |     |  +--Oikopleura_gorskyi
+                                                 |     |  |     +--| (93)
+                                                 |     |  |        +--Oikopleura_parva
+                                                 |     +--| (85)
+                                                 |        |     +----Oikopleura_albicans
+                                                 |        |  +--| (80)
+                                                 |        |  |  +--Oikopleura_cophocerca
+                                                 |        +--| (59)
+                                                 |           +------Stegosoma_magnum
+                                              +--| (63)
+                                              |  +---Folia_gracilis
+                                           +--| (63)
+                                           |  +-----Oikopleura_villafrancae
+                                   +-------| (99)
+                                   |       +--------Oikopleura_dioica
+                               +---| (82)
+                               |   |       +--------Oikopleura_longicauda
+                               |   |    +--| (87)
+                               |   |    |  +----------Oikopleura_fusiformis
+                               |   +----| (96)
+                               |        +------Megalocercus_abyssorum
+     +-------------------------| (100)
+     |                         +-------------Mesoikopleura_haranti
++----| (73)
+|    |                                    +-------Fritillaria_borealis
+|    +------------------------------------| (100)
+|                                         +--------Kowalevskia_oceanica
+|
++------------------------------Gallus_gallus
+|
++--------------------Oikopleura_intermedia
+
+Tree in newick format:
+
+((((((((Bathochordaeus_charon:0.0000010024,(Megalocercus_huxleyi:0.0368521548,((Oikopleura_labradoriensis:0.0074530614,(Folia_mediterranea:0.0747727579,(Oikopleura_gorskyi:0.0071555010,Oikopleura_parva:0.0225062796)93:0.0197075840)100:0.0644029139)90:0.0186700385,((Oikopleura_albicans:0.0930992281,Oikopleura_cophocerca:0.0345775492)80:0.0287800762,Stegosoma_magnum:0.1359283920)59:0.0131859135)85:0.0521911333)19:0.0000024601)77:0.0202055561,Folia_gracilis:0.0722048079)63:0.0152029107,Oikopleura_villafrancae:0.1105242889)63:0.0201190467,Oikopleura_dioica:0.1673242132)99:0.1498431291,((Oikopleura_longicauda:0.1635745227,Oikopleura_fusiformis:0.1941269575)87:0.0239343227,Megalocercus_abyssorum:0.1277065886)96:0.0878231708)82:0.0700732084,Mesoikopleura_haranti:0.2441739535)100:0.4578686783,(Fritillaria_borealis:0.1499911895,Kowalevskia_oceanica:0.1684767361)100:0.6459164046)73:0.0923952279,Gallus_gallus:0.5518275814,Oikopleura_intermedia:0.3644522797);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -14536.319768
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                                       +--Bathochordaeus_charon
+                                                    +--| (33)
+                                                    |  |     +--Oikopleura_labradoriensis
+                                                    |  |  +--| (90)
+                                                    |  |  |  |  +---Folia_mediterranea
+                                                    |  |  |  +--| (100)
+                                                    |  |  |     |  +--Oikopleura_gorskyi
+                                                    |  |  |     +--| (93)
+                                                    |  |  |        +--Oikopleura_parva
+                                                    |  +--| (85)
+                                                    |     |     +----Oikopleura_albicans
+                                                    |     |  +--| (80)
+                                                    |     |  |  +--Oikopleura_cophocerca
+                                                    |     +--| (59)
+                                                    |        +------Stegosoma_magnum
+                                                 +--| (77)
+                                                 |  +--Megalocercus_huxleyi
+                                              +--| (63)
+                                              |  +---Folia_gracilis
+                                           +--| (63)
+                                           |  +-----Oikopleura_villafrancae
+                                   +-------| (99)
+                                   |       +--------Oikopleura_dioica
+                               +---| (82)
+                               |   |       +--------Oikopleura_longicauda
+                               |   |    +--| (87)
+                               |   |    |  +----------Oikopleura_fusiformis
+                               |   +----| (96)
+                               |        +------Megalocercus_abyssorum
+     +-------------------------| (100)
+     |                         +-------------Mesoikopleura_haranti
++----| (73)
+|    |                                    +-------Fritillaria_borealis
+|    +------------------------------------| (100)
+|                                         +--------Kowalevskia_oceanica
+|
++------------------------------Gallus_gallus
+|
++--------------------Oikopleura_intermedia
+
+
+Consensus tree in newick format: 
+
+(((((((((Bathochordaeus_charon:0.0000025972,((Oikopleura_labradoriensis:0.0074978449,(Folia_mediterranea:0.0747135302,(Oikopleura_gorskyi:0.0071514874,Oikopleura_parva:0.0224880363)93:0.0197017077)100:0.0643106561)90:0.0187209847,((Oikopleura_albicans:0.0930838864,Oikopleura_cophocerca:0.0345394897)80:0.0287266636,Stegosoma_magnum:0.1358834930)59:0.0132103732)85:0.0508058142)33:0.0000025189,Megalocercus_huxleyi:0.0368520923)77:0.0214199415,Folia_gracilis:0.0721847435)63:0.0151783131,Oikopleura_villafrancae:0.1104895131)63:0.0199626725,Oikopleura_dioica:0.1673393817)99:0.1497961536,((Oikopleura_longicauda:0.1635166122,Oikopleura_fusiformis:0.1940611990)87:0.0239373284,Megalocercus_abyssorum:0.1276883192)96:0.0878209389)82:0.0702283629,Mesoikopleura_haranti:0.2439259753)100:0.4572676054,(Fritillaria_borealis:0.1505306179,Kowalevskia_oceanica:0.1679824944)100:0.6456579784)73:0.0927346655,Gallus_gallus:0.5516073689,Oikopleura_intermedia:0.3643910479);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 22:18:44 2026
+Total CPU time used: 18.113162 seconds (0h:0m:18s)
+Total wall-clock time used: 18.32451701 seconds (0h:0m:18s)
+

@@ -1,0 +1,552 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 99 taxa with 6 partitions and 5302 total sites (65.6049% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	20	326	247	189	81	81	12S.fasta
+   2	DNA	23	429	263	200	178	178	16S.fasta
+   3	DNA	21	1768	87	17	1724	1724	18S.fasta
+   4	DNA	22	1648	168	81	1479	1479	28S.fasta
+   5	DNA	95	804	422	295	460	460	COI.fasta
+   6	DNA	44	327	142	94	212	212	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2+F+I+G4:12S.fasta,TIM2+F+I+G4:16S.fasta,TNe+I:18S.fasta,TIM3+F+I+G4:28S.fasta,GTR+F+I+R5:COI.fasta,TPM3+I+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2+F+I+G4       -4068.076    8154.153 + 3.03e-314    8154.722 + 3.23e-314    8188.235 + 1.48e-323
+   2  TIM2+F+I+G4       -4688.135    9394.270 + 3.03e-314    9394.700 + 3.23e-314    9430.823 + 1.48e-323
+   3  TNe+I             -2880.076    5768.153 + 3.03e-314    5768.175 + 3.23e-314    5790.063 + 1.48e-323
+   4  TIM3+F+I+G4       -3933.730    7885.461 + 3.03e-314    7885.571 + 3.23e-314    7934.127 + 1.48e-323
+   5  GTR+F+I+R5       -18856.496   37748.991 + 3.03e-314   37749.863 + 3.23e-314   37833.404 + 1.48e-323
+   6  TPM3+I+G4         -2380.261    4770.523 + 3.03e-314    4770.709 + 3.23e-314    4789.472 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F+I+G4    2.6236  TIM2{4.26485,7.89286,20.3348}+F{0.348931,0.161817,0.164147,0.325105}+I{0.157872}+G4{1.02408}
+   2  TIM2+F+I+G4    1.7673  TIM2{16.4345,20.4544,53.9703}+F{0.342664,0.168783,0.164909,0.323643}+I{0.326809}+G4{0.935401}
+   3  TNe+I          0.0115  TNe{1.1288,3.98771}+FQ+I{0.912423}
+   4  TIM3+F+I+G4    0.0848  TIM3{0.475512,1.30121,3.4851}+F{0.211237,0.274306,0.306923,0.207533}+I{0.584413}+G4{0.559574}
+   5  GTR+F+I+R5     4.2203  GTR{0.241672,26.8038,2.58659,0.400902,7.28673}+F{0.220294,0.143229,0.250386,0.386091}+I{0.491912}+R5{0.154611,0.060236,0.0954744,0.559742,0.14248,1.48571,0.0681673,4.00291,0.047355,9.55959}
+   6  TPM3+I+G4      0.4138  TPM3{1.98597,6.30679}+FQ+I{0.609492}+G4{2.37978}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -36635.0386 (s.e. 1165.4169)
+Unconstrained log-likelihood (without tree): -18598.4783
+Number of free parameters (#branches + #model parameters): 248
+Akaike information criterion (AIC) score: 73766.0773
+Corrected Akaike information criterion (AICc) score: 73790.5190
+Bayesian information criterion (BIC) score: 75396.8855
+
+Marginal log-likelihood of the tree: -43141.3289
+Marginal Akaike information criterion (mAIC) score: 86778.6578
+
+Total tree length (sum of branch lengths): 6.0853
+Sum of internal branch lengths: 1.3370 (21.9703% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Myrmekiaphila_fluviatilis' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                                      +--Aname_aragog
+                                                   +--| (100)
+                                                   |  +----Aname_salina
+                                                +--| (82)
+                                                |  |      +--Aname_exulans
+                                                |  |  +---| (100)
+                                                |  |  |   +--Aname_mccleeryorum
+                                                |  +--| (100)
+                                                |     +----Aname_mainae
+                                             +--| (72)
+                                             |  +------Aname_lorica
+                                          +--| (91)
+                                          |  |     +----Aname_fossoria
+                                          |  |  +--| (98)
+                                          |  |  |  +--------Aname_rubrochelicera
+                                          |  +--| (94)
+                                          |     |    +--Aname_fuscochelicera
+                                          |     +----| (100)
+                                          |          +---Aname_nigrochelicera
+                                       +--| (46)
+                                       |  |    +**Aname_watsoni
+                                       |  +----| (84)
+                                       |       +-------Aname_ningaloo
+                                    +--| (45)
+                                    |  |                 +--Aname_mellosa
+                                    |  |              +--| (38)
+                                    |  |              |  +---Aname_geminata
+                                    |  |           +--| (46)
+                                    |  |           |  |  +---Aname_auromellosa
+                                    |  |           |  +--| (60)
+                                    |  |           |     |  +---Aname_tacenda
+                                    |  |           |     +--| (97)
+                                    |  |           |        +---Aname_taracta
+                                    |  |        +--| (99)
+                                    |  |        |  |  +--Aname_arenicosta
+                                    |  |        |  +--| (100)
+                                    |  |        |     +--Aname_dimissa
+                                    |  |     +--| (91)
+                                    |  |     |  |        +-----Aname_amabilis
+                                    |  |     |  |     +--| (99)
+                                    |  |     |  |     |  +--Aname_boreoarca
+                                    |  |     |  |  +--| (86)
+                                    |  |     |  |  |  |  +----Aname_eowilsoni
+                                    |  |     |  |  |  +--| (97)
+                                    |  |     |  |  |     +----Aname_terminata
+                                    |  |     |  +--| (97)
+                                    |  |     |     +----Aname_isabelae
+                                    |  |  +--| (91)
+                                    |  |  |  |        +--Aname_charlesdarwini
+                                    |  |  |  |     +--| (97)
+                                    |  |  |  |     |  +--Aname_jillae
+                                    |  |  |  |  +--| (96)
+                                    |  |  |  |  |  |     +--Aname_nacta
+                                    |  |  |  |  |  |  +--| (100)
+                                    |  |  |  |  |  |  |  |  +--Aname_prospecta
+                                    |  |  |  |  |  |  |  +--| (99)
+                                    |  |  |  |  |  |  |     +--Aname_sangeri
+                                    |  |  |  |  |  +--| (99)
+                                    |  |  |  |  |     +--Aname_simplex
+                                    |  |  |  +--| (100)
+                                    |  |  |     +----Aname_cowani
+                                    |  +--| (83)
+                                    |     |     +----Aname_carina
+                                    |     |  +--| (99)
+                                    |     |  |  +---Aname_tropicana
+                                    |     +--| (86)
+                                    |        +--------Aname_vernonorum
+                                 +--| (54)
+                                 |  |        +-----Aname_bifaceta
+                                 |  |     +--| (85)
+                                 |  |     |  |     +---Aname_boreovillosa
+                                 |  |     |  |  +--| (94)
+                                 |  |     |  |  |  +---Aname_warialda
+                                 |  |     |  +--| (84)
+                                 |  |     |     |  +--Aname_occivillosa
+                                 |  |     |     +--| (99)
+                                 |  |     |        +--Aname_villosa
+                                 |  |  +--| (92)
+                                 |  |  |  +----------Aname_scutitheca
+                                 |  +--| (55)
+                                 |     |  +----Aname_phillipae
+                                 |     +--| (97)
+                                 |        |  +---Aname_simoneae
+                                 |        +--| (99)
+                                 |           +--Aname_whitei
+                              +--| (82)
+                              |  |                          +--Aname_pallida
+                              |  |                       +--| (95)
+                              |  |                       |  +--Aname_intermedia
+                              |  |                    +--| (96)
+                              |  |                    |  |        +--Aname_attenuata
+                              |  |                    |  |     +--| (71)
+                              |  |                    |  |     |  +---Aname_convoluta
+                              |  |                    |  |  +--| (98)
+                              |  |                    |  |  |  |  +---Aname_blackdownensis
+                              |  |                    |  |  |  +--| (94)
+                              |  |                    |  |  |     +---Aname_ferruginea
+                              |  |                    |  +--| (99)
+                              |  |                    |     +---Aname_giraulti
+                              |  |                 +--| (86)
+                              |  |                 |  +------Aname_aurensis
+                              |  |              +--| (93)
+                              |  |              |  |           +--Aname_briggsi
+                              |  |              |  |        +--| (65)
+                              |  |              |  |        |  +--Aname_warrego
+                              |  |              |  |     +--| (92)
+                              |  |              |  |     |  +--Aname_dingo
+                              |  |              |  |  +--| (82)
+                              |  |              |  |  |  +---Aname_eddieorum
+                              |  |              |  +--| (87)
+                              |  |              |     +--Aname_longitheca
+                              |  |           +--| (99)
+                              |  |           |  +---Aname_serpentina
+                              |  |        +--| (92)
+                              |  |        |  |        +-----Aname_barakula
+                              |  |        |  |     +--| (97)
+                              |  |        |  |     |  +----Aname_truncata
+                              |  |        |  |  +--| (86)
+                              |  |        |  |  |  +-----Aname_braemar
+                              |  |        |  +--| (99)
+                              |  |        |     +---Aname_lambkinae
+                              |  |     +--| (88)
+                              |  |     |  +-----Aname_pulchella
+                              |  |  +--| (81)
+                              |  |  |  +---Aname_tenuipes
+                              |  +--| (70)
+                              |     |           +----Aname_crassitibia
+                              |     |        +--| (86)
+                              |     |        |  +--Aname_trapezoidalis
+                              |     |     +--| (86)
+                              |     |     |  +--Aname_minuta
+                              |     |  +--| (91)
+                              |     |  |  +----Aname_inexpecta
+                              |     +--| (100)
+                              |        +---Aname_spicata
+                           +--| (91)
+                           |  |     +----Aname_ellenae
+                           |  |  +--| (99)
+                           |  |  |  +----Aname_grothi
+                           |  +--| (99)
+                           |     +---Aname_sinuata
+                        +--| (92)
+                        |  +--------Aname_marae
+                +-------| (93)
+                |       |     +--------Hesperonatalius_langlandsi
+                |       |  +--| (93)
+                |       |  |  +-----------Teyl_heuretes
+                |       +--| (89)
+                |          |   +---Hesperonatalius_maxwelli
+                |          +---| (100)
+                |              +--Hesperonatalius_harrietae
+             +--| (77)
+             |  |          +----------Kwonkan_turriger
+             |  |     +----| (99)
+             |  |     |    +------Kwonkan_wonganensis
+             |  |  +--| (99)
+             |  |  |  +------------Swolnpes_darwini
+             |  +--| (77)
+             |     +-------------Troglodiplura_beirutpakbarai
+       +-----| (79)
+       |     |                  +--Namea_brisbanensis
+       |     |               +--| (97)
+       |     |               |  |  +-----Namea_dicalcaria
+       |     |               |  +--| (98)
+       |     |               |     +--Namea_salanitri
+       |     |           +---| (100)
+       |     |           |   +--Namea_flavomaculata
+       |     |        +--| (100)
+       |     |        |  |  +-------Namea_dahmsi
+       |     |        |  +--| (98)
+       |     |        |     +-------Namea_jimna
+       |     |     +--| (99)
+       |     |     |  +----------Namea_excavans
+       |     |  +--| (68)
+       |     |  |  |  +---------------Teyl_damsonoides
+       |     |  |  +--| (67)
+       |     |  |     +--------------Teyl_luculentus
+       |     +--| (88)
+       |        |     +------------------Teyloides_bakeri
+       |        +-----| (99)
+       |              |     +----Proshermacha_credo
+       |              +-----| (98)
+       |                    +----------Proshermacha_villosa
+    +--| (85)
+    |  |  +--------------------------Stanwellia_nebulosa
+    |  +--| (76)
+    |     +--Aname_primarena
++---| (57)
+|   |              +------------------------------------Synothele_arrakis
+|   |  +-----------| (100)
+|   |  |           +---------------------------------------Aphonopelma_seemanni
+|   +--| (53)
+|      +----------------------------Fufius_atramentarius
+|
++--------------------------Myrmekiaphila_fluviatilis
+|
++-----------------------Kiama_lachrymoides
+
+Tree in newick format:
+
+((((((((((((((((Aname_aragog:0.0253386255,Aname_salina:0.0356614469)100:0.0154057566,((Aname_exulans:0.0155322625,Aname_mccleeryorum:0.0141067065)100:0.0276260982,Aname_mainae:0.0371110745)100:0.0157461765)82:0.0092026081,Aname_lorica:0.0471439481)72:0.0025266682,((Aname_fossoria:0.0393046274,Aname_rubrochelicera:0.0598137661)98:0.0122383079,(Aname_fuscochelicera:0.0235287074,Aname_nigrochelicera:0.0302792484)100:0.0339088256)94:0.0068561593)91:0.0087457655,(Aname_watsoni:0.0000020130,Aname_ningaloo:0.0557292856)84:0.0382536007)46:0.0014091750,((((((Aname_mellosa:0.0235334842,Aname_geminata:0.0296276629)38:0.0045311039,(Aname_auromellosa:0.0316464462,(Aname_tacenda:0.0277712399,Aname_taracta:0.0315097304)97:0.0064886836)60:0.0039891819)46:0.0057415704,(Aname_arenicosta:0.0242265778,Aname_dimissa:0.0196914963)100:0.0188345093)99:0.0091959309,(((Aname_amabilis:0.0401304349,Aname_boreoarca:0.0217792077)99:0.0061734197,(Aname_eowilsoni:0.0378086769,Aname_terminata:0.0374455919)97:0.0088007437)86:0.0038200132,Aname_isabelae:0.0332005570)97:0.0072274242)91:0.0079031371,(((Aname_charlesdarwini:0.0217975681,Aname_jillae:0.0237969602)97:0.0095279078,((Aname_nacta:0.0110434743,(Aname_prospecta:0.0225859324,Aname_sangeri:0.0182669313)99:0.0039005078)100:0.0243707030,Aname_simplex:0.0216870939)99:0.0106331157)96:0.0040854346,Aname_cowani:0.0363538176)100:0.0191151958)91:0.0066770938,((Aname_carina:0.0382110736,Aname_tropicana:0.0300331449)99:0.0107672477,Aname_vernonorum:0.0631854665)86:0.0075298662)83:0.0108484532)45:0.0037759857,(((Aname_bifaceta:0.0426688139,((Aname_boreovillosa:0.0271533891,Aname_warialda:0.0311963449)94:0.0072712529,(Aname_occivillosa:0.0233948780,Aname_villosa:0.0131663723)99:0.0210178929)84:0.0055404304)85:0.0094452567,Aname_scutitheca:0.0738644125)92:0.0106864665,(Aname_phillipae:0.0360906882,(Aname_simoneae:0.0309211245,Aname_whitei:0.0261900869)99:0.0187261534)97:0.0134113742)55:0.0058441704)54:0.0011783917,(((((((((Aname_pallida:0.0240572947,Aname_intermedia:0.0204636309)95:0.0051160699,(((Aname_attenuata:0.0182380100,Aname_convoluta:0.0271089978)71:0.0027314574,(Aname_blackdownensis:0.0326610779,Aname_ferruginea:0.0275466870)94:0.0088797778)98:0.0089723811,Aname_giraulti:0.0288769474)99:0.0074612026)96:0.0051038647,Aname_aurensis:0.0522348610)86:0.0087602635,((((Aname_briggsi:0.0216752174,Aname_warrego:0.0159279827)65:0.0021919071,Aname_dingo:0.0126623152)92:0.0028205239,Aname_eddieorum:0.0303377485)82:0.0017531727,Aname_longitheca:0.0246343403)87:0.0053447895)93:0.0036405335,Aname_serpentina:0.0313127851)99:0.0055157345,(((Aname_barakula:0.0408551193,Aname_truncata:0.0342565680)97:0.0105347342,Aname_braemar:0.0459573203)86:0.0098547844,Aname_lambkinae:0.0320584997)99:0.0264027520)92:0.0127080854,Aname_pulchella:0.0438568198)88:0.0019940261,Aname_tenuipes:0.0293655939)81:0.0019195870,((((Aname_crassitibia:0.0359415865,Aname_trapezoidalis:0.0184257076)86:0.0046218014,Aname_minuta:0.0232969165)86:0.0018232671,Aname_inexpecta:0.0388110351)91:0.0019143881,Aname_spicata:0.0294925126)100:0.0243676055)70:0.0035084502)82:0.0085084336,((Aname_ellenae:0.0347775603,Aname_grothi:0.0332280618)99:0.0114208313,Aname_sinuata:0.0286960243)99:0.0161607512)91:0.0086109061,Aname_marae:0.0645124381)92:0.0179552182,((Hesperonatalius_langlandsi:0.0661851744,Teyl_heuretes:0.0851384289)93:0.0192922958,(Hesperonatalius_maxwelli:0.0303510819,Hesperonatalius_harrietae:0.0139540271)100:0.0282848408)89:0.0133578179)93:0.0575931835,(((Kwonkan_turriger:0.0766714007,Kwonkan_wonganensis:0.0518259656)99:0.0393641292,Swolnpes_darwini:0.0897995772)99:0.0100750999,Troglodiplura_beirutpakbarai:0.0986285723)77:0.0144894491)77:0.0162054184,((((((Namea_brisbanensis:0.0262771714,(Namea_dicalcaria:0.0405055369,Namea_salanitri:0.0257544901)98:0.0064042544)97:0.0052127581,Namea_flavomaculata:0.0247319778)100:0.0322388152,(Namea_dahmsi:0.0533099523,Namea_jimna:0.0544436090)98:0.0117562809)100:0.0173074632,Namea_excavans:0.0744915221)99:0.0260240291,(Teyl_damsonoides:0.1114821715,Teyl_luculentus:0.0999436074)67:0.0178412644)68:0.0163976481,(Teyloides_bakeri:0.1306804638,(Proshermacha_credo:0.0368760493,Proshermacha_villosa:0.0747024460)98:0.0399403947)99:0.0454746982)88:0.0119512405)79:0.0412900838,(Stanwellia_nebulosa:0.1825540810,Aname_primarena:0.0024183192)76:0.0247343190)85:0.0215653781,((Synothele_arrakis:0.2502771273,Aphonopelma_seemanni:0.2671200914)100:0.0825240361,Fufius_atramentarius:0.1988363903)53:0.0193526782)57:0.0287113076,Myrmekiaphila_fluviatilis:0.1855231613,Kiama_lachrymoides:0.1610885672);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -36635.038314
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                                      +--Aname_aragog
+                                                   +--| (100)
+                                                   |  +----Aname_salina
+                                                +--| (82)
+                                                |  |      +--Aname_exulans
+                                                |  |  +---| (100)
+                                                |  |  |   +--Aname_mccleeryorum
+                                                |  +--| (100)
+                                                |     +----Aname_mainae
+                                             +--| (72)
+                                             |  +------Aname_lorica
+                                          +--| (91)
+                                          |  |     +----Aname_fossoria
+                                          |  |  +--| (98)
+                                          |  |  |  +--------Aname_rubrochelicera
+                                          |  +--| (94)
+                                          |     |    +--Aname_fuscochelicera
+                                          |     +----| (100)
+                                          |          +---Aname_nigrochelicera
+                                       +--| (46)
+                                       |  |    +--Aname_watsoni
+                                       |  +----| (84)
+                                       |       +-------Aname_ningaloo
+                                    +--| (45)
+                                    |  |                 +--Aname_mellosa
+                                    |  |              +--| (38)
+                                    |  |              |  +---Aname_geminata
+                                    |  |           +--| (46)
+                                    |  |           |  |  +---Aname_auromellosa
+                                    |  |           |  +--| (60)
+                                    |  |           |     |  +---Aname_tacenda
+                                    |  |           |     +--| (97)
+                                    |  |           |        +---Aname_taracta
+                                    |  |        +--| (99)
+                                    |  |        |  |  +--Aname_arenicosta
+                                    |  |        |  +--| (100)
+                                    |  |        |     +--Aname_dimissa
+                                    |  |     +--| (91)
+                                    |  |     |  |        +-----Aname_amabilis
+                                    |  |     |  |     +--| (99)
+                                    |  |     |  |     |  +--Aname_boreoarca
+                                    |  |     |  |  +--| (86)
+                                    |  |     |  |  |  |  +----Aname_eowilsoni
+                                    |  |     |  |  |  +--| (97)
+                                    |  |     |  |  |     +----Aname_terminata
+                                    |  |     |  +--| (97)
+                                    |  |     |     +----Aname_isabelae
+                                    |  |  +--| (91)
+                                    |  |  |  |        +--Aname_charlesdarwini
+                                    |  |  |  |     +--| (97)
+                                    |  |  |  |     |  +--Aname_jillae
+                                    |  |  |  |  +--| (96)
+                                    |  |  |  |  |  |     +--Aname_nacta
+                                    |  |  |  |  |  |  +--| (100)
+                                    |  |  |  |  |  |  |  |  +--Aname_prospecta
+                                    |  |  |  |  |  |  |  +--| (99)
+                                    |  |  |  |  |  |  |     +--Aname_sangeri
+                                    |  |  |  |  |  +--| (99)
+                                    |  |  |  |  |     +--Aname_simplex
+                                    |  |  |  +--| (100)
+                                    |  |  |     +----Aname_cowani
+                                    |  +--| (83)
+                                    |     |     +----Aname_carina
+                                    |     |  +--| (99)
+                                    |     |  |  +---Aname_tropicana
+                                    |     +--| (86)
+                                    |        +--------Aname_vernonorum
+                                 +--| (54)
+                                 |  |        +-----Aname_bifaceta
+                                 |  |     +--| (85)
+                                 |  |     |  |     +---Aname_boreovillosa
+                                 |  |     |  |  +--| (94)
+                                 |  |     |  |  |  +---Aname_warialda
+                                 |  |     |  +--| (84)
+                                 |  |     |     |  +--Aname_occivillosa
+                                 |  |     |     +--| (99)
+                                 |  |     |        +--Aname_villosa
+                                 |  |  +--| (92)
+                                 |  |  |  +----------Aname_scutitheca
+                                 |  +--| (55)
+                                 |     |  +----Aname_phillipae
+                                 |     +--| (97)
+                                 |        |  +---Aname_simoneae
+                                 |        +--| (99)
+                                 |           +--Aname_whitei
+                              +--| (82)
+                              |  |                          +--Aname_pallida
+                              |  |                       +--| (95)
+                              |  |                       |  +--Aname_intermedia
+                              |  |                    +--| (96)
+                              |  |                    |  |        +--Aname_attenuata
+                              |  |                    |  |     +--| (71)
+                              |  |                    |  |     |  +---Aname_convoluta
+                              |  |                    |  |  +--| (98)
+                              |  |                    |  |  |  |  +---Aname_blackdownensis
+                              |  |                    |  |  |  +--| (94)
+                              |  |                    |  |  |     +---Aname_ferruginea
+                              |  |                    |  +--| (99)
+                              |  |                    |     +---Aname_giraulti
+                              |  |                 +--| (86)
+                              |  |                 |  +------Aname_aurensis
+                              |  |              +--| (93)
+                              |  |              |  |           +--Aname_briggsi
+                              |  |              |  |        +--| (65)
+                              |  |              |  |        |  +--Aname_warrego
+                              |  |              |  |     +--| (92)
+                              |  |              |  |     |  +--Aname_dingo
+                              |  |              |  |  +--| (82)
+                              |  |              |  |  |  +---Aname_eddieorum
+                              |  |              |  +--| (87)
+                              |  |              |     +--Aname_longitheca
+                              |  |           +--| (99)
+                              |  |           |  +---Aname_serpentina
+                              |  |        +--| (92)
+                              |  |        |  |        +-----Aname_barakula
+                              |  |        |  |     +--| (97)
+                              |  |        |  |     |  +----Aname_truncata
+                              |  |        |  |  +--| (86)
+                              |  |        |  |  |  +-----Aname_braemar
+                              |  |        |  +--| (99)
+                              |  |        |     +---Aname_lambkinae
+                              |  |     +--| (88)
+                              |  |     |  +-----Aname_pulchella
+                              |  |  +--| (81)
+                              |  |  |  +---Aname_tenuipes
+                              |  +--| (70)
+                              |     |           +----Aname_crassitibia
+                              |     |        +--| (86)
+                              |     |        |  +--Aname_trapezoidalis
+                              |     |     +--| (86)
+                              |     |     |  +--Aname_minuta
+                              |     |  +--| (91)
+                              |     |  |  +----Aname_inexpecta
+                              |     +--| (100)
+                              |        +---Aname_spicata
+                           +--| (91)
+                           |  |     +----Aname_ellenae
+                           |  |  +--| (99)
+                           |  |  |  +----Aname_grothi
+                           |  +--| (99)
+                           |     +---Aname_sinuata
+                        +--| (92)
+                        |  +--------Aname_marae
+                +-------| (93)
+                |       |     +--------Hesperonatalius_langlandsi
+                |       |  +--| (93)
+                |       |  |  +-----------Teyl_heuretes
+                |       +--| (89)
+                |          |   +---Hesperonatalius_maxwelli
+                |          +---| (100)
+                |              +--Hesperonatalius_harrietae
+             +--| (77)
+             |  |          +----------Kwonkan_turriger
+             |  |     +----| (99)
+             |  |     |    +------Kwonkan_wonganensis
+             |  |  +--| (99)
+             |  |  |  +------------Swolnpes_darwini
+             |  +--| (77)
+             |     +-------------Troglodiplura_beirutpakbarai
+       +-----| (79)
+       |     |                  +--Namea_brisbanensis
+       |     |               +--| (97)
+       |     |               |  |  +-----Namea_dicalcaria
+       |     |               |  +--| (98)
+       |     |               |     +--Namea_salanitri
+       |     |           +---| (100)
+       |     |           |   +--Namea_flavomaculata
+       |     |        +--| (100)
+       |     |        |  |  +-------Namea_dahmsi
+       |     |        |  +--| (98)
+       |     |        |     +-------Namea_jimna
+       |     |     +--| (99)
+       |     |     |  +----------Namea_excavans
+       |     |  +--| (68)
+       |     |  |  |  +---------------Teyl_damsonoides
+       |     |  |  +--| (67)
+       |     |  |     +--------------Teyl_luculentus
+       |     +--| (88)
+       |        |     +------------------Teyloides_bakeri
+       |        +-----| (99)
+       |              |     +----Proshermacha_credo
+       |              +-----| (98)
+       |                    +----------Proshermacha_villosa
+    +--| (85)
+    |  |  +--------------------------Stanwellia_nebulosa
+    |  +--| (76)
+    |     +--Aname_primarena
++---| (57)
+|   |              +------------------------------------Synothele_arrakis
+|   |  +-----------| (100)
+|   |  |           +---------------------------------------Aphonopelma_seemanni
+|   +--| (53)
+|      +----------------------------Fufius_atramentarius
+|
++--------------------------Myrmekiaphila_fluviatilis
+|
++-----------------------Kiama_lachrymoides
+
+
+Consensus tree in newick format: 
+
+((((((((((((((((Aname_aragog:0.0253400481,Aname_salina:0.0356462942)100:0.0153729935,((Aname_exulans:0.0155256165,Aname_mccleeryorum:0.0141026583)100:0.0276159946,Aname_mainae:0.0370993560)100:0.0157399325)82:0.0091954153,Aname_lorica:0.0471153474)72:0.0025679794,((Aname_fossoria:0.0392939027,Aname_rubrochelicera:0.0598020443)98:0.0122133277,(Aname_fuscochelicera:0.0234895102,Aname_nigrochelicera:0.0302922457)100:0.0339064863)94:0.0068738912)91:0.0086942830,(Aname_watsoni:0.0000025244,Aname_ningaloo:0.0557086349)84:0.0382419057)46:0.0014239049,((((((Aname_mellosa:0.0235222164,Aname_geminata:0.0296159271)38:0.0045318057,(Aname_auromellosa:0.0316379109,(Aname_tacenda:0.0277621683,Aname_taracta:0.0315003525)97:0.0064850426)60:0.0039875560)46:0.0057377794,(Aname_arenicosta:0.0242203651,Aname_dimissa:0.0196826904)100:0.0188280958)99:0.0091923452,(((Aname_amabilis:0.0401194285,Aname_boreoarca:0.0217721117)99:0.0061721085,(Aname_eowilsoni:0.0377959856,Aname_terminata:0.0374356695)97:0.0087969591)86:0.0038181975,Aname_isabelae:0.0331882730)97:0.0072267562)91:0.0078994734,(((Aname_charlesdarwini:0.0217884515,Aname_jillae:0.0237900424)97:0.0095261731,((Aname_nacta:0.0110375544,(Aname_prospecta:0.0225783683,Aname_sangeri:0.0182609253)99:0.0039000096)100:0.0243606412,Aname_simplex:0.0216801891)99:0.0106298635)96:0.0040834143,Aname_cowani:0.0363438843)100:0.0191067450)91:0.0066740900,((Aname_carina:0.0382060285,Aname_tropicana:0.0300186767)99:0.0107662547,Aname_vernonorum:0.0631705564)86:0.0075174075)83:0.0108499985)45:0.0037676700,(((Aname_bifaceta:0.0426630351,((Aname_boreovillosa:0.0271370068,Aname_warialda:0.0311932302)94:0.0072703123,(Aname_occivillosa:0.0233827397,Aname_villosa:0.0131649739)99:0.0210112941)84:0.0055370238)85:0.0094355111,Aname_scutitheca:0.0738357673)92:0.0106957662,(Aname_phillipae:0.0360743194,(Aname_simoneae:0.0309092066,Aname_whitei:0.0261818017)99:0.0187221575)97:0.0134158455)55:0.0058258408)54:0.0012051043,(((((((((Aname_pallida:0.0240512746,Aname_intermedia:0.0204589171)95:0.0051073433,(((Aname_attenuata:0.0182330739,Aname_convoluta:0.0271034087)71:0.0027298066,(Aname_blackdownensis:0.0326532947,Aname_ferruginea:0.0275440951)94:0.0088763826)98:0.0089650727,Aname_giraulti:0.0288652477)99:0.0074556140)96:0.0051050951,Aname_aurensis:0.0522135479)86:0.0087604958,((((Aname_briggsi:0.0216702873,Aname_warrego:0.0159273813)65:0.0021855420,Aname_dingo:0.0126576255)92:0.0028189208,Aname_eddieorum:0.0303278504)82:0.0017504915,Aname_longitheca:0.0246288478)87:0.0053394962)93:0.0036377667,Aname_serpentina:0.0313075588)99:0.0055000936,(((Aname_barakula:0.0408404829,Aname_truncata:0.0342496067)97:0.0105263282,Aname_braemar:0.0459399284)86:0.0098637461,Aname_lambkinae:0.0320360284)99:0.0263934830)92:0.0127291326,Aname_pulchella:0.0438315376)88:0.0019924940,Aname_tenuipes:0.0293603859)81:0.0019335618,((((Aname_crassitibia:0.0359322923,Aname_trapezoidalis:0.0184242726)86:0.0046119701,Aname_minuta:0.0232876255)86:0.0018235990,Aname_inexpecta:0.0387987827)91:0.0019134004,Aname_spicata:0.0294854645)100:0.0243561556)70:0.0034781380)82:0.0085057059,((Aname_ellenae:0.0347729308,Aname_grothi:0.0332104910)99:0.0114086653,Aname_sinuata:0.0286870027)99:0.0161544219)91:0.0086077712,Aname_marae:0.0644795412)92:0.0179587443,((Hesperonatalius_langlandsi:0.0660837776,Teyl_heuretes:0.0850751256)93:0.0193799725,(Hesperonatalius_maxwelli:0.0303377625,Hesperonatalius_harrietae:0.0139485734)100:0.0282823124)89:0.0133496349)93:0.0575749585,(((Kwonkan_turriger:0.0766455669,Kwonkan_wonganensis:0.0518096868)99:0.0393620909,Swolnpes_darwini:0.0897683113)99:0.0100749767,Troglodiplura_beirutpakbarai:0.0985964715)77:0.0144903741)77:0.0161983618,((((((Namea_brisbanensis:0.0262723580,(Namea_dicalcaria:0.0404991339,Namea_salanitri:0.0257498841)98:0.0064048760)97:0.0052101094,Namea_flavomaculata:0.0247291003)100:0.0322303151,(Namea_dahmsi:0.0532993929,Namea_jimna:0.0544319522)98:0.0117629815)100:0.0173042788,Namea_excavans:0.0744779481)99:0.0260191506,(Teyl_damsonoides:0.1114333367,Teyl_luculentus:0.0999110724)67:0.0178675493)68:0.0164015232,(Teyloides_bakeri:0.1306394895,(Proshermacha_credo:0.0368817644,Proshermacha_villosa:0.0746766905)98:0.0399240254)99:0.0454911466)88:0.0119474786)79:0.0412920380,(Stanwellia_nebulosa:0.1824540065,Aname_primarena:0.0024129113)76:0.0247531128)85:0.0215737134,((Synothele_arrakis:0.2501960769,Aphonopelma_seemanni:0.2670640647)100:0.0825307578,Fufius_atramentarius:0.1987606665)53:0.0193688666)57:0.0287200928,Myrmekiaphila_fluviatilis:0.1854528064,Kiama_lachrymoides:0.1610309821);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 17:22:50 2026
+Total CPU time used: 376.248255 seconds (0h:6m:16s)
+Total wall-clock time used: 383.4847779 seconds (0h:6m:23s)
+

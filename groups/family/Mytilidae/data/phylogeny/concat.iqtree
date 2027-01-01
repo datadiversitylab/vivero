@@ -1,0 +1,491 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 83 taxa with 6 partitions and 5690 total sites (47.4616% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	31	480	467	406	26	26	16S.fasta
+   2	DNA	45	1811	440	175	1425	1425	18S.fasta
+   3	DNA	41	1914	566	237	1337	1337	28S.fasta
+   4	DNA	68	661	542	449	167	167	COI.fasta
+   5	DNA	36	378	193	108	234	234	H3.fasta
+   6	DNA	33	446	429	366	42	42	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TVM+F+G4:16S.fasta,TIM+I+R2:18S.fasta,TIM3+F+I+R2:28S.fasta,GTR+F+I+R5:COI.fasta,GTR+F+I+G4:H3.fasta,TIM2+I+R3:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TVM+F+G4          -9511.974   19041.948 + 3.04e-314   19042.331 + 3.23e-314   19079.512 + 1.48e-323
+   2  TIM+I+R2          -7153.621   14321.243 + 3.04e-314   14321.305 + 3.23e-314   14359.754 + 1.48e-323
+   3  TIM3+F+I+R2       -8427.970   16875.940 + 3.04e-314   16876.055 + 3.23e-314   16931.509 + 1.48e-323
+   4  GTR+F+I+R5       -22129.478   44294.955 + 3.04e-314   44296.021 + 3.23e-314   44375.843 + 1.48e-323
+   5  GTR+F+I+G4        -3303.596    6629.192 + 3.04e-314    6629.913 + 3.23e-314    6672.475 + 1.48e-323
+   6  TIM2+I+R3         -9076.428   18170.856 + 3.04e-314   18171.269 + 3.23e-314   18207.759 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TVM+F+G4       2.0382  TVM{0.927297,3.22673,2.07739,0.753619}+F{0.294267,0.15074,0.236767,0.318226}+G4{0.925728}
+   2  TIM+F+I+R2     0.0800  TIM{1.89173,0.702028,3.06134}+F{0.250398,0.22538,0.273366,0.250856}+I{0.653755}+R2{0.299029,1.61813,0.0472156,10.9314}
+   3  TIM3+F+I+R2    0.1487  TIM3{0.684012,1.78644,3.94724}+F{0.225649,0.260265,0.308494,0.205591}+I{0.338916}+R2{0.554847,0.820236,0.106237,5.12903}
+   4  GTR+F+I+R5     4.3932  GTR{0.871772,7.50312,1.47055,3.26927,13.8423}+F{0.236573,0.150491,0.215756,0.39718}+I{0.196164}+R5{0.222366,0.040149,0.155352,0.242622,0.192738,0.769134,0.161453,2.41448,0.0719271,5.7741}
+   5  GTR+F+I+G4     0.5261  GTR{0.933393,2.87828,1.56806,0.333003,6.27288}+F{0.293644,0.28244,0.235797,0.188119}+I{0.485963}+G4{0.594768}
+   6  TIM2+F+I+R3    2.6442  TIM2{1.42851,1.52711,2.09142}+F{0.233735,0.268408,0.250283,0.247574}+I{0.0717983}+R3{0.230201,0.193684,0.503446,1.013,0.194555,2.28945}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -59525.9192 (s.e. 1138.0951)
+Unconstrained log-likelihood (without tree): -28111.1274
+Number of free parameters (#branches + #model parameters): 232
+Akaike information criterion (AIC) score: 119515.8385
+Corrected Akaike information criterion (AICc) score: 119535.6501
+Bayesian information criterion (BIC) score: 121057.8185
+
+Marginal log-likelihood of the tree: -66680.9284
+Marginal Akaike information criterion (mAIC) score: 133825.8567
+
+Total tree length (sum of branch lengths): 10.2007
+Sum of internal branch lengths: 3.3676 (33.0137% of tree length)
+
+WARNING: 2 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Dosinia_japonica' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                                                     +--Arcuatula_senhousia
+                                                                  +--| (99)
+                                                                  |  +----Musculus_cupreus
+                                                               +--| (100)
+                                                               |  +--Arcuatula_capensis
+                                                            +--| (98)
+                                                            |  |              +--Musculus_discors
+                                                            |  |           +--| (100)
+                                                            |  |           |  +--Musculus_niger
+                                                            |  |        +--| (99)
+                                                            |  |        |  +--Musculus_koreanus
+                                                            |  |     +--| (50)
+                                                            |  |     |  +--Arvella_faba
+                                                            |  |  +--| (99)
+                                                            |  |  |  +----Musculus_lateralis
+                                                            |  +--| (93)
+                                                            |     |  +---Musculus_costulatus
+                                                            |     +--| (99)
+                                                            |        +-----Musculus_subpictus
+                                                         +--| (100)
+                                                         |  |     +**Choromytilus_chorus
+                                                         |  |  +--| (100)
+                                                         |  |  |  +--Choromytilus_meridionalis
+                                                         |  +--| (94)
+                                                         |     |                    +--Perna_canaliculus
+                                                         |     |                 +--| (100)
+                                                         |     |                 |  +--Perna_perna
+                                                         |     |              +--| (99)
+                                                         |     |              |  +--Perna_viridis
+                                                         |     |           +--| (77)
+                                                         |     |           |  +--Arcuatula_papyria
+                                                         |     |        +--| (74)
+                                                         |     |        |  +---Parabrachidontes_leucostictus
+                                                         |     |     +--| (90)
+                                                         |     |     |  +-----Mytella_strigata
+                                                         |     |  +--| (87)
+                                                         |     |  |  +--Parabrachidontes_amnicus
+                                                         |     +--| (74)
+                                                         |        +--Parabrachidontes_cochinensis
+                                                      +--| (89)
+                                                      |  |                 +--Crenomytilus_grayanus
+                                                      |  |              +--| (80)
+                                                      |  |              |  |  +--Mytilus_californianus
+                                                      |  |              |  +--| (100)
+                                                      |  |              |     +--Mytilus_coruscus
+                                                      |  |           +--| (99)
+                                                      |  |           |  |           +--Mytilus_chilensis
+                                                      |  |           |  |        +--| (100)
+                                                      |  |           |  |        |  +**Mytilus_platensis
+                                                      |  |           |  |     +--| (100)
+                                                      |  |           |  |     |  |  +--Mytilus_edulis
+                                                      |  |           |  |     |  +--| (100)
+                                                      |  |           |  |     |     +--Mytilus_galloprovincialis
+                                                      |  |           |  |  +--| (100)
+                                                      |  |           |  |  |  +--Mytilus_trossulus
+                                                      |  |           |  +--| (80)
+                                                      |  |           |     +--Adula_californiensis
+                                                      |  |        +--| (99)
+                                                      |  |        |  +--Trichomya_hirsuta
+                                                      |  |     +--| (93)
+                                                      |  |     |  +-----Dentimodiolus_subsulcatus
+                                                      |  |  +--| (100)
+                                                      |  |  |  +--Gregariella_semigranata
+                                                      |  +--| (100)
+                                                      |     +-----Gregariella_coarctata
+                                                   +--| (99)
+                                                   |  |    +--Septifer_excisus
+                                                   |  +----| (100)
+                                                   |       +----------Septifer_bilocularis
+                                                +--| (84)
+                                                |  +-------Dacrydium_panamense
+                                             +--| (82)
+                                             |  |                          +--Brachidontes_domingensis
+                                             |  |                       +**| (6)
+                                             |  |                       |  +--Brachidontes_erosus
+                                             |  |                    +--| (34)
+                                             |  |                    |  +--Brachidontes_ustulatus
+                                             |  |                 +--| (48)
+                                             |  |                 |  |  +--Brachidontes_mutabilis
+                                             |  |                 |  +--| (69)
+                                             |  |                 |     |     +--Mytilaster_minimus
+                                             |  |                 |     |  +--| (100)
+                                             |  |                 |     |  |  +--Mytilaster_solidus
+                                             |  |                 |     +--| (92)
+                                             |  |                 |        +--Brachidontes_crebristriatus
+                                             |  |              +--| (71)
+                                             |  |              |  |  +----Brachidontes_granulatus
+                                             |  |              |  +--| (69)
+                                             |  |              |     +--Brachidontes_modiolus
+                                             |  |           +--| (25)
+                                             |  |           |  |     +--Brachidontes_pharaonis
+                                             |  |           |  |  +--| (100)
+                                             |  |           |  |  |  +--Brachidontes_variabilis
+                                             |  |           |  +--| (36)
+                                             |  |           |     |     +--Brachidontes_darwinianus
+                                             |  |           |     |  +--| (100)
+                                             |  |           |     |  |  +--Mytilaster_solisianus
+                                             |  |           |     +--| (38)
+                                             |  |           |        |  +--Brachidontes_adamsianus
+                                             |  |           |        +--| (91)
+                                             |  |           |           +--Brachidontes_semilaevis
+                                             |  |        +--| (70)
+                                             |  |        |  +---Brachidontes_rodriguezii
+                                             |  |     +--| (87)
+                                             |  |     |  |  +--Brachidontes_puniceus
+                                             |  |     |  +--| (83)
+                                             |  |     |     +-----Dentimodiolus_striatulus
+                                             |  |  +--| (97)
+                                             |  |  |  |  +--Brachidontes_exustus
+                                             |  |  |  +--| (99)
+                                             |  |  |     |     +--Geukensia_demissa
+                                             |  |  |     |  +--| (100)
+                                             |  |  |     |  |  +--Geukensia_granosissima
+                                             |  |  |     +--| (100)
+                                             |  |  |        +--Ischadium_recurvum
+                                             |  +--| (98)
+                                             |     |           +--Mytilisepta_virgata
+                                             |     |        +--| (96)
+                                             |     |        |  +--Mytilisepta_keenae
+                                             |     |     +--| (100)
+                                             |     |     |  +--Mytilisepta_bifurcata
+                                             |     |  +--| (67)
+                                             |     |  |  +--Semimytilus_patagonicus
+                                             |     +--| (100)
+                                             |        |  +--Perumytilus_purpuratus
+                                             |        +--| (97)
+                                             |           +---Austromytilus_rostratus
+                                          +--| (92)
+                                          |  +-----------------Urumella_concava
+                                       +--| (87)
+                                       |  +-------Dacrydium_vitreum
+                                    +--| (27)
+                                    |  |     +--Amygdalum_watsoni
+                                    |  |  +--| (99)
+                                    |  |  |  +--Amygdalum_anoxicolum
+                                    |  +--| (99)
+                                    |     +--Amygdalum_politum
+                                 +--| (39)
+                                 |  |              +**Lithophaga_antillarum
+                                 |  |           +**| (94)
+                                 |  |           |  +--Lithophaga_zitteliana
+                                 |  |        +--| (98)
+                                 |  |        |  +--Lithophaga_robusta
+                                 |  |     +--| (100)
+                                 |  |     |  +--Lithophaga_lithophaga
+                                 |  |  +--| (100)
+                                 |  |  |  |  +--Lithophaga_nigra
+                                 |  |  |  +--| (100)
+                                 |  |  |     +--Lithophaga_teres
+                                 |  +--| (47)
+                                 |     |  +-------Dacrydium_pacificum
+                                 |     +--| (96)
+                                 |        +---------Dacrydium_zebra
+                              +--| (57)
+                              |  |  +---Bathymodiolus_septemdierum
+                              |  +--| (84)
+                              |     +------------Adula_falcatoides
+                        +-----| (100)
+                        |     +---------Aulacomya_atra
++-----------------------| (100)
+|                       +----------------------------------Crassostrea_virginica
+|
++---------Dosinia_japonica
+|
++--Musculus_impactus
+
+Tree in newick format:
+
+((((((((((((((((Arcuatula_senhousia:0.0919840568,Musculus_cupreus:0.1172003790)99:0.0433493161,Arcuatula_capensis:0.0371600510)100:0.0809170903,(((((Musculus_discors:0.0003807579,Musculus_niger:0.0029659921)100:0.0304786428,Musculus_koreanus:0.0402845857)99:0.0285295296,Arvella_faba:0.0302340395)50:0.0015470827,Musculus_lateralis:0.1323221459)99:0.0507381035,(Musculus_costulatus:0.0921139779,Musculus_subpictus:0.1405683648)99:0.0734294981)93:0.0477271637)98:0.0470715834,((Choromytilus_chorus:0.0000028401,Choromytilus_meridionalis:0.0851130773)100:0.0715905819,(((((((Perna_canaliculus:0.0362137336,Perna_perna:0.0307942142)100:0.0235533364,Perna_viridis:0.0760741607)99:0.0491163177,Arcuatula_papyria:0.0305640734)77:0.0045519620,Parabrachidontes_leucostictus:0.0996046925)74:0.0157226116,Mytella_strigata:0.1398209516)90:0.0125072792,Parabrachidontes_amnicus:0.0426084815)87:0.0188778232,Parabrachidontes_cochinensis:0.0316253696)74:0.0159621554)94:0.0264602945)100:0.0805559218,((((((Crenomytilus_grayanus:0.0313437565,(Mytilus_californianus:0.0089672310,Mytilus_coruscus:0.0615769980)100:0.0494880304)80:0.0068835522,((((Mytilus_chilensis:0.0014994077,Mytilus_platensis:0.0000723671)100:0.0120830432,(Mytilus_edulis:0.0168557720,Mytilus_galloprovincialis:0.0052469770)100:0.0130022576)100:0.0353853031,Mytilus_trossulus:0.0506962018)100:0.0902337854,Adula_californiensis:0.0401748213)80:0.0686552606)99:0.0425111109,Trichomya_hirsuta:0.0461955583)99:0.0197312060,Dentimodiolus_subsulcatus:0.1393973047)93:0.0070854584,Gregariella_semigranata:0.0646446527)100:0.0448221522,Gregariella_coarctata:0.1459138455)100:0.0440809525)89:0.0227350164,(Septifer_excisus:0.0852452247,Septifer_bilocularis:0.2717295283)100:0.1376666625)99:0.0327477572,Dacrydium_panamense:0.2065088982)84:0.0129541310,(((((((((Brachidontes_domingensis:0.0283957368,Brachidontes_erosus:0.0198502759)6:0.0000154176,Brachidontes_ustulatus:0.0013845173)34:0.0229705838,(Brachidontes_mutabilis:0.0245263385,((Mytilaster_minimus:0.0107347665,Mytilaster_solidus:0.0450586295)100:0.0847320208,Brachidontes_crebristriatus:0.0308912976)92:0.0573239463)69:0.0088378528)48:0.0060806955,(Brachidontes_granulatus:0.1263864990,Brachidontes_modiolus:0.0285466185)69:0.0168206188)71:0.0104525293,((Brachidontes_pharaonis:0.0609264413,Brachidontes_variabilis:0.0419330945)100:0.0177678931,((Brachidontes_darwinianus:0.0025707130,Mytilaster_solisianus:0.0028089338)100:0.0430074846,(Brachidontes_adamsianus:0.0697467165,Brachidontes_semilaevis:0.0448577256)91:0.0195325020)38:0.0062311871)36:0.0039094957)25:0.0047049596,Brachidontes_rodriguezii:0.1026017239)70:0.0252827414,(Brachidontes_puniceus:0.0304873635,Dentimodiolus_striatulus:0.1439542275)83:0.0303633123)87:0.0150398863,(Brachidontes_exustus:0.0412215043,((Geukensia_demissa:0.0877550871,Geukensia_granosissima:0.0068396274)100:0.0426063357,Ischadium_recurvum:0.0091962796)100:0.0458230838)99:0.0656140252)97:0.0121389607,((((Mytilisepta_virgata:0.0072032996,Mytilisepta_keenae:0.0354570290)96:0.0105483579,Mytilisepta_bifurcata:0.0091647003)100:0.0583326132,Semimytilus_patagonicus:0.0823950815)67:0.0075964823,(Perumytilus_purpuratus:0.0709115923,Austromytilus_rostratus:0.0934108938)97:0.0130403155)100:0.0474170139)98:0.0421817114)82:0.0280211972,Urumella_concava:0.4205356981)92:0.0094427565,Dacrydium_vitreum:0.1943923907)87:0.0319612959,((Amygdalum_watsoni:0.0062359681,Amygdalum_anoxicolum:0.0539845802)99:0.0267806381,Amygdalum_politum:0.0806346578)99:0.0759121878)27:0.0043218867,(((((Lithophaga_antillarum:0.0000026451,Lithophaga_zitteliana:0.0056394047)94:0.0000029232,Lithophaga_robusta:0.0056695290)98:0.0413803227,Lithophaga_lithophaga:0.0434342961)100:0.0474666480,(Lithophaga_nigra:0.0388129912,Lithophaga_teres:0.0334542885)100:0.0763616812)100:0.0709935627,(Dacrydium_pacificum:0.2057395449,Dacrydium_zebra:0.2448388035)96:0.0812961688)47:0.0260814974)39:0.0098855077,(Bathymodiolus_septemdierum:0.1130143358,Adula_falcatoides:0.3003988180)84:0.0274816814)57:0.0195754927,Aulacomya_atra:0.2461322730)100:0.1481064026,Crassostrea_virginica:0.8199099738)100:0.5614396235,Dosinia_japonica:0.2395069381,Musculus_impactus:0.0878287402);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -59525.920718
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                                                     +--Arcuatula_senhousia
+                                                                  +--| (99)
+                                                                  |  +----Musculus_cupreus
+                                                               +--| (100)
+                                                               |  +--Arcuatula_capensis
+                                                            +--| (98)
+                                                            |  |              +--Musculus_discors
+                                                            |  |           +--| (100)
+                                                            |  |           |  +--Musculus_niger
+                                                            |  |        +--| (99)
+                                                            |  |        |  +--Musculus_koreanus
+                                                            |  |     +--| (50)
+                                                            |  |     |  +--Arvella_faba
+                                                            |  |  +--| (99)
+                                                            |  |  |  +----Musculus_lateralis
+                                                            |  +--| (93)
+                                                            |     |  +---Musculus_costulatus
+                                                            |     +--| (99)
+                                                            |        +-----Musculus_subpictus
+                                                         +--| (100)
+                                                         |  |     +--Choromytilus_chorus
+                                                         |  |  +--| (100)
+                                                         |  |  |  +--Choromytilus_meridionalis
+                                                         |  +--| (94)
+                                                         |     |                    +--Perna_canaliculus
+                                                         |     |                 +--| (100)
+                                                         |     |                 |  +--Perna_perna
+                                                         |     |              +--| (99)
+                                                         |     |              |  +--Perna_viridis
+                                                         |     |           +--| (77)
+                                                         |     |           |  +--Arcuatula_papyria
+                                                         |     |        +--| (74)
+                                                         |     |        |  +---Parabrachidontes_leucostictus
+                                                         |     |     +--| (90)
+                                                         |     |     |  +-----Mytella_strigata
+                                                         |     |  +--| (87)
+                                                         |     |  |  +--Parabrachidontes_amnicus
+                                                         |     +--| (74)
+                                                         |        +--Parabrachidontes_cochinensis
+                                                      +--| (89)
+                                                      |  |                 +--Crenomytilus_grayanus
+                                                      |  |              +--| (80)
+                                                      |  |              |  |  +--Mytilus_californianus
+                                                      |  |              |  +--| (100)
+                                                      |  |              |     +--Mytilus_coruscus
+                                                      |  |           +--| (99)
+                                                      |  |           |  |           +--Mytilus_chilensis
+                                                      |  |           |  |        +--| (100)
+                                                      |  |           |  |        |  +--Mytilus_platensis
+                                                      |  |           |  |     +--| (100)
+                                                      |  |           |  |     |  |  +--Mytilus_edulis
+                                                      |  |           |  |     |  +--| (100)
+                                                      |  |           |  |     |     +--Mytilus_galloprovincialis
+                                                      |  |           |  |  +--| (100)
+                                                      |  |           |  |  |  +--Mytilus_trossulus
+                                                      |  |           |  +--| (80)
+                                                      |  |           |     +--Adula_californiensis
+                                                      |  |        +--| (99)
+                                                      |  |        |  +--Trichomya_hirsuta
+                                                      |  |     +--| (93)
+                                                      |  |     |  +-----Dentimodiolus_subsulcatus
+                                                      |  |  +--| (100)
+                                                      |  |  |  +--Gregariella_semigranata
+                                                      |  +--| (100)
+                                                      |     +-----Gregariella_coarctata
+                                                   +--| (99)
+                                                   |  |    +--Septifer_excisus
+                                                   |  +----| (100)
+                                                   |       +----------Septifer_bilocularis
+                                                +--| (84)
+                                                |  +-------Dacrydium_panamense
+                                             +--| (82)
+                                             |  |                       +--Brachidontes_domingensis
+                                             |  |                    +--| (34)
+                                             |  |                    |  |  +--Brachidontes_erosus
+                                             |  |                    |  +--| (86)
+                                             |  |                    |     +--Brachidontes_ustulatus
+                                             |  |                 +--| (48)
+                                             |  |                 |  |  +--Brachidontes_mutabilis
+                                             |  |                 |  +--| (69)
+                                             |  |                 |     |     +--Mytilaster_minimus
+                                             |  |                 |     |  +--| (100)
+                                             |  |                 |     |  |  +--Mytilaster_solidus
+                                             |  |                 |     +--| (92)
+                                             |  |                 |        +--Brachidontes_crebristriatus
+                                             |  |              +--| (71)
+                                             |  |              |  |  +----Brachidontes_granulatus
+                                             |  |              |  +--| (69)
+                                             |  |              |     +--Brachidontes_modiolus
+                                             |  |           +--| (25)
+                                             |  |           |  |     +--Brachidontes_pharaonis
+                                             |  |           |  |  +--| (100)
+                                             |  |           |  |  |  +--Brachidontes_variabilis
+                                             |  |           |  +--| (36)
+                                             |  |           |     |     +--Brachidontes_darwinianus
+                                             |  |           |     |  +--| (100)
+                                             |  |           |     |  |  +--Mytilaster_solisianus
+                                             |  |           |     +--| (38)
+                                             |  |           |        |  +--Brachidontes_adamsianus
+                                             |  |           |        +--| (91)
+                                             |  |           |           +--Brachidontes_semilaevis
+                                             |  |        +--| (70)
+                                             |  |        |  +---Brachidontes_rodriguezii
+                                             |  |     +--| (87)
+                                             |  |     |  |  +--Brachidontes_puniceus
+                                             |  |     |  +--| (83)
+                                             |  |     |     +-----Dentimodiolus_striatulus
+                                             |  |  +--| (97)
+                                             |  |  |  |  +--Brachidontes_exustus
+                                             |  |  |  +--| (99)
+                                             |  |  |     |     +--Geukensia_demissa
+                                             |  |  |     |  +--| (100)
+                                             |  |  |     |  |  +--Geukensia_granosissima
+                                             |  |  |     +--| (100)
+                                             |  |  |        +--Ischadium_recurvum
+                                             |  +--| (98)
+                                             |     |           +--Mytilisepta_virgata
+                                             |     |        +--| (96)
+                                             |     |        |  +--Mytilisepta_keenae
+                                             |     |     +--| (100)
+                                             |     |     |  +--Mytilisepta_bifurcata
+                                             |     |  +--| (67)
+                                             |     |  |  +--Semimytilus_patagonicus
+                                             |     +--| (100)
+                                             |        |  +--Perumytilus_purpuratus
+                                             |        +--| (97)
+                                             |           +---Austromytilus_rostratus
+                                          +--| (92)
+                                          |  +-----------------Urumella_concava
+                                       +--| (87)
+                                       |  +-------Dacrydium_vitreum
+                                    +--| (27)
+                                    |  |     +--Amygdalum_watsoni
+                                    |  |  +--| (99)
+                                    |  |  |  +--Amygdalum_anoxicolum
+                                    |  +--| (99)
+                                    |     +--Amygdalum_politum
+                                 +--| (39)
+                                 |  |              +--Lithophaga_antillarum
+                                 |  |           +--| (94)
+                                 |  |           |  +--Lithophaga_zitteliana
+                                 |  |        +--| (98)
+                                 |  |        |  +--Lithophaga_robusta
+                                 |  |     +--| (100)
+                                 |  |     |  +--Lithophaga_lithophaga
+                                 |  |  +--| (100)
+                                 |  |  |  |  +--Lithophaga_nigra
+                                 |  |  |  +--| (100)
+                                 |  |  |     +--Lithophaga_teres
+                                 |  +--| (47)
+                                 |     |  +-------Dacrydium_pacificum
+                                 |     +--| (96)
+                                 |        +---------Dacrydium_zebra
+                              +--| (57)
+                              |  |  +---Bathymodiolus_septemdierum
+                              |  +--| (84)
+                              |     +------------Adula_falcatoides
+                        +-----| (100)
+                        |     +---------Aulacomya_atra
++-----------------------| (100)
+|                       +----------------------------------Crassostrea_virginica
+|
++---------Dosinia_japonica
+|
++--Musculus_impactus
+
+
+Consensus tree in newick format: 
+
+((((((((((((((((Arcuatula_senhousia:0.0919460706,Musculus_cupreus:0.1171706652)99:0.0433533524,Arcuatula_capensis:0.0371591307)100:0.0808876254,(((((Musculus_discors:0.0003803256,Musculus_niger:0.0029664560)100:0.0304543319,Musculus_koreanus:0.0402909954)99:0.0284902545,Arvella_faba:0.0302583408)50:0.0019058090,Musculus_lateralis:0.1322790163)99:0.0502533090,(Musculus_costulatus:0.0920844179,Musculus_subpictus:0.1405802117)99:0.0734723093)93:0.0478827976)98:0.0470455017,((Choromytilus_chorus:0.0000025672,Choromytilus_meridionalis:0.0851684828)100:0.0715277731,(((((((Perna_canaliculus:0.0362026133,Perna_perna:0.0307939360)100:0.0235823614,Perna_viridis:0.0760656171)99:0.0486896257,Arcuatula_papyria:0.0307158549)77:0.0071755559,Parabrachidontes_leucostictus:0.0999924058)74:0.0130170715,Mytella_strigata:0.1398234570)90:0.0144789741,Parabrachidontes_amnicus:0.0426068623)87:0.0184747440,Parabrachidontes_cochinensis:0.0318346129)74:0.0146621821)94:0.0265423962)100:0.0805826075,((((((Crenomytilus_grayanus:0.0313472152,(Mytilus_californianus:0.0089652789,Mytilus_coruscus:0.0615690589)100:0.0494749383)80:0.0068840607,((((Mytilus_chilensis:0.0014638743,Mytilus_platensis:0.0000931098)100:0.0121055080,(Mytilus_edulis:0.0168530188,Mytilus_galloprovincialis:0.0052456783)100:0.0129925780)100:0.0353854265,Mytilus_trossulus:0.0506837239)100:0.0902115062,Adula_californiensis:0.0401721064)80:0.0686529897)99:0.0425056655,Trichomya_hirsuta:0.0461857801)99:0.0197556864,Dentimodiolus_subsulcatus:0.1393603723)93:0.0070811466,Gregariella_semigranata:0.0646234852)100:0.0447924965,Gregariella_coarctata:0.1458839817)100:0.0440987590)89:0.0227308092,(Septifer_excisus:0.0852367409,Septifer_bilocularis:0.2716679932)100:0.1376534236)99:0.0327443152,Dacrydium_panamense:0.2064818870)84:0.0129444079,((((((((Brachidontes_domingensis:0.0407549900,(Brachidontes_erosus:0.0198635806,Brachidontes_ustulatus:0.0013853327)86:0.0123475986)34:0.0106224318,(Brachidontes_mutabilis:0.0245261922,((Mytilaster_minimus:0.0107322444,Mytilaster_solidus:0.0450565538)100:0.0847174934,Brachidontes_crebristriatus:0.0308777812)92:0.0573415397)69:0.0088357851)48:0.0060781949,(Brachidontes_granulatus:0.1263756446,Brachidontes_modiolus:0.0285375362)69:0.0168304459)71:0.0104505107,((Brachidontes_pharaonis:0.0609211555,Brachidontes_variabilis:0.0419302238)100:0.0177678154,((Brachidontes_darwinianus:0.0025707579,Mytilaster_solisianus:0.0028080729)100:0.0430036864,(Brachidontes_adamsianus:0.0697423922,Brachidontes_semilaevis:0.0448542597)91:0.0195336214)38:0.0062320634)36:0.0039116892)25:0.0047028913,Brachidontes_rodriguezii:0.1025922453)70:0.0252647973,(Brachidontes_puniceus:0.0304975214,Dentimodiolus_striatulus:0.1439492852)83:0.0303505387)87:0.0150597059,(Brachidontes_exustus:0.0412243173,((Geukensia_demissa:0.0877441167,Geukensia_granosissima:0.0068376842)100:0.0426079076,Ischadium_recurvum:0.0091956662)100:0.0458149249)99:0.0656111293)97:0.0121333910,((((Mytilisepta_virgata:0.0072072850,Mytilisepta_keenae:0.0354497324)96:0.0105388973,Mytilisepta_bifurcata:0.0091642025)100:0.0582516022,Semimytilus_patagonicus:0.0823552039)67:0.0076885868,(Perumytilus_purpuratus:0.0709069404,Austromytilus_rostratus:0.0933891559)97:0.0130299687)100:0.0474101213)98:0.0421759424)82:0.0278780314,Urumella_concava:0.4204684728)92:0.0098425807,Dacrydium_vitreum:0.1943194392)87:0.0316947639,((Amygdalum_watsoni:0.0062481686,Amygdalum_anoxicolum:0.0539130325)99:0.0268500954,Amygdalum_politum:0.0806447514)99:0.0758640154)27:0.0043277446,(((((Lithophaga_antillarum:0.0000023233,Lithophaga_zitteliana:0.0056382511)94:0.0000021549,Lithophaga_robusta:0.0056682142)98:0.0413440760,Lithophaga_lithophaga:0.0434987431)100:0.0474746199,(Lithophaga_nigra:0.0387969848,Lithophaga_teres:0.0334626836)100:0.0763290173)100:0.0709886702,(Dacrydium_pacificum:0.2057333193,Dacrydium_zebra:0.2448195375)96:0.0813490109)47:0.0260831967)39:0.0098949116,(Bathymodiolus_septemdierum:0.1129640679,Adula_falcatoides:0.3003390886)84:0.0275175241)57:0.0195768588,Aulacomya_atra:0.2460807486)100:0.1481474391,Crassostrea_virginica:0.8197654552)100:0.5612213094,Dosinia_japonica:0.2395859705,Musculus_impactus:0.0877853616);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 21:13:20 2026
+Total CPU time used: 341.44864 seconds (0h:5m:41s)
+Total wall-clock time used: 347.2843361 seconds (0h:5m:47s)
+

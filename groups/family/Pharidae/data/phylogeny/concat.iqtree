@@ -1,0 +1,272 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 29 taxa with 5 partitions and 4602 total sites (53.3546% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	19	349	151	45	145	145	16S.fasta
+   2	DNA	13	1677	144	59	1506	1506	18S.fasta
+   3	DNA	12	1195	156	56	1042	1042	28S.fasta
+   4	DNA	24	405	226	138	164	164	COI.fasta
+   5	DNA	10	976	580	261	316	316	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: HKY+F:16S.fasta,HKY+R3:18S.fasta,TN+R3:28S.fasta,TIM+F+R3:COI.fasta,TPM2u+F+R2:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  HKY+F             -1568.026    3146.052 + 3.01e-314    3146.227 + 3.23e-314    3165.327 + 1.48e-323
+   2  HKY+R3            -3712.611    7437.223 + 3.01e-314    7437.273 + 3.23e-314    7469.771 + 1.48e-323
+   3  TN+R3             -2910.560    5835.119 + 3.01e-314    5835.213 + 3.23e-314    5870.720 + 1.48e-323
+   4  TIM+F+R3          -3952.471    7926.942 + 3.01e-314    7927.613 + 3.23e-314    7970.984 + 1.48e-323
+   5  TPM2u+F+R2        -5130.031   10276.062 + 3.01e-314   10276.211 + 3.23e-314   10315.130 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  HKY+F          0.4503  HKY{2.09915}+F{0.277402,0.178981,0.248054,0.295562}
+   2  HKY+F+R3       0.0814  HKY{3.20141}+F{0.245044,0.23535,0.277921,0.241684}+R3{0.648587,1.08013e-15,0.331217,1.3717,0.0201959,27.0188}
+   3  TN+F+R3        0.1236  TN{6.9256,1.79736}+F{0.202375,0.287271,0.238587,0.271766}+R3{0.578102,8.01198e-16,0.384459,0.953714,0.0374393,16.9163}
+   4  TIM+F+R3       3.2699  TIM{13.4135,2.82662,5.67471}+F{0.25536,0.180695,0.242792,0.321153}+R3{0.694636,0.0618815,0.240531,1.81772,0.0648335,8.01741}
+   5  TPM2u+F+R2     2.9061  TPM2u{1.74497,1.61285}+F{0.218864,0.310004,0.284161,0.186971}+R2{0.392742,0.062578,0.607258,1.60627}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -17247.1764 (s.e. 291.5152)
+Unconstrained log-likelihood (without tree): -18346.7305
+Number of free parameters (#branches + #model parameters): 97
+Akaike information criterion (AIC) score: 34688.3527
+Corrected Akaike information criterion (AICc) score: 34692.5738
+Bayesian information criterion (BIC) score: 35312.4746
+
+Marginal log-likelihood of the tree: -22395.1002
+Marginal Akaike information criterion (mAIC) score: 44984.2004
+
+Total tree length (sum of branch lengths): 3.1099
+Sum of internal branch lengths: 0.6159 (19.8048% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Mytilus_edulis' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                      +--Cultellus_attenuatus
+                   +--| (65)
+                   |  |  +--Cultellus_subellipticus
+                   |  +--| (97)
+                   |     +--Pharella_acutidens
+                +--| (41)
+                |  |     +--Novaculina_gangetica
+                |  |  +--| (99)
+                |  |  |  +--Novaculina_myanmarensis
+                |  +--| (68)
+                |     |     +--Sinonovacula_constricta
+                |     |  +--| (98)
+                |     |  |  +------Pharella_javanica
+                |     +--| (99)
+                |        +--Sinonovacula_mollis
+             +--| (36)
+             |  +--Cenonovaculina_siamensis
+          +--| (30)
+          |  |        +--Phaxas_pellucidus
+          |  |     +--| (100)
+          |  |     |  +--Pharus_legumen
+          |  |  +--| (34)
+          |  |  |  |     +--Siliqua_alta
+          |  |  |  |  +**| (25)
+          |  |  |  |  |  +--Siliqua_radiata
+          |  |  |  +--| (61)
+          |  |  |     +--Siliqua_minima
+          |  +--| (49)
+          |     +--Cultellus_maximus
+       +--| (69)
+       |  |                 +--Ensis_ensis
+       |  |              +--| (50)
+       |  |              |  +--Ensis_goreensis
+       |  |           +--| (41)
+       |  |           |  +--Ensis_magnus
+       |  |        +--| (50)
+       |  |        |  +--Ensis_siliqua
+       |  |     +--| (85)
+       |  |     |  +--Ensis_minor
+       |  |  +--| (75)
+       |  |  |  |  +--Ensis_macha
+       |  |  |  +--| (62)
+       |  |  |     |  +--Ensis_terranovensis
+       |  |  |     +--| (99)
+       |  |  |        +--Ensis_leei
+       |  +--| (35)
+       |     |  +--Siliqua_patula
+       |     +--| (22)
+       |        +--Uninovaculina_chinensis
+   +---| (100)
+   |   +--Ensiculus_cultellus
++--| (99)
+|  +----Solen_strictus
+|
++--------------Hiatella_arctica
+|
++-----------------------------------------------------------Mytilus_edulis
+
+Tree in newick format:
+
+((((((((Cultellus_attenuatus:0.0556677959,(Cultellus_subellipticus:0.0064704248,Pharella_acutidens:0.0085060294)97:0.0106232771)65:0.0262956742,((Novaculina_gangetica:0.0199035622,Novaculina_myanmarensis:0.0226120494)99:0.0212239516,((Sinonovacula_constricta:0.0048013053,Pharella_javanica:0.1539441814)98:0.0381723458,Sinonovacula_mollis:0.0127219224)99:0.0488695015)68:0.0081274090)41:0.0058565784,Cenonovaculina_siamensis:0.0238282441)36:0.0065834929,(((Phaxas_pellucidus:0.0427336128,Pharus_legumen:0.0040589939)100:0.0403941234,((Siliqua_alta:0.0176288535,Siliqua_radiata:0.0383572821)25:0.0000023255,Siliqua_minima:0.0224281802)61:0.0260710480)34:0.0016748301,Cultellus_maximus:0.0212724408)49:0.0124093456)30:0.0113916652,((((((Ensis_ensis:0.0155216512,Ensis_goreensis:0.0362638962)50:0.0104039352,Ensis_magnus:0.0092619223)41:0.0064591146,Ensis_siliqua:0.0090275661)50:0.0136846534,Ensis_minor:0.0037977955)85:0.0449793069,(Ensis_macha:0.0322731595,(Ensis_terranovensis:0.0044723912,Ensis_leei:0.0159695339)99:0.0165120801)62:0.0151375791)75:0.0329824975,(Siliqua_patula:0.0677567583,Uninovaculina_chinensis:0.0241919671)22:0.0078453822)35:0.0132334869)69:0.0190308948,Ensiculus_cultellus:0.0640769943)100:0.0928387003,Solen_strictus:0.1279398204)99:0.0851139648,Hiatella_arctica:0.3282998891,Mytilus_edulis:1.3002309703);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -17247.964162
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                      +--Cultellus_attenuatus
+                   +--| (65)
+                   |  |  +--Cultellus_subellipticus
+                   |  +--| (97)
+                   |     +--Pharella_acutidens
+                +--| (41)
+                |  |     +--Novaculina_gangetica
+                |  |  +--| (99)
+                |  |  |  +--Novaculina_myanmarensis
+                |  +--| (68)
+                |     |     +--Sinonovacula_constricta
+                |     |  +--| (98)
+                |     |  |  +------Pharella_javanica
+                |     +--| (99)
+                |        +--Sinonovacula_mollis
+             +--| (36)
+             |  +--Cenonovaculina_siamensis
+          +--| (30)
+          |  |        +--Phaxas_pellucidus
+          |  |     +--| (100)
+          |  |     |  +--Pharus_legumen
+          |  |  +--| (34)
+          |  |  |  |     +--Siliqua_alta
+          |  |  |  |  +--| (36)
+          |  |  |  |  |  +--Siliqua_minima
+          |  |  |  +--| (61)
+          |  |  |     +--Siliqua_radiata
+          |  +--| (49)
+          |     +--Cultellus_maximus
+       +--| (69)
+       |  |                    +--Ensis_ensis
+       |  |                 +--| (50)
+       |  |                 |  +--Ensis_goreensis
+       |  |              +--| (41)
+       |  |              |  +--Ensis_magnus
+       |  |           +--| (50)
+       |  |           |  +--Ensis_siliqua
+       |  |        +--| (85)
+       |  |        |  +--Ensis_minor
+       |  |     +--| (75)
+       |  |     |  |  +--Ensis_macha
+       |  |     |  +--| (62)
+       |  |     |     |  +--Ensis_terranovensis
+       |  |     |     +--| (99)
+       |  |     |        +--Ensis_leei
+       |  |  +--| (32)
+       |  |  |  +--Siliqua_patula
+       |  +--| (35)
+       |     +--Uninovaculina_chinensis
+   +---| (100)
+   |   +--Ensiculus_cultellus
++--| (99)
+|  +----Solen_strictus
+|
++--------------Hiatella_arctica
+|
++-----------------------------------------------------------Mytilus_edulis
+
+
+Consensus tree in newick format: 
+
+((((((((Cultellus_attenuatus:0.0558902431,(Cultellus_subellipticus:0.0064929018,Pharella_acutidens:0.0084957714)97:0.0103837494)65:0.0265040542,((Novaculina_gangetica:0.0199680967,Novaculina_myanmarensis:0.0226699489)99:0.0209905116,((Sinonovacula_constricta:0.0050504017,Pharella_javanica:0.1543480108)98:0.0367527627,Sinonovacula_mollis:0.0134271162)99:0.0478885621)68:0.0090685548)41:0.0055105181,Cenonovaculina_siamensis:0.0239493131)36:0.0068239248,(((Phaxas_pellucidus:0.0428371207,Pharus_legumen:0.0040564516)100:0.0405060704,((Siliqua_alta:0.0175779460,Siliqua_minima:0.0224290844)36:0.0000024666,Siliqua_radiata:0.0385851979)61:0.0262083067)34:0.0016060899,Cultellus_maximus:0.0210216793)49:0.0124668863)30:0.0116679583,(((((((Ensis_ensis:0.0154991650,Ensis_goreensis:0.0364234508)50:0.0104445837,Ensis_magnus:0.0092788128)41:0.0064716325,Ensis_siliqua:0.0090043504)50:0.0130963691,Ensis_minor:0.0043127784)85:0.0439848742,(Ensis_macha:0.0324973932,(Ensis_terranovensis:0.0044055481,Ensis_leei:0.0161329020)99:0.0164071141)62:0.0152560230)75:0.0251912413,Siliqua_patula:0.0663826439)32:0.0109587900,Uninovaculina_chinensis:0.0296272804)35:0.0131082418)69:0.0189070457,Ensiculus_cultellus:0.0641419195)100:0.0927009560,Solen_strictus:0.1279197789)99:0.0850569678,Hiatella_arctica:0.3281761338,Mytilus_edulis:1.3004096038);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 23:12:44 2026
+Total CPU time used: 25.633073 seconds (0h:0m:25s)
+Total wall-clock time used: 26.02782702 seconds (0h:0m:26s)
+

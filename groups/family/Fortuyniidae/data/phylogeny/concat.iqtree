@@ -1,0 +1,204 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 15 taxa with 2 partitions and 1918 total sites (23.6948% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	11	1633	138	74	1380	1380	18S.fasta
+   2	DNA	14	285	121	77	178	178	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: K2P+I:18S.fasta,GTR+F+I+R2:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  K2P+I             -3925.673    7857.346 + 3.03e-314    7857.361 + 3.23e-314    7873.540 + 1.48e-323
+   2  GTR+F+I+R2        -1632.319    3288.638 + 3.03e-314    3289.786 + 3.23e-314    3332.468 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  K2P+I          0.1550  K2P{3.06514}+FQ+I{0.717292}
+   2  GTR+F+I+R2     5.8416  GTR{0.0001,15.4326,18.0192,0.0001,100}+F{0.306464,0.189741,0.234494,0.269301}+I{0.590061}+R2{0.246153,0.661468,0.163786,5.11141}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -5553.5895 (s.e. 140.5172)
+Unconstrained log-likelihood (without tree): -5261.8641
+Number of free parameters (#branches + #model parameters): 41
+Akaike information criterion (AIC) score: 11189.1789
+Corrected Akaike information criterion (AICc) score: 11191.0148
+Bayesian information criterion (BIC) score: 11417.0995
+
+Marginal log-likelihood of the tree: -6187.8976
+Marginal Akaike information criterion (mAIC) score: 12457.7952
+
+Total tree length (sum of branch lengths): 1.6268
+Sum of internal branch lengths: 0.2525 (15.5226% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Aphonopelma_steindachneri' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                            +--Alismobates_pseudoreticulatus
+                         +--| (78)
+                         |  +--Alismobates_reticulatus
+                      +--| (34)
+                      |  |  +--Litoribates_bonairensis
+                      |  +--| (94)
+                      |     +--Litoribates_floridae
+                   +--| (43)
+                   |  |        +--Fortuynia_longiseta
+                   |  |     +--| (52)
+                   |  |     |  |     +--Fortuynia_rotunda
+                   |  |     |  |  +--| (59)
+                   |  |     |  |  |  +--Fortuynia_atlantica
+                   |  |     |  +--| (50)
+                   |  |     |     |  +--Fortuynia_smiti
+                   |  |     |     +--| (60)
+                   |  |     |        +--Fortuynia_churaumi
+                   |  |  +--| (67)
+                   |  |  |  +--Fortuynia_shibai
+                   |  +--| (86)
+                   |     +---Thalassozetes_barbara
+           +-------| (95)
+           |       +**Alismobates_inexpectatus
++----------| (91)
+|          +-----------------------Carabodes_labyrinthicus
+|
++----------------------------------------------------Histiostoma_feroniarum
+|
++-----------------------------------------------------------Aphonopelma_steindachneri
+
+Tree in newick format:
+
+((((((Alismobates_pseudoreticulatus:0.0185163344,Alismobates_reticulatus:0.0113829965)78:0.0088996003,(Litoribates_bonairensis:0.0057442452,Litoribates_floridae:0.0060345960)94:0.0087473564)34:0.0030000428,(((Fortuynia_longiseta:0.0149411955,((Fortuynia_rotunda:0.0116363466,Fortuynia_atlantica:0.0128464701)59:0.0039171845,(Fortuynia_smiti:0.0112203634,Fortuynia_churaumi:0.0297933247)60:0.0067585617)50:0.0027511803)52:0.0043269732,Fortuynia_shibai:0.0229846261)67:0.0129743046,Thalassozetes_barbara:0.0421432884)86:0.0090225874)43:0.0157677686,Alismobates_inexpectatus:0.0000027716)95:0.0731101919,Carabodes_labyrinthicus:0.2083991976)91:0.1032432118,Histiostoma_feroniarum:0.4596730027,Aphonopelma_steindachneri:0.5189483448);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -5553.588874
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                            +--Alismobates_pseudoreticulatus
+                         +--| (78)
+                         |  +--Alismobates_reticulatus
+                      +--| (34)
+                      |  |  +--Litoribates_bonairensis
+                      |  +--| (94)
+                      |     +--Litoribates_floridae
+                   +--| (43)
+                   |  |        +--Fortuynia_longiseta
+                   |  |     +--| (52)
+                   |  |     |  |     +--Fortuynia_rotunda
+                   |  |     |  |  +--| (59)
+                   |  |     |  |  |  +--Fortuynia_atlantica
+                   |  |     |  +--| (50)
+                   |  |     |     |  +--Fortuynia_smiti
+                   |  |     |     +--| (60)
+                   |  |     |        +--Fortuynia_churaumi
+                   |  |  +--| (67)
+                   |  |  |  +--Fortuynia_shibai
+                   |  +--| (86)
+                   |     +---Thalassozetes_barbara
+           +-------| (95)
+           |       +--Alismobates_inexpectatus
++----------| (91)
+|          +-----------------------Carabodes_labyrinthicus
+|
++----------------------------------------------------Histiostoma_feroniarum
+|
++-----------------------------------------------------------Aphonopelma_steindachneri
+
+
+Consensus tree in newick format: 
+
+((((((Alismobates_pseudoreticulatus:0.0185115353,Alismobates_reticulatus:0.0113804004)78:0.0088957430,(Litoribates_bonairensis:0.0057390225,Litoribates_floridae:0.0060372979)94:0.0087492495)34:0.0030010952,(((Fortuynia_longiseta:0.0149430139,((Fortuynia_rotunda:0.0116406021,Fortuynia_atlantica:0.0128364636)59:0.0039163216,(Fortuynia_smiti:0.0112160508,Fortuynia_churaumi:0.0298011423)60:0.0067620796)50:0.0027592759)52:0.0042140961,Fortuynia_shibai:0.0230050854)67:0.0130711418,Thalassozetes_barbara:0.0421449807)86:0.0090176028)43:0.0157646249,Alismobates_inexpectatus:0.0000021825)95:0.0731317227,Carabodes_labyrinthicus:0.2083276205)91:0.1033777026,Histiostoma_feroniarum:0.4595389495,Aphonopelma_steindachneri:0.5188754265);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 18:44:54 2026
+Total CPU time used: 2.969733 seconds (0h:0m:2s)
+Total wall-clock time used: 3.054693937 seconds (0h:0m:3s)
+

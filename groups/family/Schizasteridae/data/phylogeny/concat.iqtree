@@ -1,0 +1,230 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 20 taxa with 3 partitions and 2095 total sites (30.4033% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	15	426	94	31	359	359	16S.fasta
+   2	DNA	9	894	74	11	837	837	28S.fasta
+   3	DNA	19	775	321	212	518	518	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM2u+I:16S.fasta,TN+F+I:28S.fasta,GTR+I:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM2u+I           -1146.016    2300.032 + 3.03e-314    2300.127 + 3.23e-314    2316.250 + 1.48e-323
+   2  TN+F+I            -1648.665    3311.330 + 3.03e-314    3311.457 + 3.23e-314    3344.900 + 1.48e-323
+   3  GTR+I             -4338.785    8691.571 + 3.03e-314    8691.717 + 3.23e-314    8724.141 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM2u+F+I      0.5157  TPM2u{6.01519,15.753}+F{0.280808,0.214903,0.25652,0.24777}+I{0.777098}
+   2  TN+F+I         0.2122  TN{1.99434,6.82819}+F{0.22856,0.290026,0.312856,0.168559}+I{0.803951}
+   3  GTR+F+I        2.1750  GTR{2.71128,6.57572,3.72887,0.0001,11.3123}+F{0.277896,0.242607,0.197399,0.282098}+I{0.657166}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -7125.3172 (s.e. 201.1431)
+Unconstrained log-likelihood (without tree): -7290.5622
+Number of free parameters (#branches + #model parameters): 60
+Akaike information criterion (AIC) score: 14370.6344
+Corrected Akaike information criterion (AICc) score: 14374.2332
+Bayesian information criterion (BIC) score: 14709.4729
+
+Marginal log-likelihood of the tree: -8371.9870
+Marginal Akaike information criterion (mAIC) score: 16863.9741
+
+Total tree length (sum of branch lengths): 0.7328
+Sum of internal branch lengths: 0.1506 (20.5541% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0005) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Hemicentrotus_pulcherrimus' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                           +--Abatus_cavernosus
+                                        +--| (54)
+                                        |  |  +--Abatus_ingens
+                                        |  +**| (40)
+                                        |     +--Abatus_curvidens
+                                     +--| (79)
+                                     |  |  +--Abatus_shackletoni
+                                     |  +--| (82)
+                                     |     +--Abatus_koehleri
+                                  +--| (67)
+                                  |  |  +--Abatus_cordatus
+                                  |  +--| (98)
+                                  |     +--Abatus_agassizii
+                               +--| (35)
+                               |  +----Abatus_nimrodi
+                       +-------| (17)
+                       |       |     +--Brisaster_fragilis
+                       |       +-----| (100)
+                       |             +**Brisaster_latifrons
+                   +---| (59)
+                   |   |                    +**Hypselaster_limicolus
+                   |   |           +--------| (15)
+                   |   |           |        +**Ova_canalifera
+                   |   |     +-----| (14)
+                   |   |     |     +-------------Schizaster_doederleini
+                   |   |  +--| (12)
+                   |   |  |  +----------------------------Diploporaster_savignyi
+                   |   +--| (6)
+                   |      +-------------------Moira_stygia
+                +--| (78)
+                |  +-------------------------Echinocardium_cordatum
+       +--------| (99)
+       |        +-------------------Meoma_ventricosa
++------| (89)
+|      +----------------------------Encope_aberrans
+|
++-----------------------Clypeaster_japonicus
+|
++-----------------------------------------Hemicentrotus_pulcherrimus
+
+Tree in newick format:
+
+((((((((((Abatus_cavernosus:0.0037232907,(Abatus_ingens:0.0077216878,Abatus_curvidens:0.0061927637)40:0.0000022913)54:0.0022223576,(Abatus_shackletoni:0.0012554536,Abatus_koehleri:0.0055345772)82:0.0048076604)79:0.0025007118,(Abatus_cordatus:0.0035736281,Abatus_agassizii:0.0061269383)98:0.0048009348)67:0.0022222691,Abatus_nimrodi:0.0133938465)35:0.0076527433,(Brisaster_fragilis:0.0031165548,Brisaster_latifrons:0.0000010000)100:0.0160047310)17:0.0198462491,((((Hypselaster_limicolus:0.0000010000,Ova_canalifera:0.0000021272)15:0.0228416542,Schizaster_doederleini:0.0355316012)14:0.0159908487,Diploporaster_savignyi:0.0716377059)12:0.0095395377,Moira_stygia:0.0510930779)6:0.0046654571)59:0.0098101627,Echinocardium_cordatum:0.0656578520)78:0.0085977707,Meoma_ventricosa:0.0501929327)99:0.0238077653,Encope_aberrans:0.0715819052)89:0.0181587745,Clypeaster_japonicus:0.0587521632,Hemicentrotus_pulcherrimus:0.1042839942);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -7125.330654
+Robinson-Foulds distance between ML tree and consensus tree: 12
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                              +--Abatus_cavernosus
+                                           +--| (54)
+                                           |  |  +--Abatus_ingens
+                                           |  +--| (40)
+                                           |     +--Abatus_curvidens
+                                        +--| (79)
+                                        |  |  +--Abatus_shackletoni
+                                        |  +--| (82)
+                                        |     +--Abatus_koehleri
+                                     +--| (67)
+                                     |  |  +--Abatus_cordatus
+                                     |  +--| (98)
+                                     |     +--Abatus_agassizii
+                                  +--| (43)
+                                  |  +--Hypselaster_limicolus
+                               +--| (79)
+                               |  +----Abatus_nimrodi
+                       +-------| (84)
+                       |       |     +--Brisaster_fragilis
+                       |       +-----| (100)
+                       |             +--Brisaster_latifrons
+                   +---| (59)
+                   |   |           +--------Ova_canalifera
+                   |   |     +-----| (78)
+                   |   |     |     +-------------Schizaster_doederleini
+                   |   |  +--| (67)
+                   |   |  |  +----------------------------Diploporaster_savignyi
+                   |   +--| (34)
+                   |      +-------------------Moira_stygia
+                +--| (78)
+                |  +-------------------------Echinocardium_cordatum
+       +--------| (99)
+       |        +-------------------Meoma_ventricosa
++------| (89)
+|      +----------------------------Encope_aberrans
+|
++-----------------------Clypeaster_japonicus
+|
++-----------------------------------------Hemicentrotus_pulcherrimus
+
+
+Consensus tree in newick format: 
+
+(((((((((((Abatus_cavernosus:0.0037252505,(Abatus_ingens:0.0077228970,Abatus_curvidens:0.0061936386)40:0.0000028350)54:0.0022211288,(Abatus_shackletoni:0.0012554899,Abatus_koehleri:0.0055346986)82:0.0048103125)79:0.0025057460,(Abatus_cordatus:0.0035730971,Abatus_agassizii:0.0061272444)98:0.0048000964)67:0.0008389226,Hypselaster_limicolus:0.0000021475)43:0.0013696154,Abatus_nimrodi:0.0134003475)79:0.0076517489,(Brisaster_fragilis:0.0031171852,Brisaster_latifrons:0.0000023989)100:0.0160063683)84:0.0197943774,(((Ova_canalifera:0.0228360508,Schizaster_doederleini:0.0355421299)78:0.0160237484,Diploporaster_savignyi:0.0716230155)67:0.0095115292,Moira_stygia:0.0510937919)34:0.0046637290)59:0.0098361084,Echinocardium_cordatum:0.0656748373)78:0.0085514044,Meoma_ventricosa:0.0502152044)99:0.0238043672,Encope_aberrans:0.0716017381)89:0.0180887167,Clypeaster_japonicus:0.0587850162,Hemicentrotus_pulcherrimus:0.1042866344);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 00:40:27 2027
+Total CPU time used: 5.500279 seconds (0h:0m:5s)
+Total wall-clock time used: 5.60709691 seconds (0h:0m:5s)
+

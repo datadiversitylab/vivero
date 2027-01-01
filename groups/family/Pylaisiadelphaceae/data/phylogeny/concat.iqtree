@@ -1,0 +1,484 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 82 taxa with 5 partitions and 4027 total sites (37.2259% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	19	1059	163	40	504	504	28S.fasta
+   2	DNA	26	471	154	42	346	346	ITS.fasta
+   3	DNA	72	1427	559	553	745	745	RBCL.fasta
+   4	DNA	69	657	283	146	416	416	RPS4.fasta
+   5	DNA	65	413	178	66	275	275	TRNLF.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TN:28S.fasta,HKY+I+R2:ITS.fasta,TN+F+R2:RBCL.fasta,TVM+F+I+R3:RPS4.fasta,K3Pu+F+I+R3:TRNLF.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TN                -4187.378    8380.755 + 3.03e-314    8380.778 + 3.23e-314    8395.651 + 1.48e-323
+   2  HKY+I+R2          -2148.359    4306.719 + 3.03e-314    4306.848 + 3.23e-314    4327.493 + 1.48e-323
+   3  TN+F+R2           -9756.005   19528.010 + 3.03e-314   19528.111 + 3.23e-314   19570.117 + 1.48e-323
+   4  TVM+F+I+R3        -4635.237    9296.473 + 3.03e-314    9297.039 + 3.23e-314    9354.813 + 1.48e-323
+   5  K3Pu+F+I+R3       -2675.924    5373.848 + 3.03e-314    5374.506 + 3.23e-314    5418.106 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TN+F           0.9463  TN{1.03239,1.97504}+F{0.24101,0.251443,0.315319,0.192228}
+   2  HKY+F+I+R2     0.7790  HKY{2.21871}+F{0.243153,0.285911,0.267966,0.20297}+I{0.578281}+R2{0.390837,1.29247,0.0308821,16.0239}
+   3  TN+F+R2        1.0215  TN{2.89138,6.34773}+F{0.297671,0.170468,0.214376,0.317485}+R2{0.890725,0.492248,0.109275,5.1388}
+   4  TVM+F+I+R3     1.2138  TVM{1.32129,8.30404,0.260389,1.53271}+F{0.402224,0.137694,0.145678,0.314403}+I{0.439635}+R3{0.399638,0.539001,0.141955,3.64515,0.0187719,14.2313}
+   5  K3Pu+F+I+R3    0.9754  K3Pu{3.24407,0.492596}+F{0.292652,0.184632,0.154092,0.368624}+I{0.545351}+R3{0.354088,0.915403,0.0894248,4.92884,0.0111358,21.1126}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -23329.5650 (s.e. 473.1394)
+Unconstrained log-likelihood (without tree): -17681.6022
+Number of free parameters (#branches + #model parameters): 206
+Akaike information criterion (AIC) score: 47071.1299
+Corrected Akaike information criterion (AICc) score: 47093.4556
+Bayesian information criterion (BIC) score: 48369.0900
+
+Marginal log-likelihood of the tree: -28277.8460
+Marginal Akaike information criterion (mAIC) score: 56967.6919
+
+Total tree length (sum of branch lengths): 1.5895
+Sum of internal branch lengths: 0.4844 (30.4741% of tree length)
+
+WARNING: 5 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Brachythecium_rutabulum' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                        +--Aptychella_proligera
+                                     +--| (100)
+                                     |  |     +--Aptychella_brevinervis
+                                     |  |  +--| (96)
+                                     |  |  |  +--Aptychella_oblongifolia
+                                     |  +--| (97)
+                                     |     +--Aptychella_pseudobrevinervis
+                                  +--| (94)
+                                  |  |                    +--Aptychella_formosana
+                                  |  |                 +--| (94)
+                                  |  |                 |  +--Aptychella_yuennanensis
+                                  |  |              +--| (97)
+                                  |  |              |  +--Aptychella_subdelicata
+                                  |  |           +--| (99)
+                                  |  |           |  +--Aptychella_minutissima
+                                  |  |        +--| (99)
+                                  |  |        |  +--Aptychella_rubiginosa
+                                  |  |     +--| (99)
+                                  |  |     |  +--Aptychella_muelleri
+                                  |  |  +--| (99)
+                                  |  |  |  +--Aptychella_triangularis
+                                  |  +--| (95)
+                                  |     +--Aptychella_yakumontana
+                               +--| (81)
+                               |  +--Aptychella_robusta
+                            +--| (74)
+                            |  +--Aptychella_planula
+                         +--| (99)
+                         |  +--Aptychella_imbricata
+                      +--| (94)
+                      |  +--Gammiella_pterogonioides
+                   +--| (77)
+                   |  |     +--Aptychella_tenuiramea
+                   |  |  +--| (96)
+                   |  |  |  +--Platygyrium_repens
+                   |  +--| (98)
+                   |     +--Hageniella_micans
+                +**| (59)
+                |  |     +--Clastobryellina_ceylonensis
+                |  |  +--| (100)
+                |  |  |  +--Clastobryellina_orientalis
+                |  +--| (100)
+                |     +--Clastobryellina_merrillii
+             +--| (74)
+             |  |                       +--Brotherella_recurvans
+             |  |                    +--| (28)
+             |  |                    |  |  +--Brotherella_henonii
+             |  |                    |  +--| (29)
+             |  |                    |     +-----------------------Brotherella_nictans
+             |  |                 +--| (83)
+             |  |                 |  |        +--Brotherella_complanata
+             |  |                 |  |     +--| (95)
+             |  |                 |  |     |  +**Brotherella_cuspidata
+             |  |                 |  |  +--| (43)
+             |  |                 |  |  |  +--Brotherella_fauriei
+             |  |                 |  +--| (34)
+             |  |                 |     +--Heterophyllium_nematosum
+             |  |              +--| (54)
+             |  |              |  |        +**Brotherella_falcata
+             |  |              |  |     +**| (88)
+             |  |              |  |     |  +--Wijkia_concavifolia
+             |  |              |  |  +--| (99)
+             |  |              |  |  |  +--Brotherella_curvirostris
+             |  |              |  +--| (100)
+             |  |              |     +--Wijkia_deflexifolia
+             |  |           +--| (87)
+             |  |           |  |     +--Pylaisiadelpha_tenuirostris
+             |  |           |  |  +--| (89)
+             |  |           |  |  |  +--Wijkia_tanytricha
+             |  |           |  +--| (74)
+             |  |           |     |  +--Pylaisiadelpha_tristoviridis
+             |  |           |     +--| (78)
+             |  |           |        |  +--Pylaisiadelpha_capillacea
+             |  |           |        +--| (100)
+             |  |           |           +--Wijkia_hornschuchii
+             |  |        +--| (78)
+             |  |        |  |  +--Orientobryum_oligonema
+             |  |        |  +--| (100)
+             |  |        |     +--Orientobryum_ovalifolium
+             |  |     +--| (46)
+             |  |     |  |     +--Isocladiella_surcularis
+             |  |     |  |  +--| (81)
+             |  |     |  |  |  |  +--Yakushimabryum_brevigemmium
+             |  |     |  |  |  +--| (100)
+             |  |     |  |  |     |  +--Yakushimabryum_subintegrum
+             |  |     |  |  |     +--| (100)
+             |  |     |  |  |        +--Yakushimabryum_tonkinense
+             |  |     |  +--| (75)
+             |  |     |     |     +--Isopterygium_tenerum
+             |  |     |     |  +--| (99)
+             |  |     |     |  |  |     +--Pterogonidium_pulchellum
+             |  |     |     |  |  |  +--| (99)
+             |  |     |     |  |  |  |  +--Isopterygium_albescens
+             |  |     |     |  |  +--| (100)
+             |  |     |     |  |     +--Isopterygium_tenerifolium
+             |  |     |     +--| (99)
+             |  |     |        +--Isopterygium_propaguliferum
+             |  |  +--| (56)
+             |  |  |  |        +--Taxithelium_planum
+             |  |  |  |     +--| (98)
+             |  |  |  |     |  +--Taxithelium_nepalense
+             |  |  |  |  +--| (99)
+             |  |  |  |  |  +--Taxithelium_lindbergii
+             |  |  |  +--| (100)
+             |  |  |     +--Taxithelium_kerianum
+             |  +--| (55)
+             |     +---Gammiella_panchienii
+          +--| (69)
+          |  |        +**Trachyphyllum_gastrodes
+          |  |     +--| (99)
+          |  |     |  +--Trachyphyllum_dusenii
+          |  |  +--| (100)
+          |  |  |  +--Trachyphyllum_jeyporense
+          |  +**| (69)
+          |     |  +--Clastobryum_cuculligerum
+          |     +--| (99)
+          |        |  +--Clastobryum_glabrescens
+          |        +--| (99)
+          |           |  +--Clastobryum_scalare
+          |           +--| (99)
+          |              +--Clastobryum_spiculiferum
+       +--| (78)
+       |  |        +--Pseudotrismegistia_amblyostega
+       |  |     +--| (97)
+       |  |     |  +--Pseudotrismegistia_undulata
+       |  |  +--| (82)
+       |  |  |  |  +--Wijkia_extenuata
+       |  |  |  +--| (81)
+       |  |  |     +--Wijkia_surcularis
+       |  +--| (73)
+       |     |     +----Mastopoma_pulchellum
+       |     |  +--| (99)
+       |     |  |  |     +--Trismegistia_lancifolia
+       |     |  |  |  +--| (100)
+       |     |  |  |  |  +--Trismegistia_plicata
+       |     |  |  +--| (98)
+       |     |  |     +--Trismegistia_panduriformis
+       |     +--| (71)
+       |        +---Wijkia_trichocolea
+    +**| (69)
+    |  |                                         +--Heterophyllium_nemorosum
+    |  |                                      +--| (57)
+    |  |                                      |  |     +--Brotherella_erythrocaulis
+    |  |                                      |  |  +--| (99)
+    |  |                                      |  |  |  +--Brotherella_lorentziana
+    |  |                                      |  +--| (97)
+    |  |                                      |     |     +----------Clastobryum_epiphyllum
+    |  |                                      |     |  +**| (88)
+    |  |                                      |     |  |  +--Notohypnum_chrysogaster
+    |  |                                      |     +--| (100)
+    |  |                                      |        +--Notohypnum_subchrysogaster
+    |  +--------------------------------------| (81)
+    |                                         +--Anomodon_viticulosus
++---| (99)
+|   |     +--------------Dicranum_scoparium
+|   |  +--| (97)
+|   |  |  +--Drepanocladus_aduncus
+|   +--| (99)
+|      +--Hypnum_cupressiforme
+|
++-------------------------------------------------Brachythecium_rutabulum
+|
++--Trochophyllohypnum_circinale
+
+Tree in newick format:
+
+((((((((((((((Aptychella_proligera:0.0027346191,((Aptychella_brevinervis:0.0070117223,Aptychella_oblongifolia:0.0024894880)96:0.0004182461,Aptychella_pseudobrevinervis:0.0037247867)97:0.0008356792)100:0.0049362229,(((((((Aptychella_formosana:0.0079666763,Aptychella_yuennanensis:0.0014356992)94:0.0008168792,Aptychella_subdelicata:0.0173261395)97:0.0020733154,Aptychella_minutissima:0.0035453440)99:0.0007360477,Aptychella_rubiginosa:0.0062479711)99:0.0040845564,Aptychella_muelleri:0.0050150738)99:0.0018862996,Aptychella_triangularis:0.0045524121)99:0.0020290153,Aptychella_yakumontana:0.0095821937)95:0.0043729074)94:0.0012747036,Aptychella_robusta:0.0150906931)81:0.0004230419,Aptychella_planula:0.0124787185)74:0.0004393390,Aptychella_imbricata:0.0153662224)99:0.0066256896,Gammiella_pterogonioides:0.0107075443)94:0.0005824156,((Aptychella_tenuiramea:0.0108156596,Platygyrium_repens:0.0067090183)96:0.0029288578,Hageniella_micans:0.0102229218)98:0.0024314882)77:0.0007273708,((Clastobryellina_ceylonensis:0.0054131942,Clastobryellina_orientalis:0.0022998181)100:0.0031118435,Clastobryellina_merrillii:0.0033878283)100:0.0089281913)59:0.0000025161,((((((((Brotherella_recurvans:0.0097045859,(Brotherella_henonii:0.0026459959,Brotherella_nictans:0.1169706305)29:0.0025528459)28:0.0007643413,(((Brotherella_complanata:0.0003836722,Brotherella_cuspidata:0.0000010004)95:0.0065547657,Brotherella_fauriei:0.0053136842)43:0.0042104698,Heterophyllium_nematosum:0.0182992351)34:0.0007114439)83:0.0027697475,(((Brotherella_falcata:0.0002370162,Wijkia_concavifolia:0.0006641122)88:0.0000027604,Brotherella_curvirostris:0.0033236452)99:0.0041035156,Wijkia_deflexifolia:0.0029443181)100:0.0066705140)54:0.0011739351,((Pylaisiadelpha_tenuirostris:0.0057924113,Wijkia_tanytricha:0.0087177049)89:0.0045505701,(Pylaisiadelpha_tristoviridis:0.0057391463,(Pylaisiadelpha_capillacea:0.0006790082,Wijkia_hornschuchii:0.0068223561)100:0.0092968266)78:0.0021898675)74:0.0032334084)87:0.0067977102,(Orientobryum_oligonema:0.0045234920,Orientobryum_ovalifolium:0.0058960707)100:0.0082723716)78:0.0016752933,((Isocladiella_surcularis:0.0165982402,(Yakushimabryum_brevigemmium:0.0104361932,(Yakushimabryum_subintegrum:0.0018200235,Yakushimabryum_tonkinense:0.0054459287)100:0.0030303716)100:0.0110939246)81:0.0042129047,((Isopterygium_tenerum:0.0089251060,((Pterogonidium_pulchellum:0.0054221728,Isopterygium_albescens:0.0147510359)99:0.0029170206,Isopterygium_tenerifolium:0.0078465924)100:0.0061335811)99:0.0034052193,Isopterygium_propaguliferum:0.0142470910)99:0.0023482351)75:0.0043435291)46:0.0009483349,(((Taxithelium_planum:0.0016099441,Taxithelium_nepalense:0.0062697166)98:0.0062221063,Taxithelium_lindbergii:0.0105073412)99:0.0026193101,Taxithelium_kerianum:0.0176927130)100:0.0044925897)56:0.0004357110,Gammiella_panchienii:0.0233853809)55:0.0007433479)74:0.0029651754,(((Trachyphyllum_gastrodes:0.0000024283,Trachyphyllum_dusenii:0.0108191149)99:0.0028976083,Trachyphyllum_jeyporense:0.0161344980)100:0.0052281204,(Clastobryum_cuculligerum:0.0042777142,(Clastobryum_glabrescens:0.0041209863,(Clastobryum_scalare:0.0082719730,Clastobryum_spiculiferum:0.0018108159)99:0.0003744238)99:0.0039339558)99:0.0121307288)69:0.0000020089)69:0.0017930516,(((Pseudotrismegistia_amblyostega:0.0085139738,Pseudotrismegistia_undulata:0.0101133637)97:0.0021119278,(Wijkia_extenuata:0.0061690554,Wijkia_surcularis:0.0075561407)81:0.0022267313)82:0.0074273527,((Mastopoma_pulchellum:0.0278529931,((Trismegistia_lancifolia:0.0021753093,Trismegistia_plicata:0.0025759404)100:0.0048169526,Trismegistia_panduriformis:0.0063631621)98:0.0026295245)99:0.0057958484,Wijkia_trichocolea:0.0207504651)71:0.0009012211)73:0.0021816036)78:0.0035301316,((Heterophyllium_nemorosum:0.0122154683,((Brotherella_erythrocaulis:0.0062567092,Brotherella_lorentziana:0.0061284776)99:0.0112133024,((Clastobryum_epiphyllum:0.0547254212,Notohypnum_chrysogaster:0.0044502942)88:0.0000021031,Notohypnum_subchrysogaster:0.0098997216)100:0.0118600808)97:0.0097622913)57:0.0020837958,Anomodon_viticulosus:0.0174187320)81:0.1917132918)69:0.0000026326,((Dicranum_scoparium:0.0741377255,Drepanocladus_aduncus:0.0087889256)97:0.0044929954,Hypnum_cupressiforme:0.0142947715)99:0.0027118118)99:0.0214541546,Brachythecium_rutabulum:0.2444496247,Trochophyllohypnum_circinale:0.0070961294);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -23329.613485
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                        +--Aptychella_proligera
+                                     +--| (100)
+                                     |  |     +--Aptychella_brevinervis
+                                     |  |  +--| (96)
+                                     |  |  |  +--Aptychella_oblongifolia
+                                     |  +--| (97)
+                                     |     +--Aptychella_pseudobrevinervis
+                                  +--| (94)
+                                  |  |                    +--Aptychella_formosana
+                                  |  |                 +--| (94)
+                                  |  |                 |  +--Aptychella_yuennanensis
+                                  |  |              +--| (97)
+                                  |  |              |  +--Aptychella_subdelicata
+                                  |  |           +--| (99)
+                                  |  |           |  +--Aptychella_minutissima
+                                  |  |        +--| (99)
+                                  |  |        |  +--Aptychella_rubiginosa
+                                  |  |     +--| (99)
+                                  |  |     |  +--Aptychella_muelleri
+                                  |  |  +--| (99)
+                                  |  |  |  +--Aptychella_triangularis
+                                  |  +--| (95)
+                                  |     +--Aptychella_yakumontana
+                               +--| (81)
+                               |  +--Aptychella_robusta
+                            +--| (74)
+                            |  +--Aptychella_planula
+                         +--| (99)
+                         |  +--Aptychella_imbricata
+                      +--| (94)
+                      |  +--Gammiella_pterogonioides
+                   +--| (77)
+                   |  |     +--Aptychella_tenuiramea
+                   |  |  +--| (96)
+                   |  |  |  +--Platygyrium_repens
+                   |  +--| (98)
+                   |     +--Hageniella_micans
+                +--| (59)
+                |  |     +--Clastobryellina_ceylonensis
+                |  |  +--| (100)
+                |  |  |  +--Clastobryellina_orientalis
+                |  +--| (100)
+                |     +--Clastobryellina_merrillii
+             +--| (74)
+             |  |                          +--Brotherella_recurvans
+             |  |                       +--| (37)
+             |  |                       |  +--Brotherella_henonii
+             |  |                    +--| (28)
+             |  |                    |  +-----------------------Brotherella_nictans
+             |  |                 +--| (83)
+             |  |                 |  |        +--Brotherella_complanata
+             |  |                 |  |     +--| (95)
+             |  |                 |  |     |  +--Brotherella_cuspidata
+             |  |                 |  |  +--| (43)
+             |  |                 |  |  |  +--Brotherella_fauriei
+             |  |                 |  +--| (34)
+             |  |                 |     +--Heterophyllium_nematosum
+             |  |              +--| (54)
+             |  |              |  |        +--Brotherella_falcata
+             |  |              |  |     +--| (88)
+             |  |              |  |     |  +--Wijkia_concavifolia
+             |  |              |  |  +--| (99)
+             |  |              |  |  |  +--Brotherella_curvirostris
+             |  |              |  +--| (100)
+             |  |              |     +--Wijkia_deflexifolia
+             |  |           +--| (87)
+             |  |           |  |     +--Pylaisiadelpha_tenuirostris
+             |  |           |  |  +--| (89)
+             |  |           |  |  |  +--Wijkia_tanytricha
+             |  |           |  +--| (74)
+             |  |           |     |  +--Pylaisiadelpha_tristoviridis
+             |  |           |     +--| (78)
+             |  |           |        |  +--Pylaisiadelpha_capillacea
+             |  |           |        +--| (100)
+             |  |           |           +--Wijkia_hornschuchii
+             |  |        +--| (78)
+             |  |        |  |  +--Orientobryum_oligonema
+             |  |        |  +--| (100)
+             |  |        |     +--Orientobryum_ovalifolium
+             |  |     +--| (46)
+             |  |     |  |     +--Isocladiella_surcularis
+             |  |     |  |  +--| (81)
+             |  |     |  |  |  |  +--Yakushimabryum_brevigemmium
+             |  |     |  |  |  +--| (100)
+             |  |     |  |  |     |  +--Yakushimabryum_subintegrum
+             |  |     |  |  |     +--| (100)
+             |  |     |  |  |        +--Yakushimabryum_tonkinense
+             |  |     |  +--| (75)
+             |  |     |     |     +--Isopterygium_tenerum
+             |  |     |     |  +--| (99)
+             |  |     |     |  |  |     +--Pterogonidium_pulchellum
+             |  |     |     |  |  |  +--| (99)
+             |  |     |     |  |  |  |  +--Isopterygium_albescens
+             |  |     |     |  |  +--| (100)
+             |  |     |     |  |     +--Isopterygium_tenerifolium
+             |  |     |     +--| (99)
+             |  |     |        +--Isopterygium_propaguliferum
+             |  |  +--| (56)
+             |  |  |  |        +--Taxithelium_planum
+             |  |  |  |     +--| (98)
+             |  |  |  |     |  +--Taxithelium_nepalense
+             |  |  |  |  +--| (99)
+             |  |  |  |  |  +--Taxithelium_lindbergii
+             |  |  |  +--| (100)
+             |  |  |     +--Taxithelium_kerianum
+             |  +--| (55)
+             |     +---Gammiella_panchienii
+          +--| (69)
+          |  |        +--Trachyphyllum_gastrodes
+          |  |     +--| (99)
+          |  |     |  +--Trachyphyllum_dusenii
+          |  |  +--| (100)
+          |  |  |  +--Trachyphyllum_jeyporense
+          |  +--| (69)
+          |     |  +--Clastobryum_cuculligerum
+          |     +--| (99)
+          |        |  +--Clastobryum_glabrescens
+          |        +--| (99)
+          |           |  +--Clastobryum_scalare
+          |           +--| (99)
+          |              +--Clastobryum_spiculiferum
+       +--| (78)
+       |  |        +--Pseudotrismegistia_amblyostega
+       |  |     +--| (97)
+       |  |     |  +--Pseudotrismegistia_undulata
+       |  |  +--| (82)
+       |  |  |  |  +--Wijkia_extenuata
+       |  |  |  +--| (81)
+       |  |  |     +--Wijkia_surcularis
+       |  +--| (73)
+       |     |     +----Mastopoma_pulchellum
+       |     |  +--| (99)
+       |     |  |  |     +--Trismegistia_lancifolia
+       |     |  |  |  +--| (100)
+       |     |  |  |  |  +--Trismegistia_plicata
+       |     |  |  +--| (98)
+       |     |  |     +--Trismegistia_panduriformis
+       |     +--| (71)
+       |        +---Wijkia_trichocolea
+    +--| (69)
+    |  |                                         +--Heterophyllium_nemorosum
+    |  |                                      +--| (57)
+    |  |                                      |  |     +--Brotherella_erythrocaulis
+    |  |                                      |  |  +--| (99)
+    |  |                                      |  |  |  +--Brotherella_lorentziana
+    |  |                                      |  +--| (97)
+    |  |                                      |     |     +----------Clastobryum_epiphyllum
+    |  |                                      |     |  +--| (88)
+    |  |                                      |     |  |  +--Notohypnum_chrysogaster
+    |  |                                      |     +--| (100)
+    |  |                                      |        +--Notohypnum_subchrysogaster
+    |  +--------------------------------------| (81)
+    |                                         +--Anomodon_viticulosus
++---| (99)
+|   |     +--------------Dicranum_scoparium
+|   |  +--| (97)
+|   |  |  +--Drepanocladus_aduncus
+|   +--| (99)
+|      +--Hypnum_cupressiforme
+|
++-------------------------------------------------Brachythecium_rutabulum
+|
++--Trochophyllohypnum_circinale
+
+
+Consensus tree in newick format: 
+
+((((((((((((((Aptychella_proligera:0.0027340993,((Aptychella_brevinervis:0.0070123696,Aptychella_oblongifolia:0.0024900787)96:0.0004186757,Aptychella_pseudobrevinervis:0.0037253398)97:0.0008360111)100:0.0049369111,(((((((Aptychella_formosana:0.0079671894,Aptychella_yuennanensis:0.0014367229)94:0.0008168650,Aptychella_subdelicata:0.0173273239)97:0.0020728252,Aptychella_minutissima:0.0035455841)99:0.0007359169,Aptychella_rubiginosa:0.0062483255)99:0.0040851235,Aptychella_muelleri:0.0050157553)99:0.0018858500,Aptychella_triangularis:0.0045530954)99:0.0020283407,Aptychella_yakumontana:0.0095828226)95:0.0043735579)94:0.0012750924,Aptychella_robusta:0.0150921415)81:0.0004232733,Aptychella_planula:0.0124800846)74:0.0004381405,Aptychella_imbricata:0.0153700187)99:0.0066281323,Gammiella_pterogonioides:0.0107088858)94:0.0005824848,((Aptychella_tenuiramea:0.0108177361,Platygyrium_repens:0.0067101516)96:0.0029286342,Hageniella_micans:0.0102246723)98:0.0024318462)77:0.0007267372,((Clastobryellina_ceylonensis:0.0054140572,Clastobryellina_orientalis:0.0022996779)100:0.0031114003,Clastobryellina_merrillii:0.0033886603)100:0.0089296740)59:0.0000023180,(((((((((Brotherella_recurvans:0.0097056694,Brotherella_henonii:0.0052083686)37:0.0006150768,Brotherella_nictans:0.1174750452)28:0.0001408976,(((Brotherella_complanata:0.0003838966,Brotherella_cuspidata:0.0000021749)95:0.0065560170,Brotherella_fauriei:0.0053139709)43:0.0042105350,Heterophyllium_nematosum:0.0182999955)34:0.0007124662)83:0.0027691548,(((Brotherella_falcata:0.0002367857,Wijkia_concavifolia:0.0006642935)88:0.0000020727,Brotherella_curvirostris:0.0033253908)99:0.0040972759,Wijkia_deflexifolia:0.0029475843)100:0.0066618574)54:0.0011875502,((Pylaisiadelpha_tenuirostris:0.0057938969,Wijkia_tanytricha:0.0087181346)89:0.0045496625,(Pylaisiadelpha_tristoviridis:0.0057388474,(Pylaisiadelpha_capillacea:0.0006784783,Wijkia_hornschuchii:0.0068211668)100:0.0092993024)78:0.0021912225)74:0.0032356691)87:0.0067964556,(Orientobryum_oligonema:0.0045242642,Orientobryum_ovalifolium:0.0058971700)100:0.0082736634)78:0.0016765271,((Isocladiella_surcularis:0.0166001304,(Yakushimabryum_brevigemmium:0.0104368081,(Yakushimabryum_subintegrum:0.0018206846,Yakushimabryum_tonkinense:0.0054467826)100:0.0030305043)100:0.0110955157)81:0.0042140162,((Isopterygium_tenerum:0.0089264464,((Pterogonidium_pulchellum:0.0054230030,Isopterygium_albescens:0.0147525078)99:0.0029177566,Isopterygium_tenerifolium:0.0078464216)100:0.0061335852)99:0.0034051070,Isopterygium_propaguliferum:0.0142484660)99:0.0023485152)75:0.0043436547)46:0.0009488600,(((Taxithelium_planum:0.0016088485,Taxithelium_nepalense:0.0062710600)98:0.0062237269,Taxithelium_lindbergii:0.0105091597)99:0.0026186385,Taxithelium_kerianum:0.0176942238)100:0.0044931658)56:0.0004363046,Gammiella_panchienii:0.0233872561)55:0.0007444791)74:0.0029660726,(((Trachyphyllum_gastrodes:0.0000027127,Trachyphyllum_dusenii:0.0108211405)99:0.0028981347,Trachyphyllum_jeyporense:0.0161354837)100:0.0052299912,(Clastobryum_cuculligerum:0.0042791868,(Clastobryum_glabrescens:0.0041216983,(Clastobryum_scalare:0.0082729971,Clastobryum_spiculiferum:0.0018103784)99:0.0003739670)99:0.0039329971)99:0.0121325074)69:0.0000020113)69:0.0017931946,(((Pseudotrismegistia_amblyostega:0.0085159994,Pseudotrismegistia_undulata:0.0101140206)97:0.0021116307,(Wijkia_extenuata:0.0061693977,Wijkia_surcularis:0.0075577177)81:0.0022279886)82:0.0074283008,((Mastopoma_pulchellum:0.0278542956,((Trismegistia_lancifolia:0.0021751900,Trismegistia_plicata:0.0025751799)100:0.0048150671,Trismegistia_panduriformis:0.0063650939)98:0.0026307590)99:0.0057924200,Wijkia_trichocolea:0.0207531610)71:0.0009020391)73:0.0021813565)78:0.0035261910,((Heterophyllium_nemorosum:0.0122129627,((Brotherella_erythrocaulis:0.0062589220,Brotherella_lorentziana:0.0061280788)99:0.0112162376,((Clastobryum_epiphyllum:0.0547473458,Notohypnum_chrysogaster:0.0044495705)88:0.0000028239,Notohypnum_subchrysogaster:0.0099013081)100:0.0118618534)97:0.0097643030)57:0.0020844211,Anomodon_viticulosus:0.0174218939)81:0.1917212186)69:0.0000024084,((Dicranum_scoparium:0.0741422148,Drepanocladus_aduncus:0.0087893111)97:0.0044945519,Hypnum_cupressiforme:0.0142967728)99:0.0027134123)99:0.0216018003,Brachythecium_rutabulum:0.2443142491,Trochophyllohypnum_circinale:0.0070559989);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 00:31:10 2027
+Total CPU time used: 104.284715 seconds (0h:1m:44s)
+Total wall-clock time used: 106.6250162 seconds (0h:1m:46s)
+

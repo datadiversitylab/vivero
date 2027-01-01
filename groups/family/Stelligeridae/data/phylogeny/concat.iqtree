@@ -1,0 +1,223 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 19 taxa with 3 partitions and 3921 total sites (35.3414% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	10	1681	103	44	1477	1477	18S.fasta
+   2	DNA	14	1603	159	33	1461	1461	28S.fasta
+   3	DNA	14	637	158	81	441	441	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TNe+I:18S.fasta,K2P+I:28S.fasta,HKY+F+G4:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TNe+I             -3713.991    7435.983 + 3.01e-314    7436.007 + 3.23e-314    7457.691 + 1.48e-323
+   2  K2P+I             -3243.418    6492.835 + 3.01e-314    6492.850 + 3.23e-314    6508.974 + 1.48e-323
+   3  HKY+F+G4          -2246.922    4505.844 + 3.01e-314    4505.977 + 3.23e-314    4532.584 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TNe+I          0.7934  TNe{4.55674,8.30938}+FQ+I{0.796356}
+   2  K2P+I          0.5920  K2P{4.69539}+FQ+I{0.822677}
+   3  HKY+F+G4       2.5717  HKY{3.61867}+F{0.288103,0.148411,0.199864,0.363622}+G4{0.227904}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -9204.1242 (s.e. 145.1278)
+Unconstrained log-likelihood (without tree): -11542.0677
+Number of free parameters (#branches + #model parameters): 47
+Akaike information criterion (AIC) score: 18502.2483
+Corrected Akaike information criterion (AICc) score: 18503.4133
+Bayesian information criterion (BIC) score: 18797.1311
+
+Marginal log-likelihood of the tree: -12471.0524
+Marginal Akaike information criterion (mAIC) score: 25036.1049
+
+Total tree length (sum of branch lengths): 0.3617
+Sum of internal branch lengths: 0.0668 (18.4632% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Amphimedon_nodosa' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                        +--Halicnemia_caledoniensis
+                     +--| (96)
+                     |  +--Halicnemia_gallica
+               +-----| (98)
+               |     |        +**Higginsia_mixta
+               |     |     +--| (47)
+               |     |     |  +**Higginsia_palmata
+               |     |  +--| (41)
+               |     |  |  |  +**Paratimea_aurantiaca
+               |     |  |  +--| (95)
+               |     |  |     +--------------------Higginsia_robusta
+               |     +--| (34)
+               |        |        +--Paratimea_dentata
+               |        |     +--| (75)
+               |        |     |  +--Stelligera_montagui
+               |        |  +--| (64)
+               |        |  |  |  +--Paratimea_loennbergi
+               |        |  |  +--| (45)
+               |        |  |     |        +**Paratimea_hoffmannae
+               |        |  |     |     +--| (99)
+               |        |  |     |     |  +--Paratimea_mosambicensis
+               |        |  |     |  +--| (91)
+               |        |  |     |  |  +**Paratimea_lalori
+               |        |  |     +--| (78)
+               |        |  |        |  +**Paratimea_camelus
+               |        |  |        +--| (97)
+               |        |  |           +--Paratimea_oxeata
+               |        +--| (58)
+               |           +----Paratimea_rosacea
+          +----| (92)
+          |    +-----------------Ectyoplasia_ferox
++---------| (91)
+|         +----------------Axinella_verrucosa
+|
++-----------------------------------------------------------Amphimedon_nodosa
+|
++-------------Plenaster_craigi
+
+Tree in newick format:
+
+(((((Halicnemia_caledoniensis:0.0015182076,Halicnemia_gallica:0.0051288349)96:0.0017382000,(((Higginsia_mixta:0.0000023813,Higginsia_palmata:0.0000010000)47:0.0005316308,(Paratimea_aurantiaca:0.0000023111,Higginsia_robusta:0.0428815364)95:0.0072859411)41:0.0004518805,(((Paratimea_dentata:0.0023428706,Stelligera_montagui:0.0035792687)75:0.0009495915,(Paratimea_loennbergi:0.0067449777,(((Paratimea_hoffmannae:0.0000028731,Paratimea_mosambicensis:0.0005844400)99:0.0016038597,Paratimea_lalori:0.0000027825)91:0.0015564291,(Paratimea_camelus:0.0000010000,Paratimea_oxeata:0.0006475006)97:0.0028440890)78:0.0022125694)45:0.0009321063)64:0.0006717998,Paratimea_rosacea:0.0113994306)58:0.0014987756)34:0.0009141725)98:0.0129295414,Ectyoplasia_ferox:0.0364369079)92:0.0100066069,Axinella_verrucosa:0.0347204058)91:0.0211842631,Amphimedon_nodosa:0.1199689744,Plenaster_craigi:0.0284147411);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -9204.136314
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                        +--Halicnemia_caledoniensis
+                     +--| (96)
+                     |  +--Halicnemia_gallica
+               +-----| (98)
+               |     |        +--Higginsia_mixta
+               |     |     +--| (47)
+               |     |     |  +--Higginsia_palmata
+               |     |  +--| (41)
+               |     |  |  |  +--Paratimea_aurantiaca
+               |     |  |  +--| (95)
+               |     |  |     +--------------------Higginsia_robusta
+               |     +--| (34)
+               |        |        +--Paratimea_dentata
+               |        |     +--| (75)
+               |        |     |  +--Stelligera_montagui
+               |        |  +--| (64)
+               |        |  |  |  +--Paratimea_loennbergi
+               |        |  |  +--| (45)
+               |        |  |     |        +--Paratimea_hoffmannae
+               |        |  |     |     +--| (99)
+               |        |  |     |     |  +--Paratimea_mosambicensis
+               |        |  |     |  +--| (91)
+               |        |  |     |  |  +--Paratimea_lalori
+               |        |  |     +--| (78)
+               |        |  |        |  +--Paratimea_camelus
+               |        |  |        +--| (97)
+               |        |  |           +--Paratimea_oxeata
+               |        +--| (58)
+               |           +----Paratimea_rosacea
+          +----| (92)
+          |    +-----------------Ectyoplasia_ferox
++---------| (91)
+|         +----------------Axinella_verrucosa
+|
++-----------------------------------------------------------Amphimedon_nodosa
+|
++-------------Plenaster_craigi
+
+
+Consensus tree in newick format: 
+
+(((((Halicnemia_caledoniensis:0.0015184066,Halicnemia_gallica:0.0051294086)96:0.0017373841,(((Higginsia_mixta:0.0003749980,Higginsia_palmata:0.0000022170)47:0.0001508264,(Paratimea_aurantiaca:0.0000020444,Higginsia_robusta:0.0428887276)95:0.0072886883)41:0.0004522763,(((Paratimea_dentata:0.0023430844,Stelligera_montagui:0.0035735836)75:0.0009483039,(Paratimea_loennbergi:0.0067494544,(((Paratimea_hoffmannae:0.0000027474,Paratimea_mosambicensis:0.0005848192)99:0.0016008679,Paratimea_lalori:0.0000025411)91:0.0015541173,(Paratimea_camelus:0.0000025411,Paratimea_oxeata:0.0006470202)97:0.0028422796)78:0.0022065068)45:0.0009322744)64:0.0008020231,Paratimea_rosacea:0.0113973108)58:0.0013746356)34:0.0009182048)98:0.0129232420,Ectyoplasia_ferox:0.0364431430)92:0.0100080017,Axinella_verrucosa:0.0347215714)91:0.0211785667,Amphimedon_nodosa:0.1199716776,Plenaster_craigi:0.0284193190);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 01:20:31 2027
+Total CPU time used: 6.412987 seconds (0h:0m:6s)
+Total wall-clock time used: 7.13950491 seconds (0h:0m:7s)
+

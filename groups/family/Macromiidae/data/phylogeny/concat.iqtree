@@ -1,0 +1,354 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 51 taxa with 3 partitions and 1528 total sites (22.7697% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	22	514	119	50	432	432	16S.fasta
+   2	DNA	49	744	350	250	452	452	COI.fasta
+   3	DNA	46	270	90	46	200	200	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM3u+F+I+G4:16S.fasta,GTR+F+I+G4:COI.fasta,HKY+I+R2:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM3u+F+I+G4      -1615.084    3246.168 + 3.01e-314    3246.453 + 3.23e-314    3280.106 + 1.48e-323
+   2  GTR+F+I+G4        -8876.931   17775.861 + 3.01e-314   17776.222 + 3.23e-314   17826.594 + 1.48e-323
+   3  HKY+I+R2          -1461.374    2932.748 + 3.01e-314    2932.975 + 3.23e-314    2950.740 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM3u+F+I+G4   0.1829  TPM3u{0.0952668,4.2229}+F{0.282158,0.167486,0.229653,0.320704}+I{0.487795}+G4{0.285021}
+   2  GTR+F+I+G4     1.8466  GTR{0.721071,9.74755,7.39193,0.621074,48.2797}+F{0.298829,0.183707,0.179964,0.3375}+I{0.552003}+G4{0.757118}
+   3  HKY+F+I+R2     0.2226  HKY{1.68124}+F{0.228885,0.286127,0.284337,0.200651}+I{0.684855}+R2{0.271137,1.86915,0.0440078,11.2072}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -11936.3972 (s.e. 468.9575)
+Unconstrained log-likelihood (without tree): -6287.8182
+Number of free parameters (#branches + #model parameters): 125
+Akaike information criterion (AIC) score: 24122.7944
+Corrected Akaike information criterion (AICc) score: 24145.2623
+Bayesian information criterion (BIC) score: 24789.2588
+
+Marginal log-likelihood of the tree: -12995.5317
+Marginal Akaike information criterion (mAIC) score: 26241.0635
+
+Total tree length (sum of branch lengths): 4.1856
+Sum of internal branch lengths: 0.9866 (23.5709% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0007) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Davidius_lunatus' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                                      +-------Epophthalmia_elegans
+                                                   +--| (70)
+                                                   |  +------Epophthalmia_vittata
+                                            +------| (100)
+                                            |      +-------------Epophthalmia_vittigera
+                                         +--| (93)
+                                         |  +------Phyllomacromia_legrandi
+                                      +--| (69)
+                                      |  |  +---------Phyllomacromia_contumax
+                                      |  +--| (76)
+                                      |     +----------Phyllomacromia_picta
+                                 +----| (85)
+                                 |    +--------------------Macromia_eurynome
+                              +--| (50)
+                              |  |                             +----Macromia_amphigena
+                              |  |                          +--| (89)
+                              |  |                          |  |  +--Macromia_clio
+                              |  |                          |  +--| (98)
+                              |  |                          |     +--Macromia_fraenata
+                              |  |                    +-----| (99)
+                              |  |                    |     +----Macromia_kubokaiya
+                              |  |                 +--| (96)
+                              |  |                 |  |          +--Macromia_illinoiensis
+                              |  |                 |  |       +--| (100)
+                              |  |                 |  |       |  +**Macromia_alleghaniensis
+                              |  |                 |  |  +----| (100)
+                              |  |                 |  |  |    |  +--Macromia_margarita
+                              |  |                 |  |  |    +--| (99)
+                              |  |                 |  |  |       +--Macromia_taeniolata
+                              |  |                 |  +--| (92)
+                              |  |                 |     +----------Macromia_magnifica
+                              |  |              +--| (87)
+                              |  |              |  +---------Macromia_manchurica
+                              |  |           +--| (59)
+                              |  |           |  +-----------Macromia_annaimallaiensis
+                              |  |        +--| (63)
+                              |  |        |  |     +--------Macromia_moorei
+                              |  |        |  |  +--| (95)
+                              |  |        |  |  |  +-------Macromia_splendens
+                              |  |        |  +--| (81)
+                              |  |        |     +------Macromia_malleifera
+                              |  |     +--| (69)
+                              |  |     |  +-------------Macromia_unca
+                              |  |  +--| (69)
+                              |  |  |  +--------------Macromia_transversa
+                              |  +--| (39)
+                              |     |                            +--Macromia_callisto
+                              |     |                       +----| (100)
+                              |     |                       |    |     +--Macromia_chaiyaphumensis
+                              |     |                       |    |  +--| (96)
+                              |     |                       |    |  |  +--Macromia_gerstaeckeri
+                              |     |                       |    +--| (98)
+                              |     |                       |       +--Macromia_urania
+                              |     |                    +--| (90)
+                              |     |                    |  +---Macromia_septima
+                              |     |                 +--| (47)
+                              |     |                 |  |           +**Macromia_cingulata
+                              |     |                 |  +-----------| (100)
+                              |     |                 |              +**Macromia_flavicincta
+                              |     |              +--| (70)
+                              |     |              |  +---Macromia_calliope
+                              |     |         +----| (98)
+                              |     |         |    +---------Macromia_miniata
+                              |     |     +---| (93)
+                              |     |     |   +----------------Macromia_daimoji
+                              |     |  +--| (53)
+                              |     |  |  |               +------Macromia_cupricincta
+                              |     |  |  |            +--| (77)
+                              |     |  |  |            |  +---------Macromia_cincta
+                              |     |  |  |  +---------| (100)
+                              |     |  |  |  |         |       +--Macromia_ellisoni
+                              |     |  |  |  |         +-------| (100)
+                              |     |  |  |  |                 +**Macromia_irata
+                              |     |  |  +--| (46)
+                              |     |  |     |  +-----------Macromia_pyramidalis
+                              |     |  |     +--| (72)
+                              |     |  |        +----------------------Macromia_viridescens
+                              |     +--| (28)
+                              |        +---------------------Macromia_westwoodii
+                           +--| (71)
+                           |  +-------------------Macromia_cydippe
+                    +------| (99)
+                    |      |           +---Macromia_aculeata
+                    |      +-----------| (100)
+                    |                  |      +---Macromia_arachnomima
+                    |                  +------| (100)
+                    |                         +--Macromia_katae
+                 +**| (13)
+                 |  |   +----------------------------Somatochlora_graeseri
+                 |  +---| (42)
+                 |      +------------------Idionyx_thailandicus
+             +---| (63)
+             |   +---------------Eusynthemis_brevistyla
++------------| (99)
+|            +--------------------------------Sympetrum_sanguineum
+|
+|              +-------------------------------------------Anotogaster_sieboldii
++--------------| (98)
+|              +-----------------Chlorogomphus_iriomotensis
+|
++------------------------------------Davidius_lunatus
+
+Tree in newick format:
+
+((((((((((((Epophthalmia_elegans:0.0464031856,Epophthalmia_vittata:0.0422139818)70:0.0078215050,Epophthalmia_vittigera:0.0835090242)100:0.0434156420,Phyllomacromia_legrandi:0.0425409273)93:0.0125811901,(Phyllomacromia_contumax:0.0596672126,Phyllomacromia_picta:0.0673904961)76:0.0119499914)69:0.0078063191,Macromia_eurynome:0.1245475318)85:0.0290257024,(((((((((Macromia_amphigena:0.0323257368,(Macromia_clio:0.0112586614,Macromia_fraenata:0.0209501146)98:0.0168219882)89:0.0066719462,Macromia_kubokaiya:0.0341130684)99:0.0367639070,(((Macromia_illinoiensis:0.0014912324,Macromia_alleghaniensis:0.0000010008)100:0.0010125769,(Macromia_margarita:0.0181236962,Macromia_taeniolata:0.0023167197)99:0.0039552844)100:0.0337528968,Macromia_magnifica:0.0678547522)92:0.0113807664)96:0.0109746640,Macromia_manchurica:0.0611901405)87:0.0157142487,Macromia_annaimallaiensis:0.0707077400)59:0.0030593160,((Macromia_moorei:0.0559560428,Macromia_splendens:0.0516992636)95:0.0118425090,Macromia_malleifera:0.0458810073)81:0.0153468573)63:0.0040052332,Macromia_unca:0.0856000906)69:0.0042857778,Macromia_transversa:0.0925390240)69:0.0066291223,((((((((Macromia_callisto:0.0015750306,((Macromia_chaiyaphumensis:0.0016240039,Macromia_gerstaeckeri:0.0008546556)96:0.0007585658,Macromia_urania:0.0054808351)98:0.0036922933)100:0.0307445560,Macromia_septima:0.0252015609)90:0.0055413453,(Macromia_cingulata:0.0000010008,Macromia_flavicincta:0.0000010008)100:0.0695527877)47:0.0044352008,Macromia_calliope:0.0281939017)70:0.0199567476,Macromia_miniata:0.0585313828)98:0.0316937615,Macromia_daimoji:0.1028471051)93:0.0280356699,(((Macromia_cupricincta:0.0418139755,Macromia_cincta:0.0587676875)77:0.0102723836,(Macromia_ellisoni:0.0070638606,Macromia_irata:0.0000010008)100:0.0483042614)100:0.0607530689,(Macromia_pyramidalis:0.0705821808,Macromia_viridescens:0.1346627526)72:0.0179843555)46:0.0069791782)53:0.0141326245,Macromia_westwoodii:0.1322762403)28:0.0050611988)39:0.0122054967)50:0.0046211483,Macromia_cydippe:0.1211804772)71:0.0107165514,(Macromia_aculeata:0.0265600416,(Macromia_arachnomima:0.0270858004,Macromia_katae:0.0178472923)100:0.0434188928)100:0.0744909435)99:0.0419624645,(Somatochlora_graeseri:0.1685158288,Idionyx_thailandicus:0.1127579966)42:0.0263800294)13:0.0000021688,Eusynthemis_brevistyla:0.0944699530)63:0.0234879798,Sympetrum_sanguineum:0.1917421231)99:0.0758481937,(Anotogaster_sieboldii:0.2569878753,Chlorogomphus_iriomotensis:0.1097402137)98:0.0902932721,Davidius_lunatus:0.2148423762);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -11936.402975
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                                     +-------Epophthalmia_elegans
+                                                  +--| (70)
+                                                  |  +------Epophthalmia_vittata
+                                           +------| (100)
+                                           |      +-------------Epophthalmia_vittigera
+                                        +--| (93)
+                                        |  +------Phyllomacromia_legrandi
+                                     +--| (69)
+                                     |  |  +---------Phyllomacromia_contumax
+                                     |  +--| (76)
+                                     |     +----------Phyllomacromia_picta
+                                 +---| (85)
+                                 |   +--------------------Macromia_eurynome
+                              +--| (50)
+                              |  |                             +----Macromia_amphigena
+                              |  |                          +--| (89)
+                              |  |                          |  |  +--Macromia_clio
+                              |  |                          |  +--| (98)
+                              |  |                          |     +--Macromia_fraenata
+                              |  |                    +-----| (99)
+                              |  |                    |     +----Macromia_kubokaiya
+                              |  |                 +--| (96)
+                              |  |                 |  |          +--Macromia_illinoiensis
+                              |  |                 |  |       +--| (100)
+                              |  |                 |  |       |  +--Macromia_alleghaniensis
+                              |  |                 |  |  +----| (100)
+                              |  |                 |  |  |    |  +--Macromia_margarita
+                              |  |                 |  |  |    +--| (99)
+                              |  |                 |  |  |       +--Macromia_taeniolata
+                              |  |                 |  +--| (92)
+                              |  |                 |     +----------Macromia_magnifica
+                              |  |              +--| (87)
+                              |  |              |  +---------Macromia_manchurica
+                              |  |           +--| (59)
+                              |  |           |  +-----------Macromia_annaimallaiensis
+                              |  |        +--| (63)
+                              |  |        |  |     +--------Macromia_moorei
+                              |  |        |  |  +--| (95)
+                              |  |        |  |  |  +-------Macromia_splendens
+                              |  |        |  +--| (81)
+                              |  |        |     +------Macromia_malleifera
+                              |  |     +--| (69)
+                              |  |     |  +-------------Macromia_unca
+                              |  |  +--| (69)
+                              |  |  |  +--------------Macromia_transversa
+                              |  +--| (39)
+                              |     |                            +--Macromia_callisto
+                              |     |                       +----| (100)
+                              |     |                       |    |     +--Macromia_chaiyaphumensis
+                              |     |                       |    |  +--| (96)
+                              |     |                       |    |  |  +--Macromia_gerstaeckeri
+                              |     |                       |    +--| (98)
+                              |     |                       |       +--Macromia_urania
+                              |     |                    +--| (90)
+                              |     |                    |  +---Macromia_septima
+                              |     |                 +--| (47)
+                              |     |                 |  |          +--Macromia_cingulata
+                              |     |                 |  +----------| (100)
+                              |     |                 |             +--Macromia_flavicincta
+                              |     |              +--| (70)
+                              |     |              |  +---Macromia_calliope
+                              |     |         +----| (98)
+                              |     |         |    +---------Macromia_miniata
+                              |     |     +---| (93)
+                              |     |     |   +----------------Macromia_daimoji
+                              |     |  +--| (53)
+                              |     |  |  |               +------Macromia_cupricincta
+                              |     |  |  |            +--| (77)
+                              |     |  |  |            |  +---------Macromia_cincta
+                              |     |  |  |  +---------| (100)
+                              |     |  |  |  |         |       +--Macromia_ellisoni
+                              |     |  |  |  |         +-------| (100)
+                              |     |  |  |  |                 +--Macromia_irata
+                              |     |  |  +--| (46)
+                              |     |  |     |  +-----------Macromia_pyramidalis
+                              |     |  |     +--| (72)
+                              |     |  |        +----------------------Macromia_viridescens
+                              |     +--| (28)
+                              |        +---------------------Macromia_westwoodii
+                           +--| (71)
+                           |  +-------------------Macromia_cydippe
+                    +------| (99)
+                    |      |           +---Macromia_aculeata
+                    |      +-----------| (100)
+                    |                  |      +---Macromia_arachnomima
+                    |                  +------| (100)
+                    |                         +--Macromia_katae
+                 +--| (22)
+                 |  +---------------Eusynthemis_brevistyla
+             +---| (63)
+             |   |   +----------------------------Somatochlora_graeseri
+             |   +---| (42)
+             |       +------------------Idionyx_thailandicus
++------------| (99)
+|            +--------------------------------Sympetrum_sanguineum
+|
+|              +-------------------------------------------Anotogaster_sieboldii
++--------------| (98)
+|              +-----------------Chlorogomphus_iriomotensis
+|
++------------------------------------Davidius_lunatus
+
+
+Consensus tree in newick format: 
+
+((((((((((((Epophthalmia_elegans:0.0463477161,Epophthalmia_vittata:0.0421769649)70:0.0078253300,Epophthalmia_vittigera:0.0834232078)100:0.0433482224,Phyllomacromia_legrandi:0.0425015718)93:0.0125746790,(Phyllomacromia_contumax:0.0596097557,Phyllomacromia_picta:0.0673150318)76:0.0119446151)69:0.0084383810,Macromia_eurynome:0.1246467755)85:0.0283101982,(((((((((Macromia_amphigena:0.0323074898,(Macromia_clio:0.0112537808,Macromia_fraenata:0.0209365145)98:0.0168117890)89:0.0066682941,Macromia_kubokaiya:0.0340978688)99:0.0367447150,(((Macromia_illinoiensis:0.0014888652,Macromia_alleghaniensis:0.0000029321)100:0.0010112515,(Macromia_margarita:0.0181131852,Macromia_taeniolata:0.0023157041)99:0.0039536972)100:0.0337283268,Macromia_magnifica:0.0678127233)92:0.0113831007)96:0.0109638772,Macromia_manchurica:0.0611591508)87:0.0157063353,Macromia_annaimallaiensis:0.0706465405)59:0.0030516186,((Macromia_moorei:0.0559161066,Macromia_splendens:0.0516694090)95:0.0118447097,Macromia_malleifera:0.0458262338)81:0.0153441555)63:0.0040408568,Macromia_unca:0.0855204759)69:0.0042713745,Macromia_transversa:0.0924583695)69:0.0066272916,((((((((Macromia_callisto:0.0015745902,((Macromia_chaiyaphumensis:0.0016218442,Macromia_gerstaeckeri:0.0008539014)96:0.0007562113,Macromia_urania:0.0054750325)98:0.0036886507)100:0.0307071249,Macromia_septima:0.0251728377)90:0.0055298087,(Macromia_cingulata:0.0000023144,Macromia_flavicincta:0.0000023589)100:0.0694690469)47:0.0044447372,Macromia_calliope:0.0281477515)70:0.0199734086,Macromia_miniata:0.0584312024)98:0.0316585942,Macromia_daimoji:0.1027520208)93:0.0279834989,(((Macromia_cupricincta:0.0417708439,Macromia_cincta:0.0587073514)77:0.0102764240,(Macromia_ellisoni:0.0070570273,Macromia_irata:0.0000021013)100:0.0482514062)100:0.0606806052,(Macromia_pyramidalis:0.0704845722,Macromia_viridescens:0.1344844048)72:0.0179835524)46:0.0070258861)53:0.0141056484,Macromia_westwoodii:0.1321275842)28:0.0050560653)39:0.0122235701)50:0.0046219670,Macromia_cydippe:0.1210366941)71:0.0107290828,(Macromia_aculeata:0.0265430000,(Macromia_arachnomima:0.0270677011,Macromia_katae:0.0178321512)100:0.0433813492)100:0.0744177015)99:0.0419248455,Eusynthemis_brevistyla:0.0944169147)22:0.0000021977,(Somatochlora_graeseri:0.1683538505,Idionyx_thailandicus:0.1125967375)42:0.0264192129)63:0.0234893256,Sympetrum_sanguineum:0.1915741580)99:0.0758172906,(Anotogaster_sieboldii:0.2569144939,Chlorogomphus_iriomotensis:0.1096305726)98:0.0902699421,Davidius_lunatus:0.2146805962);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 20:49:19 2026
+Total CPU time used: 37.834615 seconds (0h:0m:37s)
+Total wall-clock time used: 38.44602394 seconds (0h:0m:38s)
+

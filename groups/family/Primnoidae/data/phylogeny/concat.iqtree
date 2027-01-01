@@ -1,0 +1,549 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 100 taxa with 4 partitions and 3970 total sites (48.8341% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	56	574	187	35	291	291	16S.fasta
+   2	DNA	45	1773	410	190	1424	1424	18S.fasta
+   3	DNA	44	698	356	186	408	408	28S.fasta
+   4	DNA	61	925	273	323	520	520	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: K2P:16S.fasta,TN+F+I+R2:18S.fasta,TN+I+R2:28S.fasta,K3Pu+F+R2:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  K2P               -2436.055    4876.110 + 3.01e-314    4876.131 + 3.23e-314    4884.816 + 1.48e-323
+   2  TN+F+I+R2         -7019.609   14057.218 + 3.01e-314   14057.320 + 3.23e-314   14106.542 + 1.48e-323
+   3  TN+I+R2           -5098.387   10208.773 + 3.01e-314   10208.895 + 3.23e-314   10236.063 + 1.48e-323
+   4  K3Pu+F+R2         -4018.461    8052.921 + 3.01e-314    8053.078 + 3.23e-314    8091.559 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  K2P            0.8002  K2P{1.60124}+FQ
+   2  TN+F+I+R2      0.5939  TN{3.09852,7.11047}+F{0.268858,0.19872,0.26505,0.267372}+I{0.66109}+R2{0.284587,1.13241,0.0543231,12.4759}
+   3  TN+F+I+R2      2.4114  TN{2.26957,4.25852}+F{0.244894,0.242626,0.291957,0.220523}+I{0.450269}+R2{0.420789,0.903272,0.128942,4.8077}
+   4  K3Pu+F+R2      0.8373  K3Pu{1.78875,0.648948}+F{0.257032,0.177937,0.203761,0.361271}+R2{0.963722,0.791588,0.0362779,6.53647}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -18542.6734 (s.e. 376.2322)
+Unconstrained log-likelihood (without tree): -17767.1165
+Number of free parameters (#branches + #model parameters): 220
+Akaike information criterion (AIC) score: 37525.3467
+Corrected Akaike information criterion (AICc) score: 37551.2843
+Bayesian information criterion (BIC) score: 38908.3814
+
+Marginal log-likelihood of the tree: -23369.2729
+Marginal Akaike information criterion (mAIC) score: 47178.5459
+
+Total tree length (sum of branch lengths): 1.3141
+Sum of internal branch lengths: 0.5885 (44.7830% of tree length)
+
+WARNING: 23 near-zero internal branches (<0.0003) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Acanthogorgia_spissa' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                   +--Abyssoprimnoa_gemina
+                                +**| (41)
+                                |  |  +**Narella_alata
+                                |  +--| (43)
+                                |     |  +**Parastenella_gymnogaster
+                                |     +**| (35)
+                                |        |  +**Parastenella_ramosa
+                                |        +**| (99)
+                                |           +**Parastenella_pacifica
+                             +--| (50)
+                             |  |                                             +**Narella_alaskensis
+                             |  |                                          +**| (42)
+                             |  |                                          |  +--Narella_dichotoma
+                             |  |                                       +--| (93)
+                             |  |                                       |  +**Narella_hawaiiensis
+                             |  +---------------------------------------| (96)
+                             |                                          +--Narella_bowersi
+                          +**| (45)
+                          |  |        +**Narella_arbuscula
+                          |  |     +--| (99)
+                          |  |     |  +**Narella_hypsocalyx
+                          |  |  +--| (95)
+                          |  |  |  |        +**Narella_macrocalyx
+                          |  |  |  |     +**| (89)
+                          |  |  |  |     |  +**Narella_versluysi
+                          |  |  |  |  +**| (91)
+                          |  |  |  |  |  +--Narella_clavata
+                          |  |  |  +--| (95)
+                          |  |  |     +**Pyrogorgia_lemnos
+                          |  +--| (54)
+                          |     |     +**Candidella_imbricata
+                          |     |  +**| (93)
+                          |     |  |  +**Candidella_helminthophora
+                          |     +--| (65)
+                          |        +--Narella_bellissima
+                       +--| (66)
+                       |  +--Narella_pauciflora
+                    +--| (95)
+                    |  |        +**Narella_abyssalis
+                    |  |     +--| (98)
+                    |  |     |  +**Narella_bayeri
+                    |  |  +**| (45)
+                    |  |  |  |  +--Parastenella_spinosa
+                    |  |  |  +**| (52)
+                    |  |  |     |           +**Primnoa_pacifica
+                    |  |  |     |        +**| (37)
+                    |  |  |     |        |  +--Primnoa_wingi
+                    |  |  |     |     +**| (7)
+                    |  |  |     |     |  +**Loboprimnoa_exotica
+                    |  |  |     |  +**| (27)
+                    |  |  |     |  |  +**Primnoa_notialis
+                    |  |  |     +--| (93)
+                    |  |  |        +--Australogorgia_aldersladei
+                    |  +--| (48)
+                    |     +**Narella_cristata
+                 +--| (57)
+                 |  |                 +--Calyptrophora_laevispinosa
+                 |  |              +**| (69)
+                 |  |              |  +--Calyptrophora_microdentata
+                 |  |           +--| (82)
+                 |  |           |  +**Calyptrophora_lyra
+                 |  |        +--| (82)
+                 |  |        |  |     +**Calyptrophora_wyvillei
+                 |  |        |  |  +**| (39)
+                 |  |        |  |  |  +**Calyptrophora_inornata
+                 |  |        |  +--| (89)
+                 |  |        |     +--Calyptrophora_clinata
+                 |  |     +--| (84)
+                 |  |     |  +--Calyptrophora_distolos
+                 |  |  +**| (70)
+                 |  |  |  +--Calyptrophora_persephone
+                 |  +--| (98)
+                 |     |     +**Paracalyptrophora_hawaiiensis
+                 |     |  +--| (99)
+                 |     |  |  +--Paracalyptrophora_echinata
+                 |     +--| (86)
+                 |        +--Paracalyptrophora_carinata
+              +--| (76)
+              |  |                             +**Ainigmaptilon_edisto
+              |  |                          +--| (23)
+              |  |                          |  |              +--Thouarella_antarctica
+              |  |                          |  |           +--| (99)
+              |  |                          |  |           |  +--Thouarella_andeep
+              |  |                          |  |        +--| (84)
+              |  |                          |  |        |  +--Thouarella_crenelata
+              |  |                          |  |     +--| (74)
+              |  |                          |  |     |  |  +**Thouarella_viridis
+              |  |                          |  |     |  +--| (92)
+              |  |                          |  |     |     |  +--Plumarella_aleutiana
+              |  |                          |  |     |     +--| (96)
+              |  |                          |  |     |        +--Plumarella_longispina
+              |  |                          |  |  +--| (87)
+              |  |                          |  |  |  +--Thouarella_chilensis
+              |  |                          |  +**| (70)
+              |  |                          |     |  +--Thouarella_diadema
+              |  |                          |     +--| (96)
+              |  |                          |        |  +--Thouarella_pendulina
+              |  |                          |        +--| (100)
+              |  |                          |           +--Thouarella_variabilis
+              |  |                       +--| (52)
+              |  |                       |  +--Thouarella_undulata
+              |  |                    +--| (75)
+              |  |                    |  |     +--Thouarella_grasshoffi
+              |  |                    |  |  +**| (81)
+              |  |                    |  |  |  +--Ophidiogorgia_paradoxa
+              |  |                    |  +--| (94)
+              |  |                    |     +--Thouarella_laxa
+              |  |                 +--| (64)
+              |  |                 |  +---Mirostenella_articulata
+              |  |              +--| (64)
+              |  |              |  |     +--Callozostron_acanthodes
+              |  |              |  |  +**| (72)
+              |  |              |  |  |  |  +--Callozostron_mirabile
+              |  |              |  |  |  +--| (91)
+              |  |              |  |  |     +--Primnoella_insularis
+              |  |              |  +--| (85)
+              |  |              |     +--Callozostron_pinnatum
+              |  |           +--| (46)
+              |  |           |  |           +--Arntzia_gracilis
+              |  |           |  |        +--| (99)
+              |  |           |  |        |  +--Ophidiogorgia_kuekenthali
+              |  |           |  |     +--| (89)
+              |  |           |  |     |  |           +--Fannyella_rossii
+              |  |           |  |     |  |        +--| (100)
+              |  |           |  |     |  |        |  +--Fannyella_spinosa
+              |  |           |  |     |  |     +**| (78)
+              |  |           |  |     |  |     |  +--Onogorgia_nodosa
+              |  |           |  |     |  |  +--| (98)
+              |  |           |  |     |  |  |  +**Fannyella_abies
+              |  |           |  |     |  +--| (85)
+              |  |           |  |     |     |  +--Plumarella_delicatissima
+              |  |           |  |     |     +--| (100)
+              |  |           |  |     |        |  +--Primnoeides_kuekenthali
+              |  |           |  |     |        +--| (100)
+              |  |           |  |     |           +--Primnoeides_sertularoides
+              |  |           |  |  +--| (95)
+              |  |           |  |  |  |     +--Primnoella_antarctica
+              |  |           |  |  |  |  +--| (100)
+              |  |           |  |  |  |  |  +--Primnoella_scotiae
+              |  |           |  |  |  +--| (93)
+              |  |           |  |  |     +--Primnoella_divaricata
+              |  |           |  +--| (89)
+              |  |           |     +--Primnoella_chilensis
+              |  |        +**| (58)
+              |  |        |  |     +**Faxiella_delicatula
+              |  |        |  |  +**| (91)
+              |  |        |  |  |  +**Metafannyella_eos
+              |  |        |  +--| (95)
+              |  |        |     +--Metafannyella_ventilabrum
+              |  |     +--| (84)
+              |  |     |  |      +--Dasystenella_acanthina
+              |  |     |  |   +--| (97)
+              |  |     |  |   |  +**Dasystenella_austasensis
+              |  |     |  +---| (99)
+              |  |     |      |        +**Convexella_magelhaenica
+              |  |     |      |     +**| (67)
+              |  |     |      |     |  +**Armadillogorgia_cyathella
+              |  |     |      |  +--| (94)
+              |  |     |      |  |  +**Plumarella_pourtalesii
+              |  |     |      +--| (97)
+              |  |     |         +--Heptaprimnoa_patagonica
+              |  |  +--| (80)
+              |  |  |  |        +**Callogorgia_euthyeia
+              |  |  |  |     +--| (99)
+              |  |  |  |     |  +--Callogorgia_medialis
+              |  |  |  |  +--| (100)
+              |  |  |  |  |  |     +--Callogorgia_gilberti
+              |  |  |  |  |  |  +--| (99)
+              |  |  |  |  |  |  |  +--Callogorgia_americana
+              |  |  |  |  |  +--| (98)
+              |  |  |  |  |     +--Callogorgia_robusta
+              |  |  |  +--| (99)
+              |  |  |     |     +--Thouarella_coronata
+              |  |  |     |  +--| (100)
+              |  |  |     |  |  +--Callogorgia_korema
+              |  |  |     +--| (99)
+              |  |  |        |  +--Callogorgia_gracilis
+              |  |  |        +--| (100)
+              |  |  |           +--Callogorgia_verticillata
+              |  +--| (90)
+              |     |  +---Perissogorgia_monile
+              |     +--| (83)
+              |        |   +----Perissogorgia_vitrea
+              |        +---| (92)
+              |            +--Pachyprimnoa_asakoae
+        +-----| (100)
+        |     +--Callogorgia_formosa
+    +---| (98)
+    |   +---------------Paragorgia_arborea
++---| (99)
+|   +**Tokoprymno_maia
+|
++--------------------------Acanella_arbuscula
+|
++-------Acanthogorgia_spissa
+
+Tree in newick format:
+
+(((((((((((Abyssoprimnoa_gemina:0.0049981581,(Narella_alata:0.0000010004,(Parastenella_gymnogaster:0.0000010004,(Parastenella_ramosa:0.0000023078,Parastenella_pacifica:0.0000010004)99:0.0000022060)35:0.0000010811)43:0.0012755273)41:0.0000025533,(((Narella_alaskensis:0.0000020216,Narella_dichotoma:0.0050800474)42:0.0000021725,Narella_hawaiiensis:0.0000010004)93:0.0048005649,Narella_bowersi:0.0046753740)96:0.2473053285)50:0.0013588736,(((Narella_arbuscula:0.0000010004,Narella_hypsocalyx:0.0000010004)99:0.0012584774,(((Narella_macrocalyx:0.0000010004,Narella_versluysi:0.0000010004)89:0.0000021739,Narella_clavata:0.0068051627)91:0.0000023595,Pyrogorgia_lemnos:0.0000010004)95:0.0014170984)95:0.0036581414,((Candidella_imbricata:0.0000024977,Candidella_helminthophora:0.0000028540)93:0.0000023235,Narella_bellissima:0.0040251509)65:0.0030504440)54:0.0012206266)45:0.0000026710,Narella_pauciflora:0.0043847790)66:0.0007671355,(((Narella_abyssalis:0.0000020403,Narella_bayeri:0.0000020404)98:0.0042628795,(Parastenella_spinosa:0.0065947859,((((Primnoa_pacifica:0.0000026474,Primnoa_wingi:0.0037614822)37:0.0000020580,Loboprimnoa_exotica:0.0000010004)7:0.0000026090,Primnoa_notialis:0.0000010004)27:0.0000029225,Australogorgia_aldersladei:0.0053912271)93:0.0061140175)52:0.0000013468)45:0.0000012066,Narella_cristata:0.0000010004)48:0.0011354459)95:0.0047112656,((((((Calyptrophora_laevispinosa:0.0043508984,Calyptrophora_microdentata:0.0012252102)69:0.0000709035,Calyptrophora_lyra:0.0000020235)82:0.0011550854,((Calyptrophora_wyvillei:0.0000011212,Calyptrophora_inornata:0.0000010004)39:0.0000119125,Calyptrophora_clinata:0.0037328754)89:0.0012581697)82:0.0025625895,Calyptrophora_distolos:0.0214509334)84:0.0025113440,Calyptrophora_persephone:0.0101947680)70:0.0002298940,((Paracalyptrophora_hawaiiensis:0.0000025463,Paracalyptrophora_echinata:0.0045680282)99:0.0035845226,Paracalyptrophora_carinata:0.0014161590)86:0.0044650317)98:0.0085946354)57:0.0017157786,((((((((((Ainigmaptilon_edisto:0.0000010004,(((((Thouarella_antarctica:0.0015347945,Thouarella_andeep:0.0045961417)99:0.0011104740,Thouarella_crenelata:0.0023691423)84:0.0003771340,(Thouarella_viridis:0.0000022823,(Plumarella_aleutiana:0.0036271906,Plumarella_longispina:0.0017638033)96:0.0036451241)92:0.0029869064)74:0.0008153243,Thouarella_chilensis:0.0031409600)87:0.0016133641,(Thouarella_diadema:0.0037500512,(Thouarella_pendulina:0.0051637749,Thouarella_variabilis:0.0029419103)100:0.0018656812)96:0.0012995950)70:0.0000025286)23:0.0011692605,Thouarella_undulata:0.0036210864)52:0.0032845798,((Thouarella_grasshoffi:0.0004456629,Ophidiogorgia_paradoxa:0.0161429679)81:0.0000010439,Thouarella_laxa:0.0013338761)94:0.0057925844)75:0.0047381840,Mirostenella_articulata:0.0281794537)64:0.0003694550,((Callozostron_acanthodes:0.0115257985,(Callozostron_mirabile:0.0072025967,Primnoella_insularis:0.0017937195)91:0.0035990061)72:0.0000023821,Callozostron_pinnatum:0.0054404043)85:0.0028306644)64:0.0010550673,((((Arntzia_gracilis:0.0048511588,Ophidiogorgia_kuekenthali:0.0064583449)99:0.0070161562,((((Fannyella_rossii:0.0029980337,Fannyella_spinosa:0.0021653210)100:0.0028319154,Onogorgia_nodosa:0.0082300017)78:0.0000022466,Fannyella_abies:0.0000010004)98:0.0097772980,(Plumarella_delicatissima:0.0129398821,(Primnoeides_kuekenthali:0.0044331088,Primnoeides_sertularoides:0.0058489263)100:0.0010017995)100:0.0051047916)85:0.0015530219)89:0.0011178086,((Primnoella_antarctica:0.0022342125,Primnoella_scotiae:0.0040977032)100:0.0126251807,Primnoella_divaricata:0.0139832883)93:0.0020732268)95:0.0029040049,Primnoella_chilensis:0.0086641550)89:0.0024335572)46:0.0005941415,((Faxiella_delicatula:0.0000010004,Metafannyella_eos:0.0000010004)91:0.0000025938,Metafannyella_ventilabrum:0.0035876883)95:0.0017900252)58:0.0000028670,((Dasystenella_acanthina:0.0054613490,Dasystenella_austasensis:0.0000020569)97:0.0018941192,(((Convexella_magelhaenica:0.0000027687,Armadillogorgia_cyathella:0.0000010004)67:0.0000024624,Plumarella_pourtalesii:0.0000026880)94:0.0015966265,Heptaprimnoa_patagonica:0.0009504228)97:0.0039848200)99:0.0244265579)84:0.0055606188,(((Callogorgia_euthyeia:0.0000022124,Callogorgia_medialis:0.0023468242)99:0.0038310778,((Callogorgia_gilberti:0.0003977880,Callogorgia_americana:0.0025501575)99:0.0011535103,Callogorgia_robusta:0.0093144229)98:0.0017049994)100:0.0039900762,((Thouarella_coronata:0.0076721472,Callogorgia_korema:0.0057256137)100:0.0038341845,(Callogorgia_gracilis:0.0010397830,Callogorgia_verticillata:0.0006886267)100:0.0034742234)99:0.0007431662)99:0.0039496443)80:0.0022748419,(Perissogorgia_monile:0.0269873313,(Perissogorgia_vitrea:0.0325324411,Pachyprimnoa_asakoae:0.0065234085)92:0.0298209414)83:0.0034720269)90:0.0059808187)76:0.0010218565,Callogorgia_formosa:0.0180767768)100:0.0385646574,Paragorgia_arborea:0.1005152398)98:0.0303101756,Tokoprymno_maia:0.0000029427)99:0.0293918579,Acanella_arbuscula:0.1677006708,Acanthogorgia_spissa:0.0509102248);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -18542.705614
+Robinson-Foulds distance between ML tree and consensus tree: 14
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                   +--Abyssoprimnoa_gemina
+                                +--| (41)
+                                |  |     +--Narella_alata
+                                |  |  +--| (50)
+                                |  |  |  |  +--Parastenella_ramosa
+                                |  |  |  +--| (99)
+                                |  |  |     +--Parastenella_pacifica
+                                |  +--| (43)
+                                |     +--Parastenella_gymnogaster
+                             +--| (50)
+                             |  |                                          +--Narella_alaskensis
+                             |  |                                       +--| (93)
+                             |  |                                       |  |  +--Narella_dichotoma
+                             |  |                                       |  +--| (45)
+                             |  |                                       |     +--Narella_hawaiiensis
+                             |  +---------------------------------------| (96)
+                             |                                          +--Narella_bowersi
+                          +--| (45)
+                          |  |        +--Narella_arbuscula
+                          |  |     +--| (99)
+                          |  |     |  +--Narella_hypsocalyx
+                          |  |  +--| (95)
+                          |  |  |  |        +--Narella_macrocalyx
+                          |  |  |  |     +--| (89)
+                          |  |  |  |     |  +--Narella_versluysi
+                          |  |  |  |  +--| (91)
+                          |  |  |  |  |  +--Narella_clavata
+                          |  |  |  +--| (95)
+                          |  |  |     +--Pyrogorgia_lemnos
+                          |  +--| (54)
+                          |     |     +--Candidella_imbricata
+                          |     |  +--| (93)
+                          |     |  |  +--Candidella_helminthophora
+                          |     +--| (65)
+                          |        +--Narella_bellissima
+                       +--| (66)
+                       |  +--Narella_pauciflora
+                    +--| (95)
+                    |  |        +--Narella_abyssalis
+                    |  |     +--| (98)
+                    |  |     |  +--Narella_bayeri
+                    |  |  +--| (45)
+                    |  |  |  |  +--Parastenella_spinosa
+                    |  |  |  +--| (52)
+                    |  |  |     |           +--Primnoa_pacifica
+                    |  |  |     |        +--| (37)
+                    |  |  |     |        |  +--Australogorgia_aldersladei
+                    |  |  |     |     +--| (23)
+                    |  |  |     |     |  +--Primnoa_notialis
+                    |  |  |     |  +--| (43)
+                    |  |  |     |  |  |  +**Loboprimnoa_exotica
+                    |  |  |     |  |  +--|
+                    |  |  |     |  |     +**Primnoa_resedaeformis
+                    |  |  |     +--| (93)
+                    |  |  |        +--Primnoa_wingi
+                    |  +--| (48)
+                    |     +--Narella_cristata
+                 +--| (57)
+                 |  |                 +--Calyptrophora_laevispinosa
+                 |  |              +--| (69)
+                 |  |              |  +--Calyptrophora_microdentata
+                 |  |           +--| (82)
+                 |  |           |  +--Calyptrophora_lyra
+                 |  |        +--| (82)
+                 |  |        |  |     +--Calyptrophora_wyvillei
+                 |  |        |  |  +--| (55)
+                 |  |        |  |  |  +--Calyptrophora_clinata
+                 |  |        |  +--| (89)
+                 |  |        |     +--Calyptrophora_inornata
+                 |  |     +--| (84)
+                 |  |     |  +--Calyptrophora_distolos
+                 |  |  +--| (70)
+                 |  |  |  +--Calyptrophora_persephone
+                 |  +--| (98)
+                 |     |     +--Paracalyptrophora_hawaiiensis
+                 |     |  +--| (99)
+                 |     |  |  +--Paracalyptrophora_echinata
+                 |     +--| (86)
+                 |        +--Paracalyptrophora_carinata
+              +--| (76)
+              |  |                          +--Ainigmaptilon_edisto
+              |  |                       +--| (52)
+              |  |                       |  |                 +--Thouarella_antarctica
+              |  |                       |  |              +--| (99)
+              |  |                       |  |              |  +--Thouarella_andeep
+              |  |                       |  |           +--| (84)
+              |  |                       |  |           |  +--Thouarella_crenelata
+              |  |                       |  |        +--| (74)
+              |  |                       |  |        |  |  +--Thouarella_viridis
+              |  |                       |  |        |  +--| (92)
+              |  |                       |  |        |     |  +--Plumarella_aleutiana
+              |  |                       |  |        |     +--| (96)
+              |  |                       |  |        |        +--Plumarella_longispina
+              |  |                       |  |     +--| (87)
+              |  |                       |  |     |  +--Thouarella_chilensis
+              |  |                       |  |  +--| (70)
+              |  |                       |  |  |  |  +--Thouarella_diadema
+              |  |                       |  |  |  +--| (96)
+              |  |                       |  |  |     |  +--Thouarella_pendulina
+              |  |                       |  |  |     +--| (100)
+              |  |                       |  |  |        +--Thouarella_variabilis
+              |  |                       |  +--| (59)
+              |  |                       |     +--Thouarella_undulata
+              |  |                    +--| (75)
+              |  |                    |  |     +--Thouarella_grasshoffi
+              |  |                    |  |  +--| (81)
+              |  |                    |  |  |  +--Ophidiogorgia_paradoxa
+              |  |                    |  +--| (94)
+              |  |                    |     +--Thouarella_laxa
+              |  |                 +--| (64)
+              |  |                 |  +---Mirostenella_articulata
+              |  |              +--| (64)
+              |  |              |  |     +--Callozostron_acanthodes
+              |  |              |  |  +--| (72)
+              |  |              |  |  |  |  +--Callozostron_mirabile
+              |  |              |  |  |  +--| (91)
+              |  |              |  |  |     +--Primnoella_insularis
+              |  |              |  +--| (85)
+              |  |              |     +--Callozostron_pinnatum
+              |  |           +--| (46)
+              |  |           |  |           +--Arntzia_gracilis
+              |  |           |  |        +--| (99)
+              |  |           |  |        |  +--Ophidiogorgia_kuekenthali
+              |  |           |  |     +--| (89)
+              |  |           |  |     |  |           +--Fannyella_rossii
+              |  |           |  |     |  |        +--| (100)
+              |  |           |  |     |  |        |  +--Fannyella_spinosa
+              |  |           |  |     |  |     +--| (78)
+              |  |           |  |     |  |     |  +--Onogorgia_nodosa
+              |  |           |  |     |  |  +--| (98)
+              |  |           |  |     |  |  |  +--Fannyella_abies
+              |  |           |  |     |  +--| (85)
+              |  |           |  |     |     |  +--Plumarella_delicatissima
+              |  |           |  |     |     +--| (100)
+              |  |           |  |     |        |  +--Primnoeides_kuekenthali
+              |  |           |  |     |        +--| (100)
+              |  |           |  |     |           +--Primnoeides_sertularoides
+              |  |           |  |  +--| (95)
+              |  |           |  |  |  |     +--Primnoella_antarctica
+              |  |           |  |  |  |  +--| (100)
+              |  |           |  |  |  |  |  +--Primnoella_scotiae
+              |  |           |  |  |  +--| (93)
+              |  |           |  |  |     +--Primnoella_divaricata
+              |  |           |  +--| (89)
+              |  |           |     +--Primnoella_chilensis
+              |  |        +--| (58)
+              |  |        |  |     +--Faxiella_delicatula
+              |  |        |  |  +--| (91)
+              |  |        |  |  |  +--Metafannyella_eos
+              |  |        |  +--| (95)
+              |  |        |     +--Metafannyella_ventilabrum
+              |  |     +--| (84)
+              |  |     |  |      +--Dasystenella_acanthina
+              |  |     |  |   +--| (97)
+              |  |     |  |   |  +--Dasystenella_austasensis
+              |  |     |  +---| (99)
+              |  |     |      |        +--Convexella_magelhaenica
+              |  |     |      |     +--| (67)
+              |  |     |      |     |  |  +**Armadillogorgia_cyathella
+              |  |     |      |     |  +--|
+              |  |     |      |     |     +**Verticillata_castellviae
+              |  |     |      |  +--| (94)
+              |  |     |      |  |  +--Plumarella_pourtalesii
+              |  |     |      +--| (97)
+              |  |     |         +--Heptaprimnoa_patagonica
+              |  |  +--| (80)
+              |  |  |  |        +--Callogorgia_euthyeia
+              |  |  |  |     +--| (99)
+              |  |  |  |     |  +--Callogorgia_medialis
+              |  |  |  |  +--| (100)
+              |  |  |  |  |  |     +--Callogorgia_gilberti
+              |  |  |  |  |  |  +--| (99)
+              |  |  |  |  |  |  |  +--Callogorgia_americana
+              |  |  |  |  |  +--| (98)
+              |  |  |  |  |     +--Callogorgia_robusta
+              |  |  |  +--| (99)
+              |  |  |     |     +--Thouarella_coronata
+              |  |  |     |  +--| (100)
+              |  |  |     |  |  +--Callogorgia_korema
+              |  |  |     +--| (99)
+              |  |  |        |  +--Callogorgia_gracilis
+              |  |  |        +--| (100)
+              |  |  |           +--Callogorgia_verticillata
+              |  +--| (90)
+              |     |  +---Perissogorgia_monile
+              |     +--| (83)
+              |        |   +----Perissogorgia_vitrea
+              |        +---| (92)
+              |            +--Pachyprimnoa_asakoae
+        +-----| (100)
+        |     +--Callogorgia_formosa
+    +---| (98)
+    |   +---------------Paragorgia_arborea
++---| (99)
+|   +--Tokoprymno_maia
+|
++--------------------------Acanella_arbuscula
+|
++-------Acanthogorgia_spissa
+
+
+Consensus tree in newick format: 
+
+(((((((((((Abyssoprimnoa_gemina:0.0050013512,((Narella_alata:0.0000027023,(Parastenella_ramosa:0.0000029552,Parastenella_pacifica:0.0000020563)99:0.0007800054)50:0.0001740930,Parastenella_gymnogaster:0.0000027023)43:0.0003149331)41:0.0000028225,((Narella_alaskensis:0.0000027023,(Narella_dichotoma:0.0050791290,Narella_hawaiiensis:0.0000027023)45:0.0000026090)93:0.0047996742,Narella_bowersi:0.0046767111)96:0.2472985836)50:0.0013583115,(((Narella_arbuscula:0.0000029552,Narella_hypsocalyx:0.0000020563)99:0.0012575209,(((Narella_macrocalyx:0.0000023037,Narella_versluysi:0.0000024922)89:0.0000029890,Narella_clavata:0.0068032940)91:0.0011298194,Pyrogorgia_lemnos:0.0000020563)95:0.0002841844)95:0.0036645923,((Candidella_imbricata:0.0000020823,Candidella_helminthophora:0.0000020563)93:0.0007184580,Narella_bellissima:0.0040232320)65:0.0023249887)54:0.0012194841)45:0.0000021094,Narella_pauciflora:0.0043872857)66:0.0007650746,(((Narella_abyssalis:0.0000027023,Narella_bayeri:0.0000027023)98:0.0042621428,(Parastenella_spinosa:0.0065947675,((((Primnoa_pacifica:0.0000026239,Australogorgia_aldersladei:0.0053916965)37:0.0000023535,Primnoa_notialis:0.0000020563)23:0.0000021833,(Loboprimnoa_exotica:0.0000000000,Primnoa_resedaeformis:0.0000000000):0.0000020563)43:0.0000023480,Primnoa_wingi:0.0037618683)93:0.0061139968)52:0.0011326315)45:0.0000024800,Narella_cristata:0.0000027023)48:0.0000023558)95:0.0047112497,((((((Calyptrophora_laevispinosa:0.0043508640,Calyptrophora_microdentata:0.0010744643)69:0.0002260473,Calyptrophora_lyra:0.0000020563)82:0.0011596535,((Calyptrophora_wyvillei:0.0001337247,Calyptrophora_clinata:0.0037599896)55:0.0002307167,Calyptrophora_inornata:0.0000020563)89:0.0009046829)82:0.0025723114,Calyptrophora_distolos:0.0214507741)84:0.0024709479,Calyptrophora_persephone:0.0101959786)70:0.0002826249,((Paracalyptrophora_hawaiiensis:0.0000027378,Paracalyptrophora_echinata:0.0045675872)99:0.0035805542,Paracalyptrophora_carinata:0.0014342756)86:0.0044601632)98:0.0085568988)57:0.0017159415,(((((((((Ainigmaptilon_edisto:0.0000027023,((((((Thouarella_antarctica:0.0015249644,Thouarella_andeep:0.0045955677)99:0.0011177226,Thouarella_crenelata:0.0023691892)84:0.0003763436,(Thouarella_viridis:0.0000026739,(Plumarella_aleutiana:0.0036265445,Plumarella_longispina:0.0017638895)96:0.0036444402)92:0.0029861111)74:0.0008159729,Thouarella_chilensis:0.0031402065)87:0.0016131431,(Thouarella_diadema:0.0037498608,(Thouarella_pendulina:0.0051635103,Thouarella_variabilis:0.0029411663)100:0.0018661242)96:0.0012988071)70:0.0011719247,Thouarella_undulata:0.0036209612)59:0.0008108973)52:0.0024740612,((Thouarella_grasshoffi:0.0004327455,Ophidiogorgia_paradoxa:0.0161426842)81:0.0000140865,Thouarella_laxa:0.0013345780)94:0.0057914504)75:0.0047369736,Mirostenella_articulata:0.0281766510)64:0.0003689617,((Callozostron_acanthodes:0.0115204791,(Callozostron_mirabile:0.0072027205,Primnoella_insularis:0.0017926009)91:0.0035989830)72:0.0000024705,Callozostron_pinnatum:0.0054400243)85:0.0028360500)64:0.0010547140,((((Arntzia_gracilis:0.0048504205,Ophidiogorgia_kuekenthali:0.0064577355)99:0.0070143340,((((Fannyella_rossii:0.0029984153,Fannyella_spinosa:0.0021662098)100:0.0028320171,Onogorgia_nodosa:0.0082292200)78:0.0000027513,Fannyella_abies:0.0000020563)98:0.0097760211,(Plumarella_delicatissima:0.0129388427,(Primnoeides_kuekenthali:0.0044328767,Primnoeides_sertularoides:0.0058484664)100:0.0010008339)100:0.0051049903)85:0.0015524991)89:0.0011187361,((Primnoella_antarctica:0.0022331846,Primnoella_scotiae:0.0040976428)100:0.0126241464,Primnoella_divaricata:0.0139810468)93:0.0020735669)95:0.0029040547,Primnoella_chilensis:0.0086638088)89:0.0024334362)46:0.0000092013,((Faxiella_delicatula:0.0000020563,Metafannyella_eos:0.0000020563)91:0.0000020563,Metafannyella_ventilabrum:0.0035870462)95:0.0017894350)58:0.0005881889,((Dasystenella_acanthina:0.0054603856,Dasystenella_austasensis:0.0000029248)97:0.0018940696,(((Convexella_magelhaenica:0.0000020574,(Armadillogorgia_cyathella:0.0000000000,Verticillata_castellviae:0.0000000000):0.0000020563)67:0.0000020103,Plumarella_pourtalesii:0.0000020563)94:0.0015944326,Heptaprimnoa_patagonica:0.0009513967)97:0.0039845632)99:0.0244245162)84:0.0055607764,(((Callogorgia_euthyeia:0.0000029248,Callogorgia_medialis:0.0023464772)99:0.0038311089,((Callogorgia_gilberti:0.0003978524,Callogorgia_americana:0.0025487845)99:0.0011539316,Callogorgia_robusta:0.0093140202)98:0.0017030638)100:0.0039900530,((Thouarella_coronata:0.0076708482,Callogorgia_korema:0.0057245068)100:0.0038349007,(Callogorgia_gracilis:0.0010395840,Callogorgia_verticillata:0.0006895826)100:0.0034730152)99:0.0007418743)99:0.0039484409)80:0.0022749700,(Perissogorgia_monile:0.0269840658,(Perissogorgia_vitrea:0.0325979832,Pachyprimnoa_asakoae:0.0065235231)92:0.0297439079)83:0.0034717501)90:0.0059792109)76:0.0010234974,Callogorgia_formosa:0.0180725434)100:0.0385491032,Paragorgia_arborea:0.1005127553)98:0.0303857790,Tokoprymno_maia:0.0000022579)99:0.0293901236,Acanella_arbuscula:0.1676299714,Acanthogorgia_spissa:0.0508932700);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 00:16:12 2027
+Total CPU time used: 398.059351 seconds (0h:6m:38s)
+Total wall-clock time used: 404.148473 seconds (0h:6m:44s)
+

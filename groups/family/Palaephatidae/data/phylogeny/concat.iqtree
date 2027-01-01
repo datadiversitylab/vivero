@@ -1,0 +1,227 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 20 taxa with 3 partitions and 2086 total sites (41.3375% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	10	1182	521	381	635	635	CAD.fasta
+   2	DNA	18	502	171	117	341	341	COI.fasta
+   3	DNA	9	402	208	154	189	189	WG.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: GTR+F+I+G4:CAD.fasta,GTR+F+G4:COI.fasta,TIM2+F+G4:WG.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  GTR+F+I+G4        -6367.716   12757.433 + 3.04e-314   12757.658 + 3.23e-314   12813.257 + 1.48e-323
+   2  GTR+F+G4          -2670.900    5361.800 + 3.04e-314    5362.248 + 3.23e-314    5403.986 + 1.48e-323
+   3  TIM2+F+G4         -2488.333    4992.666 + 3.04e-314    4993.033 + 3.23e-314    5024.638 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  GTR+F+I+G4     1.2211  GTR{10.4279,10.0971,3.526,4.57614,51.8806}+F{0.343993,0.167493,0.209594,0.27892}+I{0.308108}+G4{0.540415}
+   2  GTR+F+G4       0.3076  GTR{0.347656,4.49155,8.44209,1.63849,16.9734}+F{0.311041,0.175033,0.179103,0.334824}+G4{0.167146}
+   3  TIM2+F+G4      1.2145  TIM2{3.60737,6.62414,14.9319}+F{0.218521,0.299442,0.284736,0.1973}+G4{0.304929}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -11524.9000 (s.e. 211.4724)
+Unconstrained log-likelihood (without tree): -9804.1932
+Number of free parameters (#branches + #model parameters): 65
+Akaike information criterion (AIC) score: 23179.8000
+Corrected Akaike information criterion (AICc) score: 23184.0475
+Bayesian information criterion (BIC) score: 23546.5953
+
+Marginal log-likelihood of the tree: -12790.6814
+Marginal Akaike information criterion (mAIC) score: 25711.3629
+
+Total tree length (sum of branch lengths): 5.0567
+Sum of internal branch lengths: 1.1124 (21.9985% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Enteucha_acetosae' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                    +**Azaleodes_micronipha
+                                 +--| (82)
+                                 |  +--Azaleodes_brachyceros
+                      +----------| (99)
+                      |          +**Azaleodes_fuscipes
+                 +----| (56)
+                 |    +----------Ptyssoptera_tryphera
+           +-----| (38)
+           |     |     +-----------Metaphatus_ochraceus
+           |     |  +--| (42)
+           |     |  |  +-----------------------Ptyssoptera_tetropa
+           |     +--| (20)
+           |        |       +---Ptyssoptera_acrozyga
+           |        |    +--| (56)
+           |        |    |  |  +--Ptyssoptera_lativittella
+           |        |    |  +--| (80)
+           |        |    |     +-------------Ptyssoptera_teleochra
+           |        +----| (61)
+           |             +-------------Ptyssoptera_phaeochrysa
+       +---| (47)
+       |   +-------------------------------Tischeria_ekebladella
++------| (90)
+|      |            +--------------Palaephatus_dimorphus
+|      |    +-------| (94)
+|      |    |       |          +--Palaephatus_pallidus
+|      |    |       +----------| (100)
+|      |    |                  +--Palaephatus_luteolus
+|      +----| (59)
+|           |  +------------------------------------------Cauchas_rufimitrella
+|           +--| (53)
+|              |  +---------------------------Andesiana_lamellata
+|              +--| (68)
+|                 +---------------Palaephatus_nielseni
+|
+|   +--------------------Heliconius_aoede
++---| (73)
+|   +-------------------Parnassius_apollo
+|
++---------------------------------------------Enteucha_acetosae
+
+Tree in newick format:
+
+(((((((Azaleodes_micronipha:0.0000023374,Azaleodes_brachyceros:0.0275849516)82:0.0118406785,Azaleodes_fuscipes:0.0000010125)99:0.1443657791,Ptyssoptera_tryphera:0.1448852762)56:0.0666536669,((Metaphatus_ochraceus:0.1572203736,Ptyssoptera_tetropa:0.3068150540)42:0.0274454506,((Ptyssoptera_acrozyga:0.0549064729,(Ptyssoptera_lativittella:0.0400713569,Ptyssoptera_teleochra:0.1795013609)80:0.0388083913)56:0.0422514783,Ptyssoptera_phaeochrysa:0.1758837691)61:0.0665442922)20:0.0310988359)38:0.0827469792,Tischeria_ekebladella:0.4051461357)47:0.0501804963,((Palaephatus_dimorphus:0.1879975645,(Palaephatus_pallidus:0.0316528914,Palaephatus_luteolus:0.0224685966)100:0.1383526660)94:0.1002560347,(Cauchas_rufimitrella:0.5455931007,(Andesiana_lamellata:0.3571410386,Palaephatus_nielseni:0.2054435684)68:0.0467288050)53:0.0387069573)59:0.0729326695)90:0.0926338493,(Heliconius_aoede:0.2707785601,Parnassius_apollo:0.2531081471)73:0.0608447525,Enteucha_acetosae:0.5780871550);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -11525.464224
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                       +--Azaleodes_micronipha
+                                    +--| (82)
+                                    |  +--Azaleodes_brachyceros
+                         +----------| (99)
+                         |          +--Azaleodes_fuscipes
+                    +----| (56)
+                    |    +----------Ptyssoptera_tryphera
+              +-----| (52)
+              |     |  +------------Metaphatus_ochraceus
+              |     +--| (42)
+              |        +-----------------------Ptyssoptera_tetropa
+           +--| (38)
+           |  |       +---Ptyssoptera_acrozyga
+           |  |    +--| (56)
+           |  |    |  |  +--Ptyssoptera_lativittella
+           |  |    |  +--| (80)
+           |  |    |     +-------------Ptyssoptera_teleochra
+           |  +----| (61)
+           |       +--------------Ptyssoptera_phaeochrysa
+       +---| (47)
+       |   +-------------------------------Tischeria_ekebladella
++------| (90)
+|      |            +--------------Palaephatus_dimorphus
+|      |    +-------| (94)
+|      |    |       |          +--Palaephatus_pallidus
+|      |    |       +----------| (100)
+|      |    |                  +--Palaephatus_luteolus
+|      +----| (59)
+|           |  +------------------------------------------Cauchas_rufimitrella
+|           +--| (53)
+|              |  +---------------------------Andesiana_lamellata
+|              +--| (68)
+|                 +---------------Palaephatus_nielseni
+|
+|    +--------------------Heliconius_aoede
++----| (73)
+|    +-------------------Parnassius_apollo
+|
++--------------------------------------------Enteucha_acetosae
+
+
+Consensus tree in newick format: 
+
+((((((((Azaleodes_micronipha:0.0000023987,Azaleodes_brachyceros:0.0273433769)82:0.0117241341,Azaleodes_fuscipes:0.0000029631)99:0.1417753207,Ptyssoptera_tryphera:0.1448972835)56:0.0660788951,(Metaphatus_ochraceus:0.1662771930,Ptyssoptera_tetropa:0.2975630615)42:0.0401323067)52:0.0767546320,((Ptyssoptera_acrozyga:0.0579994538,(Ptyssoptera_lativittella:0.0396687200,Ptyssoptera_teleochra:0.1849803498)80:0.0360974503)56:0.0285058257,Ptyssoptera_phaeochrysa:0.1911373265)61:0.0700252452)38:0.0186760837,Tischeria_ekebladella:0.3968696793)47:0.0503981423,((Palaephatus_dimorphus:0.1876027684,(Palaephatus_pallidus:0.0317376508,Palaephatus_luteolus:0.0222318919)100:0.1374056579)94:0.0996145788,(Cauchas_rufimitrella:0.5419836310,(Andesiana_lamellata:0.3532230975,Palaephatus_nielseni:0.2036117543)68:0.0473568812)53:0.0382914804)59:0.0715568342)90:0.0910763231,(Heliconius_aoede:0.2643905981,Parnassius_apollo:0.2560681758)73:0.0626563283,Enteucha_acetosae:0.5669453995);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 22:37:11 2026
+Total CPU time used: 14.922446 seconds (0h:0m:14s)
+Total wall-clock time used: 15.20109701 seconds (0h:0m:15s)
+

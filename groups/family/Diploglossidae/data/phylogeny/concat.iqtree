@@ -1,0 +1,367 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 55 taxa with 3 partitions and 1989 total sites (18.2568% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	53	721	419	306	367	367	CYTB.fasta
+   2	DNA	45	818	458	282	424	424	ND2.fasta
+   3	DNA	32	450	96	53	368	368	RAG1.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TVM+F+I+G4:CYTB.fasta,TIM2+F+I+G4:ND2.fasta,HKY+F+G4:RAG1.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TVM+F+I+G4        -9211.016   18442.033 + 3.04e-314   18442.342 + 3.23e-314   18487.839 + 1.48e-323
+   2  TIM2+F+I+G4       -6944.057   13906.115 + 3.04e-314   13906.338 + 3.23e-314   13948.476 + 1.48e-323
+   3  HKY+F+G4          -1364.900    2741.800 + 3.04e-314    2741.990 + 3.23e-314    2766.456 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TVM+F+I+G4     1.3435  TVM{2.56454,12.7541,1.08968,0.202356}+F{0.284165,0.301063,0.148778,0.265994}+I{0.467694}+G4{0.983712}
+   2  TIM2+F+I+G4    1.1928  TIM2{1.74814,16.6956,11.0283}+F{0.340116,0.301676,0.123167,0.23504}+I{0.366815}+G4{0.778359}
+   3  HKY+F+G4       0.0992  HKY{5.98244}+F{0.329381,0.199875,0.248883,0.221861}+G4{0.144256}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -17509.0269 (s.e. 476.0618)
+Unconstrained log-likelihood (without tree): -9822.5387
+Number of free parameters (#branches + #model parameters): 131
+Akaike information criterion (AIC) score: 35280.0538
+Corrected Akaike information criterion (AICc) score: 35298.6774
+Bayesian information criterion (BIC) score: 36013.0495
+
+Marginal log-likelihood of the tree: -19003.1205
+Marginal Akaike information criterion (mAIC) score: 38268.2410
+
+Total tree length (sum of branch lengths): 4.4104
+Sum of internal branch lengths: 1.1762 (26.6678% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Shinisaurus_crocodilurus' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                    +-----Caribicus_darlingtoni
+                 +--| (99)
+                 |  +---Caribicus_warreni
++----------------| (100)
+|                |                       +--Celestus_barbouri
+|                |                    +--| (91)
+|                |                    |  +--Celestus_crusculus
+|                |                 +--| (38)
+|                |                 |  |  +--Celestus_capitulatus
+|                |                 |  +--| (74)
+|                |                 |     +--Celestus_macrolepis
+|                |              +--| (95)
+|                |              |  |     +---Celestus_duquesneyi
+|                |              |  |  +--| (53)
+|                |              |  |  |  +---Celestus_molesworthi
+|                |              |  +--| (59)
+|                |              |     |     +--Celestus_hesperius
+|                |              |     |  +--| (100)
+|                |              |     |  |  +--Celestus_jamesbondi
+|                |              |     +--| (94)
+|                |              |        |  +--Celestus_occiduus
+|                |              |        +--| (90)
+|                |              |           +--Celestus_striatus
+|                |           +--| (100)
+|                |           |  +----Celestus_macrotus
+|                |        +--| (91)
+|                |        |  |            +--Panolopus_aporus
+|                |        |  |         +--| (77)
+|                |        |  |         |  |  +--Panolopus_hylonomus
+|                |        |  |         |  +--| (87)
+|                |        |  |         |     |     +--Panolopus_leionotus
+|                |        |  |         |     |  +--| (100)
+|                |        |  |         |     |  |  +--Panolopus_semitaeniatus
+|                |        |  |         |     +--| (91)
+|                |        |  |         |        +--Panolopus_neiba
+|                |        |  |      +--| (76)
+|                |        |  |      |  |  +--Panolopus_curtissi
+|                |        |  |      |  +--| (85)
+|                |        |  |      |     +--Panolopus_marcanoi
+|                |        |  |   +--| (100)
+|                |        |  |   |  +--Panolopus_diastatus
+|                |        |  +---| (100)
+|                |        |      |     +--Panolopus_costatus
+|                |        |      |  +--| (99)
+|                |        |      |  |  +--Panolopus_oreistes
+|                |        |      +--| (89)
+|                |        |         +----Panolopus_nesobous
+|                |     +--| (81)
+|                |     |  |     +--Comptus_arboreus
+|                |     |  |  +--| (100)
+|                |     |  |  |  +--Comptus_stenurus
+|                |     |  +--| (100)
+|                |     |     |  +---Comptus_badius
+|                |     |     +--| (98)
+|                |     |        +--Comptus_maculatus
+|                |  +--| (53)
+|                |  |  |  +-----Guarocuyus_jaraguanus
+|                |  |  +--| (44)
+|                |  |     |              +--Sauresia_cayemitae
+|                |  |     |           +--| (81)
+|                |  |     |           |  +--Sauresia_habichii
+|                |  |     |        +--| (100)
+|                |  |     |        |  +--Sauresia_sepsoides
+|                |  |     |     +--| (75)
+|                |  |     |     |  |  +--Sauresia_manicula
+|                |  |     |     |  +--| (100)
+|                |  |     |     |     +--Sauresia_synoria
+|                |  |     |  +--| (93)
+|                |  |     |  |  +---Sauresia_gracilis
+|                |  |     +--| (96)
+|                |  |        +--Sauresia_pangnolae
+|                +--| (61)
+|                   |  +-------Wetmorena_agasepsoides
+|                   +--| (99)
+|                      |  +----Wetmorena_haetiana
+|                      +--| (100)
+|                         |  +--Wetmorena_mylica
+|                         +--| (99)
+|                            +--Wetmorena_surda
+|
+|                               +--Diploglossus_delasagra
+|                            +--| (99)
+|                            |  +--Diploglossus_garridoi
+|                    +-------| (99)
+|                    |       +--Diploglossus_nigropunctatus
+|                 +--| (87)
+|                 |  +---------------Diploglossus_lessonae
+|              +--| (94)
+|              |  +--------Diploglossus_pleii
+|           +--| (69)
+|           |  +---------------Ophiodes_striatus
+|       +---| (77)
+|       |   +-------Diploglossus_monotropis
+|  +----| (93)
+|  |    +------------------------------Mesoamericus_bilobatus
++--| (52)
+|  |               +--Siderolamprus_bivittatus
+|  |          +----| (100)
+|  |          |    +--Siderolamprus_rozellae
+|  |      +---| (96)
+|  |      |   |        +--Siderolamprus_cyanochloris
+|  |      |   +--------| (100)
+|  |      |            +--Siderolamprus_laf
+|  |  +---| (86)
+|  |  |   +------------------Siderolamprus_enneagrammus
+|  +--| (59)
+|     +-------------------------------------Anguis_fragilis
+|
++-----------------------------------------------------------Shinisaurus_crocodilurus
+
+Tree in newick format:
+
+(((Caribicus_darlingtoni:0.0620860779,Caribicus_warreni:0.0462054444)99:0.0230678137,((((((((Celestus_barbouri:0.0280593605,Celestus_crusculus:0.0264718040)91:0.0065783872,(Celestus_capitulatus:0.0273093092,Celestus_macrolepis:0.0213920758)74:0.0083467756)38:0.0016442487,((Celestus_duquesneyi:0.0430777581,Celestus_molesworthi:0.0389763847)53:0.0021060237,((Celestus_hesperius:0.0185512343,Celestus_jamesbondi:0.0260375589)100:0.0157894394,(Celestus_occiduus:0.0260100845,Celestus_striatus:0.0185842987)90:0.0016558036)94:0.0028954216)59:0.0033692421)95:0.0059260919,Celestus_macrotus:0.0492281975)100:0.0191152736,((((Panolopus_aporus:0.0253979529,(Panolopus_hylonomus:0.0286221473,((Panolopus_leionotus:0.0065224020,Panolopus_semitaeniatus:0.0113898648)100:0.0051128939,Panolopus_neiba:0.0155877131)91:0.0040169923)87:0.0028146994)77:0.0012763906,(Panolopus_curtissi:0.0218340507,Panolopus_marcanoi:0.0181445613)85:0.0025939577)76:0.0025504602,Panolopus_diastatus:0.0249976897)100:0.0119583642,((Panolopus_costatus:0.0198147144,Panolopus_oreistes:0.0326309133)99:0.0064694508,Panolopus_nesobous:0.0505041987)89:0.0036821960)100:0.0402436075)91:0.0096584976,((Comptus_arboreus:0.0073454158,Comptus_stenurus:0.0067218548)100:0.0236362914,(Comptus_badius:0.0390101040,Comptus_maculatus:0.0256865467)98:0.0088117086)100:0.0359689054)81:0.0051854600,(Guarocuyus_jaraguanus:0.0652104364,(((((Sauresia_cayemitae:0.0078308536,Sauresia_habichii:0.0192929717)81:0.0140852580,Sauresia_sepsoides:0.0178657302)100:0.0216455346,(Sauresia_manicula:0.0059882035,Sauresia_synoria:0.0157104155)100:0.0256784265)75:0.0059304619,Sauresia_gracilis:0.0403066134)93:0.0053714521,Sauresia_pangnolae:0.0362066962)96:0.0337229657)44:0.0028795337)53:0.0036326106,(Wetmorena_agasepsoides:0.0776304839,(Wetmorena_haetiana:0.0517046639,(Wetmorena_mylica:0.0144239980,Wetmorena_surda:0.0381674006)99:0.0100675165)100:0.0249888808)99:0.0192532062)61:0.0099006311)100:0.1683326389,((((((((Diploglossus_delasagra:0.0217587233,Diploglossus_garridoi:0.0155977053)99:0.0047159669,Diploglossus_nigropunctatus:0.0078168287)99:0.0790579354,Diploglossus_lessonae:0.1599546746)87:0.0274269938,Diploglossus_pleii:0.0950620029)94:0.0360112754,Ophiodes_striatus:0.1616919390)69:0.0299276576,Diploglossus_monotropis:0.0789344195)77:0.0429772421,Mesoamericus_bilobatus:0.3017240003)93:0.0576065065,((((Siderolamprus_bivittatus:0.0266873664,Siderolamprus_rozellae:0.0327555413)100:0.0553582897,(Siderolamprus_cyanochloris:0.0227129537,Siderolamprus_laf:0.0122908372)100:0.0887273175)96:0.0440350260,Siderolamprus_enneagrammus:0.1903959069)86:0.0458191815,Anguis_fragilis:0.3689597649)59:0.0342252073)52:0.0303105146,Shinisaurus_crocodilurus:0.5813746426);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -17509.027122
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                    +-----Caribicus_darlingtoni
+                 +--| (99)
+                 |  +---Caribicus_warreni
++----------------| (100)
+|                |                       +--Celestus_barbouri
+|                |                    +--| (91)
+|                |                    |  +--Celestus_crusculus
+|                |                 +--| (38)
+|                |                 |  |  +--Celestus_capitulatus
+|                |                 |  +--| (74)
+|                |                 |     +--Celestus_macrolepis
+|                |              +--| (95)
+|                |              |  |     +---Celestus_duquesneyi
+|                |              |  |  +--| (53)
+|                |              |  |  |  +---Celestus_molesworthi
+|                |              |  +--| (59)
+|                |              |     |     +--Celestus_hesperius
+|                |              |     |  +--| (100)
+|                |              |     |  |  +--Celestus_jamesbondi
+|                |              |     +--| (94)
+|                |              |        |  +--Celestus_occiduus
+|                |              |        +--| (90)
+|                |              |           +--Celestus_striatus
+|                |           +--| (100)
+|                |           |  +----Celestus_macrotus
+|                |        +--| (91)
+|                |        |  |            +--Panolopus_aporus
+|                |        |  |         +--| (77)
+|                |        |  |         |  |  +--Panolopus_hylonomus
+|                |        |  |         |  +--| (87)
+|                |        |  |         |     |     +--Panolopus_leionotus
+|                |        |  |         |     |  +--| (100)
+|                |        |  |         |     |  |  +--Panolopus_semitaeniatus
+|                |        |  |         |     +--| (91)
+|                |        |  |         |        +--Panolopus_neiba
+|                |        |  |      +--| (76)
+|                |        |  |      |  |  +--Panolopus_curtissi
+|                |        |  |      |  +--| (85)
+|                |        |  |      |     +--Panolopus_marcanoi
+|                |        |  |   +--| (100)
+|                |        |  |   |  +--Panolopus_diastatus
+|                |        |  +---| (100)
+|                |        |      |     +--Panolopus_costatus
+|                |        |      |  +--| (99)
+|                |        |      |  |  +--Panolopus_oreistes
+|                |        |      +--| (89)
+|                |        |         +----Panolopus_nesobous
+|                |     +--| (81)
+|                |     |  |     +--Comptus_arboreus
+|                |     |  |  +--| (100)
+|                |     |  |  |  +--Comptus_stenurus
+|                |     |  +--| (100)
+|                |     |     |  +---Comptus_badius
+|                |     |     +--| (98)
+|                |     |        +--Comptus_maculatus
+|                |  +--| (53)
+|                |  |  |  +-----Guarocuyus_jaraguanus
+|                |  |  +--| (44)
+|                |  |     |              +--Sauresia_cayemitae
+|                |  |     |           +--| (81)
+|                |  |     |           |  +--Sauresia_habichii
+|                |  |     |        +--| (100)
+|                |  |     |        |  +--Sauresia_sepsoides
+|                |  |     |     +--| (75)
+|                |  |     |     |  |  +--Sauresia_manicula
+|                |  |     |     |  +--| (100)
+|                |  |     |     |     +--Sauresia_synoria
+|                |  |     |  +--| (93)
+|                |  |     |  |  +---Sauresia_gracilis
+|                |  |     +--| (96)
+|                |  |        +--Sauresia_pangnolae
+|                +--| (61)
+|                   |  +-------Wetmorena_agasepsoides
+|                   +--| (99)
+|                      |  +----Wetmorena_haetiana
+|                      +--| (100)
+|                         |  +--Wetmorena_mylica
+|                         +--| (99)
+|                            +--Wetmorena_surda
+|
+|                               +--Diploglossus_delasagra
+|                            +--| (99)
+|                            |  +--Diploglossus_garridoi
+|                    +-------| (99)
+|                    |       +--Diploglossus_nigropunctatus
+|                 +--| (87)
+|                 |  +---------------Diploglossus_lessonae
+|              +--| (94)
+|              |  +--------Diploglossus_pleii
+|           +--| (69)
+|           |  +---------------Ophiodes_striatus
+|       +---| (77)
+|       |   +-------Diploglossus_monotropis
+|  +----| (93)
+|  |    +------------------------------Mesoamericus_bilobatus
++--| (52)
+|  |               +--Siderolamprus_bivittatus
+|  |          +----| (100)
+|  |          |    +--Siderolamprus_rozellae
+|  |      +---| (96)
+|  |      |   |        +--Siderolamprus_cyanochloris
+|  |      |   +--------| (100)
+|  |      |            +--Siderolamprus_laf
+|  |  +---| (86)
+|  |  |   +------------------Siderolamprus_enneagrammus
+|  +--| (59)
+|     +-------------------------------------Anguis_fragilis
+|
++-----------------------------------------------------------Shinisaurus_crocodilurus
+
+
+Consensus tree in newick format: 
+
+(((Caribicus_darlingtoni:0.0620642281,Caribicus_warreni:0.0461886020)99:0.0230706330,((((((((Celestus_barbouri:0.0280466405,Celestus_crusculus:0.0264574933)91:0.0065789635,(Celestus_capitulatus:0.0272807618,Celestus_macrolepis:0.0213700733)74:0.0083680340)38:0.0016429143,((Celestus_duquesneyi:0.0430533156,Celestus_molesworthi:0.0389541052)53:0.0021126028,((Celestus_hesperius:0.0185450134,Celestus_jamesbondi:0.0260264664)100:0.0157835784,(Celestus_occiduus:0.0259986189,Celestus_striatus:0.0185755780)90:0.0016571362)94:0.0028940496)59:0.0033687091)95:0.0059227012,Celestus_macrotus:0.0492063876)100:0.0191064616,((((Panolopus_aporus:0.0253849595,(Panolopus_hylonomus:0.0286058971,((Panolopus_leionotus:0.0065202689,Panolopus_semitaeniatus:0.0113843757)100:0.0051096958,Panolopus_neiba:0.0155799282)91:0.0040167192)87:0.0028138126)77:0.0012752279,(Panolopus_curtissi:0.0218211977,Panolopus_marcanoi:0.0181345538)85:0.0025959026)76:0.0025530068,Panolopus_diastatus:0.0249824961)100:0.0119487785,((Panolopus_costatus:0.0198038625,Panolopus_oreistes:0.0326136825)99:0.0064715201,Panolopus_nesobous:0.0504778889)89:0.0036827752)100:0.0402247156)91:0.0096566463,((Comptus_arboreus:0.0073440021,Comptus_stenurus:0.0067191870)100:0.0236265713,(Comptus_badius:0.0389959670,Comptus_maculatus:0.0256762229)98:0.0088131456)100:0.0359559376)81:0.0051824215,(Guarocuyus_jaraguanus:0.0651823410,(((((Sauresia_cayemitae:0.0078324449,Sauresia_habichii:0.0192834987)81:0.0140771599,Sauresia_sepsoides:0.0178631398)100:0.0216356095,(Sauresia_manicula:0.0059867391,Sauresia_synoria:0.0157040020)100:0.0256727924)75:0.0059286724,Sauresia_gracilis:0.0402924072)93:0.0053730983,Sauresia_pangnolae:0.0361915833)96:0.0337074105)44:0.0028844452)53:0.0036322571,(Wetmorena_agasepsoides:0.0776044931,(Wetmorena_haetiana:0.0516906654,(Wetmorena_mylica:0.0144197110,Wetmorena_surda:0.0381570295)99:0.0100640598)100:0.0249815437)99:0.0192491020)61:0.0098968416)100:0.1683190975,((((((((Diploglossus_delasagra:0.0217531827,Diploglossus_garridoi:0.0155941287)99:0.0047173640,Diploglossus_nigropunctatus:0.0078129742)99:0.0787550513,Diploglossus_lessonae:0.1599802461)87:0.0277847164,Diploglossus_pleii:0.0949724729)94:0.0359159040,Ophiodes_striatus:0.1616199752)69:0.0300508845,Diploglossus_monotropis:0.0788516608)77:0.0429692243,Mesoamericus_bilobatus:0.3016332191)93:0.0575798074,((((Siderolamprus_bivittatus:0.0266763395,Siderolamprus_rozellae:0.0327510154)100:0.0553612286,(Siderolamprus_cyanochloris:0.0227074378,Siderolamprus_laf:0.0122874972)100:0.0886922322)96:0.0440231321,Siderolamprus_enneagrammus:0.1903313851)86:0.0458149423,Anguis_fragilis:0.3688337681)59:0.0341915017)52:0.0303110507,Shinisaurus_crocodilurus:0.5811590334);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 18:14:25 2026
+Total CPU time used: 54.570509 seconds (0h:0m:54s)
+Total wall-clock time used: 55.72296286 seconds (0h:0m:55s)
+

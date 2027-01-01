@@ -1,0 +1,831 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 170 taxa with 3 partitions and 1831 total sites (24.8186% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	95	286	182	125	131	131	16S.fasta
+   2	DNA	89	656	561	314	114	114	28S.fasta
+   3	DNA	167	889	633	404	416	416	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2+F+I+R3:16S.fasta,TIM3+R3:28S.fasta,GTR+F+I+R5:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2+F+I+R3       -5062.227   10148.454 + 3.05e-314   10149.597 + 3.23e-314   10192.326 + 1.48e-323
+   2  TIM3+R3           -8465.011   16946.022 + 3.05e-314   16946.244 + 3.23e-314   16981.911 + 1.48e-323
+   3  GTR+F+I+R5       -43782.116   87600.232 + 3.05e-314   87601.019 + 3.23e-314   87686.454 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F+I+R3    0.1297  TIM2{2.74073,16.8862,32.4021}+F{0.311756,0.172823,0.246373,0.269047}+I{0.42475}+R3{0.322819,0.305452,0.199631,2.74022,0.0528008,6.71132}
+   2  TIM3+F+R3      0.0560  TIM3{0.553971,1.31013,2.18538}+F{0.212051,0.274408,0.323422,0.190119}+R3{0.37487,0.241252,0.516083,0.872826,0.109048,4.2102}
+   3  GTR+F+I+R5     1.9766  GTR{1.61502,8.72944,2.37875,1.43186,61.6866}+F{0.255735,0.213247,0.199018,0.332001}+I{0.396695}+R5{0.173129,0.0109194,0.118907,0.164494,0.127223,0.506797,0.0756216,2.37153,0.108425,6.77643}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -56564.9154 (s.e. 2228.7395)
+Unconstrained log-likelihood (without tree): -10601.6107
+Number of free parameters (#branches + #model parameters): 377
+Akaike information criterion (AIC) score: 113883.8307
+Corrected Akaike information criterion (AICc) score: 114079.9849
+Bayesian information criterion (BIC) score: 115962.0876
+
+Marginal log-likelihood of the tree: -57929.9435
+Marginal Akaike information criterion (mAIC) score: 116613.8870
+
+Total tree length (sum of branch lengths): 105.1979
+Sum of internal branch lengths: 16.7265 (15.9000% of tree length)
+
+WARNING: 4 near-zero internal branches (<0.0005) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+WARNING: 1 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon 'Apseudes_talpa' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                     +--Asellus_aquaticus
+                                  +--| (100)
+                                  |  +--Asellus_kosswigi
+                               +--| (99)
+                               |  +--Asellus_hilgendorfii
+                            +--| (98)
+                            |  +--Asellus_levanidovorum
+                         +--| (67)
+                         |  +--Caecidotea_occidentalis
+                      +--| (50)
+                      |  |                                   +--Chthonasellus_bodoni
+                      |  |                                +--| (69)
+                      |  |                                |  +--Proasellus_walteri
+                      |  |                             +--| (69)
+                      |  |                             |  |  +--Proasellus_franciscoloi
+                      |  |                             |  +--| (100)
+                      |  |                             |     +--Proasellus_valdensis
+                      |  |                          +--| (94)
+                      |  |                          |  |     +--Proasellus_cavaticus
+                      |  |                          |  |  +--| (67)
+                      |  |                          |  |  |  |  +--Proasellus_rouchi
+                      |  |                          |  |  |  +--| (97)
+                      |  |                          |  |  |     +--Proasellus_synaselloides
+                      |  |                          |  +--| (75)
+                      |  |                          |     +--Proasellus_strouhali
+                      |  |                       +--| (86)
+                      |  |                       |  |     +--Proasellus_deminutus
+                      |  |                       |  |  +--| (97)
+                      |  |                       |  |  |  +--Proasellus_vulgaris
+                      |  |                       |  +--| (97)
+                      |  |                       |     +--Proasellus_intermedius
+                      |  |                    +--| (75)
+                      |  |                    |  +--Proasellus_slovenicus
+                      |  |                 +--| (75)
+                      |  |                 |  +--Proasellus_coiffaiti
+                      |  |              +--| (66)
+                      |  |              |  |              +------------------------------------Acanthocope_galatheae
+                      |  |              |  |      +-------| (77)
+                      |  |              |  |      |       +-------------------------------Sphaeroma_serratum
+                      |  |              |  |  +---| (93)
+                      |  |              |  |  |   +-------------------------------Pseudione_nephropsi
+                      |  |              |  +--| (74)
+                      |  |              |     +--Proasellus_sketi
+                      |  |           +--| (65)
+                      |  |           |  |                 +--Proasellus_albigensis
+                      |  |           |  |              +--| (90)
+                      |  |           |  |              |  +--Proasellus_navarrensis
+                      |  |           |  |           +--| (76)
+                      |  |           |  |           |  |  +--Proasellus_rectangulatus
+                      |  |           |  |           |  +--| (100)
+                      |  |           |  |           |     +--Proasellus_rectus
+                      |  |           |  |        +--| (39)
+                      |  |           |  |        |  |           +--Proasellus_dianae
+                      |  |           |  |        |  |        +--| (100)
+                      |  |           |  |        |  |        |  +--Proasellus_amiterninus
+                      |  |           |  |        |  |     +--| (72)
+                      |  |           |  |        |  |     |  +--Proasellus_faesulanus
+                      |  |           |  |        |  |  +--| (96)
+                      |  |           |  |        |  |  |  |  +--Proasellus_acutianus
+                      |  |           |  |        |  |  |  +--| (73)
+                      |  |           |  |        |  |  |     +--Proasellus_notenboomi
+                      |  |           |  |        |  +**| (25)
+                      |  |           |  |        |     |  +--Proasellus_ezzu
+                      |  |           |  |        |     +--| (57)
+                      |  |           |  |        |        |     +--Proasellus_lusitanicus
+                      |  |           |  |        |        |  +--| (60)
+                      |  |           |  |        |        |  |  +--Proasellus_ruffoi
+                      |  |           |  |        |        +--| (85)
+                      |  |           |  |        |           +--Proasellus_patrizii
+                      |  |           |  |     +--| (50)
+                      |  |           |  |     |  |  +--Proasellus_arthrodilus
+                      |  |           |  |     |  +--| (33)
+                      |  |           |  |     |     |  +--Proasellus_beroni
+                      |  |           |  |     |     +--| (43)
+                      |  |           |  |     |        +--Proasellus_claudei
+                      |  |           |  |  +--| (72)
+                      |  |           |  |  |  |        +--Proasellus_aquaecalidae
+                      |  |           |  |  |  |     +--| (42)
+                      |  |           |  |  |  |     |  |  +--Proasellus_aragonensis
+                      |  |           |  |  |  |     |  +--| (68)
+                      |  |           |  |  |  |     |     |  +--Proasellus_spelaeus
+                      |  |           |  |  |  |     |     +--| (88)
+                      |  |           |  |  |  |     |        +--Proasellus_vandeli
+                      |  |           |  |  |  |  +--| (78)
+                      |  |           |  |  |  |  |  |     +--Proasellus_chappuisi
+                      |  |           |  |  |  |  |  |  +--| (77)
+                      |  |           |  |  |  |  |  |  |  |  +--Proasellus_lescherae
+                      |  |           |  |  |  |  |  |  |  +--| (100)
+                      |  |           |  |  |  |  |  |  |     +--Proasellus_phreaticus
+                      |  |           |  |  |  |  |  +--| (40)
+                      |  |           |  |  |  |  |     |  +--Proasellus_chauvini
+                      |  |           |  |  |  |  |     +--| (67)
+                      |  |           |  |  |  |  |        +--Proasellus_guipuzcoensis
+                      |  |           |  |  |  +--| (46)
+                      |  |           |  |  |     |                    +--Proasellus_cantabricus
+                      |  |           |  |  |     |                 +--| (96)
+                      |  |           |  |  |     |                 |  +--Proasellus_ebrensis
+                      |  |           |  |  |     |              +--| (96)
+                      |  |           |  |  |     |              |  +--Proasellus_stocki
+                      |  |           |  |  |     |           +--| (99)
+                      |  |           |  |  |     |           |  +--Proasellus_ortizi
+                      |  |           |  |  |     |        +--| (99)
+                      |  |           |  |  |     |        |  +--Proasellus_grafi
+                      |  |           |  |  |     |     +--| (56)
+                      |  |           |  |  |     |     |  |  +--Proasellus_ligusticus
+                      |  |           |  |  |     |     |  +--| (73)
+                      |  |           |  |  |     |     |     +--Proasellus_margalefi
+                      |  |           |  |  |     |  +--| (46)
+                      |  |           |  |  |     |  |  |  +--Proasellus_meridianus
+                      |  |           |  |  |     |  |  +--| (63)
+                      |  |           |  |  |     |  |     |  +--Proasellus_racovitzai
+                      |  |           |  |  |     |  |     +--| (69)
+                      |  |           |  |  |     |  |        +--Proasellus_alavensis
+                      |  |           |  |  |     +--| (35)
+                      |  |           |  |  |        |  +--Proasellus_hermallensis
+                      |  |           |  |  |        +--| (52)
+                      |  |           |  |  |           +--Proasellus_ibericus
+                      |  |           |  +--| (97)
+                      |  |           |     |              +--Proasellus_arnautovici
+                      |  |           |     |           +--| (99)
+                      |  |           |     |           |  +--Proasellus_gjorgjevici
+                      |  |           |     |        +--| (100)
+                      |  |           |     |        |  +--Proasellus_remyi
+                      |  |           |     |     +--| (99)
+                      |  |           |     |     |  +--Proasellus_monodi
+                      |  |           |     |  +--| (75)
+                      |  |           |     |  |  |     +--Proasellus_istrianus
+                      |  |           |     |  |  |  +--| (100)
+                      |  |           |     |  |  |  |  +--Proasellus_micropectinatus
+                      |  |           |     |  |  +--| (97)
+                      |  |           |     |  |     +--Proasellus_pribenicensis
+                      |  |           |     +--| (40)
+                      |  |           |        |           +--Proasellus_bellesi
+                      |  |           |        |        +--| (95)
+                      |  |           |        |        |  +--Proasellus_escolai
+                      |  |           |        |     +--| (96)
+                      |  |           |        |     |  |     +--Proasellus_comasi
+                      |  |           |        |     |  |  +--| (63)
+                      |  |           |        |     |  |  |  |  +--Proasellus_granadensis
+                      |  |           |        |     |  |  |  +--| (100)
+                      |  |           |        |     |  |  |     +--Proasellus_solanasi
+                      |  |           |        |     |  +--| (56)
+                      |  |           |        |     |     +--Proasellus_lagari
+                      |  |           |        |  +--| (90)
+                      |  |           |        |  |  |  +--Proasellus_espanoli
+                      |  |           |        |  |  +--| (78)
+                      |  |           |        |  |     +--Proasellus_meijersae
+                      |  |           |        +--| (54)
+                      |  |           |           |     +--Proasellus_beticus
+                      |  |           |           |  +--| (100)
+                      |  |           |           |  |  +--Proasellus_jaloniacus
+                      |  |           |           +--| (57)
+                      |  |           |              +--Proasellus_oviedensis
+                      |  |        +--| (96)
+                      |  |        |  |           +--Proasellus_anophtalmus
+                      |  |        |  |        +--| (92)
+                      |  |        |  |        |  |  +--Proasellus_hercegovinensis
+                      |  |        |  |        |  +--| (92)
+                      |  |        |  |        |     +--Proasellus_lykaonicus
+                      |  |        |  |     +--| (82)
+                      |  |        |  |     |  +--Proasellus_karamani
+                      |  |        |  |  +--| (78)
+                      |  |        |  |  |  |        +--Proasellus_coxalis
+                      |  |        |  |  |  |     +--| (92)
+                      |  |        |  |  |  |     |  |  +--Proasellus_minoicus
+                      |  |        |  |  |  |     |  +--| (99)
+                      |  |        |  |  |  |     |     |  +--Proasellus_montalentii
+                      |  |        |  |  |  |     |     +--| (98)
+                      |  |        |  |  |  |     |        +--Proasellus_polychaetus
+                      |  |        |  |  |  |  +--| (99)
+                      |  |        |  |  |  |  |  +--Proasellus_wolfi
+                      |  |        |  |  |  +--| (95)
+                      |  |        |  |  |     +--Proasellus_parvulus
+                      |  |        |  +--| (68)
+                      |  |        |     +--Proasellus_pavani
+                      |  |     +--| (51)
+                      |  |     |  |  +--Caecidotea_beattyi
+                      |  |     |  +--| (88)
+                      |  |     |     +--Caecidotea_jordani
+                      |  |  +--| (48)
+                      |  |  |  |        +--Proasellus_boui
+                      |  |  |  |     +--| (100)
+                      |  |  |  |     |  |  +--Proasellus_nolli
+                      |  |  |  |     |  +--| (100)
+                      |  |  |  |     |     +--Proasellus_slavus
+                      |  |  |  |  +--| (90)
+                      |  |  |  |  |  +--Caecidotea_fonticulus
+                      |  |  |  +--| (69)
+                      |  |  |     |     +--Caecidotea_fisherorum
+                      |  |  |     |  +--| (100)
+                      |  |  |     |  |  +--Caecidotea_ornatus
+                      |  |  |     +--| (88)
+                      |  |  |        |  +--Caecidotea_recurvata
+                      |  |  |        +--| (95)
+                      |  |  |           +--Caecidotea_stygia
+                      |  +--| (89)
+                      |     +--Caecidotea_antricola
+                   +--| (80)
+                   |  |                                +--Baicalasellus_angarensis
+                   |  |                             +--| (99)
+                   |  |                             |  +**Baicalasellus_minutus
+                   |  |                          +--| (98)
+                   |  |                          |  +--Baicalasellus_baicalensis
+                   |  |                       +--| (100)
+                   |  |                       |  +--Baicalasellus_korotnewii
+                   |  |                    +--| (86)
+                   |  |                    |  +--Proasellus_abini
+                   |  |                 +--| (83)
+                   |  |                 |  +--Gallasellus_heilyi
+                   |  |              +--| (53)
+                   |  |              |  |  +--Caecidotea_rotunda
+                   |  |              |  +--| (55)
+                   |  |              |     +--Caecidotea_stiladactyla
+                   |  |           +--| (82)
+                   |  |           |  |     +--Conasellus_kenki
+                   |  |           |  |  +--| (83)
+                   |  |           |  |  |  |     +--Lirceolus_bisetus
+                   |  |           |  |  |  |  +--| (96)
+                   |  |           |  |  |  |  |  +--Lirceolus_hardeni
+                   |  |           |  |  |  +--| (95)
+                   |  |           |  |  |     +--Caecidotea_reddelli
+                   |  |           |  +--| (52)
+                   |  |           |     |     +--Lirceolus_cocytus
+                   |  |           |     |  +--| (58)
+                   |  |           |     |  |  |  +--Lirceolus_pilus
+                   |  |           |     |  |  +--| (97)
+                   |  |           |     |  |     +--Caecidotea_kendeighi
+                   |  |           |     +--| (49)
+                   |  |           |        |     +--Remasellus_parvus
+                   |  |           |        |  +--| (99)
+                   |  |           |        |  |  +--Caecidotea_obtusa
+                   |  |           |        +--| (89)
+                   |  |           |           +--Caecidotea_hobbsi
+                   |  |        +--| (85)
+                   |  |        |  |  +--Pseudobaicalasellus_incurvus
+                   |  |        |  +--| (96)
+                   |  |        |     +--Pseudobaicalasellus_vandeli
+                   |  |     +--| (87)
+                   |  |     |  |  +--Caecidotea_paurotrigona
+                   |  |     |  +--| (98)
+                   |  |     |     +--Conasellus_pricei
+                   |  |  +--| (55)
+                   |  |  |  |     +--Conasellus_packardi
+                   |  |  |  |  +--| (91)
+                   |  |  |  |  |  |  +--Lirceus_bidentatus
+                   |  |  |  |  |  +--| (94)
+                   |  |  |  |  |     +--Lirceus_louisianae
+                   |  |  |  +--| (88)
+                   |  |  |     +--Lirceus_megapodus
+                   |  +--| (84)
+                   |     |           +--Lirceus_hoppinae
+                   |     |        +--| (97)
+                   |     |        |  +--Lirceus_garmani
+                   |     |     +--| (96)
+                   |     |     |  |  +--Lirceus_fontinalis
+                   |     |     |  +--| (100)
+                   |     |     |     |  +--Lirceus_lineatus
+                   |     |     |     +--| (96)
+                   |     |     |        +--Lirceus_richardsonae
+                   |     |  +--| (53)
+                   |     |  |  |        +--Lirceus_burnsi
+                   |     |  |  |     +--| (97)
+                   |     |  |  |     |  |     +--Lirceus_cedrus
+                   |     |  |  |     |  |  +--| (59)
+                   |     |  |  |     |  |  |  +--Lirceus_usdagalun
+                   |     |  |  |     |  +--| (99)
+                   |     |  |  |     |     |  +--Lirceus_hargeri
+                   |     |  |  |     |     +--| (63)
+                   |     |  |  |     |        +--Lirceus_powellensis
+                   |     |  |  |  +--| (99)
+                   |     |  |  |  |  |        +--Lirceus_clinchensis
+                   |     |  |  |  |  |     +**| (50)
+                   |     |  |  |  |  |     |  |  +--Lirceus_culveri
+                   |     |  |  |  |  |     |  +--| (99)
+                   |     |  |  |  |  |     |     |  +--Lirceus_katarinae
+                   |     |  |  |  |  |     |     +--| (100)
+                   |     |  |  |  |  |     |        +--Lirceus_stygophilus
+                   |     |  |  |  |  |  +--| (90)
+                   |     |  |  |  |  |  |  |  +--Lirceus_orndorffi
+                   |     |  |  |  |  |  |  +--| (51)
+                   |     |  |  |  |  |  |     +--Lirceus_pecki
+                   |     |  |  |  |  +--| (97)
+                   |     |  |  |  |     +--Lirceus_laurae
+                   |     |  |  +--| (55)
+                   |     |  |     +--Lirceus_mackini
+                   |     +--| (89)
+                   |        +--Lirceus_brachyurus
+                +--| (75)
+                |  |              +--Synasellus_bragaianus
+                |  |           +--| (100)
+                |  |           |  +--Synasellus_meijersae
+                |  |        +--| (87)
+                |  |        |  +--Caecidotea_salemensis
+                |  |     +--| (90)
+                |  |     |  +--Caecidotea_bicrenata
+                |  |  +--| (94)
+                |  |  |  +--Caecidotea_brevicauda
+                |  +--| (73)
+                |     |  +--Conasellus_forbesi
+                |     +--| (88)
+                |        +--Lirceus_bicuspidatus
+             +**| (30)
+             |  |              +--Bragasellus_comasi
+             |  |           +--| (94)
+             |  |           |  +--Bragasellus_rouchi
+             |  |        +**| (86)
+             |  |        |  +--Bragasellus_escolai
+             |  |     +--| (92)
+             |  |     |  +--Bragasellus_molinai
+             |  |  +--| (100)
+             |  |  |  |  +--Bragasellus_lagarioides
+             |  |  |  +--| (95)
+             |  |  |     +--Bragasellus_stocki
+             |  +--| (88)
+             |     +--Bragasellus_lagari
+          +--| (44)
+          |  |     +--Bragasellus_cortesi
+          |  |  +--| (97)
+          |  |  |  |  +--Bragasellus_frontellum
+          |  |  |  +--| (100)
+          |  |  |     +--Bragasellus_peltatus
+          |  +--| (77)
+          |     +--Pseudobaicalasellus_holsingeri
+       +--| (71)
+       |  |     +--Caecidotea_racovitzai
+       |  |  +--| (97)
+       |  |  |  +--Conasellus_communis
+       |  +--| (97)
+       |     +--Conasellus_burkensis
+    +--| (89)
+    |  +--Caecidotea_intermedia
++---| (98)
+|   |  +--------Stenasellus_virei
+|   +--| (76)
+|      +--Salmasellus_howarthi
+|
++-----------------------------Jaera_albifrons
+|
++------------------------------Apseudes_talpa
+
+Tree in newick format:
+
+(((((((((((((Asellus_aquaticus:0.0636519423,Asellus_kosswigi:0.0514831140)100:0.2457395403,Asellus_hilgendorfii:0.2776124578)99:0.1921341933,Asellus_levanidovorum:0.3376621265)98:0.5137988791,Caecidotea_occidentalis:0.6935549116)67:0.1356122087,((((((((((((Chthonasellus_bodoni:0.5436662356,Proasellus_walteri:0.3291483707)69:0.0545023383,(Proasellus_franciscoloi:0.2646031946,Proasellus_valdensis:0.1935288308)100:0.0330819448)69:0.0401279409,((Proasellus_cavaticus:0.1896708517,(Proasellus_rouchi:0.2256395772,Proasellus_synaselloides:0.2201782121)97:0.1143764805)67:0.0214906041,Proasellus_strouhali:0.3181369790)75:0.0350387703)94:0.0548374543,((Proasellus_deminutus:0.3587749980,Proasellus_vulgaris:0.2558627883)97:0.0535696184,Proasellus_intermedius:0.2970210661)97:0.0956088352)86:0.0409693513,Proasellus_slovenicus:0.4675847546)75:0.0281993012,Proasellus_coiffaiti:0.3091022137)75:0.0716047976,(((Acanthocope_galatheae:10.3170299097,Sphaeroma_serratum:8.9616649270)77:2.2932913340,Pseudione_nephropsi:8.9698952729)93:1.1104894380,Proasellus_sketi:0.2848126311)74:0.2743414211)66:0.0487639704,((((((Proasellus_albigensis:0.3336221515,Proasellus_navarrensis:0.2692286521)90:0.0392430266,(Proasellus_rectangulatus:0.1576503684,Proasellus_rectus:0.1426396495)100:0.1697784442)76:0.0630624790,((((Proasellus_dianae:0.0482784438,Proasellus_amiterninus:0.0456975352)100:0.1884359703,Proasellus_faesulanus:0.1452767628)72:0.0469491149,(Proasellus_acutianus:0.1431846910,Proasellus_notenboomi:0.2883722206)73:0.0346227813)96:0.0675886313,(Proasellus_ezzu:0.2209936466,((Proasellus_lusitanicus:0.3898496121,Proasellus_ruffoi:0.0897082054)60:0.0432084259,Proasellus_patrizii:0.2411895334)85:0.0598992937)57:0.0894753188)25:0.0000024133)39:0.0226669090,(Proasellus_arthrodilus:0.2236346493,(Proasellus_beroni:0.4142288421,Proasellus_claudei:0.3164064140)43:0.0584108688)33:0.0141426573)50:0.0503630355,(((Proasellus_aquaecalidae:0.2186867993,(Proasellus_aragonensis:0.1990655412,(Proasellus_spelaeus:0.1274936293,Proasellus_vandeli:0.1493712404)88:0.0417567209)68:0.0144026637)42:0.0404344569,((Proasellus_chappuisi:0.2604118798,(Proasellus_lescherae:0.0617948449,Proasellus_phreaticus:0.0751084197)100:0.3072810353)77:0.0570174722,(Proasellus_chauvini:0.1739893886,Proasellus_guipuzcoensis:0.1345393606)67:0.0512680881)40:0.0201450186)78:0.0462135095,(((((((Proasellus_cantabricus:0.2444468302,Proasellus_ebrensis:0.2623783314)96:0.0654995705,Proasellus_stocki:0.2310527601)96:0.0370390030,Proasellus_ortizi:0.3114434384)99:0.0424306606,Proasellus_grafi:0.3220061041)99:0.0879016033,(Proasellus_ligusticus:0.3005248732,Proasellus_margalefi:0.2865870180)73:0.0484510251)56:0.0177018610,(Proasellus_meridianus:0.3749080793,(Proasellus_racovitzai:0.2425943368,Proasellus_alavensis:0.2657490726)69:0.0308104143)63:0.0262382389)46:0.0126670041,(Proasellus_hermallensis:0.2567463785,Proasellus_ibericus:0.4167093718)52:0.0251021820)35:0.0140596573)46:0.0193615355)72:0.0192556656,(((((Proasellus_arnautovici:0.0127039402,Proasellus_gjorgjevici:0.0186198056)99:0.0363410386,Proasellus_remyi:0.1253822622)100:0.2575694063,Proasellus_monodi:0.3007577109)99:0.0675363588,((Proasellus_istrianus:0.2730520409,Proasellus_micropectinatus:0.2650461625)100:0.0975255655,Proasellus_pribenicensis:0.2732848545)97:0.0842416010)75:0.0282974330,((((Proasellus_bellesi:0.1670873545,Proasellus_escolai:0.1469560810)95:0.0586885561,((Proasellus_comasi:0.2077345691,(Proasellus_granadensis:0.1661484576,Proasellus_solanasi:0.0975936145)100:0.0666820450)63:0.0250160263,Proasellus_lagari:0.2928214495)56:0.0154857142)96:0.0466503018,(Proasellus_espanoli:0.1546708425,Proasellus_meijersae:0.2208464999)78:0.0118446549)90:0.0461416334,((Proasellus_beticus:0.1306116474,Proasellus_jaloniacus:0.1818747265)100:0.0693502101,Proasellus_oviedensis:0.3390027295)57:0.0124009545)54:0.0253623213)40:0.0117842634)97:0.2011106133)65:0.0330964256,((((Proasellus_anophtalmus:0.4003973117,(Proasellus_hercegovinensis:0.2542409660,Proasellus_lykaonicus:0.4189235533)92:0.1222267342)92:0.1774588046,Proasellus_karamani:0.4372614613)82:0.0541053792,(((Proasellus_coxalis:0.2701751671,(Proasellus_minoicus:0.3472095267,(Proasellus_montalentii:0.2077408953,Proasellus_polychaetus:0.2658966366)98:0.0339935693)99:0.0741511643)92:0.0362427293,Proasellus_wolfi:0.3470868555)99:0.0678439908,Proasellus_parvulus:0.7151619529)95:0.0790917456)78:0.0213831038,Proasellus_pavani:0.6337898348)68:0.0869332874)96:0.1569203078,(Caecidotea_beattyi:0.3383831707,Caecidotea_jordani:0.2008073843)88:0.1164784953)51:0.0235971651,(((Proasellus_boui:0.2708405647,(Proasellus_nolli:0.0079463641,Proasellus_slavus:0.0146424888)100:0.3145704457)100:0.1710586904,Caecidotea_fonticulus:0.2088654483)90:0.1416624806,((Caecidotea_fisherorum:0.2841658323,Caecidotea_ornatus:0.2330379044)100:0.2281802497,(Caecidotea_recurvata:0.4030474600,Caecidotea_stygia:0.2475717857)95:0.0292830482)88:0.0540042781)69:0.0348144448)48:0.0178887983,Caecidotea_antricola:0.2258803245)89:0.0854947694)50:0.0158671655,(((((((((((Baicalasellus_angarensis:0.2567386671,Baicalasellus_minutus:0.0000021386)99:0.1031509215,Baicalasellus_baicalensis:0.1716277354)98:0.1117995230,Baicalasellus_korotnewii:0.0803882614)100:0.3679955756,Proasellus_abini:0.4301189298)86:0.0457438328,Gallasellus_heilyi:0.2706109048)83:0.1377416724,(Caecidotea_rotunda:0.2640235910,Caecidotea_stiladactyla:0.3740497697)55:0.0325057116)53:0.0179090340,((Conasellus_kenki:0.3959420071,((Lirceolus_bisetus:0.3508012214,Lirceolus_hardeni:0.2153271827)96:0.0271088731,Caecidotea_reddelli:0.3393507661)95:0.0542505903)83:0.0476083920,((Lirceolus_cocytus:0.4836765348,(Lirceolus_pilus:0.4752212226,Caecidotea_kendeighi:0.2051731606)97:0.1113781810)58:0.1312173399,((Remasellus_parvus:0.6150177184,Caecidotea_obtusa:0.2115233367)99:0.1500352266,Caecidotea_hobbsi:0.3782735973)89:0.0797657318)49:0.0339293344)52:0.0473858447)82:0.0115556648,(Pseudobaicalasellus_incurvus:0.4238223235,Pseudobaicalasellus_vandeli:0.4866432595)96:0.1756724989)85:0.0181715401,(Caecidotea_paurotrigona:0.1431139979,Conasellus_pricei:0.2735833412)98:0.0383372068)87:0.0513272048,((Conasellus_packardi:0.3193080729,(Lirceus_bidentatus:0.2671284612,Lirceus_louisianae:0.2877630109)94:0.0827387848)91:0.0523008633,Lirceus_megapodus:0.2072203020)88:0.0326001150)55:0.0511285989,((((Lirceus_hoppinae:0.4239791364,Lirceus_garmani:0.2830170401)97:0.0238492551,(Lirceus_fontinalis:0.1482930656,(Lirceus_lineatus:0.2220425976,Lirceus_richardsonae:0.0868742457)96:0.0213837044)100:0.0588502431)96:0.0657841225,(((Lirceus_burnsi:0.1766057154,((Lirceus_cedrus:0.1628375950,Lirceus_usdagalun:0.1174813639)59:0.0183973170,(Lirceus_hargeri:0.1405245324,Lirceus_powellensis:0.1107088809)63:0.0340668115)99:0.0359088633)97:0.0262996233,(((Lirceus_clinchensis:0.1660287927,(Lirceus_culveri:0.0969137383,(Lirceus_katarinae:0.0806144595,Lirceus_stygophilus:0.0479277336)100:0.0361018957)99:0.0451062772)50:0.0000026653,(Lirceus_orndorffi:0.1249343893,Lirceus_pecki:0.1928255329)51:0.0229956441)90:0.0237920589,Lirceus_laurae:0.1660463858)97:0.0264286128)99:0.0461477050,Lirceus_mackini:0.2683802864)55:0.0127908068)53:0.0490632399,Lirceus_brachyurus:0.3503112380)89:0.0277664163)84:0.1205455098)80:0.0638343307,(((((Synasellus_bragaianus:0.1445583511,Synasellus_meijersae:0.2043650209)100:0.1454764640,Caecidotea_salemensis:0.3320440784)87:0.0199950844,Caecidotea_bicrenata:0.4254543043)90:0.0378461267,Caecidotea_brevicauda:0.2617371155)94:0.0779456504,(Conasellus_forbesi:0.2779696416,Lirceus_bicuspidatus:0.1835932464)88:0.0555561186)73:0.0201452606)75:0.0511387410,(((((Bragasellus_comasi:0.1496990372,Bragasellus_rouchi:0.1290051364)94:0.0498183663,Bragasellus_escolai:0.2252056644)86:0.0000028544,Bragasellus_molinai:0.1348392418)92:0.0384305006,(Bragasellus_lagarioides:0.2432692927,Bragasellus_stocki:0.1312939163)95:0.0394016774)100:0.1308926071,Bragasellus_lagari:0.4687337191)88:0.0486711966)30:0.0000026178,((Bragasellus_cortesi:0.2509077724,(Bragasellus_frontellum:0.2054686570,Bragasellus_peltatus:0.1595182413)100:0.1128106537)97:0.1535700935,Pseudobaicalasellus_holsingeri:0.3900776525)77:0.1057758808)44:0.0457992372,((Caecidotea_racovitzai:0.3681209314,Conasellus_communis:0.1976758358)97:0.0278911010,Conasellus_burkensis:0.2315819022)97:0.1609946396)71:0.0944100790,Caecidotea_intermedia:0.2091537289)89:0.3772531039,(Stenasellus_virei:2.5600748471,Salmasellus_howarthi:0.1744200647)76:0.0651803499)98:1.3261532080,Jaera_albifrons:8.2550363947,Apseudes_talpa:8.4417405631);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -56567.447308
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                     +--Asellus_aquaticus
+                                  +--| (100)
+                                  |  +--Asellus_kosswigi
+                               +--| (99)
+                               |  +--Asellus_hilgendorfii
+                            +--| (98)
+                            |  +--Asellus_levanidovorum
+                         +--| (67)
+                         |  +--Caecidotea_occidentalis
+                      +--| (50)
+                      |  |                                   +--Chthonasellus_bodoni
+                      |  |                                +--| (69)
+                      |  |                                |  +--Proasellus_walteri
+                      |  |                             +--| (69)
+                      |  |                             |  |  +--Proasellus_franciscoloi
+                      |  |                             |  +--| (100)
+                      |  |                             |     +--Proasellus_valdensis
+                      |  |                          +--| (94)
+                      |  |                          |  |     +--Proasellus_cavaticus
+                      |  |                          |  |  +--| (67)
+                      |  |                          |  |  |  |  +--Proasellus_rouchi
+                      |  |                          |  |  |  +--| (97)
+                      |  |                          |  |  |     +--Proasellus_synaselloides
+                      |  |                          |  +--| (75)
+                      |  |                          |     +--Proasellus_strouhali
+                      |  |                       +--| (86)
+                      |  |                       |  |     +--Proasellus_deminutus
+                      |  |                       |  |  +--| (97)
+                      |  |                       |  |  |  +--Proasellus_vulgaris
+                      |  |                       |  +--| (97)
+                      |  |                       |     +--Proasellus_intermedius
+                      |  |                    +--| (75)
+                      |  |                    |  +--Proasellus_slovenicus
+                      |  |                 +--| (75)
+                      |  |                 |  +--Proasellus_coiffaiti
+                      |  |              +--| (66)
+                      |  |              |  |              +------------------------------------Acanthocope_galatheae
+                      |  |              |  |      +-------| (77)
+                      |  |              |  |      |       +-------------------------------Sphaeroma_serratum
+                      |  |              |  |  +---| (93)
+                      |  |              |  |  |   +--------------------------------Pseudione_nephropsi
+                      |  |              |  +--| (74)
+                      |  |              |     +--Proasellus_sketi
+                      |  |           +--| (65)
+                      |  |           |  |                 +--Proasellus_albigensis
+                      |  |           |  |              +--| (90)
+                      |  |           |  |              |  +--Proasellus_navarrensis
+                      |  |           |  |           +--| (76)
+                      |  |           |  |           |  |  +--Proasellus_rectangulatus
+                      |  |           |  |           |  +--| (100)
+                      |  |           |  |           |     +--Proasellus_rectus
+                      |  |           |  |        +--| (39)
+                      |  |           |  |        |  |           +--Proasellus_dianae
+                      |  |           |  |        |  |        +--| (100)
+                      |  |           |  |        |  |        |  +--Proasellus_amiterninus
+                      |  |           |  |        |  |     +--| (72)
+                      |  |           |  |        |  |     |  +--Proasellus_faesulanus
+                      |  |           |  |        |  |  +--| (96)
+                      |  |           |  |        |  |  |  |  +--Proasellus_acutianus
+                      |  |           |  |        |  |  |  +--| (73)
+                      |  |           |  |        |  |  |     +--Proasellus_notenboomi
+                      |  |           |  |        |  +--| (25)
+                      |  |           |  |        |     |  +--Proasellus_ezzu
+                      |  |           |  |        |     +--| (57)
+                      |  |           |  |        |        |     +--Proasellus_lusitanicus
+                      |  |           |  |        |        |  +--| (60)
+                      |  |           |  |        |        |  |  +--Proasellus_ruffoi
+                      |  |           |  |        |        +--| (85)
+                      |  |           |  |        |           +--Proasellus_patrizii
+                      |  |           |  |     +--| (50)
+                      |  |           |  |     |  |  +--Proasellus_arthrodilus
+                      |  |           |  |     |  +--| (33)
+                      |  |           |  |     |     |  +--Proasellus_beroni
+                      |  |           |  |     |     +--| (43)
+                      |  |           |  |     |        +--Proasellus_claudei
+                      |  |           |  |  +--| (72)
+                      |  |           |  |  |  |        +--Proasellus_aquaecalidae
+                      |  |           |  |  |  |     +--| (54)
+                      |  |           |  |  |  |     |  |     +--Proasellus_chappuisi
+                      |  |           |  |  |  |     |  |  +--| (77)
+                      |  |           |  |  |  |     |  |  |  |  +--Proasellus_lescherae
+                      |  |           |  |  |  |     |  |  |  +--| (100)
+                      |  |           |  |  |  |     |  |  |     +--Proasellus_phreaticus
+                      |  |           |  |  |  |     |  +--| (40)
+                      |  |           |  |  |  |     |     |  +--Proasellus_chauvini
+                      |  |           |  |  |  |     |     +--| (67)
+                      |  |           |  |  |  |     |        +--Proasellus_guipuzcoensis
+                      |  |           |  |  |  |  +--| (78)
+                      |  |           |  |  |  |  |  |  +--Proasellus_aragonensis
+                      |  |           |  |  |  |  |  +--| (68)
+                      |  |           |  |  |  |  |     |  +--Proasellus_spelaeus
+                      |  |           |  |  |  |  |     +--| (88)
+                      |  |           |  |  |  |  |        +--Proasellus_vandeli
+                      |  |           |  |  |  +--| (46)
+                      |  |           |  |  |     |                    +--Proasellus_cantabricus
+                      |  |           |  |  |     |                 +--| (96)
+                      |  |           |  |  |     |                 |  +--Proasellus_ebrensis
+                      |  |           |  |  |     |              +--| (96)
+                      |  |           |  |  |     |              |  +--Proasellus_stocki
+                      |  |           |  |  |     |           +--| (99)
+                      |  |           |  |  |     |           |  +--Proasellus_ortizi
+                      |  |           |  |  |     |        +--| (99)
+                      |  |           |  |  |     |        |  +--Proasellus_grafi
+                      |  |           |  |  |     |     +--| (56)
+                      |  |           |  |  |     |     |  |  +--Proasellus_ligusticus
+                      |  |           |  |  |     |     |  +--| (73)
+                      |  |           |  |  |     |     |     +--Proasellus_margalefi
+                      |  |           |  |  |     |  +--| (46)
+                      |  |           |  |  |     |  |  |  +--Proasellus_meridianus
+                      |  |           |  |  |     |  |  +--| (63)
+                      |  |           |  |  |     |  |     |  +--Proasellus_racovitzai
+                      |  |           |  |  |     |  |     +--| (69)
+                      |  |           |  |  |     |  |        +--Proasellus_alavensis
+                      |  |           |  |  |     +--| (35)
+                      |  |           |  |  |        |  +--Proasellus_hermallensis
+                      |  |           |  |  |        +--| (52)
+                      |  |           |  |  |           +--Proasellus_ibericus
+                      |  |           |  +--| (97)
+                      |  |           |     |              +--Proasellus_arnautovici
+                      |  |           |     |           +--| (99)
+                      |  |           |     |           |  +--Proasellus_gjorgjevici
+                      |  |           |     |        +--| (100)
+                      |  |           |     |        |  +--Proasellus_remyi
+                      |  |           |     |     +--| (99)
+                      |  |           |     |     |  +--Proasellus_monodi
+                      |  |           |     |  +--| (75)
+                      |  |           |     |  |  |     +--Proasellus_istrianus
+                      |  |           |     |  |  |  +--| (100)
+                      |  |           |     |  |  |  |  +--Proasellus_micropectinatus
+                      |  |           |     |  |  +--| (97)
+                      |  |           |     |  |     +--Proasellus_pribenicensis
+                      |  |           |     +--| (40)
+                      |  |           |        |           +--Proasellus_bellesi
+                      |  |           |        |        +--| (95)
+                      |  |           |        |        |  +--Proasellus_escolai
+                      |  |           |        |     +--| (96)
+                      |  |           |        |     |  |     +--Proasellus_comasi
+                      |  |           |        |     |  |  +--| (63)
+                      |  |           |        |     |  |  |  |  +--Proasellus_granadensis
+                      |  |           |        |     |  |  |  +--| (100)
+                      |  |           |        |     |  |  |     +--Proasellus_solanasi
+                      |  |           |        |     |  +--| (56)
+                      |  |           |        |     |     +--Proasellus_lagari
+                      |  |           |        |  +--| (90)
+                      |  |           |        |  |  |  +--Proasellus_espanoli
+                      |  |           |        |  |  +--| (78)
+                      |  |           |        |  |     +--Proasellus_meijersae
+                      |  |           |        +--| (54)
+                      |  |           |           |     +--Proasellus_beticus
+                      |  |           |           |  +--| (100)
+                      |  |           |           |  |  +--Proasellus_jaloniacus
+                      |  |           |           +--| (57)
+                      |  |           |              +--Proasellus_oviedensis
+                      |  |        +--| (96)
+                      |  |        |  |           +--Proasellus_anophtalmus
+                      |  |        |  |        +--| (92)
+                      |  |        |  |        |  |  +--Proasellus_hercegovinensis
+                      |  |        |  |        |  +--| (92)
+                      |  |        |  |        |     +--Proasellus_lykaonicus
+                      |  |        |  |     +--| (82)
+                      |  |        |  |     |  +--Proasellus_karamani
+                      |  |        |  |  +--| (78)
+                      |  |        |  |  |  |        +--Proasellus_coxalis
+                      |  |        |  |  |  |     +--| (92)
+                      |  |        |  |  |  |     |  |  +--Proasellus_minoicus
+                      |  |        |  |  |  |     |  +--| (99)
+                      |  |        |  |  |  |     |     |  +--Proasellus_montalentii
+                      |  |        |  |  |  |     |     +--| (98)
+                      |  |        |  |  |  |     |        +--Proasellus_polychaetus
+                      |  |        |  |  |  |  +--| (99)
+                      |  |        |  |  |  |  |  +--Proasellus_wolfi
+                      |  |        |  |  |  +--| (95)
+                      |  |        |  |  |     +--Proasellus_parvulus
+                      |  |        |  +--| (68)
+                      |  |        |     +--Proasellus_pavani
+                      |  |     +--| (51)
+                      |  |     |  |  +--Caecidotea_beattyi
+                      |  |     |  +--| (88)
+                      |  |     |     +--Caecidotea_jordani
+                      |  |  +--| (48)
+                      |  |  |  |        +--Proasellus_boui
+                      |  |  |  |     +--| (100)
+                      |  |  |  |     |  |  +--Proasellus_nolli
+                      |  |  |  |     |  +--| (100)
+                      |  |  |  |     |     +--Proasellus_slavus
+                      |  |  |  |  +--| (90)
+                      |  |  |  |  |  +--Caecidotea_fonticulus
+                      |  |  |  +--| (69)
+                      |  |  |     |     +--Caecidotea_fisherorum
+                      |  |  |     |  +--| (100)
+                      |  |  |     |  |  +--Caecidotea_ornatus
+                      |  |  |     +--| (88)
+                      |  |  |        |  +--Caecidotea_recurvata
+                      |  |  |        +--| (95)
+                      |  |  |           +--Caecidotea_stygia
+                      |  +--| (89)
+                      |     +--Caecidotea_antricola
+                   +--| (80)
+                   |  |                                +--Baicalasellus_angarensis
+                   |  |                             +--| (99)
+                   |  |                             |  +--Baicalasellus_minutus
+                   |  |                          +--| (98)
+                   |  |                          |  +--Baicalasellus_baicalensis
+                   |  |                       +--| (100)
+                   |  |                       |  +--Baicalasellus_korotnewii
+                   |  |                    +--| (86)
+                   |  |                    |  +--Proasellus_abini
+                   |  |                 +--| (83)
+                   |  |                 |  +--Gallasellus_heilyi
+                   |  |              +--| (53)
+                   |  |              |  |  +--Caecidotea_rotunda
+                   |  |              |  +--| (55)
+                   |  |              |     +--Caecidotea_stiladactyla
+                   |  |           +--| (82)
+                   |  |           |  |     +--Conasellus_kenki
+                   |  |           |  |  +--| (83)
+                   |  |           |  |  |  |     +--Lirceolus_bisetus
+                   |  |           |  |  |  |  +--| (96)
+                   |  |           |  |  |  |  |  +--Lirceolus_hardeni
+                   |  |           |  |  |  +--| (95)
+                   |  |           |  |  |     +--Caecidotea_reddelli
+                   |  |           |  +--| (52)
+                   |  |           |     |     +--Lirceolus_cocytus
+                   |  |           |     |  +--| (58)
+                   |  |           |     |  |  |  +--Lirceolus_pilus
+                   |  |           |     |  |  +--| (97)
+                   |  |           |     |  |     +--Caecidotea_kendeighi
+                   |  |           |     +--| (49)
+                   |  |           |        |     +--Remasellus_parvus
+                   |  |           |        |  +--| (99)
+                   |  |           |        |  |  +--Caecidotea_obtusa
+                   |  |           |        +--| (89)
+                   |  |           |           +--Caecidotea_hobbsi
+                   |  |        +--| (85)
+                   |  |        |  |  +--Pseudobaicalasellus_incurvus
+                   |  |        |  +--| (96)
+                   |  |        |     +--Pseudobaicalasellus_vandeli
+                   |  |     +--| (87)
+                   |  |     |  |  +--Caecidotea_paurotrigona
+                   |  |     |  +--| (98)
+                   |  |     |     +--Conasellus_pricei
+                   |  |  +--| (55)
+                   |  |  |  |     +--Conasellus_packardi
+                   |  |  |  |  +--| (91)
+                   |  |  |  |  |  |  +--Lirceus_bidentatus
+                   |  |  |  |  |  +--| (94)
+                   |  |  |  |  |     +--Lirceus_louisianae
+                   |  |  |  +--| (88)
+                   |  |  |     +--Lirceus_megapodus
+                   |  +--| (84)
+                   |     |           +--Lirceus_hoppinae
+                   |     |        +--| (97)
+                   |     |        |  +--Lirceus_garmani
+                   |     |     +--| (96)
+                   |     |     |  |  +--Lirceus_fontinalis
+                   |     |     |  +--| (100)
+                   |     |     |     |  +--Lirceus_lineatus
+                   |     |     |     +--| (96)
+                   |     |     |        +--Lirceus_richardsonae
+                   |     |  +--| (53)
+                   |     |  |  |        +--Lirceus_burnsi
+                   |     |  |  |     +--| (97)
+                   |     |  |  |     |  |     +--Lirceus_cedrus
+                   |     |  |  |     |  |  +--| (59)
+                   |     |  |  |     |  |  |  +--Lirceus_usdagalun
+                   |     |  |  |     |  +--| (99)
+                   |     |  |  |     |     |  +--Lirceus_hargeri
+                   |     |  |  |     |     +--| (63)
+                   |     |  |  |     |        +--Lirceus_powellensis
+                   |     |  |  |  +--| (99)
+                   |     |  |  |  |  |        +--Lirceus_clinchensis
+                   |     |  |  |  |  |     +--| (50)
+                   |     |  |  |  |  |     |  |  +--Lirceus_culveri
+                   |     |  |  |  |  |     |  +--| (99)
+                   |     |  |  |  |  |     |     |  +--Lirceus_katarinae
+                   |     |  |  |  |  |     |     +--| (100)
+                   |     |  |  |  |  |     |        +--Lirceus_stygophilus
+                   |     |  |  |  |  |  +--| (90)
+                   |     |  |  |  |  |  |  |  +--Lirceus_orndorffi
+                   |     |  |  |  |  |  |  +--| (51)
+                   |     |  |  |  |  |  |     +--Lirceus_pecki
+                   |     |  |  |  |  +--| (97)
+                   |     |  |  |  |     +--Lirceus_laurae
+                   |     |  |  +--| (55)
+                   |     |  |     +--Lirceus_mackini
+                   |     +--| (89)
+                   |        +--Lirceus_brachyurus
+                +--| (75)
+                |  |              +--Synasellus_bragaianus
+                |  |           +--| (100)
+                |  |           |  +--Synasellus_meijersae
+                |  |        +--| (87)
+                |  |        |  +--Caecidotea_salemensis
+                |  |     +--| (90)
+                |  |     |  +--Caecidotea_bicrenata
+                |  |  +--| (94)
+                |  |  |  +--Caecidotea_brevicauda
+                |  +--| (73)
+                |     |  +--Conasellus_forbesi
+                |     +--| (88)
+                |        +--Lirceus_bicuspidatus
+             +--| (30)
+             |  |              +--Bragasellus_comasi
+             |  |           +--| (94)
+             |  |           |  +--Bragasellus_rouchi
+             |  |        +--| (86)
+             |  |        |  +--Bragasellus_escolai
+             |  |     +--| (92)
+             |  |     |  +--Bragasellus_molinai
+             |  |  +--| (100)
+             |  |  |  |  +--Bragasellus_lagarioides
+             |  |  |  +--| (95)
+             |  |  |     +--Bragasellus_stocki
+             |  +--| (88)
+             |     +--Bragasellus_lagari
+          +--| (44)
+          |  |     +--Bragasellus_cortesi
+          |  |  +--| (97)
+          |  |  |  |  +--Bragasellus_frontellum
+          |  |  |  +--| (100)
+          |  |  |     +--Bragasellus_peltatus
+          |  +--| (77)
+          |     +--Pseudobaicalasellus_holsingeri
+       +--| (71)
+       |  |     +--Caecidotea_racovitzai
+       |  |  +--| (97)
+       |  |  |  +--Conasellus_communis
+       |  +--| (97)
+       |     +--Conasellus_burkensis
+    +--| (89)
+    |  +--Caecidotea_intermedia
++---| (98)
+|   |  +--------Stenasellus_virei
+|   +--| (76)
+|      +--Salmasellus_howarthi
+|
++-----------------------------Jaera_albifrons
+|
++------------------------------Apseudes_talpa
+
+
+Consensus tree in newick format: 
+
+(((((((((((((Asellus_aquaticus:0.0627742537,Asellus_kosswigi:0.0504627110)100:0.2417253629,Asellus_hilgendorfii:0.2737740981)99:0.1864696210,Asellus_levanidovorum:0.3326918186)98:0.5110507460,Caecidotea_occidentalis:0.6883402359)67:0.1346963680,((((((((((((Chthonasellus_bodoni:0.5357897354,Proasellus_walteri:0.3234730047)69:0.0533127987,(Proasellus_franciscoloi:0.2607228762,Proasellus_valdensis:0.1896915862)100:0.0328562118)69:0.0393112053,((Proasellus_cavaticus:0.1861967807,(Proasellus_rouchi:0.2214876333,Proasellus_synaselloides:0.2156254976)97:0.1136072429)67:0.0212389984,Proasellus_strouhali:0.3121980298)75:0.0345166874)94:0.0531560342,((Proasellus_deminutus:0.3530934825,Proasellus_vulgaris:0.2518484998)97:0.0518403139,Proasellus_intermedius:0.2922559351)97:0.0945006124)86:0.0428904773,Proasellus_slovenicus:0.4588729778)75:0.0277617688,Proasellus_coiffaiti:0.3007147898)75:0.0691185712,(((Acanthocope_galatheae:9.9999983670,Sphaeroma_serratum:8.7779264979)77:2.2868899576,Pseudione_nephropsi:8.7972751051)93:1.1033920671,Proasellus_sketi:0.2766555260)74:0.2764399610)66:0.0487736220,((((((Proasellus_albigensis:0.3266072651,Proasellus_navarrensis:0.2646746098)90:0.0392620812,(Proasellus_rectangulatus:0.1565759370,Proasellus_rectus:0.1381524750)100:0.1663285568)76:0.0614502507,((((Proasellus_dianae:0.0477424190,Proasellus_amiterninus:0.0452976821)100:0.1856096274,Proasellus_faesulanus:0.1427859918)72:0.0454921269,(Proasellus_acutianus:0.1387786992,Proasellus_notenboomi:0.2843405131)73:0.0333781559)96:0.0671130535,(Proasellus_ezzu:0.2157984029,((Proasellus_lusitanicus:0.3843643681,Proasellus_ruffoi:0.0875487474)60:0.0427343450,Proasellus_patrizii:0.2358536199)85:0.0605087613)57:0.0882796132)25:0.0000023792)39:0.0224750647,(Proasellus_arthrodilus:0.2187757255,(Proasellus_beroni:0.4064853908,Proasellus_claudei:0.3110003128)43:0.0576483564)33:0.0141233209)50:0.0498202524,(((Proasellus_aquaecalidae:0.2228697752,((Proasellus_chappuisi:0.2572648844,(Proasellus_lescherae:0.0561073963,Proasellus_phreaticus:0.0785617340)100:0.2990288721)77:0.0552819677,(Proasellus_chauvini:0.1743261309,Proasellus_guipuzcoensis:0.1306526307)67:0.0524461499)40:0.0020680076)54:0.0244297917,(Proasellus_aragonensis:0.1939380695,(Proasellus_spelaeus:0.1255945448,Proasellus_vandeli:0.1490425989)88:0.0458927377)68:0.0318335561)78:0.0493897443,(((((((Proasellus_cantabricus:0.2395324276,Proasellus_ebrensis:0.2581542269)96:0.0645105049,Proasellus_stocki:0.2269179027)96:0.0366324187,Proasellus_ortizi:0.3051073285)99:0.0415365396,Proasellus_grafi:0.3181542095)99:0.0894920967,(Proasellus_ligusticus:0.2933741577,Proasellus_margalefi:0.2796043490)73:0.0464441490)56:0.0167954309,(Proasellus_meridianus:0.3671320900,(Proasellus_racovitzai:0.2382249105,Proasellus_alavensis:0.2598405913)69:0.0304312814)63:0.0242203655)46:0.0114414304,(Proasellus_hermallensis:0.2518352005,Proasellus_ibericus:0.4098517079)52:0.0284558494)35:0.0138342436)46:0.0208612384)72:0.0184756228,(((((Proasellus_arnautovici:0.0123546816,Proasellus_gjorgjevici:0.0181433820)99:0.0354558196,Proasellus_remyi:0.1233849491)100:0.2513154772,Proasellus_monodi:0.2972921826)99:0.0680216016,((Proasellus_istrianus:0.2674247961,Proasellus_micropectinatus:0.2608129028)100:0.0962016364,Proasellus_pribenicensis:0.2674693842)97:0.0838640833)75:0.0286310058,((((Proasellus_bellesi:0.1646252325,Proasellus_escolai:0.1434747660)95:0.0574170673,((Proasellus_comasi:0.2035894767,(Proasellus_granadensis:0.1635390873,Proasellus_solanasi:0.0954385015)100:0.0658894379)63:0.0249136579,Proasellus_lagari:0.2872780757)56:0.0153978620)96:0.0446658890,(Proasellus_espanoli:0.1520942331,Proasellus_meijersae:0.2159164651)78:0.0127548795)90:0.0449372425,((Proasellus_beticus:0.1284076723,Proasellus_jaloniacus:0.1787425451)100:0.0667216581,Proasellus_oviedensis:0.3333450756)57:0.0131570923)54:0.0234943310)40:0.0120941367)97:0.1968774864)65:0.0325797073,((((Proasellus_anophtalmus:0.3923239406,(Proasellus_hercegovinensis:0.2515433745,Proasellus_lykaonicus:0.4114994620)92:0.1207569226)92:0.1749406583,Proasellus_karamani:0.4311029047)82:0.0532766215,(((Proasellus_coxalis:0.2649189060,(Proasellus_minoicus:0.3419882119,(Proasellus_montalentii:0.2036988818,Proasellus_polychaetus:0.2614287767)98:0.0331488982)99:0.0738482938)92:0.0360695977,Proasellus_wolfi:0.3405091141)99:0.0675841447,Proasellus_parvulus:0.7046190995)95:0.0766097879)78:0.0211934300,Proasellus_pavani:0.6225551814)68:0.0854995936)96:0.1534740633,(Caecidotea_beattyi:0.3313705434,Caecidotea_jordani:0.1966108374)88:0.1154631687)51:0.0230204196,(((Proasellus_boui:0.2668921152,(Proasellus_nolli:0.0077370590,Proasellus_slavus:0.0142198518)100:0.3078015866)100:0.1676401826,Caecidotea_fonticulus:0.2043568562)90:0.1402900431,((Caecidotea_fisherorum:0.2795259931,Caecidotea_ornatus:0.2281455463)100:0.2242032313,(Caecidotea_recurvata:0.3963093190,Caecidotea_stygia:0.2419223169)95:0.0306517743)88:0.0530717147)69:0.0339112802)48:0.0184188774,Caecidotea_antricola:0.2212251201)89:0.0829104834)50:0.0155064623,(((((((((((Baicalasellus_angarensis:0.2524697546,Baicalasellus_minutus:0.0000023671)99:0.1030128580,Baicalasellus_baicalensis:0.1640461251)98:0.1171173614,Baicalasellus_korotnewii:0.0783885774)100:0.3586149392,Proasellus_abini:0.4234302777)86:0.0455692546,Gallasellus_heilyi:0.2648169932)83:0.1371394653,(Caecidotea_rotunda:0.2597517824,Caecidotea_stiladactyla:0.3676933485)55:0.0321011512)53:0.0175742692,((Conasellus_kenki:0.3899107693,((Lirceolus_bisetus:0.3445204912,Lirceolus_hardeni:0.2124056730)96:0.0265819454,Caecidotea_reddelli:0.3334191657)95:0.0533242383)83:0.0465657000,((Lirceolus_cocytus:0.4760871263,(Lirceolus_pilus:0.4660186714,Caecidotea_kendeighi:0.2021064744)97:0.1099083995)58:0.1289593420,((Remasellus_parvus:0.6053613952,Caecidotea_obtusa:0.2076366380)99:0.1465020907,Caecidotea_hobbsi:0.3721101733)89:0.0785143869)49:0.0331916707)52:0.0464748575)82:0.0113142287,(Pseudobaicalasellus_incurvus:0.4147041914,Pseudobaicalasellus_vandeli:0.4789599763)96:0.1734329007)85:0.0176343193,(Caecidotea_paurotrigona:0.1407715938,Conasellus_pricei:0.2675984443)98:0.0379177898)87:0.0502697444,((Conasellus_packardi:0.3127194318,(Lirceus_bidentatus:0.2614390164,Lirceus_louisianae:0.2825852977)94:0.0820470817)91:0.0510325620,Lirceus_megapodus:0.2037076161)88:0.0321938582)55:0.0501929443,((((Lirceus_hoppinae:0.4157123067,Lirceus_garmani:0.2778545554)97:0.0241844670,(Lirceus_fontinalis:0.1456061692,(Lirceus_lineatus:0.2181264193,Lirceus_richardsonae:0.0855739416)96:0.0210182842)100:0.0577833629)96:0.0649998741,(((Lirceus_burnsi:0.1732814457,((Lirceus_cedrus:0.1602723196,Lirceus_usdagalun:0.1159031304)59:0.0179460513,(Lirceus_hargeri:0.1380481074,Lirceus_powellensis:0.1089754611)63:0.0336294045)99:0.0353339444)97:0.0258261100,(((Lirceus_clinchensis:0.1635444815,(Lirceus_culveri:0.0955149648,(Lirceus_katarinae:0.0793893257,Lirceus_stygophilus:0.0472363172)100:0.0355504990)99:0.0445190171)50:0.0000022395,(Lirceus_orndorffi:0.1230556290,Lirceus_pecki:0.1897501176)51:0.0227212513)90:0.0234030579,Lirceus_laurae:0.1633508125)97:0.0260433408)99:0.0453054528,Lirceus_mackini:0.2640184273)55:0.0125263821)53:0.0473309824,Lirceus_brachyurus:0.3443519168)89:0.0281820232)84:0.1186674422)80:0.0628474478,(((((Synasellus_bragaianus:0.1426369077,Synasellus_meijersae:0.2003685217)100:0.1427156874,Caecidotea_salemensis:0.3260920479)87:0.0197514794,Caecidotea_bicrenata:0.4177440999)90:0.0379317472,Caecidotea_brevicauda:0.2569511821)94:0.0770148704,(Conasellus_forbesi:0.2727650764,Lirceus_bicuspidatus:0.1800662953)88:0.0547966670)73:0.0199546915)75:0.0500794154,(((((Bragasellus_comasi:0.1470452605,Bragasellus_rouchi:0.1270097681)94:0.0490620249,Bragasellus_escolai:0.2209277384)86:0.0000026504,Bragasellus_molinai:0.1318742841)92:0.0377577942,(Bragasellus_lagarioides:0.2392988235,Bragasellus_stocki:0.1287934536)95:0.0391241420)100:0.1286251989,Bragasellus_lagari:0.4609351663)88:0.0478654340)30:0.0000028087,((Bragasellus_cortesi:0.2466860894,(Bragasellus_frontellum:0.2019934824,Bragasellus_peltatus:0.1568414658)100:0.1111883872)97:0.1508791891,Pseudobaicalasellus_holsingeri:0.3838142442)77:0.1048555972)44:0.0454018197,((Caecidotea_racovitzai:0.3623744296,Conasellus_communis:0.1939904768)97:0.0276687270,Conasellus_burkensis:0.2274693829)97:0.1579524098)71:0.0933845771,Caecidotea_intermedia:0.2053597568)89:0.3715967499,(Stenasellus_virei:2.5260147833,Salmasellus_howarthi:0.1711560757)76:0.0642970866)98:1.3160817664,Jaera_albifrons:8.1101960317,Apseudes_talpa:8.2962656558);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 18:00:50 2026
+Total CPU time used: 1844.202904 seconds (0h:30m:44s)
+Total wall-clock time used: 1883.633875 seconds (0h:31m:23s)
+

@@ -1,0 +1,209 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 14 taxa with 4 partitions and 1999 total sites (38.1012% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	9	734	118	86	562	562	COI.fasta
+   2	DNA	9	597	77	19	534	534	ITS.fasta
+   3	DNA	8	336	113	61	225	225	ND1.fasta
+   4	DNA	8	332	59	17	272	272	ND2.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2+F+I:COI.fasta,K2P+I:ITS.fasta,HKY+F+I:ND1.fasta,HKY+G4:ND2.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2+F+I          -2146.469    4308.939 + 3.01e-314    4309.138 + 3.23e-314    4345.727 + 1.48e-323
+   2  K2P+I             -1245.529    2497.058 + 3.01e-314    2497.098 + 3.23e-314    2510.233 + 1.48e-323
+   3  HKY+F+I           -1172.570    2357.140 + 3.01e-314    2357.395 + 3.23e-314    2380.042 + 1.48e-323
+   4  HKY+G4             -838.633    1683.266 + 3.01e-314    1683.340 + 3.23e-314    1694.682 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F+I       0.9602  TIM2{3.24087,9.73362,25.4157}+F{0.263367,0.210213,0.234516,0.291903}+I{0.683024}
+   2  K2P+I          0.5715  K2P{2.5454}+FQ+I{0.724857}
+   3  HKY+F+I        2.0596  HKY{2.52159}+F{0.307426,0.187597,0.219756,0.285221}+I{0.57766}
+   4  HKY+F+G4       0.7859  HKY{4.96406}+F{0.260001,0.198841,0.25577,0.285388}+G4{0.260564}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -5391.9313 (s.e. 104.0104)
+Unconstrained log-likelihood (without tree): -5973.5112
+Number of free parameters (#branches + #model parameters): 47
+Akaike information criterion (AIC) score: 10877.8626
+Corrected Akaike information criterion (AICc) score: 10880.1753
+Bayesian information criterion (BIC) score: 11141.0815
+
+Marginal log-likelihood of the tree: -6752.9388
+Marginal Akaike information criterion (mAIC) score: 13599.8776
+
+Total tree length (sum of branch lengths): 0.7197
+Sum of internal branch lengths: 0.1802 (25.0308% of tree length)
+
+WARNING: 3 near-zero internal branches (<0.0005) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Rhodactis_osculifera' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                      +--Myriopathes_ulex
+             +--------| (96)
+             |        |  +**Plumapathes_pennacea
+             |        +**| (77)
+             |           |  +**Tanacetipathes_barbadensis
+             |           +**| (41)
+             |              +**Tanacetipathes_tanacetum
+          +--| (55)
+          |  +------Bathypathes_patula
+       +--| (76)
+       |  +--------Distichopathes_hickersonae
++------| (82)
+|      |       +---Aphanipathes_pedata
+|      |    +--| (68)
+|      |    |  |  +**Antipathella_wollastoni
+|      |    |  +**| (39)
+|      |    |     |     +--Cupressopathes_abies
+|      |    |     |  +--| (88)
+|      |    |     |  |  +**Cupressopathes_pumila
+|      |    |     +--| (74)
+|      |    |        +**Myriopathes_myriophylla
+|      +----| (93)
+|           +--Antipathella_subpinnata
+|
++---Antipathes_griggi
+|
++-----------------------------------------------------------Rhodactis_osculifera
+
+Tree in newick format:
+
+(((((Myriopathes_ulex:0.0044701767,(Plumapathes_pennacea:0.0000010000,(Tanacetipathes_barbadensis:0.0000010000,Tanacetipathes_tanacetum:0.0000010000)41:0.0000010000)77:0.0004506595)96:0.0563165518,Bathypathes_patula:0.0449384326)55:0.0059721603,Distichopathes_hickersonae:0.0606206022)76:0.0240429412,((Aphanipathes_pedata:0.0278210384,(Antipathella_wollastoni:0.0000010000,((Cupressopathes_abies:0.0029486632,Cupressopathes_pumila:0.0000010000)88:0.0029401256,Myriopathes_myriophylla:0.0000010000)74:0.0059337438)39:0.0000021749)68:0.0068451917,Antipathella_subpinnata:0.0027918938)93:0.0306048792)82:0.0474971466,Antipathes_griggi:0.0289188181,Rhodactis_osculifera:0.3666119395);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -5391.941272
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                      +--Myriopathes_ulex
+             +--------| (96)
+             |        |  +--Plumapathes_pennacea
+             |        +--| (77)
+             |           |  +--Tanacetipathes_barbadensis
+             |           +--| (41)
+             |              +--Tanacetipathes_tanacetum
+          +--| (55)
+          |  +------Bathypathes_patula
+       +--| (76)
+       |  +--------Distichopathes_hickersonae
++------| (82)
+|      |       +---Aphanipathes_pedata
+|      |    +--| (68)
+|      |    |  |  +--Antipathella_wollastoni
+|      |    |  +--| (39)
+|      |    |     |     +--Cupressopathes_abies
+|      |    |     |  +--| (88)
+|      |    |     |  |  +--Cupressopathes_pumila
+|      |    |     +--| (74)
+|      |    |        +--Myriopathes_myriophylla
+|      +----| (93)
+|           +--Antipathella_subpinnata
+|
++---Antipathes_griggi
+|
++-----------------------------------------------------------Rhodactis_osculifera
+
+
+Consensus tree in newick format: 
+
+(((((Myriopathes_ulex:0.0044691341,(Plumapathes_pennacea:0.0000020488,(Tanacetipathes_barbadensis:0.0000020488,Tanacetipathes_tanacetum:0.0000020488)41:0.0000020488)77:0.0004514605)96:0.0563120750,Bathypathes_patula:0.0449337541)55:0.0059736015,Distichopathes_hickersonae:0.0606142631)76:0.0240405626,((Aphanipathes_pedata:0.0278024712,(Antipathella_wollastoni:0.0000026366,((Cupressopathes_abies:0.0029473715,Cupressopathes_pumila:0.0000026366)88:0.0029388205,Myriopathes_myriophylla:0.0000026366)74:0.0059327853)39:0.0000026390)68:0.0068427334,Antipathella_subpinnata:0.0027906556)93:0.0306331057)82:0.0465407587,Antipathes_griggi:0.0297389323,Rhodactis_osculifera:0.3663157600);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 21:06:36 2026
+Total CPU time used: 2.802693 seconds (0h:0m:2s)
+Total wall-clock time used: 2.910198212 seconds (0h:0m:2s)
+

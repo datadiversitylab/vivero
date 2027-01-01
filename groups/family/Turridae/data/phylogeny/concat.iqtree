@@ -1,0 +1,573 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 104 taxa with 5 partitions and 2932 total sites (50.16% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	48	438	228	129	208	208	12S.fasta
+   2	DNA	43	438	179	88	244	244	16S.fasta
+   3	DNA	28	879	118	52	574	574	28S.fasta
+   4	DNA	103	702	355	278	364	364	COI.fasta
+   5	DNA	32	475	236	163	213	213	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2+F+I+R3:12S.fasta,TPM2u+F+I+R3:16S.fasta,TN+F+R2:28S.fasta,K3Pu+F+I+R4:COI.fasta,TPM3u+F+R3:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2+F+I+R3       -3688.768    7401.536 + 3.05e-314    7402.270 + 3.23e-314    7450.522 + 1.48e-323
+   2  TPM2u+F+I+R3      -2763.064    5548.127 + 3.05e-314    5548.747 + 3.23e-314    5593.032 + 1.48e-323
+   3  TN+F+R2           -2858.043    5732.087 + 3.05e-314    5732.252 + 3.23e-314    5770.317 + 1.48e-323
+   4  K3Pu+F+I+R4      -15528.456   31082.912 + 3.05e-314   31083.441 + 3.23e-314   31142.113 + 1.48e-323
+   5  TPM3u+F+R3        -4992.693   10005.386 + 3.05e-314   10005.860 + 3.23e-314   10047.019 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F+I+R3    0.6898  TIM2{1.9621,11.6099,17.7961}+F{0.330909,0.170999,0.210545,0.287546}+I{0.312063}+R3{0.332975,0.194415,0.251991,1.17682,0.102971,6.2029}
+   2  TPM2u+F+I+R3   0.4179  TPM2u{2.34081,15.4269}+F{0.305258,0.168638,0.223015,0.303089}+I{0.419175}+R3{0.451274,0.434993,0.11109,4.17651,0.0184608,18.4027}
+   3  TN+F+R2        0.1638  TN{1.66929,5.60419}+F{0.189629,0.293658,0.342115,0.174598}+R2{0.954202,0.525652,0.0457979,10.8831}
+   4  K3Pu+F+I+R4    2.0969  K3Pu{21.5622,1.76678}+F{0.24773,0.173539,0.199528,0.379204}+I{0.498623}+R4{0.151141,0.177813,0.0903157,1.16721,0.114065,2.2056,0.145856,4.22421}
+   5  TPM3u+F+R3     1.7491  TPM3u{0.704302,1.5554}+F{0.196316,0.299215,0.285316,0.219153}+R3{0.654313,0.0354684,0.140558,1.01667,0.205129,4.06521}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -29801.4693 (s.e. 899.2079)
+Unconstrained log-likelihood (without tree): -12694.4229
+Number of free parameters (#branches + #model parameters): 258
+Akaike information criterion (AIC) score: 60118.9386
+Corrected Akaike information criterion (AICc) score: 60168.9363
+Bayesian information criterion (BIC) score: 61662.6661
+
+Marginal log-likelihood of the tree: -33014.3179
+Marginal Akaike information criterion (mAIC) score: 66544.6359
+
+Total tree length (sum of branch lengths): 15.2338
+Sum of internal branch lengths: 1.3833 (9.0804% of tree length)
+
+WARNING: 2 near-zero internal branches (<0.0003) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+WARNING: 1 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon 'Aplysia_juliana' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                                +**Anisogemmula_albina
+                                             +--| (98)
+                                             |  +--Oliveragemmula_rosario
+                                          +--| (100)
+                                          |  |  +--Anisogemmula_ambara
+                                          |  +--| (98)
+                                          |     +--Anisogemmula_lisajoni
+                                       +--| (97)
+                                       |  |              +--Xenuroturris_kingae
+                                       |  |           +--| (100)
+                                       |  |           |  +--Xenuroturris_devoizei
+                                       |  |        +--| (97)
+                                       |  |        |  +--Xenuroturris_legitima
+                                       |  |     +--| (97)
+                                       |  |     |  +--Xenuroturris_cingulifera
+                                       |  |  +--| (82)
+                                       |  |  |  |     +--Xenuroturris_olangoensis
+                                       |  |  |  |  +--| (76)
+                                       |  |  |  |  |  +--Xenuroturris_musivum
+                                       |  |  |  +--| (75)
+                                       |  |  |     +--Xenuroturris_conotaxis
+                                       |  +--| (100)
+                                       |     +--Xenuroturris_marquesensis
+                                    +**| (35)
+                                    |  |                 +--Lophiotoma_acuta
+                                    |  |              +--| (93)
+                                    |  |              |  +--Lophiotoma_ruthveniana
+                                    |  |           +--| (58)
+                                    |  |           |  +--Lophiotoma_kina
+                                    |  |        +--| (96)
+                                    |  |        |  |  +--Lophiotoma_picturata
+                                    |  |        |  +--| (100)
+                                    |  |        |     +--Lophiotoma_bratasusa
+                                    |  |     +--| (100)
+                                    |  |     |  |  +--Lophiotoma_polytropa
+                                    |  |     |  +--| (95)
+                                    |  |     |     |  +--Lophiotoma_abbreviata
+                                    |  |     |     +--| (100)
+                                    |  |     |        +--Lophiotoma_brevicaudata
+                                    |  |  +--| (88)
+                                    |  |  |  |     +--Turris_babylonia
+                                    |  |  |  |  +--| (96)
+                                    |  |  |  |  |  +--Turris_chaldaea
+                                    |  |  |  +--| (99)
+                                    |  |  |     |        +--Turris_crispa
+                                    |  |  |     |     +--| (65)
+                                    |  |  |     |     |  +--Turris_grandis
+                                    |  |  |     |  +--| (38)
+                                    |  |  |     |  |  |     +**Turris_garnonsii
+                                    |  |  |     |  |  |  +--| (100)
+                                    |  |  |     |  |  |  |  +**Turris_guidopoppei
+                                    |  |  |     |  |  +--| (97)
+                                    |  |  |     |  |     +--Turris_normandavidsoni
+                                    |  |  |     +--| (54)
+                                    |  |  |        |     +--Turris_hidalgoi
+                                    |  |  |        |  +--| (96)
+                                    |  |  |        |  |  +--Turris_spectabilis
+                                    |  |  |        +--| (63)
+                                    |  |  |           +--Turris_condei
+                                    |  +--| (93)
+                                    |     |     +**Oliveragemmula_diomedea
+                                    |     |  +--| (100)
+                                    |     |  |  +--Oliveragemmula_congener
+                                    |     +--| (98)
+                                    |        |        +--Oliveragemmula_kieneri
+                                    |        |     +--| (80)
+                                    |        |     |  +--Oliveragemmula_speciosa
+                                    |        |  +--| (81)
+                                    |        |  |  |     +--Oliveragemmula_cosmoi
+                                    |        |  |  |  +--| (100)
+                                    |        |  |  |  |  +--Unedogemmula_martini
+                                    |        |  |  +--| (72)
+                                    |        |  |     +--Powelligemmula_rarimaculata
+                                    |        +--| (83)
+                                    |           +--Oliveragemmula_sogodensis
+                                 +--| (62)
+                                 |  |     +--Deceptigemmula_deshayesii
+                                 |  |  +--| (97)
+                                 |  |  |  +--Unedogemmula_leucotropis
+                                 |  +--| (78)
+                                 |     +--Deceptigemmula_hastula
+                              +--| (82)
+                              |  |     +--Eugemmula_hombroni
+                              |  |  +--| (100)
+                              |  |  |  +--Eugemmula_amabilis
+                              |  +--| (100)
+                              |     +--Eugemmula_monilifera
+                           +--| (74)
+                           |  |        +--Annulaturris_annulata
+                           |  |     +--| (100)
+                           |  |     |  +--Annulaturris_kathiewayae
+                           |  |  +--| (74)
+                           |  |  |  |     +--Annulaturris_cryptorraphe
+                           |  |  |  |  +--| (100)
+                           |  |  |  |  |  +--Turris_bipartita
+                           |  |  |  +--| (100)
+                           |  |  |     |  +--Annulaturris_nadaensis
+                           |  |  |     +--| (100)
+                           |  |  |        +--Annulaturris_undosa
+                           |  +--| (65)
+                           |     |           +--Turridrupa_astricta
+                           |     |        +--| (100)
+                           |     |        |  +**Turridrupa_consobrina
+                           |     |     +--| (96)
+                           |     |     |  +--Turridrupa_acutigemmata
+                           |     |  +--| (100)
+                           |     |  |  |        +--Turridrupa_bijubata
+                           |     |  |  |     +--| (60)
+                           |     |  |  |     |  |  +--Turridrupa_jubata
+                           |     |  |  |     |  +--| (100)
+                           |     |  |  |     |     +--Turridrupa_armillata
+                           |     |  |  |  +--| (77)
+                           |     |  |  |  |  +--Turridrupa_cincta
+                           |     |  |  +--| (92)
+                           |     |  |     +--Turridrupa_albofasciata
+                           |     +--| (72)
+                           |        |              +--Unedogemmula_bisaya
+                           |        |           +--| (99)
+                           |        |           |  |  +--Unedogemmula_tayabasensis
+                           |        |           |  +--| (99)
+                           |        |           |     +--Unedogemmula_friedrichbonhoefferi
+                           |        |        +--| (100)
+                           |        |        |  +--Unedogemmula_indica
+                           |        |     +--| (95)
+                           |        |     |  |     +--Unedogemmula_panglaoensis
+                           |        |     |  |  +--| (98)
+                           |        |     |  |  |  +--Unedogemmula_madagascarensis
+                           |        |     |  +--| (98)
+                           |        |     |     +--Unedogemmula_unedo
+                           |        |  +--| (100)
+                           |        |  |  +--Unedogemmula_sikatunai
+                           |        +--| (84)
+                           |           +--Unedogemmula_sibogae
+                        +--| (86)
+                        |  |        +--Cryptogemma_periscelida
+                        |  |     +--| (97)
+                        |  |     |  |  +--Cryptogemma_phymatias
+                        |  |     |  +--| (98)
+                        |  |     |     +--Cryptogemma_praesignis
+                        |  |  +--| (93)
+                        |  |  |  |     +**Pseudogemmula_gemmuloides
+                        |  |  |  |  +--| (100)
+                        |  |  |  |  |  +--Cryptogemma_tessellata
+                        |  |  |  +--| (96)
+                        |  |  |     +--Cryptogemma_unilineata
+                        |  +--| (72)
+                        |     +--Annulaturris_cristata
+                     +--| (66)
+                     |  |           +--Polystira_albida
+                     |  |        +--| (100)
+                     |  |        |  +--Polystira_coltrorum
+                     |  |     +--| (100)
+                     |  |     |  |  +--Polystira_nobilis
+                     |  |     |  +--| (98)
+                     |  |     |     +--Polystira_tellea
+                     |  |  +--| (100)
+                     |  |  |  +--Polystira_picta
+                     |  +--| (100)
+                     |     |  +--Polystira_oxytropis
+                     |     +--| (100)
+                     |        |        +--Polystira_artia
+                     |        |     +--| (100)
+                     |        |     |  +--Polystira_starretti
+                     |        |  +--| (99)
+                     |        |  |  +--Polystira_florencae
+                     |        +--| (97)
+                     |           |     +--Polystira_gruneri
+                     |           |  +--| (100)
+                     |           |  |  +--Polystira_parthenia
+                     |           +--| (100)
+                     |              +--Polystira_vibex
+                  +--| (64)
+                  |  +--Gemmula_hindsiana
+               +--| (68)
+               |  +--Gemmula_closterion
+            +--| (25)
+            |  |           +--Gemmuloborsonia_colorata
+            |  |        +--| (84)
+            |  |        |  +--Gemmuloborsonia_jarrigei
+            |  |     +--| (44)
+            |  |     |  +--Gemmuloborsonia_clandestina
+            |  |  +--| (99)
+            |  |  |  |  +--Gemmuloborsonia_karubar
+            |  |  |  +**| (84)
+            |  |  |     |  +--Gemmuloborsonia_moosai
+            |  |  |     +--| (84)
+            |  |  |        +--Gemmuloborsonia_neocaledonica
+            |  +--| (71)
+            |     |     +--Lucerapex_adenica
+            |     |  +--| (100)
+            |     |  |  |  +--Lucerapex_carola
+            |     |  |  +--| (100)
+            |     |  |     +--Lucerapex_cracens
+            |     +--| (98)
+            |        +--Thielesyrinx_chilensis
+         +--| (53)
+         |  +--Kuroshioturris_nipponica
+      +--| (85)
+      |  +--Raphitoma_horrida
+   +--| (83)
+   |  +--Conus_textile
++--| (31)
+|  +--Mitrella_bicincta
+|
++--Coralliophila_meyendorffii
+|
++-----------------------------------------------------------Aplysia_juliana
+
+Tree in newick format:
+
+(((((((((((((((((Anisogemmula_albina:0.0000025603,Oliveragemmula_rosario:0.0191538751)98:0.0113024248,(Anisogemmula_ambara:0.0204067652,Anisogemmula_lisajoni:0.0193837070)98:0.0109327387)100:0.0208530555,(((((Xenuroturris_kingae:0.0022593990,Xenuroturris_devoizei:0.0104962446)100:0.0059404203,Xenuroturris_legitima:0.0363503677)97:0.0082060167,Xenuroturris_cingulifera:0.0154154223)97:0.0046123702,((Xenuroturris_olangoensis:0.0127942970,Xenuroturris_musivum:0.0065420886)76:0.0010625201,Xenuroturris_conotaxis:0.0022006230)75:0.0012511801)82:0.0032824312,Xenuroturris_marquesensis:0.0033389130)100:0.0398226447)97:0.0115210536,((((((Lophiotoma_acuta:0.0248423654,Lophiotoma_ruthveniana:0.0296737295)93:0.0055048605,Lophiotoma_kina:0.0199896226)58:0.0009772519,(Lophiotoma_picturata:0.0054899371,Lophiotoma_bratasusa:0.0065575335)100:0.0184936410)96:0.0026394421,(Lophiotoma_polytropa:0.0174378540,(Lophiotoma_abbreviata:0.0043859274,Lophiotoma_brevicaudata:0.0060431880)100:0.0176450915)95:0.0029190017)100:0.0168963805,((Turris_babylonia:0.0107063781,Turris_chaldaea:0.0187245531)96:0.0150432631,(((Turris_crispa:0.0279208345,Turris_grandis:0.0440200364)65:0.0077995379,((Turris_garnonsii:0.0000023991,Turris_guidopoppei:0.0000010330)100:0.0256089916,Turris_normandavidsoni:0.0378775521)97:0.0085663401)38:0.0029209522,((Turris_hidalgoi:0.0311956962,Turris_spectabilis:0.0254188968)96:0.0040524784,Turris_condei:0.0408998484)63:0.0066814793)54:0.0007038657)99:0.0317462025)88:0.0050383715,((Oliveragemmula_diomedea:0.0000023198,Oliveragemmula_congener:0.0103187309)100:0.0170216657,(((Oliveragemmula_kieneri:0.0139046866,Oliveragemmula_speciosa:0.0093849319)80:0.0027561489,((Oliveragemmula_cosmoi:0.0097837630,Unedogemmula_martini:0.0077304513)100:0.0089250276,Powelligemmula_rarimaculata:0.0328071254)72:0.0056455919)81:0.0019422628,Oliveragemmula_sogodensis:0.0122889019)83:0.0082589987)98:0.0122031669)93:0.0069520976)35:0.0000023754,((Deceptigemmula_deshayesii:0.0118617828,Unedogemmula_leucotropis:0.0657029494)97:0.0484382568,Deceptigemmula_hastula:0.0247163728)78:0.0276747322)62:0.0058099844,((Eugemmula_hombroni:0.0136814359,Eugemmula_amabilis:0.0248183092)100:0.0046187996,Eugemmula_monilifera:0.0185550855)100:0.0212039932)82:0.0215713891,(((Annulaturris_annulata:0.0136018279,Annulaturris_kathiewayae:0.0184623354)100:0.0393215170,((Annulaturris_cryptorraphe:0.0013922482,Turris_bipartita:0.0453281010)100:0.0324288459,(Annulaturris_nadaensis:0.0202814285,Annulaturris_undosa:0.0186307626)100:0.0168375412)100:0.0624329031)74:0.0088163938,((((Turridrupa_astricta:0.0014375871,Turridrupa_consobrina:0.0000010330)100:0.0302537444,Turridrupa_acutigemmata:0.0325411086)96:0.0078339837,(((Turridrupa_bijubata:0.0190452772,(Turridrupa_jubata:0.0195258430,Turridrupa_armillata:0.0173415397)100:0.0272016226)60:0.0112821581,Turridrupa_cincta:0.0261959324)77:0.0054624831,Turridrupa_albofasciata:0.0306254680)92:0.0061676487)100:0.0375736303,(((((Unedogemmula_bisaya:0.0111529517,(Unedogemmula_tayabasensis:0.0234205740,Unedogemmula_friedrichbonhoefferi:0.0241276515)99:0.0038252285)99:0.0041180385,Unedogemmula_indica:0.0126081534)100:0.0235625182,((Unedogemmula_panglaoensis:0.0153362861,Unedogemmula_madagascarensis:0.0125855235)98:0.0051141322,Unedogemmula_unedo:0.0110169555)98:0.0037542834)95:0.0026751716,Unedogemmula_sikatunai:0.0232969373)100:0.0161722217,Unedogemmula_sibogae:0.0376614278)84:0.0068922440)72:0.0024244907)65:0.0040991193)74:0.0045000644,(((Cryptogemma_periscelida:0.0347580218,(Cryptogemma_phymatias:0.0186992583,Cryptogemma_praesignis:0.0128740009)98:0.0062302514)97:0.0058753847,((Pseudogemmula_gemmuloides:0.0000028548,Cryptogemma_tessellata:0.0024166807)100:0.0210731840,Cryptogemma_unilineata:0.0244144097)96:0.0064807397)93:0.0052955909,Annulaturris_cristata:0.0581670434)72:0.0066705079)86:0.0094287587,((((Polystira_albida:0.0062395481,Polystira_coltrorum:0.0047807820)100:0.0111071578,(Polystira_nobilis:0.0149193163,Polystira_tellea:0.0304225586)98:0.0077036666)100:0.0211844546,Polystira_picta:0.0308344969)100:0.0273921613,(Polystira_oxytropis:0.0350308427,(((Polystira_artia:0.0218383362,Polystira_starretti:0.0107883636)100:0.0148061980,Polystira_florencae:0.0270496303)99:0.0070183020,((Polystira_gruneri:0.0489968747,Polystira_parthenia:0.0345998218)100:0.0018291952,Polystira_vibex:0.0249124214)100:0.0115479020)97:0.0017743097)100:0.0145020639)100:0.0336793977)66:0.0052409475,Gemmula_hindsiana:0.0418127234)64:0.0104371526,Gemmula_closterion:0.0764713092)68:0.0060529546,((((Gemmuloborsonia_colorata:0.0299169803,Gemmuloborsonia_jarrigei:0.0710065686)84:0.0119854804,Gemmuloborsonia_clandestina:0.0132102986)44:0.0017284471,(Gemmuloborsonia_karubar:0.0163248160,(Gemmuloborsonia_moosai:0.0199067258,Gemmuloborsonia_neocaledonica:0.0144272132)84:0.0042939976)84:0.0001115475)99:0.0736862565,((Lucerapex_adenica:0.0286980119,(Lucerapex_carola:0.0817175731,Lucerapex_cracens:0.0342643965)100:0.0111901802)100:0.0323751392,Thielesyrinx_chilensis:0.1123203574)98:0.0145193943)71:0.0182547544)25:0.0120867639,Kuroshioturris_nipponica:0.1309614000)53:0.0227282598,Raphitoma_horrida:0.3746996192)85:0.0495220809,Conus_textile:0.1939682896)83:0.0448259536,Mitrella_bicincta:0.2325075440)31:0.0284615286,Coralliophila_meyendorffii:0.3904655902,Aplysia_juliana:10.3298198801);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -29802.074359
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                                +--Anisogemmula_albina
+                                             +--| (98)
+                                             |  +--Oliveragemmula_rosario
+                                          +--| (100)
+                                          |  |  +--Anisogemmula_ambara
+                                          |  +--| (98)
+                                          |     +--Anisogemmula_lisajoni
+                                       +--| (97)
+                                       |  |              +--Xenuroturris_kingae
+                                       |  |           +--| (100)
+                                       |  |           |  +--Xenuroturris_devoizei
+                                       |  |        +--| (97)
+                                       |  |        |  +--Xenuroturris_legitima
+                                       |  |     +--| (97)
+                                       |  |     |  +--Xenuroturris_cingulifera
+                                       |  |  +--| (82)
+                                       |  |  |  |     +--Xenuroturris_olangoensis
+                                       |  |  |  |  +--| (76)
+                                       |  |  |  |  |  +--Xenuroturris_musivum
+                                       |  |  |  +--| (75)
+                                       |  |  |     +--Xenuroturris_conotaxis
+                                       |  +--| (100)
+                                       |     +--Xenuroturris_marquesensis
+                                    +--| (35)
+                                    |  |                 +--Lophiotoma_acuta
+                                    |  |              +--| (93)
+                                    |  |              |  +--Lophiotoma_ruthveniana
+                                    |  |           +--| (58)
+                                    |  |           |  +--Lophiotoma_kina
+                                    |  |        +--| (96)
+                                    |  |        |  |  +--Lophiotoma_picturata
+                                    |  |        |  +--| (100)
+                                    |  |        |     +--Lophiotoma_bratasusa
+                                    |  |     +--| (100)
+                                    |  |     |  |  +--Lophiotoma_polytropa
+                                    |  |     |  +--| (95)
+                                    |  |     |     |  +--Lophiotoma_abbreviata
+                                    |  |     |     +--| (100)
+                                    |  |     |        +--Lophiotoma_brevicaudata
+                                    |  |  +--| (88)
+                                    |  |  |  |     +--Turris_babylonia
+                                    |  |  |  |  +--| (96)
+                                    |  |  |  |  |  +--Turris_chaldaea
+                                    |  |  |  +--| (99)
+                                    |  |  |     |        +--Turris_crispa
+                                    |  |  |     |     +--| (65)
+                                    |  |  |     |     |  +--Turris_grandis
+                                    |  |  |     |  +--| (38)
+                                    |  |  |     |  |  |     +--Turris_garnonsii
+                                    |  |  |     |  |  |  +--| (100)
+                                    |  |  |     |  |  |  |  +--Turris_guidopoppei
+                                    |  |  |     |  |  +--| (97)
+                                    |  |  |     |  |     +--Turris_normandavidsoni
+                                    |  |  |     +--| (54)
+                                    |  |  |        |     +--Turris_hidalgoi
+                                    |  |  |        |  +--| (96)
+                                    |  |  |        |  |  +--Turris_spectabilis
+                                    |  |  |        +--| (63)
+                                    |  |  |           +--Turris_condei
+                                    |  +--| (93)
+                                    |     |     +--Oliveragemmula_diomedea
+                                    |     |  +--| (100)
+                                    |     |  |  +--Oliveragemmula_congener
+                                    |     +--| (98)
+                                    |        |        +--Oliveragemmula_kieneri
+                                    |        |     +--| (80)
+                                    |        |     |  +--Oliveragemmula_speciosa
+                                    |        |  +--| (81)
+                                    |        |  |  |     +--Oliveragemmula_cosmoi
+                                    |        |  |  |  +--| (100)
+                                    |        |  |  |  |  +--Unedogemmula_martini
+                                    |        |  |  +--| (72)
+                                    |        |  |     +--Powelligemmula_rarimaculata
+                                    |        +--| (83)
+                                    |           +--Oliveragemmula_sogodensis
+                                 +--| (62)
+                                 |  |     +--Deceptigemmula_deshayesii
+                                 |  |  +--| (97)
+                                 |  |  |  +--Unedogemmula_leucotropis
+                                 |  +--| (78)
+                                 |     +--Deceptigemmula_hastula
+                              +--| (82)
+                              |  |     +--Eugemmula_hombroni
+                              |  |  +--| (100)
+                              |  |  |  +--Eugemmula_amabilis
+                              |  +--| (100)
+                              |     +--Eugemmula_monilifera
+                           +--| (74)
+                           |  |        +--Annulaturris_annulata
+                           |  |     +--| (100)
+                           |  |     |  +--Annulaturris_kathiewayae
+                           |  |  +--| (74)
+                           |  |  |  |     +--Annulaturris_cryptorraphe
+                           |  |  |  |  +--| (100)
+                           |  |  |  |  |  +--Turris_bipartita
+                           |  |  |  +--| (100)
+                           |  |  |     |  +--Annulaturris_nadaensis
+                           |  |  |     +--| (100)
+                           |  |  |        +--Annulaturris_undosa
+                           |  +--| (65)
+                           |     |           +--Turridrupa_astricta
+                           |     |        +--| (100)
+                           |     |        |  +--Turridrupa_consobrina
+                           |     |     +--| (96)
+                           |     |     |  +--Turridrupa_acutigemmata
+                           |     |  +--| (100)
+                           |     |  |  |        +--Turridrupa_bijubata
+                           |     |  |  |     +--| (60)
+                           |     |  |  |     |  |  +--Turridrupa_jubata
+                           |     |  |  |     |  +--| (100)
+                           |     |  |  |     |     +--Turridrupa_armillata
+                           |     |  |  |  +--| (77)
+                           |     |  |  |  |  +--Turridrupa_cincta
+                           |     |  |  +--| (92)
+                           |     |  |     +--Turridrupa_albofasciata
+                           |     +--| (72)
+                           |        |              +--Unedogemmula_bisaya
+                           |        |           +--| (99)
+                           |        |           |  |  +--Unedogemmula_tayabasensis
+                           |        |           |  +--| (99)
+                           |        |           |     +--Unedogemmula_friedrichbonhoefferi
+                           |        |        +--| (100)
+                           |        |        |  +--Unedogemmula_indica
+                           |        |     +--| (95)
+                           |        |     |  |     +--Unedogemmula_panglaoensis
+                           |        |     |  |  +--| (98)
+                           |        |     |  |  |  +--Unedogemmula_madagascarensis
+                           |        |     |  +--| (98)
+                           |        |     |     +--Unedogemmula_unedo
+                           |        |  +--| (100)
+                           |        |  |  +--Unedogemmula_sikatunai
+                           |        +--| (84)
+                           |           +--Unedogemmula_sibogae
+                        +--| (86)
+                        |  |        +--Cryptogemma_periscelida
+                        |  |     +--| (97)
+                        |  |     |  |  +--Cryptogemma_phymatias
+                        |  |     |  +--| (98)
+                        |  |     |     +--Cryptogemma_praesignis
+                        |  |  +--| (93)
+                        |  |  |  |     +--Pseudogemmula_gemmuloides
+                        |  |  |  |  +--| (100)
+                        |  |  |  |  |  +--Cryptogemma_tessellata
+                        |  |  |  +--| (96)
+                        |  |  |     +--Cryptogemma_unilineata
+                        |  +--| (72)
+                        |     +--Annulaturris_cristata
+                     +--| (66)
+                     |  |           +--Polystira_albida
+                     |  |        +--| (100)
+                     |  |        |  +--Polystira_coltrorum
+                     |  |     +--| (100)
+                     |  |     |  |  +--Polystira_nobilis
+                     |  |     |  +--| (98)
+                     |  |     |     +--Polystira_tellea
+                     |  |  +--| (100)
+                     |  |  |  +--Polystira_picta
+                     |  +--| (100)
+                     |     |  +--Polystira_oxytropis
+                     |     +--| (100)
+                     |        |        +--Polystira_artia
+                     |        |     +--| (100)
+                     |        |     |  +--Polystira_starretti
+                     |        |  +--| (99)
+                     |        |  |  +--Polystira_florencae
+                     |        +--| (97)
+                     |           |     +--Polystira_gruneri
+                     |           |  +--| (100)
+                     |           |  |  +--Polystira_parthenia
+                     |           +--| (100)
+                     |              +--Polystira_vibex
+                  +--| (64)
+                  |  +--Gemmula_hindsiana
+               +--| (68)
+               |  +--Gemmula_closterion
+            +--| (41)
+            |  +--Kuroshioturris_nipponica
+         +--| (53)
+         |  |           +--Gemmuloborsonia_colorata
+         |  |        +--| (84)
+         |  |        |  +--Gemmuloborsonia_jarrigei
+         |  |     +--| (44)
+         |  |     |  +--Gemmuloborsonia_clandestina
+         |  |  +--| (99)
+         |  |  |  |  +--Gemmuloborsonia_karubar
+         |  |  |  +--| (84)
+         |  |  |     |  +--Gemmuloborsonia_moosai
+         |  |  |     +--| (84)
+         |  |  |        +--Gemmuloborsonia_neocaledonica
+         |  +--| (71)
+         |     |     +--Lucerapex_adenica
+         |     |  +--| (100)
+         |     |  |  |  +--Lucerapex_carola
+         |     |  |  +--| (100)
+         |     |  |     +--Lucerapex_cracens
+         |     +--| (98)
+         |        +--Thielesyrinx_chilensis
+      +--| (85)
+      |  +--Raphitoma_horrida
+   +--| (83)
+   |  +--Conus_textile
++--| (67)
+|  +--Coralliophila_meyendorffii
+|
++--Mitrella_bicincta
+|
++----------------------------------------------------------Aplysia_juliana
+
+
+Consensus tree in newick format: 
+
+(((((((((((((((((Anisogemmula_albina:0.0000026122,Oliveragemmula_rosario:0.0184626055)98:0.0109165311,(Anisogemmula_ambara:0.0197250934,Anisogemmula_lisajoni:0.0187215724)98:0.0105852395)100:0.0201058323,(((((Xenuroturris_kingae:0.0021846027,Xenuroturris_devoizei:0.0101542416)100:0.0057542119,Xenuroturris_legitima:0.0351149278)97:0.0079147892,Xenuroturris_cingulifera:0.0149113837)97:0.0044583962,((Xenuroturris_olangoensis:0.0123698634,Xenuroturris_musivum:0.0063335093)76:0.0010278371,Xenuroturris_conotaxis:0.0021292196)75:0.0012110224)82:0.0031644712,Xenuroturris_marquesensis:0.0032493768)100:0.0385056711)97:0.0111291057,((((((Lophiotoma_acuta:0.0239945527,Lophiotoma_ruthveniana:0.0286908606)93:0.0053083303,Lophiotoma_kina:0.0193455256)58:0.0009624375,(Lophiotoma_picturata:0.0053113355,Lophiotoma_bratasusa:0.0063462473)100:0.0178876366)96:0.0025481274,(Lophiotoma_polytropa:0.0168394467,(Lophiotoma_abbreviata:0.0042399887,Lophiotoma_brevicaudata:0.0058471800)100:0.0170722752)95:0.0028193612)100:0.0163362110,((Turris_babylonia:0.0103489332,Turris_chaldaea:0.0181002616)96:0.0145323393,(((Turris_crispa:0.0269740208,Turris_grandis:0.0425220014)65:0.0075533963,((Turris_garnonsii:0.0000028649,Turris_guidopoppei:0.0000023929)100:0.0247427595,Turris_normandavidsoni:0.0365789619)97:0.0082802202)38:0.0028196705,((Turris_hidalgoi:0.0301294358,Turris_spectabilis:0.0245596902)96:0.0039233627,Turris_condei:0.0395789633)63:0.0064389754)54:0.0006930156)99:0.0306479852)88:0.0048498328,((Oliveragemmula_diomedea:0.0000020602,Oliveragemmula_congener:0.0099857172)100:0.0164418004,(((Oliveragemmula_kieneri:0.0134328696,Oliveragemmula_speciosa:0.0090639691)80:0.0026564498,((Oliveragemmula_cosmoi:0.0094680852,Unedogemmula_martini:0.0074830271)100:0.0086365718,Powelligemmula_rarimaculata:0.0317484996)72:0.0054718537)81:0.0018838630,Oliveragemmula_sogodensis:0.0118748458)83:0.0079794014)98:0.0118108317)93:0.0067052038)35:0.0000026050,((Deceptigemmula_deshayesii:0.0114728004,Unedogemmula_leucotropis:0.0635006775)97:0.0466886776,Deceptigemmula_hastula:0.0239130951)78:0.0268707813)62:0.0056466081,((Eugemmula_hombroni:0.0132250333,Eugemmula_amabilis:0.0240189658)100:0.0044632161,Eugemmula_monilifera:0.0179409319)100:0.0204966401)82:0.0208003149,(((Annulaturris_annulata:0.0131064515,Annulaturris_kathiewayae:0.0179114183)100:0.0380466053,((Annulaturris_cryptorraphe:0.0013321605,Turris_bipartita:0.0438942240)100:0.0314139999,(Annulaturris_nadaensis:0.0195928061,Annulaturris_undosa:0.0180236384)100:0.0162312947)100:0.0603013490)74:0.0085384422,((((Turridrupa_astricta:0.0013903889,Turridrupa_consobrina:0.0000023929)100:0.0292482762,Turridrupa_acutigemmata:0.0314880494)96:0.0075730859,(((Turridrupa_bijubata:0.0184386691,(Turridrupa_jubata:0.0189059488,Turridrupa_armillata:0.0167735479)100:0.0262833494)60:0.0108843522,Turridrupa_cincta:0.0253615220)77:0.0052661457,Turridrupa_albofasciata:0.0296469554)92:0.0059826574)100:0.0362670276,(((((Unedogemmula_bisaya:0.0107838981,(Unedogemmula_tayabasensis:0.0226284792,Unedogemmula_friedrichbonhoefferi:0.0233558383)99:0.0037133534)99:0.0039771333,Unedogemmula_indica:0.0122048374)100:0.0227596057,((Unedogemmula_panglaoensis:0.0148320386,Unedogemmula_madagascarensis:0.0121840030)98:0.0049546375,Unedogemmula_unedo:0.0106726146)98:0.0036464051)95:0.0026232661,Unedogemmula_sikatunai:0.0224996293)100:0.0155549706,Unedogemmula_sibogae:0.0364798700)84:0.0067349188)72:0.0023484406)65:0.0039726356)74:0.0043176019,(((Cryptogemma_periscelida:0.0335763615,(Cryptogemma_phymatias:0.0180965532,Cryptogemma_praesignis:0.0124695158)98:0.0060619527)97:0.0056867762,((Pseudogemmula_gemmuloides:0.0000020551,Cryptogemma_tessellata:0.0023401187)100:0.0203566676,Cryptogemma_unilineata:0.0236369700)96:0.0062814008)93:0.0051880000,Annulaturris_cristata:0.0561515916)72:0.0064027398)86:0.0091994263,((((Polystira_albida:0.0060448420,Polystira_coltrorum:0.0046306446)100:0.0106880577,(Polystira_nobilis:0.0144399800,Polystira_tellea:0.0294627401)98:0.0075428799)100:0.0204623306,Polystira_picta:0.0298545291)100:0.0264846772,(Polystira_oxytropis:0.0339272944,(((Polystira_artia:0.0211575516,Polystira_starretti:0.0104452733)100:0.0143600136,Polystira_florencae:0.0261939430)99:0.0067908109,((Polystira_gruneri:0.0473977636,Polystira_parthenia:0.0334494061)100:0.0018249194,Polystira_vibex:0.0241318977)100:0.0112333238)97:0.0017298050)100:0.0139779452)100:0.0323383415)66:0.0052486955,Gemmula_hindsiana:0.0403007400)64:0.0104248258,Gemmula_closterion:0.0744900117)68:0.0021743125,Kuroshioturris_nipponica:0.1427164375)41:0.0041463085,((((Gemmuloborsonia_colorata:0.0291210358,Gemmuloborsonia_jarrigei:0.0685623553)84:0.0115373047,Gemmuloborsonia_clandestina:0.0127693496)44:0.0010413870,(Gemmuloborsonia_karubar:0.0159216823,(Gemmuloborsonia_moosai:0.0190993404,Gemmuloborsonia_neocaledonica:0.0141289530)84:0.0041240863)84:0.0008312341)99:0.0702622169,((Lucerapex_adenica:0.0278313757,(Lucerapex_carola:0.0791460617,Lucerapex_cracens:0.0332529595)100:0.0107641045)100:0.0313073819,Thielesyrinx_chilensis:0.1088212962)98:0.0144891263)71:0.0173846429)53:0.0330700698,Raphitoma_horrida:0.3631665284)85:0.0482456988,Conus_textile:0.1881677845)83:0.0436394100,Coralliophila_meyendorffii:0.4049334720)67:0.1379608213,Mitrella_bicincta:0.0887037553,Aplysia_juliana:9.9999986974);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 01:38:23 2027
+Total CPU time used: 126.237104 seconds (0h:2m:6s)
+Total wall-clock time used: 129.7355211 seconds (0h:2m:9s)
+

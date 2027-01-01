@@ -1,0 +1,266 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 29 taxa with 3 partitions and 1191 total sites (25.4466% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	22	315	119	46	230	230	16S.fasta
+   2	DNA	20	551	225	163	359	359	COI.fasta
+   3	DNA	24	325	105	61	234	234	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: HKY+F+R2:16S.fasta,TIM2+F+I+G4:COI.fasta,TPM2u+F+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  HKY+F+R2          -1316.720    2647.440 + 3.05e-314    2647.804 + 3.23e-314    2673.708 + 1.48e-323
+   2  TIM2+F+I+G4       -3773.479    7564.958 + 3.05e-314    7565.291 + 3.23e-314    7603.764 + 1.48e-323
+   3  TPM2u+F+G4        -1522.157    3058.314 + 3.05e-314    3058.667 + 3.23e-314    3084.801 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  HKY+F+R2       0.2601  HKY{8.83918}+F{0.282815,0.151556,0.224966,0.340663}+R2{0.869105,0.250566,0.130895,5.97602}
+   2  TIM2+F+I+G4    1.8468  TIM2{7.0107,10.8397,100}+F{0.303766,0.183267,0.192817,0.320151}+I{0.5565}+G4{0.616967}
+   3  TPM2u+F+G4     0.2815  TPM2u{2.57048,5.80922}+F{0.205973,0.325336,0.270235,0.198457}+G4{0.119359}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -6612.0785 (s.e. 228.2072)
+Unconstrained log-likelihood (without tree): -4453.9479
+Number of free parameters (#branches + #model parameters): 77
+Akaike information criterion (AIC) score: 13378.1570
+Corrected Akaike information criterion (AICc) score: 13388.9494
+Bayesian information criterion (BIC) score: 13769.5132
+
+Marginal log-likelihood of the tree: -7733.0056
+Marginal Akaike information criterion (mAIC) score: 15620.0111
+
+Total tree length (sum of branch lengths): 3.3703
+Sum of internal branch lengths: 0.9326 (27.6701% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0008) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Retropluma_denticulata' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                                +----Avotrichodactylus_constrictus
+                                +---------------| (100)
+                                |               +--Avotrichodactylus_oaxensis
+                            +---| (90)
+                            |   |               +--Mikrotrichodactylus_borellianus
+                            |   |            +--| (97)
+                            |   |            |  +**Mikrotrichodactylus_parvus
+                            |   |         +--| (80)
+                            |   |         |  +------Mikrotrichodactylus_ehrhardti
+                            |   |    +----| (93)
+                            |   |    |    |  +-------------Mikrotrichodactylus_kensleyi
+                            |   |    |    +--| (57)
+                            |   |    |       +----------Mikrotrichodactylus_panoplus
+                            |   +----| (97)
+                            |        +---------------Mikrotrichodactylus_faxoni
+                        +---| (98)
+                        |   |               +----Dilocarcinus_pagei
+                        |   |            +--| (83)
+                        |   |            |  |  +--Fredilocarcinus_apyratii
+                        |   |            |  +--| (95)
+                        |   |            |     +--Moreirocarcinus_laevifrons
+                        |   |       +----| (99)
+                        |   |       |    +---Goyazana_castelnaui
+                        |   |    +--| (83)
+                        |   |    |  |  +--------Valdivia_serrata
+                        |   |    |  +**| (44)
+                        |   |    |     +--Zilchiopsis_collastinensis
+                        |   +----| (96)
+                        |        |       +------Sylviocarcinus_pictus
+                        |        |    +--| (85)
+                        |        |    |  +--Sylviocarcinus_australis
+                        |        +----| (97)
+                        |             |  +-----Sylviocarcinus_devillei
+                        |             +--| (93)
+                        |                |  +------Sylviocarcinus_maldonadoensis
+                        |                +--| (85)
+                        |                   +---Sylviocarcinus_piriformis
+                     +--| (84)
+                     |  |  +-----Trichodactylus_dentatus
+                     |  +--| (97)
+                     |     |  +------Trichodactylus_fluviatilis
+                     |     +--| (90)
+                     |        +-------Trichodactylus_petropolitanus
+              +------| (71)
+              |      |  +------------------------Orithyia_sinica
+              |      +--| (65)
+              |         +**Trichodactylus_crassus
++-------------| (87)
+|             |                   +-------------------Chasmocarcinus_chacei
+|             |  +----------------| (97)
+|             |  |                +-----------------Acanthocyclus_albatrossis
+|             +--| (61)
+|                +-----------------------------Demania_scaberrima
+|
++----------------------------------Macrocoeloma_camptocerum
+|
++-----------------------------------------------Retropluma_denticulata
+
+Tree in newick format:
+
+(((((((Avotrichodactylus_constrictus:0.0432755933,Avotrichodactylus_oaxensis:0.0213126609)100:0.1239121016,((((Mikrotrichodactylus_borellianus:0.0231761114,Mikrotrichodactylus_parvus:0.0000010119)97:0.0251447194,Mikrotrichodactylus_ehrhardti:0.0565898912)80:0.0190053647,(Mikrotrichodactylus_kensleyi:0.1152570958,Mikrotrichodactylus_panoplus:0.0853775976)57:0.0013187587)93:0.0421101868,Mikrotrichodactylus_faxoni:0.1306260256)97:0.0436536414)90:0.0329045512,((((Dilocarcinus_pagei:0.0402079890,(Fredilocarcinus_apyratii:0.0067824238,Moreirocarcinus_laevifrons:0.0073279118)95:0.0062006562)83:0.0038018018,Goyazana_castelnaui:0.0358480437)99:0.0442446410,(Valdivia_serrata:0.0751422306,Zilchiopsis_collastinensis:0.0221304919)44:0.0000023645)83:0.0189461537,((Sylviocarcinus_pictus:0.0600032397,Sylviocarcinus_australis:0.0252117913)85:0.0069687566,(Sylviocarcinus_devillei:0.0503516573,(Sylviocarcinus_maldonadoensis:0.0599643163,Sylviocarcinus_piriformis:0.0311731048)85:0.0089031104)93:0.0279508921)97:0.0406222164)96:0.0404236928)98:0.0334332524,(Trichodactylus_dentatus:0.0486116509,(Trichodactylus_fluviatilis:0.0559499984,Trichodactylus_petropolitanus:0.0657367743)90:0.0100242640)97:0.0304726545)84:0.0236940555,(Orithyia_sinica:0.1955740394,Trichodactylus_crassus:0.0000023043)65:0.0211344224)71:0.0577119657,((Chasmocarcinus_chacei:0.1591814038,Acanthocyclus_albatrossis:0.1398241821)97:0.1331806981,Demania_scaberrima:0.2377975519)61:0.0235269159)87:0.1132792667,Macrocoeloma_camptocerum:0.2724816299,Retropluma_denticulata:0.3728346071);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -6612.078699
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                                +----Avotrichodactylus_constrictus
+                                +---------------| (100)
+                                |               +--Avotrichodactylus_oaxensis
+                            +---| (90)
+                            |   |               +--Mikrotrichodactylus_borellianus
+                            |   |            +--| (97)
+                            |   |            |  +--Mikrotrichodactylus_parvus
+                            |   |         +--| (80)
+                            |   |         |  +------Mikrotrichodactylus_ehrhardti
+                            |   |    +----| (93)
+                            |   |    |    |  +-------------Mikrotrichodactylus_kensleyi
+                            |   |    |    +--| (57)
+                            |   |    |       +----------Mikrotrichodactylus_panoplus
+                            |   +----| (97)
+                            |        +---------------Mikrotrichodactylus_faxoni
+                        +---| (98)
+                        |   |               +----Dilocarcinus_pagei
+                        |   |            +--| (83)
+                        |   |            |  |  +--Fredilocarcinus_apyratii
+                        |   |            |  +--| (95)
+                        |   |            |     +--Moreirocarcinus_laevifrons
+                        |   |       +----| (99)
+                        |   |       |    +---Goyazana_castelnaui
+                        |   |    +--| (83)
+                        |   |    |  |  +--------Valdivia_serrata
+                        |   |    |  +--| (44)
+                        |   |    |     +--Zilchiopsis_collastinensis
+                        |   +----| (96)
+                        |        |       +------Sylviocarcinus_pictus
+                        |        |    +--| (85)
+                        |        |    |  +--Sylviocarcinus_australis
+                        |        +----| (97)
+                        |             |  +-----Sylviocarcinus_devillei
+                        |             +--| (93)
+                        |                |  +------Sylviocarcinus_maldonadoensis
+                        |                +--| (85)
+                        |                   +---Sylviocarcinus_piriformis
+                     +--| (84)
+                     |  |  +-----Trichodactylus_dentatus
+                     |  +--| (97)
+                     |     |  +------Trichodactylus_fluviatilis
+                     |     +--| (90)
+                     |        +-------Trichodactylus_petropolitanus
+              +------| (71)
+              |      |  +------------------------Orithyia_sinica
+              |      +--| (65)
+              |         +--Trichodactylus_crassus
++-------------| (87)
+|             |                   +-------------------Chasmocarcinus_chacei
+|             |  +----------------| (97)
+|             |  |                +-----------------Acanthocyclus_albatrossis
+|             +--| (61)
+|                +-----------------------------Demania_scaberrima
+|
++----------------------------------Macrocoeloma_camptocerum
+|
++-----------------------------------------------Retropluma_denticulata
+
+
+Consensus tree in newick format: 
+
+(((((((Avotrichodactylus_constrictus:0.0432791246,Avotrichodactylus_oaxensis:0.0213116339)100:0.1239243651,((((Mikrotrichodactylus_borellianus:0.0231735331,Mikrotrichodactylus_parvus:0.0000025438)97:0.0251627616,Mikrotrichodactylus_ehrhardti:0.0565906768)80:0.0189952862,(Mikrotrichodactylus_kensleyi:0.1152702955,Mikrotrichodactylus_panoplus:0.0853893617)57:0.0013103161)93:0.0421017460,Mikrotrichodactylus_faxoni:0.1306305609)97:0.0436406067)90:0.0329060766,((((Dilocarcinus_pagei:0.0402102678,(Fredilocarcinus_apyratii:0.0067829134,Moreirocarcinus_laevifrons:0.0073284647)95:0.0062010531)83:0.0038025330,Goyazana_castelnaui:0.0358518454)99:0.0442512427,(Valdivia_serrata:0.0751468396,Zilchiopsis_collastinensis:0.0221311321)44:0.0000023738)83:0.0189334146,((Sylviocarcinus_pictus:0.0600083378,Sylviocarcinus_australis:0.0252088253)85:0.0069714018,(Sylviocarcinus_devillei:0.0503570279,(Sylviocarcinus_maldonadoensis:0.0599689536,Sylviocarcinus_piriformis:0.0311711950)85:0.0089066964)93:0.0279645964)97:0.0406335860)96:0.0404551646)98:0.0334363280,(Trichodactylus_dentatus:0.0486143614,(Trichodactylus_fluviatilis:0.0559600223,Trichodactylus_petropolitanus:0.0657402395)90:0.0100275624)97:0.0304742861)84:0.0236905626,(Orithyia_sinica:0.1955936613,Trichodactylus_crassus:0.0000020376)65:0.0211355659)71:0.0576997892,((Chasmocarcinus_chacei:0.1591882152,Acanthocyclus_albatrossis:0.1398262461)97:0.1331930024,Demania_scaberrima:0.2378184537)61:0.0235159355)87:0.1132340936,Macrocoeloma_camptocerum:0.2725260604,Retropluma_denticulata:0.3728784283);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 01:33:29 2027
+Total CPU time used: 14.708048 seconds (0h:0m:14s)
+Total wall-clock time used: 15.01497698 seconds (0h:0m:15s)
+

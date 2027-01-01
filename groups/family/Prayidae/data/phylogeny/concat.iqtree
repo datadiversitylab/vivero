@@ -1,0 +1,223 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 19 taxa with 3 partitions and 2517 total sites (49.8275% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	11	594	391	286	178	178	16S.fasta
+   2	DNA	6	1265	34	4	1246	1246	18S.fasta
+   3	DNA	15	658	380	274	263	263	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: GTR+F+G4:16S.fasta,HKY:18S.fasta,TIM+F+G4:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  GTR+F+G4          -4740.221    9500.441 + 3.03e-314    9500.819 + 3.23e-314    9544.310 + 1.48e-323
+   2  HKY               -1914.672    3833.344 + 3.03e-314    3833.354 + 3.23e-314    3843.630 + 1.48e-323
+   3  TIM+F+G4          -5138.464   10292.928 + 3.03e-314   10293.150 + 3.23e-314   10328.841 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  GTR+F+G4       2.2470  GTR{1.31097,3.3399,3.54862,0.644142,7.15535}+F{0.383886,0.12419,0.164411,0.327513}+G4{0.55689}
+   2  HKY+F          0.0134  HKY{5.95453}+F{0.253868,0.220202,0.260028,0.265902}
+   3  TIM+F+G4       1.7710  TIM{8.09046,8.96222,16.5044}+F{0.267835,0.161096,0.177433,0.393635}+G4{0.446415}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -11785.8586 (s.e. 245.6237)
+Unconstrained log-likelihood (without tree): -9873.6981
+Number of free parameters (#branches + #model parameters): 57
+Akaike information criterion (AIC) score: 23685.7173
+Corrected Akaike information criterion (AICc) score: 23688.4062
+Bayesian information criterion (BIC) score: 24018.0742
+
+Marginal log-likelihood of the tree: -13795.8462
+Marginal Akaike information criterion (mAIC) score: 27705.6924
+
+Total tree length (sum of branch lengths): 2.7421
+Sum of internal branch lengths: 0.4247 (15.4863% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Hydractinia_echinata' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+         +----------Craseoa_lathetica
+      +--| (61)
+      |  |           +-------------Desmophyes_haematogaster
+      |  |        +--| (57)
+      |  |        |  +---------------------------------------------Diphyes_dispar
+      |  |     +--| (57)
+      |  |     |  +---------------Rosacea_flaccida
+      |  |  +--| (41)
+      |  |  |  |              +---------Lilyopsis_fluoracantha
+      |  |  |  +--------------| (83)
+      |  |  |                 +-----------------------Lilyopsis_medusa
+      |  +--| (60)
+      |     +-----------------------Gymnopraia_lapislazula
+   +--| (43)
+   |  |        +---Amphicaryon_acaule
+   |  |     +--| (64)
+   |  |     |  +---Amphicaryon_peltifera
+   |  |  +--| (52)
+   |  |  |  +----Maresearsia_praeclara
+   |  +--| (77)
+   |     +--Amphicaryon_ernesti
++--| (64)
+|  |        +----Nectadamas_diomedeae
+|  |     +--| (97)
+|  |     |  |  +--Nectopyramis_natans
+|  |     |  +--| (100)
+|  |     |     +--Nectopyramis_thetis
+|  |  +--| (41)
+|  |  |  |  +--Praya_dubia
+|  |  |  +--| (99)
+|  |  |     +--Praya_reticulata
+|  +--| (21)
+|     +---------------------------------------------Stephanophyes_superba
+|
++------Agalma_elegans
+|
++--------Hydractinia_echinata
+
+Tree in newick format:
+
+((((Craseoa_lathetica:0.1096969248,((((Desmophyes_haematogaster:0.1397190639,Diphyes_dispar:0.4370810815)57:0.0326834445,Rosacea_flaccida:0.1609005791)57:0.0141053883,(Lilyopsis_fluoracantha:0.0985341772,Lilyopsis_medusa:0.2304939071)83:0.1445008111)41:0.0090302054,Gymnopraia_lapislazula:0.2286167323)60:0.0216970831)61:0.0187415648,(((Amphicaryon_acaule:0.0400436308,Amphicaryon_peltifera:0.0452488647)64:0.0046443855,Maresearsia_praeclara:0.0478585824)52:0.0077974187,Amphicaryon_ernesti:0.0327997255)77:0.0285577699)43:0.0216787972,(((Nectadamas_diomedeae:0.0485268321,(Nectopyramis_natans:0.0119258754,Nectopyramis_thetis:0.0340687185)100:0.0354326337)97:0.0302749400,(Praya_dubia:0.0261776496,Praya_reticulata:0.0222022217)99:0.0311654288)41:0.0096943144,Stephanophyes_superba:0.4406937285)21:0.0011438776)64:0.0135067081,Agalma_elegans:0.0738433339,Hydractinia_echinata:0.0890422446);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -11785.871674
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+            +----------Craseoa_lathetica
+         +--| (61)
+         |  |           +-------------Desmophyes_haematogaster
+         |  |        +--| (57)
+         |  |        |  +---------------------------------------------Diphyes_dispar
+         |  |     +--| (57)
+         |  |     |  +---------------Rosacea_flaccida
+         |  |  +--| (41)
+         |  |  |  |              +---------Lilyopsis_fluoracantha
+         |  |  |  +--------------| (83)
+         |  |  |                 +-----------------------Lilyopsis_medusa
+         |  +--| (60)
+         |     +-----------------------Gymnopraia_lapislazula
+      +--| (43)
+      |  |        +---Amphicaryon_acaule
+      |  |     +--| (64)
+      |  |     |  +---Amphicaryon_peltifera
+      |  |  +--| (52)
+      |  |  |  +----Maresearsia_praeclara
+      |  +--| (77)
+      |     +--Amphicaryon_ernesti
+   +--| (21)
+   |  +---------------------------------------------Stephanophyes_superba
++--| (64)
+|  |     +----Nectadamas_diomedeae
+|  |  +--| (97)
+|  |  |  |  +--Nectopyramis_natans
+|  |  |  +--| (100)
+|  |  |     +--Nectopyramis_thetis
+|  +--| (41)
+|     |  +--Praya_dubia
+|     +--| (99)
+|        +--Praya_reticulata
+|
++------Agalma_elegans
+|
++--------Hydractinia_echinata
+
+
+Consensus tree in newick format: 
+
+(((((Craseoa_lathetica:0.1096009124,((((Desmophyes_haematogaster:0.1398168394,Diphyes_dispar:0.4366726932)57:0.0325487387,Rosacea_flaccida:0.1602507015)57:0.0152241770,(Lilyopsis_fluoracantha:0.0986907104,Lilyopsis_medusa:0.2303858814)83:0.1447264194)41:0.0079222223,Gymnopraia_lapislazula:0.2283681441)60:0.0218249230)61:0.0191863417,(((Amphicaryon_acaule:0.0400448629,Amphicaryon_peltifera:0.0452516703)64:0.0046384042,Maresearsia_praeclara:0.0478604198)52:0.0078009675,Amphicaryon_ernesti:0.0328056890)77:0.0286652693)43:0.0215046968,Stephanophyes_superba:0.4411481941)21:0.0000029127,((Nectadamas_diomedeae:0.0485230270,(Nectopyramis_natans:0.0119092376,Nectopyramis_thetis:0.0340792744)100:0.0354577090)97:0.0302398279,(Praya_dubia:0.0261702043,Praya_reticulata:0.0222041132)99:0.0311636921)41:0.0108609476)64:0.0135009390,Agalma_elegans:0.0737960212,Hydractinia_echinata:0.0890710203);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 00:09:14 2027
+Total CPU time used: 23.284274 seconds (0h:0m:23s)
+Total wall-clock time used: 23.6469698 seconds (0h:0m:23s)
+

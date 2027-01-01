@@ -1,0 +1,258 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 27 taxa with 3 partitions and 1316 total sites (29.5902% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	18	375	118	36	277	277	16S.fasta
+   2	DNA	24	609	279	189	378	378	COI.fasta
+   3	DNA	11	332	88	30	262	262	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: HKY+F+R2:16S.fasta,GTR+F+I+G4:COI.fasta,HKY+I:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  HKY+F+R2          -1308.190    2630.379 + 3.05e-314    2630.684 + 3.23e-314    2657.868 + 1.48e-323
+   2  GTR+F+I+G4        -3927.506    7877.013 + 3.05e-314    7877.455 + 3.23e-314    7925.543 + 1.48e-323
+   3  HKY+I             -1005.331    2016.662 + 3.05e-314    2016.736 + 3.23e-314    2028.078 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  HKY+F+R2       0.4705  HKY{4.75711}+F{0.306059,0.159671,0.226605,0.307664}+R2{0.936078,0.428659,0.0639223,9.36671}
+   2  GTR+F+I+G4     1.6504  GTR{0.904714,12.2299,7.53209,0.846357,28.1124}+F{0.265528,0.190964,0.186333,0.357175}+I{0.561843}+G4{1.16687}
+   3  HKY+F+I        0.4050  HKY{6.19136}+F{0.201829,0.318657,0.271317,0.208197}+I{0.723129}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -6222.2771 (s.e. 196.5539)
+Unconstrained log-likelihood (without tree): -5136.2295
+Number of free parameters (#branches + #model parameters): 74
+Akaike information criterion (AIC) score: 12592.5542
+Corrected Akaike information criterion (AICc) score: 12601.4986
+Bayesian information criterion (BIC) score: 12976.0482
+
+Marginal log-likelihood of the tree: -7404.1276
+Marginal Akaike information criterion (mAIC) score: 14956.2551
+
+Total tree length (sum of branch lengths): 1.6302
+Sum of internal branch lengths: 0.2911 (17.8541% of tree length)
+
+WARNING: 3 near-zero internal branches (<0.0008) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Acidops_fimbriatus' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+             +--------------------Benthochascon_hemingi
+          +--| (37)
+          |  +-----------------------------------Necora_puber
+     +----| (72)
+     |    |                   +----Chaceon_affinis
+     |    |                +--| (73)
+     |    |                |  |  +--Chaceon_maritae
+     |    |                |  +--| (99)
+     |    |                |     +--Chaceon_macphersoni
+     |    |             +--| (45)
+     |    |             |  |           +--Chaceon_bicolor
+     |    |             |  |        +**| (15)
+     |    |             |  |        |  +**Chaceon_mediterraneus
+     |    |             |  |     +--| (57)
+     |    |             |  |     |  |     +--Chaceon_granulatus
+     |    |             |  |     |  |  +**| (53)
+     |    |             |  |     |  |  |  +**Chaceon_imperialis
+     |    |             |  |     |  +--| (73)
+     |    |             |  |     |     +--Chaceon_manningi
+     |    |             |  |  +--| (45)
+     |    |             |  |  |  |     +--Chaceon_erytheiae
+     |    |             |  |  |  |  +--| (90)
+     |    |             |  |  |  |  |  +--Chaceon_quinquedens
+     |    |             |  |  |  +--| (98)
+     |    |             |  |  |     +--Chaceon_atopus
+     |    |             |  +--| (50)
+     |    |             |     |       +--Chaceon_notialis
+     |    |             |     |    +--| (80)
+     |    |             |     |    |  +--Chaceon_ramosae
+     |    |             |     +----| (99)
+     |    |             |          +----Chaceon_sanctaehelenae
+     |    |  +----------| (99)
+     |    |  |          |     +**Geryon_longipes
+     |    |  |          +-----| (95)
+     |    |  |                +**Geryon_trispinosus
+     |    +--| (43)
+     |       |      +--------------------Ovalipes_iridescens
+     |       +------| (74)
+     |              +--------------Raymanninus_schmitti
++----| (84)
+|    +-----------------------------------------------------Portunus_pelagicus
+|
+|       +-----------------------------------Ebalia_cariosa
+|    +--| (85)
+|    |  |         +--Nectocarcinus_antarcticus
+|    |  |      +**| (62)
+|    |  |      |  +-------------------Nectocarcinus_bennetti
+|    |  +------| (91)
+|    |         +-----------------------Nectocarcinus_integrifrons
++----| (86)
+|    +-----------------------------------------------Cryptopodia_fornicata
+|
++----------------------------------Acidops_fimbriatus
+
+Tree in newick format:
+
+((((Benthochascon_hemingi:0.0826878106,Necora_puber:0.1382341184)37:0.0090917629,((((Chaceon_affinis:0.0221371096,(Chaceon_maritae:0.0133060375,Chaceon_macphersoni:0.0140914295)99:0.0139079699)73:0.0060100956,((((Chaceon_bicolor:0.0026305826,Chaceon_mediterraneus:0.0000010020)15:0.0000024617,((Chaceon_granulatus:0.0009396216,Chaceon_imperialis:0.0000010020)53:0.0000024401,Chaceon_manningi:0.0022150593)73:0.0105123075)57:0.0130672299,((Chaceon_erytheiae:0.0035443257,Chaceon_quinquedens:0.0067341075)90:0.0031676991,Chaceon_atopus:0.0017158811)98:0.0141147389)45:0.0055301215,((Chaceon_notialis:0.0101153433,Chaceon_ramosae:0.0103722718)80:0.0051877193,Chaceon_sanctaehelenae:0.0205271504)99:0.0189824974)50:0.0056817381)45:0.0045827137,(Geryon_longipes:0.0000010020,Geryon_trispinosus:0.0000010020)95:0.0239497121)99:0.0431969798,(Ovalipes_iridescens:0.0822212077,Raymanninus_schmitti:0.0594622680)74:0.0296913144)43:0.0079049035)72:0.0189601056,Portunus_pelagicus:0.2078095922)84:0.0195014852,((Ebalia_cariosa:0.1368118797,((Nectocarcinus_antarcticus:0.0118558545,Nectocarcinus_bennetti:0.0772826855)62:0.0000020681,Nectocarcinus_integrifrons:0.0928312403)91:0.0265705876)85:0.0134753648,Cryptopodia_fornicata:0.1848981695)86:0.0219073228,Acidops_fimbriatus:0.1327373786);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -6222.304983
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+             +--------------------Benthochascon_hemingi
+          +--| (37)
+          |  +-----------------------------------Necora_puber
+     +----| (72)
+     |    |                   +----Chaceon_affinis
+     |    |                +--| (73)
+     |    |                |  |  +--Chaceon_maritae
+     |    |                |  +--| (99)
+     |    |                |     +--Chaceon_macphersoni
+     |    |             +--| (45)
+     |    |             |  |           +--Chaceon_bicolor
+     |    |             |  |        +--| (48)
+     |    |             |  |        |  |     +--Chaceon_granulatus
+     |    |             |  |        |  |  +--| (53)
+     |    |             |  |        |  |  |  +--Chaceon_imperialis
+     |    |             |  |        |  +--| (73)
+     |    |             |  |        |     +--Chaceon_manningi
+     |    |             |  |     +--| (57)
+     |    |             |  |     |  +--Chaceon_mediterraneus
+     |    |             |  |  +--| (45)
+     |    |             |  |  |  |     +--Chaceon_erytheiae
+     |    |             |  |  |  |  +--| (90)
+     |    |             |  |  |  |  |  +--Chaceon_quinquedens
+     |    |             |  |  |  +--| (98)
+     |    |             |  |  |     +--Chaceon_atopus
+     |    |             |  +--| (50)
+     |    |             |     |       +--Chaceon_notialis
+     |    |             |     |    +--| (80)
+     |    |             |     |    |  +--Chaceon_ramosae
+     |    |             |     +----| (99)
+     |    |             |          +----Chaceon_sanctaehelenae
+     |    |  +----------| (99)
+     |    |  |          |     +--Geryon_longipes
+     |    |  |          +-----| (95)
+     |    |  |                +--Geryon_trispinosus
+     |    +--| (43)
+     |       |      +--------------------Ovalipes_iridescens
+     |       +------| (74)
+     |              +--------------Raymanninus_schmitti
++----| (84)
+|    +-----------------------------------------------------Portunus_pelagicus
+|
+|       +-----------------------------------Ebalia_cariosa
+|    +--| (85)
+|    |  |         +--Nectocarcinus_antarcticus
+|    |  |      +--| (62)
+|    |  |      |  +-------------------Nectocarcinus_bennetti
+|    |  +------| (91)
+|    |         +-----------------------Nectocarcinus_integrifrons
++----| (86)
+|    +-----------------------------------------------Cryptopodia_fornicata
+|
++----------------------------------Acidops_fimbriatus
+
+
+Consensus tree in newick format: 
+
+((((Benthochascon_hemingi:0.0826953959,Necora_puber:0.1382683655)37:0.0090930799,((((Chaceon_affinis:0.0221399336,(Chaceon_maritae:0.0133108587,Chaceon_macphersoni:0.0140930516)99:0.0139114763)73:0.0060166386,((((Chaceon_bicolor:0.0026331118,((Chaceon_granulatus:0.0009396352,Chaceon_imperialis:0.0000026059)53:0.0000022388,Chaceon_manningi:0.0022153287)73:0.0105362493)48:0.0054071386,Chaceon_mediterraneus:0.0000024732)57:0.0076265348,((Chaceon_erytheiae:0.0035449316,Chaceon_quinquedens:0.0067347033)90:0.0031685390,Chaceon_atopus:0.0017166013)98:0.0141185194)45:0.0055292493,((Chaceon_notialis:0.0101183966,Chaceon_ramosae:0.0103722182)80:0.0051888376,Chaceon_sanctaehelenae:0.0205300601)99:0.0189925637)50:0.0056779065)45:0.0045850662,(Geryon_longipes:0.0000028592,Geryon_trispinosus:0.0000029896)95:0.0239449815)99:0.0431989534,(Ovalipes_iridescens:0.0820665478,Raymanninus_schmitti:0.0594426014)74:0.0299222101)43:0.0079068568)72:0.0189622043,Portunus_pelagicus:0.2078440306)84:0.0195003555,((Ebalia_cariosa:0.1368275352,((Nectocarcinus_antarcticus:0.0118585785,Nectocarcinus_bennetti:0.0772927095)62:0.0000020937,Nectocarcinus_integrifrons:0.0928477338)91:0.0265765193)85:0.0134758094,Cryptopodia_fornicata:0.1849147318)86:0.0218926176,Acidops_fimbriatus:0.1327609711);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 19:00:52 2026
+Total CPU time used: 14.889736 seconds (0h:0m:14s)
+Total wall-clock time used: 15.099123 seconds (0h:0m:15s)
+

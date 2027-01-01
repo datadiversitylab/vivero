@@ -1,0 +1,604 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 112 taxa with 5 partitions and 4690 total sites (52.3823% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	13	934	112	42	360	360	28S.fasta
+   2	DNA	86	843	653	434	300	300	ITS.fasta
+   3	DNA	26	1393	475	158	822	822	RBCL.fasta
+   4	DNA	83	1002	368	215	588	588	RPS4.fasta
+   5	DNA	89	518	259	129	302	302	TRNLF.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: HKY+F:28S.fasta,TPM3u+F+I+G4:ITS.fasta,TN+F+R2:RBCL.fasta,TVM+F+I:RPS4.fasta,HKY+F+R3:TRNLF.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  HKY+F             -3645.550    7301.100 + 3.03e-314    7301.164 + 3.23e-314    7325.297 + 1.48e-323
+   2  TPM3u+F+I+G4     -11658.142   23332.283 + 3.03e-314   23332.456 + 3.23e-314   23370.179 + 1.48e-323
+   3  TN+F+R2           -6268.335   12552.670 + 3.03e-314   12552.774 + 3.23e-314   12594.583 + 1.48e-323
+   4  TVM+F+I           -4881.872    9781.745 + 3.03e-314    9781.926 + 3.23e-314    9825.932 + 1.48e-323
+   5  HKY+F+R3          -3799.529    7617.057 + 3.03e-314    7617.411 + 3.23e-314    7655.307 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  HKY+F          0.9361  HKY{1.51186}+F{0.258834,0.23819,0.285147,0.217829}
+   2  TPM3u+F+I+G4   1.9777  TPM3u{0.790447,1.77548}+F{0.221696,0.278298,0.298341,0.201665}+I{0.222283}+G4{1.22497}
+   3  TN+F+R2        0.6307  TN{2.22388,4.31753}+F{0.284244,0.185861,0.223507,0.306388}+R2{0.94016,0.619033,0.0598403,6.98543}
+   4  TVM+F+I        0.8093  TVM{0.994528,2.89342,0.466308,1.15989}+F{0.366636,0.148605,0.145511,0.339248}+I{0.16841}
+   5  HKY+F+R3       0.8861  HKY{7.56854}+F{0.298409,0.185465,0.144042,0.372084}+R3{0.692841,0.125751,0.268091,1.94181,0.0390683,10.0412}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -30093.3938 (s.e. 524.8085)
+Unconstrained log-likelihood (without tree): -22466.5682
+Number of free parameters (#branches + #model parameters): 259
+Akaike information criterion (AIC) score: 60704.7875
+Corrected Akaike information criterion (AICc) score: 60735.1894
+Bayesian information criterion (BIC) score: 62376.1632
+
+Marginal log-likelihood of the tree: -35500.3239
+Marginal Akaike information criterion (mAIC) score: 71518.6477
+
+Total tree length (sum of branch lengths): 2.4146
+Sum of internal branch lengths: 0.6115 (25.3230% of tree length)
+
+WARNING: 12 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Dicranella_heteromalla' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                  +--Chorisodontium_mittenii
+               +--| (100)
+               |  |  +--Chorisodontium_aciphyllum
+               |  +**| (95)
+               |     +**Platyneuron_praealtum
+            +--| (78)
+            |  |                    +--Dicranum_scoparium
+            |  |                 +--| (97)
+            |  |                 |  +--Dicranum_crassifolium
+            |  |              +--| (72)
+            |  |              |  |  +--Dicranum_baicalense
+            |  |              |  +**| (88)
+            |  |              |     +--Dicranum_shennongjiaense
+            |  |           +--| (95)
+            |  |           |  |  +--Dicranum_bonjeanii
+            |  |           |  +**| (69)
+            |  |           |     |  +--Dicranum_howellii
+            |  |           |     +**| (63)
+            |  |           |        |     +--Dicranum_japonicum
+            |  |           |        |  +--| (94)
+            |  |           |        |  |  |  +--Dicranum_leioneuron
+            |  |           |        |  |  +--| (100)
+            |  |           |        |  |     +--Dicranum_lorifolium
+            |  |           |        +--| (88)
+            |  |           |           +--Dicranum_nipponense
+            |  |        +--| (56)
+            |  |        |  |              +**Dicranum_acutifolium
+            |  |        |  |           +--| (100)
+            |  |        |  |           |  +--Dicranum_septentrionale
+            |  |        |  |        +**| (100)
+            |  |        |  |        |  +--Dicranum_brevifolium
+            |  |        |  |     +--| (100)
+            |  |        |  |     |  +--Dicranum_bardunovii
+            |  |        |  |  +--| (80)
+            |  |        |  |  |  +--Dicranum_crispifolium
+            |  |        |  +--| (66)
+            |  |        |     +--Dicranum_angustum
+            |  |     +--| (48)
+            |  |     |  |        +--Orthodicranum_flagellare
+            |  |     |  |     +--| (65)
+            |  |     |  |     |  +---Paraleucobryum_sauteri
+            |  |     |  |  +--| (68)
+            |  |     |  |  |  |     +--Dicranum_elongatum
+            |  |     |  |  |  |  +--| (62)
+            |  |     |  |  |  |  |  +----------------------------Orthodicranum_montanum
+            |  |     |  |  |  +--| (93)
+            |  |     |  |  |     +--Dicranum_ignatovii
+            |  |     |  +**| (60)
+            |  |     |     |                      +--Paraleucobryum_enerve
+            |  |     |     |                   +**| (65)
+            |  |     |     |                   |  |  +--Dicranum_caesium
+            |  |     |     |                   |  +--| (65)
+            |  |     |     |                   |     +--Dicranum_motuoense
+            |  |     |     |                +--| (66)
+            |  |     |     |                |  +--Paraleucobryum_longifolium
+            |  |     |     |             +**| (65)
+            |  |     |     |             |  |     +--Dicranum_flexicaule
+            |  |     |     |             |  |  +--| (100)
+            |  |     |     |             |  |  |  +--Dicranum_hamulosum
+            |  |     |     |             |  +--| (93)
+            |  |     |     |             |     |  +--Dicranum_schljakovii
+            |  |     |     |             |     +--| (100)
+            |  |     |     |             |        +--Dicranum_spadiceum
+            |  |     |     |          +--| (71)
+            |  |     |     |          |  +--Dicranum_laevidens
+            |  |     |     |       +--| (77)
+            |  |     |     |       |  |     +--Dicranum_condensatum
+            |  |     |     |       |  |  +--| (77)
+            |  |     |     |       |  |  |  |  +--Dicranum_ontariense
+            |  |     |     |       |  |  |  +**| (77)
+            |  |     |     |       |  |  |     +--Dicranum_undulatum
+            |  |     |     |       |  +--| (94)
+            |  |     |     |       |     +--Dicranum_spurium
+            |  |     |     |    +--| (77)
+            |  |     |     |    |  |        +--Dicranum_afoninae
+            |  |     |     |    |  |     +--| (100)
+            |  |     |     |    |  |     |  +--Orthodicranum_mayrii
+            |  |     |     |    |  |  +--| (82)
+            |  |     |     |    |  |  |  |        +--Dicranum_hakkodense
+            |  |     |     |    |  |  |  |     +--| (75)
+            |  |     |     |    |  |  |  |     |  |  +**Dicranum_setifolium
+            |  |     |     |    |  |  |  |     |  +--| (99)
+            |  |     |     |    |  |  |  |     |     +**Dicranum_pacificum
+            |  |     |     |    |  |  |  |  +--| (63)
+            |  |     |     |    |  |  |  |  |  +--Dicranum_orthophyllum
+            |  |     |     |    |  |  |  +--| (81)
+            |  |     |     |    |  |  |     |  +--Dicranum_viride
+            |  |     |     |    |  |  |     +--| (81)
+            |  |     |     |    |  |  |        +--Orthodicranum_fulvum
+            |  |     |     |    |  +--| (78)
+            |  |     |     |    |     |  +--Dicranum_fragilifolium
+            |  |     |     |    |     +--| (96)
+            |  |     |     |    |        +--Orthodicranum_tauricum
+            |  |     |     +----| (80)
+            |  |     |          |              +-------------------Physcomitrium_patens
+            |  |     |          |           +--| (100)
+            |  |     |          |           |  +-------------------Syrrhopodon_banksii
+            |  |     |          |        +--| (76)
+            |  |     |          |        |  |  +--------Dicnemon_calycinum
+            |  |     |          |        |  +--| (77)
+            |  |     |          |        |     +--Mesotus_celatus
+            |  |     |          |     +--| (60)
+            |  |     |          |     |  |        +--Holomitrium_perichaetiale
+            |  |     |          |     |  |     +**| (70)
+            |  |     |          |     |  |     |  |  +--Holomitrium_trichopodum
+            |  |     |          |     |  |     |  +--| (89)
+            |  |     |          |     |  |     |     +--Holomitrium_calycinum
+            |  |     |          |     |  |  +--| (86)
+            |  |     |          |     |  |  |  |  +--Eucamptodontopsis_brittoniae
+            |  |     |          |     |  |  |  +--| (97)
+            |  |     |          |     |  |  |     +--Schliephackea_meteorioides
+            |  |     |          |     |  +--| (90)
+            |  |     |          |     |     |  +--Holomitrium_vaginatum
+            |  |     |          |     |     +--| (100)
+            |  |     |          |     |        +--Holomitrium_borbonicum
+            |  |     |          |  +--| (57)
+            |  |     |          |  |  |        +**Chorisodontium_dicranellatum
+            |  |     |          |  |  |     +--| (100)
+            |  |     |          |  |  |     |  +**Chorisodontium_spegazzinii
+            |  |     |          |  |  |  +--| (86)
+            |  |     |          |  |  |  |  +--Chorisodontium_setaceum
+            |  |     |          |  |  +--| (90)
+            |  |     |          |  |     +--Chorisodontium_magellanicum
+            |  |     |          +--| (71)
+            |  |     |             |              +--Dicranoloma_assimile
+            |  |     |             |           +--| (100)
+            |  |     |             |           |  +--Dicranoloma_braunii
+            |  |     |             |        +--| (76)
+            |  |     |             |        |  |     +--Dicranoloma_havilandii
+            |  |     |             |        |  |  +--| (44)
+            |  |     |             |        |  |  |  +--Dicranoloma_leichhardtii
+            |  |     |             |        |  +--| (67)
+            |  |     |             |        |     +--Dicranoloma_platycaulon
+            |  |     |             |     +--| (54)
+            |  |     |             |     |  |  +---Dicranoloma_brevisetum
+            |  |     |             |     |  +--| (54)
+            |  |     |             |     |     |  +---Dicranoloma_plurisetum
+            |  |     |             |     |     +--| (98)
+            |  |     |             |     |        +--Dicranoloma_reflexum
+            |  |     |             |  +--| (96)
+            |  |     |             |  |  |  +--Dicranoloma_fasciatum
+            |  |     |             |  |  +--| (37)
+            |  |     |             |  |     |  +--Dicranoloma_menziesii
+            |  |     |             |  |     +--| (65)
+            |  |     |             |  |        +---Braunfelsia_dicranoides
+            |  |     |             +--| (89)
+            |  |     |                |  +--Dicranoloma_capillare
+            |  |     |                +--| (100)
+            |  |     |                   +--Dicranoloma_chilense
+            |  |  +--| (67)
+            |  |  |  |     +--Dicranum_drummondii
+            |  |  |  |  +--| (92)
+            |  |  |  |  |  |     +--Dicranum_fuscescens
+            |  |  |  |  |  |  +--| (100)
+            |  |  |  |  |  |  |  +--Dicranum_scottianum
+            |  |  |  |  |  +--| (100)
+            |  |  |  |  |     +--Dicranum_groenlandicum
+            |  |  |  +--| (88)
+            |  |  |     |  +--Dicranum_majus
+            |  |  |     +**| (84)
+            |  |  |        +--Dicranum_polysetum
+            |  +--| (79)
+            |     |  +--Dicranum_dispersum
+            |     +--| (91)
+            |        +--Dicranum_muehlenbeckii
+         +--| (55)
+         |  +--Holomitrium_cylindraceum
+      +--| (63)
+      |  |           +**Dicranoloma_eucamptodontoides
+      |  |        +--| (99)
+      |  |        |  +------Dicranoloma_robustum
+      |  |     +--| (32)
+      |  |     |  |    +**Dicranoloma_cylindrothecium
+      |  |     |  +----| (100)
+      |  |     |       +**Dicranoloma_fragile
+      |  |  +--| (81)
+      |  |  |  +--Parisia_laevipila
+      |  +--| (42)
+      |     |      +--Holomitrium_arboreum
+      |     |  +---| (100)
+      |     |  |   +-----Holomitrium_crispulum
+      |     +--| (56)
+      |        +--Wardia_hygrometrica
+   +--| (98)
+   |  |     +--Dicnemon_semicryptum
+   |  |  +--| (84)
+   |  |  |  |  +--Dicnemon_seriatum
+   |  |  |  +--| (81)
+   |  |  |     +--Hollia_myrmecoa
+   |  +--| (80)
+   |     +---Dicnemon_spathoideum
++--| (98)
+|  |         +**Leucoloma_sprengelianum
+|  |      +--| (100)
+|  |      |  +**Leucoloma_zeyheri
+|  |   +--| (98)
+|  |   |  |  +**Sclerodontium_pallidum
+|  |   |  +--| (100)
+|  |   |     +--Sclerodontium_clavinerve
+|  +---| (100)
+|      |                             +--Leucoloma_cruegerianum
+|      |                          +--| (100)
+|      |                          |  +---Leucoloma_tortellum
+|      |                       +--| (99)
+|      |                       |  +--Leucoloma_schwaneckeanum
+|      |                    +--| (89)
+|      |                    |  +--Leucoloma_molle
+|      |                 +--| (91)
+|      |                 |  +--Leucoloma_procerum
+|      |              +**| (69)
+|      |              |  +--Leucoloma_serrulatum
+|      |           +--| (89)
+|      |           |  +--Leucoloma_triforme
+|      |        +--| (84)
+|      |        |  +--Leucoloma_humbertii
+|      +--------| (100)
+|               +--Leucoloma_rutenbergii
+|
+|         +------------------------------------------------Brachythecium_rutabulum
++---------| (100)
+|         +--Hypnum_cupressiforme
+|
++--------Dicranella_heteromalla
+
+Tree in newick format:
+
+(((((((Chorisodontium_mittenii:0.0006522625,(Chorisodontium_aciphyllum:0.0008288708,Platyneuron_praealtum:0.0000028904)95:0.0000029131)100:0.0025932083,(((((((Dicranum_scoparium:0.0019887115,Dicranum_crassifolium:0.0027891574)97:0.0013051945,(Dicranum_baicalense:0.0052442389,Dicranum_shennongjiaense:0.0015200493)88:0.0000022776)72:0.0003306773,(Dicranum_bonjeanii:0.0017680664,(Dicranum_howellii:0.0040986854,((Dicranum_japonicum:0.0013799888,(Dicranum_leioneuron:0.0004613711,Dicranum_lorifolium:0.0009125198)100:0.0027678086)94:0.0004625011,Dicranum_nipponense:0.0026957001)88:0.0008892244)63:0.0000024250)69:0.0000026068)95:0.0009947512,(((((Dicranum_acutifolium:0.0000010293,Dicranum_septentrionale:0.0046287464)100:0.0009970684,Dicranum_brevifolium:0.0004608945)100:0.0000027454,Dicranum_bardunovii:0.0004365169)100:0.0004484062,Dicranum_crispifolium:0.0050226302)80:0.0004169948,Dicranum_angustum:0.0009288245)66:0.0004259169)56:0.0003348429,(((Orthodicranum_flagellare:0.0040641130,Paraleucobryum_sauteri:0.0267269642)65:0.0010831925,((Dicranum_elongatum:0.0011600394,Orthodicranum_montanum:0.1922243054)62:0.0015798916,Dicranum_ignatovii:0.0013435343)93:0.0111681533)68:0.0010704611,(((((((Paraleucobryum_enerve:0.0027541978,(Dicranum_caesium:0.0016642907,Dicranum_motuoense:0.0135837431)65:0.0013671224)65:0.0000022625,Paraleucobryum_longifolium:0.0052910324)66:0.0006449753,((Dicranum_flexicaule:0.0004062962,Dicranum_hamulosum:0.0044678597)100:0.0028825688,(Dicranum_schljakovii:0.0040891929,Dicranum_spadiceum:0.0017398830)100:0.0136731135)93:0.0025528423)65:0.0000072212,Dicranum_laevidens:0.0034920033)71:0.0002760511,((Dicranum_condensatum:0.0034767440,(Dicranum_ontariense:0.0149610352,Dicranum_undulatum:0.0036232300)77:0.0000027284)77:0.0011557497,Dicranum_spurium:0.0052214674)94:0.0014995241)77:0.0005429899,(((Dicranum_afoninae:0.0009110928,Orthodicranum_mayrii:0.0025358819)100:0.0014633737,(((Dicranum_hakkodense:0.0166224577,(Dicranum_setifolium:0.0000021683,Dicranum_pacificum:0.0000010293)99:0.0057272291)75:0.0020616242,Dicranum_orthophyllum:0.0144836530)63:0.0027096723,(Dicranum_viride:0.0038549690,Orthodicranum_fulvum:0.0106018586)81:0.0042244844)81:0.0013770486)82:0.0004048396,(Dicranum_fragilifolium:0.0019633403,Orthodicranum_tauricum:0.0079225818)96:0.0009200985)78:0.0003483884)77:0.0004234656,(((((Physcomitrium_patens:0.1343490441,Syrrhopodon_banksii:0.1338615375)100:0.0252895355,(Dicnemon_calycinum:0.0638057133,Mesotus_celatus:0.0221730982)77:0.0073998895)76:0.0053099226,(((Holomitrium_perichaetiale:0.0153346710,(Holomitrium_trichopodum:0.0020554391,Holomitrium_calycinum:0.0054344440)89:0.0063380846)70:0.0000022982,(Eucamptodontopsis_brittoniae:0.0040678979,Schliephackea_meteorioides:0.0129913358)97:0.0057142679)86:0.0027692792,(Holomitrium_vaginatum:0.0033488579,Holomitrium_borbonicum:0.0032242588)100:0.0059475830)90:0.0060393900)60:0.0039312566,(((Chorisodontium_dicranellatum:0.0000010293,Chorisodontium_spegazzinii:0.0000021830)100:0.0021281278,Chorisodontium_setaceum:0.0021262269)86:0.0008552693,Chorisodontium_magellanicum:0.0069420911)90:0.0022659906)57:0.0028338546,(((((Dicranoloma_assimile:0.0045786596,Dicranoloma_braunii:0.0031117845)100:0.0066256131,((Dicranoloma_havilandii:0.0050688855,Dicranoloma_leichhardtii:0.0008148921)44:0.0006382290,Dicranoloma_platycaulon:0.0075522390)67:0.0012662627)76:0.0023219203,(Dicranoloma_brevisetum:0.0299875835,(Dicranoloma_plurisetum:0.0309546871,Dicranoloma_reflexum:0.0109624839)98:0.0160844100)54:0.0049791616)54:0.0032873983,(Dicranoloma_fasciatum:0.0167457640,(Dicranoloma_menziesii:0.0217544381,Braunfelsia_dicranoides:0.0269121027)65:0.0024051263)37:0.0033835111)96:0.0130343718,(Dicranoloma_capillare:0.0012690903,Dicranoloma_chilense:0.0127441720)100:0.0114521912)89:0.0203743728)71:0.0007241208)80:0.0354438880)60:0.0001357891)48:0.0006254194,((Dicranum_drummondii:0.0133098728,((Dicranum_fuscescens:0.0008313296,Dicranum_scottianum:0.0042470878)100:0.0029799774,Dicranum_groenlandicum:0.0008427794)100:0.0010086815)92:0.0019151933,(Dicranum_majus:0.0046093334,Dicranum_polysetum:0.0146997512)84:0.0000029563)88:0.0007399123)67:0.0012416595,(Dicranum_dispersum:0.0045254036,Dicranum_muehlenbeckii:0.0057526418)91:0.0025946515)79:0.0031800227)78:0.0025093033,Holomitrium_cylindraceum:0.0163283601)55:0.0025765157,((((Dicranoloma_eucamptodontoides:0.0000028096,Dicranoloma_robustum:0.0494239930)99:0.0071506069,(Dicranoloma_cylindrothecium:0.0000021025,Dicranoloma_fragile:0.0000010293)100:0.0380964381)32:0.0006971352,Parisia_laevipila:0.0105608257)81:0.0060227561,((Holomitrium_arboreum:0.0132414969,Holomitrium_crispulum:0.0407284841)100:0.0259099030,Wardia_hygrometrica:0.0027983586)56:0.0123041136)42:0.0026120473)63:0.0040757183,((Dicnemon_semicryptum:0.0057202133,(Dicnemon_seriatum:0.0050515771,Hollia_myrmecoa:0.0159385181)81:0.0016201439)84:0.0056929131,Dicnemon_spathoideum:0.0267830244)80:0.0179371973)98:0.0124909458,(((Leucoloma_sprengelianum:0.0000021126,Leucoloma_zeyheri:0.0000023670)100:0.0052531550,(Sclerodontium_pallidum:0.0000025655,Sclerodontium_clavinerve:0.0057635154)100:0.0041730363)98:0.0040660559,((((((((Leucoloma_cruegerianum:0.0202837286,Leucoloma_tortellum:0.0317898762)100:0.0081458516,Leucoloma_schwaneckeanum:0.0223551162)99:0.0149388601,Leucoloma_molle:0.0207283068)89:0.0031637323,Leucoloma_procerum:0.0250712354)91:0.0044088942,Leucoloma_serrulatum:0.0085828362)69:0.0001658520,Leucoloma_triforme:0.0080341288)89:0.0082547067,Leucoloma_humbertii:0.0110803176)84:0.0022691742,Leucoloma_rutenbergii:0.0024137093)100:0.0609177918)100:0.0307699218)98:0.0223349143,(Brachythecium_rutabulum:0.3164975543,Hypnum_cupressiforme:0.0173069273)100:0.0696885387,Dicranella_heteromalla:0.0594778359);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -30096.940468
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                  +--Chorisodontium_mittenii
+               +--| (100)
+               |  |  +--Chorisodontium_aciphyllum
+               |  +--| (95)
+               |     +--Platyneuron_praealtum
+            +--| (78)
+            |  |                    +--Dicranum_scoparium
+            |  |                 +--| (97)
+            |  |                 |  +--Dicranum_crassifolium
+            |  |              +--| (72)
+            |  |              |  |  +--Dicranum_baicalense
+            |  |              |  +--| (88)
+            |  |              |     +--Dicranum_shennongjiaense
+            |  |           +--| (95)
+            |  |           |  |  +--Dicranum_bonjeanii
+            |  |           |  +--| (69)
+            |  |           |     |  +--Dicranum_howellii
+            |  |           |     +--| (63)
+            |  |           |        |     +--Dicranum_japonicum
+            |  |           |        |  +--| (94)
+            |  |           |        |  |  |  +--Dicranum_leioneuron
+            |  |           |        |  |  +--| (100)
+            |  |           |        |  |     +--Dicranum_lorifolium
+            |  |           |        +--| (88)
+            |  |           |           +--Dicranum_nipponense
+            |  |        +--| (56)
+            |  |        |  |              +--Dicranum_acutifolium
+            |  |        |  |           +--| (100)
+            |  |        |  |           |  +--Dicranum_septentrionale
+            |  |        |  |        +--| (100)
+            |  |        |  |        |  +--Dicranum_brevifolium
+            |  |        |  |     +--| (100)
+            |  |        |  |     |  +--Dicranum_bardunovii
+            |  |        |  |  +--| (80)
+            |  |        |  |  |  +--Dicranum_crispifolium
+            |  |        |  +--| (66)
+            |  |        |     +--Dicranum_angustum
+            |  |     +--| (48)
+            |  |     |  |        +--Orthodicranum_flagellare
+            |  |     |  |     +--| (65)
+            |  |     |  |     |  +---Paraleucobryum_sauteri
+            |  |     |  |  +--| (68)
+            |  |     |  |  |  |     +--Dicranum_elongatum
+            |  |     |  |  |  |  +--| (62)
+            |  |     |  |  |  |  |  +----------------------------Orthodicranum_montanum
+            |  |     |  |  |  +--| (93)
+            |  |     |  |  |     +--Dicranum_ignatovii
+            |  |     |  +--| (60)
+            |  |     |     |                      +--Paraleucobryum_enerve
+            |  |     |     |                   +--| (65)
+            |  |     |     |                   |  |  +--Dicranum_caesium
+            |  |     |     |                   |  +--| (65)
+            |  |     |     |                   |     +--Dicranum_motuoense
+            |  |     |     |                +--| (66)
+            |  |     |     |                |  +--Paraleucobryum_longifolium
+            |  |     |     |             +--| (65)
+            |  |     |     |             |  |     +--Dicranum_flexicaule
+            |  |     |     |             |  |  +--| (100)
+            |  |     |     |             |  |  |  +--Dicranum_hamulosum
+            |  |     |     |             |  +--| (93)
+            |  |     |     |             |     |  +--Dicranum_schljakovii
+            |  |     |     |             |     +--| (100)
+            |  |     |     |             |        +--Dicranum_spadiceum
+            |  |     |     |          +--| (71)
+            |  |     |     |          |  +--Dicranum_laevidens
+            |  |     |     |       +--| (77)
+            |  |     |     |       |  |     +--Dicranum_condensatum
+            |  |     |     |       |  |  +--| (77)
+            |  |     |     |       |  |  |  |  +--Dicranum_ontariense
+            |  |     |     |       |  |  |  +--| (77)
+            |  |     |     |       |  |  |     +--Dicranum_undulatum
+            |  |     |     |       |  +--| (94)
+            |  |     |     |       |     +--Dicranum_spurium
+            |  |     |     |    +--| (77)
+            |  |     |     |    |  |        +--Dicranum_afoninae
+            |  |     |     |    |  |     +--| (100)
+            |  |     |     |    |  |     |  +--Orthodicranum_mayrii
+            |  |     |     |    |  |  +--| (82)
+            |  |     |     |    |  |  |  |        +--Dicranum_hakkodense
+            |  |     |     |    |  |  |  |     +--| (75)
+            |  |     |     |    |  |  |  |     |  |  +--Dicranum_setifolium
+            |  |     |     |    |  |  |  |     |  +--| (99)
+            |  |     |     |    |  |  |  |     |     +--Dicranum_pacificum
+            |  |     |     |    |  |  |  |  +--| (63)
+            |  |     |     |    |  |  |  |  |  +--Dicranum_orthophyllum
+            |  |     |     |    |  |  |  +--| (81)
+            |  |     |     |    |  |  |     |  +--Dicranum_viride
+            |  |     |     |    |  |  |     +--| (81)
+            |  |     |     |    |  |  |        +--Orthodicranum_fulvum
+            |  |     |     |    |  +--| (78)
+            |  |     |     |    |     |  +--Dicranum_fragilifolium
+            |  |     |     |    |     +--| (96)
+            |  |     |     |    |        +--Orthodicranum_tauricum
+            |  |     |     +----| (80)
+            |  |     |          |              +-------------------Physcomitrium_patens
+            |  |     |          |           +--| (100)
+            |  |     |          |           |  +-------------------Syrrhopodon_banksii
+            |  |     |          |        +--| (76)
+            |  |     |          |        |  |  +--------Dicnemon_calycinum
+            |  |     |          |        |  +--| (77)
+            |  |     |          |        |     +--Mesotus_celatus
+            |  |     |          |     +--| (60)
+            |  |     |          |     |  |        +--Holomitrium_perichaetiale
+            |  |     |          |     |  |     +--| (70)
+            |  |     |          |     |  |     |  |  +--Holomitrium_trichopodum
+            |  |     |          |     |  |     |  +--| (89)
+            |  |     |          |     |  |     |     +--Holomitrium_calycinum
+            |  |     |          |     |  |  +--| (86)
+            |  |     |          |     |  |  |  |  +--Eucamptodontopsis_brittoniae
+            |  |     |          |     |  |  |  +--| (97)
+            |  |     |          |     |  |  |     +--Schliephackea_meteorioides
+            |  |     |          |     |  +--| (90)
+            |  |     |          |     |     |  +--Holomitrium_vaginatum
+            |  |     |          |     |     +--| (100)
+            |  |     |          |     |        +--Holomitrium_borbonicum
+            |  |     |          |  +--| (57)
+            |  |     |          |  |  |        +--Chorisodontium_dicranellatum
+            |  |     |          |  |  |     +--| (100)
+            |  |     |          |  |  |     |  +--Chorisodontium_spegazzinii
+            |  |     |          |  |  |  +--| (86)
+            |  |     |          |  |  |  |  +--Chorisodontium_setaceum
+            |  |     |          |  |  +--| (90)
+            |  |     |          |  |     +--Chorisodontium_magellanicum
+            |  |     |          +--| (71)
+            |  |     |             |                 +--Dicranoloma_assimile
+            |  |     |             |              +--| (100)
+            |  |     |             |              |  +--Dicranoloma_braunii
+            |  |     |             |           +--| (76)
+            |  |     |             |           |  |     +--Dicranoloma_havilandii
+            |  |     |             |           |  |  +--| (44)
+            |  |     |             |           |  |  |  +--Dicranoloma_leichhardtii
+            |  |     |             |           |  +--| (67)
+            |  |     |             |           |     +--Dicranoloma_platycaulon
+            |  |     |             |        +--| (54)
+            |  |     |             |        |  |  +---Dicranoloma_brevisetum
+            |  |     |             |        |  +--| (54)
+            |  |     |             |        |     |  +---Dicranoloma_plurisetum
+            |  |     |             |        |     +--| (98)
+            |  |     |             |        |        +--Dicranoloma_reflexum
+            |  |     |             |     +--| (41)
+            |  |     |             |     |  +--Dicranoloma_fasciatum
+            |  |     |             |  +--| (96)
+            |  |     |             |  |  |  +--Dicranoloma_menziesii
+            |  |     |             |  |  +--| (65)
+            |  |     |             |  |     +---Braunfelsia_dicranoides
+            |  |     |             +--| (89)
+            |  |     |                |  +--Dicranoloma_capillare
+            |  |     |                +--| (100)
+            |  |     |                   +--Dicranoloma_chilense
+            |  |  +--| (67)
+            |  |  |  |     +--Dicranum_drummondii
+            |  |  |  |  +--| (92)
+            |  |  |  |  |  |     +--Dicranum_fuscescens
+            |  |  |  |  |  |  +--| (100)
+            |  |  |  |  |  |  |  +--Dicranum_scottianum
+            |  |  |  |  |  +--| (100)
+            |  |  |  |  |     +--Dicranum_groenlandicum
+            |  |  |  +--| (88)
+            |  |  |     |  +--Dicranum_majus
+            |  |  |     +--| (84)
+            |  |  |        +--Dicranum_polysetum
+            |  +--| (79)
+            |     |  +--Dicranum_dispersum
+            |     +--| (91)
+            |        +--Dicranum_muehlenbeckii
+         +--| (55)
+         |  +--Holomitrium_cylindraceum
+      +--| (63)
+      |  |           +--Dicranoloma_eucamptodontoides
+      |  |        +--| (99)
+      |  |        |  +------Dicranoloma_robustum
+      |  |     +--| (66)
+      |  |     |  +--Parisia_laevipila
+      |  |  +--| (81)
+      |  |  |  |    +--Dicranoloma_cylindrothecium
+      |  |  |  +----| (100)
+      |  |  |       +--Dicranoloma_fragile
+      |  +--| (42)
+      |     |      +--Holomitrium_arboreum
+      |     |  +---| (100)
+      |     |  |   +-----Holomitrium_crispulum
+      |     +--| (56)
+      |        +--Wardia_hygrometrica
+   +--| (98)
+   |  |     +--Dicnemon_semicryptum
+   |  |  +--| (84)
+   |  |  |  |  +--Dicnemon_seriatum
+   |  |  |  +--| (81)
+   |  |  |     +--Hollia_myrmecoa
+   |  +--| (80)
+   |     +---Dicnemon_spathoideum
++--| (98)
+|  |         +--Leucoloma_sprengelianum
+|  |      +--| (100)
+|  |      |  +--Leucoloma_zeyheri
+|  |   +--| (98)
+|  |   |  |  +--Sclerodontium_pallidum
+|  |   |  +--| (100)
+|  |   |     +--Sclerodontium_clavinerve
+|  +---| (100)
+|      |                             +--Leucoloma_cruegerianum
+|      |                          +--| (100)
+|      |                          |  +---Leucoloma_tortellum
+|      |                       +--| (99)
+|      |                       |  +--Leucoloma_schwaneckeanum
+|      |                    +--| (89)
+|      |                    |  +--Leucoloma_molle
+|      |                 +--| (91)
+|      |                 |  +--Leucoloma_procerum
+|      |              +--| (69)
+|      |              |  +--Leucoloma_serrulatum
+|      |           +--| (89)
+|      |           |  +--Leucoloma_triforme
+|      |        +--| (84)
+|      |        |  +--Leucoloma_humbertii
+|      +--------| (100)
+|               +--Leucoloma_rutenbergii
+|
+|         +------------------------------------------------Brachythecium_rutabulum
++---------| (100)
+|         +--Hypnum_cupressiforme
+|
++--------Dicranella_heteromalla
+
+
+Consensus tree in newick format: 
+
+(((((((Chorisodontium_mittenii:0.0006553328,(Chorisodontium_aciphyllum:0.0008270406,Platyneuron_praealtum:0.0000029487)95:0.0000024173)100:0.0026021596,(((((((Dicranum_scoparium:0.0019896795,Dicranum_crassifolium:0.0027926347)97:0.0013059836,(Dicranum_baicalense:0.0052476064,Dicranum_shennongjiaense:0.0015216523)88:0.0000022411)72:0.0003314901,(Dicranum_bonjeanii:0.0017699922,(Dicranum_howellii:0.0041021368,((Dicranum_japonicum:0.0013811130,(Dicranum_leioneuron:0.0004619971,Dicranum_lorifolium:0.0009142616)100:0.0027708684)94:0.0004635105,Dicranum_nipponense:0.0026989516)88:0.0008908078)63:0.0000022408)69:0.0000022408)95:0.0009948074,(((((Dicranum_acutifolium:0.0000022408,Dicranum_septentrionale:0.0046319398)100:0.0009986194,Dicranum_brevifolium:0.0004619036)100:0.0000022408,Dicranum_bardunovii:0.0004383504)100:0.0004493324,Dicranum_crispifolium:0.0050269601)80:0.0004174202,Dicranum_angustum:0.0009307220)66:0.0004270993)56:0.0003360295,(((Orthodicranum_flagellare:0.0040641303,Paraleucobryum_sauteri:0.0267367713)65:0.0010848171,((Dicranum_elongatum:0.0011938911,Orthodicranum_montanum:0.1924081161)62:0.0014915807,Dicranum_ignatovii:0.0013462881)93:0.0111625987)68:0.0010732150,(((((((Paraleucobryum_enerve:0.0027542284,(Dicranum_caesium:0.0016661698,Dicranum_motuoense:0.0135908790)65:0.0013677943)65:0.0000022257,Paraleucobryum_longifolium:0.0052951433)66:0.0006445057,((Dicranum_flexicaule:0.0004063910,Dicranum_hamulosum:0.0044704298)100:0.0028864616,(Dicranum_schljakovii:0.0040913314,Dicranum_spadiceum:0.0017421380)100:0.0136798297)93:0.0025508632)65:0.0002803762,Dicranum_laevidens:0.0034957377)71:0.0000028335,((Dicranum_condensatum:0.0034788028,(Dicranum_ontariense:0.0149627763,Dicranum_undulatum:0.0036251989)77:0.0000023569)77:0.0011552561,Dicranum_spurium:0.0052232980)94:0.0015025592)77:0.0005442742,(((Dicranum_afoninae:0.0009116561,Orthodicranum_mayrii:0.0025381803)100:0.0014648643,(((Dicranum_hakkodense:0.0166340911,(Dicranum_setifolium:0.0000028203,Dicranum_pacificum:0.0000022862)99:0.0057301871)75:0.0020626942,Dicranum_orthophyllum:0.0144944259)63:0.0027118571,(Dicranum_viride:0.0038600335,Orthodicranum_fulvum:0.0106083429)81:0.0042256170)81:0.0013768875)82:0.0004054800,(Dicranum_fragilifolium:0.0019663537,Orthodicranum_tauricum:0.0079285119)96:0.0009211121)78:0.0003474098)77:0.0004243496,(((((Physcomitrium_patens:0.1343326079,Syrrhopodon_banksii:0.1338365045)100:0.0253462158,(Dicnemon_calycinum:0.0638314161,Mesotus_celatus:0.0221883321)77:0.0074052183)76:0.0053083720,(((Holomitrium_perichaetiale:0.0153461497,(Holomitrium_trichopodum:0.0024551382,Holomitrium_calycinum:0.0055612842)89:0.0059413496)70:0.0000026123,(Eucamptodontopsis_brittoniae:0.0040725049,Schliephackea_meteorioides:0.0130197613)97:0.0057199970)86:0.0027710608,(Holomitrium_vaginatum:0.0033523807,Holomitrium_borbonicum:0.0032267120)100:0.0059506839)90:0.0060412007)60:0.0039319465,(((Chorisodontium_dicranellatum:0.0000021591,Chorisodontium_spegazzinii:0.0000024390)100:0.0021340295,Chorisodontium_setaceum:0.0021295611)86:0.0008497483,Chorisodontium_magellanicum:0.0069454645)90:0.0022697720)57:0.0028342525,((((((Dicranoloma_assimile:0.0045768855,Dicranoloma_braunii:0.0031157735)100:0.0066206074,((Dicranoloma_havilandii:0.0050600888,Dicranoloma_leichhardtii:0.0008237780)44:0.0006388217,Dicranoloma_platycaulon:0.0075453423)67:0.0012900089)76:0.0023754805,(Dicranoloma_brevisetum:0.0301271069,(Dicranoloma_plurisetum:0.0311022872,Dicranoloma_reflexum:0.0109876369)98:0.0158895214)54:0.0050020733)54:0.0029959354,Dicranoloma_fasciatum:0.0193836447)41:0.0011106280,(Dicranoloma_menziesii:0.0215285589,Braunfelsia_dicranoides:0.0268838136)65:0.0054122867)96:0.0129648530,(Dicranoloma_capillare:0.0012705227,Dicranoloma_chilense:0.0127496934)100:0.0114634275)89:0.0204767406)71:0.0007271634)80:0.0354597346)60:0.0001353034)48:0.0006259346,((Dicranum_drummondii:0.0133197584,((Dicranum_fuscescens:0.0008319494,Dicranum_scottianum:0.0042492886)100:0.0029804962,Dicranum_groenlandicum:0.0008428501)100:0.0010143408)92:0.0019127128,(Dicranum_majus:0.0046123212,Dicranum_polysetum:0.0147096439)84:0.0000020395)88:0.0007406819)67:0.0012402427,(Dicranum_dispersum:0.0045290527,Dicranum_muehlenbeckii:0.0057540219)91:0.0025989863)79:0.0031762151)78:0.0025268135,Holomitrium_cylindraceum:0.0163308711)55:0.0025572783,((((Dicranoloma_eucamptodontoides:0.0000025180,Dicranoloma_robustum:0.0487471284)99:0.0075772881,Parisia_laevipila:0.0102549464)66:0.0006937161,(Dicranoloma_cylindrothecium:0.0000022449,Dicranoloma_fragile:0.0000024371)100:0.0385143048)81:0.0059569270,((Holomitrium_arboreum:0.0132887422,Holomitrium_crispulum:0.0407016041)100:0.0259196937,Wardia_hygrometrica:0.0028758106)56:0.0122923423)42:0.0025515744)63:0.0041086134,((Dicnemon_semicryptum:0.0057202404,(Dicnemon_seriatum:0.0050517179,Hollia_myrmecoa:0.0159417846)81:0.0016199281)84:0.0057253568,Dicnemon_spathoideum:0.0268300860)80:0.0179022512)98:0.0124943808,(((Leucoloma_sprengelianum:0.0000025945,Leucoloma_zeyheri:0.0000022862)100:0.0052543731,(Sclerodontium_pallidum:0.0000029929,Sclerodontium_clavinerve:0.0057672156)100:0.0041764224)98:0.0040715543,((((((((Leucoloma_cruegerianum:0.0202822502,Leucoloma_tortellum:0.0318039205)100:0.0081247310,Leucoloma_schwaneckeanum:0.0223522040)99:0.0149913841,Leucoloma_molle:0.0207661340)89:0.0031004792,Leucoloma_procerum:0.0250559701)91:0.0044297057,Leucoloma_serrulatum:0.0085784196)69:0.0001687643,Leucoloma_triforme:0.0080297421)89:0.0082632057,Leucoloma_humbertii:0.0110818127)84:0.0022702004,Leucoloma_rutenbergii:0.0024145491)100:0.0609432400)100:0.0307385285)98:0.0223303339,(Brachythecium_rutabulum:0.3165913282,Hypnum_cupressiforme:0.0173284711)100:0.0697140871,Dicranella_heteromalla:0.0594944932);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 18:16:24 2026
+Total CPU time used: 242.771329 seconds (0h:4m:2s)
+Total wall-clock time used: 247.7078419 seconds (0h:4m:7s)
+

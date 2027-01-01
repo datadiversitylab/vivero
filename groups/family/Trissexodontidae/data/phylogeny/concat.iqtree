@@ -1,0 +1,263 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 28 taxa with 3 partitions and 1934 total sites (5.79295% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	24	401	279	210	69	69	16S.fasta
+   2	DNA	27	453	223	153	208	208	COI.fasta
+   3	DNA	27	1080	582	319	423	423	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TVM+F+R3:16S.fasta,K3Pu+F+I+G4:COI.fasta,TN+I+R2:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TVM+F+R3          -5037.165   10098.330 + 3.04e-314   10099.134 + 3.23e-314   10146.257 + 1.48e-323
+   2  K3Pu+F+I+G4       -4723.582    9463.164 + 3.04e-314    9463.488 + 3.23e-314    9496.091 + 1.48e-323
+   3  TN+I+R2           -5468.769   10949.539 + 3.04e-314   10949.617 + 3.23e-314   10979.447 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TVM+F+R3       1.2354  TVM{2.53133,7.57081,5.75115,1.09339}+F{0.337965,0.137902,0.185743,0.33839}+R3{0.536616,0.0314929,0.263006,1.29101,0.200378,3.21172}
+   2  K3Pu+F+I+G4    2.9110  K3Pu{14.1719,3.38058}+F{0.248171,0.174842,0.226472,0.350515}+I{0.235848}+G4{0.163206}
+   3  TN+F+I+R2      0.1110  TN{1.20085,2.08261}+F{0.200324,0.282678,0.309239,0.207759}+I{0.0348093}+R2{0.936313,0.846039,0.0288777,7.19733}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -15204.3942 (s.e. 346.6624)
+Unconstrained log-likelihood (without tree): -10234.2651
+Number of free parameters (#branches + #model parameters): 81
+Akaike information criterion (AIC) score: 30570.7883
+Corrected Akaike information criterion (AICc) score: 30577.9611
+Bayesian information criterion (BIC) score: 31021.7433
+
+Marginal log-likelihood of the tree: -16113.9413
+Marginal Akaike information criterion (mAIC) score: 32389.8826
+
+Total tree length (sum of branch lengths): 39.5367
+Sum of internal branch lengths: 5.4385 (13.7556% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0005) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+WARNING: 2 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon 'Mytilus_galloprovincialis' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                        +--Caracollina_lenticula
+                     +--| (95)
+                     |  |     +--Gasullia_cobosi
+                     |  |  +--| (95)
+                     |  |  |  |     +--Gasullia_gasulli
+                     |  |  |  |  +--| (47)
+                     |  |  |  |  |  +--Gasullia_zapateri
+                     |  |  |  +--| (100)
+                     |  |  |     +--Gasullia_riffensis
+                     |  +--| (99)
+                     |     +--Gasulliella_simplicula
+                  +--| (81)
+                  |  +--Gittenbergeria_turriplana
+               +--| (87)
+               |  |           +--Mastigophallus_rangianus
+               |  |        +--| (92)
+               |  |        |  +--Trissexodon_constrictus
+               |  |     +--| (75)
+               |  |     |  |               +--Suboestophora_hispanica
+               |  |     |  |            +--| (77)
+               |  |     |  |            |  +--Oestophora_barrelsi
+               |  |     |  +------------| (100)
+               |  |     |               +------------------------------Notoacmea_elongata
+               |  |  +--| (93)
+               |  |  |  |     +--Suboestophora_boscae
+               |  |  |  |  +--| (95)
+               |  |  |  |  |  +--Suboestophora_jeresae
+               |  |  |  +--| (99)
+               |  |  |     +--Suboestophora_tarraconensis
+               |  +--| (98)
+               |     +--Oestophorella_buvinieri
+            +--| (62)
+            |  |  +--Oestophora_barbula
+            |  +--| (89)
+            |     +--Oestophora_barbella
+         +--| (67)
+         |  |     +--Oestophora_silvae
+         |  |  +--| (40)
+         |  |  |  +-----Aplysia_punctata
+         |  +--| (39)
+         |     +--Oestophora_lusitanica
+      +--| (57)
+      |  |  +--Oestophora_ebria
+      |  +--| (47)
+      |     +--Oestophora_mariae
+   +--| (89)
+   |  |  +--Oestophora_calpeana
+   |  +--| (97)
+   |     +--Oestophora_prietoi
++**| (28)
+|  +--Oestophora_tarnieri
+|
++**Oestophora_ortizi
+|
++-----------------------------------------------------------Mytilus_galloprovincialis
+
+Tree in newick format:
+
+(((((((((Caracollina_lenticula:0.1363717248,((Gasullia_cobosi:0.1605553214,((Gasullia_gasulli:0.1019108484,Gasullia_zapateri:0.0385474018)47:0.0107836168,Gasullia_riffensis:0.0413752429)100:0.0732667658)95:0.0246865054,Gasulliella_simplicula:0.0850011165)99:0.0340904963)95:0.0347759498,Gittenbergeria_turriplana:0.2818868651)81:0.0061907672,((((Mastigophallus_rangianus:0.0804077610,Trissexodon_constrictus:0.2214071264)92:0.0499179359,((Suboestophora_hispanica:0.2584119984,Oestophora_barrelsi:0.5517807564)77:0.5734608850,Notoacmea_elongata:10.0301528898)100:4.1853870460)75:0.0144768329,((Suboestophora_boscae:0.0049628871,Suboestophora_jeresae:0.0011654000)95:0.0084970409,Suboestophora_tarraconensis:0.0136610645)99:0.0858345143)93:0.0299173289,Oestophorella_buvinieri:0.1321877808)98:0.0652119846)87:0.0675892143,(Oestophora_barbula:0.1286302804,Oestophora_barbella:0.0978706283)89:0.0188737809)62:0.0205858764,((Oestophora_silvae:0.0980528453,Aplysia_punctata:1.9714788373)40:0.0009298437,Oestophora_lusitanica:0.1878008303)39:0.0277666046)67:0.0224296001,(Oestophora_ebria:0.0395566510,Oestophora_mariae:0.0645265456)47:0.0086862887)57:0.0105917979,(Oestophora_calpeana:0.0225685785,Oestophora_prietoi:0.0505351574)97:0.0169326976)89:0.0475299835,Oestophora_tarnieri:0.0020195170)28:0.0000913601,Oestophora_ortizi:0.0000020350,Mytilus_galloprovincialis:19.2953465452);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -15232.278992
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                     +--Caracollina_lenticula
+                  +--| (95)
+                  |  |     +--Gasullia_cobosi
+                  |  |  +--| (95)
+                  |  |  |  |     +--Gasullia_gasulli
+                  |  |  |  |  +--| (47)
+                  |  |  |  |  |  +--Gasullia_zapateri
+                  |  |  |  +--| (100)
+                  |  |  |     +--Gasullia_riffensis
+                  |  +--| (99)
+                  |     +--Gasulliella_simplicula
+               +--| (81)
+               |  +--Gittenbergeria_turriplana
+            +--| (87)
+            |  |           +--Mastigophallus_rangianus
+            |  |        +--| (92)
+            |  |        |  +--Trissexodon_constrictus
+            |  |     +--| (75)
+            |  |     |  |                   +--Suboestophora_hispanica
+            |  |     |  |                +--| (77)
+            |  |     |  |                |  +--Oestophora_barrelsi
+            |  |     |  +----------------| (100)
+            |  |     |                   +----------------------------------------Notoacmea_elongata
+            |  |  +--| (93)
+            |  |  |  |     +--Suboestophora_boscae
+            |  |  |  |  +--| (95)
+            |  |  |  |  |  +--Suboestophora_jeresae
+            |  |  |  +--| (99)
+            |  |  |     +--Suboestophora_tarraconensis
+            |  +--| (98)
+            |     +--Oestophorella_buvinieri
+         +--| (62)
+         |  |  +--Oestophora_barbula
+         |  +--| (89)
+         |     +--Oestophora_barbella
+      +--| (67)
+      |  |     +--Oestophora_silvae
+      |  |  +--| (40)
+      |  |  |  +-------Aplysia_punctata
+      |  +--| (39)
+      |     +--Oestophora_lusitanica
+   +--| (57)
+   |  |  +--Oestophora_ebria
+   |  +--| (47)
+   |     +--Oestophora_mariae
++--| (89)
+|  |  +--Oestophora_calpeana
+|  +--| (97)
+|     +--Oestophora_prietoi
+|
+|  +--Oestophora_ortizi
++--| (37)
+|  +--Oestophora_tarnieri
+|
++----------------------------------------Mytilus_galloprovincialis
+
+
+Consensus tree in newick format: 
+
+((((((((Caracollina_lenticula:0.1343886117,((Gasullia_cobosi:0.1639055062,((Gasullia_gasulli:0.1006234687,Gasullia_zapateri:0.0373866039)47:0.0133127349,Gasullia_riffensis:0.0397766661)100:0.0714681860)95:0.0235623763,Gasulliella_simplicula:0.0803927011)99:0.0333189407)95:0.0370949070,Gittenbergeria_turriplana:0.2834075463)81:0.0050947822,((((Mastigophallus_rangianus:0.0800969828,Trissexodon_constrictus:0.2228443023)92:0.0425368490,((Suboestophora_hispanica:0.2707529743,Oestophora_barrelsi:0.5426291620)77:0.5966710013,Notoacmea_elongata:9.9999987515)100:4.0980541364)75:0.0182170374,((Suboestophora_boscae:0.0049257927,Suboestophora_jeresae:0.0011639591)95:0.0081443215,Suboestophora_tarraconensis:0.0134892020)99:0.0875922023)93:0.0280587859,Oestophorella_buvinieri:0.1318353758)98:0.0675911185)87:0.0652451650,(Oestophora_barbula:0.1251997507,Oestophora_barbella:0.0935251906)89:0.0194041375)62:0.0201985841,((Oestophora_silvae:0.0939645607,Aplysia_punctata:1.9417620508)40:0.0044664736,Oestophora_lusitanica:0.1846783992)39:0.0264980199)67:0.0221522449,(Oestophora_ebria:0.0388595761,Oestophora_mariae:0.0635698154)47:0.0097065945)57:0.0100640208,(Oestophora_calpeana:0.0218958027,Oestophora_prietoi:0.0493642005)97:0.0172260971)89:0.0463242987,(Oestophora_ortizi:0.0000025217,Oestophora_tarnieri:0.0020352005)37:0.0000028975,Mytilus_galloprovincialis:9.9999984106);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 01:35:36 2027
+Total CPU time used: 113.481607 seconds (0h:1m:53s)
+Total wall-clock time used: 115.50475 seconds (0h:1m:55s)
+

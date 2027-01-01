@@ -1,0 +1,207 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 15 taxa with 3 partitions and 2845 total sites (15.836% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	10	1010	74	24	945	945	28S.fasta
+   2	DNA	15	1408	287	155	1098	1098	RBCL.fasta
+   3	DNA	11	427	111	61	319	319	RPS4.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TN+F+I:28S.fasta,TN+F+G4:RBCL.fasta,HKY+F+G4:RPS4.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TN+F+I            -1951.708    3917.417 + 3.04e-314    3917.529 + 3.23e-314    3951.841 + 1.48e-323
+   2  TN+F+G4           -4783.569    9581.139 + 3.04e-314    9581.219 + 3.23e-314    9617.888 + 1.48e-323
+   3  HKY+F+G4          -1583.518    3179.036 + 3.04e-314    3179.236 + 3.23e-314    3203.377 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TN+F+I         0.2865  TN{2.94483,15.3107}+F{0.236765,0.239124,0.328074,0.196037}+I{0.870595}
+   2  TN+F+G4        1.2496  TN{4.77114,11.1041}+F{0.290203,0.164404,0.226798,0.318595}+G4{0.144229}
+   3  HKY+F+G4       1.8646  HKY{7.31635}+F{0.273125,0.1769,0.203422,0.346554}+G4{0.149747}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -8314.1595 (s.e. 180.8727)
+Unconstrained log-likelihood (without tree): -8270.3579
+Number of free parameters (#branches + #model parameters): 46
+Akaike information criterion (AIC) score: 16720.3191
+Corrected Akaike information criterion (AICc) score: 16721.8644
+Bayesian information criterion (BIC) score: 16994.1717
+
+Marginal log-likelihood of the tree: -9482.2896
+Marginal Akaike information criterion (mAIC) score: 19056.5791
+
+Total tree length (sum of branch lengths): 0.4271
+Sum of internal branch lengths: 0.0581 (13.5928% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Marsupella_aquatica' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                        +----------------------Eotrichocolea_polyacantha
+                     +--| (78)
+                     |  |                  +----Trichocolea_tomentella
+                     |  |               +--| (97)
+                     |  |               |  +--Trichocolea_japonica
+                     |  |         +-----| (100)
+                     |  |         |     +--------Trichocolea_pluma
+                     |  |      +--| (72)
+                     |  |      |  +------Trichocolea_mollissima
+                     |  +------| (98)
+                     |         +--Trichocolea_rigida
+                  +--| (41)
+                  |  +-------------------Leiomitra_lanata
+           +------| (91)
+           |      +-----------------Leiomitra_tomentosa
+     +-----| (69)
+     |     +-----------------------------------------------Blepharostoma_trichophyllum
++----| (47)
+|    |           +-------------------Pedinophyllum_interruptum
+|    |     +-----| (89)
+|    |     |     +------------------------------Lophocolea_heterophylla
+|    |  +--| (39)
+|    |  |  +--------------------------------------Archeophylla_schusteri
+|    +--| (19)
+|       +--------------------Triandrophyllum_subtrifidum
+|
++-------------------------------------Lepidozia_ulothrix
+|
++-----------------------------------Marsupella_aquatica
+
+Tree in newick format:
+
+((((((Eotrichocolea_polyacantha:0.0263037049,((((Trichocolea_tomentella:0.0064136517,Trichocolea_japonica:0.0042003319)97:0.0044364201,Trichocolea_pluma:0.0107461449)100:0.0078567018,Trichocolea_mollissima:0.0089794562)72:0.0004339887,Trichocolea_rigida:0.0031811925)98:0.0083145408)78:0.0031069358,Leiomitra_lanata:0.0229820193)41:0.0006739345,Leiomitra_tomentosa:0.0205777047)91:0.0081081879,Blepharostoma_trichophyllum:0.0541772623)69:0.0070408506,(((Pedinophyllum_interruptum:0.0227793225,Lophocolea_heterophylla:0.0356981692)89:0.0075702744,Archeophylla_schusteri:0.0448368104)39:0.0036663998,Triandrophyllum_subtrifidum:0.0239555301)19:0.0007191004)47:0.0061299914,Lepidozia_ulothrix:0.0431131987,Marsupella_aquatica:0.0411173527);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -8314.465806
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                     +----------------------Eotrichocolea_polyacantha
+                  +--| (78)
+                  |  |                   +----Trichocolea_tomentella
+                  |  |                +--| (97)
+                  |  |                |  +--Trichocolea_japonica
+                  |  |         +------| (100)
+                  |  |         |      +--------Trichocolea_pluma
+                  |  |      +--| (72)
+                  |  |      |  +-------Trichocolea_mollissima
+                  |  +------| (98)
+                  |         +--Trichocolea_rigida
+           +------| (91)
+           |      |  +------------------Leiomitra_lanata
+           |      +--| (42)
+           |         +----------------Leiomitra_tomentosa
+     +-----| (69)
+     |     +-----------------------------------------------Blepharostoma_trichophyllum
++----| (47)
+|    |           +-------------------Pedinophyllum_interruptum
+|    |     +-----| (89)
+|    |     |     +------------------------------Lophocolea_heterophylla
+|    |  +--| (39)
+|    |  |  +---------------------------------------Archeophylla_schusteri
+|    +--| (19)
+|       +--------------------Triandrophyllum_subtrifidum
+|
++-------------------------------------Lepidozia_ulothrix
+|
++-----------------------------------Marsupella_aquatica
+
+
+Consensus tree in newick format: 
+
+(((((Eotrichocolea_polyacantha:0.0260606337,((((Trichocolea_tomentella:0.0064334260,Trichocolea_japonica:0.0041953103)97:0.0044545728,Trichocolea_pluma:0.0107336166)100:0.0078718541,Trichocolea_mollissima:0.0089818817)72:0.0004347592,Trichocolea_rigida:0.0031705213)98:0.0082053116)78:0.0030504931,(Leiomitra_lanata:0.0216207507,Leiomitra_tomentosa:0.0195516095)42:0.0021696850)91:0.0081568689,Blepharostoma_trichophyllum:0.0542550190)69:0.0068729843,(((Pedinophyllum_interruptum:0.0226997504,Lophocolea_heterophylla:0.0356359757)89:0.0074151435,Archeophylla_schusteri:0.0449405424)39:0.0036733092,Triandrophyllum_subtrifidum:0.0241159113)19:0.0006782223)47:0.0060767881,Lepidozia_ulothrix:0.0431344411,Marsupella_aquatica:0.0409723040);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 01:33:16 2027
+Total CPU time used: 5.475943 seconds (0h:0m:5s)
+Total wall-clock time used: 5.638991117 seconds (0h:0m:5s)
+

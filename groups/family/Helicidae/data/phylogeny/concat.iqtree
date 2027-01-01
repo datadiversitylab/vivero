@@ -1,0 +1,1024 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 217 taxa with 5 partitions and 3870 total sites (34.6689% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	144	407	358	249	59	59	16S.fasta
+   2	DNA	213	1429	839	557	670	670	COI.fasta
+   3	DNA	45	361	254	219	111	111	CYTB.fasta
+   4	DNA	68	348	142	91	231	231	H3.fasta
+   5	DNA	110	1325	609	360	724	724	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TVM+F+R5:16S.fasta,K3Pu+F+R5:COI.fasta,TN+F+I+R4:CYTB.fasta,TPM2+I+G4:H3.fasta,TIM3+F+R3:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TVM+F+R5         -19477.413   38986.826 + 3.02e-314   38988.221 + 3.23e-314   39050.967 + 1.48e-323
+   2  K3Pu+F+R5        -43441.884   86911.768 + 3.02e-314   86912.065 + 3.23e-314   86985.474 + 1.48e-323
+   3  TN+F+I+R4         -8906.063   17838.125 + 3.02e-314   17839.174 + 3.23e-314   17888.681 + 1.48e-323
+   4  TPM2+I+G4         -2287.343    4584.686 + 3.02e-314    4584.861 + 3.23e-314    4603.947 + 1.48e-323
+   5  TIM3+F+R3        -10130.424   20282.848 + 3.02e-314   20283.049 + 3.23e-314   20339.929 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TVM+F+R5       1.2383  TVM{1.71221,4.91724,2.24322,0.481183}+F{0.331947,0.146497,0.201929,0.319627}+R5{0.465505,0.0393078,0.163291,0.399627,0.152307,1.18532,0.149439,2.76786,0.0694587,4.64001}
+   2  K3Pu+F+R5      1.5759  K3Pu{10.3875,2.23403}+F{0.239314,0.15444,0.204732,0.401514}+R5{0.632143,0.0534356,0.0576169,0.512832,0.0863079,1.36258,0.0960328,2.28653,0.127899,4.6872}
+   3  TN+F+I+R4      2.5088  TN{4.41505,5.80386}+F{0.254914,0.190053,0.171739,0.383293}+I{0.24825}+R4{0.184948,0.0496183,0.164689,0.438333,0.251101,1.34973,0.151012,3.83887}
+   4  TPM2+I+G4      0.1000  TPM2{1.79553,4.19368}+FQ+I{0.474188}+G4{0.52761}
+   5  TIM3+F+R3      0.1310  TIM3{0.68968,1.49934,2.1009}+F{0.202918,0.270969,0.30195,0.224163}+R3{0.516869,0.147996,0.397947,1.30344,0.0851844,4.7521}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -83929.3158 (s.e. 2579.3164)
+Unconstrained log-likelihood (without tree): -20946.2252
+Number of free parameters (#branches + #model parameters): 489
+Akaike information criterion (AIC) score: 168836.6315
+Corrected Akaike information criterion (AICc) score: 168978.4126
+Bayesian information criterion (BIC) score: 171898.2653
+
+Marginal log-likelihood of the tree: -87919.2234
+Marginal Akaike information criterion (mAIC) score: 176816.4469
+
+Total tree length (sum of branch lengths): 26.9304
+Sum of internal branch lengths: 8.2498 (30.6338% of tree length)
+
+WARNING: 3 near-zero internal branches (<0.0003) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Mytilus_edulis' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                                                                 +--Allognathus_graellsianus
+                                                                              +--| (100)
+                                                                              |  +--Iberellus_minoricensis
+                                                                           +--| (100)
+                                                                           |  +--Iberellus_balearicus
+                                                                        +--| (95)
+                                                                        |  |  +--Idiomela_subplicata
+                                                                        |  +--| (100)
+                                                                        |     +--Lampadia_webbiana
+                                                                     +--| (100)
+                                                                     |  |                    +--Hemicycla_bethencourtiana
+                                                                     |  |                 +--| (100)
+                                                                     |  |                 |  +--Hemicycla_plicaria
+                                                                     |  |              +--| (100)
+                                                                     |  |              |  +--Hemicycla_modesta
+                                                                     |  |           +--| (100)
+                                                                     |  |           |  |     +--Hemicycla_consobrina
+                                                                     |  |           |  |  +--| (100)
+                                                                     |  |           |  |  |  +--Hemicycla_fulgida
+                                                                     |  |           |  +--| (100)
+                                                                     |  |           |     +--Hemicycla_melchori
+                                                                     |  |        +--| (55)
+                                                                     |  |        |  +--Hemicycla_glasiana
+                                                                     |  |     +--| (98)
+                                                                     |  |     |  |              +--Hemicycla_bidentalis
+                                                                     |  |     |  |           +--| (100)
+                                                                     |  |     |  |           |  +**Hemicycla_pouchet
+                                                                     |  |     |  |        +--| (100)
+                                                                     |  |     |  |        |  +--Hemicycla_eurythyra
+                                                                     |  |     |  |     +--| (99)
+                                                                     |  |     |  |     |  |  +--Hemicycla_incisogranulata
+                                                                     |  |     |  |     |  +--| (100)
+                                                                     |  |     |  |     |     |  +--Hemicycla_inutilis
+                                                                     |  |     |  |     |     +--| (100)
+                                                                     |  |     |  |     |        +--Hemicycla_pouchadan
+                                                                     |  |     |  |  +--| (82)
+                                                                     |  |     |  |  |  |        +--Hemicycla_berkeleii
+                                                                     |  |     |  |  |  |     +--| (100)
+                                                                     |  |     |  |  |  |     |  +--Hemicycla_saponacea
+                                                                     |  |     |  |  |  |  +--| (86)
+                                                                     |  |     |  |  |  |  |  |  +--Hemicycla_ethelema
+                                                                     |  |     |  |  |  |  |  +--| (100)
+                                                                     |  |     |  |  |  |  |     +--Hemicycla_sarcostoma
+                                                                     |  |     |  |  |  +--| (84)
+                                                                     |  |     |  |  |     +--Hemicycla_psathyra
+                                                                     |  |     |  +--| (83)
+                                                                     |  |     |     |  +--Hemicycla_glyceia
+                                                                     |  |     |     +--| (100)
+                                                                     |  |     |        +--Hemicycla_mascaensis
+                                                                     |  |  +--| (64)
+                                                                     |  |  |  +--Hemicycla_laurijona
+                                                                     |  +--| (100)
+                                                                     |     |        +--Hemicycla_efferata
+                                                                     |     |     +--| (100)
+                                                                     |     |     |  +--Hemicycla_granomalleata
+                                                                     |     |  +--| (54)
+                                                                     |     |  |  +--Hemicycla_gaudryi
+                                                                     |     +--| (63)
+                                                                     |        |  +--Hemicycla_fritschi
+                                                                     |        +--| (55)
+                                                                     |           |  +--Hemicycla_paivanopsis
+                                                                     |           +--| (100)
+                                                                     |              +--Hemicycla_quadricincta
+                                                                  +--| (100)
+                                                                  |  |              +--Iberus_angustatus
+                                                                  |  |           +--| (81)
+                                                                  |  |           |  +--Iberus_guiraoanus
+                                                                  |  |        +--| (62)
+                                                                  |  |        |  +--Iberus_ortizi
+                                                                  |  |     +--| (86)
+                                                                  |  |     |  |  +--Iberus_loxanus
+                                                                  |  |     |  +--| (97)
+                                                                  |  |     |     +--Iberus_giennensis
+                                                                  |  |  +--| (45)
+                                                                  |  |  |  |  +--Iberus_cobosi
+                                                                  |  |  |  +--| (100)
+                                                                  |  |  |     |  +--Iberus_marmoratus
+                                                                  |  |  |     +--| (100)
+                                                                  |  |  |        +--Iberus_cilbanus
+                                                                  |  +--| (100)
+                                                                  |     |        +--Iberus_gualtieranus
+                                                                  |     |     +--| (25)
+                                                                  |     |     |  |  +--Iberus_alonensis
+                                                                  |     |     |  +--| (25)
+                                                                  |     |     |     |  +**Iberus_xerophilus
+                                                                  |     |     |     +--| (26)
+                                                                  |     |     |        +**Iberus_globulosus
+                                                                  |     |  +--| (100)
+                                                                  |     |  |  +--Iberus_carthaginiensis
+                                                                  |     +--| (46)
+                                                                  |        |  +--Iberus_splendidus
+                                                                  |        +--| (56)
+                                                                  |           +--Iberus_lituratus
+                                                               +--| (100)
+                                                               |  |  +--Cepaea_hortensis
+                                                               |  +--| (100)
+                                                               |     +--Cepaea_nemoralis
+                                                            +--| (93)
+                                                            |  |           +--Amanica_praecellens
+                                                            |  |        +--| (46)
+                                                            |  |        |  |  +--Aristena_rechingeri
+                                                            |  |        |  +--| (60)
+                                                            |  |        |     +--Maltzanella_maltzani
+                                                            |  |     +--| (51)
+                                                            |  |     |  |  +--Lindholmia_christophi
+                                                            |  |     |  +--| (100)
+                                                            |  |     |     +--Lindholmia_nordmanni
+                                                            |  |  +--| (92)
+                                                            |  |  |  |                 +--Caucasotachea_atrolabiata
+                                                            |  |  |  |              +--| (98)
+                                                            |  |  |  |              |  +--Caucasotachea_leucoranea
+                                                            |  |  |  |           +--| (100)
+                                                            |  |  |  |           |  +--Caucasotachea_vindobonensis
+                                                            |  |  |  |        +--| (89)
+                                                            |  |  |  |        |  |              +--Codringtonia_codringtonii
+                                                            |  |  |  |        |  |           +--| (60)
+                                                            |  |  |  |        |  |           |  +**Codringtonia_elisabethae
+                                                            |  |  |  |        |  |        +--| (65)
+                                                            |  |  |  |        |  |        |  +--Codringtonia_helenae
+                                                            |  |  |  |        |  |     +--| (61)
+                                                            |  |  |  |        |  |     |  +--Codringtonia_intusplicata
+                                                            |  |  |  |        |  |  +--| (100)
+                                                            |  |  |  |        |  |  |  +--Codringtonia_eucineta
+                                                            |  |  |  |        |  +--| (100)
+                                                            |  |  |  |        |     +--Codringtonia_parnassia
+                                                            |  |  |  |     +--| (68)
+                                                            |  |  |  |     |  +--Neocrassa_neocrassa
+                                                            |  |  |  |  +--| (66)
+                                                            |  |  |  |  |  |                          +--Levantina_bellardi
+                                                            |  |  |  |  |  |                       +--| (93)
+                                                            |  |  |  |  |  |                       |  +--Levantina_kurdistana
+                                                            |  |  |  |  |  |                    +--| (92)
+                                                            |  |  |  |  |  |                    |  +--Levantina_cilicica
+                                                            |  |  |  |  |  |                 +--| (88)
+                                                            |  |  |  |  |  |                 |  |  +--Levantina_guttata
+                                                            |  |  |  |  |  |                 |  +--| (100)
+                                                            |  |  |  |  |  |                 |     +--Levantina_vanensis
+                                                            |  |  |  |  |  |              +--| (89)
+                                                            |  |  |  |  |  |              |  |  +--Levantina_mardinensis
+                                                            |  |  |  |  |  |              |  +--| (100)
+                                                            |  |  |  |  |  |              |     +--Levantina_thospitis
+                                                            |  |  |  |  |  |           +--| (89)
+                                                            |  |  |  |  |  |           |  +--Levantina_naegelei
+                                                            |  |  |  |  |  |        +--| (100)
+                                                            |  |  |  |  |  |        |  +--Levantina_spiriplana
+                                                            |  |  |  |  |  |     +--| (88)
+                                                            |  |  |  |  |  |     |  |  +--Levantina_djulfensis
+                                                            |  |  |  |  |  |     |  +--| (100)
+                                                            |  |  |  |  |  |     |     +--Levantina_ghilanica
+                                                            |  |  |  |  |  |  +--| (83)
+                                                            |  |  |  |  |  |  |  |  +--Levantina_ceratomma
+                                                            |  |  |  |  |  |  |  +--| (97)
+                                                            |  |  |  |  |  |  |     +--Levantina_ninivita
+                                                            |  |  |  |  |  +--| (100)
+                                                            |  |  |  |  |     |        +--Levantina_asagittata
+                                                            |  |  |  |  |     |     +--| (95)
+                                                            |  |  |  |  |     |     |  +--Levantina_symensi
+                                                            |  |  |  |  |     |  +--| (100)
+                                                            |  |  |  |  |     |  |  +--Levantina_asira
+                                                            |  |  |  |  |     +--| (99)
+                                                            |  |  |  |  |        +--Levantina_escheriana
+                                                            |  |  |  +--| (52)
+                                                            |  |  |     |                 +--Helix_albescens
+                                                            |  |  |     |              +--| (62)
+                                                            |  |  |     |              |  |              +--Helix_borealis
+                                                            |  |  |     |              |  |           +--| (57)
+                                                            |  |  |     |              |  |           |  +--Helix_pronuba
+                                                            |  |  |     |              |  |        +--| (70)
+                                                            |  |  |     |              |  |        |  |     +--Helix_cincta
+                                                            |  |  |     |              |  |        |  |  +--| (99)
+                                                            |  |  |     |              |  |        |  |  |  +--Helix_valentini
+                                                            |  |  |     |              |  |        |  +--| (100)
+                                                            |  |  |     |              |  |        |     |  +**Helix_fathallae
+                                                            |  |  |     |              |  |        |     +--| (99)
+                                                            |  |  |     |              |  |        |        +**Helix_anctostoma
+                                                            |  |  |     |              |  |     +--| (71)
+                                                            |  |  |     |              |  |     |  |  +--Helix_ceratina
+                                                            |  |  |     |              |  |     |  +--| (91)
+                                                            |  |  |     |              |  |     |     +--Helix_melanostoma
+                                                            |  |  |     |              |  |  +--| (94)
+                                                            |  |  |     |              |  |  |  |  +--Helix_ligata
+                                                            |  |  |     |              |  |  |  +--| (98)
+                                                            |  |  |     |              |  |  |     +--Helix_mileti
+                                                            |  |  |     |              |  +--| (56)
+                                                            |  |  |     |              |     |        +--Helix_dormitoris
+                                                            |  |  |     |              |     |     +--| (100)
+                                                            |  |  |     |              |     |     |  +--Helix_vladika
+                                                            |  |  |     |              |     |  +--| (74)
+                                                            |  |  |     |              |     |  |  |  +--Helix_pomatia
+                                                            |  |  |     |              |     |  |  +--| (73)
+                                                            |  |  |     |              |     |  |     |     +--Helix_schlaeflii
+                                                            |  |  |     |              |     |  |     |  +--| (100)
+                                                            |  |  |     |              |     |  |     |  |  +--Helix_secernenda
+                                                            |  |  |     |              |     |  |     +--| (73)
+                                                            |  |  |     |              |     |  |        |  +--Helix_thessalica
+                                                            |  |  |     |              |     |  |        +--| (99)
+                                                            |  |  |     |              |     |  |           +--Helix_straminea
+                                                            |  |  |     |              |     +--| (100)
+                                                            |  |  |     |              |        +--Helix_lutescens
+                                                            |  |  |     |           +--| (54)
+                                                            |  |  |     |           |  +--Helix_pelagonesica
+                                                            |  |  |     |        +--| (79)
+                                                            |  |  |     |        |  |        +--Helix_asemnis
+                                                            |  |  |     |        |  |     +--| (94)
+                                                            |  |  |     |        |  |     |  +--Maltzanella_escherichi
+                                                            |  |  |     |        |  |  +--| (99)
+                                                            |  |  |     |        |  |  |  |     +--Helix_lucorum
+                                                            |  |  |     |        |  |  |  |  +--| (100)
+                                                            |  |  |     |        |  |  |  |  |  +--Helix_nicaeensis
+                                                            |  |  |     |        |  |  |  +--| (93)
+                                                            |  |  |     |        |  |  |     |  +--Helix_pathetica
+                                                            |  |  |     |        |  |  |     +--| (100)
+                                                            |  |  |     |        |  |  |        +--Helix_pomacella
+                                                            |  |  |     |        |  +--| (80)
+                                                            |  |  |     |        |     +--Helix_philibinensis
+                                                            |  |  |     |     +**| (11)
+                                                            |  |  |     |     |  +--Helix_godetiana
+                                                            |  |  |     |  +--| (94)
+                                                            |  |  |     |  |  |     +--Helix_engaddensis
+                                                            |  |  |     |  |  |  +--| (90)
+                                                            |  |  |     |  |  |  |  |     +--Helix_figulina
+                                                            |  |  |     |  |  |  |  |  +--| (82)
+                                                            |  |  |     |  |  |  |  |  |  +--Helix_salomonica
+                                                            |  |  |     |  |  |  |  +--| (91)
+                                                            |  |  |     |  |  |  |     +--Helix_nucula
+                                                            |  |  |     |  |  +--| (99)
+                                                            |  |  |     |  |     +--Helix_kazouiniana
+                                                            |  |  |     +--| (49)
+                                                            |  |  |        |  +--Isaurica_schuetti
+                                                            |  |  |        +--| (98)
+                                                            |  |  |           |  +--Isaurica_lycia
+                                                            |  |  |           +--| (98)
+                                                            |  |  |              +--Isaurica_pamphylica
+                                                            |  +--| (93)
+                                                            |     |                                   +--Arianta_arbustorum
+                                                            |     |                                +--| (93)
+                                                            |     |                                |  +--Arianta_schmidtii
+                                                            |     |                             +--| (100)
+                                                            |     |                             |  |  +--Arianta_chamaeleon
+                                                            |     |                             |  +--| (93)
+                                                            |     |                             |     +--Arianta_hessei
+                                                            |     |                          +--| (99)
+                                                            |     |                          |  +--Cylindrus_obtusus
+                                                            |     |                       +--| (53)
+                                                            |     |                       |  |  +--Corneola_desmoulinsii
+                                                            |     |                       |  +--| (99)
+                                                            |     |                       |     +--Corneola_squamatina
+                                                            |     |                    +--| (33)
+                                                            |     |                    |  |     +--Causa_holosericea
+                                                            |     |                    |  |  +--| (100)
+                                                            |     |                    |  |  |  +--Isognomostoma_isognomostomos
+                                                            |     |                    |  +--| (75)
+                                                            |     |                    |     |  +--Chilostoma_achates
+                                                            |     |                    |     +--| (100)
+                                                            |     |                    |        |  +--Chilostoma_cingulatum
+                                                            |     |                    |        +--| (100)
+                                                            |     |                    |           |  +--Chilostoma_foetens
+                                                            |     |                    |           +--| (100)
+                                                            |     |                    |              +--Chilostoma_frigidum
+                                                            |     |                 +--| (91)
+                                                            |     |                 |  |  +--Campylaea_illyrica
+                                                            |     |                 |  +--| (74)
+                                                            |     |                 |     +--Helicigona_lapicida
+                                                            |     |              +--| (33)
+                                                            |     |              |  |     +--Faustina_faustina
+                                                            |     |              |  |  +--| (99)
+                                                            |     |              |  |  |  +--Faustina_cingulella
+                                                            |     |              |  +--| (99)
+                                                            |     |              |     |  +--Kosicia_intermedia
+                                                            |     |              |     +--| (100)
+                                                            |     |              |        +--Kosicia_ziegleri
+                                                            |     |           +--| (81)
+                                                            |     |           |  |  +**Delphinatia_glacialis
+                                                            |     |           |  +--| (100)
+                                                            |     |           |     +**Delphinatia_fontenillii
+                                                            |     |        +--| (61)
+                                                            |     |        |  |              +--Dinarica_serbica
+                                                            |     |        |  |           +--| (94)
+                                                            |     |        |  |           |  +--Dinarica_pouzolzii
+                                                            |     |        |  |        +--| (100)
+                                                            |     |        |  |        |  +--Cattania_apfelbecki
+                                                            |     |        |  |     +--| (62)
+                                                            |     |        |  |     |  +--Drobacia_banatica
+                                                            |     |        |  |  +--| (63)
+                                                            |     |        |  |  |  +--Campylaeopsis_moellendorffii
+                                                            |     |        |  +--| (66)
+                                                            |     |        |     |  +--Liburnica_setosa
+                                                            |     |        |     +--| (100)
+                                                            |     |        |        |  +--Liburnica_grisea
+                                                            |     |        |        +--| (97)
+                                                            |     |        |           |  +--Liburnica_kulmakana
+                                                            |     |        |           +--| (100)
+                                                            |     |        |              +--Liburnica_skipetarica
+                                                            |     |     +--| (90)
+                                                            |     |     |  |        +--Cattania_haberhaueri
+                                                            |     |     |  |     +--| (100)
+                                                            |     |     |  |     |  +--Cattania_faueri
+                                                            |     |     |  |  +--| (91)
+                                                            |     |     |  |  |  +--Cattania_trizona
+                                                            |     |     |  +--| (100)
+                                                            |     |     |     +--Cattania_subaii
+                                                            |     |  +--| (93)
+                                                            |     |  |  |              +--Marmorana_fuscolabiata
+                                                            |     |  |  |           +--| (100)
+                                                            |     |  |  |           |  +--Marmorana_saxetana
+                                                            |     |  |  |        +--| (97)
+                                                            |     |  |  |        |  +--Marmorana_signata
+                                                            |     |  |  |     +--| (100)
+                                                            |     |  |  |     |  |  +--Tyrrheniberus_ridens
+                                                            |     |  |  |     |  +--| (100)
+                                                            |     |  |  |     |     +--Tyrrheniberus_villicus
+                                                            |     |  |  |  +--| (100)
+                                                            |     |  |  |  |  +--Marmorana_serpentina
+                                                            |     |  |  +--| (97)
+                                                            |     |  |     |     +--Marmorana_muralis
+                                                            |     |  |     |  +--| (100)
+                                                            |     |  |     |  |  +--Marmorana_scabriuscula
+                                                            |     |  |     +--| (100)
+                                                            |     |  |        +--Marmorana_platychela
+                                                            |     +--| (93)
+                                                            |        +--Tacheocampylaea_carotii
+                                                         +--| (66)
+                                                         |  |  +--Eremina_desertorum
+                                                         |  +--| (100)
+                                                         |     |     +--Eremina_dillwyniana
+                                                         |     |  +--| (87)
+                                                         |     |  |  +--Eremina_duroi
+                                                         |     +--| (100)
+                                                         |        +--Eremina_inexspectata
+                                                      +--| (89)
+                                                      |  |  +--Macularia_niciensis
+                                                      |  +--| (100)
+                                                      |     +--Macularia_sylvatica
+                                                   +--| (93)
+                                                   |  |                 +--Cantareus_apertus
+                                                   |  |              +--| (100)
+                                                   |  |              |  +--Cantareus_koraegaelius
+                                                   |  |           +--| (100)
+                                                   |  |           |  +--Cantareus_subapertus
+                                                   |  |        +--| (72)
+                                                   |  |        |  +--Otala_hieroglyphicula
+                                                   |  |     +--| (90)
+                                                   |  |     |  |  +--Cornu_aspersum
+                                                   |  |     |  +--| (80)
+                                                   |  |     |     |        +--Cornu_cephalaeditana
+                                                   |  |     |     |     +--| (100)
+                                                   |  |     |     |     |  +--Cornu_mazzullii
+                                                   |  |     |     |  +--| (100)
+                                                   |  |     |     |  |  +--Cornu_insolida
+                                                   |  |     |     +--| (100)
+                                                   |  |     |        +--Cornu_cretense
+                                                   |  |  +--| (87)
+                                                   |  |  |  |     +--Rossmaessleria_boettgeri
+                                                   |  |  |  |  +--| (99)
+                                                   |  |  |  |  |  |  +--Rossmaessleria_scherzeri
+                                                   |  |  |  |  |  +--| (100)
+                                                   |  |  |  |  |     +--Rossmaessleria_sicanoides
+                                                   |  |  |  +--| (100)
+                                                   |  |  |     +--Rossmaessleria_galindoae
+                                                   |  +--| (92)
+                                                   |     |        +--Eobania_constantina
+                                                   |     |     +--| (93)
+                                                   |     |     |  |  +--Eobania_vermiculata
+                                                   |     |     |  +--| (93)
+                                                   |     |     |     +--Massylaea_massylaea
+                                                   |     |  +--| (78)
+                                                   |     |  |  |        +--Loxana_alabastrites
+                                                   |     |  |  |     +--| (100)
+                                                   |     |  |  |     |  |  +--Loxana_massesylica
+                                                   |     |  |  |     |  +--| (100)
+                                                   |     |  |  |     |     +--Loxana_rufa
+                                                   |     |  |  |  +--| (100)
+                                                   |     |  |  |  |  |  +--Loxana_beaumieri
+                                                   |     |  |  |  |  +--| (98)
+                                                   |     |  |  |  |     |  +--Loxana_lechatelieri
+                                                   |     |  |  |  |     +--| (99)
+                                                   |     |  |  |  |        +--Loxana_rerayana
+                                                   |     |  |  +--| (88)
+                                                   |     |  |     |        +--Otala_lactea
+                                                   |     |  |     |     +--| (97)
+                                                   |     |  |     |     |  +--Tingitana_orientalis
+                                                   |     |  |     |  +--| (48)
+                                                   |     |  |     |  |  |  +--Otala_punctata
+                                                   |     |  |     |  |  +--| (51)
+                                                   |     |  |     |  |     +--Tingitana_tingitana
+                                                   |     |  |     +--| (100)
+                                                   |     |  |        |  +--Otala_occulta
+                                                   |     |  |        +--| (60)
+                                                   |     |  |           +--Otala_xanthodon
+                                                   |     +--| (87)
+                                                   |        +--Massylaea_punica
+                                                +--| (92)
+                                                |  +--Theba_impugnata
+                                             +**| (72)
+                                             |  +--Theba_subdentata
+                                          +--| (93)
+                                          |  +--Theba_geminata
+                                       +**| (60)
+                                       |  +--Theba_grasseti
+                                    +--| (92)
+                                    |  +--Theba_arinagae
+                                 +--| (93)
+                                 |  |     +--Theba_andalusica
+                                 |  |  +--| (93)
+                                 |  |  |  +--Theba_pisana
+                                 |  +--| (84)
+                                 |     |     +--Theba_chudeaui
+                                 |     |  +--| (100)
+                                 |     |  |  +--Theba_sacchii
+                                 |     +--| (100)
+                                 |        +--Theba_solimae
+                              +--| (93)
+                              |  +--Theba_macandrewiana
+                           +--| (86)
+                           |  +--Hemicycla_paeteliana
+                        +--| (81)
+                        |  |        +--Josephinella_argentellei
+                        |  |     +--| (99)
+                        |  |     |  +--Josephinella_vikosensis
+                        |  |  +--| (99)
+                        |  |  |  |  +--Josephinella_byshekensis
+                        |  |  |  +--| (99)
+                        |  |  |     +--Josephinella_hemonica
+                        |  +--| (99)
+                        |     +---Thiessea_sphaeriostoma
+                 +------| (99)
+                 |      +--Helix_buchii
++----------------| (100)
+|                +-----------Aplysia_punctata
+|
++----------------------Patelloida_saccharina
+|
++-----------------------------------------------------------Mytilus_edulis
+
+Tree in newick format:
+
+((((((((((((((((((((((Allognathus_graellsianus:0.0553044636,Iberellus_minoricensis:0.0253685578)100:0.0267853525,Iberellus_balearicus:0.0623966077)100:0.0452801350,(Idiomela_subplicata:0.0474938684,Lampadia_webbiana:0.0435285348)100:0.0363775017)95:0.0106831937,(((((((Hemicycla_bethencourtiana:0.0097892912,Hemicycla_plicaria:0.0172323683)100:0.0061352276,Hemicycla_modesta:0.0070385197)100:0.0221543709,((Hemicycla_consobrina:0.0103886510,Hemicycla_fulgida:0.0053819645)100:0.0593961627,Hemicycla_melchori:0.0265653309)100:0.0134822375)100:0.0222397010,Hemicycla_glasiana:0.1339021128)55:0.0081978815,(((((Hemicycla_bidentalis:0.0052538751,Hemicycla_pouchet:0.0000024482)100:0.0219558829,Hemicycla_eurythyra:0.0304169392)100:0.0141120090,(Hemicycla_incisogranulata:0.0042300993,(Hemicycla_inutilis:0.0063061758,Hemicycla_pouchadan:0.0085938984)100:0.0062081427)100:0.0217483202)99:0.0121543932,(((Hemicycla_berkeleii:0.0235438766,Hemicycla_saponacea:0.0291510760)100:0.0149992469,(Hemicycla_ethelema:0.0133859405,Hemicycla_sarcostoma:0.0052283347)100:0.0150550032)86:0.0069317631,Hemicycla_psathyra:0.0407700630)84:0.0060288555)82:0.0024105698,(Hemicycla_glyceia:0.0833692298,Hemicycla_mascaensis:0.0308532869)100:0.0215497671)83:0.0096287228)98:0.0076689934,Hemicycla_laurijona:0.0869563983)64:0.0107623659,(((Hemicycla_efferata:0.0093733742,Hemicycla_granomalleata:0.0165740248)100:0.0569808828,Hemicycla_gaudryi:0.0805935958)54:0.0124685093,(Hemicycla_fritschi:0.0724928969,(Hemicycla_paivanopsis:0.0224851114,Hemicycla_quadricincta:0.0449563017)100:0.0291630818)55:0.0115493410)63:0.0071868678)100:0.0280812633)100:0.0233058899,(((((Iberus_angustatus:0.0849842350,Iberus_guiraoanus:0.1010532271)81:0.0227158857,Iberus_ortizi:0.0581893676)62:0.0195551298,(Iberus_loxanus:0.0389249048,Iberus_giennensis:0.0665901397)97:0.0110069386)86:0.0347170007,(Iberus_cobosi:0.0374152596,(Iberus_marmoratus:0.0279512931,Iberus_cilbanus:0.0300512862)100:0.0125882645)100:0.0711613241)45:0.0132470706,(((Iberus_gualtieranus:0.0395227708,(Iberus_alonensis:0.0453068217,(Iberus_xerophilus:0.0000023543,Iberus_globulosus:0.0000024611)26:0.0394820276)25:0.0125215057)25:0.0160309801,Iberus_carthaginiensis:0.0177569506)100:0.0644651494,(Iberus_splendidus:0.1527270293,Iberus_lituratus:0.1071854237)56:0.0335763122)46:0.0216268613)100:0.0464575261)100:0.0368429065,(Cepaea_hortensis:0.1262024816,Cepaea_nemoralis:0.1657833153)100:0.0589776363)100:0.0369397668,((((Amanica_praecellens:0.1868045552,(Aristena_rechingeri:0.1298702713,Maltzanella_maltzani:0.1834971403)60:0.0227989687)46:0.0309457459,(Lindholmia_christophi:0.0550118778,Lindholmia_nordmanni:0.0493119347)100:0.1753254218)51:0.0216499226,((((((Caucasotachea_atrolabiata:0.0844220228,Caucasotachea_leucoranea:0.0936921586)98:0.0235744880,Caucasotachea_vindobonensis:0.1059921721)100:0.0978110253,(((((Codringtonia_codringtonii:0.0045108729,Codringtonia_elisabethae:0.0000023818)60:0.0135471820,Codringtonia_helenae:0.0248288263)65:0.0186901956,Codringtonia_intusplicata:0.0417839586)61:0.0094079304,Codringtonia_eucineta:0.0342670092)100:0.0473257260,Codringtonia_parnassia:0.0604452334)100:0.0863716290)89:0.0334412410,Neocrassa_neocrassa:0.1482576962)68:0.0186020739,(((((((((Levantina_bellardi:0.0416018165,Levantina_kurdistana:0.0131483266)93:0.0069974711,Levantina_cilicica:0.0516664390)92:0.0055912563,(Levantina_guttata:0.0225376893,Levantina_vanensis:0.0210353836)100:0.0165967012)88:0.0032125246,(Levantina_mardinensis:0.0090841555,Levantina_thospitis:0.0164137698)100:0.0242370060)89:0.0028882270,Levantina_naegelei:0.0396333757)89:0.0042396818,Levantina_spiriplana:0.0381211959)100:0.0230297627,(Levantina_djulfensis:0.0423565852,Levantina_ghilanica:0.0416696294)100:0.0226007681)88:0.0036878396,(Levantina_ceratomma:0.0315156696,Levantina_ninivita:0.0820270789)97:0.0202091821)83:0.0123483541,(((Levantina_asagittata:0.0414275188,Levantina_symensi:0.0192553273)95:0.0202642524,Levantina_asira:0.0346745350)100:0.0311053128,Levantina_escheriana:0.0575221641)99:0.0154823548)100:0.0786128662)66:0.0151845653,((((((Helix_albescens:0.0721587638,(((((Helix_borealis:0.0425601512,Helix_pronuba:0.0691486078)57:0.0076947672,((Helix_cincta:0.0131204008,Helix_valentini:0.0185378452)99:0.0210010871,(Helix_fathallae:0.0000027929,Helix_anctostoma:0.0000021264)99:0.0325950963)100:0.0198929523)70:0.0017398708,(Helix_ceratina:0.0804697655,Helix_melanostoma:0.0406879645)91:0.0078342997)71:0.0057392441,(Helix_ligata:0.0268431360,Helix_mileti:0.0383720383)98:0.0226989068)94:0.0177317775,(((Helix_dormitoris:0.0163728557,Helix_vladika:0.0193538437)100:0.0387052279,(Helix_pomatia:0.0612363049,((Helix_schlaeflii:0.0408956810,Helix_secernenda:0.0388210138)100:0.0218034277,(Helix_thessalica:0.0720144574,Helix_straminea:0.0700777709)99:0.0187887488)73:0.0064358990)73:0.0076768936)74:0.0101520205,Helix_lutescens:0.0530231192)100:0.0406429919)56:0.0032394195)62:0.0026765198,Helix_pelagonesica:0.0993008576)54:0.0029585447,(((Helix_asemnis:0.0524741554,Maltzanella_escherichi:0.0674706508)94:0.0276422355,((Helix_lucorum:0.0414160212,Helix_nicaeensis:0.0399175593)100:0.0510655666,(Helix_pathetica:0.0855866026,Helix_pomacella:0.0824862119)100:0.0216764114)93:0.0084735810)99:0.0156983153,Helix_philibinensis:0.1062422561)80:0.0071650577)79:0.0125492909,Helix_godetiana:0.1419095773)11:0.0000022203,((Helix_engaddensis:0.0961418532,((Helix_figulina:0.0453054256,Helix_salomonica:0.0827461401)82:0.0069494082,Helix_nucula:0.0555500236)91:0.0063907915)90:0.0078806990,Helix_kazouiniana:0.0814852106)99:0.0130121109)94:0.0530291965,(Isaurica_schuetti:0.0330259388,(Isaurica_lycia:0.0576951297,Isaurica_pamphylica:0.0464831728)98:0.0237390582)98:0.0624643017)49:0.0174754210)52:0.0198815099)92:0.0138513155,((((((((((((Arianta_arbustorum:0.0714385960,Arianta_schmidtii:0.0394825491)93:0.0104862236,(Arianta_chamaeleon:0.0581751550,Arianta_hessei:0.0553718221)93:0.0036922215)100:0.0599454582,Cylindrus_obtusus:0.1193275784)99:0.0478612236,(Corneola_desmoulinsii:0.0754089243,Corneola_squamatina:0.0978168807)99:0.0636745603)53:0.0090968245,((Causa_holosericea:0.0777639214,Isognomostoma_isognomostomos:0.1289630948)100:0.0727017669,(Chilostoma_achates:0.0659773521,(Chilostoma_cingulatum:0.0621233454,(Chilostoma_foetens:0.0227268611,Chilostoma_frigidum:0.0371290660)100:0.0435437153)100:0.0265934166)100:0.0424620035)75:0.0222745023)33:0.0096026572,(Campylaea_illyrica:0.1826864319,Helicigona_lapicida:0.1526227499)74:0.0391717932)91:0.0192748399,((Faustina_faustina:0.2167764092,Faustina_cingulella:0.0520253647)99:0.0429325326,(Kosicia_intermedia:0.0223523569,Kosicia_ziegleri:0.0193193094)100:0.1174757325)99:0.0403239809)33:0.0101283797,(Delphinatia_glacialis:0.0000020807,Delphinatia_fontenillii:0.0000024697)100:0.1474947268)81:0.0161558876,(((((Dinarica_serbica:0.0472324501,Dinarica_pouzolzii:0.0633211049)94:0.0221167997,Cattania_apfelbecki:0.0304284534)100:0.0752872449,Drobacia_banatica:0.1999845477)62:0.0113923376,Campylaeopsis_moellendorffii:0.1161736693)63:0.0230598189,(Liburnica_setosa:0.0106037580,(Liburnica_grisea:0.0090426221,(Liburnica_kulmakana:0.0050151737,Liburnica_skipetarica:0.0040516875)100:0.0025906913)97:0.0086511933)100:0.1081395305)66:0.0267575848)61:0.0104256527,(((Cattania_haberhaueri:0.0145002202,Cattania_faueri:0.0357973105)100:0.0043002877,Cattania_trizona:0.0175595318)91:0.0017743287,Cattania_subaii:0.0122769167)100:0.1875407557)90:0.0249201294,(((((Marmorana_fuscolabiata:0.0302591006,Marmorana_saxetana:0.0190656862)100:0.0306775824,Marmorana_signata:0.0453813190)97:0.0355034068,(Tyrrheniberus_ridens:0.0396226305,Tyrrheniberus_villicus:0.0516201342)100:0.0649541131)100:0.0504314730,Marmorana_serpentina:0.1091896186)100:0.0112209751,((Marmorana_muralis:0.0170519076,Marmorana_scabriuscula:0.0144524650)100:0.0084140494,Marmorana_platychela:0.0132845780)100:0.0702551479)97:0.0308021080)93:0.0198312000,Tacheocampylaea_carotii:0.0979959890)93:0.0285763216)93:0.0130085199)93:0.0120084767,(Eremina_desertorum:0.0584137641,((Eremina_dillwyniana:0.0423748964,Eremina_duroi:0.0125810912)87:0.0178746003,Eremina_inexspectata:0.0265439470)100:0.0330091826)100:0.1102384856)66:0.0010796697,(Macularia_niciensis:0.1046500210,Macularia_sylvatica:0.0964768182)100:0.1110348436)89:0.0078234495,((((((Cantareus_apertus:0.0233660061,Cantareus_koraegaelius:0.0176945790)100:0.0456643649,Cantareus_subapertus:0.0478925381)100:0.0297287054,Otala_hieroglyphicula:0.0903742883)72:0.0149221654,(Cornu_aspersum:0.1146813931,(((Cornu_cephalaeditana:0.0202562060,Cornu_mazzullii:0.0354579080)100:0.0412370115,Cornu_insolida:0.0399481492)100:0.0114004604,Cornu_cretense:0.0169216683)100:0.0403087041)80:0.0183939455)90:0.0374170754,((Rossmaessleria_boettgeri:0.0079917988,(Rossmaessleria_scherzeri:0.0024474207,Rossmaessleria_sicanoides:0.0051304939)100:0.0108946460)99:0.0012068067,Rossmaessleria_galindoae:0.0109104787)100:0.0607237224)87:0.0171052644,(((Eobania_constantina:0.0526281276,(Eobania_vermiculata:0.0466415270,Massylaea_massylaea:0.1050691051)93:0.0190669798)93:0.0725504402,(((Loxana_alabastrites:0.0184742256,(Loxana_massesylica:0.0201471769,Loxana_rufa:0.0198120487)100:0.0074306720)100:0.0293416682,(Loxana_beaumieri:0.0609488273,(Loxana_lechatelieri:0.0484274620,Loxana_rerayana:0.0776475946)99:0.0125203930)98:0.0143467068)100:0.0438747525,(((Otala_lactea:0.0679706545,Tingitana_orientalis:0.0287408158)97:0.0169359511,(Otala_punctata:0.0661614580,Tingitana_tingitana:0.0664904302)51:0.0168087046)48:0.0082517294,(Otala_occulta:0.0650710682,Otala_xanthodon:0.0460062254)60:0.0133179213)100:0.0295827285)88:0.0184815113)78:0.0131928737,Massylaea_punica:0.0917280384)87:0.0141567830)92:0.0094507433)93:0.1553123604,Theba_impugnata:0.0200213028)92:0.0214385695,Theba_subdentata:0.1040871657)72:0.0000026440,Theba_geminata:0.0168093287)93:0.2257096855,Theba_grasseti:0.0249687048)60:0.0000028797,Theba_arinagae:0.0241014353)92:0.0218191882,((Theba_andalusica:0.0657330884,Theba_pisana:0.0312689733)93:0.0564640512,((Theba_chudeaui:0.0240200149,Theba_sacchii:0.0161855845)100:0.0270068848,Theba_solimae:0.0335548755)100:0.0237489419)84:0.0064056097)93:0.0908873061,Theba_macandrewiana:0.0491435144)93:0.2046034311,Hemicycla_paeteliana:0.0820515944)86:0.0643067602,(((Josephinella_argentellei:0.0642077621,Josephinella_vikosensis:0.0683047543)99:0.0145589139,(Josephinella_byshekensis:0.0131262633,Josephinella_hemonica:0.0275688821)99:0.0695418612)99:0.0470195973,Thiessea_sphaeriostoma:0.3017811293)99:0.1817954401)81:0.0023303087,Helix_buchii:0.1554281394)99:0.5420042914,Aplysia_punctata:0.9173381294)100:1.3301955610,Patelloida_saccharina:1.7513303796,Mytilus_edulis:4.4986467817);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -83929.899098
+Robinson-Foulds distance between ML tree and consensus tree: 10
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                                                                 +--Allognathus_graellsianus
+                                                                              +--| (100)
+                                                                              |  +--Iberellus_minoricensis
+                                                                           +--| (100)
+                                                                           |  +--Iberellus_balearicus
+                                                                        +--| (95)
+                                                                        |  |  +--Idiomela_subplicata
+                                                                        |  +--| (100)
+                                                                        |     +--Lampadia_webbiana
+                                                                     +--| (100)
+                                                                     |  |                    +--Hemicycla_bethencourtiana
+                                                                     |  |                 +--| (100)
+                                                                     |  |                 |  +--Hemicycla_plicaria
+                                                                     |  |              +--| (100)
+                                                                     |  |              |  +--Hemicycla_modesta
+                                                                     |  |           +--| (100)
+                                                                     |  |           |  |     +--Hemicycla_consobrina
+                                                                     |  |           |  |  +--| (100)
+                                                                     |  |           |  |  |  +--Hemicycla_fulgida
+                                                                     |  |           |  +--| (100)
+                                                                     |  |           |     +--Hemicycla_melchori
+                                                                     |  |        +--| (55)
+                                                                     |  |        |  +--Hemicycla_glasiana
+                                                                     |  |     +--| (98)
+                                                                     |  |     |  |              +--Hemicycla_bidentalis
+                                                                     |  |     |  |           +--| (100)
+                                                                     |  |     |  |           |  +--Hemicycla_pouchet
+                                                                     |  |     |  |        +--| (100)
+                                                                     |  |     |  |        |  +--Hemicycla_eurythyra
+                                                                     |  |     |  |     +--| (99)
+                                                                     |  |     |  |     |  |  +--Hemicycla_incisogranulata
+                                                                     |  |     |  |     |  +--| (100)
+                                                                     |  |     |  |     |     |  +--Hemicycla_inutilis
+                                                                     |  |     |  |     |     +--| (100)
+                                                                     |  |     |  |     |        +--Hemicycla_pouchadan
+                                                                     |  |     |  |  +--| (82)
+                                                                     |  |     |  |  |  |        +--Hemicycla_berkeleii
+                                                                     |  |     |  |  |  |     +--| (100)
+                                                                     |  |     |  |  |  |     |  +--Hemicycla_saponacea
+                                                                     |  |     |  |  |  |  +--| (86)
+                                                                     |  |     |  |  |  |  |  |  +--Hemicycla_ethelema
+                                                                     |  |     |  |  |  |  |  +--| (100)
+                                                                     |  |     |  |  |  |  |     +--Hemicycla_sarcostoma
+                                                                     |  |     |  |  |  +--| (84)
+                                                                     |  |     |  |  |     +--Hemicycla_psathyra
+                                                                     |  |     |  +--| (83)
+                                                                     |  |     |     |  +--Hemicycla_glyceia
+                                                                     |  |     |     +--| (100)
+                                                                     |  |     |        +--Hemicycla_mascaensis
+                                                                     |  |  +--| (64)
+                                                                     |  |  |  +--Hemicycla_laurijona
+                                                                     |  +--| (100)
+                                                                     |     |        +--Hemicycla_efferata
+                                                                     |     |     +--| (100)
+                                                                     |     |     |  +--Hemicycla_granomalleata
+                                                                     |     |  +--| (54)
+                                                                     |     |  |  +--Hemicycla_gaudryi
+                                                                     |     +--| (63)
+                                                                     |        |  +--Hemicycla_fritschi
+                                                                     |        +--| (55)
+                                                                     |           |  +--Hemicycla_paivanopsis
+                                                                     |           +--| (100)
+                                                                     |              +--Hemicycla_quadricincta
+                                                                  +--| (100)
+                                                                  |  |              +--Iberus_angustatus
+                                                                  |  |           +--| (81)
+                                                                  |  |           |  +--Iberus_guiraoanus
+                                                                  |  |        +--| (62)
+                                                                  |  |        |  +--Iberus_ortizi
+                                                                  |  |     +--| (86)
+                                                                  |  |     |  |  +--Iberus_loxanus
+                                                                  |  |     |  +--| (97)
+                                                                  |  |     |     +--Iberus_giennensis
+                                                                  |  |  +--| (45)
+                                                                  |  |  |  |  +--Iberus_cobosi
+                                                                  |  |  |  +--| (100)
+                                                                  |  |  |     |  +--Iberus_marmoratus
+                                                                  |  |  |     +--| (100)
+                                                                  |  |  |        +--Iberus_cilbanus
+                                                                  |  +--| (100)
+                                                                  |     |        +--Iberus_gualtieranus
+                                                                  |     |     +--| (73)
+                                                                  |     |     |  |  +--Iberus_alonensis
+                                                                  |     |     |  +--| (74)
+                                                                  |     |     |     +--Iberus_xerophilus
+                                                                  |     |  +--| (100)
+                                                                  |     |  |  |  +--Iberus_carthaginiensis
+                                                                  |     |  |  +--| (74)
+                                                                  |     |  |     +--Iberus_globulosus
+                                                                  |     +--| (46)
+                                                                  |        |  +--Iberus_splendidus
+                                                                  |        +--| (56)
+                                                                  |           +--Iberus_lituratus
+                                                               +--| (100)
+                                                               |  |  +--Cepaea_hortensis
+                                                               |  +--| (100)
+                                                               |     +--Cepaea_nemoralis
+                                                            +--| (93)
+                                                            |  |           +--Amanica_praecellens
+                                                            |  |        +--| (46)
+                                                            |  |        |  |  +--Aristena_rechingeri
+                                                            |  |        |  +--| (60)
+                                                            |  |        |     +--Maltzanella_maltzani
+                                                            |  |     +--| (51)
+                                                            |  |     |  |  +--Lindholmia_christophi
+                                                            |  |     |  +--| (100)
+                                                            |  |     |     +--Lindholmia_nordmanni
+                                                            |  |  +--| (92)
+                                                            |  |  |  |                 +--Caucasotachea_atrolabiata
+                                                            |  |  |  |              +--| (98)
+                                                            |  |  |  |              |  +--Caucasotachea_leucoranea
+                                                            |  |  |  |           +--| (100)
+                                                            |  |  |  |           |  +--Caucasotachea_vindobonensis
+                                                            |  |  |  |        +--| (89)
+                                                            |  |  |  |        |  |              +--Codringtonia_codringtonii
+                                                            |  |  |  |        |  |           +--| (60)
+                                                            |  |  |  |        |  |           |  +--Codringtonia_elisabethae
+                                                            |  |  |  |        |  |        +--| (65)
+                                                            |  |  |  |        |  |        |  +--Codringtonia_helenae
+                                                            |  |  |  |        |  |     +--| (61)
+                                                            |  |  |  |        |  |     |  +--Codringtonia_intusplicata
+                                                            |  |  |  |        |  |  +--| (100)
+                                                            |  |  |  |        |  |  |  +--Codringtonia_eucineta
+                                                            |  |  |  |        |  +--| (100)
+                                                            |  |  |  |        |     +--Codringtonia_parnassia
+                                                            |  |  |  |     +--| (68)
+                                                            |  |  |  |     |  +--Neocrassa_neocrassa
+                                                            |  |  |  |  +--| (66)
+                                                            |  |  |  |  |  |                          +--Levantina_bellardi
+                                                            |  |  |  |  |  |                       +--| (93)
+                                                            |  |  |  |  |  |                       |  +--Levantina_kurdistana
+                                                            |  |  |  |  |  |                    +--| (92)
+                                                            |  |  |  |  |  |                    |  +--Levantina_cilicica
+                                                            |  |  |  |  |  |                 +--| (88)
+                                                            |  |  |  |  |  |                 |  |  +--Levantina_guttata
+                                                            |  |  |  |  |  |                 |  +--| (100)
+                                                            |  |  |  |  |  |                 |     +--Levantina_vanensis
+                                                            |  |  |  |  |  |              +--| (89)
+                                                            |  |  |  |  |  |              |  |  +--Levantina_mardinensis
+                                                            |  |  |  |  |  |              |  +--| (100)
+                                                            |  |  |  |  |  |              |     +--Levantina_thospitis
+                                                            |  |  |  |  |  |           +--| (89)
+                                                            |  |  |  |  |  |           |  +--Levantina_naegelei
+                                                            |  |  |  |  |  |        +--| (100)
+                                                            |  |  |  |  |  |        |  +--Levantina_spiriplana
+                                                            |  |  |  |  |  |     +--| (88)
+                                                            |  |  |  |  |  |     |  |  +--Levantina_djulfensis
+                                                            |  |  |  |  |  |     |  +--| (100)
+                                                            |  |  |  |  |  |     |     +--Levantina_ghilanica
+                                                            |  |  |  |  |  |  +--| (83)
+                                                            |  |  |  |  |  |  |  |  +--Levantina_ceratomma
+                                                            |  |  |  |  |  |  |  +--| (97)
+                                                            |  |  |  |  |  |  |     +--Levantina_ninivita
+                                                            |  |  |  |  |  +--| (100)
+                                                            |  |  |  |  |     |        +--Levantina_asagittata
+                                                            |  |  |  |  |     |     +--| (95)
+                                                            |  |  |  |  |     |     |  +--Levantina_symensi
+                                                            |  |  |  |  |     |  +--| (100)
+                                                            |  |  |  |  |     |  |  +--Levantina_asira
+                                                            |  |  |  |  |     +--| (99)
+                                                            |  |  |  |  |        +--Levantina_escheriana
+                                                            |  |  |  +--| (52)
+                                                            |  |  |     |              +--Helix_albescens
+                                                            |  |  |     |           +--| (62)
+                                                            |  |  |     |           |  |              +--Helix_borealis
+                                                            |  |  |     |           |  |           +--| (57)
+                                                            |  |  |     |           |  |           |  +--Helix_pronuba
+                                                            |  |  |     |           |  |        +--| (70)
+                                                            |  |  |     |           |  |        |  |     +--Helix_cincta
+                                                            |  |  |     |           |  |        |  |  +--| (99)
+                                                            |  |  |     |           |  |        |  |  |  +--Helix_valentini
+                                                            |  |  |     |           |  |        |  +--| (100)
+                                                            |  |  |     |           |  |        |     |  +--Helix_fathallae
+                                                            |  |  |     |           |  |        |     +--| (99)
+                                                            |  |  |     |           |  |        |        +--Helix_anctostoma
+                                                            |  |  |     |           |  |     +--| (71)
+                                                            |  |  |     |           |  |     |  |  +--Helix_ceratina
+                                                            |  |  |     |           |  |     |  +--| (91)
+                                                            |  |  |     |           |  |     |     +--Helix_melanostoma
+                                                            |  |  |     |           |  |  +--| (94)
+                                                            |  |  |     |           |  |  |  |  +--Helix_ligata
+                                                            |  |  |     |           |  |  |  +--| (98)
+                                                            |  |  |     |           |  |  |     +--Helix_mileti
+                                                            |  |  |     |           |  +--| (56)
+                                                            |  |  |     |           |     |        +--Helix_dormitoris
+                                                            |  |  |     |           |     |     +--| (100)
+                                                            |  |  |     |           |     |     |  +--Helix_vladika
+                                                            |  |  |     |           |     |  +--| (74)
+                                                            |  |  |     |           |     |  |  |  +--Helix_pomatia
+                                                            |  |  |     |           |     |  |  +--| (73)
+                                                            |  |  |     |           |     |  |     |     +--Helix_schlaeflii
+                                                            |  |  |     |           |     |  |     |  +--| (100)
+                                                            |  |  |     |           |     |  |     |  |  +--Helix_secernenda
+                                                            |  |  |     |           |     |  |     +--| (73)
+                                                            |  |  |     |           |     |  |        |  +--Helix_thessalica
+                                                            |  |  |     |           |     |  |        +--| (99)
+                                                            |  |  |     |           |     |  |           +--Helix_straminea
+                                                            |  |  |     |           |     +--| (100)
+                                                            |  |  |     |           |        +--Helix_lutescens
+                                                            |  |  |     |        +--| (54)
+                                                            |  |  |     |        |  +--Helix_pelagonesica
+                                                            |  |  |     |     +--| (79)
+                                                            |  |  |     |     |  |        +--Helix_asemnis
+                                                            |  |  |     |     |  |     +--| (94)
+                                                            |  |  |     |     |  |     |  +--Maltzanella_escherichi
+                                                            |  |  |     |     |  |  +--| (99)
+                                                            |  |  |     |     |  |  |  |     +--Helix_lucorum
+                                                            |  |  |     |     |  |  |  |  +--| (100)
+                                                            |  |  |     |     |  |  |  |  |  +--Helix_nicaeensis
+                                                            |  |  |     |     |  |  |  +--| (93)
+                                                            |  |  |     |     |  |  |     |  +--Helix_pathetica
+                                                            |  |  |     |     |  |  |     +--| (100)
+                                                            |  |  |     |     |  |  |        +--Helix_pomacella
+                                                            |  |  |     |     |  +--| (80)
+                                                            |  |  |     |     |     +--Helix_philibinensis
+                                                            |  |  |     |  +--| (94)
+                                                            |  |  |     |  |  |        +--Helix_engaddensis
+                                                            |  |  |     |  |  |     +--| (90)
+                                                            |  |  |     |  |  |     |  |     +--Helix_figulina
+                                                            |  |  |     |  |  |     |  |  +--| (82)
+                                                            |  |  |     |  |  |     |  |  |  +--Helix_salomonica
+                                                            |  |  |     |  |  |     |  +--| (91)
+                                                            |  |  |     |  |  |     |     +--Helix_nucula
+                                                            |  |  |     |  |  |  +--| (99)
+                                                            |  |  |     |  |  |  |  +--Helix_kazouiniana
+                                                            |  |  |     |  |  +--| (42)
+                                                            |  |  |     |  |     +--Helix_godetiana
+                                                            |  |  |     +--| (49)
+                                                            |  |  |        |  +--Isaurica_schuetti
+                                                            |  |  |        +--| (98)
+                                                            |  |  |           |  +--Isaurica_lycia
+                                                            |  |  |           +--| (98)
+                                                            |  |  |              +--Isaurica_pamphylica
+                                                            |  +--| (93)
+                                                            |     |                                +--Arianta_arbustorum
+                                                            |     |                             +--| (93)
+                                                            |     |                             |  +--Arianta_schmidtii
+                                                            |     |                          +--| (100)
+                                                            |     |                          |  |  +--Arianta_chamaeleon
+                                                            |     |                          |  +--| (93)
+                                                            |     |                          |     +--Arianta_hessei
+                                                            |     |                       +--| (99)
+                                                            |     |                       |  +--Cylindrus_obtusus
+                                                            |     |                    +--| (53)
+                                                            |     |                    |  |  +--Corneola_desmoulinsii
+                                                            |     |                    |  +--| (99)
+                                                            |     |                    |     +--Corneola_squamatina
+                                                            |     |                 +--| (33)
+                                                            |     |                 |  |     +--Causa_holosericea
+                                                            |     |                 |  |  +--| (100)
+                                                            |     |                 |  |  |  +--Isognomostoma_isognomostomos
+                                                            |     |                 |  +--| (75)
+                                                            |     |                 |     |  +--Chilostoma_achates
+                                                            |     |                 |     +--| (100)
+                                                            |     |                 |        |  +--Chilostoma_cingulatum
+                                                            |     |                 |        +--| (100)
+                                                            |     |                 |           |  +--Chilostoma_foetens
+                                                            |     |                 |           +--| (100)
+                                                            |     |                 |              +--Chilostoma_frigidum
+                                                            |     |              +--| (91)
+                                                            |     |              |  |  +--Campylaea_illyrica
+                                                            |     |              |  +--| (74)
+                                                            |     |              |     +--Helicigona_lapicida
+                                                            |     |           +--| (81)
+                                                            |     |           |  |     +--Delphinatia_glacialis
+                                                            |     |           |  |  +--| (100)
+                                                            |     |           |  |  |  +--Delphinatia_fontenillii
+                                                            |     |           |  +--| (54)
+                                                            |     |           |     |     +--Faustina_faustina
+                                                            |     |           |     |  +--| (99)
+                                                            |     |           |     |  |  +--Faustina_cingulella
+                                                            |     |           |     +--| (99)
+                                                            |     |           |        |  +--Kosicia_intermedia
+                                                            |     |           |        +--| (100)
+                                                            |     |           |           +--Kosicia_ziegleri
+                                                            |     |        +--| (61)
+                                                            |     |        |  |              +--Dinarica_serbica
+                                                            |     |        |  |           +--| (94)
+                                                            |     |        |  |           |  +--Dinarica_pouzolzii
+                                                            |     |        |  |        +--| (100)
+                                                            |     |        |  |        |  +--Cattania_apfelbecki
+                                                            |     |        |  |     +--| (62)
+                                                            |     |        |  |     |  +--Drobacia_banatica
+                                                            |     |        |  |  +--| (63)
+                                                            |     |        |  |  |  +--Campylaeopsis_moellendorffii
+                                                            |     |        |  +--| (66)
+                                                            |     |        |     |  +--Liburnica_setosa
+                                                            |     |        |     +--| (100)
+                                                            |     |        |        |  +--Liburnica_grisea
+                                                            |     |        |        +--| (97)
+                                                            |     |        |           |  +--Liburnica_kulmakana
+                                                            |     |        |           +--| (100)
+                                                            |     |        |              +--Liburnica_skipetarica
+                                                            |     |     +--| (90)
+                                                            |     |     |  |        +--Cattania_haberhaueri
+                                                            |     |     |  |     +--| (100)
+                                                            |     |     |  |     |  +--Cattania_faueri
+                                                            |     |     |  |  +--| (91)
+                                                            |     |     |  |  |  +--Cattania_trizona
+                                                            |     |     |  +--| (100)
+                                                            |     |     |     +--Cattania_subaii
+                                                            |     |  +--| (93)
+                                                            |     |  |  |              +--Marmorana_fuscolabiata
+                                                            |     |  |  |           +--| (100)
+                                                            |     |  |  |           |  +--Marmorana_saxetana
+                                                            |     |  |  |        +--| (97)
+                                                            |     |  |  |        |  +--Marmorana_signata
+                                                            |     |  |  |     +--| (100)
+                                                            |     |  |  |     |  |  +--Tyrrheniberus_ridens
+                                                            |     |  |  |     |  +--| (100)
+                                                            |     |  |  |     |     +--Tyrrheniberus_villicus
+                                                            |     |  |  |  +--| (100)
+                                                            |     |  |  |  |  +--Marmorana_serpentina
+                                                            |     |  |  +--| (97)
+                                                            |     |  |     |     +--Marmorana_muralis
+                                                            |     |  |     |  +--| (100)
+                                                            |     |  |     |  |  +--Marmorana_scabriuscula
+                                                            |     |  |     +--| (100)
+                                                            |     |  |        +--Marmorana_platychela
+                                                            |     +--| (93)
+                                                            |        +--Tacheocampylaea_carotii
+                                                         +--| (66)
+                                                         |  |  +--Eremina_desertorum
+                                                         |  +--| (100)
+                                                         |     |     +--Eremina_dillwyniana
+                                                         |     |  +--| (87)
+                                                         |     |  |  +--Eremina_duroi
+                                                         |     +--| (100)
+                                                         |        +--Eremina_inexspectata
+                                                      +--| (89)
+                                                      |  |  +--Macularia_niciensis
+                                                      |  +--| (100)
+                                                      |     +--Macularia_sylvatica
+                                                   +--| (93)
+                                                   |  |                 +--Cantareus_apertus
+                                                   |  |              +--| (100)
+                                                   |  |              |  +--Cantareus_koraegaelius
+                                                   |  |           +--| (100)
+                                                   |  |           |  +--Cantareus_subapertus
+                                                   |  |        +--| (72)
+                                                   |  |        |  +--Otala_hieroglyphicula
+                                                   |  |     +--| (90)
+                                                   |  |     |  |  +--Cornu_aspersum
+                                                   |  |     |  +--| (80)
+                                                   |  |     |     |        +--Cornu_cephalaeditana
+                                                   |  |     |     |     +--| (100)
+                                                   |  |     |     |     |  +--Cornu_mazzullii
+                                                   |  |     |     |  +--| (100)
+                                                   |  |     |     |  |  +--Cornu_insolida
+                                                   |  |     |     +--| (100)
+                                                   |  |     |        +--Cornu_cretense
+                                                   |  |  +--| (87)
+                                                   |  |  |  |     +--Rossmaessleria_boettgeri
+                                                   |  |  |  |  +--| (99)
+                                                   |  |  |  |  |  |  +--Rossmaessleria_scherzeri
+                                                   |  |  |  |  |  +--| (100)
+                                                   |  |  |  |  |     +--Rossmaessleria_sicanoides
+                                                   |  |  |  +--| (100)
+                                                   |  |  |     +--Rossmaessleria_galindoae
+                                                   |  +--| (92)
+                                                   |     |        +--Eobania_constantina
+                                                   |     |     +--| (93)
+                                                   |     |     |  |  +--Eobania_vermiculata
+                                                   |     |     |  +--| (93)
+                                                   |     |     |     +--Massylaea_massylaea
+                                                   |     |  +--| (78)
+                                                   |     |  |  |        +--Loxana_alabastrites
+                                                   |     |  |  |     +--| (100)
+                                                   |     |  |  |     |  |  +--Loxana_massesylica
+                                                   |     |  |  |     |  +--| (100)
+                                                   |     |  |  |     |     +--Loxana_rufa
+                                                   |     |  |  |  +--| (100)
+                                                   |     |  |  |  |  |  +--Loxana_beaumieri
+                                                   |     |  |  |  |  +--| (98)
+                                                   |     |  |  |  |     |  +--Loxana_lechatelieri
+                                                   |     |  |  |  |     +--| (99)
+                                                   |     |  |  |  |        +--Loxana_rerayana
+                                                   |     |  |  +--| (88)
+                                                   |     |  |     |        +--Otala_lactea
+                                                   |     |  |     |     +--| (97)
+                                                   |     |  |     |     |  +--Tingitana_orientalis
+                                                   |     |  |     |  +--| (48)
+                                                   |     |  |     |  |  |  +--Otala_punctata
+                                                   |     |  |     |  |  +--| (51)
+                                                   |     |  |     |  |     +--Tingitana_tingitana
+                                                   |     |  |     +--| (100)
+                                                   |     |  |        |  +--Otala_occulta
+                                                   |     |  |        +--| (60)
+                                                   |     |  |           +--Otala_xanthodon
+                                                   |     +--| (87)
+                                                   |        +--Massylaea_punica
+                                                +--| (92)
+                                                |  +--Theba_impugnata
+                                             +--| (72)
+                                             |  +--Theba_subdentata
+                                          +--| (93)
+                                          |  +--Theba_geminata
+                                       +--| (60)
+                                       |  +--Theba_grasseti
+                                    +--| (92)
+                                    |  +--Theba_arinagae
+                                 +--| (93)
+                                 |  |     +--Theba_andalusica
+                                 |  |  +--| (93)
+                                 |  |  |  +--Theba_pisana
+                                 |  +--| (84)
+                                 |     |     +--Theba_chudeaui
+                                 |     |  +--| (100)
+                                 |     |  |  +--Theba_sacchii
+                                 |     +--| (100)
+                                 |        +--Theba_solimae
+                              +--| (93)
+                              |  +--Theba_macandrewiana
+                           +--| (86)
+                           |  +--Hemicycla_paeteliana
+                        +--| (81)
+                        |  |        +--Josephinella_argentellei
+                        |  |     +--| (99)
+                        |  |     |  +--Josephinella_vikosensis
+                        |  |  +--| (99)
+                        |  |  |  |  +--Josephinella_byshekensis
+                        |  |  |  +--| (99)
+                        |  |  |     +--Josephinella_hemonica
+                        |  +--| (99)
+                        |     +---Thiessea_sphaeriostoma
+                 +------| (99)
+                 |      +--Helix_buchii
++----------------| (100)
+|                +-----------Aplysia_punctata
+|
++----------------------Patelloida_saccharina
+|
++-----------------------------------------------------------Mytilus_edulis
+
+
+Consensus tree in newick format: 
+
+((((((((((((((((((((((Allognathus_graellsianus:0.0552747158,Iberellus_minoricensis:0.0253385841)100:0.0267862616,Iberellus_balearicus:0.0623385690)100:0.0452415792,(Idiomela_subplicata:0.0474680951,Lampadia_webbiana:0.0434842228)100:0.0363541299)95:0.0106870340,(((((((Hemicycla_bethencourtiana:0.0097824057,Hemicycla_plicaria:0.0172189917)100:0.0061296523,Hemicycla_modesta:0.0070342761)100:0.0221442633,((Hemicycla_consobrina:0.0103801764,Hemicycla_fulgida:0.0053795504)100:0.0593529954,Hemicycla_melchori:0.0265321457)100:0.0134702570)100:0.0222021275,Hemicycla_glasiana:0.1337899391)55:0.0082009352,(((((Hemicycla_bidentalis:0.0052492422,Hemicycla_pouchet:0.0000020646)100:0.0219395988,Hemicycla_eurythyra:0.0303869026)100:0.0141103368,(Hemicycla_incisogranulata:0.0042298342,(Hemicycla_inutilis:0.0063008433,Hemicycla_pouchadan:0.0085863312)100:0.0062020063)100:0.0217286272)99:0.0121377647,(((Hemicycla_berkeleii:0.0235245383,Hemicycla_saponacea:0.0291245254)100:0.0149860135,(Hemicycla_ethelema:0.0133745624,Hemicycla_sarcostoma:0.0052230016)100:0.0150419617)86:0.0069233407,Hemicycla_psathyra:0.0407374698)84:0.0060263700)82:0.0024094696,(Hemicycla_glyceia:0.0832855962,Hemicycla_mascaensis:0.0308309150)100:0.0215386138)83:0.0096265884)98:0.0076622498,Hemicycla_laurijona:0.0868736016)64:0.0107390665,(((Hemicycla_efferata:0.0093704865,Hemicycla_granomalleata:0.0165573353)100:0.0569224341,Hemicycla_gaudryi:0.0805079401)54:0.0124631994,(Hemicycla_fritschi:0.0724279263,(Hemicycla_paivanopsis:0.0224677477,Hemicycla_quadricincta:0.0449179827)100:0.0291298470)55:0.0115459287)63:0.0071867585)100:0.0280202431)100:0.0235242605,(((((Iberus_angustatus:0.0849655126,Iberus_guiraoanus:0.1010056748)81:0.0226763587,Iberus_ortizi:0.0581567967)62:0.0195462270,(Iberus_loxanus:0.0389015713,Iberus_giennensis:0.0665301658)97:0.0109962517)86:0.0346745384,(Iberus_cobosi:0.0374127741,(Iberus_marmoratus:0.0279111668,Iberus_cilbanus:0.0300368694)100:0.0125608543)100:0.0710409983)45:0.0132073297,(((Iberus_gualtieranus:0.0394839730,(Iberus_alonensis:0.0452705892,Iberus_xerophilus:0.0394838188)74:0.0125211981)73:0.0160883603,(Iberus_carthaginiensis:0.0000024250,Iberus_globulosus:0.0000024736)74:0.0176279707)100:0.0644544400,(Iberus_splendidus:0.1525781896,Iberus_lituratus:0.1070750269)56:0.0334530548)46:0.0216663143)100:0.0462682505)100:0.0368932134,(Cepaea_hortensis:0.1256940331,Cepaea_nemoralis:0.1657142488)100:0.0587716619)100:0.0369394851,((((Amanica_praecellens:0.1867078710,(Aristena_rechingeri:0.1301824619,Maltzanella_maltzani:0.1831221566)60:0.0227715288)46:0.0311480074,(Lindholmia_christophi:0.0551497647,Lindholmia_nordmanni:0.0490728045)100:0.1748856808)51:0.0216153139,((((((Caucasotachea_atrolabiata:0.0843880846,Caucasotachea_leucoranea:0.0935714375)98:0.0234939003,Caucasotachea_vindobonensis:0.1060139933)100:0.0976791799,(((((Codringtonia_codringtonii:0.0045060470,Codringtonia_elisabethae:0.0000027798)60:0.0135359030,Codringtonia_helenae:0.0248078316)65:0.0186782197,Codringtonia_intusplicata:0.0417439984)61:0.0093922795,Codringtonia_eucineta:0.0342355150)100:0.0472682391,Codringtonia_parnassia:0.0603757220)100:0.0863995216)89:0.0334342007,Neocrassa_neocrassa:0.1482378997)68:0.0186845702,(((((((((Levantina_bellardi:0.0415598575,Levantina_kurdistana:0.0131179371)93:0.0070064459,Levantina_cilicica:0.0516186047)92:0.0055807829,(Levantina_guttata:0.0225189268,Levantina_vanensis:0.0210178557)100:0.0165814926)88:0.0032037936,(Levantina_mardinensis:0.0090781038,Levantina_thospitis:0.0163984480)100:0.0242192807)89:0.0028831681,Levantina_naegelei:0.0396020080)89:0.0042306241,Levantina_spiriplana:0.0381378786)100:0.0229948298,(Levantina_djulfensis:0.0423026859,Levantina_ghilanica:0.0416363571)100:0.0226030660)88:0.0036673438,(Levantina_ceratomma:0.0314991151,Levantina_ninivita:0.0819400330)97:0.0202030660)83:0.0123795927,(((Levantina_asagittata:0.0414044586,Levantina_symensi:0.0192356240)95:0.0202597052,Levantina_asira:0.0346219756)100:0.0310850668,Levantina_escheriana:0.0574749336)99:0.0154248355)100:0.0782988406)66:0.0152083100,(((((Helix_albescens:0.0720851611,(((((Helix_borealis:0.0425086000,Helix_pronuba:0.0690654525)57:0.0077190044,((Helix_cincta:0.0131073533,Helix_valentini:0.0185264746)99:0.0209857576,(Helix_fathallae:0.0000021659,Helix_anctostoma:0.0000024104)99:0.0325642323)100:0.0198796362)70:0.0017399330,(Helix_ceratina:0.0804092211,Helix_melanostoma:0.0406423328)91:0.0078168603)71:0.0057489312,(Helix_ligata:0.0268156375,Helix_mileti:0.0383383507)98:0.0226568674)94:0.0176974886,(((Helix_dormitoris:0.0163670730,Helix_vladika:0.0193249693)100:0.0386642025,(Helix_pomatia:0.0612026342,((Helix_schlaeflii:0.0408677522,Helix_secernenda:0.0388018892)100:0.0217606627,(Helix_thessalica:0.0719656311,Helix_straminea:0.0700006868)99:0.0187851560)73:0.0064479363)73:0.0076743434)74:0.0101510034,Helix_lutescens:0.0529994621)100:0.0406155173)56:0.0032426642)62:0.0026812014,Helix_pelagonesica:0.0992543977)54:0.0029739527,(((Helix_asemnis:0.0523993965,Maltzanella_escherichi:0.0674445880)94:0.0276209156,((Helix_lucorum:0.0413954238,Helix_nicaeensis:0.0398854614)100:0.0510214500,(Helix_pathetica:0.0854657845,Helix_pomacella:0.0824550341)100:0.0216684127)93:0.0084773829)99:0.0156508192,Helix_philibinensis:0.1061652026)80:0.0071496071)79:0.0121725890,(((Helix_engaddensis:0.0960371355,((Helix_figulina:0.0452897878,Helix_salomonica:0.0826467066)82:0.0069463310,Helix_nucula:0.0555622623)91:0.0063488925)90:0.0078325736,Helix_kazouiniana:0.0815141446)99:0.0121072648,Helix_godetiana:0.1409964693)42:0.0013774516)94:0.0531461876,(Isaurica_schuetti:0.0331124229,(Isaurica_lycia:0.0577768396,Isaurica_pamphylica:0.0463432323)98:0.0235059002)98:0.0623301233)49:0.0172722457)52:0.0201124399)92:0.0143436846,(((((((((((Arianta_arbustorum:0.0714077832,Arianta_schmidtii:0.0395034525)93:0.0104176206,(Arianta_chamaeleon:0.0580419453,Arianta_hessei:0.0553103252)93:0.0037326175)100:0.0599519578,Cylindrus_obtusus:0.1190573764)99:0.0479582058,(Corneola_desmoulinsii:0.0752064686,Corneola_squamatina:0.0978068212)99:0.0636821675)53:0.0103639475,((Causa_holosericea:0.0775137516,Isognomostoma_isognomostomos:0.1288969435)100:0.0723454978,(Chilostoma_achates:0.0655394146,(Chilostoma_cingulatum:0.0617340112,(Chilostoma_foetens:0.0226626420,Chilostoma_frigidum:0.0371546736)100:0.0438618772)100:0.0266490856)100:0.0424502203)75:0.0219684964)33:0.0070508070,(Campylaea_illyrica:0.1829579573,Helicigona_lapicida:0.1510996455)74:0.0416330950)91:0.0190148997,((Delphinatia_glacialis:0.0000022192,Delphinatia_fontenillii:0.0000026967)100:0.1444840382,((Faustina_faustina:0.2154714869,Faustina_cingulella:0.0500985164)99:0.0461170818,(Kosicia_intermedia:0.0220057277,Kosicia_ziegleri:0.0196503458)100:0.1157470707)99:0.0350277797)54:0.0155951345)81:0.0197853082,(((((Dinarica_serbica:0.0468449931,Dinarica_pouzolzii:0.0634247151)94:0.0216879243,Cattania_apfelbecki:0.0310480284)100:0.0761430547,Drobacia_banatica:0.1990134059)62:0.0111931287,Campylaeopsis_moellendorffii:0.1138250592)63:0.0213794213,(Liburnica_setosa:0.0109129193,(Liburnica_grisea:0.0090362918,(Liburnica_kulmakana:0.0050105489,Liburnica_skipetarica:0.0040468843)100:0.0025875053)97:0.0083727012)100:0.1105901422)66:0.0274989438)61:0.0107472513,(((Cattania_haberhaueri:0.0145336725,Cattania_faueri:0.0356982008)100:0.0042867814,Cattania_trizona:0.0175867409)91:0.0020199858,Cattania_subaii:0.0120328643)100:0.1882119469)90:0.0266137573,(((((Marmorana_fuscolabiata:0.0302237030,Marmorana_saxetana:0.0190672955)100:0.0306107093,Marmorana_signata:0.0453784005)97:0.0348601820,(Tyrrheniberus_ridens:0.0397306118,Tyrrheniberus_villicus:0.0514626433)100:0.0656391935)100:0.0503278359,Marmorana_serpentina:0.1091281616)100:0.0113522188,((Marmorana_muralis:0.0169928956,Marmorana_scabriuscula:0.0144442657)100:0.0083610162,Marmorana_platychela:0.0133045215)100:0.0699726804)97:0.0309238010)93:0.0194533315,Tacheocampylaea_carotii:0.0973963903)93:0.0282211709)93:0.0128521457)93:0.0119166708,(Eremina_desertorum:0.0582284820,((Eremina_dillwyniana:0.0423438778,Eremina_duroi:0.0125766558)87:0.0178662423,Eremina_inexspectata:0.0265088909)100:0.0331140535)100:0.1099631422)66:0.0010875329,(Macularia_niciensis:0.1045360571,Macularia_sylvatica:0.0964479585)100:0.1111925277)89:0.0076961795,((((((Cantareus_apertus:0.0233821224,Cantareus_koraegaelius:0.0176647065)100:0.0456898390,Cantareus_subapertus:0.0478561641)100:0.0296807784,Otala_hieroglyphicula:0.0903781272)72:0.0149745064,(Cornu_aspersum:0.1143451862,(((Cornu_cephalaeditana:0.0202441593,Cornu_mazzullii:0.0354326905)100:0.0411964625,Cornu_insolida:0.0399301240)100:0.0114156650,Cornu_cretense:0.0168680336)100:0.0402973655)80:0.0183035351)90:0.0373425861,((Rossmaessleria_boettgeri:0.0079833329,(Rossmaessleria_scherzeri:0.0024435183,Rossmaessleria_sicanoides:0.0051278891)100:0.0109027179)99:0.0012428123,Rossmaessleria_galindoae:0.0108589386)100:0.0604591949)87:0.0169930574,(((Eobania_constantina:0.0526801907,(Eobania_vermiculata:0.0466316673,Massylaea_massylaea:0.1049369227)93:0.0190129465)93:0.0724991925,(((Loxana_alabastrites:0.0184460045,(Loxana_massesylica:0.0201230675,Loxana_rufa:0.0197979376)100:0.0074252995)100:0.0292462018,(Loxana_beaumieri:0.0608972015,(Loxana_lechatelieri:0.0483523225,Loxana_rerayana:0.0775630808)99:0.0124735307)98:0.0143759915)100:0.0441525363,(((Otala_lactea:0.0679129121,Tingitana_orientalis:0.0287227393)97:0.0169589240,(Otala_punctata:0.0661475427,Tingitana_tingitana:0.0664612786)51:0.0166962222)48:0.0082475823,(Otala_occulta:0.0649979818,Otala_xanthodon:0.0459636467)60:0.0132667384)100:0.0293712725)88:0.0184497079)78:0.0131853260,Massylaea_punica:0.0917277896)87:0.0142124429)92:0.0094541061)93:0.1548001939,Theba_impugnata:0.0199599968)92:0.0214518289,Theba_subdentata:0.1039798093)72:0.0000021679,Theba_geminata:0.0168072984)93:0.2255569269,Theba_grasseti:0.0249461852)60:0.0000021676,Theba_arinagae:0.0240894889)92:0.0218097050,((Theba_andalusica:0.0656650646,Theba_pisana:0.0312460175)93:0.0564120908,((Theba_chudeaui:0.0240075422,Theba_sacchii:0.0161735220)100:0.0269914343,Theba_solimae:0.0335345049)100:0.0237354280)84:0.0064020153)93:0.0908393635,Theba_macandrewiana:0.0490410418)93:0.2046142464,Hemicycla_paeteliana:0.0817874400)86:0.0640417816,(((Josephinella_argentellei:0.0641741153,Josephinella_vikosensis:0.0682593255)99:0.0146840329,(Josephinella_byshekensis:0.0130035589,Josephinella_hemonica:0.0276592206)99:0.0693867229)99:0.0470370234,Thiessea_sphaeriostoma:0.3016272942)99:0.1811742947)81:0.0059734478,Helix_buchii:0.1522500232)99:0.5407378663,Aplysia_punctata:0.9150729811)100:1.3300675950,Patelloida_saccharina:1.7501016954,Mytilus_edulis:4.4988738673);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 19:40:13 2026
+Total CPU time used: 1505.727302 seconds (0h:25m:5s)
+Total wall-clock time used: 1536.567227 seconds (0h:25m:36s)
+

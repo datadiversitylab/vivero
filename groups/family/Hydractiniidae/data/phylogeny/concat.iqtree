@@ -1,0 +1,310 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 40 taxa with 3 partitions and 5282 total sites (18.7012% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	35	483	168	67	351	351	16S.fasta
+   2	DNA	31	1752	257	76	1503	1503	18S.fasta
+   3	DNA	33	3047	339	182	2552	2552	28S.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2+F+I+R2:16S.fasta,TIM2+F+R3:18S.fasta,TN+F+R3:28S.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2+F+I+R2       -2282.548    4585.095 + 3.03e-314    4585.561 + 3.23e-314    4626.895 + 1.48e-323
+   2  TIM2+F+R3         -4583.606    9189.211 + 3.03e-314    9189.363 + 3.23e-314    9249.365 + 1.48e-323
+   3  TN+F+R3           -8283.488   16586.975 + 3.03e-314   16587.048 + 3.23e-314   16647.194 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F+I+R2    2.7354  TIM2{8.18541,26.8506,67.3885}+F{0.36349,0.14844,0.180055,0.308014}+I{0.64097}+R2{0.295036,0.863917,0.0639939,11.6435}
+   2  TIM2+F+R3      0.6333  TIM2{2.0607,3.78946,11.0785}+F{0.272706,0.193111,0.261924,0.272259}+R3{0.748167,2.29525e-15,0.235148,2.17019,0.016685,29.3487}
+   3  TN+F+R3        0.9358  TN{4.37471,10.0721}+F{0.27059,0.208429,0.282077,0.238904}+R3{0.736226,1.29759e-15,0.232057,1.93413,0.0317169,17.3779}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -15128.9822 (s.e. 267.8190)
+Unconstrained log-likelihood (without tree): -17629.9970
+Number of free parameters (#branches + #model parameters): 107
+Akaike information criterion (AIC) score: 30471.9644
+Corrected Akaike information criterion (AICc) score: 30476.4314
+Bayesian information criterion (BIC) score: 31175.1749
+
+Marginal log-likelihood of the tree: -16735.0160
+Marginal Akaike information criterion (mAIC) score: 33684.0319
+
+Total tree length (sum of branch lengths): 0.7069
+Sum of internal branch lengths: 0.0606 (8.5701% of tree length)
+
+WARNING: 6 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Abietinaria_filicula' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                    +**Bouillonactinia_multigranosi
+                                 +--| (99)
+                                 |  +**Bouillonactinia_misakiensis
+                              +--| (99)
+                              |  +--Bouillonactinia_carcinicola
+                           +**| (82)
+                           |  |        +**Podocoryna_americana
+                           |  |     +--| (60)
+                           |  |     |  +--Podocoryna_hayamaensis
+                           |  |  +**| (44)
+                           |  |  |  |     +--Podocoryna_australis
+                           |  |  |  |  +--| (81)
+                           |  |  |  |  |  +--Podocoryna_carnea
+                           |  |  |  +--| (80)
+                           |  |  |     +**Podocoryna_exigua
+                           |  +--| (48)
+                           |     |  +--Podocoryna_areolata
+                           |     +--| (52)
+                           |        |  +--Podocoryna_bella
+                           |        +--| (94)
+                           |           +--Podocoryna_borealis
+                        +--| (76)
+                        |  +--Podocoryna_pruvoti
+                     +--| (92)
+                     |  |  +--Clava_multicornis
+                     |  +--| (99)
+                     |     |  +--Stylactis_fucicola
+                     |     +**| (85)
+                     |        +--Stylactis_inermis
+                  +--| (77)
+                  |  |  +---------Podocoryna_martinicana
+                  |  +--| (72)
+                  |     |  +--Schuchertinia_allmanii
+                  |     +**| (82)
+                  |        |  +--Schuchertinia_antonii
+                  |        +--| (91)
+                  |           +--Schuchertinia_conchicola
+               +--| (46)
+               |  |  +--Hydractinia_pacifica
+               |  +--| (56)
+               |     |  +--Schuchertinia_milleri
+               |     +--| (82)
+               |        +**Schuchertinia_uchidai
+            +--| (40)
+            |  |           +-------Clavactinia_rubricata
+            |  |        +**| (40)
+            |  |        |  +--Schuchertinia_epiconcha
+            |  |     +--| (49)
+            |  |     |  +--Hydractinia_yerii
+            |  |  +--| (48)
+            |  |  |  +--Schuchertinia_reticulata
+            |  +--| (53)
+            |     +**Hydractinia_aculeata
+         +--| (47)
+         |  |           +**Hydractinia_echinata
+         |  |        +--| (97)
+         |  |        |  +**Hydractinia_polyclina
+         |  |     +--| (100)
+         |  |     |  +--Hydractinia_symbiolongicarpus
+         |  |  +--| (100)
+         |  |  |  +--Janaria_mirabilis
+         |  +--| (90)
+         |     +--Hydrissa_sodalis
+      +--| (61)
+      |  |        +-------Clavactinia_gallensis
+      |  |     +--| (78)
+      |  |     |  +--Clavactinia_serrata
+      |  |  +--| (69)
+      |  |  |  +--Crypthelia_cryptotrema
+      |  +**| (34)
+      |     +--Hydractinia_proboscidea
+   +--| (59)
+   |  +---Leuckartiara_octona
++--| (72)
+|  +-------------------Hydra_vulgaris
+|
++**Hydractinia_laevispina
+|
++-----------------------------------------------------------Abietinaria_filicula
+
+Tree in newick format:
+
+(((((((((((((Bouillonactinia_multigranosi:0.0000020021,Bouillonactinia_misakiensis:0.0000010000)99:0.0023258816,Bouillonactinia_carcinicola:0.0014639631)99:0.0059491327,(((Podocoryna_americana:0.0000010000,Podocoryna_hayamaensis:0.0038547816)60:0.0002330457,((Podocoryna_australis:0.0034970096,Podocoryna_carnea:0.0007305389)81:0.0006476581,Podocoryna_exigua:0.0000024666)80:0.0006984430)44:0.0000024704,(Podocoryna_areolata:0.0039374618,(Podocoryna_bella:0.0007208502,Podocoryna_borealis:0.0007075044)94:0.0006209767)52:0.0004511177)48:0.0004658316)82:0.0000022523,Podocoryna_pruvoti:0.0025910264)76:0.0007237880,(Clava_multicornis:0.0018076429,(Stylactis_fucicola:0.0019153131,Stylactis_inermis:0.0031992697)85:0.0000020989)99:0.0023401213)92:0.0019548630,(Podocoryna_martinicana:0.0494879559,(Schuchertinia_allmanii:0.0041060314,(Schuchertinia_antonii:0.0038976139,Schuchertinia_conchicola:0.0023410592)91:0.0006490573)82:0.0000027536)72:0.0017883627)77:0.0006719611,(Hydractinia_pacifica:0.0028110555,(Schuchertinia_milleri:0.0068764490,Schuchertinia_uchidai:0.0000010000)82:0.0015902469)56:0.0007371947)46:0.0008242291,((((Clavactinia_rubricata:0.0387701114,Schuchertinia_epiconcha:0.0066201470)40:0.0000027125,Hydractinia_yerii:0.0183557045)49:0.0021464282,Schuchertinia_reticulata:0.0035771718)48:0.0004651574,Hydractinia_aculeata:0.0000026276)53:0.0008309744)40:0.0017510531,((((Hydractinia_echinata:0.0000027059,Hydractinia_polyclina:0.0000010000)97:0.0004942538,Hydractinia_symbiolongicarpus:0.0025352922)100:0.0029163984,Janaria_mirabilis:0.0055422503)100:0.0080448310,Hydrissa_sodalis:0.0133018220)90:0.0020469585)47:0.0015788182,(((Clavactinia_gallensis:0.0371738345,Clavactinia_serrata:0.0135352142)78:0.0013223532,Crypthelia_cryptotrema:0.0172585134)69:0.0011774140,Hydractinia_proboscidea:0.0028904213)34:0.0000021147)61:0.0041857083,Leuckartiara_octona:0.0222624954)59:0.0013709356,Hydra_vulgaris:0.0921344907)72:0.0123864966,Hydractinia_laevispina:0.0000021830,Abietinaria_filicula:0.2755967193);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -15128.990468
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                    +--Bouillonactinia_multigranosi
+                                 +--| (99)
+                                 |  +--Bouillonactinia_misakiensis
+                              +--| (99)
+                              |  +--Bouillonactinia_carcinicola
+                           +--| (82)
+                           |  |        +--Podocoryna_americana
+                           |  |     +--| (60)
+                           |  |     |  +--Podocoryna_hayamaensis
+                           |  |  +--| (44)
+                           |  |  |  |     +--Podocoryna_australis
+                           |  |  |  |  +--| (81)
+                           |  |  |  |  |  +--Podocoryna_carnea
+                           |  |  |  +--| (80)
+                           |  |  |     +--Podocoryna_exigua
+                           |  +--| (48)
+                           |     |  +--Podocoryna_areolata
+                           |     +--| (52)
+                           |        |  +--Podocoryna_bella
+                           |        +--| (94)
+                           |           +--Podocoryna_borealis
+                        +--| (76)
+                        |  +--Podocoryna_pruvoti
+                     +--| (92)
+                     |  |  +--Clava_multicornis
+                     |  +--| (99)
+                     |     |  +--Stylactis_fucicola
+                     |     +--| (85)
+                     |        +--Stylactis_inermis
+                  +--| (77)
+                  |  |  +---------Podocoryna_martinicana
+                  |  +--| (72)
+                  |     |  +--Schuchertinia_allmanii
+                  |     +--| (82)
+                  |        |  +--Schuchertinia_antonii
+                  |        +--| (91)
+                  |           +--Schuchertinia_conchicola
+               +--| (46)
+               |  |  +--Hydractinia_pacifica
+               |  +--| (56)
+               |     |  +--Schuchertinia_milleri
+               |     +--| (82)
+               |        +--Schuchertinia_uchidai
+            +--| (40)
+            |  |           +-------Clavactinia_rubricata
+            |  |        +--| (40)
+            |  |        |  +--Schuchertinia_epiconcha
+            |  |     +--| (49)
+            |  |     |  +--Hydractinia_yerii
+            |  |  +--| (48)
+            |  |  |  +--Schuchertinia_reticulata
+            |  +--| (53)
+            |     +--Hydractinia_aculeata
+         +--| (47)
+         |  |           +--Hydractinia_echinata
+         |  |        +--| (97)
+         |  |        |  +--Hydractinia_polyclina
+         |  |     +--| (100)
+         |  |     |  +--Hydractinia_symbiolongicarpus
+         |  |  +--| (100)
+         |  |  |  +--Janaria_mirabilis
+         |  +--| (90)
+         |     +--Hydrissa_sodalis
+      +--| (61)
+      |  |        +-------Clavactinia_gallensis
+      |  |     +--| (78)
+      |  |     |  +--Clavactinia_serrata
+      |  |  +--| (69)
+      |  |  |  +--Crypthelia_cryptotrema
+      |  +**| (34)
+      |     +--Hydractinia_proboscidea
+   +--| (59)
+   |  +---Leuckartiara_octona
++--| (72)
+|  +-------------------Hydra_vulgaris
+|
++--Hydractinia_laevispina
+|
++-----------------------------------------------------------Abietinaria_filicula
+
+
+Consensus tree in newick format: 
+
+(((((((((((((Bouillonactinia_multigranosi:0.0000020036,Bouillonactinia_misakiensis:0.0000026250)99:0.0023270373,Bouillonactinia_carcinicola:0.0014655055)99:0.0059531488,(((Podocoryna_americana:0.0000021089,Podocoryna_hayamaensis:0.0038572301)60:0.0002331447,((Podocoryna_australis:0.0034989916,Podocoryna_carnea:0.0007301167)81:0.0006477982,Podocoryna_exigua:0.0000021089)80:0.0006982254)44:0.0000024791,(Podocoryna_areolata:0.0039398458,(Podocoryna_bella:0.0007215866,Podocoryna_borealis:0.0007077194)94:0.0006220481)52:0.0004505067)48:0.0004660141)82:0.0000021866,Podocoryna_pruvoti:0.0025926832)76:0.0007241471,(Clava_multicornis:0.0018077415,(Stylactis_fucicola:0.0019159479,Stylactis_inermis:0.0032007096)85:0.0000024106)99:0.0023421824)92:0.0019551449,(Podocoryna_martinicana:0.0495085836,(Schuchertinia_allmanii:0.0041081873,(Schuchertinia_antonii:0.0038997795,Schuchertinia_conchicola:0.0023412725)91:0.0006489945)82:0.0000022326)72:0.0017914218)77:0.0006721010,(Hydractinia_pacifica:0.0028123656,(Schuchertinia_milleri:0.0068798912,Schuchertinia_uchidai:0.0000026250)82:0.0015897003)56:0.0007373801)46:0.0008258825,((((Clavactinia_rubricata:0.0387880413,Schuchertinia_epiconcha:0.0066235888)40:0.0000021180,Hydractinia_yerii:0.0183626587)49:0.0021451706,Schuchertinia_reticulata:0.0035791559)48:0.0004683648,Hydractinia_aculeata:0.0000021366)53:0.0008280456)40:0.0017523846,((((Hydractinia_echinata:0.0000022288,Hydractinia_polyclina:0.0000021065)97:0.0004952444,Hydractinia_symbiolongicarpus:0.0025365570)100:0.0029171145,Janaria_mirabilis:0.0055451070)100:0.0080495201,Hydrissa_sodalis:0.0133094573)90:0.0020457809)47:0.0015782437,(((Clavactinia_gallensis:0.0371909471,Clavactinia_serrata:0.0135412195)78:0.0013222178,Crypthelia_cryptotrema:0.0172671256)69:0.0011789478,Hydractinia_proboscidea:0.0028920190)34:0.0000010192)61:0.0041889720,Leuckartiara_octona:0.0222705772)59:0.0012814840,Hydra_vulgaris:0.0922616250)72:0.0124416617,Hydractinia_laevispina:0.0000024355,Abietinaria_filicula:0.2757285438);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 19:28:30 2026
+Total CPU time used: 36.381491 seconds (0h:0m:36s)
+Total wall-clock time used: 36.93241405 seconds (0h:0m:36s)
+

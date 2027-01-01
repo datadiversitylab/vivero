@@ -1,0 +1,258 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 27 taxa with 4 partitions and 2787 total sites (38.2809% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	11	383	78	35	323	323	16S.fasta
+   2	DNA	21	584	232	197	361	361	COI.fasta
+   3	DNA	18	423	166	124	276	276	CYTB.fasta
+   4	DNA	16	1397	336	247	971	971	RAG1.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM2u+I:16S.fasta,TIM2+F+I+G4:COI.fasta,TIM2e+I+G4:CYTB.fasta,TN+G4:RAG1.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM2u+I           -1052.699    2113.398 + 3.03e-314    2113.504 + 3.23e-314    2129.190 + 1.48e-323
+   2  TIM2+F+I+G4       -4432.836    8883.673 + 3.03e-314    8883.986 + 3.23e-314    8923.002 + 1.48e-323
+   3  TIM2e+I+G4        -2722.300    5456.599 + 3.03e-314    5456.801 + 3.23e-314    5480.884 + 1.48e-323
+   4  TN+G4             -5624.282   11256.565 + 3.03e-314   11256.594 + 3.23e-314   11277.533 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM2u+F+I      0.2924  TPM2u{29.4231,132.478}+F{0.259285,0.239807,0.258246,0.242663}+I{0.79857}
+   2  TIM2+F+I+G4    2.2491  TIM2{5.63172,15.2349,49.3674}+F{0.267367,0.238091,0.183676,0.310866}+I{0.585573}+G4{1.18476}
+   3  TIM2e+I+G4     1.9330  TIM2e{12.8423,13.3634,100}+FQ+I{0.611697}+G4{1.73248}
+   4  TN+F+G4        0.3893  TN{3.75212,6.84163}+F{0.25637,0.241078,0.281074,0.221477}+G4{0.322199}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -13826.1191 (s.e. 305.6490)
+Unconstrained log-likelihood (without tree): -9943.1787
+Number of free parameters (#branches + #model parameters): 79
+Akaike information criterion (AIC) score: 27810.2383
+Corrected Akaike information criterion (AICc) score: 27814.9077
+Bayesian information criterion (BIC) score: 28278.9232
+
+Marginal log-likelihood of the tree: -16489.3049
+Marginal Akaike information criterion (mAIC) score: 33136.6098
+
+Total tree length (sum of branch lengths): 1.9994
+Sum of internal branch lengths: 0.5341 (26.7140% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Poecilia_mexicana' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                                      +--Dermogenys_collettei
+                                                   +--| (89)
+                                                   |  |  +--Dermogenys_pusilla
+                                                   |  +--| (88)
+                                                   |     +--Dermogenys_sumatrana
+                                                +--| (94)
+                                                |  +--Dermogenys_siamensis
+                                             +--| (84)
+                                             |  +-----Dermogenys_burmanica
+                                          +--| (76)
+                                          |  +-----Dermogenys_bruneiensis
+                                       +--| (70)
+                                       |  +----------Dermogenys_bispina
+                                    +--| (42)
+                                    |  +-----------Dermogenys_orientalis
+                                 +--| (75)
+                                 |  |     +------Nomorhamphus_ravnaki
+                                 |  |  +--| (68)
+                                 |  |  |  |  +--Nomorhamphus_weberi
+                                 |  |  |  +--| (86)
+                                 |  |  |     +--Nomorhamphus_megarrhamphus
+                                 |  +--| (58)
+                                 |     +------Nomorhamphus_viviparus
+                            +----| (62)
+                            |    +------------Nomorhamphus_liemi
+                      +-----| (99)
+                      |     |           +----Hemirhamphodon_pogonognathus
+                      |     +-----------| (100)
+                      |                 |  +---Hemirhamphodon_byssus
+                      |                 +--| (98)
+                      |                    +--Hemirhamphodon_kuekenthali
+             +--------| (100)
+             |        |     +--------------Strongylura_marina
+             |        |  +--| (86)
+             |        |  |  +-----------------Scomberesox_saurus
+             |        +--| (94)
+             |           |         +------------Zenarchopterus_buffonis
+             |           +---------| (100)
+             |                     |      +----Zenarchopterus_dispar
+             |                     |  +---| (92)
+             |                     |  |   |  +-------------Zenarchopterus_ectuntio
+             |                     |  |   +--| (85)
+             |                     |  |      +------------Zenarchopterus_philippinus
+             |                     +--| (54)
+             |                        +--------Zenarchopterus_gilli
++------------| (100)
+|            |         +---------------Hemiramphus_far
+|            +---------| (100)
+|                      +---------------Cheilopogon_pinnatibarbatus
+|
++---------------------------------------------------Oryzias_latipes
+|
++----------------------------------------------------Poecilia_mexicana
+
+Tree in newick format:
+
+((((((((((((Dermogenys_collettei:0.0041174264,(Dermogenys_pusilla:0.0049572276,Dermogenys_sumatrana:0.0039594877)88:0.0050860102)89:0.0066743489,Dermogenys_siamensis:0.0091301570)94:0.0124265118,Dermogenys_burmanica:0.0307858285)84:0.0123017614,Dermogenys_bruneiensis:0.0321686165)76:0.0063995077,Dermogenys_bispina:0.0524055924)70:0.0095619559,Dermogenys_orientalis:0.0570028949)42:0.0153579898,((Nomorhamphus_ravnaki:0.0341740833,(Nomorhamphus_weberi:0.0047648835,Nomorhamphus_megarrhamphus:0.0076644883)86:0.0185800081)68:0.0077064753,Nomorhamphus_viviparus:0.0359826979)58:0.0156586044)75:0.0156246927,Nomorhamphus_liemi:0.0609766194)62:0.0268155977,(Hemirhamphodon_pogonognathus:0.0255067715,(Hemirhamphodon_byssus:0.0190280262,Hemirhamphodon_kuekenthali:0.0180193420)98:0.0181957530)100:0.0587751694)99:0.0316030961,((Strongylura_marina:0.0718946067,Scomberesox_saurus:0.0869093689)86:0.0100058246,(Zenarchopterus_buffonis:0.0638213870,((Zenarchopterus_dispar:0.0238733564,(Zenarchopterus_ectuntio:0.0661219199,Zenarchopterus_philippinus:0.0617379528)85:0.0170529251)92:0.0205227968,Zenarchopterus_gilli:0.0424499632)54:0.0077004937)100:0.0475417977)94:0.0120559974)100:0.0445132819,(Hemiramphus_far:0.0750011516,Cheilopogon_pinnatibarbatus:0.0760235473)100:0.0485061112)100:0.0654485354,Oryzias_latipes:0.2451174279,Poecilia_mexicana:0.2516732474);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -13826.095205
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                                      +--Dermogenys_collettei
+                                                   +--| (89)
+                                                   |  |  +--Dermogenys_pusilla
+                                                   |  +--| (88)
+                                                   |     +--Dermogenys_sumatrana
+                                                +--| (94)
+                                                |  +--Dermogenys_siamensis
+                                             +--| (84)
+                                             |  +-----Dermogenys_burmanica
+                                          +--| (76)
+                                          |  +-----Dermogenys_bruneiensis
+                                       +--| (70)
+                                       |  +----------Dermogenys_bispina
+                                    +--| (42)
+                                    |  +-----------Dermogenys_orientalis
+                                 +--| (75)
+                                 |  |     +------Nomorhamphus_ravnaki
+                                 |  |  +--| (68)
+                                 |  |  |  |  +--Nomorhamphus_weberi
+                                 |  |  |  +--| (86)
+                                 |  |  |     +--Nomorhamphus_megarrhamphus
+                                 |  +--| (58)
+                                 |     +------Nomorhamphus_viviparus
+                            +----| (62)
+                            |    +------------Nomorhamphus_liemi
+                      +-----| (99)
+                      |     |           +----Hemirhamphodon_pogonognathus
+                      |     +-----------| (100)
+                      |                 |  +---Hemirhamphodon_byssus
+                      |                 +--| (98)
+                      |                    +--Hemirhamphodon_kuekenthali
+             +--------| (100)
+             |        |     +--------------Strongylura_marina
+             |        |  +--| (86)
+             |        |  |  +-----------------Scomberesox_saurus
+             |        +--| (94)
+             |           |         +------------Zenarchopterus_buffonis
+             |           +---------| (100)
+             |                     |      +----Zenarchopterus_dispar
+             |                     |  +---| (92)
+             |                     |  |   |  +-------------Zenarchopterus_ectuntio
+             |                     |  |   +--| (85)
+             |                     |  |      +------------Zenarchopterus_philippinus
+             |                     +--| (54)
+             |                        +--------Zenarchopterus_gilli
++------------| (100)
+|            |         +---------------Hemiramphus_far
+|            +---------| (100)
+|                      +---------------Cheilopogon_pinnatibarbatus
+|
++---------------------------------------------------Oryzias_latipes
+|
++----------------------------------------------------Poecilia_mexicana
+
+
+Consensus tree in newick format: 
+
+((((((((((((Dermogenys_collettei:0.0041038600,(Dermogenys_pusilla:0.0049649433,Dermogenys_sumatrana:0.0039535397)88:0.0051076351)89:0.0066820689,Dermogenys_siamensis:0.0091261264)94:0.0132342577,Dermogenys_burmanica:0.0306066363)84:0.0110981105,Dermogenys_bruneiensis:0.0322389735)76:0.0086491045,Dermogenys_bispina:0.0520642088)70:0.0100308038,Dermogenys_orientalis:0.0566077102)42:0.0126377034,((Nomorhamphus_ravnaki:0.0341501054,(Nomorhamphus_weberi:0.0047346941,Nomorhamphus_megarrhamphus:0.0076851672)86:0.0186196434)68:0.0077122664,Nomorhamphus_viviparus:0.0359637411)58:0.0156646825)75:0.0182317319,Nomorhamphus_liemi:0.0611724716)62:0.0246508392,(Hemirhamphodon_pogonognathus:0.0254662268,(Hemirhamphodon_byssus:0.0190262839,Hemirhamphodon_kuekenthali:0.0180246864)98:0.0182201824)100:0.0589383176)99:0.0315229429,((Strongylura_marina:0.0719160265,Scomberesox_saurus:0.0869102644)86:0.0100251108,(Zenarchopterus_buffonis:0.0638217525,((Zenarchopterus_dispar:0.0239035731,(Zenarchopterus_ectuntio:0.0661271223,Zenarchopterus_philippinus:0.0617586085)85:0.0170793933)92:0.0204566118,Zenarchopterus_gilli:0.0424675270)54:0.0077691984)100:0.0474963202)94:0.0120792740)100:0.0445189832,(Hemiramphus_far:0.0750128617,Cheilopogon_pinnatibarbatus:0.0759915985)100:0.0484681170)100:0.0654782817,Oryzias_latipes:0.2451142702,Poecilia_mexicana:0.2516347527);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 01:44:43 2027
+Total CPU time used: 18.630679 seconds (0h:0m:18s)
+Total wall-clock time used: 18.93301392 seconds (0h:0m:18s)
+

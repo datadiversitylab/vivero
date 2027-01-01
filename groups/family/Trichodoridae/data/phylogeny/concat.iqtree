@@ -1,0 +1,351 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 51 taxa with 3 partitions and 3017 total sites (37.0404% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	32	1698	604	332	1090	1090	18S.fasta
+   2	DNA	38	687	362	169	363	363	28S.fasta
+   3	DNA	26	632	563	462	89	89	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2+R3:18S.fasta,TPM2u+R3:28S.fasta,TIM3+G4:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2+R3           -9076.530   18169.060 + 3.04e-314   18169.145 + 3.23e-314   18212.558 + 1.48e-323
+   2  TPM2u+R3          -4954.599    9923.198 + 3.04e-314    9923.363 + 3.23e-314    9954.924 + 1.48e-323
+   3  TIM3+G4           -8419.929   16849.857 + 3.04e-314   16849.953 + 3.23e-314   16872.102 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F+R3      0.1962  TIM2{1.81203,2.74042,5.95445}+F{0.259757,0.221432,0.267024,0.251788}+R3{0.766846,0.178296,0.212896,2.85515,0.0202584,12.6083}
+   2  TPM2u+F+R3     0.4442  TPM2u{2.68343,6.52621}+F{0.2525,0.235797,0.303604,0.208099}+R3{0.651973,0.107595,0.259377,1.3291,0.0886494,6.60029}
+   3  TIM3+F+G4      3.7636  TIM3{0.782364,1.17919,1.89465}+F{0.222521,0.245514,0.275416,0.256549}+G4{1.105}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -22439.5620 (s.e. 405.8728)
+Unconstrained log-likelihood (without tree): -15595.1944
+Number of free parameters (#branches + #model parameters): 127
+Akaike information criterion (AIC) score: 45133.1240
+Corrected Akaike information criterion (AICc) score: 45144.3777
+Bayesian information criterion (BIC) score: 45896.6503
+
+Marginal log-likelihood of the tree: -25113.4071
+Marginal Akaike information criterion (mAIC) score: 50480.8142
+
+Total tree length (sum of branch lengths): 8.2489
+Sum of internal branch lengths: 1.7818 (21.6009% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Romanomermis_wuchangensis' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                                +---Nanidorus_minor
+                                             +--| (83)
+                                             |  |  +--Trichodorus_cedarus
+                                             |  +--| (100)
+                                             |     +--Trichodorus_nanjingensis
+                                          +--| (69)
+                                          |  |     +--Trichodorus_pakistanensis
+                                          |  |  +--| (87)
+                                          |  |  |  |     +--Trichodorus_californicus
+                                          |  |  |  |  +--| (100)
+                                          |  |  |  |  |  +--Trichodorus_intermedius
+                                          |  |  |  +--| (100)
+                                          |  |  |     +--Trichodorus_obscurus
+                                          |  +--| (87)
+                                          |     +--Trichodorus_pseudoaequalis
+                                       +--| (74)
+                                       |  |  +--Trichodorus_arasbaranensis
+                                       |  +--| (81)
+                                       |     +--Trichodorus_obtusus
+                                    +--| (75)
+                                    |  |        +--Trichodorus_beirensis
+                                    |  |     +--| (98)
+                                    |  |     |  |  +--Trichodorus_lusitanicus
+                                    |  |     |  +--| (99)
+                                    |  |     |     |  +--Trichodorus_parasilvestris
+                                    |  |     |     +--| (96)
+                                    |  |     |        +**Trichodorus_silvestris
+                                    |  |  +--| (93)
+                                    |  |  |  |  +--Trichodorus_andalusicus
+                                    |  |  |  +--| (98)
+                                    |  |  |     +--Trichodorus_asturanus
+                                    |  +--| (78)
+                                    |     |           +--Trichodorus_cylindricus
+                                    |     |        +--| (68)
+                                    |     |        |  +--Trichodorus_primitivus
+                                    |     |     +--| (64)
+                                    |     |     |  +--Trichodorus_variopapillatus
+                                    |     |  +--| (61)
+                                    |     |  |  +--Trichodorus_viruliferus
+                                    |     +--| (96)
+                                    |        +--Trichodorus_gilanensis
+                                 +--| (71)
+                                 |  |                 +--Trichodorus_orientalis
+                                 |  |              +--| (90)
+                                 |  |              |  +--Trichodorus_minzi
+                                 |  |           +--| (96)
+                                 |  |           |  +--Trichodorus_persicus
+                                 |  |        +--| (99)
+                                 |  |        |  |        +--Trichodorus_giennensis
+                                 |  |        |  |     +--| (100)
+                                 |  |        |  |     |  +--Trichodorus_paragiennensis
+                                 |  |        |  |  +--| (83)
+                                 |  |        |  |  |  +--Trichodorus_iliplaensis
+                                 |  |        |  +--| (96)
+                                 |  |        |     +--Trichodorus_onubensis
+                                 |  |     +--| (97)
+                                 |  |     |  |  +--Trichodorus_sparsus
+                                 |  |     |  +--| (97)
+                                 |  |     |     +--Trichodorus_variabilis
+                                 |  |  +--| (69)
+                                 |  |  |  +--Trichodorus_iranicus
+                                 |  +--| (76)
+                                 |     +--Trichodorus_similis
+                              +--| (48)
+                              |  |        +--Nanidorus_nanus
+                              |  |     +--| (84)
+                              |  |     |  +--Nanidorus_renifer
+                              |  |  +--| (80)
+                              |  |  |  +--Monotrichodorus_vangundyi
+                              |  +--| (75)
+                              |     +---Trichodorus_japonicus
+                           +--| (82)
+                           |  +---Trichodorus_borneoensis
+               +-----------| (100)
+               |           |        +--Paratrichodorus_allius
+               |           |     +--| (99)
+               |           |     |  +--Paratrichodorus_teres
+               |           |  +--| (84)
+               |           |  |  +--Paratrichodorus_porosus
+               |           +--| (99)
+               |              |     +---------Paratrichodorus_anemones
+               |              |  +--| (91)
+               |              |  |  |  +--Paratrichodorus_divergens
+               |              |  |  +--| (99)
+               |              |  |     +--Paratrichodorus_hispanus
+               |              +--| (91)
+               |                 |  +--Paratrichodorus_macrostylus
+               |                 +--| (100)
+               |                    +--Paratrichodorus_pachydermus
+            +--| (97)
+            |  +----------------Tylolaimophorus_minor
++-----------| (80)
+|           |     +----------Tripyla_glomerans
+|           |  +--| (86)
+|           |  |  +-----------------------Ironus_longicaudatus
+|           +--| (53)
+|              +---------Prismatolaimus_dolichurus
+|
++-----------------------------------------------------------Viscosia_elegans
+|
++-----------------------------------Romanomermis_wuchangensis
+
+Tree in newick format:
+
+(((((((((((Nanidorus_minor:0.1366296329,(Trichodorus_cedarus:0.0321928216,Trichodorus_nanjingensis:0.0301768048)100:0.0276856414)83:0.0312858230,((Trichodorus_pakistanensis:0.0119522949,((Trichodorus_californicus:0.0352582417,Trichodorus_intermedius:0.0229215079)100:0.0091955739,Trichodorus_obscurus:0.0196142593)100:0.0852904207)87:0.0080120421,Trichodorus_pseudoaequalis:0.0405778311)87:0.0095636733)69:0.0159176726,(Trichodorus_arasbaranensis:0.0416756546,Trichodorus_obtusus:0.0775867920)81:0.0018242051)74:0.0059226176,(((Trichodorus_beirensis:0.0159528077,(Trichodorus_lusitanicus:0.0088261622,(Trichodorus_parasilvestris:0.0035405162,Trichodorus_silvestris:0.0000026543)96:0.0112319463)99:0.0199896196)98:0.0066659343,(Trichodorus_andalusicus:0.0213065069,Trichodorus_asturanus:0.0194301437)98:0.0147980719)93:0.0101699984,((((Trichodorus_cylindricus:0.0623732224,Trichodorus_primitivus:0.0488671403)68:0.0082040883,Trichodorus_variopapillatus:0.0470396567)64:0.0048795161,Trichodorus_viruliferus:0.0220301342)61:0.0016302588,Trichodorus_gilanensis:0.0251843082)96:0.0160321077)78:0.0031520556)75:0.1063340300,((((((Trichodorus_orientalis:0.0156585391,Trichodorus_minzi:0.0201658303)90:0.0045768176,Trichodorus_persicus:0.0092375786)96:0.0081825466,(((Trichodorus_giennensis:0.0103724642,Trichodorus_paragiennensis:0.0108587230)100:0.0393042645,Trichodorus_iliplaensis:0.0296088614)83:0.0077172350,Trichodorus_onubensis:0.0395365707)96:0.0174593418)99:0.0260295713,(Trichodorus_sparsus:0.0246788485,Trichodorus_variabilis:0.0224132374)97:0.0120051890)97:0.0146819874,Trichodorus_iranicus:0.0804314018)69:0.0110488382,Trichodorus_similis:0.0680701732)76:0.0035233287)71:0.0149692812,(((Nanidorus_nanus:0.0349033209,Nanidorus_renifer:0.0657073070)84:0.0234365860,Monotrichodorus_vangundyi:0.0852210712)80:0.0325456372,Trichodorus_japonicus:0.1113854841)75:0.0453384489)48:0.0049296884,Trichodorus_borneoensis:0.1354890461)82:0.0178988912,(((Paratrichodorus_allius:0.0292090993,Paratrichodorus_teres:0.0463679508)99:0.0326440959,Paratrichodorus_porosus:0.0438912590)84:0.0129505961,((Paratrichodorus_anemones:0.2982327463,(Paratrichodorus_divergens:0.0473009466,Paratrichodorus_hispanus:0.0341549213)99:0.0380061652)91:0.0166958885,(Paratrichodorus_macrostylus:0.0247608029,Paratrichodorus_pachydermus:0.0209540223)100:0.0283118039)91:0.0125314919)99:0.0667134785)100:0.3460971781,Tylolaimophorus_minor:0.4959592862)97:0.0899403260,((Tripyla_glomerans:0.3050816968,Ironus_longicaudatus:0.6632471606)86:0.0524562612,Prismatolaimus_dolichurus:0.2982710711)53:0.0730261673)80:0.3310283129,Viscosia_elegans:1.6541846141,Romanomermis_wuchangensis:1.0185805377);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -22439.562476
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                                +---Nanidorus_minor
+                                             +--| (83)
+                                             |  |  +--Trichodorus_cedarus
+                                             |  +--| (100)
+                                             |     +--Trichodorus_nanjingensis
+                                          +--| (69)
+                                          |  |     +--Trichodorus_pakistanensis
+                                          |  |  +--| (87)
+                                          |  |  |  |     +--Trichodorus_californicus
+                                          |  |  |  |  +--| (100)
+                                          |  |  |  |  |  +--Trichodorus_intermedius
+                                          |  |  |  +--| (100)
+                                          |  |  |     +--Trichodorus_obscurus
+                                          |  +--| (87)
+                                          |     +--Trichodorus_pseudoaequalis
+                                       +--| (74)
+                                       |  |  +--Trichodorus_arasbaranensis
+                                       |  +--| (81)
+                                       |     +--Trichodorus_obtusus
+                                    +--| (75)
+                                    |  |        +--Trichodorus_beirensis
+                                    |  |     +--| (98)
+                                    |  |     |  |  +--Trichodorus_lusitanicus
+                                    |  |     |  +--| (99)
+                                    |  |     |     |  +--Trichodorus_parasilvestris
+                                    |  |     |     +--| (96)
+                                    |  |     |        +--Trichodorus_silvestris
+                                    |  |  +--| (93)
+                                    |  |  |  |  +--Trichodorus_andalusicus
+                                    |  |  |  +--| (98)
+                                    |  |  |     +--Trichodorus_asturanus
+                                    |  +--| (78)
+                                    |     |           +--Trichodorus_cylindricus
+                                    |     |        +--| (68)
+                                    |     |        |  +--Trichodorus_primitivus
+                                    |     |     +--| (64)
+                                    |     |     |  +--Trichodorus_variopapillatus
+                                    |     |  +--| (61)
+                                    |     |  |  +--Trichodorus_viruliferus
+                                    |     +--| (96)
+                                    |        +--Trichodorus_gilanensis
+                                 +--| (71)
+                                 |  |                 +--Trichodorus_orientalis
+                                 |  |              +--| (90)
+                                 |  |              |  +--Trichodorus_minzi
+                                 |  |           +--| (96)
+                                 |  |           |  +--Trichodorus_persicus
+                                 |  |        +--| (99)
+                                 |  |        |  |        +--Trichodorus_giennensis
+                                 |  |        |  |     +--| (100)
+                                 |  |        |  |     |  +--Trichodorus_paragiennensis
+                                 |  |        |  |  +--| (83)
+                                 |  |        |  |  |  +--Trichodorus_iliplaensis
+                                 |  |        |  +--| (96)
+                                 |  |        |     +--Trichodorus_onubensis
+                                 |  |     +--| (97)
+                                 |  |     |  |  +--Trichodorus_sparsus
+                                 |  |     |  +--| (97)
+                                 |  |     |     +--Trichodorus_variabilis
+                                 |  |  +--| (69)
+                                 |  |  |  +--Trichodorus_iranicus
+                                 |  +--| (76)
+                                 |     +--Trichodorus_similis
+                              +--| (48)
+                              |  |        +--Nanidorus_nanus
+                              |  |     +--| (84)
+                              |  |     |  +--Nanidorus_renifer
+                              |  |  +--| (80)
+                              |  |  |  +--Monotrichodorus_vangundyi
+                              |  +--| (75)
+                              |     +---Trichodorus_japonicus
+                           +--| (82)
+                           |  +---Trichodorus_borneoensis
+               +-----------| (100)
+               |           |        +--Paratrichodorus_allius
+               |           |     +--| (99)
+               |           |     |  +--Paratrichodorus_teres
+               |           |  +--| (84)
+               |           |  |  +--Paratrichodorus_porosus
+               |           +--| (99)
+               |              |     +---------Paratrichodorus_anemones
+               |              |  +--| (91)
+               |              |  |  |  +--Paratrichodorus_divergens
+               |              |  |  +--| (99)
+               |              |  |     +--Paratrichodorus_hispanus
+               |              +--| (91)
+               |                 |  +--Paratrichodorus_macrostylus
+               |                 +--| (100)
+               |                    +--Paratrichodorus_pachydermus
+            +--| (97)
+            |  +----------------Tylolaimophorus_minor
++-----------| (80)
+|           |     +----------Tripyla_glomerans
+|           |  +--| (86)
+|           |  |  +-----------------------Ironus_longicaudatus
+|           +--| (53)
+|              +---------Prismatolaimus_dolichurus
+|
++-----------------------------------------------------------Viscosia_elegans
+|
++-----------------------------------Romanomermis_wuchangensis
+
+
+Consensus tree in newick format: 
+
+(((((((((((Nanidorus_minor:0.1366531870,(Trichodorus_cedarus:0.0321970900,Trichodorus_nanjingensis:0.0301824021)100:0.0276898027)83:0.0312899985,((Trichodorus_pakistanensis:0.0119569998,((Trichodorus_californicus:0.0352629668,Trichodorus_intermedius:0.0229243623)100:0.0091946852,Trichodorus_obscurus:0.0196168472)100:0.0853022390)87:0.0080086256,Trichodorus_pseudoaequalis:0.0405836783)87:0.0095654218)69:0.0159214094,(Trichodorus_arasbaranensis:0.0416830396,Trichodorus_obtusus:0.0776026005)81:0.0018240407)74:0.0059224301,(((Trichodorus_beirensis:0.0159558916,(Trichodorus_lusitanicus:0.0088274480,(Trichodorus_parasilvestris:0.0035413768,Trichodorus_silvestris:0.0000024233)96:0.0112352468)99:0.0199929343)98:0.0066676961,(Trichodorus_andalusicus:0.0213107988,Trichodorus_asturanus:0.0194343832)98:0.0148011729)93:0.0101711799,((((Trichodorus_cylindricus:0.0623876139,Trichodorus_primitivus:0.0488771603)68:0.0082030504,Trichodorus_variopapillatus:0.0470473686)64:0.0048797160,Trichodorus_viruliferus:0.0220339145)61:0.0016303562,Trichodorus_gilanensis:0.0251881073)96:0.0160345482)78:0.0031521488)75:0.1063547378,((((((Trichodorus_orientalis:0.0156534661,Trichodorus_minzi:0.0201689411)90:0.0045661734,Trichodorus_persicus:0.0092422220)96:0.0081706207,(((Trichodorus_giennensis:0.0103752761,Trichodorus_paragiennensis:0.0108599583)100:0.0393001427,Trichodorus_iliplaensis:0.0296248442)83:0.0077192514,Trichodorus_onubensis:0.0395435915)96:0.0174674143)99:0.0260583022,(Trichodorus_sparsus:0.0246890496,Trichodorus_variabilis:0.0224185034)97:0.0119958913)97:0.0146782459,Trichodorus_iranicus:0.0804522003)69:0.0110546194,Trichodorus_similis:0.0680832230)76:0.0035236872)71:0.0149970330,(((Nanidorus_nanus:0.0349177391,Nanidorus_renifer:0.0656715236)84:0.0235378868,Monotrichodorus_vangundyi:0.0852406576)80:0.0324291511,Trichodorus_japonicus:0.1114215262)75:0.0453990695)48:0.0046570068,Trichodorus_borneoensis:0.1356157707)82:0.0181765788,(((Paratrichodorus_allius:0.0292131323,Paratrichodorus_teres:0.0463765342)99:0.0326449936,Paratrichodorus_porosus:0.0438960865)84:0.0129492175,((Paratrichodorus_anemones:0.2982987018,(Paratrichodorus_divergens:0.0473115430,Paratrichodorus_hispanus:0.0341567395)99:0.0380101078)91:0.0166953274,(Paratrichodorus_macrostylus:0.0247585179,Paratrichodorus_pachydermus:0.0209611246)100:0.0283158777)91:0.0125331981)99:0.0666875489)100:0.3461625677,Tylolaimophorus_minor:0.4960532559)97:0.0899375391,((Tripyla_glomerans:0.3051207413,Ironus_longicaudatus:0.6633124211)86:0.0524478124,Prismatolaimus_dolichurus:0.2983088228)53:0.0730288095)80:0.3315597906,Viscosia_elegans:1.6540092576,Romanomermis_wuchangensis:1.0183350969);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 01:34:27 2027
+Total CPU time used: 61.007111 seconds (0h:1m:1s)
+Total wall-clock time used: 62.2022109 seconds (0h:1m:2s)
+

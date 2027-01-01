@@ -1,0 +1,188 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 11 taxa with 2 partitions and 830 total sites (4.05257% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	10	370	72	25	313	313	ITS.fasta
+   2	DNA	11	460	75	33	390	390	RPS4.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: HKY+G4:ITS.fasta,HKY+F+G4:RPS4.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  HKY+G4             -974.198    1954.397 + 3.01e-314    1954.462 + 3.23e-314    1966.137 + 1.48e-323
+   2  HKY+F+G4          -1160.084    2332.168 + 3.01e-314    2332.354 + 3.23e-314    2356.956 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  HKY+F+G4       1.0182  HKY{3.73181}+F{0.236338,0.262968,0.289043,0.21165}+G4{0.111427}
+   2  HKY+F+G4       0.9853  HKY{8.4709}+F{0.308761,0.156697,0.175428,0.359114}+G4{0.14381}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -2130.0997 (s.e. 78.3881)
+Unconstrained log-likelihood (without tree): -2095.8655
+Number of free parameters (#branches + #model parameters): 30
+Akaike information criterion (AIC) score: 4320.1994
+Corrected Akaike information criterion (AICc) score: 4322.5273
+Bayesian information criterion (BIC) score: 4461.8421
+
+Marginal log-likelihood of the tree: -2307.8043
+Marginal Akaike information criterion (mAIC) score: 4675.6085
+
+Total tree length (sum of branch lengths): 0.2436
+Sum of internal branch lengths: 0.0724 (29.7288% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Lopidium_concinnum' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                                +---------Crossomitrium_epiphyllum
+         +--------------------------------------| (100)
+         |                                      |  +-----Crossomitrium_patrisiae
+         |                                      +--| (73)
+         |                                         +-----Crossomitrium_rotundifolium
+      +--| (49)
+      |  |        +-----------------------------Lepidopilidium_nitens
+      |  +--------| (61)
+      |           +----------------------Leucomium_strumosum
+   +--| (48)
+   |  |           +--------Hookeria_acutifolia
+   |  +-----------| (94)
+   |              +---------Hookeria_lucens
++--| (55)
+|  +----------------------Bryobrothera_crenulata
+|
+|  +-----------Rhynchostegium_serrulatum
++--| (55)
+|  +---------------Hypnum_cupressiforme
+|
++-------------------------------Lopidium_concinnum
+
+Tree in newick format:
+
+(((((Crossomitrium_epiphyllum:0.0103534426,(Crossomitrium_patrisiae:0.0056897833,Crossomitrium_rotundifolium:0.0057063343)73:0.0035163691)100:0.0369417741,(Lepidopilidium_nitens:0.0290007321,Leucomium_strumosum:0.0222962501)61:0.0086124738)49:0.0028757402,(Hookeria_acutifolia:0.0085654807,Hookeria_lucens:0.0097162530)94:0.0114438585)48:0.0031618639,Bryobrothera_crenulata:0.0217325495)55:0.0033438036,(Rhynchostegium_serrulatum:0.0121875132,Hypnum_cupressiforme:0.0153962491)55:0.0025164112,Lopidium_concinnum:0.0305193857);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -2130.099696
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                                +---------Crossomitrium_epiphyllum
+         +--------------------------------------| (100)
+         |                                      |  +-----Crossomitrium_patrisiae
+         |                                      +--| (73)
+         |                                         +-----Crossomitrium_rotundifolium
+      +--| (49)
+      |  |        +-----------------------------Lepidopilidium_nitens
+      |  +--------| (61)
+      |           +----------------------Leucomium_strumosum
+   +--| (48)
+   |  |           +--------Hookeria_acutifolia
+   |  +-----------| (94)
+   |              +---------Hookeria_lucens
++--| (55)
+|  +----------------------Bryobrothera_crenulata
+|
+|  +-----------Rhynchostegium_serrulatum
++--| (55)
+|  +---------------Hypnum_cupressiforme
+|
++-------------------------------Lopidium_concinnum
+
+
+Consensus tree in newick format: 
+
+(((((Crossomitrium_epiphyllum:0.0103541872,(Crossomitrium_patrisiae:0.0057016731,Crossomitrium_rotundifolium:0.0057044224)73:0.0035097145)100:0.0369406947,(Lepidopilidium_nitens:0.0290004442,Leucomium_strumosum:0.0222949198)61:0.0086130807)49:0.0028764000,(Hookeria_acutifolia:0.0085656179,Hookeria_lucens:0.0097162248)94:0.0114430317)48:0.0031615980,Bryobrothera_crenulata:0.0217313173)55:0.0033448926,(Rhynchostegium_serrulatum:0.0121860295,Hypnum_cupressiforme:0.0153962211)55:0.0025160308,Lopidium_concinnum:0.0305192141);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 19:26:19 2026
+Total CPU time used: 1.41552 seconds (0h:0m:1s)
+Total wall-clock time used: 1.459739923 seconds (0h:0m:1s)
+

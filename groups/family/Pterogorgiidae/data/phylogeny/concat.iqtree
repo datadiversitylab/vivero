@@ -1,0 +1,194 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 11 taxa with 3 partitions and 1840 total sites (22.6482% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	7	624	68	16	287	287	16S.fasta
+   2	DNA	8	436	45	9	372	372	28S.fasta
+   3	DNA	10	780	94	31	663	663	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: F81+F:16S.fasta,K2P+I:28S.fasta,HKY+F+R3:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  F81+F             -1781.753    3571.506 + 3.05e-314    3571.570 + 3.23e-314    3589.250 + 1.48e-323
+   2  K2P+I             -1003.372    2012.744 + 3.05e-314    2012.800 + 3.23e-314    2024.977 + 1.48e-323
+   3  HKY+F+R3          -1903.631    3825.261 + 3.05e-314    3825.495 + 3.23e-314    3867.195 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  F81+F          1.4096  F81+F{0.3066,0.167977,0.248925,0.276498}
+   2  K2P+I          0.7507  K2P{21.9434}+FQ+I{0.811415}
+   3  HKY+F+R3       0.8117  HKY{20.1382}+F{0.268636,0.174264,0.196323,0.360777}+R3{0.447192,5.0246e-16,0.452921,0.217809,0.0998875,9.02365}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -4688.0133 (s.e. 89.0238)
+Unconstrained log-likelihood (without tree): -5549.6945
+Number of free parameters (#branches + #model parameters): 34
+Akaike information criterion (AIC) score: 9444.0266
+Corrected Akaike information criterion (AICc) score: 9445.3451
+Bayesian information criterion (BIC) score: 9631.6223
+
+Marginal log-likelihood of the tree: -6169.2880
+Marginal Akaike information criterion (mAIC) score: 12406.5760
+
+Total tree length (sum of branch lengths): 0.8712
+Sum of internal branch lengths: 0.0152 (1.7489% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0005) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Thouarella_variabilis' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                        +--Muriceopsis_bayeriana
+                     +--| (96)
+                     |  +--Muriceopsis_flavida
+                  +--| (68)
+                  |  +**Pterogorgia_anceps
+               +--| (66)
+               |  +--Pterogorgia_citrina
+            +--| (25)
+            |  +--Pinnigorgia_flava
+         +--| (29)
+         |  +--Dacrygorgia_modesta
+      +**| (22)
+      |  +--Stenogorgia_casta
+   +--| (21)
+   |  +----------------------------------------------------------Ovabunda_biseriata
++--| (29)
+|  +--Acanthogorgia_aspera
+|
++----------Thouarella_variabilis
+|
++--Muriceopsis_sulphurea
+
+Tree in newick format:
+
+(((((((((Muriceopsis_bayeriana:0.0044444280,Muriceopsis_flavida:0.0032381250)96:0.0030199613,Pterogorgia_anceps:0.0000010067)68:0.0007603535,Pterogorgia_citrina:0.0022495776)66:0.0024462233,Pinnigorgia_flava:0.0121909183)25:0.0006528774,Dacrygorgia_modesta:0.0099110331)29:0.0036983952,Stenogorgia_casta:0.0069657319)22:0.0000020465,Ovabunda_biseriata:0.6452012951)21:0.0012391922,Acanthogorgia_aspera:0.0347799521)29:0.0034173441,Thouarella_variabilis:0.1238163547,Muriceopsis_sulphurea:0.0131584804);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -4688.768059
+Robinson-Foulds distance between ML tree and consensus tree: 10
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+            +--Muriceopsis_bayeriana
+         +--| (96)
+         |  +--Muriceopsis_flavida
+      +--| (68)
+      |  +--Pterogorgia_anceps
+   +--| (66)
+   |  +--Pterogorgia_citrina
++--| (44)
+|  |     +----------------------------------------------------------Ovabunda_biseriata
+|  |  +--| (29)
+|  |  |  |  +--Acanthogorgia_aspera
+|  |  |  +--| (20)
+|  |  |     +--Muriceopsis_sulphurea
+|  +--| (28)
+|     |  +--Dacrygorgia_modesta
+|     +--| (35)
+|        +--Stenogorgia_casta
+|
++--Pinnigorgia_flava
+|
++----------Thouarella_variabilis
+
+
+Consensus tree in newick format: 
+
+(((((Muriceopsis_bayeriana:0.0044152092,Muriceopsis_flavida:0.0032641456)96:0.0029860456,Pterogorgia_anceps:0.0000028440)68:0.0007744803,Pterogorgia_citrina:0.0023115052)66:0.0017281185,((Ovabunda_biseriata:0.6450133192,(Acanthogorgia_aspera:0.0353093111,Muriceopsis_sulphurea:0.0169099119)20:0.0000020099)29:0.0036100291,(Dacrygorgia_modesta:0.0106866486,Stenogorgia_casta:0.0074604555)35:0.0013607239)28:0.0025365106)44:0.0039735801,Pinnigorgia_flava:0.0091862223,Thouarella_variabilis:0.1277178634);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 00:26:26 2027
+Total CPU time used: 3.61368 seconds (0h:0m:3s)
+Total wall-clock time used: 3.691425085 seconds (0h:0m:3s)
+

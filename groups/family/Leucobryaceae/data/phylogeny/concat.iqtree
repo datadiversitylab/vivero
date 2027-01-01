@@ -1,0 +1,660 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 126 taxa with 5 partitions and 4344 total sites (66.7816% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	12	1032	89	28	967	967	28S.fasta
+   2	DNA	114	671	556	435	201	201	ITS.fasta
+   3	DNA	32	1428	221	93	1238	1238	RBCL.fasta
+   4	DNA	44	656	193	102	503	503	RPS4.fasta
+   5	DNA	33	557	177	78	426	426	TRNLF.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TN+F+I:28S.fasta,TPM3u+I+G4:ITS.fasta,TIM3+F+R3:RBCL.fasta,TPM2u+F+G4:RPS4.fasta,TPM2u+F+G4:TRNLF.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TN+F+I            -1993.388    4000.776 + 3.05e-314    4000.886 + 3.23e-314    4035.351 + 1.48e-323
+   2  TPM3u+I+G4       -16832.872   33675.744 + 3.05e-314   33675.834 + 3.23e-314   33698.288 + 1.48e-323
+   3  TIM3+F+R3         -3841.248    7704.496 + 3.05e-314    7704.683 + 3.23e-314    7762.400 + 1.48e-323
+   4  TPM2u+F+G4        -2550.171    5114.342 + 3.05e-314    5114.515 + 3.23e-314    5145.745 + 1.48e-323
+   5  TPM2u+F+G4        -2115.306    4244.612 + 3.05e-314    4244.816 + 3.23e-314    4274.870 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TN+F+I         0.1159  TN{2.76538,7.51592}+F{0.251382,0.243737,0.286947,0.217934}+I{0.873638}
+   2  TPM3u+F+I+G4   4.8787  TPM3u{0.713628,1.31734}+F{0.251564,0.267545,0.261832,0.219059}+I{0.267655}+G4{1.06487}
+   3  TIM3+F+R3      0.2553  TIM3{1.97229,2.74806,10.8508}+F{0.288391,0.174758,0.222047,0.314804}+R3{0.724101,8.3465e-16,0.261576,2.5752,0.0143232,22.7875}
+   4  TPM2u+F+G4     0.3763  TPM2u{0.295224,4.27681}+F{0.321319,0.145224,0.144369,0.389088}+G4{0.176788}
+   5  TPM2u+F+G4     0.6092  TPM2u{0.423373,3.11479}+F{0.343806,0.166652,0.196022,0.293519}+G4{0.175291}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -27306.4850 (s.e. 816.4027)
+Unconstrained log-likelihood (without tree): -16527.4614
+Number of free parameters (#branches + #model parameters): 288
+Akaike information criterion (AIC) score: 55188.9700
+Corrected Akaike information criterion (AICc) score: 55230.0216
+Bayesian information criterion (BIC) score: 57025.4167
+
+Marginal log-likelihood of the tree: -33212.3771
+Marginal Akaike information criterion (mAIC) score: 67000.7541
+
+Total tree length (sum of branch lengths): 2.6909
+Sum of internal branch lengths: 1.0098 (37.5252% of tree length)
+
+WARNING: 4 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Dicranum_scoparium' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                          +--Brothera_leana
+                       +--| (100)
+                       |  +--Campylopodiella_flagellacea
+                    +--| (84)
+                    |  |     +--Dicranodontium_pulchroalare
+                    |  |  +--| (100)
+                    |  |  |  +--Dicranodontium_porodictyon
+                    |  +--| (92)
+                    |     |           +--Atractylocarpus_alticaulis
+                    |     |        +--| (100)
+                    |     |        |  +--Atractylocarpus_longisetus
+                    |     |     +--| (100)
+                    |     |     |  +--Dicranodontium_intermedium
+                    |     |  +--| (96)
+                    |     |  |  +--Atractylocarpus_subporodictyon
+                    |     +--| (96)
+                    |        +--Dicranodontium_denudatum
+              +-----| (100)
+              |     +----Campylopodiella_stenocarpa
+           +--| (99)
+           |  |                                +------------Cladopodanthus_speciosus
+           |  |                             +--| (86)
+           |  |                             |  +--Leucobryum_chlorophyllosum
+           |  |                          +--| (55)
+           |  |                          |  +--Leucobryum_scaberulum
+           |  |                       +--| (67)
+           |  |                       |  |     +--Leucobryum_boninense
+           |  |                       |  |  +--| (95)
+           |  |                       |  |  |  +--Leucobryum_scabrum
+           |  |                       |  +--| (94)
+           |  |                       |     |  +--Leucobryum_javense
+           |  |                       |     +--| (100)
+           |  |                       |        |  +**Leucobryum_pachyphyllum
+           |  |                       |        +--| (99)
+           |  |                       |           +--Leucobryum_seemannii
+           |  |                    +--| (94)
+           |  |                    |  |        +--Leucobryum_aduncum
+           |  |                    |  |     +--| (100)
+           |  |                    |  |     |  +--Leucobryum_scalare
+           |  |                    |  |  +--| (99)
+           |  |                    |  |  |  +--Leucobryum_tahitense
+           |  |                    |  +--| (100)
+           |  |                    |     +--Leucobryum_candidum
+           |  |                 +--| (88)
+           |  |                 |  |        +--Leucobryum_acutifolium
+           |  |                 |  |     +--| (100)
+           |  |                 |  |     |  +--Leucobryum_sanctae-mariae
+           |  |                 |  |  +--| (100)
+           |  |                 |  |  |  +**Leucobryum_boryanum
+           |  |                 |  +--| (92)
+           |  |                 |     |           +--Leucobryum_albidum
+           |  |                 |     |        +--| (99)
+           |  |                 |     |        |  +--Leucobryum_glaucum
+           |  |                 |     |     +--| (99)
+           |  |                 |     |     |  +--Leucobryum_juniperoideum
+           |  |                 |     |  +--| (99)
+           |  |                 |     |  |  +--Leucobryum_humillimum
+           |  |                 |     +--| (100)
+           |  |                 |        |  +--Leucobryum_antillarum
+           |  |                 |        +--| (100)
+           |  |                 |           +--Leucobryum_polakowskyi
+           |  |              +--| (40)
+           |  |              |  |  +--Leucobryum_babetii
+           |  |              |  +--| (56)
+           |  |              |     +----Leucobryum_cucullatum
+           |  |           +--| (40)
+           |  |           |  |        +--Leucobryum_crispum
+           |  |           |  |     +--| (99)
+           |  |           |  |     |  |  +--Leucobryum_bowringii
+           |  |           |  |     |  +--| (100)
+           |  |           |  |     |     +--Leucobryum_sumatranum
+           |  |           |  |  +--| (84)
+           |  |           |  |  |  |  +--Leucobryum_sanctum
+           |  |           |  |  |  +--| (95)
+           |  |           |  |  |     +-------------------Schistomitrium_robustum
+           |  |           |  +--| (61)
+           |  |           |     |  +--Leucobryum_giganteum
+           |  |           |     +--| (64)
+           |  |           |        |  +----Leucobryum_madagassum
+           |  |           |        +--| (58)
+           |  |           |           +----Leucobryum_martianum
+           |  |        +--| (95)
+           |  |        |  |     +--Leucobryum_boivinianum
+           |  |        |  |  +--| (99)
+           |  |        |  |  |  +----Leucobryum_perrotii
+           |  |        |  +--| (93)
+           |  |        |     |     +--Leucobryum_cambouei
+           |  |        |     |  +--| (96)
+           |  |        |     |  |  +**Leucobryum_galinonii
+           |  |        |     +--| (97)
+           |  |        |        +--Leucobryum_subobtusifolium
+           |  |     +--| (99)
+           |  |     |  +----Holomitriopsis_laevifolia
+           |  |  +--| (98)
+           |  |  |  |    +--Ochrobryum_gardneri
+           |  |  |  +----| (100)
+           |  |  |       +--Ochrobryum_subulatum
+           |  +--| (98)
+           |     |     +--Cladopodanthus_heterophyllus
+           |     +-----| (100)
+           |           +----Schistomitrium_sparei
++----------| (100)
+|          |                                               +--Campylopus_filifolius
+|          |                                            +--| (100)
+|          |                                            |  +--Campylopus_subcomosus
+|          |                                         +--| (99)
+|          |                                         |  +--Campylopus_flavicoma
+|          |                                      +--| (81)
+|          |                                      |  +--Campylopus_anderssonii
+|          |                                   +--| (49)
+|          |                                   |  |  +--Campylopus_arctocarpus
+|          |                                   |  +**| (67)
+|          |                                   |     +--Campylopus_thwaitesii
+|          |                                +--| (45)
+|          |                                |  |     +--Campylopus_concolor
+|          |                                |  |  +--| (89)
+|          |                                |  |  |  +--Campylopus_huallagensis
+|          |                                |  +**| (77)
+|          |                                |     +--Campylopus_lamellinervis
+|          |                             +--| (97)
+|          |                             |  +--Campylopus_cubensis
+|          |                          +--| (93)
+|          |                          |  |                       +--Campylopus_acuminatus
+|          |                          |  |                    +--| (100)
+|          |                          |  |                    |  +--Campylopus_lamellatus
+|          |                          |  |                 +--| (92)
+|          |                          |  |                 |  |        +--Campylopus_capitulatus
+|          |                          |  |                 |  |     +--| (99)
+|          |                          |  |                 |  |     |  +--Campylopus_luteus
+|          |                          |  |                 |  |  +--| (100)
+|          |                          |  |                 |  |  |  +--Campylopus_comosus
+|          |                          |  |                 |  +--| (98)
+|          |                          |  |                 |     |  +--Campylopus_heterostachys
+|          |                          |  |                 |     +--| (100)
+|          |                          |  |                 |        +--Campylopus_sharpii
+|          |                          |  |              +--| (94)
+|          |                          |  |              |  |        +--Campylopus_cygneus
+|          |                          |  |              |  |     +--| (96)
+|          |                          |  |              |  |     |  +--Campylopus_shawii
+|          |                          |  |              |  |  +--| (73)
+|          |                          |  |              |  |  |  +---Campylopus_fragilis
+|          |                          |  |              |  +--| (98)
+|          |                          |  |              |     |  +--Campylopus_flexuosus
+|          |                          |  |              |     +--| (64)
+|          |                          |  |              |        |  +**Campylopus_pauper
+|          |                          |  |              |        +--| (74)
+|          |                          |  |              |           +--Campylopus_tallulensis
+|          |                          |  |           +--| (96)
+|          |                          |  |           |  +--Campylopus_densicoma
+|          |                          |  |        +--| (96)
+|          |                          |  |        |  +--Campylopus_perpusillus
+|          |                          |  |     +--| (75)
+|          |                          |  |     |  |  +**Campylopus_arcuatus
+|          |                          |  |     |  +--| (100)
+|          |                          |  |     |     +**Campylopus_ericoides
+|          |                          |  |  +--| (83)
+|          |                          |  |  |  |           +**Campylopus_cryptopodioides
+|          |                          |  |  |  |        +--| (100)
+|          |                          |  |  |  |        |  +**Campylopus_occultus
+|          |                          |  |  |  |     +--| (99)
+|          |                          |  |  |  |     |  +--Campylopus_pseudobicolor
+|          |                          |  |  |  |  +--| (100)
+|          |                          |  |  |  |  |  +--Campylopus_julicaulis
+|          |                          |  |  |  +--| (99)
+|          |                          |  |  |     +--Campylopus_pyriformis
+|          |                          |  +--| (63)
+|          |                          |     |        +**Campylopus_atlanticus
+|          |                          |     |     +--| (99)
+|          |                          |     |     |  +--Campylopus_hensii
+|          |                          |     |  +--| (98)
+|          |                          |     |  |  |     +--Campylopus_decaryi
+|          |                          |     |  |  |  +--| (85)
+|          |                          |     |  |  |  |  |  +--Campylopus_savannarum
+|          |                          |     |  |  |  |  +**| (86)
+|          |                          |     |  |  |  |     +--Campylopus_serratus
+|          |                          |     |  |  +--| (96)
+|          |                          |     |  |     +--Campylopus_nanophyllus
+|          |                          |     +--| (96)
+|          |                          |        +--Campylopus_praetermissus
+|          |                       +--| (43)
+|          |                       |  |                  +--Campylopus_introflexus
+|          |                       |  |             +----| (100)
+|          |                       |  |             |    +--------Campylopus_sinensis
+|          |                       |  |          +--| (100)
+|          |                       |  |          |  +--Campylopus_incrassatus
+|          |                       |  |     +----| (83)
+|          |                       |  |     |    |  +--Campylopus_aureonitens
+|          |                       |  |     |    +--| (82)
+|          |                       |  |     |       |  +---Campylopus_oerstedianus
+|          |                       |  |     |       +--| (100)
+|          |                       |  |     |          +--Campylopus_pilifer
+|          |                       |  |  +--| (74)
+|          |                       |  |  |  |  +------Campylopus_carolinae
+|          |                       |  |  |  +--| (65)
+|          |                       |  |  |     |                         +--Campylopus_gracilis
+|          |                       |  |  |     |                      +--| (98)
+|          |                       |  |  |     |                      |  +--Campylopus_subulatus
+|          |                       |  |  |     +----------------------| (100)
+|          |                       |  |  |                            +--Campylopus_schimperi
+|          |                       |  +--| (28)
+|          |                       |     +----Campylopus_crateris
+|          |                    +--| (59)
+|          |                    |  |     +--Campylopus_appressifolius
+|          |                    |  |  +--| (95)
+|          |                    |  |  |  +--Campylopus_bicolor
+|          |                    |  +--| (57)
+|          |                    |     |     +---Campylopus_atrovirens
+|          |                    |     |  +--| (63)
+|          |                    |     |  |  +---Campylopus_macgregorii
+|          |                    |     +--| (54)
+|          |                    |        |      +--Campylopus_exasperatus
+|          |                    |        |  +---| (98)
+|          |                    |        |  |   +----------Campylopus_richardii
+|          |                    |        +--| (79)
+|          |                    |           +--Campylopus_umbellatus
+|          |                 +--| (60)
+|          |                 |  |                 +**Campylopus_albidovirens
+|          |                 |  |              +--| (75)
+|          |                 |  |              |  |     +--Campylopus_edithae
+|          |                 |  |              |  |  +**| (45)
+|          |                 |  |              |  |  |  +--Campylopus_subjugorum
+|          |                 |  |              |  +--| (37)
+|          |                 |  |              |     +--Campylopus_nivalis
+|          |                 |  |           +--| (42)
+|          |                 |  |           |  +--Campylopus_pittieri
+|          |                 |  |        +--| (22)
+|          |                 |  |        |  +--Campylopus_austrosubulatus
+|          |                 |  |     +--| (41)
+|          |                 |  |     |  |  +--Campylopus_areodictyon
+|          |                 |  |     |  +--| (99)
+|          |                 |  |     |     +--Campylopus_reflexisetus
+|          |                 |  |  +--| (100)
+|          |                 |  |  |  +--Campylopus_argyrocaulon
+|          |                 |  +--| (100)
+|          |                 |     +--Campylopus_gemmatus
+|          |              +--| (69)
+|          |              |  +------Campylopodiella_himalayana
+|          |           +--| (69)
+|          |           |  +----Campylopus_clavatus
+|          |        +--| (82)
+|          |        |  +---Campylopus_schmidii
+|          |  +-----| (100)
+|          |  |     |   +--Pilopogon_guadalupensis
+|          |  |     +---| (100)
+|          |  |         +**Pilopogon_africanus
+|          +--| (99)
+|             +----Campylopus_brevipilus
+|
++-----------------Micromitrium_tenerum
+|
++-------------------Dicranum_scoparium
+
+Tree in newick format:
+
+((((((Brothera_leana:0.0129334903,Campylopodiella_flagellacea:0.0089823539)100:0.0157174467,((Dicranodontium_pulchroalare:0.0022814824,Dicranodontium_porodictyon:0.0024051727)100:0.0107807805,((((Atractylocarpus_alticaulis:0.0053469114,Atractylocarpus_longisetus:0.0187344301)100:0.0025776756,Dicranodontium_intermedium:0.0046287454)100:0.0094057538,Atractylocarpus_subporodictyon:0.0111870483)96:0.0037824703,Dicranodontium_denudatum:0.0190975303)96:0.0024776596)92:0.0016074270)84:0.0020339445,Campylopodiella_stenocarpa:0.0288885173)100:0.0347384893,(((((((((((Cladopodanthus_speciosus:0.0715521047,Leucobryum_chlorophyllosum:0.0063799514)86:0.0051566328,Leucobryum_scaberulum:0.0022609756)55:0.0034096403,((Leucobryum_boninense:0.0034571770,Leucobryum_scabrum:0.0042849682)95:0.0009995298,(Leucobryum_javense:0.0015763406,(Leucobryum_pachyphyllum:0.0000010000,Leucobryum_seemannii:0.0021596905)99:0.0005423958)100:0.0073504642)94:0.0035998894)67:0.0029597185,(((Leucobryum_aduncum:0.0092060280,Leucobryum_scalare:0.0095811648)100:0.0021940389,Leucobryum_tahitense:0.0126879148)99:0.0065010356,Leucobryum_candidum:0.0070881180)100:0.0045137453)94:0.0050994514,(((Leucobryum_acutifolium:0.0040420197,Leucobryum_sanctae-mariae:0.0015241987)100:0.0077536130,Leucobryum_boryanum:0.0000028424)100:0.0135580162,((((Leucobryum_albidum:0.0031070790,Leucobryum_glaucum:0.0053403644)99:0.0004468019,Leucobryum_juniperoideum:0.0032903118)99:0.0037484302,Leucobryum_humillimum:0.0054535541)99:0.0040419432,(Leucobryum_antillarum:0.0063313765,Leucobryum_polakowskyi:0.0068755202)100:0.0070721898)100:0.0096985880)92:0.0026232679)88:0.0059977778,(Leucobryum_babetii:0.0122478260,Leucobryum_cucullatum:0.0306838273)56:0.0056743202)40:0.0019607689,(((Leucobryum_crispum:0.0083032225,(Leucobryum_bowringii:0.0113186086,Leucobryum_sumatranum:0.0096757043)100:0.0064079774)99:0.0058027696,(Leucobryum_sanctum:0.0163211570,Schistomitrium_robustum:0.1082210745)95:0.0188324037)84:0.0036779075,(Leucobryum_giganteum:0.0194820337,(Leucobryum_madagassum:0.0293339924,Leucobryum_martianum:0.0307748066)58:0.0011847511)64:0.0049919351)61:0.0049084435)40:0.0032925967,((Leucobryum_boivinianum:0.0120244045,Leucobryum_perrotii:0.0276145625)99:0.0155049016,((Leucobryum_cambouei:0.0191218255,Leucobryum_galinonii:0.0000026473)96:0.0131744294,Leucobryum_subobtusifolium:0.0105743153)97:0.0075088601)93:0.0084553725)95:0.0078644380,Holomitriopsis_laevifolia:0.0288294443)99:0.0047089651,(Ochrobryum_gardneri:0.0149235359,Ochrobryum_subulatum:0.0089809845)100:0.0286200919)98:0.0065217236,(Cladopodanthus_heterophyllus:0.0153720314,Schistomitrium_sparei:0.0276115635)100:0.0350656689)98:0.0112250603)99:0.0046749259,(((((((((((((((Campylopus_filifolius:0.0019816282,Campylopus_subcomosus:0.0033703525)100:0.0051494292,Campylopus_flavicoma:0.0067451559)99:0.0074847142,Campylopus_anderssonii:0.0109945286)81:0.0055337327,(Campylopus_arctocarpus:0.0028861123,Campylopus_thwaitesii:0.0043878376)67:0.0001540446)49:0.0011256129,((Campylopus_concolor:0.0050507430,Campylopus_huallagensis:0.0048868103)89:0.0032083784,Campylopus_lamellinervis:0.0017192588)77:0.0000020115)45:0.0005926427,Campylopus_cubensis:0.0008615636)97:0.0050201726,((((((((Campylopus_acuminatus:0.0139871351,Campylopus_lamellatus:0.0064682192)100:0.0108298093,(((Campylopus_capitulatus:0.0072206888,Campylopus_luteus:0.0029803871)99:0.0008534561,Campylopus_comosus:0.0090381282)100:0.0028914423,(Campylopus_heterostachys:0.0007264730,Campylopus_sharpii:0.0012565168)100:0.0039469843)98:0.0021504302)92:0.0003626004,(((Campylopus_cygneus:0.0035841743,Campylopus_shawii:0.0011751987)96:0.0018282151,Campylopus_fragilis:0.0261519966)73:0.0032165613,(Campylopus_flexuosus:0.0074659545,(Campylopus_pauper:0.0001351680,Campylopus_tallulensis:0.0201311248)74:0.0023811973)64:0.0025990060)98:0.0032850090)94:0.0032588258,Campylopus_densicoma:0.0116550143)96:0.0017307803,Campylopus_perpusillus:0.0194669538)96:0.0048359855,(Campylopus_arcuatus:0.0000010000,Campylopus_ericoides:0.0000010000)100:0.0047395255)75:0.0010784974,((((Campylopus_cryptopodioides:0.0000010000,Campylopus_occultus:0.0000020710)100:0.0016620317,Campylopus_pseudobicolor:0.0132750950)99:0.0015918329,Campylopus_julicaulis:0.0065215296)100:0.0093275856,Campylopus_pyriformis:0.0074874462)99:0.0036157785)83:0.0028010110,(((Campylopus_atlanticus:0.0000022301,Campylopus_hensii:0.0078470531)99:0.0059759199,((Campylopus_decaryi:0.0004548023,(Campylopus_savannarum:0.0009936720,Campylopus_serratus:0.0014722640)86:0.0000010000)85:0.0007330239,Campylopus_nanophyllus:0.0026382822)96:0.0002781431)98:0.0034076128,Campylopus_praetermissus:0.0035822766)96:0.0028096435)63:0.0014855003)93:0.0049493918,(((((Campylopus_introflexus:0.0027009407,Campylopus_sinensis:0.0510676670)100:0.0290895195,Campylopus_incrassatus:0.0048936688)100:0.0192816589,(Campylopus_aureonitens:0.0075162762,(Campylopus_oerstedianus:0.0216312969,Campylopus_pilifer:0.0008330683)100:0.0102484519)82:0.0075766305)83:0.0299999374,(Campylopus_carolinae:0.0424133085,((Campylopus_gracilis:0.0176623189,Campylopus_subulatus:0.0162889709)98:0.0102728587,Campylopus_schimperi:0.0068376387)100:0.1261323150)65:0.0074616528)74:0.0179985808,Campylopus_crateris:0.0270092086)28:0.0011381268)43:0.0040999252,((Campylopus_appressifolius:0.0169623978,Campylopus_bicolor:0.0158089149)95:0.0092547401,((Campylopus_atrovirens:0.0246886474,Campylopus_macgregorii:0.0226640203)63:0.0023412447,((Campylopus_exasperatus:0.0076499062,Campylopus_richardii:0.0596784263)98:0.0249999344,Campylopus_umbellatus:0.0068829028)79:0.0138584439)54:0.0056367986)57:0.0031056644)59:0.0094536537,((((((Campylopus_albidovirens:0.0000023237,((Campylopus_edithae:0.0010617604,Campylopus_subjugorum:0.0007033216)45:0.0000026510,Campylopus_nivalis:0.0014058411)37:0.0003410445)75:0.0032774619,Campylopus_pittieri:0.0028747676)42:0.0013117979,Campylopus_austrosubulatus:0.0091857292)22:0.0009283116,(Campylopus_areodictyon:0.0003347344,Campylopus_reflexisetus:0.0011185924)99:0.0008711822)41:0.0019042126,Campylopus_argyrocaulon:0.0063707807)100:0.0044121924,Campylopus_gemmatus:0.0204987643)100:0.0195584260)60:0.0034233411,Campylopodiella_himalayana:0.0388004721)69:0.0105480922,Campylopus_clavatus:0.0288336096)69:0.0057280855,Campylopus_schmidii:0.0227925440)82:0.0027389023,(Pilopogon_guadalupensis:0.0112843851,Pilopogon_africanus:0.0000026768)100:0.0260476945)100:0.0346410738,Campylopus_brevipilus:0.0287064457)99:0.0113554039)100:0.0597926156,Micromitrium_tenerum:0.0986322747,Dicranum_scoparium:0.1082387338);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -27307.262988
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                          +--Brothera_leana
+                       +--| (100)
+                       |  +--Campylopodiella_flagellacea
+                    +--| (84)
+                    |  |     +--Dicranodontium_pulchroalare
+                    |  |  +--| (100)
+                    |  |  |  +--Dicranodontium_porodictyon
+                    |  +--| (92)
+                    |     |           +--Atractylocarpus_alticaulis
+                    |     |        +--| (100)
+                    |     |        |  +--Atractylocarpus_longisetus
+                    |     |     +--| (100)
+                    |     |     |  +--Dicranodontium_intermedium
+                    |     |  +--| (96)
+                    |     |  |  +--Atractylocarpus_subporodictyon
+                    |     +--| (96)
+                    |        +--Dicranodontium_denudatum
+              +-----| (100)
+              |     +----Campylopodiella_stenocarpa
+           +--| (99)
+           |  |                                +------------Cladopodanthus_speciosus
+           |  |                             +--| (86)
+           |  |                             |  +--Leucobryum_chlorophyllosum
+           |  |                          +--| (55)
+           |  |                          |  +--Leucobryum_scaberulum
+           |  |                       +--| (67)
+           |  |                       |  |     +--Leucobryum_boninense
+           |  |                       |  |  +--| (95)
+           |  |                       |  |  |  +--Leucobryum_scabrum
+           |  |                       |  +--| (94)
+           |  |                       |     |  +--Leucobryum_javense
+           |  |                       |     +--| (100)
+           |  |                       |        |  +--Leucobryum_pachyphyllum
+           |  |                       |        +--| (99)
+           |  |                       |           +--Leucobryum_seemannii
+           |  |                    +--| (94)
+           |  |                    |  |        +--Leucobryum_aduncum
+           |  |                    |  |     +--| (100)
+           |  |                    |  |     |  +--Leucobryum_scalare
+           |  |                    |  |  +--| (99)
+           |  |                    |  |  |  +--Leucobryum_tahitense
+           |  |                    |  +--| (100)
+           |  |                    |     +--Leucobryum_candidum
+           |  |                 +--| (88)
+           |  |                 |  |        +--Leucobryum_acutifolium
+           |  |                 |  |     +--| (100)
+           |  |                 |  |     |  +--Leucobryum_sanctae-mariae
+           |  |                 |  |  +--| (100)
+           |  |                 |  |  |  +--Leucobryum_boryanum
+           |  |                 |  +--| (92)
+           |  |                 |     |           +--Leucobryum_albidum
+           |  |                 |     |        +--| (99)
+           |  |                 |     |        |  +--Leucobryum_glaucum
+           |  |                 |     |     +--| (99)
+           |  |                 |     |     |  +--Leucobryum_juniperoideum
+           |  |                 |     |  +--| (99)
+           |  |                 |     |  |  +--Leucobryum_humillimum
+           |  |                 |     +--| (100)
+           |  |                 |        |  +--Leucobryum_antillarum
+           |  |                 |        +--| (100)
+           |  |                 |           +--Leucobryum_polakowskyi
+           |  |              +--| (40)
+           |  |              |  |  +--Leucobryum_babetii
+           |  |              |  +--| (56)
+           |  |              |     +----Leucobryum_cucullatum
+           |  |           +--| (40)
+           |  |           |  |        +--Leucobryum_crispum
+           |  |           |  |     +--| (99)
+           |  |           |  |     |  |  +--Leucobryum_bowringii
+           |  |           |  |     |  +--| (100)
+           |  |           |  |     |     +--Leucobryum_sumatranum
+           |  |           |  |  +--| (84)
+           |  |           |  |  |  |  +--Leucobryum_sanctum
+           |  |           |  |  |  +--| (95)
+           |  |           |  |  |     +-------------------Schistomitrium_robustum
+           |  |           |  +--| (61)
+           |  |           |     |  +--Leucobryum_giganteum
+           |  |           |     +--| (64)
+           |  |           |        |  +----Leucobryum_madagassum
+           |  |           |        +--| (58)
+           |  |           |           +----Leucobryum_martianum
+           |  |        +--| (95)
+           |  |        |  |     +--Leucobryum_boivinianum
+           |  |        |  |  +--| (99)
+           |  |        |  |  |  +----Leucobryum_perrotii
+           |  |        |  +--| (93)
+           |  |        |     |     +--Leucobryum_cambouei
+           |  |        |     |  +--| (96)
+           |  |        |     |  |  +--Leucobryum_galinonii
+           |  |        |     +--| (97)
+           |  |        |        +--Leucobryum_subobtusifolium
+           |  |     +--| (99)
+           |  |     |  +----Holomitriopsis_laevifolia
+           |  |  +--| (98)
+           |  |  |  |    +--Ochrobryum_gardneri
+           |  |  |  +----| (100)
+           |  |  |       +--Ochrobryum_subulatum
+           |  +--| (98)
+           |     |     +--Cladopodanthus_heterophyllus
+           |     +-----| (100)
+           |           +----Schistomitrium_sparei
++----------| (100)
+|          |                                               +--Campylopus_filifolius
+|          |                                            +--| (100)
+|          |                                            |  +--Campylopus_subcomosus
+|          |                                         +--| (99)
+|          |                                         |  +--Campylopus_flavicoma
+|          |                                      +--| (81)
+|          |                                      |  +--Campylopus_anderssonii
+|          |                                   +--| (49)
+|          |                                   |  |  +--Campylopus_arctocarpus
+|          |                                   |  +--| (67)
+|          |                                   |     +--Campylopus_thwaitesii
+|          |                                +--| (45)
+|          |                                |  |     +--Campylopus_concolor
+|          |                                |  |  +--| (89)
+|          |                                |  |  |  +--Campylopus_huallagensis
+|          |                                |  +--| (77)
+|          |                                |     +--Campylopus_lamellinervis
+|          |                             +--| (97)
+|          |                             |  +--Campylopus_cubensis
+|          |                          +--| (93)
+|          |                          |  |                       +--Campylopus_acuminatus
+|          |                          |  |                    +--| (100)
+|          |                          |  |                    |  +--Campylopus_lamellatus
+|          |                          |  |                 +--| (92)
+|          |                          |  |                 |  |        +--Campylopus_capitulatus
+|          |                          |  |                 |  |     +--| (99)
+|          |                          |  |                 |  |     |  +--Campylopus_luteus
+|          |                          |  |                 |  |  +--| (100)
+|          |                          |  |                 |  |  |  +--Campylopus_comosus
+|          |                          |  |                 |  +--| (98)
+|          |                          |  |                 |     |  +--Campylopus_heterostachys
+|          |                          |  |                 |     +--| (100)
+|          |                          |  |                 |        +--Campylopus_sharpii
+|          |                          |  |              +--| (94)
+|          |                          |  |              |  |        +--Campylopus_cygneus
+|          |                          |  |              |  |     +--| (96)
+|          |                          |  |              |  |     |  +--Campylopus_shawii
+|          |                          |  |              |  |  +--| (73)
+|          |                          |  |              |  |  |  +---Campylopus_fragilis
+|          |                          |  |              |  +--| (98)
+|          |                          |  |              |     |  +--Campylopus_flexuosus
+|          |                          |  |              |     +--| (64)
+|          |                          |  |              |        |  +--Campylopus_pauper
+|          |                          |  |              |        +--| (74)
+|          |                          |  |              |           +--Campylopus_tallulensis
+|          |                          |  |           +--| (96)
+|          |                          |  |           |  +--Campylopus_densicoma
+|          |                          |  |        +--| (96)
+|          |                          |  |        |  +--Campylopus_perpusillus
+|          |                          |  |     +--| (75)
+|          |                          |  |     |  |  +--Campylopus_arcuatus
+|          |                          |  |     |  +--| (100)
+|          |                          |  |     |     +--Campylopus_ericoides
+|          |                          |  |  +--| (83)
+|          |                          |  |  |  |           +--Campylopus_cryptopodioides
+|          |                          |  |  |  |        +--| (100)
+|          |                          |  |  |  |        |  +--Campylopus_occultus
+|          |                          |  |  |  |     +--| (99)
+|          |                          |  |  |  |     |  +--Campylopus_pseudobicolor
+|          |                          |  |  |  |  +--| (100)
+|          |                          |  |  |  |  |  +--Campylopus_julicaulis
+|          |                          |  |  |  +--| (99)
+|          |                          |  |  |     +--Campylopus_pyriformis
+|          |                          |  +--| (63)
+|          |                          |     |        +--Campylopus_atlanticus
+|          |                          |     |     +--| (99)
+|          |                          |     |     |  +--Campylopus_hensii
+|          |                          |     |  +--| (98)
+|          |                          |     |  |  |     +--Campylopus_decaryi
+|          |                          |     |  |  |  +--| (85)
+|          |                          |     |  |  |  |  |  +--Campylopus_savannarum
+|          |                          |     |  |  |  |  +--| (86)
+|          |                          |     |  |  |  |     +--Campylopus_serratus
+|          |                          |     |  |  +--| (96)
+|          |                          |     |  |     +--Campylopus_nanophyllus
+|          |                          |     +--| (96)
+|          |                          |        +--Campylopus_praetermissus
+|          |                       +--| (43)
+|          |                       |  |                  +--Campylopus_introflexus
+|          |                       |  |             +----| (100)
+|          |                       |  |             |    +--------Campylopus_sinensis
+|          |                       |  |          +--| (100)
+|          |                       |  |          |  +--Campylopus_incrassatus
+|          |                       |  |     +----| (83)
+|          |                       |  |     |    |  +--Campylopus_aureonitens
+|          |                       |  |     |    +--| (82)
+|          |                       |  |     |       |  +---Campylopus_oerstedianus
+|          |                       |  |     |       +--| (100)
+|          |                       |  |     |          +--Campylopus_pilifer
+|          |                       |  |  +--| (74)
+|          |                       |  |  |  |  +------Campylopus_carolinae
+|          |                       |  |  |  +--| (65)
+|          |                       |  |  |     |                         +--Campylopus_gracilis
+|          |                       |  |  |     |                      +--| (98)
+|          |                       |  |  |     |                      |  +--Campylopus_subulatus
+|          |                       |  |  |     +----------------------| (100)
+|          |                       |  |  |                            +--Campylopus_schimperi
+|          |                       |  +--| (28)
+|          |                       |     +---Campylopus_crateris
+|          |                    +--| (59)
+|          |                    |  |     +--Campylopus_appressifolius
+|          |                    |  |  +--| (95)
+|          |                    |  |  |  +--Campylopus_bicolor
+|          |                    |  +--| (57)
+|          |                    |     |     +---Campylopus_atrovirens
+|          |                    |     |  +--| (63)
+|          |                    |     |  |  +---Campylopus_macgregorii
+|          |                    |     +--| (54)
+|          |                    |        |      +--Campylopus_exasperatus
+|          |                    |        |  +---| (98)
+|          |                    |        |  |   +----------Campylopus_richardii
+|          |                    |        +--| (79)
+|          |                    |           +--Campylopus_umbellatus
+|          |                 +--| (60)
+|          |                 |  |              +--Campylopus_albidovirens
+|          |                 |  |           +--| (75)
+|          |                 |  |           |  |     +--Campylopus_edithae
+|          |                 |  |           |  |  +--| (45)
+|          |                 |  |           |  |  |  +--Campylopus_subjugorum
+|          |                 |  |           |  +--| (37)
+|          |                 |  |           |     +--Campylopus_nivalis
+|          |                 |  |        +--| (42)
+|          |                 |  |        |  +--Campylopus_pittieri
+|          |                 |  |     +--| (41)
+|          |                 |  |     |  |     +--Campylopus_areodictyon
+|          |                 |  |     |  |  +--| (99)
+|          |                 |  |     |  |  |  +--Campylopus_reflexisetus
+|          |                 |  |     |  +--| (25)
+|          |                 |  |     |     +--Campylopus_austrosubulatus
+|          |                 |  |  +--| (100)
+|          |                 |  |  |  +--Campylopus_argyrocaulon
+|          |                 |  +--| (100)
+|          |                 |     +--Campylopus_gemmatus
+|          |              +--| (69)
+|          |              |  +------Campylopodiella_himalayana
+|          |           +--| (69)
+|          |           |  +----Campylopus_clavatus
+|          |        +--| (82)
+|          |        |  +---Campylopus_schmidii
+|          |  +-----| (100)
+|          |  |     |   +--Pilopogon_guadalupensis
+|          |  |     +---| (100)
+|          |  |         +--Pilopogon_africanus
+|          +--| (99)
+|             +----Campylopus_brevipilus
+|
++-----------------Micromitrium_tenerum
+|
++-------------------Dicranum_scoparium
+
+
+Consensus tree in newick format: 
+
+((((((Brothera_leana:0.0129174589,Campylopodiella_flagellacea:0.0089656995)100:0.0157003885,((Dicranodontium_pulchroalare:0.0022810076,Dicranodontium_porodictyon:0.0023980379)100:0.0107647519,((((Atractylocarpus_alticaulis:0.0053386016,Atractylocarpus_longisetus:0.0187048728)100:0.0025732936,Dicranodontium_intermedium:0.0046214502)100:0.0093942033,Atractylocarpus_subporodictyon:0.0111667538)96:0.0037760135,Dicranodontium_denudatum:0.0190735200)96:0.0024738983)92:0.0016016979)84:0.0020406881,Campylopodiella_stenocarpa:0.0288369918)100:0.0346539284,(((((((((((Cladopodanthus_speciosus:0.0716033990,Leucobryum_chlorophyllosum:0.0064858290)86:0.0050252242,Leucobryum_scaberulum:0.0022604939)55:0.0034041609,((Leucobryum_boninense:0.0034529599,Leucobryum_scabrum:0.0042793209)95:0.0009995242,(Leucobryum_javense:0.0015743704,(Leucobryum_pachyphyllum:0.0000021839,Leucobryum_seemannii:0.0021562535)99:0.0005424895)100:0.0073404629)94:0.0035956768)67:0.0029547213,(((Leucobryum_aduncum:0.0091946708,Leucobryum_scalare:0.0095683871)100:0.0022034724,Leucobryum_tahitense:0.0126864561)99:0.0064742170,Leucobryum_candidum:0.0070799077)100:0.0045084064)94:0.0050973178,(((Leucobryum_acutifolium:0.0040345042,Leucobryum_sanctae-mariae:0.0015208702)100:0.0077372880,Leucobryum_boryanum:0.0000024605)100:0.0135261874,((((Leucobryum_albidum:0.0031032819,Leucobryum_glaucum:0.0053332874)99:0.0004456401,Leucobryum_juniperoideum:0.0032863678)99:0.0037445964,Leucobryum_humillimum:0.0054441558)99:0.0040343617,(Leucobryum_antillarum:0.0063238580,Leucobryum_polakowskyi:0.0068625484)100:0.0070635519)100:0.0096855518)92:0.0026156628)88:0.0059917448,(Leucobryum_babetii:0.0122225902,Leucobryum_cucullatum:0.0306120741)56:0.0056678403)40:0.0019559792,(((Leucobryum_crispum:0.0082997513,(Leucobryum_bowringii:0.0113067519,Leucobryum_sumatranum:0.0096582710)100:0.0063712894)99:0.0058329867,(Leucobryum_sanctum:0.0162988745,Schistomitrium_robustum:0.1082076137)95:0.0188049954)84:0.0036704194,(Leucobryum_giganteum:0.0194411661,(Leucobryum_madagassum:0.0292561571,Leucobryum_martianum:0.0307813232)58:0.0012223995)64:0.0049762676)61:0.0049043069)40:0.0032978172,((Leucobryum_boivinianum:0.0119979222,Leucobryum_perrotii:0.0275525637)99:0.0154719133,((Leucobryum_cambouei:0.0191031807,Leucobryum_galinonii:0.0000021033)96:0.0131494178,Leucobryum_subobtusifolium:0.0105594875)97:0.0074949818)93:0.0084243589)95:0.0078462668,Holomitriopsis_laevifolia:0.0288245176)99:0.0047081790,(Ochrobryum_gardneri:0.0149040544,Ochrobryum_subulatum:0.0089565239)100:0.0285825450)98:0.0065133038,(Cladopodanthus_heterophyllus:0.0153510264,Schistomitrium_sparei:0.0275384743)100:0.0349824645)98:0.0112912652)99:0.0047032582,(((((((((((((((Campylopus_filifolius:0.0019775255,Campylopus_subcomosus:0.0033619471)100:0.0051384078,Campylopus_flavicoma:0.0067294328)99:0.0074702232,Campylopus_anderssonii:0.0109671253)81:0.0055250705,(Campylopus_arctocarpus:0.0028807075,Campylopus_thwaitesii:0.0043816353)67:0.0001529439)49:0.0011246012,((Campylopus_concolor:0.0050421084,Campylopus_huallagensis:0.0048794317)89:0.0032025179,Campylopus_lamellinervis:0.0017172204)77:0.0000028367)45:0.0005939895,Campylopus_cubensis:0.0008580729)97:0.0050147219,((((((((Campylopus_acuminatus:0.0139654527,Campylopus_lamellatus:0.0064567834)100:0.0108112241,(((Campylopus_capitulatus:0.0072072697,Campylopus_luteus:0.0029750306)99:0.0008518334,Campylopus_comosus:0.0090214866)100:0.0028869261,(Campylopus_heterostachys:0.0007254725,Campylopus_sharpii:0.0012539724)100:0.0039411373)98:0.0021472721)92:0.0003627356,(((Campylopus_cygneus:0.0035786113,Campylopus_shawii:0.0011714762)96:0.0018239553,Campylopus_fragilis:0.0261078993)73:0.0032150133,(Campylopus_flexuosus:0.0074536453,(Campylopus_pauper:0.0001326839,Campylopus_tallulensis:0.0200829545)74:0.0023813839)64:0.0025957117)98:0.0032768745)94:0.0032539548,Campylopus_densicoma:0.0116322164)96:0.0017247584,Campylopus_perpusillus:0.0194182341)96:0.0048329420,(Campylopus_arcuatus:0.0000024572,Campylopus_ericoides:0.0000024572)100:0.0047319813)75:0.0010763225,((((Campylopus_cryptopodioides:0.0000024572,Campylopus_occultus:0.0000022069)100:0.0016580854,Campylopus_pseudobicolor:0.0132504091)99:0.0015893230,Campylopus_julicaulis:0.0065107569)100:0.0093124618,Campylopus_pyriformis:0.0074742388)99:0.0036104427)83:0.0027987389,(((Campylopus_atlanticus:0.0000029928,Campylopus_hensii:0.0078306063)99:0.0059654915,((Campylopus_decaryi:0.0004503360,(Campylopus_savannarum:0.0009957493,Campylopus_serratus:0.0014700763)86:0.0000024605)85:0.0007326351,Campylopus_nanophyllus:0.0026334322)96:0.0002779136)98:0.0034023835,Campylopus_praetermissus:0.0035759202)96:0.0028003746)63:0.0014783246)93:0.0049214659,(((((Campylopus_introflexus:0.0026932533,Campylopus_sinensis:0.0510919674)100:0.0290483562,Campylopus_incrassatus:0.0048851087)100:0.0192413897,(Campylopus_aureonitens:0.0074957837,(Campylopus_oerstedianus:0.0215815403,Campylopus_pilifer:0.0008339952)100:0.0102248302)82:0.0075638621)83:0.0298982048,(Campylopus_carolinae:0.0423505490,((Campylopus_gracilis:0.0176324100,Campylopus_subulatus:0.0162622495)98:0.0102605442,Campylopus_schimperi:0.0068206813)100:0.1261173151)65:0.0074605270)74:0.0175301168,Campylopus_crateris:0.0267824185)28:0.0015955290)43:0.0042057473,((Campylopus_appressifolius:0.0169193218,Campylopus_bicolor:0.0157557721)95:0.0092174225,((Campylopus_atrovirens:0.0246678891,Campylopus_macgregorii:0.0226066276)63:0.0023396097,((Campylopus_exasperatus:0.0076574930,Campylopus_richardii:0.0594779029)98:0.0249176646,Campylopus_umbellatus:0.0068609843)79:0.0138263861)54:0.0056219624)57:0.0030329124)59:0.0095738888,(((((Campylopus_albidovirens:0.0000024605,((Campylopus_edithae:0.0010606919,Campylopus_subjugorum:0.0007019406)45:0.0000024572,Campylopus_nivalis:0.0014032655)37:0.0003396426)75:0.0032187888,Campylopus_pittieri:0.0029105652)42:0.0013107000,((Campylopus_areodictyon:0.0003346874,Campylopus_reflexisetus:0.0011121912)99:0.0011958002,Campylopus_austrosubulatus:0.0091440820)25:0.0005756335)41:0.0012509388,Campylopus_argyrocaulon:0.0063544511)100:0.0049867584,Campylopus_gemmatus:0.0205053011)100:0.0196520279)60:0.0036115266,Campylopodiella_himalayana:0.0387047120)69:0.0097753920,Campylopus_clavatus:0.0287193931)69:0.0061719753,Campylopus_schmidii:0.0228853364)82:0.0030077624,(Pilopogon_guadalupensis:0.0112804229,Pilopogon_africanus:0.0000024985)100:0.0260281899)100:0.0342612112,Campylopus_brevipilus:0.0283086791)99:0.0114999760)100:0.0597150074,Micromitrium_tenerum:0.0986141808,Dicranum_scoparium:0.1081140795);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 20:20:07 2026
+Total CPU time used: 508.236723 seconds (0h:8m:28s)
+Total wall-clock time used: 516.0248101 seconds (0h:8m:36s)
+

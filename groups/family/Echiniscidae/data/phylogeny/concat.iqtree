@@ -1,0 +1,549 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 99 taxa with 4 partitions and 4420 total sites (55.7036% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	32	1749	505	235	1263	1263	18S.fasta
+   2	DNA	30	1549	385	165	1130	1130	28S.fasta
+   3	DNA	82	512	349	233	221	221	COI.fasta
+   4	DNA	81	610	541	477	92	92	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TVM+I+R2:18S.fasta,TPM3u+I+R2:28S.fasta,TIM+F+I+R5:COI.fasta,GTR+F+R4:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TVM+I+R2          -7421.292   14858.584 + 3.02e-314   14858.666 + 3.23e-314   14902.318 + 1.48e-323
+   2  TPM3u+I+R2        -5746.456   11504.913 + 3.02e-314   11504.967 + 3.23e-314   11536.985 + 1.48e-323
+   3  TIM+F+I+R5       -13741.316   27514.631 + 3.02e-314   27515.730 + 3.23e-314   27582.444 + 1.48e-323
+   4  GTR+F+R4         -16420.813   32871.627 + 3.02e-314   32872.435 + 3.23e-314   32937.829 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TVM+F+I+R2     0.1540  TVM{0.98882,3.43371,1.83199,0.613561}+F{0.252704,0.220673,0.269099,0.257524}+I{0.609285}+R2{0.345886,1.58474,0.044829,10.0796}
+   2  TPM3u+F+I+R2   0.1417  TPM3u{0.491018,2.91132}+F{0.250417,0.225248,0.285612,0.238723}+I{0.520603}+R2{0.436701,1.4212,0.0426963,8.88506}
+   3  TIM+F+I+R5     5.7975  TIM{27.8288,2.99679,14.9471}+F{0.241932,0.175749,0.187718,0.394601}+I{0.355503}+R5{0.259731,0.0298992,0.0803373,0.232209,0.156005,0.74227,0.0707538,2.22946,0.0776706,9.01292}
+   4  GTR+F+R4       1.5785  GTR{1.24912,1.81832,1.54125,0.65073,2.91156}+F{0.283193,0.206425,0.236011,0.274372}+R4{0.363806,0.0966667,0.28153,0.454321,0.197099,1.5598,0.157565,3.36046}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -43179.0701 (s.e. 1121.9637)
+Unconstrained log-likelihood (without tree): -21883.4067
+Number of free parameters (#branches + #model parameters): 245
+Akaike information criterion (AIC) score: 86848.1403
+Corrected Akaike information criterion (AICc) score: 86877.0191
+Bayesian information criterion (BIC) score: 88414.6446
+
+Marginal log-likelihood of the tree: -46764.4823
+Marginal Akaike information criterion (mAIC) score: 94018.9647
+
+Total tree length (sum of branch lengths): 11.5347
+Sum of internal branch lengths: 4.1587 (36.0542% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Halechiniscus_perfectus' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                 +----Acanthechiniscus_islandicus
+                              +--| (96)
+                              |  +---Acanthechiniscus_victor
+                           +--| (89)
+                           |  |           +--Cornechiniscus_lobatus
+                           |  |        +--| (93)
+                           |  |        |  +--Cornechiniscus_madagascariensis
+                           |  |     +--| (58)
+                           |  |     |  +--Cornechiniscus_subcornutus
+                           |  |  +--| (57)
+                           |  |  |  |  +--Cornechiniscus_holmeni
+                           |  |  |  +--| (99)
+                           |  |  |     +--Cornechiniscus_imperfectus
+                           |  +--| (100)
+                           |     +--Cornechiniscus_cornutus
+                        +--| (86)
+                        |  +--Antechiniscus_lateromamillatus
+                     +--| (91)
+                     |  +-----Proechiniscus_hanneae
+                  +--| (48)
+                  |  |                        +--Barbaria_bigranulata
+                  |  |                     +--| (99)
+                  |  |                     |  +--Barbaria_ollantaytamboensis
+                  |  |                  +--| (99)
+                  |  |                  |  +--Barbaria_jenningsi
+                  |  |               +--| (98)
+                  |  |               |  |     +--Barbaria_charrua
+                  |  |               |  |  +--| (100)
+                  |  |               |  |  |  +--Barbaria_danieli
+                  |  |               |  +--| (97)
+                  |  |               |     +--Barbaria_madonnae
+                  |  |            +--| (78)
+                  |  |            |  |              +--Echiniscus_blumi
+                  |  |            |  |           +--| (100)
+                  |  |            |  |           |  +--Echiniscus_canadensis
+                  |  |            |  |        +--| (100)
+                  |  |            |  |        |  +--Echiniscus_trisetosus
+                  |  |            |  |     +--| (80)
+                  |  |            |  |     |  |        +--Echiniscus_granulatus
+                  |  |            |  |     |  |     +--| (100)
+                  |  |            |  |     |  |     |  +--Echiniscus_militaris
+                  |  |            |  |     |  |  +--| (99)
+                  |  |            |  |     |  |  |  +--Echiniscus_quadrispinosus
+                  |  |            |  |     |  +--| (79)
+                  |  |            |  |     |     +--Echiniscus_testudo
+                  |  |            |  |  +--| (75)
+                  |  |            |  |  |  |  +--Echiniscus_africanus
+                  |  |            |  |  |  +--| (92)
+                  |  |            |  |  |     +--Echiniscus_azoricus
+                  |  |            |  +--| (87)
+                  |  |            |     |        +--Echiniscus_merokensis
+                  |  |            |     |     +--| (91)
+                  |  |            |     |     |  +--Echiniscus_robertsi
+                  |  |            |     |  +--| (86)
+                  |  |            |     |  |  |              +--Echiniscus_clevelandi
+                  |  |            |     |  |  |           +--| (95)
+                  |  |            |     |  |  |           |  +--Echiniscus_hoonsooi
+                  |  |            |     |  |  |        +--| (96)
+                  |  |            |     |  |  |        |  |  +--Echiniscus_lineatus
+                  |  |            |     |  |  |        |  +--| (100)
+                  |  |            |     |  |  |        |     +--Echiniscus_virginicus
+                  |  |            |     |  |  |     +--| (100)
+                  |  |            |     |  |  |     |  +--Echiniscus_pusae
+                  |  |            |     |  |  |  +--| (100)
+                  |  |            |     |  |  |  |  +--Echiniscus_perarmatus
+                  |  |            |     |  |  +--| (98)
+                  |  |            |     |  |     +--Echiniscus_lapponicus
+                  |  |            |     +--| (73)
+                  |  |            |        |     +--Echiniscus_spiniger
+                  |  |            |        |  +--| (100)
+                  |  |            |        |  |  +--Echiniscus_spinulosus
+                  |  |            |        +--| (91)
+                  |  |            |           |                 +--Barbaria_ganczareki
+                  |  |            |           |              +--| (84)
+                  |  |            |           |              |  +--Echiniscus_succineus
+                  |  |            |           |           +--| (87)
+                  |  |            |           |           |  +--Echiniscus_ornamentatus
+                  |  |            |           |        +--| (70)
+                  |  |            |           |        |  |     +--Echiniscus_siticulosus
+                  |  |            |           |        |  |  +--| (100)
+                  |  |            |           |        |  |  |  +--Echiniscus_tropicalis
+                  |  |            |           |        |  +--| (83)
+                  |  |            |           |        |     +-----Echiniscus_marcusi
+                  |  |            |           |     +--| (85)
+                  |  |            |           |     |  |     +--Echiniscus_cavagnaroi
+                  |  |            |           |     |  |  +--| (100)
+                  |  |            |           |     |  |  |  |  +--Echiniscus_insularis
+                  |  |            |           |     |  |  |  +--| (99)
+                  |  |            |           |     |  |  |     +--Echiniscus_scabrospinosus
+                  |  |            |           |     |  +--| (100)
+                  |  |            |           |     |     |  +--Echiniscus_manuelae
+                  |  |            |           |     |     +--| (100)
+                  |  |            |           |     |        +--Echiniscus_tristis
+                  |  |            |           |  +--| (85)
+                  |  |            |           |  |  |        +--Echiniscus_lentiferus
+                  |  |            |           |  |  |     +--| (100)
+                  |  |            |           |  |  |     |  +--Testechiniscus_meridionalis
+                  |  |            |           |  |  |  +--| (97)
+                  |  |            |           |  |  |  |  +--Echiniscus_longispinosus
+                  |  |            |           |  |  +--| (98)
+                  |  |            |           |  |     +--Echiniscus_lichenorum
+                  |  |            |           +--| (60)
+                  |  |            |              +-----Echiniscus_belloporus
+                  |  |         +--| (92)
+                  |  |         |  |           +--Claxtonia_wendti
+                  |  |         |  |        +--| (95)
+                  |  |         |  |        |  +--Claxtonia_mauccii
+                  |  |         |  |     +--| (78)
+                  |  |         |  |     |  |     +--Nebularmis_auratus
+                  |  |         |  |     |  |  +--| (99)
+                  |  |         |  |     |  |  |  |     +--Nebularmis_burmensis
+                  |  |         |  |     |  |  |  |  +--| (100)
+                  |  |         |  |     |  |  |  |  |  +--Nebularmis_indicus
+                  |  |         |  |     |  |  |  +--| (100)
+                  |  |         |  |     |  |  |     |  +--Nebularmis_crebraclava
+                  |  |         |  |     |  |  |     +--| (100)
+                  |  |         |  |     |  |  |        +--Nebularmis_reticulatus
+                  |  |         |  |     |  +--| (98)
+                  |  |         |  |     |     +--Zealandiscus_palmai
+                  |  |         |  |  +--| (91)
+                  |  |         |  |  |  |        +--Viridiscus_viridissimus
+                  |  |         |  |  |  |     +--| (100)
+                  |  |         |  |  |  |     |  +--Viridiscus_viridianus
+                  |  |         |  |  |  |  +--| (100)
+                  |  |         |  |  |  |  |  +--Viridiscus_perviridis
+                  |  |         |  |  |  +--| (98)
+                  |  |         |  |  |     +--Claxtonia_molluscorum
+                  |  |         |  +--| (94)
+                  |  |         |     |  +-----Echiniscus_evelinae
+                  |  |         |     +**| (60)
+                  |  |         |        |  +--Kristenseniscus_limai
+                  |  |         |        +--| (100)
+                  |  |         |           +--Kristenseniscus_tessellatus
+                  |  |      +--| (91)
+                  |  |      |  +--Diploechiniscus_oihonnae
+                  |  |  +---| (83)
+                  |  |  |   |  +--Testechiniscus_spitsbergensis
+                  |  |  |   +--| (58)
+                  |  |  |      +--Testechiniscus_laterculus
+                  |  +--| (59)
+                  |     |        +--Hypechiniscus_exarmatus
+                  |     |     +--| (95)
+                  |     |     |  +--Hypechiniscus_gladiator
+                  |     |  +--| (78)
+                  |     |  |  +--Novechiniscus_armadilloides
+                  |     +--| (58)
+                  |        |                       +--Bryodelphax_arenosus
+                  |        |                    +--| (84)
+                  |        |                    |  +--Bryodelphax_decoratus
+                  |        |                 +--| (84)
+                  |        |                 |  +--Bryodelphax_australasiaticus
+                  |        +-----------------| (100)
+                  |                          +----------Bryodelphax_maculatus
+               +--| (50)
+               |  |                     +---Bryochoerus_intermedius
+               |  |                  +--| (98)
+               |  |                  |  +**Bryodelphax_tatrensis
+               |  |     +------------| (100)
+               |  |     |            +--Bryodelphax_parvulus
+               |  |  +--| (88)
+               |  |  |  +---Parechiniscus_chitonides
+               |  +--| (67)
+               |     |   +--Mopsechiniscus_franciscae
+               |     +---| (100)
+               |         +--Mopsechiniscus_granulosus
++--------------| (99)
+|              |                          +--Pseudechiniscus_facettalis
+|              |                       +--| (77)
+|              |                       |  |  +--Pseudechiniscus_suillus
+|              |                       |  +--| (97)
+|              |                       |     +-----Pseudechiniscus_indistinctus
+|              |        +--------------| (88)
+|              |        |              |       +--------Acanthechiniscus_goedeni
+|              |        |              |    +--| (90)
+|              |        |              |    |  |   +----Pseudechiniscus_dastychi
+|              |        |              |    |  +---| (98)
+|              |        |              |    |      |   +--Pseudechiniscus_ehrenbergi
+|              |        |              |    |      +---| (100)
+|              |        |              |    |          +--Pseudechiniscus_juanitae
+|              |        |              +----| (92)
+|              |        |                   +-----------------Nebularmis_cirinoi
+|              |     +--| (55)
+|              |     |  +---Pseudechiniscus_titianae
+|              |  +--| (83)
+|              |  |  |  +--Pseudechiniscus_novaezeelandiae
+|              |  |  +--| (63)
+|              |  |     |     +--Pseudechiniscus_angelusalas
+|              |  |     |  +--| (100)
+|              |  |     |  |  +--Pseudechiniscus_saltensis
+|              |  |     +--| (95)
+|              |  |        +--Pseudechiniscus_quadrilobatus
+|              +--| (97)
+|                 +--Pseudechiniscus_lacyformis
+|
++--------------------------------Echiniscoides_sigismundi
+|
++---------------------------------------------Halechiniscus_perfectus
+
+Tree in newick format:
+
+((((((((Acanthechiniscus_islandicus:0.1212102957,Acanthechiniscus_victor:0.1136724627)96:0.0277864258,((((Cornechiniscus_lobatus:0.0208430722,Cornechiniscus_madagascariensis:0.0382608873)93:0.0234583239,Cornechiniscus_subcornutus:0.0380924074)58:0.0096330140,(Cornechiniscus_holmeni:0.0278118378,Cornechiniscus_imperfectus:0.0441042441)99:0.0183811771)57:0.0080203833,Cornechiniscus_cornutus:0.0429090786)100:0.0491472601)89:0.0126588658,Antechiniscus_lateromamillatus:0.0538828618)86:0.0076635031,Proechiniscus_hanneae:0.1676044244)91:0.0557434897,((((((((Barbaria_bigranulata:0.0200458144,Barbaria_ollantaytamboensis:0.0270772585)99:0.0110974713,Barbaria_jenningsi:0.0427653499)99:0.0070560871,((Barbaria_charrua:0.0087669934,Barbaria_danieli:0.0104137787)100:0.0127469324,Barbaria_madonnae:0.0528775361)97:0.0080845665)98:0.0108787403,(((((Echiniscus_blumi:0.0005198881,Echiniscus_canadensis:0.0015559166)100:0.0003176073,Echiniscus_trisetosus:0.0009716740)100:0.0374366147,(((Echiniscus_granulatus:0.0126894158,Echiniscus_militaris:0.0098241316)100:0.0286318085,Echiniscus_quadrispinosus:0.0324245143)99:0.0100438792,Echiniscus_testudo:0.0783830199)79:0.0038879275)80:0.0045834463,(Echiniscus_africanus:0.0593097277,Echiniscus_azoricus:0.0881045478)92:0.0215920497)75:0.0051670614,(((Echiniscus_merokensis:0.0271798490,Echiniscus_robertsi:0.0824477075)91:0.0284274006,(((((Echiniscus_clevelandi:0.0254143421,Echiniscus_hoonsooi:0.0304971815)95:0.0052277507,(Echiniscus_lineatus:0.0194887645,Echiniscus_virginicus:0.0148059004)100:0.0099801113)96:0.0058719062,Echiniscus_pusae:0.0521823411)100:0.0109362857,Echiniscus_perarmatus:0.0713183217)100:0.0164857219,Echiniscus_lapponicus:0.0627247844)98:0.0039301306)86:0.0042983153,((Echiniscus_spiniger:0.0028759711,Echiniscus_spinulosus:0.0007149012)100:0.0660552970,((((((Barbaria_ganczareki:0.0713108097,Echiniscus_succineus:0.0248070757)84:0.0018631664,Echiniscus_ornamentatus:0.0303492372)87:0.0411177991,((Echiniscus_siticulosus:0.0215968487,Echiniscus_tropicalis:0.0245337206)100:0.0406457610,Echiniscus_marcusi:0.1456806404)83:0.0263646055)70:0.0083854393,((Echiniscus_cavagnaroi:0.0241983801,(Echiniscus_insularis:0.0371034387,Echiniscus_scabrospinosus:0.0534437330)99:0.0101747425)100:0.0049140099,(Echiniscus_manuelae:0.0277596557,Echiniscus_tristis:0.0243150564)100:0.0105188790)100:0.0398868395)85:0.0249479382,(((Echiniscus_lentiferus:0.0492988250,Testechiniscus_meridionalis:0.0585450969)100:0.0325128614,Echiniscus_longispinosus:0.0805317682)97:0.0130897696,Echiniscus_lichenorum:0.0275875311)98:0.0336030883)85:0.0212671724,Echiniscus_belloporus:0.1506284522)60:0.0233905483)91:0.0281589509)73:0.0069448584)87:0.0130914505)78:0.0053769745,((((Claxtonia_wendti:0.0303142616,Claxtonia_mauccii:0.0412668988)95:0.0077140328,((Nebularmis_auratus:0.0323338913,((Nebularmis_burmensis:0.0184112830,Nebularmis_indicus:0.0197014938)100:0.0126387377,(Nebularmis_crebraclava:0.0052427706,Nebularmis_reticulatus:0.0070476758)100:0.0307431247)100:0.0033674675)99:0.0380869642,Zealandiscus_palmai:0.0650674566)98:0.0119827897)78:0.0091691355,(((Viridiscus_viridissimus:0.0246535538,Viridiscus_viridianus:0.0335905057)100:0.0046824168,Viridiscus_perviridis:0.0253551690)100:0.0146934456,Claxtonia_molluscorum:0.0347676917)98:0.0132037412)91:0.0133913166,(Echiniscus_evelinae:0.1470813795,(Kristenseniscus_limai:0.0714001821,Kristenseniscus_tessellatus:0.0821797147)100:0.0622398393)60:0.0000022067)94:0.0096869543)92:0.0218699505,Diploechiniscus_oihonnae:0.0555335327)91:0.0156335530,(Testechiniscus_spitsbergensis:0.0637718108,Testechiniscus_laterculus:0.0333368092)58:0.0478683695)83:0.1004648587,(((Hypechiniscus_exarmatus:0.0669316256,Hypechiniscus_gladiator:0.0674480401)95:0.0742944949,Novechiniscus_armadilloides:0.0580639563)78:0.0495714234,(((Bryodelphax_arenosus:0.0180113519,Bryodelphax_decoratus:0.0226040880)84:0.0045073842,Bryodelphax_australasiaticus:0.0055427861)84:0.0915875856,Bryodelphax_maculatus:0.2757654141)100:0.4454996752)58:0.0494439013)59:0.0360509782)48:0.0043413972,((((Bryochoerus_intermedius:0.0978549407,Bryodelphax_tatrensis:0.0000020984)98:0.0410010683,Bryodelphax_parvulus:0.0183785486)100:0.3155945979,Parechiniscus_chitonides:0.1080204424)88:0.0313192013,(Mopsechiniscus_franciscae:0.0711249724,Mopsechiniscus_granulosus:0.0505156874)100:0.1078106177)67:0.0090131245)50:0.0222939875,(((((Pseudechiniscus_facettalis:0.0214393298,(Pseudechiniscus_suillus:0.0401110335,Pseudechiniscus_indistinctus:0.1486011289)97:0.0710823176)77:0.0260021179,((Acanthechiniscus_goedeni:0.2233922682,(Pseudechiniscus_dastychi:0.1266725216,(Pseudechiniscus_ehrenbergi:0.0007322155,Pseudechiniscus_juanitae:0.0011244382)100:0.1149125406)98:0.1095378729)90:0.0544441589,Nebularmis_cirinoi:0.4347881704)92:0.1226261184)88:0.3611365860,Pseudechiniscus_titianae:0.1064458355)55:0.0656126068,(Pseudechiniscus_novaezeelandiae:0.0902132660,((Pseudechiniscus_angelusalas:0.0841811408,Pseudechiniscus_saltensis:0.0420262457)100:0.0638532303,Pseudechiniscus_quadrilobatus:0.0719309362)95:0.0550307596)63:0.0498584607)83:0.0209703735,Pseudechiniscus_lacyformis:0.0571191469)97:0.0588190462)99:0.3735876201,Echiniscoides_sigismundi:0.8033508447,Halechiniscus_perfectus:1.1170196209);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -43179.069752
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                 +----Acanthechiniscus_islandicus
+                              +--| (96)
+                              |  +---Acanthechiniscus_victor
+                           +--| (89)
+                           |  |           +--Cornechiniscus_lobatus
+                           |  |        +--| (93)
+                           |  |        |  +--Cornechiniscus_madagascariensis
+                           |  |     +--| (58)
+                           |  |     |  +--Cornechiniscus_subcornutus
+                           |  |  +--| (57)
+                           |  |  |  |  +--Cornechiniscus_holmeni
+                           |  |  |  +--| (99)
+                           |  |  |     +--Cornechiniscus_imperfectus
+                           |  +--| (100)
+                           |     +--Cornechiniscus_cornutus
+                        +--| (86)
+                        |  +--Antechiniscus_lateromamillatus
+                     +--| (91)
+                     |  +------Proechiniscus_hanneae
+                  +--| (48)
+                  |  |                        +--Barbaria_bigranulata
+                  |  |                     +--| (99)
+                  |  |                     |  +--Barbaria_ollantaytamboensis
+                  |  |                  +--| (99)
+                  |  |                  |  +--Barbaria_jenningsi
+                  |  |               +--| (98)
+                  |  |               |  |     +--Barbaria_charrua
+                  |  |               |  |  +--| (100)
+                  |  |               |  |  |  +--Barbaria_danieli
+                  |  |               |  +--| (97)
+                  |  |               |     +--Barbaria_madonnae
+                  |  |            +--| (78)
+                  |  |            |  |              +--Echiniscus_blumi
+                  |  |            |  |           +--| (100)
+                  |  |            |  |           |  +--Echiniscus_canadensis
+                  |  |            |  |        +--| (100)
+                  |  |            |  |        |  +--Echiniscus_trisetosus
+                  |  |            |  |     +--| (80)
+                  |  |            |  |     |  |        +--Echiniscus_granulatus
+                  |  |            |  |     |  |     +--| (100)
+                  |  |            |  |     |  |     |  +--Echiniscus_militaris
+                  |  |            |  |     |  |  +--| (99)
+                  |  |            |  |     |  |  |  +--Echiniscus_quadrispinosus
+                  |  |            |  |     |  +--| (79)
+                  |  |            |  |     |     +--Echiniscus_testudo
+                  |  |            |  |  +--| (75)
+                  |  |            |  |  |  |  +--Echiniscus_africanus
+                  |  |            |  |  |  +--| (92)
+                  |  |            |  |  |     +--Echiniscus_azoricus
+                  |  |            |  +--| (87)
+                  |  |            |     |        +--Echiniscus_merokensis
+                  |  |            |     |     +--| (91)
+                  |  |            |     |     |  +--Echiniscus_robertsi
+                  |  |            |     |  +--| (86)
+                  |  |            |     |  |  |              +--Echiniscus_clevelandi
+                  |  |            |     |  |  |           +--| (95)
+                  |  |            |     |  |  |           |  +--Echiniscus_hoonsooi
+                  |  |            |     |  |  |        +--| (96)
+                  |  |            |     |  |  |        |  |  +--Echiniscus_lineatus
+                  |  |            |     |  |  |        |  +--| (100)
+                  |  |            |     |  |  |        |     +--Echiniscus_virginicus
+                  |  |            |     |  |  |     +--| (100)
+                  |  |            |     |  |  |     |  +--Echiniscus_pusae
+                  |  |            |     |  |  |  +--| (100)
+                  |  |            |     |  |  |  |  +--Echiniscus_perarmatus
+                  |  |            |     |  |  +--| (98)
+                  |  |            |     |  |     +--Echiniscus_lapponicus
+                  |  |            |     +--| (73)
+                  |  |            |        |     +--Echiniscus_spiniger
+                  |  |            |        |  +--| (100)
+                  |  |            |        |  |  +--Echiniscus_spinulosus
+                  |  |            |        +--| (91)
+                  |  |            |           |                 +--Barbaria_ganczareki
+                  |  |            |           |              +--| (84)
+                  |  |            |           |              |  +--Echiniscus_succineus
+                  |  |            |           |           +--| (87)
+                  |  |            |           |           |  +--Echiniscus_ornamentatus
+                  |  |            |           |        +--| (70)
+                  |  |            |           |        |  |     +--Echiniscus_siticulosus
+                  |  |            |           |        |  |  +--| (100)
+                  |  |            |           |        |  |  |  +--Echiniscus_tropicalis
+                  |  |            |           |        |  +--| (83)
+                  |  |            |           |        |     +-----Echiniscus_marcusi
+                  |  |            |           |     +--| (85)
+                  |  |            |           |     |  |     +--Echiniscus_cavagnaroi
+                  |  |            |           |     |  |  +--| (100)
+                  |  |            |           |     |  |  |  |  +--Echiniscus_insularis
+                  |  |            |           |     |  |  |  +--| (99)
+                  |  |            |           |     |  |  |     +--Echiniscus_scabrospinosus
+                  |  |            |           |     |  +--| (100)
+                  |  |            |           |     |     |  +--Echiniscus_manuelae
+                  |  |            |           |     |     +--| (100)
+                  |  |            |           |     |        +--Echiniscus_tristis
+                  |  |            |           |  +--| (85)
+                  |  |            |           |  |  |        +--Echiniscus_lentiferus
+                  |  |            |           |  |  |     +--| (100)
+                  |  |            |           |  |  |     |  +--Testechiniscus_meridionalis
+                  |  |            |           |  |  |  +--| (97)
+                  |  |            |           |  |  |  |  +--Echiniscus_longispinosus
+                  |  |            |           |  |  +--| (98)
+                  |  |            |           |  |     +--Echiniscus_lichenorum
+                  |  |            |           +--| (60)
+                  |  |            |              +-----Echiniscus_belloporus
+                  |  |         +--| (92)
+                  |  |         |  |           +--Claxtonia_wendti
+                  |  |         |  |        +--| (95)
+                  |  |         |  |        |  +--Claxtonia_mauccii
+                  |  |         |  |     +--| (78)
+                  |  |         |  |     |  |     +--Nebularmis_auratus
+                  |  |         |  |     |  |  +--| (99)
+                  |  |         |  |     |  |  |  |     +--Nebularmis_burmensis
+                  |  |         |  |     |  |  |  |  +--| (100)
+                  |  |         |  |     |  |  |  |  |  +--Nebularmis_indicus
+                  |  |         |  |     |  |  |  +--| (100)
+                  |  |         |  |     |  |  |     |  +--Nebularmis_crebraclava
+                  |  |         |  |     |  |  |     +--| (100)
+                  |  |         |  |     |  |  |        +--Nebularmis_reticulatus
+                  |  |         |  |     |  +--| (98)
+                  |  |         |  |     |     +--Zealandiscus_palmai
+                  |  |         |  |  +--| (91)
+                  |  |         |  |  |  |        +--Viridiscus_viridissimus
+                  |  |         |  |  |  |     +--| (100)
+                  |  |         |  |  |  |     |  +--Viridiscus_viridianus
+                  |  |         |  |  |  |  +--| (100)
+                  |  |         |  |  |  |  |  +--Viridiscus_perviridis
+                  |  |         |  |  |  +--| (98)
+                  |  |         |  |  |     +--Claxtonia_molluscorum
+                  |  |         |  +--| (94)
+                  |  |         |     |  +-----Echiniscus_evelinae
+                  |  |         |     +--| (60)
+                  |  |         |        |  +--Kristenseniscus_limai
+                  |  |         |        +--| (100)
+                  |  |         |           +--Kristenseniscus_tessellatus
+                  |  |      +--| (91)
+                  |  |      |  +--Diploechiniscus_oihonnae
+                  |  |  +---| (83)
+                  |  |  |   |  +--Testechiniscus_spitsbergensis
+                  |  |  |   +--| (58)
+                  |  |  |      +--Testechiniscus_laterculus
+                  |  +--| (59)
+                  |     |        +--Hypechiniscus_exarmatus
+                  |     |     +--| (95)
+                  |     |     |  +--Hypechiniscus_gladiator
+                  |     |  +--| (78)
+                  |     |  |  +--Novechiniscus_armadilloides
+                  |     +--| (58)
+                  |        |                       +--Bryodelphax_arenosus
+                  |        |                    +--| (84)
+                  |        |                    |  +--Bryodelphax_decoratus
+                  |        |                 +--| (84)
+                  |        |                 |  +--Bryodelphax_australasiaticus
+                  |        +-----------------| (100)
+                  |                          +----------Bryodelphax_maculatus
+               +--| (50)
+               |  |                     +---Bryochoerus_intermedius
+               |  |                  +--| (98)
+               |  |                  |  +--Bryodelphax_tatrensis
+               |  |     +------------| (100)
+               |  |     |            +--Bryodelphax_parvulus
+               |  |  +--| (88)
+               |  |  |  +---Parechiniscus_chitonides
+               |  +--| (67)
+               |     |   +--Mopsechiniscus_franciscae
+               |     +---| (100)
+               |         +--Mopsechiniscus_granulosus
++--------------| (99)
+|              |                          +--Pseudechiniscus_facettalis
+|              |                       +--| (77)
+|              |                       |  |  +--Pseudechiniscus_suillus
+|              |                       |  +--| (97)
+|              |                       |     +-----Pseudechiniscus_indistinctus
+|              |        +--------------| (88)
+|              |        |              |       +--------Acanthechiniscus_goedeni
+|              |        |              |    +--| (90)
+|              |        |              |    |  |   +----Pseudechiniscus_dastychi
+|              |        |              |    |  +---| (98)
+|              |        |              |    |      |   +--Pseudechiniscus_ehrenbergi
+|              |        |              |    |      +---| (100)
+|              |        |              |    |          +--Pseudechiniscus_juanitae
+|              |        |              +----| (92)
+|              |        |                   +-----------------Nebularmis_cirinoi
+|              |     +--| (55)
+|              |     |  +---Pseudechiniscus_titianae
+|              |  +--| (83)
+|              |  |  |  +--Pseudechiniscus_novaezeelandiae
+|              |  |  +--| (63)
+|              |  |     |     +--Pseudechiniscus_angelusalas
+|              |  |     |  +--| (100)
+|              |  |     |  |  +--Pseudechiniscus_saltensis
+|              |  |     +--| (95)
+|              |  |        +--Pseudechiniscus_quadrilobatus
+|              +--| (97)
+|                 +--Pseudechiniscus_lacyformis
+|
++--------------------------------Echiniscoides_sigismundi
+|
++---------------------------------------------Halechiniscus_perfectus
+
+
+Consensus tree in newick format: 
+
+((((((((Acanthechiniscus_islandicus:0.1212127782,Acanthechiniscus_victor:0.1136745039)96:0.0277839799,((((Cornechiniscus_lobatus:0.0208449403,Cornechiniscus_madagascariensis:0.0382592678)93:0.0234592292,Cornechiniscus_subcornutus:0.0380913326)58:0.0096341062,(Cornechiniscus_holmeni:0.0278137175,Cornechiniscus_imperfectus:0.0441007804)99:0.0183809618)57:0.0080215113,Cornechiniscus_cornutus:0.0429034560)100:0.0491441657)89:0.0126664935,Antechiniscus_lateromamillatus:0.0538788366)86:0.0076607376,Proechiniscus_hanneae:0.1676163904)91:0.0557424980,((((((((Barbaria_bigranulata:0.0200488068,Barbaria_ollantaytamboensis:0.0270735504)99:0.0110974962,Barbaria_jenningsi:0.0427638499)99:0.0070569009,((Barbaria_charrua:0.0087673994,Barbaria_danieli:0.0104131591)100:0.0127470415,Barbaria_madonnae:0.0528727390)97:0.0080843057)98:0.0108789488,(((((Echiniscus_blumi:0.0005197094,Echiniscus_canadensis:0.0015562136)100:0.0003182447,Echiniscus_trisetosus:0.0009722300)100:0.0374343257,(((Echiniscus_granulatus:0.0126894249,Echiniscus_militaris:0.0098244696)100:0.0286303438,Echiniscus_quadrispinosus:0.0324228984)99:0.0100455488,Echiniscus_testudo:0.0783842582)79:0.0038868453)80:0.0045845310,(Echiniscus_africanus:0.0593012470,Echiniscus_azoricus:0.0880935808)92:0.0216009609)75:0.0051655560,(((Echiniscus_merokensis:0.0271879669,Echiniscus_robertsi:0.0824370912)91:0.0284173329,(((((Echiniscus_clevelandi:0.0254137539,Echiniscus_hoonsooi:0.0304952151)95:0.0052296225,(Echiniscus_lineatus:0.0194891467,Echiniscus_virginicus:0.0148052149)100:0.0099791123)96:0.0058726855,Echiniscus_pusae:0.0521779941)100:0.0109367375,Echiniscus_perarmatus:0.0713109150)100:0.0164840115,Echiniscus_lapponicus:0.0627197387)98:0.0039314568)86:0.0042985929,((Echiniscus_spiniger:0.0028751590,Echiniscus_spinulosus:0.0007152833)100:0.0660517000,((((((Barbaria_ganczareki:0.0713078437,Echiniscus_succineus:0.0248049959)84:0.0018642032,Echiniscus_ornamentatus:0.0303454123)87:0.0411154484,((Echiniscus_siticulosus:0.0215957330,Echiniscus_tropicalis:0.0245316623)100:0.0406372767,Echiniscus_marcusi:0.1456634896)83:0.0263709108)70:0.0083836584,((Echiniscus_cavagnaroi:0.0241956840,(Echiniscus_insularis:0.0370995767,Echiniscus_scabrospinosus:0.0534378762)99:0.0101753145)100:0.0049156752,(Echiniscus_manuelae:0.0277588889,Echiniscus_tristis:0.0243116598)100:0.0105189905)100:0.0398816188)85:0.0249501566,(((Echiniscus_lentiferus:0.0492973711,Testechiniscus_meridionalis:0.0585388888)100:0.0325114571,Echiniscus_longispinosus:0.0805246368)97:0.0130905696,Echiniscus_lichenorum:0.0275842438)98:0.0336000247)85:0.0212747011,Echiniscus_belloporus:0.1506157799)60:0.0233816077)91:0.0281594308)73:0.0069461263)87:0.0130915490)78:0.0053768969,((((Claxtonia_wendti:0.0303153358,Claxtonia_mauccii:0.0412638632)95:0.0077166288,((Nebularmis_auratus:0.0323318579,((Nebularmis_burmensis:0.0184112347,Nebularmis_indicus:0.0197013511)100:0.0126399037,(Nebularmis_crebraclava:0.0052434025,Nebularmis_reticulatus:0.0070472614)100:0.0307418088)100:0.0033684352)99:0.0380828191,Zealandiscus_palmai:0.0650673975)98:0.0119825471)78:0.0091682774,(((Viridiscus_viridissimus:0.0246540433,Viridiscus_viridianus:0.0335885927)100:0.0046828756,Viridiscus_perviridis:0.0253547661)100:0.0146944770,Claxtonia_molluscorum:0.0347664986)98:0.0132017254)91:0.0133928661,(Echiniscus_evelinae:0.1470751362,(Kristenseniscus_limai:0.0713953685,Kristenseniscus_tessellatus:0.0821749818)100:0.0622373234)60:0.0000025491)94:0.0096877918)92:0.0218714827,Diploechiniscus_oihonnae:0.0555354163)91:0.0156382749,(Testechiniscus_spitsbergensis:0.0639546026,Testechiniscus_laterculus:0.0333337006)58:0.0476494189)83:0.1004687051,(((Hypechiniscus_exarmatus:0.0669328341,Hypechiniscus_gladiator:0.0674461630)95:0.0744670019,Novechiniscus_armadilloides:0.0580331753)78:0.0494503598,(((Bryodelphax_arenosus:0.0180117826,Bryodelphax_decoratus:0.0226039381)84:0.0045070562,Bryodelphax_australasiaticus:0.0055413392)84:0.0915814894,Bryodelphax_maculatus:0.2757618617)100:0.4455049085)58:0.0493610601)59:0.0360570864)48:0.0043464321,((((Bryochoerus_intermedius:0.0978563564,Bryodelphax_tatrensis:0.0000021156)98:0.0410296303,Bryodelphax_parvulus:0.0183465838)100:0.3156298671,Parechiniscus_chitonides:0.1080265835)88:0.0313096337,(Mopsechiniscus_franciscae:0.0711288803,Mopsechiniscus_granulosus:0.0504869758)100:0.1078634923)67:0.0089964048)50:0.0224039841,(((((Pseudechiniscus_facettalis:0.0214097555,(Pseudechiniscus_suillus:0.0401344199,Pseudechiniscus_indistinctus:0.1485683400)97:0.0710766291)77:0.0259669265,((Acanthechiniscus_goedeni:0.2234049580,(Pseudechiniscus_dastychi:0.1266549218,(Pseudechiniscus_ehrenbergi:0.0007336571,Pseudechiniscus_juanitae:0.0011231188)100:0.1149255484)98:0.1095358135)90:0.0544605328,Nebularmis_cirinoi:0.4347474778)92:0.1226524252)88:0.3615255035,Pseudechiniscus_titianae:0.1064644283)55:0.0652126448,(Pseudechiniscus_novaezeelandiae:0.0902508338,((Pseudechiniscus_angelusalas:0.0841816835,Pseudechiniscus_saltensis:0.0420242316)100:0.0638566002,Pseudechiniscus_quadrilobatus:0.0719217027)95:0.0550761169)63:0.0497343879)83:0.0211286509,Pseudechiniscus_lacyformis:0.0571296950)97:0.0585969348)99:0.3726386526,Echiniscoides_sigismundi:0.8040579870,Halechiniscus_perfectus:1.1171592330);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 18:31:01 2026
+Total CPU time used: 305.655041 seconds (0h:5m:5s)
+Total wall-clock time used: 312.8187151 seconds (0h:5m:12s)
+

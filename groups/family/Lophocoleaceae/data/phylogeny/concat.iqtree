@@ -1,0 +1,536 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 95 taxa with 5 partitions and 4279 total sites (44.0017% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	18	1059	129	32	964	964	28S.fasta
+   2	DNA	69	687	440	302	296	296	ITS.fasta
+   3	DNA	70	1391	634	267	962	962	RBCL.fasta
+   4	DNA	58	655	343	166	368	368	RPS4.fasta
+   5	DNA	53	487	303	146	240	240	TRNLF.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TN+F+I:28S.fasta,TIM3+F+I+G4:ITS.fasta,TIM3+F+R3:RBCL.fasta,TVM+F+I+R2:RPS4.fasta,TPM2u+F+I+R3:TRNLF.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TN+F+I            -2293.678    4601.356 + 3.01e-314    4601.463 + 3.23e-314    4636.112 + 1.48e-323
+   2  TIM3+F+I+G4       -8383.960   16785.920 + 3.01e-314   16786.186 + 3.23e-314   16826.711 + 1.48e-323
+   3  TIM3+F+R3         -8647.995   17317.990 + 3.01e-314   17318.181 + 3.23e-314   17375.605 + 1.48e-323
+   4  TVM+F+I+R2        -4896.349    9814.698 + 3.01e-314    9815.108 + 3.23e-314    9864.029 + 1.48e-323
+   5  TPM2u+F+I+R3      -4500.223    9022.446 + 3.01e-314    9023.002 + 3.23e-314    9068.517 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TN+F+I         0.1909  TN{3.10839,9.44241}+F{0.237779,0.242877,0.312777,0.206568}+I{0.831288}
+   2  TIM3+F+I+G4    2.1975  TIM3{0.434085,2.63048,5.64795}+F{0.199772,0.274209,0.313144,0.212876}+I{0.31644}+G4{1.41459}
+   3  TIM3+F+R3      0.8378  TIM3{2.87351,7.94876,18.0097}+F{0.284905,0.165498,0.225334,0.324263}+R3{0.721266,0.0763373,0.220303,2.2295,0.0584313,7.76599}
+   4  TVM+F+I+R2     1.0676  TVM{1.54796,5.37383,0.292114,1.19119}+F{0.371789,0.143152,0.163677,0.321382}+I{0.421094}+R2{0.450714,0.966132,0.128192,4.40395}
+   5  TPM2u+F+I+R3   1.4425  TPM2u{0.564919,2.87018}+F{0.360625,0.144762,0.180282,0.314331}+I{0.356946}+R3{0.397797,0.587266,0.234175,2.67486,0.0110825,12.6327}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -28688.0879 (s.e. 600.3406)
+Unconstrained log-likelihood (without tree): -19618.3091
+Number of free parameters (#branches + #model parameters): 235
+Akaike information criterion (AIC) score: 57846.1757
+Corrected Akaike information criterion (AICc) score: 57873.6108
+Bayesian information criterion (BIC) score: 59341.1223
+
+Marginal log-likelihood of the tree: -34594.3888
+Marginal Akaike information criterion (mAIC) score: 69658.7776
+
+Total tree length (sum of branch lengths): 1.8644
+Sum of internal branch lengths: 0.4381 (23.4992% of tree length)
+
+WARNING: 5 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Blepharostoma_trichophyllum' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                                     +--Bragginsella_anomala
+                                             +-------| (100)
+                                             |       +**Hepatostolonophora_rotata
+                                          +--| (98)
+                                          |  +-----Pachyglossa_tenacifolia
+                                       +**| (72)
+                                       |  |    +--Chiloscyphus_polyanthos
+                                       |  +----| (100)
+                                       |       +--Chiloscyphus_pallescens
+                                    +--| (85)
+                                    |  |                    +--Lophocolea_appalachiana
+                                    |  |                 +--| (100)
+                                    |  |                 |  +**Lophocolea_difformis
+                                    |  |              +--| (99)
+                                    |  |              |  |  +---Lophocolea_coadunata
+                                    |  |              |  +--| (84)
+                                    |  |              |     +--Lophocolea_platensis
+                                    |  |           +--| (100)
+                                    |  |           |  |     +--Lophocolea_bidentata
+                                    |  |           |  |  +--| (94)
+                                    |  |           |  |  |  +--Lophocolea_bispinosa
+                                    |  |           |  +--| (92)
+                                    |  |           |     |  +--Lophocolea_novae-zeelandiae
+                                    |  |           |     +--| (95)
+                                    |  |           |        |  +--Lophocolea_randii
+                                    |  |           |        +**| (90)
+                                    |  |           |           +--Lophocolea_sabuletorum
+                                    |  |        +--| (100)
+                                    |  |        |  +--Lophocolea_lenta
+                                    |  |     +--| (100)
+                                    |  |     |  +-----Lophocolea_fragmentissima
+                                    |  |  +--| (61)
+                                    |  |  |  |      +**Pachyglossa_austrigena
+                                    |  |  |  +------| (100)
+                                    |  |  |         +**Pachyglossa_gottscheoides
+                                    |  +--| (99)
+                                    |     |               +--Lophocolea_heterophylla
+                                    |     |            +--| (94)
+                                    |     |            |  +--Lophocolea_minor
+                                    |     |        +---| (100)
+                                    |     |        |   +-----Lophocolea_itoana
+                                    |     |     +--| (95)
+                                    |     |     |  +------Lophocolea_concreta
+                                    |     |  +--| (100)
+                                    |     |  |  +----Lophocolea_semiteres
+                                    |     +--| (57)
+                                    |        |      +--Lophocolea_fragrans
+                                    |        |   +--| (100)
+                                    |        |   |  +--Lophocolea_muricata
+                                    |        +---| (100)
+                                    |            +--Lophocolea_liebmanniana
+                                 +--| (88)
+                                 |  |           +----------Clasmatocolea_ctenophylla
+                                 |  |        +--| (96)
+                                 |  |        |  |     +--Clasmatocolea_fasciculata
+                                 |  |        |  |  +--| (89)
+                                 |  |        |  |  |  +--Clasmatocolea_humilis
+                                 |  |        |  +--| (99)
+                                 |  |        |     +**Clasmatocolea_fulvella
+                                 |  |     +**| (66)
+                                 |  |     |  +--Clasmatocolea_gayana
+                                 |  |  +--| (100)
+                                 |  |  |  +--------Clasmatocolea_obvoluta
+                                 |  +--| (85)
+                                 |     |  +---------Clasmatocolea_cucullistipula
+                                 |     +--| (89)
+                                 |        +-----Clasmatocolea_vermicularis
+                             +---| (100)
+                             |   +---Evansianthus_georgiensis
+                          +--| (100)
+                          |  |                              +--Cryptolophocolea_ciliolata
+                          |  |                          +---| (100)
+                          |  |                          |   +--Cryptolophocolea_costata
+                          |  |                 +--------| (100)
+                          |  |                 |        +---------Heteroscyphus_valdiviensis
+                          |  |              +--| (97)
+                          |  |              |  |       +------Cryptolophocolea_connata
+                          |  |              |  +-------| (100)
+                          |  |              |          +--Cryptolophocolea_helmsiana
+                          |  |           +--| (61)
+                          |  |           |  +------Cryptolophocolea_sikkimensis
+                          |  |        +--| (93)
+                          |  |        |  |  +---------Cryptolophocolea_spinifera
+                          |  |        |  +--| (45)
+                          |  |        |     |  +---------------------Cryptolophocolea_compacta
+                          |  |        |     +--| (74)
+                          |  |        |        +--------Cryptolophocolea_leucophylla
+                          |  |     +--| (98)
+                          |  |     |  +------Cryptolophocolea_pallidovirens
+                          |  |  +--| (100)
+                          |  |  |  +------------Cryptolophocolea_martiana
+                          |  +--| (95)
+                          |     +------Cryptolophocolea_chiloscyphoidea
+                       +--| (91)
+                       |  |     +----------Lamellocolea_granditexta
+                       |  |  +--| (98)
+                       |  |  |  |              +--Leptoscyphus_amphibolius
+                       |  |  |  |           +--| (100)
+                       |  |  |  |           |  +--Leptoscyphus_infuscatus
+                       |  |  |  |        +--| (69)
+                       |  |  |  |        |  +--Leptoscyphus_autoicus
+                       |  |  |  |     +--| (77)
+                       |  |  |  |     |  +----Leptoscyphus_cleefii
+                       |  |  |  |  +--| (100)
+                       |  |  |  |  |  |        +-----Leptoscyphus_cuneifolius
+                       |  |  |  |  |  |     +--| (99)
+                       |  |  |  |  |  |     |  +-----Leptoscyphus_orbignyanus
+                       |  |  |  |  |  |  +--| (91)
+                       |  |  |  |  |  |  |  |              +--Leptoscyphus_gibbosus
+                       |  |  |  |  |  |  |  |           +--| (100)
+                       |  |  |  |  |  |  |  |           |  +--Leptoscyphus_jackii
+                       |  |  |  |  |  |  |  |        +--| (84)
+                       |  |  |  |  |  |  |  |        |  +--Leptoscyphus_hexagonus
+                       |  |  |  |  |  |  |  |     +**| (84)
+                       |  |  |  |  |  |  |  |     |  |  +--Leptoscyphus_porphyrius
+                       |  |  |  |  |  |  |  |     |  +--| (100)
+                       |  |  |  |  |  |  |  |     |     +--Leptoscyphus_ovatus
+                       |  |  |  |  |  |  |  |  +--| (95)
+                       |  |  |  |  |  |  |  |  |  +--Leptoscyphus_gradsteinii
+                       |  |  |  |  |  |  |  +--| (99)
+                       |  |  |  |  |  |  |     |  +--Leptoscyphus_intermedius
+                       |  |  |  |  |  |  |     +--| (95)
+                       |  |  |  |  |  |  |        +--Leptoscyphus_physocalyx
+                       |  |  |  |  |  +--| (73)
+                       |  |  |  |  |     +--Leptoscyphus_expansus
+                       |  |  |  +**| (84)
+                       |  |  |     +---Leptoscyphus_antarcticus
+                       |  +--| (91)
+                       |     +---------Leptoscyphus_australis
+                    +--| (95)
+                    |  |                 +--------Heteroscyphus_knightii
+                    |  |              +--| (99)
+                    |  |              |  |                 +--Heteroscyphus_aselliformis
+                    |  |              |  |              +--| (100)
+                    |  |              |  |              |  |  +---Heteroscyphus_spectabilis
+                    |  |              |  |              |  +--| (48)
+                    |  |              |  |              |     +--Heteroscyphus_splendens
+                    |  |              |  |           +--| (72)
+                    |  |              |  |           |  +---Heteroscyphus_inflatus
+                    |  |              |  |        +--| (64)
+                    |  |              |  |        |  |    +--Heteroscyphus_polyblepharis
+                    |  |              |  |        |  +----| (100)
+                    |  |              |  |        |       +--Heteroscyphus_polychaetus
+                    |  |              |  |     +--| (76)
+                    |  |              |  |     |  +------Heteroscyphus_wettsteinii
+                    |  |              |  |  +--| (84)
+                    |  |              |  |  |  +-------Heteroscyphus_fissistipus
+                    |  |              |  +--| (74)
+                    |  |              |     |    +--Heteroscyphus_billarderii
+                    |  |              |     +----| (100)
+                    |  |              |          +--Heteroscyphus_ammophilus
+                    |  |           +--| (99)
+                    |  |           |  +----Heteroscyphus_triacanthus
+                    |  |        +--| (98)
+                    |  |        |  |             +----Heteroscyphus_coalitus
+                    |  |        |  |     +-------| (100)
+                    |  |        |  |     |       +--Heteroscyphus_zollingeri
+                    |  |        |  |  +--| (99)
+                    |  |        |  |  |  +------Heteroscyphus_cuneistipulus
+                    |  |        |  +--| (99)
+                    |  |        |     +-----------Heteroscyphus_succulentus
+                    |  |     +--| (99)
+                    |  |     |  |              +--Heteroscyphus_argutus
+                    |  |     |  |          +---| (100)
+                    |  |     |  |          |   +--Heteroscyphus_planus
+                    |  |     |  |   +------| (100)
+                    |  |     |  |   |      +-----------Heteroscyphus_dubius
+                    |  |     |  +---| (99)
+                    |  |     |      +----------Heteroscyphus_echinellus
+                    |  |  +--| (94)
+                    |  |  |  +-------Heteroscyphus_integrifolius
+                    |  +--| (90)
+                    |     +-----------Heteroscyphus_allodontus
+                 +--| (98)
+                 |  +-------------Leptophyllopsis_laxa
+              +--| (98)
+              |  |                 +**Heteroscyphus_balnetii
+              |  +-----------------| (100)
+              |                    +**Heteroscyphus_diestianus
+      +-------| (100)
+      |       +---------------------Pedinophyllum_interruptum
+   +--| (92)
+   |  +-----------------Herbertus_oldfieldianus
++--| (96)
+|  +-------------------------------------------------------Lepidozia_ulothrix
+|
++--------------------------------Trichocolea_tomentella
+|
++---------------------------------------------------Blepharostoma_trichophyllum
+
+Tree in newick format:
+
+(((((((((((((((Bragginsella_anomala:0.0029520426,Hepatostolonophora_rotata:0.0000024906)100:0.0186585478,Pachyglossa_tenacifolia:0.0141975478)98:0.0013998097,(Chiloscyphus_polyanthos:0.0063684939,Chiloscyphus_pallescens:0.0064425294)100:0.0131539595)72:0.0002138477,(((((((Lophocolea_appalachiana:0.0049766353,Lophocolea_difformis:0.0000023808)100:0.0069227793,(Lophocolea_coadunata:0.0100548667,Lophocolea_platensis:0.0047368756)84:0.0008182037)99:0.0043207730,((Lophocolea_bidentata:0.0050611908,Lophocolea_bispinosa:0.0024005669)94:0.0014907770,(Lophocolea_novae-zeelandiae:0.0013494377,(Lophocolea_randii:0.0022313785,Lophocolea_sabuletorum:0.0036672618)90:0.0000020167)95:0.0008738795)92:0.0015987998)100:0.0033508824,Lophocolea_lenta:0.0043918259)100:0.0028758562,Lophocolea_fragmentissima:0.0142748088)100:0.0060983051,(Pachyglossa_austrigena:0.0000020904,Pachyglossa_gottscheoides:0.0000010034)100:0.0158050102)61:0.0041188814,(((((Lophocolea_heterophylla:0.0031014893,Lophocolea_minor:0.0031791503)94:0.0022847261,Lophocolea_itoana:0.0143163152)100:0.0090372077,Lophocolea_concreta:0.0165770168)95:0.0012397517,Lophocolea_semiteres:0.0119787443)100:0.0071554188,((Lophocolea_fragrans:0.0044661320,Lophocolea_muricata:0.0022517630)100:0.0010164192,Lophocolea_liebmanniana:0.0051727399)100:0.0099253558)57:0.0023659350)99:0.0056404980)85:0.0007622937,((((Clasmatocolea_ctenophylla:0.0248402076,((Clasmatocolea_fasciculata:0.0030910912,Clasmatocolea_humilis:0.0034339949)89:0.0027947033,Clasmatocolea_fulvella:0.0000025235)99:0.0077631448)96:0.0010490624,Clasmatocolea_gayana:0.0082353564)66:0.0000024543,Clasmatocolea_obvoluta:0.0205729778)100:0.0032434858,(Clasmatocolea_cucullistipula:0.0245903293,Clasmatocolea_vermicularis:0.0146008188)89:0.0018269667)85:0.0010475889)88:0.0013812631,Evansianthus_georgiensis:0.0096170131)100:0.0097347972,((((((((Cryptolophocolea_ciliolata:0.0017689169,Cryptolophocolea_costata:0.0006221291)100:0.0110949534,Heteroscyphus_valdiviensis:0.0232765823)100:0.0209679174,(Cryptolophocolea_connata:0.0162462541,Cryptolophocolea_helmsiana:0.0046212696)100:0.0197160761)97:0.0081251048,Cryptolophocolea_sikkimensis:0.0179290984)61:0.0014719727,(Cryptolophocolea_spinifera:0.0236031730,(Cryptolophocolea_compacta:0.0511061746,Cryptolophocolea_leucophylla:0.0224271329)74:0.0047557805)45:0.0003625335)93:0.0051052779,Cryptolophocolea_pallidovirens:0.0177740991)98:0.0035820354,Cryptolophocolea_martiana:0.0311940831)100:0.0059632196,Cryptolophocolea_chiloscyphoidea:0.0167074569)95:0.0045308483)100:0.0033045330,((Lamellocolea_granditexta:0.0266333865,(((((Leptoscyphus_amphibolius:0.0041295887,Leptoscyphus_infuscatus:0.0063161854)100:0.0038016529,Leptoscyphus_autoicus:0.0069061787)69:0.0002586508,Leptoscyphus_cleefii:0.0125910423)77:0.0014997269,(((Leptoscyphus_cuneifolius:0.0143194358,Leptoscyphus_orbignyanus:0.0152601049)99:0.0080114831,(((((Leptoscyphus_gibbosus:0.0036558251,Leptoscyphus_jackii:0.0017304539)100:0.0016986744,Leptoscyphus_hexagonus:0.0089201897)84:0.0002886496,(Leptoscyphus_porphyrius:0.0009159326,Leptoscyphus_ovatus:0.0023473728)100:0.0038134046)84:0.0000626167,Leptoscyphus_gradsteinii:0.0019027035)95:0.0008323420,(Leptoscyphus_intermedius:0.0084441813,Leptoscyphus_physocalyx:0.0042862923)95:0.0017660559)99:0.0038048377)91:0.0012856641,Leptoscyphus_expansus:0.0043401889)73:0.0007417055)100:0.0078741777,Leptoscyphus_antarcticus:0.0091591998)84:0.0001195387)98:0.0027663721,Leptoscyphus_australis:0.0226282989)91:0.0031649465)91:0.0021379975,((((((Heteroscyphus_knightii:0.0207020326,((((((Heteroscyphus_aselliformis:0.0088426961,(Heteroscyphus_spectabilis:0.0096946294,Heteroscyphus_splendens:0.0071623709)48:0.0019288867)100:0.0074967116,Heteroscyphus_inflatus:0.0100514086)72:0.0044198460,(Heteroscyphus_polyblepharis:0.0004293981,Heteroscyphus_polychaetus:0.0005751947)100:0.0122658146)64:0.0015674429,Heteroscyphus_wettsteinii:0.0175604790)76:0.0029292761,Heteroscyphus_fissistipus:0.0179935361)84:0.0020809880,(Heteroscyphus_billarderii:0.0031769659,Heteroscyphus_ammophilus:0.0017767124)100:0.0125862144)74:0.0016458199)99:0.0077375342,Heteroscyphus_triacanthus:0.0123552057)99:0.0022245453,(((Heteroscyphus_coalitus:0.0126936553,Heteroscyphus_zollingeri:0.0059364044)100:0.0188100999,Heteroscyphus_cuneistipulus:0.0166933169)99:0.0033601886,Heteroscyphus_succulentus:0.0283089594)99:0.0032980803)98:0.0014964948,(((Heteroscyphus_argutus:0.0072256798,Heteroscyphus_planus:0.0074703048)100:0.0109665446,Heteroscyphus_dubius:0.0273512661)100:0.0166562834,Heteroscyphus_echinellus:0.0262352010)99:0.0096189059)99:0.0036460662,Heteroscyphus_integrifolius:0.0184933190)94:0.0015686600,Heteroscyphus_allodontus:0.0289945017)90:0.0009531217)95:0.0021528798,Leptophyllopsis_laxa:0.0318262132)98:0.0066564516,(Heteroscyphus_balnetii:0.0000010034,Heteroscyphus_diestianus:0.0000010034)100:0.0424402671)98:0.0036145335,Pedinophyllum_interruptum:0.0495980689)100:0.0182262804,Herbertus_oldfieldianus:0.0421354010)92:0.0041865688,Lepidozia_ulothrix:0.1259333304)96:0.0089414966,Trichocolea_tomentella:0.0752052901,Blepharostoma_trichophyllum:0.1186915159);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -28688.105325
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                                     +--Bragginsella_anomala
+                                             +-------| (100)
+                                             |       +--Hepatostolonophora_rotata
+                                          +--| (98)
+                                          |  +-----Pachyglossa_tenacifolia
+                                       +--| (72)
+                                       |  |    +--Chiloscyphus_polyanthos
+                                       |  +----| (100)
+                                       |       +--Chiloscyphus_pallescens
+                                    +--| (85)
+                                    |  |                    +--Lophocolea_appalachiana
+                                    |  |                 +--| (100)
+                                    |  |                 |  +--Lophocolea_difformis
+                                    |  |              +--| (99)
+                                    |  |              |  |  +---Lophocolea_coadunata
+                                    |  |              |  +--| (84)
+                                    |  |              |     +--Lophocolea_platensis
+                                    |  |           +--| (100)
+                                    |  |           |  |     +--Lophocolea_bidentata
+                                    |  |           |  |  +--| (94)
+                                    |  |           |  |  |  +--Lophocolea_bispinosa
+                                    |  |           |  +--| (92)
+                                    |  |           |     |  +--Lophocolea_novae-zeelandiae
+                                    |  |           |     +--| (95)
+                                    |  |           |        |  +--Lophocolea_randii
+                                    |  |           |        +--| (90)
+                                    |  |           |           +--Lophocolea_sabuletorum
+                                    |  |        +--| (100)
+                                    |  |        |  +--Lophocolea_lenta
+                                    |  |     +--| (100)
+                                    |  |     |  +-----Lophocolea_fragmentissima
+                                    |  |  +--| (61)
+                                    |  |  |  |      +--Pachyglossa_austrigena
+                                    |  |  |  +------| (100)
+                                    |  |  |         +--Pachyglossa_gottscheoides
+                                    |  +--| (99)
+                                    |     |               +--Lophocolea_heterophylla
+                                    |     |            +--| (94)
+                                    |     |            |  +--Lophocolea_minor
+                                    |     |        +---| (100)
+                                    |     |        |   +-----Lophocolea_itoana
+                                    |     |     +--| (95)
+                                    |     |     |  +------Lophocolea_concreta
+                                    |     |  +--| (100)
+                                    |     |  |  +----Lophocolea_semiteres
+                                    |     +--| (57)
+                                    |        |      +--Lophocolea_fragrans
+                                    |        |   +--| (100)
+                                    |        |   |  +--Lophocolea_muricata
+                                    |        +---| (100)
+                                    |            +--Lophocolea_liebmanniana
+                                 +--| (88)
+                                 |  |           +----------Clasmatocolea_ctenophylla
+                                 |  |        +--| (96)
+                                 |  |        |  |     +--Clasmatocolea_fasciculata
+                                 |  |        |  |  +--| (89)
+                                 |  |        |  |  |  +--Clasmatocolea_humilis
+                                 |  |        |  +--| (99)
+                                 |  |        |     +--Clasmatocolea_fulvella
+                                 |  |     +--| (66)
+                                 |  |     |  +--Clasmatocolea_gayana
+                                 |  |  +--| (100)
+                                 |  |  |  +--------Clasmatocolea_obvoluta
+                                 |  +--| (85)
+                                 |     |  +---------Clasmatocolea_cucullistipula
+                                 |     +--| (89)
+                                 |        +-----Clasmatocolea_vermicularis
+                             +---| (100)
+                             |   +---Evansianthus_georgiensis
+                          +--| (100)
+                          |  |                              +--Cryptolophocolea_ciliolata
+                          |  |                          +---| (100)
+                          |  |                          |   +--Cryptolophocolea_costata
+                          |  |                 +--------| (100)
+                          |  |                 |        +---------Heteroscyphus_valdiviensis
+                          |  |              +--| (97)
+                          |  |              |  |       +------Cryptolophocolea_connata
+                          |  |              |  +-------| (100)
+                          |  |              |          +--Cryptolophocolea_helmsiana
+                          |  |           +--| (61)
+                          |  |           |  +------Cryptolophocolea_sikkimensis
+                          |  |        +--| (93)
+                          |  |        |  |  +---------Cryptolophocolea_spinifera
+                          |  |        |  +--| (45)
+                          |  |        |     |  +---------------------Cryptolophocolea_compacta
+                          |  |        |     +--| (74)
+                          |  |        |        +--------Cryptolophocolea_leucophylla
+                          |  |     +--| (98)
+                          |  |     |  +------Cryptolophocolea_pallidovirens
+                          |  |  +--| (100)
+                          |  |  |  +------------Cryptolophocolea_martiana
+                          |  +--| (95)
+                          |     +------Cryptolophocolea_chiloscyphoidea
+                       +--| (91)
+                       |  |     +----------Lamellocolea_granditexta
+                       |  |  +--| (98)
+                       |  |  |  |              +--Leptoscyphus_amphibolius
+                       |  |  |  |           +--| (100)
+                       |  |  |  |           |  +--Leptoscyphus_infuscatus
+                       |  |  |  |        +--| (69)
+                       |  |  |  |        |  +--Leptoscyphus_autoicus
+                       |  |  |  |     +--| (77)
+                       |  |  |  |     |  +----Leptoscyphus_cleefii
+                       |  |  |  |  +--| (100)
+                       |  |  |  |  |  |        +-----Leptoscyphus_cuneifolius
+                       |  |  |  |  |  |     +--| (99)
+                       |  |  |  |  |  |     |  +-----Leptoscyphus_orbignyanus
+                       |  |  |  |  |  |  +--| (91)
+                       |  |  |  |  |  |  |  |              +--Leptoscyphus_gibbosus
+                       |  |  |  |  |  |  |  |           +--| (100)
+                       |  |  |  |  |  |  |  |           |  +--Leptoscyphus_jackii
+                       |  |  |  |  |  |  |  |        +--| (84)
+                       |  |  |  |  |  |  |  |        |  +--Leptoscyphus_hexagonus
+                       |  |  |  |  |  |  |  |     +--| (84)
+                       |  |  |  |  |  |  |  |     |  |  +--Leptoscyphus_porphyrius
+                       |  |  |  |  |  |  |  |     |  +--| (100)
+                       |  |  |  |  |  |  |  |     |     +--Leptoscyphus_ovatus
+                       |  |  |  |  |  |  |  |  +--| (95)
+                       |  |  |  |  |  |  |  |  |  +--Leptoscyphus_gradsteinii
+                       |  |  |  |  |  |  |  +--| (99)
+                       |  |  |  |  |  |  |     |  +--Leptoscyphus_intermedius
+                       |  |  |  |  |  |  |     +--| (95)
+                       |  |  |  |  |  |  |        +--Leptoscyphus_physocalyx
+                       |  |  |  |  |  +--| (73)
+                       |  |  |  |  |     +--Leptoscyphus_expansus
+                       |  |  |  +--| (84)
+                       |  |  |     +---Leptoscyphus_antarcticus
+                       |  +--| (91)
+                       |     +---------Leptoscyphus_australis
+                    +--| (95)
+                    |  |                 +--------Heteroscyphus_knightii
+                    |  |              +--| (99)
+                    |  |              |  |                    +---Heteroscyphus_aselliformis
+                    |  |              |  |                 +--| (52)
+                    |  |              |  |                 |  +--Heteroscyphus_splendens
+                    |  |              |  |              +--| (100)
+                    |  |              |  |              |  +---Heteroscyphus_spectabilis
+                    |  |              |  |           +--| (72)
+                    |  |              |  |           |  +---Heteroscyphus_inflatus
+                    |  |              |  |        +--| (64)
+                    |  |              |  |        |  |    +--Heteroscyphus_polyblepharis
+                    |  |              |  |        |  +----| (100)
+                    |  |              |  |        |       +--Heteroscyphus_polychaetus
+                    |  |              |  |     +--| (76)
+                    |  |              |  |     |  +------Heteroscyphus_wettsteinii
+                    |  |              |  |  +--| (84)
+                    |  |              |  |  |  +------Heteroscyphus_fissistipus
+                    |  |              |  +--| (74)
+                    |  |              |     |    +--Heteroscyphus_billarderii
+                    |  |              |     +----| (100)
+                    |  |              |          +--Heteroscyphus_ammophilus
+                    |  |           +--| (99)
+                    |  |           |  +----Heteroscyphus_triacanthus
+                    |  |        +--| (98)
+                    |  |        |  |             +----Heteroscyphus_coalitus
+                    |  |        |  |     +-------| (100)
+                    |  |        |  |     |       +--Heteroscyphus_zollingeri
+                    |  |        |  |  +--| (99)
+                    |  |        |  |  |  +------Heteroscyphus_cuneistipulus
+                    |  |        |  +--| (99)
+                    |  |        |     +-----------Heteroscyphus_succulentus
+                    |  |     +--| (99)
+                    |  |     |  |              +--Heteroscyphus_argutus
+                    |  |     |  |          +---| (100)
+                    |  |     |  |          |   +--Heteroscyphus_planus
+                    |  |     |  |   +------| (100)
+                    |  |     |  |   |      +-----------Heteroscyphus_dubius
+                    |  |     |  +---| (99)
+                    |  |     |      +----------Heteroscyphus_echinellus
+                    |  |  +--| (94)
+                    |  |  |  +-------Heteroscyphus_integrifolius
+                    |  +--| (90)
+                    |     +-----------Heteroscyphus_allodontus
+                 +--| (98)
+                 |  +-------------Leptophyllopsis_laxa
+              +--| (98)
+              |  |                 +--Heteroscyphus_balnetii
+              |  +-----------------| (100)
+              |                    +--Heteroscyphus_diestianus
+      +-------| (100)
+      |       +---------------------Pedinophyllum_interruptum
+   +--| (92)
+   |  +-----------------Herbertus_oldfieldianus
++--| (96)
+|  +-------------------------------------------------------Lepidozia_ulothrix
+|
++--------------------------------Trichocolea_tomentella
+|
++---------------------------------------------------Blepharostoma_trichophyllum
+
+
+Consensus tree in newick format: 
+
+(((((((((((((((Bragginsella_anomala:0.0029496332,Hepatostolonophora_rotata:0.0000022061)100:0.0186603594,Pachyglossa_tenacifolia:0.0142020717)98:0.0014002969,(Chiloscyphus_polyanthos:0.0063703665,Chiloscyphus_pallescens:0.0064432462)100:0.0131588566)72:0.0002121872,(((((((Lophocolea_appalachiana:0.0049724729,Lophocolea_difformis:0.0000025619)100:0.0069239180,(Lophocolea_coadunata:0.0100562809,Lophocolea_platensis:0.0047397800)84:0.0008189074)99:0.0043215519,((Lophocolea_bidentata:0.0050608467,Lophocolea_bispinosa:0.0024018037)94:0.0014923349,(Lophocolea_novae-zeelandiae:0.0013491971,(Lophocolea_randii:0.0022323401,Lophocolea_sabuletorum:0.0036680034)90:0.0000024214)95:0.0008726700)92:0.0015983434)100:0.0033512517,Lophocolea_lenta:0.0043895357)100:0.0028756685,Lophocolea_fragmentissima:0.0142831300)100:0.0060993114,(Pachyglossa_austrigena:0.0000026259,Pachyglossa_gottscheoides:0.0000024229)100:0.0158090929)61:0.0041202633,(((((Lophocolea_heterophylla:0.0031017473,Lophocolea_minor:0.0031807626)94:0.0022857078,Lophocolea_itoana:0.0143147682)100:0.0090392072,Lophocolea_concreta:0.0165645037)95:0.0012417180,Lophocolea_semiteres:0.0119798928)100:0.0071564131,((Lophocolea_fragrans:0.0044692516,Lophocolea_muricata:0.0022520821)100:0.0010165319,Lophocolea_liebmanniana:0.0051751827)100:0.0099311617)57:0.0023678930)99:0.0056419147)85:0.0007629685,((((Clasmatocolea_ctenophylla:0.0248351263,((Clasmatocolea_fasciculata:0.0030926706,Clasmatocolea_humilis:0.0034328356)89:0.0027655207,Clasmatocolea_fulvella:0.0000024229)99:0.0078116852)96:0.0010479199,Clasmatocolea_gayana:0.0082407885)66:0.0000025425,Clasmatocolea_obvoluta:0.0205767183)100:0.0032447333,(Clasmatocolea_cucullistipula:0.0245959504,Clasmatocolea_vermicularis:0.0146043810)89:0.0018276872)85:0.0010483288)88:0.0013837393,Evansianthus_georgiensis:0.0096110918)100:0.0097369743,((((((((Cryptolophocolea_ciliolata:0.0017694040,Cryptolophocolea_costata:0.0006229664)100:0.0110987928,Heteroscyphus_valdiviensis:0.0232988670)100:0.0209819657,(Cryptolophocolea_connata:0.0162688198,Cryptolophocolea_helmsiana:0.0046174475)100:0.0197151168)97:0.0081349296,Cryptolophocolea_sikkimensis:0.0179306203)61:0.0014734588,(Cryptolophocolea_spinifera:0.0236050433,(Cryptolophocolea_compacta:0.0511063837,Cryptolophocolea_leucophylla:0.0224215101)74:0.0047565511)45:0.0003662720)93:0.0051092511,Cryptolophocolea_pallidovirens:0.0177690720)98:0.0035798467,Cryptolophocolea_martiana:0.0312013365)100:0.0059693940,Cryptolophocolea_chiloscyphoidea:0.0167010479)95:0.0045297258)100:0.0033077687,((Lamellocolea_granditexta:0.0266297627,(((((Leptoscyphus_amphibolius:0.0041314457,Leptoscyphus_infuscatus:0.0063167648)100:0.0038017941,Leptoscyphus_autoicus:0.0069091034)69:0.0002592313,Leptoscyphus_cleefii:0.0125900516)77:0.0014994218,(((Leptoscyphus_cuneifolius:0.0143192156,Leptoscyphus_orbignyanus:0.0152646079)99:0.0080141868,(((((Leptoscyphus_gibbosus:0.0036559247,Leptoscyphus_jackii:0.0017304925)100:0.0016976116,Leptoscyphus_hexagonus:0.0089220304)84:0.0002891500,(Leptoscyphus_porphyrius:0.0009156250,Leptoscyphus_ovatus:0.0023446436)100:0.0038133417)84:0.0000631736,Leptoscyphus_gradsteinii:0.0019029485)95:0.0008316740,(Leptoscyphus_intermedius:0.0084436577,Leptoscyphus_physocalyx:0.0042861968)95:0.0017652524)99:0.0038051318)91:0.0012863515,Leptoscyphus_expansus:0.0043432746)73:0.0007417219)100:0.0078734687,Leptoscyphus_antarcticus:0.0091551959)84:0.0001191714)98:0.0027677527,Leptoscyphus_australis:0.0226266619)91:0.0031656979)91:0.0021355735,((((((Heteroscyphus_knightii:0.0207127931,(((((((Heteroscyphus_aselliformis:0.0096918454,Heteroscyphus_splendens:0.0074024475)52:0.0011870524,Heteroscyphus_spectabilis:0.0097270511)100:0.0074231962,Heteroscyphus_inflatus:0.0097456052)72:0.0048625408,(Heteroscyphus_polyblepharis:0.0004239853,Heteroscyphus_polychaetus:0.0005760710)100:0.0126058422)64:0.0013761028,Heteroscyphus_wettsteinii:0.0174273808)76:0.0030105968,Heteroscyphus_fissistipus:0.0179739827)84:0.0021443927,(Heteroscyphus_billarderii:0.0031786534,Heteroscyphus_ammophilus:0.0017762097)100:0.0125760234)74:0.0016385045)99:0.0077350711,Heteroscyphus_triacanthus:0.0123470064)99:0.0022308866,(((Heteroscyphus_coalitus:0.0126975100,Heteroscyphus_zollingeri:0.0059398725)100:0.0188309314,Heteroscyphus_cuneistipulus:0.0166947441)99:0.0033668791,Heteroscyphus_succulentus:0.0283127455)99:0.0033015571)98:0.0014970148,(((Heteroscyphus_argutus:0.0072268280,Heteroscyphus_planus:0.0074710303)100:0.0109731803,Heteroscyphus_dubius:0.0273586413)100:0.0166626468,Heteroscyphus_echinellus:0.0262284636)99:0.0096242910)99:0.0036510860,Heteroscyphus_integrifolius:0.0185007903)94:0.0015643128,Heteroscyphus_allodontus:0.0290129662)90:0.0009563107)95:0.0021625095,Leptophyllopsis_laxa:0.0318336915)98:0.0065823634,(Heteroscyphus_balnetii:0.0000020050,Heteroscyphus_diestianus:0.0000020050)100:0.0424456937)98:0.0036719758,Pedinophyllum_interruptum:0.0496253385)100:0.0182261919,Herbertus_oldfieldianus:0.0421574101)92:0.0041911833,Lepidozia_ulothrix:0.1259830099)96:0.0089477042,Trichocolea_tomentella:0.0752361177,Blepharostoma_trichophyllum:0.1187419328);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 20:29:08 2026
+Total CPU time used: 130.764108 seconds (0h:2m:10s)
+Total wall-clock time used: 133.151123 seconds (0h:2m:13s)
+

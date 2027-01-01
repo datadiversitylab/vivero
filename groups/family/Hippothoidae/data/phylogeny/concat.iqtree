@@ -1,0 +1,229 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 19 taxa with 4 partitions and 2183 total sites (52.1855% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	9	513	270	172	263	263	16S.fasta
+   2	DNA	10	785	89	8	688	688	18S.fasta
+   3	DNA	17	245	100	78	153	153	COI.fasta
+   4	DNA	5	640	239	70	348	348	EF1A.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TVM+F+G4:16S.fasta,K2P:18S.fasta,GTR+I+G4:COI.fasta,TPM2+G4:EF1A.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TVM+F+G4          -2920.032    5858.063 + 3.03e-314    5858.421 + 3.23e-314    5896.226 + 1.48e-323
+   2  K2P               -1638.423    3280.847 + 3.03e-314    3280.862 + 3.23e-314    3290.178 + 1.48e-323
+   3  GTR+I+G4          -1805.955    3627.910 + 3.03e-314    3628.520 + 3.23e-314    3655.920 + 1.48e-323
+   4  TPM2+G4           -2535.616    5079.233 + 3.03e-314    5079.296 + 3.23e-314    5097.079 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TVM+F+G4       1.3498  TVM{0.866728,3.61747,3.28771,0.162279}+F{0.329247,0.134938,0.204962,0.330853}+G4{0.257944}
+   2  K2P            0.0811  K2P{2.36151}+FQ
+   3  GTR+F+I+G4     1.1861  GTR{0.0001,26.2687,27.9077,1.47813,21.8579}+F{0.261355,0.211319,0.298275,0.22905}+I{0.584582}+G4{1.57417}
+   4  TPM2+G4        1.7755  TPM2{4.93822,6.92066}+FQ+G4{0.405387}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -8896.9110 (s.e. 191.7816)
+Unconstrained log-likelihood (without tree): -8856.6225
+Number of free parameters (#branches + #model parameters): 60
+Akaike information criterion (AIC) score: 17913.8221
+Corrected Akaike information criterion (AICc) score: 17917.2716
+Bayesian information criterion (BIC) score: 18255.1294
+
+Marginal log-likelihood of the tree: -10371.7989
+Marginal Akaike information criterion (mAIC) score: 20863.5977
+
+Total tree length (sum of branch lengths): 3.2907
+Sum of internal branch lengths: 0.3123 (9.4896% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0005) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Callopora_lineata' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                     +-----Antarctothoa_bathamae
+                  +--| (80)
+                  |  +---Antarctothoa_tongima
+               +--| (18)
+               |  |  +--------Antarctothoa_delta
+               |  +**| (24)
+               |     |  +--Antarctothoa_bougainvillei
+               |     +--| (82)
+               |        +--Antarctothoa_dictyota
+            +--| (26)
+            |  +------Antarctothoa_discreta
+         +--| (42)
+         |  |        +-----Celleporella_hyalina
+         |  |     +--| (93)
+         |  |     |  +-------Celleporella_angusta
+         |  |  +--| (42)
+         |  |  |  +--------Celleporella_carolinensis
+         |  +--| (45)
+         |     |  +**Neothoa_chiloensis
+         |     +--| (95)
+         |        +**Neothoa_patagonica
+      +--| (40)
+      |  |  +---------Crepidacantha_crinispina
+      |  +--| (37)
+      |     |  +----Flustra_foliacea
+      |     +--| (52)
+      |        +------------------------------------------------------Cellaria_immersa
+   +--| (35)
+   |  +----Austrothoa_yagana
++--| (33)
+|  +----Dendrobeania_murrayana
+|
++-------Callopora_lineata
+|
+|  +------Caberea_rostrata
++--| (28)
+   +------Antarctothoa_antarctica
+
+Tree in newick format:
+
+((((((((Antarctothoa_bathamae:0.1065662866,Antarctothoa_tongima:0.0713416974)80:0.0288775047,(Antarctothoa_delta:0.1602192231,(Antarctothoa_bougainvillei:0.0691934990,Antarctothoa_dictyota:0.0703538510)82:0.0329961097)24:0.0000022288)18:0.0150633039,Antarctothoa_discreta:0.1354051345)26:0.0143985676,(((Celleporella_hyalina:0.1202132031,Celleporella_angusta:0.1483391731)93:0.0491328424,Celleporella_carolinensis:0.1748032701)42:0.0081509197,(Neothoa_chiloensis:0.0000010011,Neothoa_patagonica:0.0000010011)95:0.0524277391)45:0.0146509842)42:0.0443248927,(Crepidacantha_crinispina:0.1774142883,(Flustra_foliacea:0.1048568854,Cellaria_immersa:0.9762804381)52:0.0263723417)37:0.0065968711)40:0.0208101446,Austrothoa_yagana:0.1026625018)35:0.0103869271,Dendrobeania_murrayana:0.0933757879)33:0.0211026841,Callopora_lineata:0.1580500244,(Caberea_rostrata:0.1282431715,Antarctothoa_antarctica:0.1286656351)28:0.0194063240);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -8897.130762
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                        +----Antarctothoa_bathamae
+                     +--| (80)
+                     |  +---Antarctothoa_tongima
+                  +--| (29)
+                  |  +------Antarctothoa_discreta
+               +--| (26)
+               |  |  +-------Antarctothoa_delta
+               |  +--| (24)
+               |     |  +--Antarctothoa_bougainvillei
+               |     +--| (82)
+               |        +--Antarctothoa_dictyota
+            +--| (42)
+            |  |        +-----Celleporella_hyalina
+            |  |     +--| (93)
+            |  |     |  +-------Celleporella_angusta
+            |  |  +--| (42)
+            |  |  |  +--------Celleporella_carolinensis
+            |  +--| (45)
+            |     |  +--Neothoa_chiloensis
+            |     +--| (95)
+            |        +--Neothoa_patagonica
+         +--| (40)
+         |  |  +--------Crepidacantha_crinispina
+         |  +--| (37)
+         |     |  +----Flustra_foliacea
+         |     +--| (52)
+         |        +-----------------------------------------------------Cellaria_immersa
+      +--| (35)
+      |  +----Austrothoa_yagana
+   +--| (33)
+   |  +----Dendrobeania_murrayana
++--| (50)
+|  +-------Antarctothoa_antarctica
+|
++-------Callopora_lineata
+|
++-------Caberea_rostrata
+
+
+Consensus tree in newick format: 
+
+(((((((((Antarctothoa_bathamae:0.1067347381,Antarctothoa_tongima:0.0722012220)80:0.0174008046,Antarctothoa_discreta:0.1352348699)29:0.0123520394,(Antarctothoa_delta:0.1600759682,(Antarctothoa_bougainvillei:0.0698229178,Antarctothoa_dictyota:0.0696061795)82:0.0333828600)24:0.0000024789)26:0.0273999809,(((Celleporella_hyalina:0.1206245684,Celleporella_angusta:0.1484193826)93:0.0489501358,Celleporella_carolinensis:0.1750381779)42:0.0083741587,(Neothoa_chiloensis:0.0000020007,Neothoa_patagonica:0.0000020007)95:0.0509834100)45:0.0144344097)42:0.0451696368,(Crepidacantha_crinispina:0.1778047209,(Flustra_foliacea:0.1048936535,Cellaria_immersa:0.9766803081)52:0.0268566689)37:0.0067249191)40:0.0168045047,Austrothoa_yagana:0.1039756457)35:0.0123505193,Dendrobeania_murrayana:0.0940341569)33:0.0056692005,Antarctothoa_antarctica:0.1506249153)50:0.0236765811,Callopora_lineata:0.1540414300,Caberea_rostrata:0.1425825496);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 19:25:01 2026
+Total CPU time used: 14.748723 seconds (0h:0m:14s)
+Total wall-clock time used: 14.95481992 seconds (0h:0m:14s)
+

@@ -1,0 +1,552 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 98 taxa with 6 partitions and 4976 total sites (62.1346% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	76	338	299	249	43	43	12S.fasta
+   2	DNA	84	380	260	190	136	136	16S.fasta
+   3	DNA	21	2031	249	53	1510	1510	18S.fasta
+   4	DNA	25	1481	436	116	915	915	28S.fasta
+   5	DNA	91	404	284	195	108	108	COI.fasta
+   6	DNA	31	342	148	88	221	221	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2+F+I+G4:12S.fasta,TPM2u+I+G4:16S.fasta,TN+F+G4:18S.fasta,TN+F+R2:28S.fasta,TIM+F+I+G4:COI.fasta,TIM2+F+I+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2+F+I+G4      -11446.472   22910.943 + 3.01e-314   22911.492 + 3.23e-314   22945.351 + 1.48e-323
+   2  TPM2u+I+G4        -6805.622   13621.244 + 3.01e-314   13621.404 + 3.23e-314   13640.944 + 1.48e-323
+   3  TN+F+G4           -5439.510   10893.019 + 3.01e-314   10893.074 + 3.23e-314   10932.333 + 1.48e-323
+   4  TN+F+R2           -6003.533   12023.067 + 3.01e-314   12023.165 + 3.23e-314   12065.471 + 1.48e-323
+   5  TIM+F+I+G4       -13729.711   27477.422 + 3.01e-314   27477.878 + 3.23e-314   27513.434 + 1.48e-323
+   6  TIM2+F+I+G4       -1943.622    3905.245 + 3.01e-314    3905.787 + 3.23e-314    3939.758 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F+I+G4    3.6928  TIM2{1.77746,4.64815,7.27543}+F{0.269575,0.203308,0.258737,0.26838}+I{0.0821753}+G4{0.587926}
+   2  TPM2u+F+I+G4   0.8379  TPM2u{3.3807,11.587}+F{0.249984,0.220985,0.279207,0.249824}+I{0.23032}+G4{0.611941}
+   3  TN+F+G4        0.0766  TN{1.45283,2.4247}+F{0.224522,0.252153,0.30116,0.222165}+G4{1.45894}
+   4  TN+F+R2        0.1488  TN{1.60923,3.52466}+F{0.211908,0.267587,0.32237,0.198135}+R2{0.890853,0.414454,0.109147,5.77918}
+   5  TIM+F+I+G4     7.2032  TIM{9.5511,2.08656,17.0629}+F{0.237239,0.207295,0.228289,0.327178}+I{0.178013}+G4{0.346762}
+   6  TIM2+F+I+G4    0.3610  TIM2{1.93016,4.51342,15.356}+F{0.274004,0.278334,0.245436,0.202226}+I{0.517771}+G4{0.871787}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -45329.0983 (s.e. 1253.4329)
+Unconstrained log-likelihood (without tree): -23106.4994
+Number of free parameters (#branches + #model parameters): 242
+Akaike information criterion (AIC) score: 91142.1966
+Corrected Akaike information criterion (AICc) score: 91167.0459
+Bayesian information criterion (BIC) score: 92718.1929
+
+Marginal log-likelihood of the tree: -51181.8634
+Marginal Akaike information criterion (mAIC) score: 102847.7267
+
+Total tree length (sum of branch lengths): 20.2384
+Sum of internal branch lengths: 2.5327 (12.5141% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+WARNING: 1 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon 'Cepola_macrophthalma' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                    +--Atalacmea_fragilis
+                                 +--| (100)
+                                 |  +--Atalacmea_multilinea
+                              +--| (63)
+                              |  |     +--Notoacmea_badia
+                              |  |  +--| (69)
+                              |  |  |  |     +--Notoacmea_elongata
+                              |  |  |  |  +--| (92)
+                              |  |  |  |  |  +--Notoacmea_scapha
+                              |  |  |  +**| (42)
+                              |  |  |     +----------------------------------------------------Scurria_araucana
+                              |  +--| (61)
+                              |     |  +--Notoacmea_parviconoidea
+                              |     +--| (99)
+                              |        +--Notoacmea_subantarctica
+                           +--| (70)
+                           |  |        +--Notoacmea_alta
+                           |  |     +--| (100)
+                           |  |     |  +**Notoacmea_flammea
+                           |  |  +--| (100)
+                           |  |  |  +--Notoacmea_petterdi
+                           |  +--| (100)
+                           |     |        +**Notoacmea_pileopsis
+                           |     |     +--| (100)
+                           |     |     |  +**Notoacmea_cellanoides
+                           |     |  +--| (98)
+                           |     |  |  +--Notoacmea_sturnus
+                           |     +--| (99)
+                           |        +--Notoacmea_scopulina
+                        +--| (87)
+                        |  |                             +--Discurria_insessa
+                        |  |                          +--| (83)
+                        |  |                          |  |  +--Lottia_cassis
+                        |  |                          |  +--| (100)
+                        |  |                          |     +**Lottia_pelta
+                        |  |                       +--| (44)
+                        |  |                       |  |     +--Lottia_digitalis
+                        |  |                       |  |  +--| (78)
+                        |  |                       |  |  |  +--Lottia_austrodigitalis
+                        |  |                       |  +--| (50)
+                        |  |                       |     +--Lottia_versicolor
+                        |  |                    +--| (79)
+                        |  |                    |  |     +--Lottia_fenestrata
+                        |  |                    |  |  +--| (100)
+                        |  |                    |  |  |  +--Lottia_strigatella
+                        |  |                    |  +--| (60)
+                        |  |                    |     |     +--Lottia_lindbergi
+                        |  |                    |     |  +--| (72)
+                        |  |                    |     |  |  +--Lottia_asmi
+                        |  |                    |     +--| (74)
+                        |  |                    |        +--Lottia_paradigitalis
+                        |  |                 +--| (42)
+                        |  |                 |  |           +--Lottia_emydia
+                        |  |                 |  |        +--| (100)
+                        |  |                 |  |        |  +**Lottia_instabilis
+                        |  |                 |  |     +--| (100)
+                        |  |                 |  |     |  +--Testudinalia_testudinalis
+                        |  |                 |  |  +--| (95)
+                        |  |                 |  |  |  |  +--Lottia_persona
+                        |  |                 |  |  |  +--| (95)
+                        |  |                 |  |  |     +--Lottia_scutum
+                        |  |                 |  +--| (38)
+                        |  |                 |     +--Lottia_tenuisculpta
+                        |  |              +--| (59)
+                        |  |              |  |        +--Lottia_atrata
+                        |  |              |  |     +--| (100)
+                        |  |              |  |     |  +--Lottia_scabra
+                        |  |              |  |  +--| (96)
+                        |  |              |  |  |  +--Lottia_conus
+                        |  |              |  +--| (69)
+                        |  |              |     +--Lottia_alveus
+                        |  |           +--| (74)
+                        |  |           |  |                 +--Lottia_dorsuosa
+                        |  |           |  |              +--| (95)
+                        |  |           |  |              |  |     +--Lottia_luchuana
+                        |  |           |  |              |  |  +--| (100)
+                        |  |           |  |              |  |  |  |  +**Lottia_onychitis
+                        |  |           |  |              |  |  |  +--| (100)
+                        |  |           |  |              |  |  |     +--Lottia_septiformis
+                        |  |           |  |              |  +--| (100)
+                        |  |           |  |              |     +--Lottia_peitaihoensis
+                        |  |           |  |           +--| (92)
+                        |  |           |  |           |  +--Lottia_argrantesta
+                        |  |           |  |        +--| (97)
+                        |  |           |  |        |  +--Lottia_kogamogai
+                        |  |           |  |     +--| (87)
+                        |  |           |  |     |  |     +**Lottia_filosa
+                        |  |           |  |     |  |  +--| (100)
+                        |  |           |  |     |  |  |  +--Lottia_limatula
+                        |  |           |  |     |  +--| (67)
+                        |  |           |  |     |     +--Lottia_gigantea
+                        |  |           |  |  +--| (97)
+                        |  |           |  |  |  |                 +--Nipponacmea_boninensis
+                        |  |           |  |  |  |              +--| (100)
+                        |  |           |  |  |  |              |  |  +--Nipponacmea_fuscoviridis
+                        |  |           |  |  |  |              |  +--| (99)
+                        |  |           |  |  |  |              |     +--Nipponacmea_formosa
+                        |  |           |  |  |  |           +--| (89)
+                        |  |           |  |  |  |           |  +--Nipponacmea_concinna
+                        |  |           |  |  |  |        +--| (90)
+                        |  |           |  |  |  |        |  +--Nipponacmea_radula
+                        |  |           |  |  |  |     +--| (100)
+                        |  |           |  |  |  |     |  +--Nipponacmea_schrenckii
+                        |  |           |  |  |  |  +--| (94)
+                        |  |           |  |  |  |  |  |  +--Nipponacmea_habei
+                        |  |           |  |  |  |  |  +--| (79)
+                        |  |           |  |  |  |  |     |     +--Nipponacmea_moskalevi
+                        |  |           |  |  |  |  |     |  +--| (79)
+                        |  |           |  |  |  |  |     |  |  +--Nipponacmea_nigrans
+                        |  |           |  |  |  |  |     +--| (74)
+                        |  |           |  |  |  |  |        +--Nipponacmea_teramachii
+                        |  |           |  |  |  +--| (100)
+                        |  |           |  |  |     +--Nipponacmea_gloriosa
+                        |  |           |  +--| (77)
+                        |  |           |     |                 +--Scurria_bahamondina
+                        |  |           |     |              +--| (97)
+                        |  |           |     |              |  +**Scurria_chaitena
+                        |  |           |     |           +--| (100)
+                        |  |           |     |           |  +**Scurria_ceciliana
+                        |  |           |     |        +--| (100)
+                        |  |           |     |        |  +--Scurria_scurra
+                        |  |           |     |     +--| (100)
+                        |  |           |     |     |  +--Scurria_variabilis
+                        |  |           |     |  +--| (96)
+                        |  |           |     |  |  +--Scurria_dalcahuina
+                        |  |           |     +--| (100)
+                        |  |           |        |  +--Scurria_plana
+                        |  |           |        +--| (74)
+                        |  |           |           |  +--Scurria_silvana
+                        |  |           |           +--| (100)
+                        |  |           |              +--Scurria_zebrina
+                        |  |        +--| (49)
+                        |  |        |  +--Lottia_langfordi
+                        |  |     +--| (97)
+                        |  |     |  +--Lottia_orbignyi
+                        |  |  +--| (69)
+                        |  |  |  +--Lottia_jamaicensis
+                        |  +--| (84)
+                        |     |        +--Lottia_antillarum
+                        |     |     +--| (84)
+                        |     |     |  +--Lottia_subrotundata
+                        |     |  +--| (85)
+                        |     |  |  |  +--Lottia_mesoleuca
+                        |     |  |  +--| (82)
+                        |     |  |     +--Lottia_fascicularis
+                        |     +--| (97)
+                        |        +--Lottia_smithi
+                     +--| (85)
+                     |  |                 +--Patelloida_alticostata
+                     |  |              +--| (100)
+                     |  |              |  +--Patelloida_nigrosulcata
+                     |  |           +--| (100)
+                     |  |           |  +--Patelloida_corticata
+                     |  |        +--| (100)
+                     |  |        |  +--Patelloida_saccharina
+                     |  |     +--| (98)
+                     |  |     |  +--Patelloida_saccharinoides
+                     |  |  +--| (99)
+                     |  |  |  |  +--Patelloida_latistrigata
+                     |  |  |  +--| (100)
+                     |  |  |     +--Patelloida_mimula
+                     |  +--| (95)
+                     |     |           +--Patelloida_heroldi
+                     |     |        +--| (99)
+                     |     |        |  |  +--Patelloida_pygmaea
+                     |     |        |  +--| (100)
+                     |     |        |     +--Patelloida_conulus
+                     |     |     +--| (100)
+                     |     |     |  +--Patelloida_ryukyuensis
+                     |     |  +--| (97)
+                     |     |  |  +--Patelloida_striata
+                     |     +--| (92)
+                     |        |  +--Patelloida_insignis
+                     |        +--| (100)
+                     |           |  +--Patelloida_lentiginosa
+                     |           +--| (100)
+                     |              +--Patelloida_signata
+                  +--| (100)
+                  |  +--Yayoiacmea_oyamai
+               +--| (100)
+               |  +--Tectura_virginea
+            +--| (99)
+            |  +--Niveotectura_pallida
+         +--| (85)
+         |  +--Erginus_sybariticus
+      +--| (92)
+      |  +--Eulepetopsis_vitrea
+   +--| (96)
+   |  +--Bathyacmaea_nipponica
++--| (100)
+|  +--Nacella_magellanica
+|
++-----------------Aplysia_californica
+|
++--Cepola_macrophthalma
+
+Tree in newick format:
+
+(((((((((((((Atalacmea_fragilis:0.0417739323,Atalacmea_multilinea:0.0177714621)100:0.0267195286,((Notoacmea_badia:0.0171432269,((Notoacmea_elongata:0.0116261520,Notoacmea_scapha:0.0563013904)92:0.0199773347,Scurria_araucana:10.0189378599)42:0.0000183525)69:0.0532034726,(Notoacmea_parviconoidea:0.0412423832,Notoacmea_subantarctica:0.0259163934)99:0.0220654045)61:0.0093764381)63:0.0097853924,(((Notoacmea_alta:0.0015768890,Notoacmea_flammea:0.0001680849)100:0.0269448724,Notoacmea_petterdi:0.0362679479)100:0.0419433573,(((Notoacmea_pileopsis:0.0000026232,Notoacmea_cellanoides:0.0000010032)100:0.0378043979,Notoacmea_sturnus:0.0438124318)98:0.0257740313,Notoacmea_scopulina:0.0443430278)99:0.0148201590)100:0.0570566601)70:0.0220514587,((((((((((Discurria_insessa:0.0096842692,(Lottia_cassis:0.0008730468,Lottia_pelta:0.0000023459)100:0.0062715659)83:0.0073891685,((Lottia_digitalis:0.0101050447,Lottia_austrodigitalis:0.0269789957)78:0.0038769388,Lottia_versicolor:0.0382950439)50:0.0046815460)44:0.0034876635,((Lottia_fenestrata:0.0117292278,Lottia_strigatella:0.0151793070)100:0.0214418954,((Lottia_lindbergi:0.0286803848,Lottia_asmi:0.0074258437)72:0.0024307713,Lottia_paradigitalis:0.0144034006)74:0.0021793534)60:0.0077139565)79:0.0109664417,((((Lottia_emydia:0.0012591716,Lottia_instabilis:0.0000010032)100:0.0211323168,Testudinalia_testudinalis:0.0089777401)100:0.0105800962,(Lottia_persona:0.0149917352,Lottia_scutum:0.0175976444)95:0.0068581675)95:0.0077150834,Lottia_tenuisculpta:0.0290383204)38:0.0042759062)42:0.0068732292,(((Lottia_atrata:0.0049155878,Lottia_scabra:0.0020393099)100:0.0229249577,Lottia_conus:0.0432752821)96:0.0137247565,Lottia_alveus:0.0296542406)69:0.0150698737)59:0.0071834560,((((((Lottia_dorsuosa:0.0345836545,((Lottia_luchuana:0.0134846558,(Lottia_onychitis:0.0000010707,Lottia_septiformis:0.0015321756)100:0.0075176604)100:0.0155002160,Lottia_peitaihoensis:0.0216968213)100:0.0107519383)95:0.0059214631,Lottia_argrantesta:0.0405614034)92:0.0029148251,Lottia_kogamogai:0.0392318125)97:0.0175067798,((Lottia_filosa:0.0000020902,Lottia_limatula:0.0066940424)100:0.0696586214,Lottia_gigantea:0.0193881269)67:0.0183838060)87:0.0085951008,((((((Nipponacmea_boninensis:0.0214715540,(Nipponacmea_fuscoviridis:0.0135270837,Nipponacmea_formosa:0.0339835716)99:0.0083279305)100:0.0085391917,Nipponacmea_concinna:0.0197467259)89:0.0045071892,Nipponacmea_radula:0.0392324590)90:0.0046598716,Nipponacmea_schrenckii:0.0656136912)100:0.0129992430,(Nipponacmea_habei:0.0220907309,((Nipponacmea_moskalevi:0.0058779588,Nipponacmea_nigrans:0.0227238937)79:0.0222582235,Nipponacmea_teramachii:0.0377376944)74:0.0080070719)79:0.0121489182)94:0.0302299623,Nipponacmea_gloriosa:0.1894750633)100:0.0310865484)97:0.0099619767,((((((Scurria_bahamondina:0.0008728509,Scurria_chaitena:0.0000010032)97:0.0002897379,Scurria_ceciliana:0.0000010032)100:0.0069985283,Scurria_scurra:0.0056892155)100:0.0084763664,Scurria_variabilis:0.0190879325)100:0.0101680922,Scurria_dalcahuina:0.0140074927)96:0.0127775727,(Scurria_plana:0.0789814408,(Scurria_silvana:0.0169918295,Scurria_zebrina:0.0123998561)100:0.0804509784)74:0.0086144911)100:0.0313234836)77:0.0074014843)74:0.0059363299,Lottia_langfordi:0.0396052516)49:0.0054317761,Lottia_orbignyi:0.1054413089)97:0.0056021596,Lottia_jamaicensis:0.1433320431)69:0.0050103080,(((Lottia_antillarum:0.0949528889,Lottia_subrotundata:0.0617932714)84:0.0259761400,(Lottia_mesoleuca:0.0414973463,Lottia_fascicularis:0.0383781522)82:0.0140340460)85:0.0054488783,Lottia_smithi:0.0542538893)97:0.0162835127)84:0.0113551044)87:0.0177086705,((((((Patelloida_alticostata:0.0346432282,Patelloida_nigrosulcata:0.0460383499)100:0.0177596029,Patelloida_corticata:0.0553837735)100:0.0152970209,Patelloida_saccharina:0.0311805250)100:0.0213932792,Patelloida_saccharinoides:0.0458249840)98:0.0108723203,(Patelloida_latistrigata:0.0703430165,Patelloida_mimula:0.0393817175)100:0.0745571760)99:0.0263285618,((((Patelloida_heroldi:0.0245626822,(Patelloida_pygmaea:0.0198447026,Patelloida_conulus:0.0199662170)100:0.0183807466)99:0.0060053697,Patelloida_ryukyuensis:0.0235755361)100:0.0257239592,Patelloida_striata:0.1242511382)97:0.0224190079,(Patelloida_insignis:0.0462147024,(Patelloida_lentiginosa:0.0375255416,Patelloida_signata:0.0561163050)100:0.0315037578)100:0.0198212436)92:0.0080011718)95:0.0401548877)85:0.0234938449,Yayoiacmea_oyamai:0.2354467558)100:0.0600120289,Tectura_virginea:0.3101890311)100:0.0996932079,Niveotectura_pallida:0.1269179159)99:0.0580327942,Erginus_sybariticus:0.0816823575)85:0.0157782152,Eulepetopsis_vitrea:0.1075660233)92:0.0587933091,Bathyacmaea_nipponica:0.1014375871)96:0.1559343200,Nacella_magellanica:0.3320360930)100:0.6174198196,Aplysia_californica:3.4627126377,Cepola_macrophthalma:0.1871914834);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -45329.187289
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                    +--Atalacmea_fragilis
+                                 +--| (100)
+                                 |  +--Atalacmea_multilinea
+                              +--| (63)
+                              |  |     +--Notoacmea_badia
+                              |  |  +--| (69)
+                              |  |  |  |     +--Notoacmea_elongata
+                              |  |  |  |  +--| (92)
+                              |  |  |  |  |  +--Notoacmea_scapha
+                              |  |  |  +--| (42)
+                              |  |  |     +----------------------------------------------------Scurria_araucana
+                              |  +--| (61)
+                              |     |  +--Notoacmea_parviconoidea
+                              |     +--| (99)
+                              |        +--Notoacmea_subantarctica
+                           +--| (70)
+                           |  |        +--Notoacmea_alta
+                           |  |     +--| (100)
+                           |  |     |  +--Notoacmea_flammea
+                           |  |  +--| (100)
+                           |  |  |  +--Notoacmea_petterdi
+                           |  +--| (100)
+                           |     |        +--Notoacmea_pileopsis
+                           |     |     +--| (100)
+                           |     |     |  +--Notoacmea_cellanoides
+                           |     |  +--| (98)
+                           |     |  |  +--Notoacmea_sturnus
+                           |     +--| (99)
+                           |        +--Notoacmea_scopulina
+                        +--| (87)
+                        |  |                             +--Discurria_insessa
+                        |  |                          +--| (83)
+                        |  |                          |  |  +--Lottia_cassis
+                        |  |                          |  +--| (100)
+                        |  |                          |     +--Lottia_pelta
+                        |  |                       +--| (44)
+                        |  |                       |  |     +--Lottia_digitalis
+                        |  |                       |  |  +--| (78)
+                        |  |                       |  |  |  +--Lottia_austrodigitalis
+                        |  |                       |  +--| (50)
+                        |  |                       |     +--Lottia_versicolor
+                        |  |                    +--| (79)
+                        |  |                    |  |     +--Lottia_fenestrata
+                        |  |                    |  |  +--| (100)
+                        |  |                    |  |  |  +--Lottia_strigatella
+                        |  |                    |  +--| (60)
+                        |  |                    |     |     +--Lottia_lindbergi
+                        |  |                    |     |  +--| (72)
+                        |  |                    |     |  |  +--Lottia_asmi
+                        |  |                    |     +--| (74)
+                        |  |                    |        +--Lottia_paradigitalis
+                        |  |                 +--| (42)
+                        |  |                 |  |           +--Lottia_emydia
+                        |  |                 |  |        +--| (100)
+                        |  |                 |  |        |  +--Lottia_instabilis
+                        |  |                 |  |     +--| (100)
+                        |  |                 |  |     |  +--Testudinalia_testudinalis
+                        |  |                 |  |  +--| (95)
+                        |  |                 |  |  |  |  +--Lottia_persona
+                        |  |                 |  |  |  +--| (95)
+                        |  |                 |  |  |     +--Lottia_scutum
+                        |  |                 |  +--| (38)
+                        |  |                 |     +--Lottia_tenuisculpta
+                        |  |              +--| (59)
+                        |  |              |  |        +--Lottia_atrata
+                        |  |              |  |     +--| (100)
+                        |  |              |  |     |  +--Lottia_scabra
+                        |  |              |  |  +--| (96)
+                        |  |              |  |  |  +--Lottia_conus
+                        |  |              |  +--| (69)
+                        |  |              |     +--Lottia_alveus
+                        |  |           +--| (74)
+                        |  |           |  |                 +--Lottia_dorsuosa
+                        |  |           |  |              +--| (95)
+                        |  |           |  |              |  |     +--Lottia_luchuana
+                        |  |           |  |              |  |  +--| (100)
+                        |  |           |  |              |  |  |  |  +--Lottia_onychitis
+                        |  |           |  |              |  |  |  +--| (100)
+                        |  |           |  |              |  |  |     +--Lottia_septiformis
+                        |  |           |  |              |  +--| (100)
+                        |  |           |  |              |     +--Lottia_peitaihoensis
+                        |  |           |  |           +--| (92)
+                        |  |           |  |           |  +--Lottia_argrantesta
+                        |  |           |  |        +--| (97)
+                        |  |           |  |        |  +--Lottia_kogamogai
+                        |  |           |  |     +--| (87)
+                        |  |           |  |     |  |     +--Lottia_filosa
+                        |  |           |  |     |  |  +--| (100)
+                        |  |           |  |     |  |  |  +--Lottia_limatula
+                        |  |           |  |     |  +--| (67)
+                        |  |           |  |     |     +--Lottia_gigantea
+                        |  |           |  |  +--| (97)
+                        |  |           |  |  |  |                 +--Nipponacmea_boninensis
+                        |  |           |  |  |  |              +--| (100)
+                        |  |           |  |  |  |              |  |  +--Nipponacmea_fuscoviridis
+                        |  |           |  |  |  |              |  +--| (99)
+                        |  |           |  |  |  |              |     +--Nipponacmea_formosa
+                        |  |           |  |  |  |           +--| (89)
+                        |  |           |  |  |  |           |  +--Nipponacmea_concinna
+                        |  |           |  |  |  |        +--| (90)
+                        |  |           |  |  |  |        |  +--Nipponacmea_radula
+                        |  |           |  |  |  |     +--| (100)
+                        |  |           |  |  |  |     |  +--Nipponacmea_schrenckii
+                        |  |           |  |  |  |  +--| (94)
+                        |  |           |  |  |  |  |  |  +--Nipponacmea_habei
+                        |  |           |  |  |  |  |  +--| (79)
+                        |  |           |  |  |  |  |     |     +--Nipponacmea_moskalevi
+                        |  |           |  |  |  |  |     |  +--| (79)
+                        |  |           |  |  |  |  |     |  |  +--Nipponacmea_nigrans
+                        |  |           |  |  |  |  |     +--| (74)
+                        |  |           |  |  |  |  |        +--Nipponacmea_teramachii
+                        |  |           |  |  |  +--| (100)
+                        |  |           |  |  |     +--Nipponacmea_gloriosa
+                        |  |           |  +--| (77)
+                        |  |           |     |                 +--Scurria_bahamondina
+                        |  |           |     |              +--| (97)
+                        |  |           |     |              |  +--Scurria_chaitena
+                        |  |           |     |           +--| (100)
+                        |  |           |     |           |  +--Scurria_ceciliana
+                        |  |           |     |        +--| (100)
+                        |  |           |     |        |  +--Scurria_scurra
+                        |  |           |     |     +--| (100)
+                        |  |           |     |     |  +--Scurria_variabilis
+                        |  |           |     |  +--| (96)
+                        |  |           |     |  |  +--Scurria_dalcahuina
+                        |  |           |     +--| (100)
+                        |  |           |        |  +--Scurria_plana
+                        |  |           |        +--| (74)
+                        |  |           |           |  +--Scurria_silvana
+                        |  |           |           +--| (100)
+                        |  |           |              +--Scurria_zebrina
+                        |  |        +--| (49)
+                        |  |        |  +--Lottia_langfordi
+                        |  |     +--| (97)
+                        |  |     |  +--Lottia_orbignyi
+                        |  |  +--| (69)
+                        |  |  |  +--Lottia_jamaicensis
+                        |  +--| (84)
+                        |     |        +--Lottia_antillarum
+                        |     |     +--| (84)
+                        |     |     |  +--Lottia_subrotundata
+                        |     |  +--| (85)
+                        |     |  |  |  +--Lottia_mesoleuca
+                        |     |  |  +--| (82)
+                        |     |  |     +--Lottia_fascicularis
+                        |     +--| (97)
+                        |        +--Lottia_smithi
+                     +--| (85)
+                     |  |                 +--Patelloida_alticostata
+                     |  |              +--| (100)
+                     |  |              |  +--Patelloida_nigrosulcata
+                     |  |           +--| (100)
+                     |  |           |  +--Patelloida_corticata
+                     |  |        +--| (100)
+                     |  |        |  +--Patelloida_saccharina
+                     |  |     +--| (98)
+                     |  |     |  +--Patelloida_saccharinoides
+                     |  |  +--| (99)
+                     |  |  |  |  +--Patelloida_latistrigata
+                     |  |  |  +--| (100)
+                     |  |  |     +--Patelloida_mimula
+                     |  +--| (95)
+                     |     |           +--Patelloida_heroldi
+                     |     |        +--| (99)
+                     |     |        |  |  +--Patelloida_pygmaea
+                     |     |        |  +--| (100)
+                     |     |        |     +--Patelloida_conulus
+                     |     |     +--| (100)
+                     |     |     |  +--Patelloida_ryukyuensis
+                     |     |  +--| (97)
+                     |     |  |  +--Patelloida_striata
+                     |     +--| (92)
+                     |        |  +--Patelloida_insignis
+                     |        +--| (100)
+                     |           |  +--Patelloida_lentiginosa
+                     |           +--| (100)
+                     |              +--Patelloida_signata
+                  +--| (100)
+                  |  +--Yayoiacmea_oyamai
+               +--| (100)
+               |  +--Tectura_virginea
+            +--| (99)
+            |  +--Niveotectura_pallida
+         +--| (85)
+         |  +--Erginus_sybariticus
+      +--| (92)
+      |  +--Eulepetopsis_vitrea
+   +--| (96)
+   |  +--Bathyacmaea_nipponica
++--| (100)
+|  +--Nacella_magellanica
+|
++-----------------Aplysia_californica
+|
++--Cepola_macrophthalma
+
+
+Consensus tree in newick format: 
+
+(((((((((((((Atalacmea_fragilis:0.0416326199,Atalacmea_multilinea:0.0177932066)100:0.0266632435,((Notoacmea_badia:0.0171053870,((Notoacmea_elongata:0.0115739845,Notoacmea_scapha:0.0562437348)92:0.0019069887,Scurria_araucana:9.9999985840)42:0.0180445650)69:0.0530542754,(Notoacmea_parviconoidea:0.0411609052,Notoacmea_subantarctica:0.0259283478)99:0.0219857578)61:0.0093458539)63:0.0097574640,(((Notoacmea_alta:0.0015700697,Notoacmea_flammea:0.0001698860)100:0.0268843744,Notoacmea_petterdi:0.0361390558)100:0.0418493630,(((Notoacmea_pileopsis:0.0000024613,Notoacmea_cellanoides:0.0000022160)100:0.0376887486,Notoacmea_sturnus:0.0438495819)98:0.0257393856,Notoacmea_scopulina:0.0443511378)99:0.0147591922)100:0.0568630121)70:0.0219922432,((((((((((Discurria_insessa:0.0096459074,(Lottia_cassis:0.0008725389,Lottia_pelta:0.0000026210)100:0.0062516739)83:0.0073599855,((Lottia_digitalis:0.0100789560,Lottia_austrodigitalis:0.0269585047)78:0.0038644328,Lottia_versicolor:0.0382550177)50:0.0046694170)44:0.0034807702,((Lottia_fenestrata:0.0116865865,Lottia_strigatella:0.0151571548)100:0.0213679751,((Lottia_lindbergi:0.0285953504,Lottia_asmi:0.0073874674)72:0.0024190223,Lottia_paradigitalis:0.0143735732)74:0.0021776046)60:0.0076894741)79:0.0109274636,((((Lottia_emydia:0.0012583679,Lottia_instabilis:0.0000028335)100:0.0210618075,Testudinalia_testudinalis:0.0089433775)100:0.0105484039,(Lottia_persona:0.0149395339,Lottia_scutum:0.0175461033)95:0.0068395102)95:0.0076736615,Lottia_tenuisculpta:0.0289454082)38:0.0042785374)42:0.0068516665,(((Lottia_atrata:0.0048992554,Lottia_scabra:0.0020315009)100:0.0227856591,Lottia_conus:0.0432737119)96:0.0137668360,Lottia_alveus:0.0296075710)69:0.0150334314)59:0.0071617447,((((((Lottia_dorsuosa:0.0344609052,((Lottia_luchuana:0.0134385538,(Lottia_onychitis:0.0000023405,Lottia_septiformis:0.0015273179)100:0.0074921864)100:0.0154547125,Lottia_peitaihoensis:0.0216274430)100:0.0107225198)95:0.0059169679,Lottia_argrantesta:0.0404595742)92:0.0029100901,Lottia_kogamogai:0.0391247355)97:0.0174413102,((Lottia_filosa:0.0000023810,Lottia_limatula:0.0066811462)100:0.0694581810,Lottia_gigantea:0.0193340391)67:0.0183315780)87:0.0085720515,((((((Nipponacmea_boninensis:0.0214095274,(Nipponacmea_fuscoviridis:0.0134884984,Nipponacmea_formosa:0.0339346892)99:0.0083032644)100:0.0085130249,Nipponacmea_concinna:0.0196811729)89:0.0044875733,Nipponacmea_radula:0.0391175078)90:0.0046514027,Nipponacmea_schrenckii:0.0654124980)100:0.0129491842,(Nipponacmea_habei:0.0220298400,((Nipponacmea_moskalevi:0.0058624362,Nipponacmea_nigrans:0.0226452193)79:0.0221742403,Nipponacmea_teramachii:0.0376258567)74:0.0079876281)79:0.0121274719)94:0.0301125119,Nipponacmea_gloriosa:0.1887691259)100:0.0309956969)97:0.0099305587,((((((Scurria_bahamondina:0.0008725310,Scurria_chaitena:0.0000027560)97:0.0002890787,Scurria_ceciliana:0.0000027560)100:0.0069830490,Scurria_scurra:0.0056737113)100:0.0084566868,Scurria_variabilis:0.0190331130)100:0.0101288271,Scurria_dalcahuina:0.0139724853)96:0.0127517792,(Scurria_plana:0.0786662471,(Scurria_silvana:0.0169445603,Scurria_zebrina:0.0123616060)100:0.0802146953)74:0.0085842229)100:0.0312260119)77:0.0073619561)74:0.0059185700,Lottia_langfordi:0.0395030102)49:0.0054170367,Lottia_orbignyi:0.1051268803)97:0.0055685916,Lottia_jamaicensis:0.1428194596)69:0.0050032138,(((Lottia_antillarum:0.0946565036,Lottia_subrotundata:0.0616556703)84:0.0258911982,(Lottia_mesoleuca:0.0413733597,Lottia_fascicularis:0.0383689883)82:0.0139842448)85:0.0054233488,Lottia_smithi:0.0540968816)97:0.0162420586)84:0.0113208310)87:0.0176470565,((((((Patelloida_alticostata:0.0345505562,Patelloida_nigrosulcata:0.0459122164)100:0.0176869368,Patelloida_corticata:0.0552193886)100:0.0152593714,Patelloida_saccharina:0.0311143010)100:0.0213030503,Patelloida_saccharinoides:0.0457092177)98:0.0108310870,(Patelloida_latistrigata:0.0700736487,Patelloida_mimula:0.0392374165)100:0.0742493316)99:0.0262421544,((((Patelloida_heroldi:0.0244932472,(Patelloida_pygmaea:0.0197909738,Patelloida_conulus:0.0199087828)100:0.0183104444)99:0.0059946597,Patelloida_ryukyuensis:0.0234910329)100:0.0256408435,Patelloida_striata:0.1239029913)97:0.0223344691,(Patelloida_insignis:0.0460217393,(Patelloida_lentiginosa:0.0374203292,Patelloida_signata:0.0559458720)100:0.0314149719)100:0.0197585778)92:0.0079882882)95:0.0399915287)85:0.0233875303,Yayoiacmea_oyamai:0.2345398571)100:0.0597257501,Tectura_virginea:0.3089487943)100:0.0993069220,Niveotectura_pallida:0.1263762610)99:0.0577647909,Erginus_sybariticus:0.0813577813)85:0.0156795830,Eulepetopsis_vitrea:0.1070605078)92:0.0585600705,Bathyacmaea_nipponica:0.1010061038)96:0.1549741350,Nacella_magellanica:0.3309847673)100:0.6183620900,Aplysia_californica:3.4458072287,Cepola_macrophthalma:0.1847206387);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 20:35:41 2026
+Total CPU time used: 130.695181 seconds (0h:2m:10s)
+Total wall-clock time used: 133.381686 seconds (0h:2m:13s)
+

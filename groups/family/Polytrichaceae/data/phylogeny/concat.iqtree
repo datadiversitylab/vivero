@@ -1,0 +1,675 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 129 taxa with 6 partitions and 5715 total sites (36.7556% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	99	1795	280	123	1581	1581	18S.fasta
+   2	DNA	16	1070	128	45	957	957	28S.fasta
+   3	DNA	61	350	276	250	68	68	ITS.fasta
+   4	DNA	108	1371	653	287	879	879	RBCL.fasta
+   5	DNA	68	670	331	120	288	288	RPS4.fasta
+   6	DNA	123	459	266	125	254	254	TRNLF.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2+R3:18S.fasta,TN+F+I+G4:28S.fasta,HKY+F+R4:ITS.fasta,TN+F+R4:RBCL.fasta,TPM3u+F+R2:RPS4.fasta,TVM+F+R3:TRNLF.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2+R3           -5613.606   11243.213 + 3.05e-314   11243.293 + 3.23e-314   11287.155 + 1.48e-323
+   2  TN+F+I+G4         -2626.586    5269.172 + 3.05e-314    5269.308 + 3.23e-314    5308.976 + 1.48e-323
+   3  HKY+F+R4          -7015.119   14052.238 + 3.05e-314   14053.019 + 3.23e-314   14094.675 + 1.48e-323
+   4  TN+F+R4           -9678.234   19380.468 + 3.05e-314   19380.698 + 3.23e-314   19443.148 + 1.48e-323
+   5  TPM3u+F+R2        -4743.348    9502.696 + 3.05e-314    9502.914 + 3.23e-314    9538.754 + 1.48e-323
+   6  TVM+F+R3          -4489.188    9002.376 + 3.05e-314    9003.076 + 3.23e-314    9051.925 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F+R3      0.2064  TIM2{0.417885,2.30452,6.26314}+F{0.253415,0.207844,0.272752,0.265989}+R3{0.754385,1.75797e-15,0.211952,1.92985,0.0336634,17.5551}
+   2  TN+F+I+G4      0.4273  TN{2.31275,6.65422}+F{0.244559,0.246751,0.299889,0.208801}+I{0.753495}+G4{0.522981}
+   3  HKY+F+R4       6.6693  HKY{2.16083}+F{0.203481,0.322495,0.306406,0.167617}+R4{0.589666,0.130061,0.149359,0.777788,0.160393,1.97432,0.100582,4.87633}
+   4  TN+F+R4        1.0330  TN{2.26139,5.39464}+F{0.30473,0.170819,0.208354,0.316098}+R4{0.686039,0.0790607,0.206635,1.64538,0.100355,4.86552,0.0069715,16.8531}
+   5  TPM3u+F+R2     0.9931  TPM3u{1.48426,4.126}+F{0.395782,0.133727,0.129347,0.341144}+R2{0.879412,0.591578,0.120588,3.97848}
+   6  TVM+F+R3       1.0269  TVM{0.914543,3.72832,1.54274,0.323835}+F{0.369695,0.13598,0.185916,0.308408}+R3{0.69775,0.147012,0.229676,1.96152,0.0725738,6.15797}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -33996.4427 (s.e. 708.3422)
+Unconstrained log-likelihood (without tree): -24215.6501
+Number of free parameters (#branches + #model parameters): 316
+Akaike information criterion (AIC) score: 68624.8853
+Corrected Akaike information criterion (AICc) score: 68661.9998
+Bayesian information criterion (BIC) score: 70726.5538
+
+Marginal log-likelihood of the tree: -42455.2088
+Marginal Akaike information criterion (mAIC) score: 85542.4176
+
+Total tree length (sum of branch lengths): 1.7709
+Sum of internal branch lengths: 0.7610 (42.9729% of tree length)
+
+WARNING: 5 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Oedipodium_griffithianum' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+   +---------------Alophosia_azorica
++--| (100)
+|  |                                  +**Atrichopsis_angulata
+|  |                               +--| (100)
+|  |                               |  +**Atrichopsis_minima
+|  |                            +--| (86)
+|  |                            |  +--Atrichopsis_compressa
+|  |                         +--| (100)
+|  |                         |  |  +--Atrichopsis_australis
+|  |                         |  +--| (99)
+|  |                         |     |  +--Atrichopsis_bellii
+|  |                         |     +--| (100)
+|  |                         |        +**Atrichopsis_crispula
+|  |                      +--| (100)
+|  |                      |  |     +--Atrichopsis_tapes
+|  |                      |  |  +--| (100)
+|  |                      |  |  |  +--Atrichopsis_trichodon
+|  |                      |  +**| (72)
+|  |                      |     +--Atrichopsis_tetragona
+|  |                   +--| (98)
+|  |                   |  +**Atrichopsis_wageri
+|  |                +--| (99)
+|  |                |  +--Atrichopsis_tenuirostris
+|  |             +--| (100)
+|  |             |  |     +--Itatiella_afrolaevigata
+|  |             |  |  +--| (98)
+|  |             |  |  |  +--Itatiella_canaliculata
+|  |             |  +--| (99)
+|  |             |     |  +**Itatiella_riedeliana
+|  |             |     +--| (93)
+|  |             |        +--Itatiella_ulei
+|  |          +--| (82)
+|  |          |  |        +--Dendroligotrichum_dendroides
+|  |          |  |     +--| (100)
+|  |          |  |     |  +--Dendroligotrichum_squamosum
+|  |          |  |  +--| (100)
+|  |          |  |  |  +**Dendroligotrichum_tongariroense
+|  |          |  +--| (100)
+|  |          |     +--Hebantia_rigida
+|  |       +--| (57)
+|  |       |  |                                                       +--Atrichum_androgynum
+|  |       |  |                    +----------------------------------| (100)
+|  |       |  |                    |                                  +--Atrichum_angustatum
+|  |       |  |                 +--| (88)
+|  |       |  |                 |  |  +**Atrichum_flavisetum
+|  |       |  |                 |  +--| (99)
+|  |       |  |                 |     +**Atrichum_subserratum
+|  |       |  |              +--| (98)
+|  |       |  |              |  +----Atrichum_oerstedianum
+|  |       |  |           +--| (99)
+|  |       |  |           |  +--Atrichum_tenellum
+|  |       |  |        +--| (94)
+|  |       |  |        |  |  +--Steereobryon_subulirostrum
+|  |       |  |        |  +--| (99)
+|  |       |  |        |     +--Delongia_glacialis
+|  |       |  |     +--| (62)
+|  |       |  |     |  |              +--Oligotrichum_aligerum
+|  |       |  |     |  |           +--| (78)
+|  |       |  |     |  |           |  +--Oligotrichum_hercynicum
+|  |       |  |     |  |        +--| (60)
+|  |       |  |     |  |        |  +--Oligotrichum_austroaligerum
+|  |       |  |     |  |     +--| (82)
+|  |       |  |     |  |     |  |     +**Oligotrichum_falcifolium
+|  |       |  |     |  |     |  |  +--| (99)
+|  |       |  |     |  |     |  |  |  |  +**Oligotrichum_javanicum
+|  |       |  |     |  |     |  |  |  +--| (64)
+|  |       |  |     |  |     |  |  |     +--Oligotrichum_suzukii
+|  |       |  |     |  |     |  +--| (84)
+|  |       |  |     |  |     |     +--Oligotrichum_obtusatum
+|  |       |  |     |  |  +--| (87)
+|  |       |  |     |  |  |  +--Oligotrichum_parallelum
+|  |       |  |     |  +--| (100)
+|  |       |  |     |     +--Oligotrichum_falcatum
+|  |       |  |  +--| (33)
+|  |       |  |  |  |        +--Polytrichastrum_alpinum
+|  |       |  |  |  |     +--| (100)
+|  |       |  |  |  |     |  |  +--Polytrichastrum_altaicum
+|  |       |  |  |  |     |  +--| (47)
+|  |       |  |  |  |     |     |  +--Polytrichastrum_emodi
+|  |       |  |  |  |     |     +--| (99)
+|  |       |  |  |  |     |        |  +--Polytrichastrum_papillatum
+|  |       |  |  |  |     |        +**| (98)
+|  |       |  |  |  |     |           +--Polytrichastrum_fragile
+|  |       |  |  |  |  +--| (96)
+|  |       |  |  |  |  |  |  +--Polytrichastrum_lyallii
+|  |       |  |  |  |  |  +--| (96)
+|  |       |  |  |  |  |     +--Polytrichastrum_tenellum
+|  |       |  |  |  +--| (31)
+|  |       |  |  |     |  +--Polytrichastrum_sphaerothecium
+|  |       |  |  |     +--| (54)
+|  |       |  |  |        +-------Delongia_flavolimbata
+|  |       |  +--| (98)
+|  |       |     |     +--Delongia_cavallii
+|  |       |     |  +--| (87)
+|  |       |     |  |  |                                            +-----Pogonatum_aloides
+|  |       |     |  |  |                                       +----| (100)
+|  |       |     |  |  |                                       |    +--Pogonatum_nanum
+|  |       |     |  |  |                                    +--| (99)
+|  |       |     |  |  |                                    |  |  +-------Pogonatum_pensilvanicum
+|  |       |     |  |  |                                    |  +--| (99)
+|  |       |     |  |  |                                    |     +---------Pogonatum_brachyphyllum
+|  |       |     |  |  |                                 +--| (99)
+|  |       |     |  |  |                                 |  |  +--Pogonatum_minus
+|  |       |     |  |  |                                 |  +--| (100)
+|  |       |     |  |  |                                 |     +--Pogonatum_tahitense
+|  |       |     |  |  |                              +--| (95)
+|  |       |     |  |  |                              |  +--------Pogonatum_spinulosum
+|  |       |     |  |  |                           +--| (99)
+|  |       |     |  |  |                           |  |  +------Pogonatum_semipellucidum
+|  |       |     |  |  |                           |  +--| (92)
+|  |       |     |  |  |                           |     +---Pogonatum_tortile
+|  |       |     |  |  |                        +--| (88)
+|  |       |     |  |  |                        |  |           +--Pogonatum_belangeri
+|  |       |     |  |  |                        |  |        +--| (100)
+|  |       |     |  |  |                        |  |        |  +**Pogonatum_usambaricum
+|  |       |     |  |  |                        |  |     +--| (92)
+|  |       |     |  |  |                        |  |     |  +---Pogonatum_contortum
+|  |       |     |  |  |                        |  |  +--| (93)
+|  |       |     |  |  |                        |  |  |  +--Pogonatum_gracilifolium
+|  |       |     |  |  |                        |  +--| (81)
+|  |       |     |  |  |                        |     +--Pogonatum_tubulosum
+|  |       |     |  |  |                     +--| (81)
+|  |       |     |  |  |                     |  |              +--Pogonatum_cirratum
+|  |       |     |  |  |                     |  |           +--| (100)
+|  |       |     |  |  |                     |  |           |  +--Pogonatum_nudiusculum
+|  |       |     |  |  |                     |  |        +--| (94)
+|  |       |     |  |  |                     |  |        |  |            +--Pogonatum_neocaledonicum
+|  |       |     |  |  |                     |  |        |  |       +----| (100)
+|  |       |     |  |  |                     |  |        |  |       |    |  +-------------Pogonatum_camusii
+|  |       |     |  |  |                     |  |        |  |       |    +--| (99)
+|  |       |     |  |  |                     |  |        |  |       |       +-----Pogonatum_marginatum
+|  |       |     |  |  |                     |  |        |  +-------| (100)
+|  |       |     |  |  |                     |  |        |          +-------Pogonatum_piliferum
+|  |       |     |  |  |                     |  |     +--| (86)
+|  |       |     |  |  |                     |  |     |  |     +--Pogonatum_sinense
+|  |       |     |  |  |                     |  |     |  |  +--| (100)
+|  |       |     |  |  |                     |  |     |  |  |  |  +--Pogonatum_fastigiatum
+|  |       |     |  |  |                     |  |     |  |  |  +--| (100)
+|  |       |     |  |  |                     |  |     |  |  |     +--Pogonatum_subtortile
+|  |       |     |  |  |                     |  |     |  +--| (97)
+|  |       |     |  |  |                     |  |     |     +-----Pogonatum_subfuscatum
+|  |       |     |  |  |                     |  |  +--| (71)
+|  |       |     |  |  |                     |  |  |  |  +--------Pogonatum_congolense
+|  |       |     |  |  |                     |  |  |  +--| (98)
+|  |       |     |  |  |                     |  |  |     +--Pogonatum_convolutum
+|  |       |     |  |  |                     |  +--| (74)
+|  |       |     |  |  |                     |     +-----Pogonatum_proliferum
+|  |       |     |  |  |                  +--| (27)
+|  |       |     |  |  |                  |  |  +--Pogonatum_nipponicum
+|  |       |     |  |  |                  |  +--| (100)
+|  |       |     |  |  |                  |     |  +**Pogonatum_rufisetum
+|  |       |     |  |  |                  |     +--| (100)
+|  |       |     |  |  |                  |        +**Pogonatum_pergranulatum
+|  |       |     |  |  |               +--| (46)
+|  |       |     |  |  |               |  |             +--Pogonatum_neesii
+|  |       |     |  |  |               |  |          +--| (95)
+|  |       |     |  |  |               |  |          |  +--Pogonatum_inflexum
+|  |       |     |  |  |               |  +----------| (100)
+|  |       |     |  |  |               |             +-----------Pogonatum_subulatum
+|  |       |     |  |  |           +---| (100)
+|  |       |     |  |  |           |   |     +----Pogonatum_microstomum
+|  |       |     |  |  |           |   |  +--| (99)
+|  |       |     |  |  |           |   |  |  |     +--Pogonatum_comosum
+|  |       |     |  |  |           |   |  |  |  +--| (100)
+|  |       |     |  |  |           |   |  |  |  |  +--Pogonatum_procerum
+|  |       |     |  |  |           |   |  |  +--| (100)
+|  |       |     |  |  |           |   |  |     +--Pogonatum_neglectum
+|  |       |     |  |  |           |   +--| (74)
+|  |       |     |  |  |           |      +------Pogonatum_shevockii
+|  |       |     |  |  |        +--| (94)
+|  |       |     |  |  |        |  |                    +----Pogonatum_urnigerum
+|  |       |     |  |  |        |  |                 +--| (99)
+|  |       |     |  |  |        |  |                 |  |  +--Polytrichum_formosum
+|  |       |     |  |  |        |  |                 |  +--| (100)
+|  |       |     |  |  |        |  |                 |     +**Polytrichum_longisetum
+|  |       |     |  |  |        |  |  +--------------| (99)
+|  |       |     |  |  |        |  |  |              |            +--Atrichum_undulatum
+|  |       |     |  |  |        |  |  |              |         +--| (98)
+|  |       |     |  |  |        |  |  |              |         |  +**Atrichum_crispum
+|  |       |     |  |  |        |  |  |              |  +------| (99)
+|  |       |     |  |  |        |  |  |              |  |      |  +--Atrichum_crispulum
+|  |       |     |  |  |        |  |  |              |  |      +--| (99)
+|  |       |     |  |  |        |  |  |              |  |         +--Atrichum_selwynii
+|  |       |     |  |  |        |  |  |              +--| (99)
+|  |       |     |  |  |        |  |  |                 +--Atrichum_altecristatum
+|  |       |     |  |  |        |  +--| (99)
+|  |       |     |  |  |        |     |              +--Polytrichum_appalachianum
+|  |       |     |  |  |        |     |           +--| (70)
+|  |       |     |  |  |        |     |           |  +--Polytrichum_pallidisetum
+|  |       |     |  |  |        |     |        +--| (99)
+|  |       |     |  |  |        |     |        |  +--Polytrichum_ohioense
+|  |       |     |  |  |        |     |     +--| (99)
+|  |       |     |  |  |        |     |     |  |  +**Polytrichum_torquatum
+|  |       |     |  |  |        |     |     |  +--| (98)
+|  |       |     |  |  |        |     |     |     +--Polytrichum_xanthopilum
+|  |       |     |  |  |        |     |  +--| (62)
+|  |       |     |  |  |        |     |  |  |           +--Polytrichum_brachymitrium
+|  |       |     |  |  |        |     |  |  |        +**| (92)
+|  |       |     |  |  |        |     |  |  |        |  +--Polytrichum_subpilosum
+|  |       |     |  |  |        |     |  |  |     +--| (95)
+|  |       |     |  |  |        |     |  |  |     |  +--Polytrichum_ericoides
+|  |       |     |  |  |        |     |  |  |  +--| (100)
+|  |       |     |  |  |        |     |  |  |  |  +--Polytrichum_commune
+|  |       |     |  |  |        |     |  |  +--| (65)
+|  |       |     |  |  |        |     |  |     |  +--Polytrichum_juniperinum
+|  |       |     |  |  |        |     |  |     +--| (95)
+|  |       |     |  |  |        |     |  |        +--Polytrichum_strictum
+|  |       |     |  |  |        |     +--| (54)
+|  |       |     |  |  |        |        |  +--Polytrichum_hyperboreum
+|  |       |     |  |  |        |        +--| (99)
+|  |       |     |  |  |        |           +--Polytrichum_piliferum
+|  |       |     |  |  |     +--| (92)
+|  |       |     |  |  |     |  |  +---------------Pogonatum_dentatum
+|  |       |     |  |  |     |  +--| (93)
+|  |       |     |  |  |     |     +---Pogonatum_perichaetiale
+|  |       |     |  |  |  +--| (97)
+|  |       |     |  |  |  |  +--Pogonatum_japonicum
+|  |       |     |  |  +--| (95)
+|  |       |     |  |     |   +**Psilopilum_cavifolium
+|  |       |     |  |     +---| (100)
+|  |       |     |  |         +--Psilopilum_laevigatum
+|  |       |     +--| (52)
+|  |       |        +--Polytrichastrum_sexangulare
+|  |  +----| (99)
+|  |  |    |               +**Dawsonia_beccarii
+|  |  |    |            +--| (98)
+|  |  |    |            |  +--Dawsonia_superba
+|  |  |    |         +**| (87)
+|  |  |    |         |  +**Dawsonia_papuana
+|  |  |    |  +------| (97)
+|  |  |    |  |      +--Dawsonia_polytrichoides
+|  |  |    +--| (73)
+|  |  |       |                      +--Polytrichadelphus_ciliatus
+|  |  |       |              +-------| (99)
+|  |  |       |              |       +---Polytrichadelphus_giganteus
+|  |  |       |           +**| (78)
+|  |  |       |           |  +--------Polytrichadelphus_pseudopolytrichum
+|  |  |       |        +--| (98)
+|  |  |       |        |  +--Polytrichadelphus_peruvianus
+|  |  |       |     +--| (100)
+|  |  |       |     |  +--Polytrichadelphus_longisetus
+|  |  |       |  +--| (99)
+|  |  |       |  |  +--Polytrichadelphus_innovans
+|  |  |       +--| (100)
+|  |  |          +--Polytrichadelphus_magellanicus
+|  +--| (99)
+|     |    +------Bartramiopsis_lescurii
+|     +----| (100)
+|          |  +--Lyellia_aspera
+|          +--| (97)
+|             |  +--Lyellia_crispa
+|             +--| (94)
+|                +--Lyellia_platycarpa
+|
++-----------------Tetraphis_pellucida
+|
++-----Oedipodium_griffithianum
+
+Tree in newick format:
+
+((Alophosia_azorica:0.0506254432,(((((((((((Atrichopsis_angulata:0.0000025064,Atrichopsis_minima:0.0000025061)100:0.0023835298,Atrichopsis_compressa:0.0008637761)86:0.0008119502,(Atrichopsis_australis:0.0048032145,(Atrichopsis_bellii:0.0016138858,Atrichopsis_crispula:0.0000029912)100:0.0024221579)99:0.0008461528)100:0.0031375334,((Atrichopsis_tapes:0.0024806862,Atrichopsis_trichodon:0.0008054099)100:0.0024423246,Atrichopsis_tetragona:0.0058580753)72:0.0000023212)100:0.0015860675,Atrichopsis_wageri:0.0000025937)98:0.0008665752,Atrichopsis_tenuirostris:0.0016227588)99:0.0018302954,((Itatiella_afrolaevigata:0.0032850500,Itatiella_canaliculata:0.0006684447)98:0.0018621398,(Itatiella_riedeliana:0.0000024324,Itatiella_ulei:0.0059840820)93:0.0010956840)99:0.0025359050)100:0.0059840905,(((Dendroligotrichum_dendroides:0.0030177635,Dendroligotrichum_squamosum:0.0023322697)100:0.0007049526,Dendroligotrichum_tongariroense:0.0000027080)100:0.0043589222,Hebantia_rigida:0.0008433591)100:0.0049186731)82:0.0014122807,((((((((Atrichum_androgynum:0.0031880807,Atrichum_angustatum:0.0013819523)100:0.1102563979,(Atrichum_flavisetum:0.0000020176,Atrichum_subserratum:0.0000025959)99:0.0006763165)88:0.0011017772,Atrichum_oerstedianum:0.0181431569)98:0.0047937274,Atrichum_tenellum:0.0068142685)99:0.0101039864,(Steereobryon_subulirostrum:0.0015464622,Delongia_glacialis:0.0016999746)99:0.0048680848)94:0.0028035209,(((((Oligotrichum_aligerum:0.0016211488,Oligotrichum_hercynicum:0.0020559685)78:0.0013097389,Oligotrichum_austroaligerum:0.0008437916)60:0.0006341737,((Oligotrichum_falcifolium:0.0000026054,(Oligotrichum_javanicum:0.0000021348,Oligotrichum_suzukii:0.0012636464)64:0.0007475291)99:0.0015047429,Oligotrichum_obtusatum:0.0008217677)84:0.0013468284)82:0.0001885841,Oligotrichum_parallelum:0.0018122961)87:0.0006802183,Oligotrichum_falcatum:0.0017138082)100:0.0043961321)62:0.0010339745,(((Polytrichastrum_alpinum:0.0030127033,(Polytrichastrum_altaicum:0.0007180898,(Polytrichastrum_emodi:0.0008585853,(Polytrichastrum_papillatum:0.0010468824,Polytrichastrum_fragile:0.0078877487)98:0.0000609140)99:0.0006445850)47:0.0003742900)100:0.0023362006,(Polytrichastrum_lyallii:0.0051505636,Polytrichastrum_tenellum:0.0035311199)96:0.0004242972)96:0.0020680746,(Polytrichastrum_sphaerothecium:0.0045617407,Delongia_flavolimbata:0.0257393158)54:0.0006713615)31:0.0004408191)33:0.0005464446,((Delongia_cavallii:0.0016339935,((((((((((((((Pogonatum_aloides:0.0192498863,Pogonatum_nanum:0.0023753765)100:0.0177354290,(Pogonatum_pensilvanicum:0.0274883401,Pogonatum_brachyphyllum:0.0332593951)99:0.0108149276)99:0.0071823992,(Pogonatum_minus:0.0021665112,Pogonatum_tahitense:0.0013490256)100:0.0031394704)99:0.0025199725,Pogonatum_spinulosum:0.0280766637)95:0.0035671346,(Pogonatum_semipellucidum:0.0225256030,Pogonatum_tortile:0.0134143338)92:0.0013553610)99:0.0058984689,((((Pogonatum_belangeri:0.0013828331,Pogonatum_usambaricum:0.0000022472)100:0.0005855530,Pogonatum_contortum:0.0134626099)92:0.0005193550,Pogonatum_gracilifolium:0.0012120174)93:0.0027413142,Pogonatum_tubulosum:0.0068512917)81:0.0008181813)88:0.0020071133,(((((Pogonatum_cirratum:0.0080134715,Pogonatum_nudiusculum:0.0036918131)100:0.0045122723,((Pogonatum_neocaledonicum:0.0056203404,(Pogonatum_camusii:0.0451383763,Pogonatum_marginatum:0.0215036066)99:0.0081119505)100:0.0183144956,Pogonatum_piliferum:0.0248538565)100:0.0278184924)94:0.0060181216,((Pogonatum_sinense:0.0037573355,(Pogonatum_fastigiatum:0.0009862549,Pogonatum_subtortile:0.0066918891)100:0.0034896500)100:0.0083635979,Pogonatum_subfuscatum:0.0197599380)97:0.0026809286)86:0.0022326480,(Pogonatum_congolense:0.0301916646,Pogonatum_convolutum:0.0063759352)98:0.0099704225)71:0.0008154635,Pogonatum_proliferum:0.0201326559)74:0.0016306965)81:0.0033969886,(Pogonatum_nipponicum:0.0087133927,(Pogonatum_rufisetum:0.0000026742,Pogonatum_pergranulatum:0.0000027792)100:0.0114648699)100:0.0083244870)27:0.0008025468,((Pogonatum_neesii:0.0072589813,Pogonatum_inflexum:0.0011512989)95:0.0022253106,Pogonatum_subulatum:0.0373366295)100:0.0352466802)46:0.0015963822,((Pogonatum_microstomum:0.0158846759,((Pogonatum_comosum:0.0017585717,Pogonatum_procerum:0.0030289512)100:0.0009458958,Pogonatum_neglectum:0.0057156395)100:0.0103742601)99:0.0032648164,Pogonatum_shevockii:0.0240398812)74:0.0043095670)100:0.0146008136,(((Pogonatum_urnigerum:0.0165224242,(Polytrichum_formosum:0.0011694649,Polytrichum_longisetum:0.0000022847)100:0.0027062739)99:0.0024484187,(((Atrichum_undulatum:0.0015076244,Atrichum_crispum:0.0000028034)98:0.0007563780,(Atrichum_crispulum:0.0029827608,Atrichum_selwynii:0.0035642582)99:0.0017794476)99:0.0231711636,Atrichum_altecristatum:0.0066597008)99:0.0084820520)99:0.0477794856,(((((Polytrichum_appalachianum:0.0013518973,Polytrichum_pallidisetum:0.0022316194)70:0.0012975297,Polytrichum_ohioense:0.0009954787)99:0.0032753789,(Polytrichum_torquatum:0.0000025363,Polytrichum_xanthopilum:0.0019862538)98:0.0010116737)99:0.0089656399,((((Polytrichum_brachymitrium:0.0044104830,Polytrichum_subpilosum:0.0032296366)92:0.0000020421,Polytrichum_ericoides:0.0033007363)95:0.0058805959,Polytrichum_commune:0.0018346738)100:0.0119855003,(Polytrichum_juniperinum:0.0028330455,Polytrichum_strictum:0.0021606069)95:0.0048338479)65:0.0031250624)62:0.0019266840,(Polytrichum_hyperboreum:0.0024434463,Polytrichum_piliferum:0.0037658338)99:0.0074653471)54:0.0004537133)99:0.0096363037)94:0.0065897163,(Pogonatum_dentatum:0.0508020279,Pogonatum_perichaetiale:0.0147079279)93:0.0041124309)92:0.0029040386,Pogonatum_japonicum:0.0056027737)97:0.0040529087,(Psilopilum_cavifolium:0.0000024979,Psilopilum_laevigatum:0.0059628330)100:0.0125415168)95:0.0015647134)87:0.0023097713,Polytrichastrum_sexangulare:0.0033264352)52:0.0006056888)98:0.0025568001)57:0.0009367975,((((Dawsonia_beccarii:0.0000025638,Dawsonia_superba:0.0022442945)98:0.0097441256,Dawsonia_papuana:0.0000010181)87:0.0000021872,Dawsonia_polytrichoides:0.0078689882)97:0.0224166079,((((((Polytrichadelphus_ciliatus:0.0013040430,Polytrichadelphus_giganteus:0.0126917288)99:0.0252503937,Polytrichadelphus_pseudopolytrichum:0.0290410850)78:0.0000023026,Polytrichadelphus_peruvianus:0.0008745569)98:0.0047762305,Polytrichadelphus_longisetus:0.0027126669)100:0.0085636880,Polytrichadelphus_innovans:0.0037933706)99:0.0036026033,Polytrichadelphus_magellanicus:0.0078477641)100:0.0062470949)73:0.0029660909)99:0.0184586306,(Bartramiopsis_lescurii:0.0244079617,(Lyellia_aspera:0.0117984244,(Lyellia_crispa:0.0071046060,Lyellia_platycarpa:0.0046004785)94:0.0011582001)97:0.0113099962)100:0.0182234947)99:0.0058570637)100:0.0091893278,Tetraphis_pellucida:0.0583355591,Oedipodium_griffithianum:0.0210773367);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -34016.988721
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+   +---------------Alophosia_azorica
++--| (100)
+|  |                                  +--Atrichopsis_angulata
+|  |                               +--| (100)
+|  |                               |  +--Atrichopsis_minima
+|  |                            +--| (86)
+|  |                            |  +--Atrichopsis_compressa
+|  |                         +--| (100)
+|  |                         |  |  +--Atrichopsis_australis
+|  |                         |  +--| (99)
+|  |                         |     |  +--Atrichopsis_bellii
+|  |                         |     +--| (100)
+|  |                         |        +--Atrichopsis_crispula
+|  |                      +--| (100)
+|  |                      |  |     +--Atrichopsis_tapes
+|  |                      |  |  +--| (100)
+|  |                      |  |  |  +--Atrichopsis_trichodon
+|  |                      |  +--| (72)
+|  |                      |     +--Atrichopsis_tetragona
+|  |                   +--| (98)
+|  |                   |  +--Atrichopsis_wageri
+|  |                +--| (99)
+|  |                |  +--Atrichopsis_tenuirostris
+|  |             +--| (100)
+|  |             |  |     +--Itatiella_afrolaevigata
+|  |             |  |  +--| (98)
+|  |             |  |  |  +--Itatiella_canaliculata
+|  |             |  +--| (99)
+|  |             |     |  +--Itatiella_riedeliana
+|  |             |     +--| (93)
+|  |             |        +--Itatiella_ulei
+|  |          +--| (82)
+|  |          |  |        +--Dendroligotrichum_dendroides
+|  |          |  |     +--| (100)
+|  |          |  |     |  +--Dendroligotrichum_squamosum
+|  |          |  |  +--| (100)
+|  |          |  |  |  +--Dendroligotrichum_tongariroense
+|  |          |  +--| (100)
+|  |          |     +--Hebantia_rigida
+|  |       +--| (57)
+|  |       |  |                       +--Atrichum_androgynum
+|  |       |  |                    +--| (100)
+|  |       |  |                    |  +-----------------------------Atrichum_angustatum
+|  |       |  |                 +--| (88)
+|  |       |  |                 |  |  +--Atrichum_flavisetum
+|  |       |  |                 |  +--| (99)
+|  |       |  |                 |     +--Atrichum_subserratum
+|  |       |  |              +--| (98)
+|  |       |  |              |  +----Atrichum_oerstedianum
+|  |       |  |           +--| (99)
+|  |       |  |           |  +--Atrichum_tenellum
+|  |       |  |        +--| (94)
+|  |       |  |        |  |  +--Steereobryon_subulirostrum
+|  |       |  |        |  +--| (99)
+|  |       |  |        |     +--Delongia_glacialis
+|  |       |  |     +--| (62)
+|  |       |  |     |  |              +--Oligotrichum_aligerum
+|  |       |  |     |  |           +--| (78)
+|  |       |  |     |  |           |  +--Oligotrichum_hercynicum
+|  |       |  |     |  |        +--| (60)
+|  |       |  |     |  |        |  +--Oligotrichum_austroaligerum
+|  |       |  |     |  |     +--| (82)
+|  |       |  |     |  |     |  |     +--Oligotrichum_falcifolium
+|  |       |  |     |  |     |  |  +--| (99)
+|  |       |  |     |  |     |  |  |  |  +--Oligotrichum_javanicum
+|  |       |  |     |  |     |  |  |  +--| (64)
+|  |       |  |     |  |     |  |  |     +--Oligotrichum_suzukii
+|  |       |  |     |  |     |  +--| (84)
+|  |       |  |     |  |     |     +--Oligotrichum_obtusatum
+|  |       |  |     |  |  +--| (87)
+|  |       |  |     |  |  |  +--Oligotrichum_parallelum
+|  |       |  |     |  +--| (100)
+|  |       |  |     |     +--Oligotrichum_falcatum
+|  |       |  |  +--| (33)
+|  |       |  |  |  |           +--Polytrichastrum_alpinum
+|  |       |  |  |  |        +--| (51)
+|  |       |  |  |  |        |  |  +--Polytrichastrum_emodi
+|  |       |  |  |  |        |  +--| (99)
+|  |       |  |  |  |        |     |  +--Polytrichastrum_papillatum
+|  |       |  |  |  |        |     +--| (98)
+|  |       |  |  |  |        |        +--Polytrichastrum_fragile
+|  |       |  |  |  |     +--| (100)
+|  |       |  |  |  |     |  +--Polytrichastrum_altaicum
+|  |       |  |  |  |  +--| (96)
+|  |       |  |  |  |  |  |  +--Polytrichastrum_lyallii
+|  |       |  |  |  |  |  +--| (96)
+|  |       |  |  |  |  |     +--Polytrichastrum_tenellum
+|  |       |  |  |  +--| (31)
+|  |       |  |  |     |  +--Polytrichastrum_sphaerothecium
+|  |       |  |  |     +--| (54)
+|  |       |  |  |        +-------Delongia_flavolimbata
+|  |       |  +--| (98)
+|  |       |     |     +--Delongia_cavallii
+|  |       |     |  +--| (87)
+|  |       |     |  |  |                                            +-----Pogonatum_aloides
+|  |       |     |  |  |                                       +----| (100)
+|  |       |     |  |  |                                       |    +--Pogonatum_nanum
+|  |       |     |  |  |                                    +--| (99)
+|  |       |     |  |  |                                    |  |  +-------Pogonatum_pensilvanicum
+|  |       |     |  |  |                                    |  +--| (99)
+|  |       |     |  |  |                                    |     +---------Pogonatum_brachyphyllum
+|  |       |     |  |  |                                 +--| (99)
+|  |       |     |  |  |                                 |  |  +--Pogonatum_minus
+|  |       |     |  |  |                                 |  +--| (100)
+|  |       |     |  |  |                                 |     +--Pogonatum_tahitense
+|  |       |     |  |  |                              +--| (95)
+|  |       |     |  |  |                              |  +--------Pogonatum_spinulosum
+|  |       |     |  |  |                           +--| (99)
+|  |       |     |  |  |                           |  |  +------Pogonatum_semipellucidum
+|  |       |     |  |  |                           |  +--| (92)
+|  |       |     |  |  |                           |     +---Pogonatum_tortile
+|  |       |     |  |  |                        +--| (88)
+|  |       |     |  |  |                        |  |           +--Pogonatum_belangeri
+|  |       |     |  |  |                        |  |        +--| (100)
+|  |       |     |  |  |                        |  |        |  +--Pogonatum_usambaricum
+|  |       |     |  |  |                        |  |     +--| (92)
+|  |       |     |  |  |                        |  |     |  +---Pogonatum_contortum
+|  |       |     |  |  |                        |  |  +--| (93)
+|  |       |     |  |  |                        |  |  |  +--Pogonatum_gracilifolium
+|  |       |     |  |  |                        |  +--| (81)
+|  |       |     |  |  |                        |     +--Pogonatum_tubulosum
+|  |       |     |  |  |                     +--| (81)
+|  |       |     |  |  |                     |  |              +--Pogonatum_cirratum
+|  |       |     |  |  |                     |  |           +--| (100)
+|  |       |     |  |  |                     |  |           |  +--Pogonatum_nudiusculum
+|  |       |     |  |  |                     |  |        +--| (94)
+|  |       |     |  |  |                     |  |        |  |             +--Pogonatum_neocaledonicum
+|  |       |     |  |  |                     |  |        |  |        +----| (100)
+|  |       |     |  |  |                     |  |        |  |        |    |  +-------------Pogonatum_camusii
+|  |       |     |  |  |                     |  |        |  |        |    +--| (99)
+|  |       |     |  |  |                     |  |        |  |        |       +-----Pogonatum_marginatum
+|  |       |     |  |  |                     |  |        |  +--------| (100)
+|  |       |     |  |  |                     |  |        |           +-------Pogonatum_piliferum
+|  |       |     |  |  |                     |  |     +--| (86)
+|  |       |     |  |  |                     |  |     |  |     +--Pogonatum_sinense
+|  |       |     |  |  |                     |  |     |  |  +--| (100)
+|  |       |     |  |  |                     |  |     |  |  |  |  +--Pogonatum_fastigiatum
+|  |       |     |  |  |                     |  |     |  |  |  +--| (100)
+|  |       |     |  |  |                     |  |     |  |  |     +--Pogonatum_subtortile
+|  |       |     |  |  |                     |  |     |  +--| (97)
+|  |       |     |  |  |                     |  |     |     +-----Pogonatum_subfuscatum
+|  |       |     |  |  |                     |  |  +--| (71)
+|  |       |     |  |  |                     |  |  |  |  +--------Pogonatum_congolense
+|  |       |     |  |  |                     |  |  |  +--| (98)
+|  |       |     |  |  |                     |  |  |     +--Pogonatum_convolutum
+|  |       |     |  |  |                     |  +--| (74)
+|  |       |     |  |  |                     |     +-----Pogonatum_proliferum
+|  |       |     |  |  |                  +--| (27)
+|  |       |     |  |  |                  |  |  +--Pogonatum_nipponicum
+|  |       |     |  |  |                  |  +--| (100)
+|  |       |     |  |  |                  |     |  +--Pogonatum_rufisetum
+|  |       |     |  |  |                  |     +--| (100)
+|  |       |     |  |  |                  |        +--Pogonatum_pergranulatum
+|  |       |     |  |  |               +--| (46)
+|  |       |     |  |  |               |  |             +--Pogonatum_neesii
+|  |       |     |  |  |               |  |          +--| (95)
+|  |       |     |  |  |               |  |          |  +--Pogonatum_inflexum
+|  |       |     |  |  |               |  +----------| (100)
+|  |       |     |  |  |               |             +-----------Pogonatum_subulatum
+|  |       |     |  |  |           +---| (100)
+|  |       |     |  |  |           |   |     +----Pogonatum_microstomum
+|  |       |     |  |  |           |   |  +--| (99)
+|  |       |     |  |  |           |   |  |  |     +--Pogonatum_comosum
+|  |       |     |  |  |           |   |  |  |  +--| (100)
+|  |       |     |  |  |           |   |  |  |  |  +--Pogonatum_procerum
+|  |       |     |  |  |           |   |  |  +--| (100)
+|  |       |     |  |  |           |   |  |     +--Pogonatum_neglectum
+|  |       |     |  |  |           |   +--| (74)
+|  |       |     |  |  |           |      +------Pogonatum_shevockii
+|  |       |     |  |  |        +--| (94)
+|  |       |     |  |  |        |  |                    +----Pogonatum_urnigerum
+|  |       |     |  |  |        |  |                 +--| (99)
+|  |       |     |  |  |        |  |                 |  |  +--Polytrichum_formosum
+|  |       |     |  |  |        |  |                 |  +--| (100)
+|  |       |     |  |  |        |  |                 |     +--Polytrichum_longisetum
+|  |       |     |  |  |        |  |  +--------------| (99)
+|  |       |     |  |  |        |  |  |              |            +--Atrichum_undulatum
+|  |       |     |  |  |        |  |  |              |         +--| (98)
+|  |       |     |  |  |        |  |  |              |         |  +--Atrichum_crispum
+|  |       |     |  |  |        |  |  |              |  +------| (99)
+|  |       |     |  |  |        |  |  |              |  |      |  +--Atrichum_crispulum
+|  |       |     |  |  |        |  |  |              |  |      +--| (99)
+|  |       |     |  |  |        |  |  |              |  |         +--Atrichum_selwynii
+|  |       |     |  |  |        |  |  |              +--| (99)
+|  |       |     |  |  |        |  |  |                 +--Atrichum_altecristatum
+|  |       |     |  |  |        |  +--| (99)
+|  |       |     |  |  |        |     |              +--Polytrichum_appalachianum
+|  |       |     |  |  |        |     |           +--| (70)
+|  |       |     |  |  |        |     |           |  +--Polytrichum_pallidisetum
+|  |       |     |  |  |        |     |        +--| (99)
+|  |       |     |  |  |        |     |        |  +--Polytrichum_ohioense
+|  |       |     |  |  |        |     |     +--| (99)
+|  |       |     |  |  |        |     |     |  |  +--Polytrichum_torquatum
+|  |       |     |  |  |        |     |     |  +--| (98)
+|  |       |     |  |  |        |     |     |     +--Polytrichum_xanthopilum
+|  |       |     |  |  |        |     |  +--| (62)
+|  |       |     |  |  |        |     |  |  |           +--Polytrichum_brachymitrium
+|  |       |     |  |  |        |     |  |  |        +--| (92)
+|  |       |     |  |  |        |     |  |  |        |  +--Polytrichum_subpilosum
+|  |       |     |  |  |        |     |  |  |     +--| (95)
+|  |       |     |  |  |        |     |  |  |     |  +--Polytrichum_ericoides
+|  |       |     |  |  |        |     |  |  |  +--| (100)
+|  |       |     |  |  |        |     |  |  |  |  +--Polytrichum_commune
+|  |       |     |  |  |        |     |  |  +--| (65)
+|  |       |     |  |  |        |     |  |     |  +--Polytrichum_juniperinum
+|  |       |     |  |  |        |     |  |     +--| (95)
+|  |       |     |  |  |        |     |  |        +--Polytrichum_strictum
+|  |       |     |  |  |        |     +--| (54)
+|  |       |     |  |  |        |        |  +--Polytrichum_hyperboreum
+|  |       |     |  |  |        |        +--| (99)
+|  |       |     |  |  |        |           +--Polytrichum_piliferum
+|  |       |     |  |  |     +--| (92)
+|  |       |     |  |  |     |  |  +---------------Pogonatum_dentatum
+|  |       |     |  |  |     |  +--| (93)
+|  |       |     |  |  |     |     +---Pogonatum_perichaetiale
+|  |       |     |  |  |  +--| (97)
+|  |       |     |  |  |  |  +--Pogonatum_japonicum
+|  |       |     |  |  +--| (95)
+|  |       |     |  |     |   +--Psilopilum_cavifolium
+|  |       |     |  |     +---| (100)
+|  |       |     |  |         +--Psilopilum_laevigatum
+|  |       |     +--| (52)
+|  |       |        +--Polytrichastrum_sexangulare
+|  |  +----| (99)
+|  |  |    |               +--Dawsonia_beccarii
+|  |  |    |            +--| (98)
+|  |  |    |            |  +--Dawsonia_superba
+|  |  |    |         +--| (87)
+|  |  |    |         |  +--Dawsonia_papuana
+|  |  |    |  +------| (97)
+|  |  |    |  |      +--Dawsonia_polytrichoides
+|  |  |    +--| (73)
+|  |  |       |                      +--Polytrichadelphus_ciliatus
+|  |  |       |              +-------| (99)
+|  |  |       |              |       +---Polytrichadelphus_giganteus
+|  |  |       |           +--| (78)
+|  |  |       |           |  +--------Polytrichadelphus_pseudopolytrichum
+|  |  |       |        +--| (98)
+|  |  |       |        |  +--Polytrichadelphus_peruvianus
+|  |  |       |     +--| (100)
+|  |  |       |     |  +--Polytrichadelphus_longisetus
+|  |  |       |  +--| (99)
+|  |  |       |  |  +--Polytrichadelphus_innovans
+|  |  |       +--| (100)
+|  |  |          +--Polytrichadelphus_magellanicus
+|  +--| (99)
+|     |    +------Bartramiopsis_lescurii
+|     +----| (100)
+|          |  +--Lyellia_aspera
+|          +--| (97)
+|             |  +--Lyellia_crispa
+|             +--| (94)
+|                +--Lyellia_platycarpa
+|
++-----------------Tetraphis_pellucida
+|
++-----Oedipodium_griffithianum
+
+
+Consensus tree in newick format: 
+
+((Alophosia_azorica:0.0504903867,(((((((((((Atrichopsis_angulata:0.0000026170,Atrichopsis_minima:0.0000026170)100:0.0023766853,Atrichopsis_compressa:0.0008603281)86:0.0008085474,(Atrichopsis_australis:0.0047921349,(Atrichopsis_bellii:0.0016094569,Atrichopsis_crispula:0.0000026170)100:0.0024165039)99:0.0008437474)100:0.0031305226,((Atrichopsis_tapes:0.0024745670,Atrichopsis_trichodon:0.0008020419)100:0.0024364133,Atrichopsis_tetragona:0.0058443092)72:0.0000026170)100:0.0015810221,Atrichopsis_wageri:0.0000020044)98:0.0008642430,Atrichopsis_tenuirostris:0.0016179133)99:0.0018265889,((Itatiella_afrolaevigata:0.0032790675,Itatiella_canaliculata:0.0006665847)98:0.0018580515,(Itatiella_riedeliana:0.0000022348,Itatiella_ulei:0.0059667481)93:0.0010926160)99:0.0025297535)100:0.0059724355,(((Dendroligotrichum_dendroides:0.0030241627,Dendroligotrichum_squamosum:0.0023202508)100:0.0007056574,Dendroligotrichum_tongariroense:0.0000026170)100:0.0043638633,Hebantia_rigida:0.0008403709)100:0.0049255866)82:0.0014171918,((((((((Atrichum_androgynum:0.0015979987,Atrichum_angustatum:0.0928668984)100:0.0115406683,(Atrichum_flavisetum:0.0000023650,Atrichum_subserratum:0.0000026757)99:0.0013254457)88:0.0009195166,Atrichum_oerstedianum:0.0178729621)98:0.0046157034,Atrichum_tenellum:0.0063468624)99:0.0101485850,(Steereobryon_subulirostrum:0.0015600945,Delongia_glacialis:0.0017157310)99:0.0048703315)94:0.0028069555,(((((Oligotrichum_aligerum:0.0016170196,Oligotrichum_hercynicum:0.0020493914)78:0.0013064993,Oligotrichum_austroaligerum:0.0008420211)60:0.0006323274,((Oligotrichum_falcifolium:0.0000026170,(Oligotrichum_javanicum:0.0000026170,Oligotrichum_suzukii:0.0012595691)64:0.0007451108)99:0.0015008648,Oligotrichum_obtusatum:0.0008190345)84:0.0013422783)82:0.0001733197,Oligotrichum_parallelum:0.0018256502)87:0.0006894148,Oligotrichum_falcatum:0.0017083974)100:0.0044120655)62:0.0010364572,((((Polytrichastrum_alpinum:0.0030960906,(Polytrichastrum_emodi:0.0008609500,(Polytrichastrum_papillatum:0.0007558017,Polytrichastrum_fragile:0.0078702605)98:0.0003555274)99:0.0005691983)51:0.0002588247,Polytrichastrum_altaicum:0.0005871646)100:0.0025717201,(Polytrichastrum_lyallii:0.0051767135,Polytrichastrum_tenellum:0.0035304260)96:0.0004255426)96:0.0019953687,(Polytrichastrum_sphaerothecium:0.0045707972,Delongia_flavolimbata:0.0256742241)54:0.0006728096)31:0.0004458026)33:0.0005445902,((Delongia_cavallii:0.0016297012,((((((((((((((Pogonatum_aloides:0.0189727472,Pogonatum_nanum:0.0023833626)100:0.0178985957,(Pogonatum_pensilvanicum:0.0274631927,Pogonatum_brachyphyllum:0.0332906554)99:0.0109340346)99:0.0071656631,(Pogonatum_minus:0.0021736390,Pogonatum_tahitense:0.0013541363)100:0.0031496828)99:0.0025605705,Pogonatum_spinulosum:0.0280930744)95:0.0035541379,(Pogonatum_semipellucidum:0.0225633064,Pogonatum_tortile:0.0134707371)92:0.0013526649)99:0.0059046438,((((Pogonatum_belangeri:0.0013874546,Pogonatum_usambaricum:0.0000020525)100:0.0005886450,Pogonatum_contortum:0.0134175001)92:0.0005202067,Pogonatum_gracilifolium:0.0012187096)93:0.0027570873,Pogonatum_tubulosum:0.0068847472)81:0.0008123921)88:0.0020141748,(((((Pogonatum_cirratum:0.0080253443,Pogonatum_nudiusculum:0.0037225246)100:0.0045048777,((Pogonatum_neocaledonicum:0.0056276608,(Pogonatum_camusii:0.0450121138,Pogonatum_marginatum:0.0214222089)99:0.0080741130)100:0.0183400702,Pogonatum_piliferum:0.0249178671)100:0.0278098399)94:0.0060169011,((Pogonatum_sinense:0.0037690444,(Pogonatum_fastigiatum:0.0009910937,Pogonatum_subtortile:0.0067407402)100:0.0035070054)100:0.0083614506,Pogonatum_subfuscatum:0.0197389741)97:0.0027134077)86:0.0022407430,(Pogonatum_congolense:0.0301028559,Pogonatum_convolutum:0.0063579684)98:0.0099409390)71:0.0008186460,Pogonatum_proliferum:0.0201640660)74:0.0016341471)81:0.0034025878,(Pogonatum_nipponicum:0.0087395693,(Pogonatum_rufisetum:0.0000023682,Pogonatum_pergranulatum:0.0000023058)100:0.0115089231)100:0.0083395386)27:0.0008081148,((Pogonatum_neesii:0.0072537281,Pogonatum_inflexum:0.0011838103)95:0.0022458341,Pogonatum_subulatum:0.0373216495)100:0.0352306560)46:0.0015933754,((Pogonatum_microstomum:0.0159257599,((Pogonatum_comosum:0.0017685522,Pogonatum_procerum:0.0030419623)100:0.0009494776,Pogonatum_neglectum:0.0057393063)100:0.0104260324)99:0.0032709813,Pogonatum_shevockii:0.0240694302)74:0.0043132335)100:0.0146086270,(((Pogonatum_urnigerum:0.0165419513,(Polytrichum_formosum:0.0011712990,Polytrichum_longisetum:0.0000028202)100:0.0027067539)99:0.0024543111,(((Atrichum_undulatum:0.0015072867,Atrichum_crispum:0.0000021733)98:0.0007563585,(Atrichum_crispulum:0.0029812358,Atrichum_selwynii:0.0035570197)99:0.0017762006)99:0.0231791032,Atrichum_altecristatum:0.0066350197)99:0.0084832611)99:0.0477402410,(((((Polytrichum_appalachianum:0.0013459425,Polytrichum_pallidisetum:0.0022255809)70:0.0012931427,Polytrichum_ohioense:0.0010011094)99:0.0032849378,(Polytrichum_torquatum:0.0000026170,Polytrichum_xanthopilum:0.0019899082)98:0.0010143089)99:0.0089880598,((((Polytrichum_brachymitrium:0.0044209906,Polytrichum_subpilosum:0.0032453946)92:0.0000028425,Polytrichum_ericoides:0.0032925717)95:0.0058778531,Polytrichum_commune:0.0018519642)100:0.0119884495,(Polytrichum_juniperinum:0.0028435508,Polytrichum_strictum:0.0021689573)95:0.0048431070)65:0.0031261788)62:0.0019320015,(Polytrichum_hyperboreum:0.0024355104,Polytrichum_piliferum:0.0037754239)99:0.0074808165)54:0.0004519973)99:0.0096349854)94:0.0065896260,(Pogonatum_dentatum:0.0507755522,Pogonatum_perichaetiale:0.0147239409)93:0.0041204006)92:0.0028821297,Pogonatum_japonicum:0.0056647211)97:0.0040560939,(Psilopilum_cavifolium:0.0000024685,Psilopilum_laevigatum:0.0059765429)100:0.0125320125)95:0.0015805072)87:0.0023140258,Polytrichastrum_sexangulare:0.0033193282)52:0.0006077483)98:0.0025649008)57:0.0009361998,((((Dawsonia_beccarii:0.0000026170,Dawsonia_superba:0.0022395950)98:0.0000023579,Dawsonia_papuana:0.0000020870)87:0.0097397470,Dawsonia_polytrichoides:0.0078451071)97:0.0223679928,((((((Polytrichadelphus_ciliatus:0.0013542864,Polytrichadelphus_giganteus:0.0123951254)99:0.0254173154,Polytrichadelphus_pseudopolytrichum:0.0289528675)78:0.0000024233,Polytrichadelphus_peruvianus:0.0008715549)98:0.0047692747,Polytrichadelphus_longisetus:0.0027050488)100:0.0085448990,Polytrichadelphus_innovans:0.0037839022)99:0.0035936739,Polytrichadelphus_magellanicus:0.0078662429)100:0.0062541127)73:0.0029699804)99:0.0184361931,(Bartramiopsis_lescurii:0.0243603018,(Lyellia_aspera:0.0117616095,(Lyellia_crispa:0.0070881082,Lyellia_platycarpa:0.0045856784)94:0.0011603295)97:0.0112863058)100:0.0181576544)99:0.0058453454)100:0.0091616245,Tetraphis_pellucida:0.0581845736,Oedipodium_griffithianum:0.0210321490);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 00:10:07 2027
+Total CPU time used: 842.061681 seconds (0h:14m:2s)
+Total wall-clock time used: 860.3371701 seconds (0h:14m:20s)
+

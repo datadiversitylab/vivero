@@ -1,0 +1,360 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 51 taxa with 5 partitions and 4450 total sites (49.9674% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	17	324	140	56	117	117	16S.fasta
+   2	DNA	21	1731	160	41	1505	1505	18S.fasta
+   3	DNA	23	1430	301	101	1142	1142	28S.fasta
+   4	DNA	50	615	385	241	272	272	COI.fasta
+   5	DNA	23	350	131	75	234	234	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: HKY+F+R2:16S.fasta,TN+R3:18S.fasta,TN+R2:28S.fasta,TN+F+I+R3:COI.fasta,TIM2+R3:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  HKY+F+R2          -1598.413    3210.825 + 3.02e-314    3211.180 + 3.23e-314    3237.291 + 1.48e-323
+   2  TN+R3             -3923.900    7861.800 + 3.02e-314    7861.865 + 3.23e-314    7899.995 + 1.48e-323
+   3  TN+R2             -4174.200    8358.400 + 3.02e-314    8358.442 + 3.23e-314    8384.727 + 1.48e-323
+   4  TN+F+I+R3         -6890.333   13802.667 + 3.02e-314   13803.105 + 3.23e-314   13851.305 + 1.48e-323
+   5  TIM2+R3           -1751.427    3518.853 + 3.02e-314    3519.275 + 3.23e-314    3549.717 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  HKY+F+R2       0.8621  HKY{2.61013}+F{0.268423,0.173988,0.257324,0.300265}+R2{0.935777,0.603419,0.0642233,6.77846}
+   2  TN+F+R3        0.1242  TN{1.86958,5.36342}+F{0.247138,0.24242,0.27119,0.239252}+R3{0.592059,1.76116e-15,0.396967,1.35801,0.010974,42.0007}
+   3  TN+F+R2        0.2732  TN{2.15506,5.41039}+F{0.233557,0.260275,0.309833,0.196335}+R2{0.921549,0.266295,0.0784511,9.61868}
+   4  TN+F+I+R3      5.2552  TN{11.2982,6.27419}+F{0.219007,0.143381,0.239225,0.398387}+I{0.335752}+R3{0.356717,0.182628,0.201679,1.61635,0.105853,5.75202}
+   5  TIM2+F+R3      0.9512  TIM2{4.4393,4.40433,18.2976}+F{0.262167,0.297657,0.257128,0.183048}+R3{0.631724,0.0115653,0.309742,1.05009,0.0585339,11.4026}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -18303.3599 (s.e. 413.7310)
+Unconstrained log-likelihood (without tree): -17609.6684
+Number of free parameters (#branches + #model parameters): 145
+Akaike information criterion (AIC) score: 36896.7199
+Corrected Akaike information criterion (AICc) score: 36906.5572
+Bayesian information criterion (BIC) score: 37824.8155
+
+Marginal log-likelihood of the tree: -22102.7790
+Marginal Akaike information criterion (mAIC) score: 44495.5580
+
+Total tree length (sum of branch lengths): 2.9628
+Sum of internal branch lengths: 0.7744 (26.1373% of tree length)
+
+WARNING: 3 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Mytilus_galloprovincialis' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                                           +--Abyssogena_phaseoliformis
+                                                        +--| (99)
+                                                        |  |     +--Abyssogena_southwardae
+                                                        |  |  +--| (97)
+                                                        |  |  |  +--Abyssogena_kaikoi
+                                                        |  +--| (87)
+                                                        |     |  +--Abyssogena_mariana
+                                                        |     +**| (82)
+                                                        |        +--Abyssogena_novacula
+                                                     +--| (77)
+                                                     |  |  +--Pliocardia_crenulomarginata
+                                                     |  +--| (100)
+                                                     |     +--Pliocardia_kuroshimana
+                                                  +**| (19)
+                                                  |  |           +--Calyptogena_costaricana
+                                                  |  |        +--| (70)
+                                                  |  |        |  |  +--Wareniconcha_lepta
+                                                  |  |        |  +--| (68)
+                                                  |  |        |     +--Calyptogena_gallardoi
+                                                  |  |     +--| (99)
+                                                  |  |     |  |     +--Calyptogena_makranensis
+                                                  |  |     |  |  +--| (99)
+                                                  |  |     |  |  |  |  +**Calyptogena_fausta
+                                                  |  |     |  |  |  +--| (100)
+                                                  |  |     |  |  |     +--Calyptogena_tuerkayi
+                                                  |  |     |  +--| (99)
+                                                  |  |     |     +--Calyptogena_rectimargo
+                                                  |  |  +--| (96)
+                                                  |  |  |  +--Calyptogena_pacifica
+                                                  |  +--| (96)
+                                                  |     +--Calyptogena_valdiviae
+                                               +--| (58)
+                                               |  +--Elenaconcha_guiness
+                                            +--| (31)
+                                            |  |                 +--Archivesica_extenta
+                                            |  |              +--| (85)
+                                            |  |              |  |           +--Archivesica_gigas
+                                            |  |              |  |        +--| (99)
+                                            |  |              |  |        |  |     +--Archivesica_puertodeseadoi
+                                            |  |              |  |        |  |  +--| (100)
+                                            |  |              |  |        |  |  |  +--Archivesica_chuni
+                                            |  |              |  |        |  +--| (99)
+                                            |  |              |  |        |     +--Archivesica_laubieri
+                                            |  |              |  |     +--| (88)
+                                            |  |              |  |     |  +--Archivesica_similaris
+                                            |  |              |  |  +--| (89)
+                                            |  |              |  |  |  |  +--Archivesica_myriamae
+                                            |  |              |  |  |  +--| (92)
+                                            |  |              |  |  |     +--Archivesica_tsubasa
+                                            |  |              |  +--| (80)
+                                            |  |              |     |     +**Archivesica_soyoae
+                                            |  |              |     |  +--| (100)
+                                            |  |              |     |  |  +--Phreagena_kilmeri
+                                            |  |              |     +--| (91)
+                                            |  |              |        +--Archivesica_okutanii
+                                            |  |           +--| (86)
+                                            |  |           |  +--Archivesica_nankaiensis
+                                            |  |        +--| (100)
+                                            |  |        |  +--Archivesica_kawamurai
+                                            |  |     +--| (53)
+                                            |  |     |  |  +--Pliocardia_cordata
+                                            |  |     |  +--| (100)
+                                            |  |     |     |     +--Pliocardia_ponderosa
+                                            |  |     |     |  +--| (100)
+                                            |  |     |     |  |  +--Pliocardia_krylovata
+                                            |  |     |     +--| (99)
+                                            |  |     |        +--Pliocardia_stearnsii
+                                            |  |  +--| (30)
+                                            |  |  |  +--Turneroconcha_magnifica
+                                            |  +--| (57)
+                                            |     |     +--Ectenagena_elongata
+                                            |     |  +--| (80)
+                                            |     |  |  +--Austrogena_nerudai
+                                            |     +--| (30)
+                                            |        +--Calyptogena_fossajaponica
+                                         +--| (77)
+                                         |  |  +--Ectenagena_nautilei
+                                         |  +--| (79)
+                                         |     +--Wareniconcha_guineensis
+                                      +--| (98)
+                                      |  |        +--Isorropodon_bigoti
+                                      |  |     +--| (91)
+                                      |  |     |  +--Isorropodon_megadesmus
+                                      |  |  +--| (86)
+                                      |  |  |  +--Christineconcha_regab
+                                      |  +**| (61)
+                                      |     +--Isorropodon_perplexus
+                                   +--| (98)
+                                   |  |  +--Vesicomya_galatheae
+                                   |  +--| (100)
+                                   |     +--Vesicomya_pacifica
+                                +--| (98)
+                                |  +--------Dosinia_japonica
+                             +--| (94)
+                             |  +---------Glossus_humanus
++----------------------------| (96)
+|                            +----------------Spisula_solida
+|
++-----------------------------------------------------------Mytilus_galloprovincialis
+|
++----------------------------Archivesica_nanshaensis
+
+Tree in newick format:
+
+((((((((((((Abyssogena_phaseoliformis:0.0015038470,((Abyssogena_southwardae:0.0009894376,Abyssogena_kaikoi:0.0020550531)97:0.0003108262,(Abyssogena_mariana:0.0012515748,Abyssogena_novacula:0.0025276400)82:0.0000020377)87:0.0020057440)99:0.0083947197,(Pliocardia_crenulomarginata:0.0113617897,Pliocardia_kuroshimana:0.0043990572)100:0.0108158485)77:0.0041216777,((((Calyptogena_costaricana:0.0032853732,(Wareniconcha_lepta:0.0036785303,Calyptogena_gallardoi:0.0054987261)68:0.0006960737)70:0.0005458565,((Calyptogena_makranensis:0.0016744309,(Calyptogena_fausta:0.0000027676,Calyptogena_tuerkayi:0.0041101806)100:0.0008722232)99:0.0016966455,Calyptogena_rectimargo:0.0023541301)99:0.0025017203)99:0.0024013593,Calyptogena_pacifica:0.0087205737)96:0.0019409545,Calyptogena_valdiviae:0.0069624920)96:0.0044001279)19:0.0000021287,Elenaconcha_guiness:0.0115038915)58:0.0056738680,((((((Archivesica_extenta:0.0052052692,((((Archivesica_gigas:0.0050035146,((Archivesica_puertodeseadoi:0.0006204381,Archivesica_chuni:0.0010645444)100:0.0043501517,Archivesica_laubieri:0.0072483225)99:0.0021107653)99:0.0032884225,Archivesica_similaris:0.0083142069)88:0.0005498779,(Archivesica_myriamae:0.0104806099,Archivesica_tsubasa:0.0049975547)92:0.0014515351)89:0.0009205727,((Archivesica_soyoae:0.0000024297,Phreagena_kilmeri:0.0006786572)100:0.0035434263,Archivesica_okutanii:0.0058474175)91:0.0022799615)80:0.0015099746)85:0.0015591911,Archivesica_nankaiensis:0.0076810037)86:0.0018618665,Archivesica_kawamurai:0.0067511682)100:0.0156598460,(Pliocardia_cordata:0.0074611457,((Pliocardia_ponderosa:0.0010286951,Pliocardia_krylovata:0.0087704158)100:0.0060271327,Pliocardia_stearnsii:0.0114506821)99:0.0043099703)100:0.0104934493)53:0.0031777385,Turneroconcha_magnifica:0.0193472938)30:0.0017339346,((Ectenagena_elongata:0.0262592420,Austrogena_nerudai:0.0238554210)80:0.0147562461,Calyptogena_fossajaponica:0.0154538439)30:0.0094252251)57:0.0052421874)31:0.0013785800,(Ectenagena_nautilei:0.0104019223,Wareniconcha_guineensis:0.0117251519)79:0.0038918570)77:0.0051170218,(((Isorropodon_bigoti:0.0019879505,Isorropodon_megadesmus:0.0044500711)91:0.0038299081,Christineconcha_regab:0.0076377458)86:0.0027452918,Isorropodon_perplexus:0.0073795891)61:0.0000021063)98:0.0176512607,(Vesicomya_galatheae:0.0204230139,Vesicomya_pacifica:0.0122517025)100:0.0469782542)98:0.0324674493,Dosinia_japonica:0.1438740831)98:0.0405412042,Glossus_humanus:0.1530749015)94:0.0465355509,Spisula_solida:0.2543565700)96:0.4326122921,Mytilus_galloprovincialis:0.8830939943,Archivesica_nanshaensis:0.4283108482);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -18305.182220
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                                          +--Abyssogena_phaseoliformis
+                                                       +--| (99)
+                                                       |  |     +--Abyssogena_southwardae
+                                                       |  |  +--| (97)
+                                                       |  |  |  +--Abyssogena_kaikoi
+                                                       |  +--| (87)
+                                                       |     |  +--Abyssogena_mariana
+                                                       |     +--| (82)
+                                                       |        +--Abyssogena_novacula
+                                                    +--| (77)
+                                                    |  |  +--Pliocardia_crenulomarginata
+                                                    |  +--| (100)
+                                                    |     +--Pliocardia_kuroshimana
+                                                 +--| (58)
+                                                 |  |              +--Calyptogena_costaricana
+                                                 |  |           +--| (70)
+                                                 |  |           |  |  +--Wareniconcha_lepta
+                                                 |  |           |  +--| (68)
+                                                 |  |           |     +--Calyptogena_gallardoi
+                                                 |  |        +--| (99)
+                                                 |  |        |  |     +--Calyptogena_makranensis
+                                                 |  |        |  |  +--| (99)
+                                                 |  |        |  |  |  |  +--Calyptogena_fausta
+                                                 |  |        |  |  |  +--| (100)
+                                                 |  |        |  |  |     +--Calyptogena_tuerkayi
+                                                 |  |        |  +--| (99)
+                                                 |  |        |     +--Calyptogena_rectimargo
+                                                 |  |     +--| (96)
+                                                 |  |     |  +--Calyptogena_pacifica
+                                                 |  |  +--| (96)
+                                                 |  |  |  +--Calyptogena_valdiviae
+                                                 |  +--| (52)
+                                                 |     +--Elenaconcha_guiness
+                                              +--| (33)
+                                              |  |  +--Ectenagena_nautilei
+                                              |  +--| (79)
+                                              |     +--Wareniconcha_guineensis
+                                           +--| (77)
+                                           |  |                    +--Archivesica_extenta
+                                           |  |                 +--| (85)
+                                           |  |                 |  |           +--Archivesica_gigas
+                                           |  |                 |  |        +--| (99)
+                                           |  |                 |  |        |  |     +--Archivesica_puertodeseadoi
+                                           |  |                 |  |        |  |  +--| (100)
+                                           |  |                 |  |        |  |  |  +--Archivesica_chuni
+                                           |  |                 |  |        |  +--| (99)
+                                           |  |                 |  |        |     +--Archivesica_laubieri
+                                           |  |                 |  |     +--| (88)
+                                           |  |                 |  |     |  +--Archivesica_similaris
+                                           |  |                 |  |  +--| (89)
+                                           |  |                 |  |  |  |  +--Archivesica_myriamae
+                                           |  |                 |  |  |  +--| (92)
+                                           |  |                 |  |  |     +--Archivesica_tsubasa
+                                           |  |                 |  +--| (80)
+                                           |  |                 |     |     +--Archivesica_soyoae
+                                           |  |                 |     |  +--| (100)
+                                           |  |                 |     |  |  +--Phreagena_kilmeri
+                                           |  |                 |     +--| (91)
+                                           |  |                 |        +--Archivesica_okutanii
+                                           |  |              +--| (86)
+                                           |  |              |  +--Archivesica_nankaiensis
+                                           |  |           +--| (100)
+                                           |  |           |  +--Archivesica_kawamurai
+                                           |  |        +--| (53)
+                                           |  |        |  |  +--Pliocardia_cordata
+                                           |  |        |  +--| (100)
+                                           |  |        |     |     +--Pliocardia_ponderosa
+                                           |  |        |     |  +--| (100)
+                                           |  |        |     |  |  +--Pliocardia_krylovata
+                                           |  |        |     +--| (99)
+                                           |  |        |        +--Pliocardia_stearnsii
+                                           |  |     +--| (30)
+                                           |  |     |  +--Turneroconcha_magnifica
+                                           |  |  +--| (35)
+                                           |  |  |  +--Calyptogena_fossajaponica
+                                           |  +--| (57)
+                                           |     |  +--Ectenagena_elongata
+                                           |     +--| (80)
+                                           |        +--Austrogena_nerudai
+                                        +--| (98)
+                                        |  |        +--Isorropodon_bigoti
+                                        |  |     +--| (91)
+                                        |  |     |  +--Isorropodon_megadesmus
+                                        |  |  +--| (86)
+                                        |  |  |  +--Christineconcha_regab
+                                        |  +--| (61)
+                                        |     +--Isorropodon_perplexus
+                                     +--| (98)
+                                     |  |  +--Vesicomya_galatheae
+                                     |  +--| (100)
+                                     |     +--Vesicomya_pacifica
+                                  +--| (98)
+                                  |  +--------Dosinia_japonica
+                               +--| (94)
+                               |  +---------Glossus_humanus
++------------------------------| (96)
+|                              +----------------Spisula_solida
+|
++-----------------------------------------------------------Mytilus_galloprovincialis
+|
++----------------------------Archivesica_nanshaensis
+
+
+Consensus tree in newick format: 
+
+(((((((((((Abyssogena_phaseoliformis:0.0015824596,((Abyssogena_southwardae:0.0009904514,Abyssogena_kaikoi:0.0020548157)97:0.0003118200,(Abyssogena_mariana:0.0012522448,Abyssogena_novacula:0.0025266387)82:0.0000025905)87:0.0019221703)99:0.0083581841,(Pliocardia_crenulomarginata:0.0114173234,Pliocardia_kuroshimana:0.0043112809)100:0.0107643533)77:0.0040807848,(((((Calyptogena_costaricana:0.0032923837,(Wareniconcha_lepta:0.0036746968,Calyptogena_gallardoi:0.0055019852)68:0.0006818533)70:0.0005456564,((Calyptogena_makranensis:0.0016753160,(Calyptogena_fausta:0.0000025649,Calyptogena_tuerkayi:0.0041072839)100:0.0008706669)99:0.0016934135,Calyptogena_rectimargo:0.0023538265)99:0.0024981959)99:0.0025090740,Calyptogena_pacifica:0.0086327383)96:0.0019271842,Calyptogena_valdiviae:0.0069156719)96:0.0044129417,Elenaconcha_guiness:0.0116917534)52:0.0000023286)58:0.0043456351,(Ectenagena_nautilei:0.0110681974,Wareniconcha_guineensis:0.0110503895)79:0.0043071956)33:0.0025016186,(((((((Archivesica_extenta:0.0052097215,((((Archivesica_gigas:0.0050012420,((Archivesica_puertodeseadoi:0.0006204993,Archivesica_chuni:0.0010646361)100:0.0043472721,Archivesica_laubieri:0.0072499779)99:0.0021115868)99:0.0032807096,Archivesica_similaris:0.0083093737)88:0.0005468198,(Archivesica_myriamae:0.0104732129,Archivesica_tsubasa:0.0050086457)92:0.0014467160)89:0.0009225916,((Archivesica_soyoae:0.0000029070,Phreagena_kilmeri:0.0006777793)100:0.0035231204,Archivesica_okutanii:0.0058616509)91:0.0022829735)80:0.0015097426)85:0.0015690224,Archivesica_nankaiensis:0.0076629131)86:0.0018672496,Archivesica_kawamurai:0.0067260717)100:0.0153425304,(Pliocardia_cordata:0.0074497561,((Pliocardia_ponderosa:0.0010256022,Pliocardia_krylovata:0.0087715352)100:0.0059326786,Pliocardia_stearnsii:0.0115490330)99:0.0043786066)100:0.0106260502)53:0.0030882139,Turneroconcha_magnifica:0.0194391970)30:0.0000021420,Calyptogena_fossajaponica:0.0201733379)35:0.0019704877,(Ectenagena_elongata:0.0289110188,Austrogena_nerudai:0.0234477669)80:0.0209854627)57:0.0048350674)77:0.0054716016,(((Isorropodon_bigoti:0.0020058325,Isorropodon_megadesmus:0.0044483337)91:0.0037189171,Christineconcha_regab:0.0077056593)86:0.0024538757,Isorropodon_perplexus:0.0076992388)61:0.0000026325)98:0.0177620696,(Vesicomya_galatheae:0.0204245426,Vesicomya_pacifica:0.0122313645)100:0.0468239695)98:0.0325011615,Dosinia_japonica:0.1441095655)98:0.0406679509,Glossus_humanus:0.1526994211)94:0.0465115589,Spisula_solida:0.2545404624)96:0.4504053880,Mytilus_galloprovincialis:0.8661592956,Archivesica_nanshaensis:0.4279885876);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 01:41:13 2027
+Total CPU time used: 53.779573 seconds (0h:0m:53s)
+Total wall-clock time used: 54.82053709 seconds (0h:0m:54s)
+

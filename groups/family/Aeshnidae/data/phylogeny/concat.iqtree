@@ -1,0 +1,717 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 140 taxa with 5 partitions and 3541 total sites (44.9274% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	45	825	145	59	692	692	16S.fasta
+   2	DNA	134	1074	537	308	645	645	COI.fasta
+   3	DNA	32	562	114	78	432	432	EF1A.fasta
+   4	DNA	35	326	111	84	162	162	H3.fasta
+   5	DNA	83	754	578	498	207	207	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM2u+F+R2:16S.fasta,GTR+F+I+G4:COI.fasta,TIM2+I+G4:EF1A.fasta,GTR+R3:H3.fasta,TVM+F+I+R3:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM2u+F+R2        -2637.512    5291.024 + 3.05e-314    5291.200 + 3.23e-314    5328.747 + 1.48e-323
+   2  GTR+F+I+G4       -16061.342   32144.684 + 3.05e-314   32144.933 + 3.23e-314   32199.455 + 1.48e-323
+   3  TIM2+I+G4         -2162.791    4337.583 + 3.05e-314    4337.734 + 3.23e-314    4363.572 + 1.48e-323
+   4  GTR+R3            -2259.992    4539.984 + 3.05e-314    4540.682 + 3.23e-314    4577.853 + 1.48e-323
+   5  TVM+F+I+R3       -17856.590   35739.179 + 3.05e-314   35739.671 + 3.23e-314   35799.310 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM2u+F+R2     0.1178  TPM2u{10.2034,28.1267}+F{0.29817,0.158502,0.212626,0.330702}+R2{0.888459,0.239185,0.111541,7.06015}
+   2  GTR+F+I+G4     1.5211  GTR{1.86809,17.8121,11.9707,0.307591,88.5094}+F{0.310738,0.168262,0.170133,0.350867}+I{0.50108}+G4{0.488432}
+   3  TIM2+F+I+G4    0.2231  TIM2{2.64994,4.50536,13.1058}+F{0.269563,0.232278,0.251277,0.246881}+I{0.59717}+G4{0.997597}
+   4  GTR+F+R3       0.7070  GTR{0.723299,1.34946,1.09841,1.89438,2.9907}+F{0.241544,0.297383,0.284834,0.17624}+R3{0.753902,0.244817,0.209311,2.37547,0.0367878,8.65017}
+   5  TVM+F+I+R3     1.9287  TVM{0.843221,1.30948,1.45218,0.623095}+F{0.221597,0.27774,0.303124,0.197539}+I{0.247086}+R3{0.201288,0.214811,0.300567,1.11207,0.251059,2.47954}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -40916.9445 (s.e. 1100.4424)
+Unconstrained log-likelihood (without tree): -15820.6384
+Number of free parameters (#branches + #model parameters): 330
+Akaike information criterion (AIC) score: 82493.8890
+Corrected Akaike information criterion (AICc) score: 82561.9450
+Bayesian information criterion (BIC) score: 84530.7032
+
+Marginal log-likelihood of the tree: -44401.8059
+Marginal Akaike information criterion (mAIC) score: 89463.6118
+
+Total tree length (sum of branch lengths): 19.0368
+Sum of internal branch lengths: 3.4328 (18.0322% of tree length)
+
+WARNING: 6 near-zero internal branches (<0.0003) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+WARNING: 1 too long branches (>9.8000) should be treated with caution!
+NOTE: Tree is UNROOTED although outgroup taxon 'Cordulegaster_boltonii' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                    +--Aeschnophlebia_asahinai
+                                 +--| (100)
+                                 |  +--Aeschnophlebia_tamdaoensis
+                              +--| (99)
+                              |  +--Aeschnophlebia_cucphuongensis
+                           +--| (100)
+                           |  +--Aeschnophlebia_celia
+                        +--| (75)
+                        |  |  +--Aeschnophlebia_tomokunii
+                        |  +--| (100)
+                        |     +--Aeschnophlebia_viridis
+                     +--| (75)
+                     |  |  +--Aeschnophlebia_risi
+                     |  +--| (76)
+                     |     +--Aeschnophlebia_taiwana
+                  +--| (97)
+                  |  |  +--Aeschnophlebia_ishigakiana
+                  |  +--| (93)
+                  |     +--Indaeschna_grubaueri
+               +--| (94)
+               |  |           +--Austroaeschna_atrata
+               |  |        +--| (100)
+               |  |        |  +--Austroaeschna_obscura
+               |  |     +--| (99)
+               |  |     |  |  +--Austroaeschna_pinheyi
+               |  |     |  +--| (100)
+               |  |     |     +--Austroaeschna_pulchra
+               |  |  +--| (100)
+               |  |  |  +--Austroaeschna_multipunctata
+               |  +--| (98)
+               |     |     +--Caliaeschna_microstigma
+               |     |  +--| (100)
+               |     |  |  +--Periaeschna_magdalena
+               |     +--| (100)
+               |        +--Cephalaeschna_risi
+            +--| (57)
+            |  |        +--Boyeria_karubei
+            |  |     +--| (93)
+            |  |     |  +--Boyeria_maclachlani
+            |  |  +--| (86)
+            |  |  |  |  +--Boyeria_cretensis
+            |  |  |  +--| (98)
+            |  |  |     |     +**Boyeria_grafiana
+            |  |  |     |  +--| (100)
+            |  |  |     |  |  +**Boyeria_vinosa
+            |  |  |     +--| (92)
+            |  |  |        +--Boyeria_irene
+            |  +--| (92)
+            |     +--Neuraeschna_harpya
+         +--| (84)
+         |  |                          +--Aeshna_affinis
+         |  |                       +--| (93)
+         |  |                       |  |  +--Aeshna_mixta
+         |  |                       |  +--| (98)
+         |  |                       |     +--Aeshna_soneharai
+         |  |                    +--| (58)
+         |  |                    |  |              +--Aeshna_caerulea
+         |  |                    |  |           +--| (100)
+         |  |                    |  |           |  +--Aeshna_septentrionalis
+         |  |                    |  |        +--| (100)
+         |  |                    |  |        |  +--Aeshna_sitchensis
+         |  |                    |  |     +--| (55)
+         |  |                    |  |     |  |        +--Aeshna_crenata
+         |  |                    |  |     |  |     +--| (22)
+         |  |                    |  |     |  |     |  |        +--Aeshna_grandis
+         |  |                    |  |     |  |     |  |     +**| (11)
+         |  |                    |  |     |  |     |  |     |  +--Adversaeschna_brevistyla
+         |  |                    |  |     |  |     |  |  +--| (17)
+         |  |                    |  |     |  |     |  |  |  +--Aeshna_viridis
+         |  |                    |  |     |  |     |  +--| (22)
+         |  |                    |  |     |  |     |     +--Aeshna_serrata
+         |  |                    |  |     |  |  +--| (51)
+         |  |                    |  |     |  |  |  |        +--Aeshna_canadensis
+         |  |                    |  |     |  |  |  |     +--| (99)
+         |  |                    |  |     |  |  |  |     |  +--Aeshna_verticalis
+         |  |                    |  |     |  |  |  |  +--| (93)
+         |  |                    |  |     |  |  |  |  |  +--Aeshna_clepsydra
+         |  |                    |  |     |  |  |  +--| (47)
+         |  |                    |  |     |  |  |     |  +--Aeshna_eremita
+         |  |                    |  |     |  |  |     +--| (84)
+         |  |                    |  |     |  |  |        +--Aeshna_interrupta
+         |  |                    |  |     |  +--| (64)
+         |  |                    |  |     |     +--Aeshna_tuberculifera
+         |  |                    |  |  +--| (48)
+         |  |                    |  |  |  |     +--Aeshna_juncea
+         |  |                    |  |  |  |  +--| (100)
+         |  |                    |  |  |  |  |  +--Aeshna_subarctica
+         |  |                    |  |  |  +--| (80)
+         |  |                    |  |  |     +--Basiaeschna_janata
+         |  |                    |  +--| (28)
+         |  |                    |     |     +--Aeshna_cyanea
+         |  |                    |     |  +--| (85)
+         |  |                    |     |  |  |        +--Aeshna_constricta
+         |  |                    |     |  |  |     +--| (100)
+         |  |                    |     |  |  |     |  +--Aeshna_palmata
+         |  |                    |     |  |  |  +--| (100)
+         |  |                    |     |  |  |  |  |  +--Aeshna_persephone
+         |  |                    |     |  |  |  |  +--| (100)
+         |  |                    |     |  |  |  |     +--Aeshna_walkeri
+         |  |                    |     |  |  +--| (100)
+         |  |                    |     |  |     +--Aeshna_umbrosa
+         |  |                    |     +--| (84)
+         |  |                    |        |     +--Aeshna_petalura
+         |  |                    |        |  +--| (99)
+         |  |                    |        |  |  +--Aeshna_vercanica
+         |  |                    |        +--| (84)
+         |  |                    |           +--Pinheyschna_yemenensis
+         |  |                 +--| (58)
+         |  |                 |  |        +--Anaciaeschna_jaspidea
+         |  |                 |  |     +--| (100)
+         |  |                 |  |     |  +--Anaciaeschna_martini
+         |  |                 |  |  +--| (94)
+         |  |                 |  |  |  +--Anaciaeschna_triangulifera
+         |  |                 |  +--| (91)
+         |  |                 |     +--Andaeschna_occidentalis
+         |  |              +--| (54)
+         |  |              |  |        +--Rhionaeschna_multicolor
+         |  |              |  |     +--| (98)
+         |  |              |  |     |  +--Rhionaeschna_californica
+         |  |              |  |  +--| (91)
+         |  |              |  |  |  |           +--Rhionaeschna_absoluta
+         |  |              |  |  |  |        +--| (98)
+         |  |              |  |  |  |        |  +--Rhionaeschna_diffinis
+         |  |              |  |  |  |     +--| (99)
+         |  |              |  |  |  |     |  +--Rhionaeschna_bonariensis
+         |  |              |  |  |  |  +**| (49)
+         |  |              |  |  |  |  |  +--Rhionaeschna_cornigera
+         |  |              |  |  |  +--| (86)
+         |  |              |  |  |     |     +--Rhionaeschna_elsia
+         |  |              |  |  |     |  +--| (99)
+         |  |              |  |  |     |  |  +--Rhionaeschna_galapagoensis
+         |  |              |  |  |     +--| (66)
+         |  |              |  |  |        +--Rhionaeschna_marchali
+         |  |              |  +--| (78)
+         |  |              |     +--Aeshna_williamsoniana
+         |  |           +--| (50)
+         |  |           |  |                    +--Gynacantha_japonica
+         |  |           |  |                 +--| (99)
+         |  |           |  |                 |  +--Gynacantha_ryukyuensis
+         |  |           |  |              +--| (100)
+         |  |           |  |              |  |  +--Gynacantha_demeter
+         |  |           |  |              |  +--| (100)
+         |  |           |  |              |     +--Gynacantha_dohrni
+         |  |           |  |           +--| (82)
+         |  |           |  |           |  |     +--Gynacantha_bayadera
+         |  |           |  |           |  |  +--| (100)
+         |  |           |  |           |  |  |  +--Gynacantha_millardi
+         |  |           |  |           |  +--| (100)
+         |  |           |  |           |     |  +**Gynacantha_dravida
+         |  |           |  |           |     +--| (100)
+         |  |           |  |           |        +--Gynacantha_subinterrupta
+         |  |           |  |        +--| (97)
+         |  |           |  |        |  |  +--Gynacantha_khasiaca
+         |  |           |  |        |  +--| (77)
+         |  |           |  |        |     +--Gynacantha_saltatrix
+         |  |           |  |     +--| (40)
+         |  |           |  |     |  |              +--Gynacantha_africana
+         |  |           |  |     |  |           +--| (100)
+         |  |           |  |     |  |           |  |  +--Gynacantha_vesiculata
+         |  |           |  |     |  |           |  +--| (99)
+         |  |           |  |     |  |           |     +--Gynacantha_villosa
+         |  |           |  |     |  |        +--| (88)
+         |  |           |  |     |  |        |  |  +--Gynacantha_congolica
+         |  |           |  |     |  |        |  +--| (100)
+         |  |           |  |     |  |        |     +--Gynacantha_manderica
+         |  |           |  |     |  |     +--| (95)
+         |  |           |  |     |  |     |  |  +--Gynacantha_pupillata
+         |  |           |  |     |  |     |  +--| (88)
+         |  |           |  |     |  |     |     +--Gynacantha_usambarica
+         |  |           |  |     |  |  +**| (57)
+         |  |           |  |     |  |  |  +--Gynacantha_nigeriensis
+         |  |           |  |     |  +--| (53)
+         |  |           |  |     |     |     +--Gynacantha_bispina
+         |  |           |  |     |     |  +--| (71)
+         |  |           |  |     |     |  |  +--Gynacantha_membranalis
+         |  |           |  |     |     +--| (63)
+         |  |           |  |     |        +--Gynacantha_bullata
+         |  |           |  |  +--| (59)
+         |  |           |  |  |  +--Heliaeschna_crassa
+         |  |           |  +--| (76)
+         |  |           |     |     +--Agyrtacantha_tumidula
+         |  |           |     |  +--| (94)
+         |  |           |     |  |  +--Triacanthagyna_septima
+         |  |           |     +--| (29)
+         |  |           |        |  +--Anax_papuensis
+         |  |           |        +--| (91)
+         |  |           |           +--Austrogynacantha_heterogena
+         |  |        +--| (50)
+         |  |        |  |     +--Anax_ephippiger
+         |  |        |  |  +--| (100)
+         |  |        |  |  |  +**Anax_indicus
+         |  |        |  +--| (97)
+         |  |        |     |                          +--Anax_guttatus
+         |  |        |     |                       +--| (98)
+         |  |        |     |                       |  |  +--Anax_panybeus
+         |  |        |     |                       |  +--| (99)
+         |  |        |     |                       |     +--Anax_piraticus
+         |  |        |     |                    +--| (94)
+         |  |        |     |                    |  |        +--Anax_imperator
+         |  |        |     |                    |  |     +--| (100)
+         |  |        |     |                    |  |     |  +--Anax_parthenope
+         |  |        |     |                    |  |  +--| (100)
+         |  |        |     |                    |  |  |  +--Anax_nigrofasciatus
+         |  |        |     |                    |  +--| (98)
+         |  |        |     |                    |     +--Anax_junius
+         |  |        |     |                 +--| (95)
+         |  |        |     |                 |  +--Anax_immaculifrons
+         |  |        |     |              +--| (89)
+         |  |        |     |              |  |  +--Anax_strenuus
+         |  |        |     |              |  +**| (93)
+         |  |        |     |              |     +--Anax_tumorifer
+         |  |        |     |           +--| (93)
+         |  |        |     |           |  |     +--Anax_gibbosulus
+         |  |        |     |           |  |  +**| (92)
+         |  |        |     |           |  |  |  +--Anax_georgius
+         |  |        |     |           |  +--| (100)
+         |  |        |     |           |     +--Anax_tristis
+         |  |        |     |        +--| (96)
+         |  |        |     |        |  +--Anax_walsinghami
+         |  |        |     |     +**| (36)
+         |  |        |     |     |  |     +--Anax_congoliath
+         |  |        |     |     |  |  +--| (100)
+         |  |        |     |     |  |  |  +--Anax_gladiator
+         |  |        |     |     |  +--| (65)
+         |  |        |     |     |     |  +--Anax_rutherfordi
+         |  |        |     |     |     +--| (64)
+         |  |        |     |     |        +--Anax_speratus
+         |  |        |     |  +--| (52)
+         |  |        |     |  |  |  +--Anax_concolor
+         |  |        |     |  |  +--| (100)
+         |  |        |     |  |     +--Anax_longipes
+         |  |        |     +--| (63)
+         |  |        |        +--Anax_amazili
+         |  |     +--| (46)
+         |  |     |  |  +--Isoaeschna_isoceles
+         |  |     |  +--| (52)
+         |  |     |     +--Oplonaeschna_armata
+         |  |  +--| (64)
+         |  |  |  +--Staurophlebia_reticulata
+         |  +--| (56)
+         |     |              +--Brachytron_longistigma
+         |     |           +--| (92)
+         |     |           |  +--Brachytron_pratense
+         |     |        +--| (93)
+         |     |        |  +--Nasiaeschna_pentacantha
+         |     |     +--| (76)
+         |     |     |  +--Epiaeschna_heros
+         |     |  +--| (100)
+         |     |  |  |  +--Tetracanthagyna_plagiata
+         |     |  |  +--| (100)
+         |     |  |     +--Tetracanthagyna_waterhousei
+         |     +--| (49)
+         |        |     +--Coryphaeschna_adnexa
+         |        |  +--| (100)
+         |        |  |  +--Coryphaeschna_perrensi
+         |        +--| (84)
+         |           +--Remartinia_luteipennis
+      +--| (97)
+      |  |  +--Gynacantha_interioris
+      |  +--| (100)
+      |     +**Gynacantha_litoralis
+   +--| (94)
+   |  |        +--Sarasaeschna_kunigamiensis
+   |  |     +--| (99)
+   |  |     |  +--Sarasaeschna_pryeri
+   |  |  +--| (98)
+   |  |  |  +--Sarasaeschna_lieni
+   |  +--| (98)
+   |     +--Sarasaeschna_tsaopiensis
++--| (82)
+|  +--Phyllopetalia_apollo
+|
+|  +--Tanypteryx_pryeri
++--| (89)
+|  |  +**Davidius_lunatus
+|  +--| (89)
+|     +-------------------------------------------------------Gynacantha_bainbriggei
+|
++--Cordulegaster_boltonii
+
+Tree in newick format:
+
+(((((((((((((Aeschnophlebia_asahinai:0.0076930511,Aeschnophlebia_tamdaoensis:0.0045962169)100:0.0013043486,Aeschnophlebia_cucphuongensis:0.0222849105)99:0.0031489007,Aeschnophlebia_celia:0.0064178416)100:0.0232319141,(Aeschnophlebia_tomokunii:0.0056271044,Aeschnophlebia_viridis:0.0019266613)100:0.0168863165)75:0.0040735255,(Aeschnophlebia_risi:0.0308477704,Aeschnophlebia_taiwana:0.0438721506)76:0.0051628208)75:0.0063885384,(Aeschnophlebia_ishigakiana:0.0336258566,Indaeschna_grubaueri:0.1729777394)93:0.0188881155)97:0.0539209714,((((Austroaeschna_atrata:0.0605494188,Austroaeschna_obscura:0.0551424941)100:0.0102931900,(Austroaeschna_pinheyi:0.0612760011,Austroaeschna_pulchra:0.0783218573)100:0.0237044732)99:0.0175043832,Austroaeschna_multipunctata:0.0923979346)100:0.0589563275,((Caliaeschna_microstigma:0.0598741534,Periaeschna_magdalena:0.0479625521)100:0.0296281466,Cephalaeschna_risi:0.0748480133)100:0.0163324948)98:0.0428483829)94:0.0263127977,(((Boyeria_karubei:0.0202486947,Boyeria_maclachlani:0.0278256609)93:0.0378364920,(Boyeria_cretensis:0.0097288830,((Boyeria_grafiana:0.0000024936,Boyeria_vinosa:0.0000023008)100:0.1110997827,Boyeria_irene:0.0082923177)92:0.0063158077)98:0.0237201824)86:0.0164391083,Neuraeschna_harpya:0.0639572438)92:0.0430213216)57:0.0159347603,(((((((((Aeshna_affinis:0.0850599777,(Aeshna_mixta:0.0078951373,Aeshna_soneharai:0.0257689103)98:0.0191433495)93:0.0132338824,(((((Aeshna_caerulea:0.0011195802,Aeshna_septentrionalis:0.0030928499)100:0.0062068454,Aeshna_sitchensis:0.0058550121)100:0.0410724575,(((Aeshna_crenata:0.0087464385,(((Aeshna_grandis:0.0048929595,Adversaeschna_brevistyla:0.2398616829)11:0.0001339018,Aeshna_viridis:0.0073234216)17:0.0019420038,Aeshna_serrata:0.0052953796)22:0.0037652330)22:0.0008369535,(((Aeshna_canadensis:0.0075943068,Aeshna_verticalis:0.0061628336)99:0.0029039048,Aeshna_clepsydra:0.0098614802)93:0.0024970597,(Aeshna_eremita:0.0043610168,Aeshna_interrupta:0.0110471474)84:0.0061741248)47:0.0025971212)51:0.0036857964,Aeshna_tuberculifera:0.0316973225)64:0.0141799223)55:0.0075808226,((Aeshna_juncea:0.0065536435,Aeshna_subarctica:0.0045163634)100:0.0126918473,Basiaeschna_janata:0.0441784488)80:0.0021013739)48:0.0087906834,((Aeshna_cyanea:0.0182798971,(((Aeshna_constricta:0.0050044801,Aeshna_palmata:0.0003468545)100:0.0111170154,(Aeshna_persephone:0.0020405956,Aeshna_walkeri:0.0024254105)100:0.0095046526)100:0.0022696356,Aeshna_umbrosa:0.0143338471)100:0.0137057912)85:0.0025052566,((Aeshna_petalura:0.0321093723,Aeshna_vercanica:0.0107261988)99:0.0036680793,Pinheyschna_yemenensis:0.1270937237)84:0.0165058004)84:0.0110950441)28:0.0058027108)58:0.0205669782,(((Anaciaeschna_jaspidea:0.0532995839,Anaciaeschna_martini:0.0432506755)100:0.0208422829,Anaciaeschna_triangulifera:0.0286208123)94:0.0215319242,Andaeschna_occidentalis:0.0655937923)91:0.0523485761)58:0.0155993525,(((Rhionaeschna_multicolor:0.0228439949,Rhionaeschna_californica:0.0114560464)98:0.0115534193,((((Rhionaeschna_absoluta:0.0104042551,Rhionaeschna_diffinis:0.0204116084)98:0.0122879900,Rhionaeschna_bonariensis:0.0041815850)99:0.0226093790,Rhionaeschna_cornigera:0.0506587867)49:0.0000021061,((Rhionaeschna_elsia:0.0098156492,Rhionaeschna_galapagoensis:0.0010755512)99:0.0230812432,Rhionaeschna_marchali:0.0139409622)66:0.0007386917)86:0.0106167817)91:0.0220565546,Aeshna_williamsoniana:0.1128582462)78:0.0200870129)54:0.0182412752,(((((((Gynacantha_japonica:0.0205732598,Gynacantha_ryukyuensis:0.0206087999)99:0.0064037759,(Gynacantha_demeter:0.0173449676,Gynacantha_dohrni:0.0076050512)100:0.0212213709)100:0.0163272406,((Gynacantha_bayadera:0.0061531917,Gynacantha_millardi:0.0226643233)100:0.0235603440,(Gynacantha_dravida:0.0000029079,Gynacantha_subinterrupta:0.0029389245)100:0.0270279710)100:0.0137100321)82:0.0198916564,(Gynacantha_khasiaca:0.0973625772,Gynacantha_saltatrix:0.0486823421)77:0.0056114996)97:0.0372284437,(((((Gynacantha_africana:0.0484243468,(Gynacantha_vesiculata:0.0350079753,Gynacantha_villosa:0.0415890685)99:0.0110271095)100:0.0695060844,(Gynacantha_congolica:0.0042534094,Gynacantha_manderica:0.0089284861)100:0.0795164018)88:0.0051076116,(Gynacantha_pupillata:0.0294008266,Gynacantha_usambarica:0.0333739179)88:0.0119402040)95:0.0201308698,Gynacantha_nigeriensis:0.0660711899)57:0.0000638446,((Gynacantha_bispina:0.0458375058,Gynacantha_membranalis:0.0960883618)71:0.0069293418,Gynacantha_bullata:0.0701955817)63:0.0075943031)53:0.0088347625)40:0.0026586858,Heliaeschna_crassa:0.1335181314)59:0.0171246134,((Agyrtacantha_tumidula:0.0890707990,Triacanthagyna_septima:0.1033437077)94:0.0171041237,(Anax_papuensis:0.0723061238,Austrogynacantha_heterogena:0.0847832879)91:0.0271689802)29:0.0068913043)76:0.0638116190)50:0.0178115070,((Anax_ephippiger:0.0055200849,Anax_indicus:0.0000023200)100:0.1547258387,(((((((((Anax_guttatus:0.0090420994,(Anax_panybeus:0.0052382605,Anax_piraticus:0.0066637852)99:0.0049153388)98:0.0129879500,(((Anax_imperator:0.0025911009,Anax_parthenope:0.0044231530)100:0.0028894969,Anax_nigrofasciatus:0.0094991314)100:0.0126863808,Anax_junius:0.0138220071)98:0.0009812677)94:0.0030157049,Anax_immaculifrons:0.0434180106)95:0.0196433384,(Anax_strenuus:0.0083613399,Anax_tumorifer:0.0019467064)93:0.0000021829)89:0.0012788948,((Anax_gibbosulus:0.0055601177,Anax_georgius:0.0041832305)92:0.0000024280,Anax_tristis:0.0078728829)100:0.0141626617)93:0.0024937565,Anax_walsinghami:0.0103358949)96:0.0104995640,((Anax_congoliath:0.0083305523,Anax_gladiator:0.0141126977)100:0.0142762407,(Anax_rutherfordi:0.0224908047,Anax_speratus:0.0064882910)64:0.0132097032)65:0.0118108827)36:0.0000029823,(Anax_concolor:0.0021084247,Anax_longipes:0.0105708785)100:0.0466782111)52:0.0129066398,Anax_amazili:0.0800996416)63:0.0224969061)97:0.0531359264)50:0.0135542547,(Isoaeschna_isoceles:0.1013950094,Oplonaeschna_armata:0.0583674722)52:0.0063251510)46:0.0193018948,Staurophlebia_reticulata:0.0861947445)64:0.0100886232,(((((Brachytron_longistigma:0.0623099311,Brachytron_pratense:0.0369237463)92:0.0095648364,Nasiaeschna_pentacantha:0.0391314030)93:0.0111588542,Epiaeschna_heros:0.0747006206)76:0.0226950960,(Tetracanthagyna_plagiata:0.0384363551,Tetracanthagyna_waterhousei:0.0314115599)100:0.1598791620)100:0.0259076092,((Coryphaeschna_adnexa:0.0640885937,Coryphaeschna_perrensi:0.0777319346)100:0.0435025495,Remartinia_luteipennis:0.0863793616)84:0.0168962468)49:0.0251323213)56:0.0446769780)84:0.0312576154,(Gynacantha_interioris:0.0017493646,Gynacantha_litoralis:0.0000028124)100:0.0917723318)97:0.0437919890,(((Sarasaeschna_kunigamiensis:0.0219927144,Sarasaeschna_pryeri:0.0367687081)99:0.0352633735,Sarasaeschna_lieni:0.0767552774)98:0.0339169974,Sarasaeschna_tsaopiensis:0.0476806285)98:0.1495090907)94:0.0901156218,Phyllopetalia_apollo:0.1382208103)82:0.0377484627,(Tanypteryx_pryeri:0.4491645469,(Davidius_lunatus:0.0000025870,Gynacantha_bainbriggei:10.0781051000)89:0.4335110434)89:0.1184571229,Cordulegaster_boltonii:0.2247049731);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -40917.549761
+Robinson-Foulds distance between ML tree and consensus tree: 12
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                    +--Aeschnophlebia_asahinai
+                                 +--| (100)
+                                 |  +--Aeschnophlebia_tamdaoensis
+                              +--| (99)
+                              |  +--Aeschnophlebia_cucphuongensis
+                           +--| (100)
+                           |  +--Aeschnophlebia_celia
+                        +--| (75)
+                        |  |  +--Aeschnophlebia_tomokunii
+                        |  +--| (100)
+                        |     +--Aeschnophlebia_viridis
+                     +--| (75)
+                     |  |  +--Aeschnophlebia_risi
+                     |  +--| (76)
+                     |     +--Aeschnophlebia_taiwana
+                  +--| (97)
+                  |  |  +--Aeschnophlebia_ishigakiana
+                  |  +--| (93)
+                  |     +--Indaeschna_grubaueri
+               +--| (94)
+               |  |           +--Austroaeschna_atrata
+               |  |        +--| (100)
+               |  |        |  +--Austroaeschna_obscura
+               |  |     +--| (99)
+               |  |     |  |  +--Austroaeschna_pinheyi
+               |  |     |  +--| (100)
+               |  |     |     +--Austroaeschna_pulchra
+               |  |  +--| (100)
+               |  |  |  +--Austroaeschna_multipunctata
+               |  +--| (98)
+               |     |     +--Caliaeschna_microstigma
+               |     |  +--| (100)
+               |     |  |  +--Periaeschna_magdalena
+               |     +--| (100)
+               |        +--Cephalaeschna_risi
+            +--| (57)
+            |  |        +--Boyeria_karubei
+            |  |     +--| (93)
+            |  |     |  +--Boyeria_maclachlani
+            |  |  +--| (86)
+            |  |  |  |  +--Boyeria_cretensis
+            |  |  |  +--| (98)
+            |  |  |     |     +--Boyeria_grafiana
+            |  |  |     |  +--| (100)
+            |  |  |     |  |  +--Boyeria_vinosa
+            |  |  |     +--| (92)
+            |  |  |        +--Boyeria_irene
+            |  +--| (92)
+            |     +--Neuraeschna_harpya
+         +--| (84)
+         |  |                             +--Aeshna_affinis
+         |  |                          +--| (93)
+         |  |                          |  |  +--Aeshna_mixta
+         |  |                          |  +--| (98)
+         |  |                          |     +--Aeshna_soneharai
+         |  |                       +--| (38)
+         |  |                       |  |     +--Aeshna_cyanea
+         |  |                       |  |  +--| (85)
+         |  |                       |  |  |  |        +--Aeshna_constricta
+         |  |                       |  |  |  |     +--| (100)
+         |  |                       |  |  |  |     |  +--Aeshna_palmata
+         |  |                       |  |  |  |  +--| (100)
+         |  |                       |  |  |  |  |  |  +--Aeshna_persephone
+         |  |                       |  |  |  |  |  +--| (100)
+         |  |                       |  |  |  |  |     +--Aeshna_walkeri
+         |  |                       |  |  |  +--| (100)
+         |  |                       |  |  |     +--Aeshna_umbrosa
+         |  |                       |  +--| (84)
+         |  |                       |     |     +--Aeshna_petalura
+         |  |                       |     |  +--| (99)
+         |  |                       |     |  |  +--Aeshna_vercanica
+         |  |                       |     +--| (84)
+         |  |                       |        +--Pinheyschna_yemenensis
+         |  |                    +--| (58)
+         |  |                    |  |           +--Aeshna_caerulea
+         |  |                    |  |        +--| (100)
+         |  |                    |  |        |  +--Aeshna_septentrionalis
+         |  |                    |  |     +--| (100)
+         |  |                    |  |     |  +--Aeshna_sitchensis
+         |  |                    |  |  +--| (55)
+         |  |                    |  |  |  |        +--Aeshna_crenata
+         |  |                    |  |  |  |     +--| (75)
+         |  |                    |  |  |  |     |  |     +--Aeshna_grandis
+         |  |                    |  |  |  |     |  |  +--| (85)
+         |  |                    |  |  |  |     |  |  |  +--Aeshna_viridis
+         |  |                    |  |  |  |     |  +--| (82)
+         |  |                    |  |  |  |     |     +--Aeshna_serrata
+         |  |                    |  |  |  |  +--| (51)
+         |  |                    |  |  |  |  |  |  +--Adversaeschna_brevistyla
+         |  |                    |  |  |  |  |  +--| (32)
+         |  |                    |  |  |  |  |     |        +--Aeshna_canadensis
+         |  |                    |  |  |  |  |     |     +--| (99)
+         |  |                    |  |  |  |  |     |     |  +--Aeshna_verticalis
+         |  |                    |  |  |  |  |     |  +--| (93)
+         |  |                    |  |  |  |  |     |  |  +--Aeshna_clepsydra
+         |  |                    |  |  |  |  |     +--| (47)
+         |  |                    |  |  |  |  |        |  +--Aeshna_eremita
+         |  |                    |  |  |  |  |        +--| (84)
+         |  |                    |  |  |  |  |           +--Aeshna_interrupta
+         |  |                    |  |  |  +--| (64)
+         |  |                    |  |  |     +--Aeshna_tuberculifera
+         |  |                    |  +--| (48)
+         |  |                    |     |     +--Aeshna_juncea
+         |  |                    |     |  +--| (100)
+         |  |                    |     |  |  +--Aeshna_subarctica
+         |  |                    |     +--| (80)
+         |  |                    |        +--Basiaeschna_janata
+         |  |                 +--| (58)
+         |  |                 |  |        +--Anaciaeschna_jaspidea
+         |  |                 |  |     +--| (100)
+         |  |                 |  |     |  +--Anaciaeschna_martini
+         |  |                 |  |  +--| (94)
+         |  |                 |  |  |  +--Anaciaeschna_triangulifera
+         |  |                 |  +--| (91)
+         |  |                 |     +--Andaeschna_occidentalis
+         |  |              +--| (54)
+         |  |              |  |        +--Rhionaeschna_multicolor
+         |  |              |  |     +--| (98)
+         |  |              |  |     |  +--Rhionaeschna_californica
+         |  |              |  |  +--| (91)
+         |  |              |  |  |  |           +--Rhionaeschna_absoluta
+         |  |              |  |  |  |        +--| (98)
+         |  |              |  |  |  |        |  +--Rhionaeschna_diffinis
+         |  |              |  |  |  |     +--| (99)
+         |  |              |  |  |  |     |  +--Rhionaeschna_bonariensis
+         |  |              |  |  |  |  +--| (49)
+         |  |              |  |  |  |  |  +--Rhionaeschna_cornigera
+         |  |              |  |  |  +--| (86)
+         |  |              |  |  |     |     +--Rhionaeschna_elsia
+         |  |              |  |  |     |  +--| (99)
+         |  |              |  |  |     |  |  +--Rhionaeschna_galapagoensis
+         |  |              |  |  |     +--| (66)
+         |  |              |  |  |        +--Rhionaeschna_marchali
+         |  |              |  +--| (78)
+         |  |              |     +--Aeshna_williamsoniana
+         |  |           +--| (50)
+         |  |           |  |                       +--Gynacantha_japonica
+         |  |           |  |                    +--| (99)
+         |  |           |  |                    |  +--Gynacantha_ryukyuensis
+         |  |           |  |                 +--| (100)
+         |  |           |  |                 |  |  +--Gynacantha_demeter
+         |  |           |  |                 |  +--| (100)
+         |  |           |  |                 |     +--Gynacantha_dohrni
+         |  |           |  |              +--| (82)
+         |  |           |  |              |  |     +--Gynacantha_bayadera
+         |  |           |  |              |  |  +--| (100)
+         |  |           |  |              |  |  |  +--Gynacantha_millardi
+         |  |           |  |              |  +--| (100)
+         |  |           |  |              |     |  +--Gynacantha_dravida
+         |  |           |  |              |     +--| (100)
+         |  |           |  |              |        +--Gynacantha_subinterrupta
+         |  |           |  |           +--| (97)
+         |  |           |  |           |  |  +--Gynacantha_khasiaca
+         |  |           |  |           |  +--| (77)
+         |  |           |  |           |     +--Gynacantha_saltatrix
+         |  |           |  |        +--| (40)
+         |  |           |  |        |  |              +--Gynacantha_africana
+         |  |           |  |        |  |           +--| (100)
+         |  |           |  |        |  |           |  |  +--Gynacantha_vesiculata
+         |  |           |  |        |  |           |  +--| (99)
+         |  |           |  |        |  |           |     +--Gynacantha_villosa
+         |  |           |  |        |  |        +--| (88)
+         |  |           |  |        |  |        |  |  +--Gynacantha_congolica
+         |  |           |  |        |  |        |  +--| (100)
+         |  |           |  |        |  |        |     +--Gynacantha_manderica
+         |  |           |  |        |  |     +--| (95)
+         |  |           |  |        |  |     |  |  +--Gynacantha_pupillata
+         |  |           |  |        |  |     |  +--| (88)
+         |  |           |  |        |  |     |     +--Gynacantha_usambarica
+         |  |           |  |        |  |  +--| (57)
+         |  |           |  |        |  |  |  +--Gynacantha_nigeriensis
+         |  |           |  |        |  +--| (53)
+         |  |           |  |        |     |     +--Gynacantha_bispina
+         |  |           |  |        |     |  +--| (71)
+         |  |           |  |        |     |  |  +--Gynacantha_membranalis
+         |  |           |  |        |     +--| (63)
+         |  |           |  |        |        +--Gynacantha_bullata
+         |  |           |  |     +--| (59)
+         |  |           |  |     |  +--Heliaeschna_crassa
+         |  |           |  |  +--| (31)
+         |  |           |  |  |  |  +--Anax_papuensis
+         |  |           |  |  |  +--| (91)
+         |  |           |  |  |     +--Austrogynacantha_heterogena
+         |  |           |  +--| (76)
+         |  |           |     |  +--Agyrtacantha_tumidula
+         |  |           |     +--| (94)
+         |  |           |        +--Triacanthagyna_septima
+         |  |        +--| (50)
+         |  |        |  |     +--Anax_ephippiger
+         |  |        |  |  +--| (100)
+         |  |        |  |  |  +--Anax_indicus
+         |  |        |  +--| (97)
+         |  |        |     |                          +--Anax_guttatus
+         |  |        |     |                       +--| (98)
+         |  |        |     |                       |  |  +--Anax_panybeus
+         |  |        |     |                       |  +--| (99)
+         |  |        |     |                       |     +--Anax_piraticus
+         |  |        |     |                    +--| (94)
+         |  |        |     |                    |  |        +--Anax_imperator
+         |  |        |     |                    |  |     +--| (100)
+         |  |        |     |                    |  |     |  +--Anax_parthenope
+         |  |        |     |                    |  |  +--| (100)
+         |  |        |     |                    |  |  |  +--Anax_nigrofasciatus
+         |  |        |     |                    |  +--| (98)
+         |  |        |     |                    |     +--Anax_junius
+         |  |        |     |                 +--| (95)
+         |  |        |     |                 |  +--Anax_immaculifrons
+         |  |        |     |              +--| (89)
+         |  |        |     |              |  |  +--Anax_strenuus
+         |  |        |     |              |  +--| (93)
+         |  |        |     |              |     +--Anax_tumorifer
+         |  |        |     |           +--| (93)
+         |  |        |     |           |  |     +--Anax_gibbosulus
+         |  |        |     |           |  |  +--| (92)
+         |  |        |     |           |  |  |  +--Anax_georgius
+         |  |        |     |           |  +--| (100)
+         |  |        |     |           |     +--Anax_tristis
+         |  |        |     |        +--| (96)
+         |  |        |     |        |  +--Anax_walsinghami
+         |  |        |     |     +--| (36)
+         |  |        |     |     |  |     +--Anax_congoliath
+         |  |        |     |     |  |  +--| (100)
+         |  |        |     |     |  |  |  +--Anax_gladiator
+         |  |        |     |     |  +--| (65)
+         |  |        |     |     |     |  +--Anax_rutherfordi
+         |  |        |     |     |     +--| (64)
+         |  |        |     |     |        +--Anax_speratus
+         |  |        |     |  +--| (52)
+         |  |        |     |  |  |  +--Anax_concolor
+         |  |        |     |  |  +--| (100)
+         |  |        |     |  |     +--Anax_longipes
+         |  |        |     +--| (63)
+         |  |        |        +--Anax_amazili
+         |  |     +--| (46)
+         |  |     |  |  +--Isoaeschna_isoceles
+         |  |     |  +--| (52)
+         |  |     |     +--Oplonaeschna_armata
+         |  |  +--| (64)
+         |  |  |  +--Staurophlebia_reticulata
+         |  +--| (56)
+         |     |              +--Brachytron_longistigma
+         |     |           +--| (92)
+         |     |           |  +--Brachytron_pratense
+         |     |        +--| (93)
+         |     |        |  +--Nasiaeschna_pentacantha
+         |     |     +--| (76)
+         |     |     |  +--Epiaeschna_heros
+         |     |  +--| (100)
+         |     |  |  |  +--Tetracanthagyna_plagiata
+         |     |  |  +--| (100)
+         |     |  |     +--Tetracanthagyna_waterhousei
+         |     +--| (49)
+         |        |     +--Coryphaeschna_adnexa
+         |        |  +--| (100)
+         |        |  |  +--Coryphaeschna_perrensi
+         |        +--| (84)
+         |           +--Remartinia_luteipennis
+      +--| (97)
+      |  |  +--Gynacantha_interioris
+      |  +--| (100)
+      |     +--Gynacantha_litoralis
+   +--| (94)
+   |  |        +--Sarasaeschna_kunigamiensis
+   |  |     +--| (99)
+   |  |     |  +--Sarasaeschna_pryeri
+   |  |  +--| (98)
+   |  |  |  +--Sarasaeschna_lieni
+   |  +--| (98)
+   |     +--Sarasaeschna_tsaopiensis
++--| (82)
+|  +--Phyllopetalia_apollo
+|
+|  +--Tanypteryx_pryeri
++--| (89)
+|  |  +--Davidius_lunatus
+|  +--| (89)
+|     +-------------------------------------------------------Gynacantha_bainbriggei
+|
++--Cordulegaster_boltonii
+
+
+Consensus tree in newick format: 
+
+(((((((((((((Aeschnophlebia_asahinai:0.0076242309,Aeschnophlebia_tamdaoensis:0.0045551001)100:0.0012916027,Aeschnophlebia_cucphuongensis:0.0220841064)99:0.0031202413,Aeschnophlebia_celia:0.0063597296)100:0.0230229421,(Aeschnophlebia_tomokunii:0.0055766870,Aeschnophlebia_viridis:0.0019096413)100:0.0167318169)75:0.0040324665,(Aeschnophlebia_risi:0.0305820604,Aeschnophlebia_taiwana:0.0434552853)76:0.0051201650)75:0.0063199559,(Aeschnophlebia_ishigakiana:0.0333377546,Indaeschna_grubaueri:0.1708862394)93:0.0187326835)97:0.0533732621,((((Austroaeschna_atrata:0.0598411262,Austroaeschna_obscura:0.0545346949)100:0.0102262106,(Austroaeschna_pinheyi:0.0605483870,Austroaeschna_pulchra:0.0774258739)100:0.0234235220)99:0.0172335557,Austroaeschna_multipunctata:0.0913479712)100:0.0581762769,((Caliaeschna_microstigma:0.0593223378,Periaeschna_magdalena:0.0475860212)100:0.0296964894,Cephalaeschna_risi:0.0737491716)100:0.0170954619)98:0.0413921866)94:0.0260240644,(((Boyeria_karubei:0.0200461100,Boyeria_maclachlani:0.0276408890)93:0.0377766092,(Boyeria_cretensis:0.0096538826,((Boyeria_grafiana:0.0000028202,Boyeria_vinosa:0.0000028202)100:0.1100470569,Boyeria_irene:0.0082177113)92:0.0062526878)98:0.0233067110)86:0.0198717735,Neuraeschna_harpya:0.0630080858)92:0.0385284440)57:0.0162832622,((((((((((Aeshna_affinis:0.0847842359,(Aeshna_mixta:0.0087688470,Aeshna_soneharai:0.0245411399)98:0.0178406332)93:0.0165966230,((Aeshna_cyanea:0.0182791080,(((Aeshna_constricta:0.0049579941,Aeshna_palmata:0.0003429542)100:0.0109919706,(Aeshna_persephone:0.0020180132,Aeshna_walkeri:0.0024101879)100:0.0094497135)100:0.0022310302,Aeshna_umbrosa:0.0142141932)100:0.0135134778)85:0.0028263313,((Aeshna_petalura:0.0315423441,Aeshna_vercanica:0.0109828343)99:0.0036512128,Pinheyschna_yemenensis:0.1252719308)84:0.0160972740)84:0.0085386632)38:0.0055833351,((((Aeshna_caerulea:0.0011097703,Aeshna_septentrionalis:0.0030684989)100:0.0061742217,Aeshna_sitchensis:0.0057816704)100:0.0409905344,(((Aeshna_crenata:0.0086668201,((Aeshna_grandis:0.0049628122,Aeshna_viridis:0.0072600298)85:0.0019207841,Aeshna_serrata:0.0052450035)82:0.0037166081)75:0.0008258945,(Adversaeschna_brevistyla:0.2343919973,(((Aeshna_canadensis:0.0075282996,Aeshna_verticalis:0.0061084301)99:0.0028770858,Aeshna_clepsydra:0.0097753151)93:0.0024752752,(Aeshna_eremita:0.0043266743,Aeshna_interrupta:0.0109517089)84:0.0061329924)47:0.0018890562)32:0.0006872434)51:0.0036833787,Aeshna_tuberculifera:0.0314277274)64:0.0140114955)55:0.0077376282,((Aeshna_juncea:0.0066198903,Aeshna_subarctica:0.0043583416)100:0.0128562050,Basiaeschna_janata:0.0434507757)80:0.0019856252)48:0.0063691537)58:0.0233541673,(((Anaciaeschna_jaspidea:0.0523261113,Anaciaeschna_martini:0.0432992101)100:0.0209294814,Anaciaeschna_triangulifera:0.0278364448)94:0.0201645425,Andaeschna_occidentalis:0.0667761328)91:0.0530851365)58:0.0153019560,(((Rhionaeschna_multicolor:0.0227658796,Rhionaeschna_californica:0.0111588007)98:0.0115818261,((((Rhionaeschna_absoluta:0.0103074520,Rhionaeschna_diffinis:0.0198920740)98:0.0121555369,Rhionaeschna_bonariensis:0.0041253209)99:0.0227665775,Rhionaeschna_cornigera:0.0499896732)49:0.0000288798,((Rhionaeschna_elsia:0.0097389413,Rhionaeschna_galapagoensis:0.0010386488)99:0.0228607714,Rhionaeschna_marchali:0.0137674587)66:0.0007211789)86:0.0106935179)91:0.0221405036,Aeshna_williamsoniana:0.1123355149)78:0.0195867572)54:0.0179425754,((((((((Gynacantha_japonica:0.0204009298,Gynacantha_ryukyuensis:0.0204005025)99:0.0063512763,(Gynacantha_demeter:0.0172734765,Gynacantha_dohrni:0.0075044453)100:0.0209522602)100:0.0160471078,((Gynacantha_bayadera:0.0061030898,Gynacantha_millardi:0.0224374242)100:0.0232939042,(Gynacantha_dravida:0.0000021476,Gynacantha_subinterrupta:0.0029102701)100:0.0268329002)100:0.0137668123)82:0.0177097501,(Gynacantha_khasiaca:0.0960494808,Gynacantha_saltatrix:0.0484978247)77:0.0058077595)97:0.0371542015,(((((Gynacantha_africana:0.0479541054,(Gynacantha_vesiculata:0.0345535576,Gynacantha_villosa:0.0413419234)99:0.0109164356)100:0.0688344218,(Gynacantha_congolica:0.0042041308,Gynacantha_manderica:0.0088450808)100:0.0785327742)88:0.0050346637,(Gynacantha_pupillata:0.0290096119,Gynacantha_usambarica:0.0331228502)88:0.0118530535)95:0.0200720276,Gynacantha_nigeriensis:0.0651768128)57:0.0003290286,((Gynacantha_bispina:0.0452199752,Gynacantha_membranalis:0.0954244598)71:0.0069514702,Gynacantha_bullata:0.0693509426)63:0.0074677801)53:0.0069065375)40:0.0054221701,Heliaeschna_crassa:0.1322849443)59:0.0176354737,(Anax_papuensis:0.0686928978,Austrogynacantha_heterogena:0.0880837851)91:0.0279773588)31:0.0108365003,(Agyrtacantha_tumidula:0.0889535465,Triacanthagyna_septima:0.1017204052)94:0.0174515095)76:0.0540263192)50:0.0175694802,((Anax_ephippiger:0.0054617606,Anax_indicus:0.0000028247)100:0.1523389483,(((((((((Anax_guttatus:0.0089633895,(Anax_panybeus:0.0051927614,Anax_piraticus:0.0066050449)99:0.0048725348)98:0.0128799521,(((Anax_imperator:0.0025653310,Anax_parthenope:0.0043940619)100:0.0028593897,Anax_nigrofasciatus:0.0094216555)100:0.0125976592,Anax_junius:0.0136875538)98:0.0009713924)94:0.0029723615,Anax_immaculifrons:0.0430387587)95:0.0196072307,(Anax_strenuus:0.0082830941,Anax_tumorifer:0.0019297298)93:0.0000028740)89:0.0012786747,((Anax_gibbosulus:0.0055103502,Anax_georgius:0.0041491834)92:0.0000023330,Anax_tristis:0.0078163641)100:0.0140550734)93:0.0024951195,Anax_walsinghami:0.0102486386)96:0.0105814339,((Anax_congoliath:0.0082578125,Anax_gladiator:0.0139844610)100:0.0141755317,(Anax_rutherfordi:0.0222819873,Anax_speratus:0.0064186479)64:0.0130619024)65:0.0114848028)36:0.0000021637,(Anax_concolor:0.0020913206,Anax_longipes:0.0104657962)100:0.0461987520)52:0.0129355230,Anax_amazili:0.0793768267)63:0.0224907673)97:0.0526488552)50:0.0129619739,(Isoaeschna_isoceles:0.0999194442,Oplonaeschna_armata:0.0571744273)52:0.0065408316)46:0.0183312237,Staurophlebia_reticulata:0.0849359101)64:0.0111492782,(((((Brachytron_longistigma:0.0617809145,Brachytron_pratense:0.0365900550)92:0.0094507201,Nasiaeschna_pentacantha:0.0388094054)93:0.0111982713,Epiaeschna_heros:0.0737557678)76:0.0223536004,(Tetracanthagyna_plagiata:0.0380268689,Tetracanthagyna_waterhousei:0.0311998775)100:0.1584661479)100:0.0259118087,((Coryphaeschna_adnexa:0.0636553248,Coryphaeschna_perrensi:0.0765526735)100:0.0431895002,Remartinia_luteipennis:0.0852802577)84:0.0165021962)49:0.0243071103)56:0.0440441944)84:0.0313870838,(Gynacantha_interioris:0.0017322133,Gynacantha_litoralis:0.0000028202)100:0.0910252826)97:0.0431604245,(((Sarasaeschna_kunigamiensis:0.0217854742,Sarasaeschna_pryeri:0.0364098538)99:0.0349032123,Sarasaeschna_lieni:0.0760832980)98:0.0334399296,Sarasaeschna_tsaopiensis:0.0474378617)98:0.1476663314)94:0.0893783177,Phyllopetalia_apollo:0.1364376584)82:0.0374969685,(Tanypteryx_pryeri:0.4455965170,(Davidius_lunatus:0.0000021429,Gynacantha_bainbriggei:9.9999981239)89:0.4301189500)89:0.1180022917,Cordulegaster_boltonii:0.2228845173);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 17:34:48 2026
+Total CPU time used: 1356.86696 seconds (0h:22m:36s)
+Total wall-clock time used: 1383.218161 seconds (0h:23m:3s)
+

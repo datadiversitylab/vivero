@@ -1,0 +1,448 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 73 taxa with 5 partitions and 6437 total sites (45.2497% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	33	445	184	54	301	301	16S.fasta
+   2	DNA	28	3560	532	205	3086	3086	28S.fasta
+   3	DNA	70	1462	551	385	955	955	COI.fasta
+   4	DNA	38	633	197	105	446	446	EF1A.fasta
+   5	DNA	49	337	266	232	73	73	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM2u+F+R2:16S.fasta,GTR+F+I+G4:28S.fasta,GTR+F+I+G4:COI.fasta,GTR+I+G4:EF1A.fasta,TIM2+F+I+G4:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM2u+F+R2        -2166.799    4349.598 + 3.03e-314    4349.928 + 3.23e-314    4382.383 + 1.48e-323
+   2  GTR+F+I+G4        -9348.159   18718.319 + 3.03e-314   18718.393 + 3.23e-314   18786.271 + 1.48e-323
+   3  GTR+F+I+G4       -10845.179   21712.359 + 3.03e-314   21712.541 + 3.23e-314   21770.522 + 1.48e-323
+   4  GTR+I+G4          -2914.354    5844.708 + 3.03e-314    5844.939 + 3.23e-314    5880.312 + 1.48e-323
+   5  TIM2+F+I+G4       -6234.393   12486.785 + 3.03e-314   12487.336 + 3.23e-314   12521.166 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM2u+F+R2     0.4352  TPM2u{2.63039,5.6335}+F{0.298041,0.155576,0.207825,0.338558}+R2{0.902421,0.381023,0.0975793,6.72435}
+   2  GTR+F+I+G4     0.1648  GTR{0.833523,2.32053,1.79791,0.473182,4.78366}+F{0.217315,0.264127,0.320195,0.198364}+I{0.590516}+G4{0.593522}
+   3  GTR+F+I+G4     2.6196  GTR{5.69836,27.3201,12.8366,1.74254,100}+F{0.30727,0.17891,0.171031,0.342789}+I{0.571951}+G4{0.910385}
+   4  GTR+F+I+G4     0.5271  GTR{0.999435,1.97599,2.19581,0.478808,4.52281}+F{0.270806,0.231244,0.240931,0.257019}+I{0.456133}+G4{0.809881}
+   5  TIM2+F+I+G4    4.4306  TIM2{1.53831,1.99999,1.33631}+F{0.208615,0.288168,0.286806,0.216411}+I{0.199672}+G4{1.72382}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -31476.4119 (s.e. 613.9330)
+Unconstrained log-likelihood (without tree): -30202.1471
+Number of free parameters (#branches + #model parameters): 192
+Akaike information criterion (AIC) score: 63336.8239
+Corrected Akaike information criterion (AICc) score: 63348.6932
+Bayesian information criterion (BIC) score: 64636.6289
+
+Marginal log-likelihood of the tree: -37270.7873
+Marginal Akaike information criterion (mAIC) score: 74925.5747
+
+Total tree length (sum of branch lengths): 2.5679
+Sum of internal branch lengths: 0.6019 (23.4375% of tree length)
+
+WARNING: 3 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Anotogaster_sieboldii' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                             +------------------------------------Antipodochlora_braueri
+                          +--| (28)
+                          |  |  +---Cordulia_shurtleffii
+                          |  +**| (26)
+                          |     +--------------------Neurocordulia_xanthosoma
+                       +--| (36)
+                       |  +-------Dorocordulia_libera
+                    +--| (38)
+                    |  |               +----Hemicordulia_australiae
+                    |  |            +--| (97)
+                    |  |            |  |        +--Hemicordulia_mindana
+                    |  |            |  |     +--| (99)
+                    |  |            |  |     |  +--Hemicordulia_okinawensis
+                    |  |            |  |  +--| (99)
+                    |  |            |  |  |  |  +--Hemicordulia_tenera
+                    |  |            |  |  |  +--| (73)
+                    |  |            |  |  |     +--Hemicordulia_asiatica
+                    |  |            |  +--| (99)
+                    |  |            |     +--Hemicordulia_ogasawarensis
+                    |  |       +----| (100)
+                    |  |       |    +--Hemicordulia_tau
+                    |  |  +----| (98)
+                    |  |  |    +-----------------Hemicordulia_irregularis
+                    |  +--| (51)
+                    |     +-----------Rialla_villosa
+                 +--| (74)
+                 |  |     +--------Cordulia_aenea
+                 |  |  +--| (85)
+                 |  |  |  |                   +--Somatochlora_alpestris
+                 |  |  |  |                +--| (91)
+                 |  |  |  |                |  +**Somatochlora_sahlbergi
+                 |  |  |  |             +--| (100)
+                 |  |  |  |             |  |        +--Somatochlora_albicincta
+                 |  |  |  |             |  |     +--| (98)
+                 |  |  |  |             |  |     |  |  +--Somatochlora_hudsonica
+                 |  |  |  |             |  |     |  +--| (83)
+                 |  |  |  |             |  |     |     +--Somatochlora_septentrionalis
+                 |  |  |  |             |  |  +--| (91)
+                 |  |  |  |             |  |  |  +--Somatochlora_whitehousei
+                 |  |  |  |             |  +--| (100)
+                 |  |  |  |             |     +--Somatochlora_cingulata
+                 |  |  |  |          +--| (99)
+                 |  |  |  |          |  +--Somatochlora_brevicincta
+                 |  |  |  |       +--| (48)
+                 |  |  |  |       |  +--Somatochlora_semicircularis
+                 |  |  |  |    +--| (100)
+                 |  |  |  |    |  |        +--Somatochlora_arctica
+                 |  |  |  |    |  |     +**| (41)
+                 |  |  |  |    |  |     |  +--Somatochlora_incurvata
+                 |  |  |  |    |  |  +--| (39)
+                 |  |  |  |    |  |  |  |  +--Somatochlora_franklini
+                 |  |  |  |    |  |  |  +--| (98)
+                 |  |  |  |    |  |  |     +--Somatochlora_kennedyi
+                 |  |  |  |    |  +--| (94)
+                 |  |  |  |    |     +--Somatochlora_forcipata
+                 |  |  |  +----| (100)
+                 |  |  |       |                 +--Somatochlora_clavata
+                 |  |  |       |              +--| (87)
+                 |  |  |       |              |  +--Somatochlora_viridiaenea
+                 |  |  |       |           +--| (84)
+                 |  |  |       |           |  +-------Somatochlora_dido
+                 |  |  |       |        +--| (92)
+                 |  |  |       |        |  |  +--Somatochlora_exuberata
+                 |  |  |       |        |  +--| (99)
+                 |  |  |       |        |     |  +**Somatochlora_meridionalis
+                 |  |  |       |        |     +--| (100)
+                 |  |  |       |        |        +--Somatochlora_metallica
+                 |  |  |       |     +--| (94)
+                 |  |  |       |     |  |                 +--Somatochlora_tenebrosa
+                 |  |  |       |     |  |              +--| (95)
+                 |  |  |       |     |  |              |  +--Somatochlora_elongata
+                 |  |  |       |     |  |           +--| (100)
+                 |  |  |       |     |  |           |  +--Somatochlora_hineana
+                 |  |  |       |     |  |        +--| (91)
+                 |  |  |       |     |  |        |  |     +--Somatochlora_calverti
+                 |  |  |       |     |  |        |  |  +--| (91)
+                 |  |  |       |     |  |        |  |  |  |     +--Somatochlora_margarita
+                 |  |  |       |     |  |        |  |  |  |  +--| (92)
+                 |  |  |       |     |  |        |  |  |  |  |  +--Somatochlora_provocans
+                 |  |  |       |     |  |        |  |  |  +**| (81)
+                 |  |  |       |     |  |        |  |  |     +--Somatochlora_ozarkensis
+                 |  |  |       |     |  |        |  +--| (100)
+                 |  |  |       |     |  |        |     +--Somatochlora_filosa
+                 |  |  |       |     |  |     +--| (95)
+                 |  |  |       |     |  |     |  +--Somatochlora_linearis
+                 |  |  |       |     |  |  +--| (100)
+                 |  |  |       |     |  |  |  +--Somatochlora_ensigera
+                 |  |  |       |     |  +--| (100)
+                 |  |  |       |     |     |  +--Somatochlora_minor
+                 |  |  |       |     |     +--| (99)
+                 |  |  |       |     |        |  +--Somatochlora_walshii
+                 |  |  |       |     |        +--| (98)
+                 |  |  |       |     |           +--Somatochlora_williamsoni
+                 |  |  |       |  +--| (97)
+                 |  |  |       |  |  +--Somatochlora_flavomaculata
+                 |  |  |       +--| (92)
+                 |  |  |          |  +--Somatochlora_graeseri
+                 |  |  |          +--| (100)
+                 |  |  |             +--Somatochlora_uchidai
+                 |  +--| (50)
+                 |     |       +--Helocordulia_uhleri
+                 |     |  +----| (99)
+                 |     |  |    +--Helocordulia_selysii
+                 |     +--| (65)
+                 |        +-----Neurocordulia_obsoleta
+              +--| (85)
+              |  |           +----Epitheca_bimaculata
+              |  |        +--| (77)
+              |  |        |  +------Epitheca_princeps
+              |  |     +--| (91)
+              |  |     |  |        +--Epitheca_costalis
+              |  |     |  |     +--| (81)
+              |  |     |  |     |  |     +**Epitheca_canis
+              |  |     |  |     |  |  +--| (100)
+              |  |     |  |     |  |  |  +**Epitheca_stella
+              |  |     |  |     |  +--| (100)
+              |  |     |  |     |     |  +--Epitheca_cynosura
+              |  |     |  |     |     +--| (99)
+              |  |     |  |     |        +--Epitheca_semiaquea
+              |  |     |  |  +--| (81)
+              |  |     |  |  |  |  +--Epitheca_petechialis
+              |  |     |  |  |  +--| (100)
+              |  |     |  |  |     +--Epitheca_sepia
+              |  |     |  +--| (100)
+              |  |     |     +--Epitheca_spinosa
+              |  |  +--| (93)
+              |  |  |  +-------------Epitheca_marginata
+              |  +--| (94)
+              |     |         +--Neurocordulia_virginiensis
+              |     +---------| (100)
+              |               +--Neurocordulia_yamaskanensis
+        +-----| (93)
+        |     +---------------Epitheca_spinigera
+   +----| (96)
+   |    +-----Williamsonia_lintneri
++--| (78)
+|  |   +-----------------------------------Sympetrum_meridionale
+|  +---| (77)
+|      +-----------------------Macromia_amphigena
+|
+|   +--------Eusynthemis_brevistyla
++---| (100)
+|   +--------------------Idionyx_selysi
+|
++----------------------------------Anotogaster_sieboldii
+
+Tree in newick format:
+
+(((((((((Antipodochlora_braueri:0.1988192065,(Cordulia_shurtleffii:0.0260132849,Neurocordulia_xanthosoma:0.1173959200)26:0.0000450109)28:0.0020318729,Dorocordulia_libera:0.0450520465)36:0.0074867449,((((Hemicordulia_australiae:0.0300518510,(((Hemicordulia_mindana:0.0051857669,Hemicordulia_okinawensis:0.0079985116)99:0.0033453635,(Hemicordulia_tenera:0.0074775551,Hemicordulia_asiatica:0.0043335994)73:0.0019293826)99:0.0099629232,Hemicordulia_ogasawarensis:0.0191468529)99:0.0113867230)97:0.0073702994,Hemicordulia_tau:0.0199796818)100:0.0273182988,Hemicordulia_irregularis:0.0996451006)98:0.0276189630,Rialla_villosa:0.0651053276)51:0.0070415535)38:0.0070570207,((Cordulia_aenea:0.0521208573,((((((Somatochlora_alpestris:0.0146247730,Somatochlora_sahlbergi:0.0000029105)91:0.0019407256,(((Somatochlora_albicincta:0.0018277725,(Somatochlora_hudsonica:0.0047014052,Somatochlora_septentrionalis:0.0013522358)83:0.0006439814)98:0.0033751209,Somatochlora_whitehousei:0.0018183751)91:0.0015342959,Somatochlora_cingulata:0.0093086849)100:0.0034727971)100:0.0023527737,Somatochlora_brevicincta:0.0090051141)99:0.0056021027,Somatochlora_semicircularis:0.0017222100)48:0.0052334257,(((Somatochlora_arctica:0.0139381251,Somatochlora_incurvata:0.0017245419)41:0.0000022829,(Somatochlora_franklini:0.0022120418,Somatochlora_kennedyi:0.0019338643)98:0.0025894923)39:0.0011136799,Somatochlora_forcipata:0.0037003921)94:0.0019957191)100:0.0122910173,((((((Somatochlora_clavata:0.0147309781,Somatochlora_viridiaenea:0.0111698668)87:0.0029944862,Somatochlora_dido:0.0439041677)84:0.0009833777,(Somatochlora_exuberata:0.0036052361,(Somatochlora_meridionalis:0.0000010120,Somatochlora_metallica:0.0008406511)100:0.0057449094)99:0.0026116995)92:0.0051836740,((((((Somatochlora_tenebrosa:0.0009771474,Somatochlora_elongata:0.0021366988)95:0.0019234104,Somatochlora_hineana:0.0076322196)100:0.0044927380,((Somatochlora_calverti:0.0008253887,((Somatochlora_margarita:0.0010726745,Somatochlora_provocans:0.0008293642)92:0.0003122392,Somatochlora_ozarkensis:0.0014099053)81:0.0000028920)91:0.0004231702,Somatochlora_filosa:0.0016021031)100:0.0036074191)91:0.0027756134,Somatochlora_linearis:0.0067863199)95:0.0046962095,Somatochlora_ensigera:0.0030217801)100:0.0081024101,(Somatochlora_minor:0.0043390549,(Somatochlora_walshii:0.0050443949,Somatochlora_williamsoni:0.0049863967)98:0.0008864990)99:0.0024372550)100:0.0152702965)94:0.0047433827,Somatochlora_flavomaculata:0.0187668669)97:0.0068623877,(Somatochlora_graeseri:0.0139231341,Somatochlora_uchidai:0.0130459781)100:0.0186909836)92:0.0014743089)100:0.0284169480)85:0.0063515629,((Helocordulia_uhleri:0.0095210815,Helocordulia_selysii:0.0152126580)99:0.0296822260,Neurocordulia_obsoleta:0.0338733008)65:0.0095441578)50:0.0065705517)74:0.0068323752,((((Epitheca_bimaculata:0.0320349327,Epitheca_princeps:0.0403078622)77:0.0089306769,(((Epitheca_costalis:0.0032627634,((Epitheca_canis:0.0000025761,Epitheca_stella:0.0000010120)100:0.0015892070,(Epitheca_cynosura:0.0015956349,Epitheca_semiaquea:0.0008847626)99:0.0010684196)100:0.0014049225)81:0.0002536511,(Epitheca_petechialis:0.0002848948,Epitheca_sepia:0.0009109440)100:0.0031280842)81:0.0014991299,Epitheca_spinosa:0.0030914117)100:0.0155736934)91:0.0126179850,Epitheca_marginata:0.0772284429)93:0.0042850900,(Neurocordulia_virginiensis:0.0045617767,Neurocordulia_yamaskanensis:0.0027186342)100:0.0551993755)94:0.0109039987)85:0.0207844327,Epitheca_spinigera:0.0907838192)93:0.0353610667,Williamsonia_lintneri:0.0372160324)96:0.0305124312,(Sympetrum_meridionale:0.1930215663,Macromia_amphigena:0.1322131126)77:0.0256818567)78:0.0117513919,(Eusynthemis_brevistyla:0.0516003949,Idionyx_selysi:0.1161866648)100:0.0265471613,Anotogaster_sieboldii:0.1911319510);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -31476.617966
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                             +------------------------------------Antipodochlora_braueri
+                          +--| (28)
+                          |  |  +---Cordulia_shurtleffii
+                          |  +--| (26)
+                          |     +--------------------Neurocordulia_xanthosoma
+                       +--| (36)
+                       |  +-------Dorocordulia_libera
+                    +--| (38)
+                    |  |               +----Hemicordulia_australiae
+                    |  |            +--| (97)
+                    |  |            |  |        +--Hemicordulia_mindana
+                    |  |            |  |     +--| (99)
+                    |  |            |  |     |  +--Hemicordulia_okinawensis
+                    |  |            |  |  +--| (99)
+                    |  |            |  |  |  |  +--Hemicordulia_tenera
+                    |  |            |  |  |  +--| (73)
+                    |  |            |  |  |     +--Hemicordulia_asiatica
+                    |  |            |  +--| (99)
+                    |  |            |     +--Hemicordulia_ogasawarensis
+                    |  |       +----| (100)
+                    |  |       |    +--Hemicordulia_tau
+                    |  |  +----| (98)
+                    |  |  |    +-----------------Hemicordulia_irregularis
+                    |  +--| (51)
+                    |     +-----------Rialla_villosa
+                 +--| (74)
+                 |  |     +--------Cordulia_aenea
+                 |  |  +--| (85)
+                 |  |  |  |                +--Somatochlora_alpestris
+                 |  |  |  |             +--| (91)
+                 |  |  |  |             |  +--Somatochlora_sahlbergi
+                 |  |  |  |          +--| (100)
+                 |  |  |  |          |  |        +--Somatochlora_albicincta
+                 |  |  |  |          |  |     +--| (98)
+                 |  |  |  |          |  |     |  |  +--Somatochlora_hudsonica
+                 |  |  |  |          |  |     |  +--| (83)
+                 |  |  |  |          |  |     |     +--Somatochlora_septentrionalis
+                 |  |  |  |          |  |  +--| (91)
+                 |  |  |  |          |  |  |  +--Somatochlora_whitehousei
+                 |  |  |  |          |  +--| (100)
+                 |  |  |  |          |     +--Somatochlora_cingulata
+                 |  |  |  |       +--| (99)
+                 |  |  |  |       |  +--Somatochlora_brevicincta
+                 |  |  |  |    +--| (100)
+                 |  |  |  |    |  |        +--Somatochlora_arctica
+                 |  |  |  |    |  |     +--| (45)
+                 |  |  |  |    |  |     |  |  +--Somatochlora_forcipata
+                 |  |  |  |    |  |     |  +--| (53)
+                 |  |  |  |    |  |     |     +--Somatochlora_incurvata
+                 |  |  |  |    |  |  +--| (94)
+                 |  |  |  |    |  |  |  |  +--Somatochlora_franklini
+                 |  |  |  |    |  |  |  +--| (98)
+                 |  |  |  |    |  |  |     +--Somatochlora_kennedyi
+                 |  |  |  |    |  +--| (52)
+                 |  |  |  |    |     +--Somatochlora_semicircularis
+                 |  |  |  +----| (100)
+                 |  |  |       |                 +--Somatochlora_clavata
+                 |  |  |       |              +--| (87)
+                 |  |  |       |              |  +--Somatochlora_viridiaenea
+                 |  |  |       |           +--| (84)
+                 |  |  |       |           |  +-------Somatochlora_dido
+                 |  |  |       |        +--| (92)
+                 |  |  |       |        |  |  +--Somatochlora_exuberata
+                 |  |  |       |        |  +--| (99)
+                 |  |  |       |        |     |  +--Somatochlora_meridionalis
+                 |  |  |       |        |     +--| (100)
+                 |  |  |       |        |        +--Somatochlora_metallica
+                 |  |  |       |     +--| (94)
+                 |  |  |       |     |  |                 +--Somatochlora_tenebrosa
+                 |  |  |       |     |  |              +--| (95)
+                 |  |  |       |     |  |              |  +--Somatochlora_elongata
+                 |  |  |       |     |  |           +--| (100)
+                 |  |  |       |     |  |           |  +--Somatochlora_hineana
+                 |  |  |       |     |  |        +--| (91)
+                 |  |  |       |     |  |        |  |     +--Somatochlora_calverti
+                 |  |  |       |     |  |        |  |  +--| (91)
+                 |  |  |       |     |  |        |  |  |  |     +--Somatochlora_margarita
+                 |  |  |       |     |  |        |  |  |  |  +--| (92)
+                 |  |  |       |     |  |        |  |  |  |  |  +--Somatochlora_provocans
+                 |  |  |       |     |  |        |  |  |  +--| (81)
+                 |  |  |       |     |  |        |  |  |     +--Somatochlora_ozarkensis
+                 |  |  |       |     |  |        |  +--| (100)
+                 |  |  |       |     |  |        |     +--Somatochlora_filosa
+                 |  |  |       |     |  |     +--| (95)
+                 |  |  |       |     |  |     |  +--Somatochlora_linearis
+                 |  |  |       |     |  |  +--| (100)
+                 |  |  |       |     |  |  |  +--Somatochlora_ensigera
+                 |  |  |       |     |  +--| (100)
+                 |  |  |       |     |     |  +--Somatochlora_minor
+                 |  |  |       |     |     +--| (99)
+                 |  |  |       |     |        |  +--Somatochlora_walshii
+                 |  |  |       |     |        +--| (98)
+                 |  |  |       |     |           +--Somatochlora_williamsoni
+                 |  |  |       |  +--| (97)
+                 |  |  |       |  |  +--Somatochlora_flavomaculata
+                 |  |  |       +--| (92)
+                 |  |  |          |  +--Somatochlora_graeseri
+                 |  |  |          +--| (100)
+                 |  |  |             +--Somatochlora_uchidai
+                 |  +--| (50)
+                 |     |       +--Helocordulia_uhleri
+                 |     |  +----| (99)
+                 |     |  |    +--Helocordulia_selysii
+                 |     +--| (65)
+                 |        +-----Neurocordulia_obsoleta
+              +--| (85)
+              |  |           +----Epitheca_bimaculata
+              |  |        +--| (77)
+              |  |        |  +------Epitheca_princeps
+              |  |     +--| (91)
+              |  |     |  |        +--Epitheca_costalis
+              |  |     |  |     +--| (81)
+              |  |     |  |     |  |     +--Epitheca_canis
+              |  |     |  |     |  |  +--| (100)
+              |  |     |  |     |  |  |  +--Epitheca_stella
+              |  |     |  |     |  +--| (100)
+              |  |     |  |     |     |  +--Epitheca_cynosura
+              |  |     |  |     |     +--| (99)
+              |  |     |  |     |        +--Epitheca_semiaquea
+              |  |     |  |  +--| (81)
+              |  |     |  |  |  |  +--Epitheca_petechialis
+              |  |     |  |  |  +--| (100)
+              |  |     |  |  |     +--Epitheca_sepia
+              |  |     |  +--| (100)
+              |  |     |     +--Epitheca_spinosa
+              |  |  +--| (93)
+              |  |  |  +-------------Epitheca_marginata
+              |  +--| (94)
+              |     |         +--Neurocordulia_virginiensis
+              |     +---------| (100)
+              |               +--Neurocordulia_yamaskanensis
+        +-----| (93)
+        |     +----------------Epitheca_spinigera
+   +----| (96)
+   |    +------Williamsonia_lintneri
++--| (78)
+|  |   +-----------------------------------Sympetrum_meridionale
+|  +---| (77)
+|      +-----------------------Macromia_amphigena
+|
+|   +--------Eusynthemis_brevistyla
++---| (100)
+|   +--------------------Idionyx_selysi
+|
++----------------------------------Anotogaster_sieboldii
+
+
+Consensus tree in newick format: 
+
+(((((((((Antipodochlora_braueri:0.1988469188,(Cordulia_shurtleffii:0.0263653120,Neurocordulia_xanthosoma:0.1172966828)26:0.0002989415)28:0.0015278085,Dorocordulia_libera:0.0454288495)36:0.0080593403,((((Hemicordulia_australiae:0.0303886019,(((Hemicordulia_mindana:0.0052146692,Hemicordulia_okinawensis:0.0080275846)99:0.0033560008,(Hemicordulia_tenera:0.0075035060,Hemicordulia_asiatica:0.0043949022)73:0.0019388548)99:0.0099966381,Hemicordulia_ogasawarensis:0.0192283043)99:0.0113586962)97:0.0073932267,Hemicordulia_tau:0.0202162777)100:0.0277280804,Hemicordulia_irregularis:0.0998244301)98:0.0274341047,Rialla_villosa:0.0657993764)51:0.0069262535)38:0.0069576409,((Cordulia_aenea:0.0517576343,(((((Somatochlora_alpestris:0.0148968612,Somatochlora_sahlbergi:0.0000029462)91:0.0019663855,(((Somatochlora_albicincta:0.0018320294,(Somatochlora_hudsonica:0.0047277117,Somatochlora_septentrionalis:0.0013678730)83:0.0006427321)98:0.0033434480,Somatochlora_whitehousei:0.0019093904)91:0.0015662962,Somatochlora_cingulata:0.0093105790)100:0.0035475899)100:0.0024671308,Somatochlora_brevicincta:0.0089321378)99:0.0014283313,(((Somatochlora_arctica:0.0139747205,(Somatochlora_forcipata:0.0039592013,Somatochlora_incurvata:0.0020111485)53:0.0002613045)45:0.0009503951,(Somatochlora_franklini:0.0023900734,Somatochlora_kennedyi:0.0017733324)98:0.0017648571)94:0.0074576776,Somatochlora_semicircularis:0.0010576869)52:0.0055559718)100:0.0142986919,((((((Somatochlora_clavata:0.0147289004,Somatochlora_viridiaenea:0.0111931354)87:0.0029348276,Somatochlora_dido:0.0439135667)84:0.0008946691,(Somatochlora_exuberata:0.0036284674,(Somatochlora_meridionalis:0.0000020253,Somatochlora_metallica:0.0008400450)100:0.0057388699)99:0.0027706853)92:0.0053304152,((((((Somatochlora_tenebrosa:0.0009844941,Somatochlora_elongata:0.0021461770)95:0.0019447391,Somatochlora_hineana:0.0076560080)100:0.0045446549,((Somatochlora_calverti:0.0008292607,((Somatochlora_margarita:0.0010751115,Somatochlora_provocans:0.0008328594)92:0.0000143102,Somatochlora_ozarkensis:0.0014134063)81:0.0003010053)91:0.0004228136,Somatochlora_filosa:0.0016064782)100:0.0036157805)91:0.0028143690,Somatochlora_linearis:0.0068156705)95:0.0044974323,Somatochlora_ensigera:0.0031047076)100:0.0083645528,(Somatochlora_minor:0.0044360222,(Somatochlora_walshii:0.0050608796,Somatochlora_williamsoni:0.0049999922)98:0.0008138839)99:0.0024150695)100:0.0149528431)94:0.0042223959,Somatochlora_flavomaculata:0.0193937488)97:0.0069135911,(Somatochlora_graeseri:0.0141916057,Somatochlora_uchidai:0.0126663157)100:0.0192852059)92:0.0015333443)100:0.0280710591)85:0.0066883739,((Helocordulia_uhleri:0.0095960584,Helocordulia_selysii:0.0153324725)99:0.0301679125,Neurocordulia_obsoleta:0.0339297207)65:0.0098866158)50:0.0064685865)74:0.0069352969,((((Epitheca_bimaculata:0.0319372472,Epitheca_princeps:0.0404930065)77:0.0089752028,(((Epitheca_costalis:0.0032779071,((Epitheca_canis:0.0000021668,Epitheca_stella:0.0000023353)100:0.0015957268,(Epitheca_cynosura:0.0016030181,Epitheca_semiaquea:0.0008883212)99:0.0010744858)100:0.0014102180)81:0.0002551678,(Epitheca_petechialis:0.0002864950,Epitheca_sepia:0.0009147927)100:0.0031435839)81:0.0014922776,Epitheca_spinosa:0.0031218063)100:0.0156569806)91:0.0127097861,Epitheca_marginata:0.0772710786)93:0.0038532025,(Neurocordulia_virginiensis:0.0046343796,Neurocordulia_yamaskanensis:0.0027303029)100:0.0557028873)94:0.0111043998)85:0.0208029804,Epitheca_spinigera:0.0918495899)93:0.0363277380,Williamsonia_lintneri:0.0377379653)96:0.0298621005,(Sympetrum_meridionale:0.1939229158,Macromia_amphigena:0.1325371959)77:0.0258197702)78:0.0118470159,(Eusynthemis_brevistyla:0.0520947439,Idionyx_selysi:0.1170652960)100:0.0265518555,Anotogaster_sieboldii:0.1914533699);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 18:09:05 2026
+Total CPU time used: 128.668766 seconds (0h:2m:8s)
+Total wall-clock time used: 131.6942739 seconds (0h:2m:11s)
+

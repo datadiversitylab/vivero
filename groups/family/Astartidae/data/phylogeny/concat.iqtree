@@ -1,0 +1,204 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 12 taxa with 6 partitions and 5613 total sites (18.9085% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	10	1769	55	4	1671	1671	18S.fasta
+   2	DNA	10	1997	59	18	1737	1737	28S.fasta
+   3	DNA	10	655	273	207	271	271	COI.fasta
+   4	DNA	9	389	202	122	80	80	CYTB.fasta
+   5	DNA	11	322	76	36	241	241	H3.fasta
+   6	DNA	7	481	235	76	208	208	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: HKY+I:18S.fasta,TIM3+F+G4:28S.fasta,TIM+F+R2:COI.fasta,TPM3u+F+I+R3:CYTB.fasta,HKY+G4:H3.fasta,HKY+R2:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  HKY+I             -3041.040    6088.079 + 3.04e-314    6088.093 + 3.23e-314    6104.514 + 1.48e-323
+   2  TIM3+F+G4         -4021.264    8058.528 + 3.04e-314    8058.600 + 3.23e-314    8103.323 + 1.48e-323
+   3  TIM+F+R2          -3345.805    6709.610 + 3.04e-314    6709.889 + 3.23e-314    6749.972 + 1.48e-323
+   4  TPM3u+F+I+R3      -2535.104    5092.208 + 3.04e-314    5092.908 + 3.23e-314    5135.807 + 1.48e-323
+   5  HKY+G4            -1103.797    2213.593 + 3.04e-314    2213.669 + 3.23e-314    2224.917 + 1.48e-323
+   6  HKY+R2            -2131.691    4271.383 + 3.04e-314    4271.467 + 3.23e-314    4288.086 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  HKY+F+I        0.0147  HKY{2.76492}+F{0.252188,0.22524,0.26938,0.253191}+I{0.884443}
+   2  TIM3+F+G4      0.0408  TIM3{0.27426,0.98996,5.99406}+F{0.230044,0.256918,0.31587,0.197168}+G4{0.138081}
+   3  TIM+F+R2       1.9534  TIM{5.96698,2.01038,3.75665}+F{0.245139,0.151812,0.186565,0.416483}+R2{0.541189,0.0286314,0.458811,2.14577}
+   4  TPM3u+F+I+R3   8.8662  TPM3u{0.0759154,4.92275}+F{0.289549,0.139725,0.181583,0.389143}+I{0.0701505}+R3{0.59892,0.0590084,0.235684,1.03002,0.0952458,7.57935}
+   5  HKY+F+G4       0.5061  HKY{5.51855}+F{0.260546,0.284074,0.259938,0.195442}+G4{0.0781338}
+   6  HKY+F+R2       1.2769  HKY{1.84323}+F{0.202635,0.27949,0.283738,0.234137}+R2{0.440324,0.0391223,0.559676,1.75597}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -16159.3133 (s.e. 201.6792)
+Unconstrained log-likelihood (without tree): -16551.5682
+Number of free parameters (#branches + #model parameters): 67
+Akaike information criterion (AIC) score: 32452.6265
+Corrected Akaike information criterion (AICc) score: 32454.2698
+Bayesian information criterion (BIC) score: 32897.0268
+
+Marginal log-likelihood of the tree: -18667.1699
+Marginal Akaike information criterion (mAIC) score: 37468.3399
+
+Total tree length (sum of branch lengths): 6.4347
+Sum of internal branch lengths: 0.1976 (3.0705% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Mytilus_edulis' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+            +**Astarte_sulcata
+         +--| (100)
+         |  +--Astarte_crenata
+      +--| (50)
+      |  |        +--Isocrassina_castanea
+      |  |     +--| (97)
+      |  |     |  +--Tridonta_elliptica
+      |  |  +--| (87)
+      |  |  |  +--Tridonta_montagui
+      |  +--| (40)
+      |     +--Laevastarte_fusca
+   +--| (35)
+   |  |  +--Goodallia_triangularis
+   |  +--| (82)
+   |     +--Crassinella_lunulata
++--| (42)
+|  |  +--Astarte_undata
+|  +--| (83)
+|     +--Tridonta_borealis
+|
++**Digitaria_digitaria
+|
++-----------------------------------------------------------Mytilus_edulis
+
+Tree in newick format:
+
+(((((Astarte_sulcata:0.0000024333,Astarte_crenata:0.0016463575)100:0.0409786513,(((Isocrassina_castanea:0.0037224052,Tridonta_elliptica:0.0169734816)97:0.0195331930,Tridonta_montagui:0.0136480742)87:0.0572996749,Laevastarte_fusca:0.0601523883)40:0.0101787350)50:0.0207710440,(Goodallia_triangularis:0.0679018737,Crassinella_lunulata:0.3596275009)82:0.0275938508)35:0.0166130941,(Astarte_undata:0.0218705990,Tridonta_borealis:0.0087722432)83:0.0012711518)42:0.0033346145,Digitaria_digitaria:0.0000021069,Mytilus_edulis:5.6827876122);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -16160.154766
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+      +--Astarte_sulcata
+   +--| (100)
+   |  +--Astarte_crenata
++--| (50)
+|  |        +--Isocrassina_castanea
+|  |     +--| (97)
+|  |     |  +--Tridonta_elliptica
+|  |  +--| (87)
+|  |  |  +--Tridonta_montagui
+|  +--| (40)
+|     +--Laevastarte_fusca
+|
+|        +--Astarte_undata
+|     +--| (83)
+|     |  +--Tridonta_borealis
+|  +--| (54)
+|  |  +--Digitaria_digitaria
++--| (50)
+|  |  +--Goodallia_triangularis
+|  +--| (82)
+|     +--Crassinella_lunulata
+|
++----------------------------------------------------------Mytilus_edulis
+
+
+Consensus tree in newick format: 
+
+(((Astarte_sulcata:0.0000027863,Astarte_crenata:0.0016515393)100:0.0411591225,(((Isocrassina_castanea:0.0037430753,Tridonta_elliptica:0.0171088556)97:0.0195890140,Tridonta_montagui:0.0136691106)87:0.0575649013,Laevastarte_fusca:0.0602889816)40:0.0101327901)50:0.0000023789,(((Astarte_undata:0.0219162484,Tridonta_borealis:0.0088103763)83:0.0012749321,Digitaria_digitaria:0.0033172817)54:0.0165594978,(Goodallia_triangularis:0.0680884339,Crassinella_lunulata:0.3611508043)82:0.0276197580)50:0.0209770893,Mytilus_edulis:5.7193845264);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 17:29:48 2026
+Total CPU time used: 7.080876 seconds (0h:0m:7s)
+Total wall-clock time used: 7.251087904 seconds (0h:0m:7s)
+

@@ -1,0 +1,799 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 160 taxa with 6 partitions and 4949 total sites (60.0818% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	27	410	286	233	113	113	16S.fasta
+   2	DNA	28	1714	438	244	1155	1155	18S.fasta
+   3	DNA	26	1137	284	149	857	857	28S.fasta
+   4	DNA	134	1040	602	494	486	486	COI.fasta
+   5	DNA	132	327	150	123	198	198	H3.fasta
+   6	DNA	140	321	180	152	156	156	WG.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: GTR+F+G4:16S.fasta,TN+I+R2:18S.fasta,TN+F+I+R2:28S.fasta,GTR+F+I+R6:COI.fasta,TPM2u+F+R4:H3.fasta,TN+I+R4:WG.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  GTR+F+G4          -5393.497   10806.994 + 3.01e-314   10807.546 + 3.23e-314   10847.156 + 1.48e-323
+   2  TN+I+R2           -7725.608   15463.216 + 3.01e-314   15463.265 + 3.23e-314   15495.895 + 1.48e-323
+   3  TN+F+I+R2         -4443.894    8905.788 + 3.01e-314    8905.948 + 3.23e-314    8951.114 + 1.48e-323
+   4  GTR+F+I+R6       -36385.515   72811.030 + 3.01e-314   72811.854 + 3.23e-314   72909.969 + 1.48e-323
+   5  TPM2u+F+R4        -9081.571   18187.141 + 3.01e-314   18188.135 + 3.23e-314   18232.621 + 1.48e-323
+   6  TN+I+R4          -11724.172   23468.344 + 3.01e-314   23469.054 + 3.23e-314   23506.058 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  GTR+F+G4       2.3929  GTR{6.84141,5.57271,19.1775,0.653026,20.9403}+F{0.384523,0.152582,0.154487,0.308408}+G4{0.502104}
+   2  TN+F+I+R2      0.2605  TN{2.68375,5.60342}+F{0.245892,0.242103,0.275384,0.23662}+I{0.456308}+R2{0.480216,1.12549,0.0634756,7.23931}
+   3  TN+F+I+R2      0.2561  TN{2.56238,6.01576}+F{0.234895,0.258449,0.308282,0.198374}+I{0.63105}+R2{0.327012,1.83791,0.0419372,9.51373}
+   4  GTR+F+I+R6     2.3904  GTR{0.0799319,11.829,1.84923,0.499518,2.34283}+F{0.242393,0.119969,0.195233,0.442404}+I{0.346807}+R6{0.192956,0.0302473,0.113203,0.238517,0.0903469,0.745765,0.127973,1.58786,0.0698846,3.32765,0.0588308,7.88755}
+   5  TPM2u+F+R4     0.9982  TPM2u{1.69546,6.9527}+F{0.2393,0.305761,0.246323,0.208616}+R4{0.633943,0.00618862,0.0691415,0.713405,0.193913,2.28317,0.103003,4.89319}
+   6  TN+F+I+R4      1.3015  TN{4.48716,5.8207}+F{0.257796,0.250772,0.251264,0.240168}+I{0.461169}+R4{0.155887,0.175123,0.0986318,1.15191,0.147979,2.09967,0.136333,4.02235}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -74741.3387 (s.e. 2030.8591)
+Unconstrained log-likelihood (without tree): -22506.3562
+Number of free parameters (#branches + #model parameters): 389
+Akaike information criterion (AIC) score: 150260.6775
+Corrected Akaike information criterion (AICc) score: 150327.2315
+Bayesian information criterion (BIC) score: 152791.8774
+
+Marginal log-likelihood of the tree: -79379.9079
+Marginal Akaike information criterion (mAIC) score: 159537.8157
+
+Total tree length (sum of branch lengths): 9.8261
+Sum of internal branch lengths: 3.0732 (31.2763% of tree length)
+
+WARNING: 2 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Amblyomma_variegatum' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                +--Althepus_christae
+                             +--| (97)
+                             |  |  +--Althepus_menglaensis
+                             |  +--| (100)
+                             |     +--Althepus_qingyuani
+                          +--| (88)
+                          |  +--Althepus_erectus
+                       +--| (100)
+                       |  |  +--Althepus_stonei
+                       |  +--| (99)
+                       |     +--Althepus_phadaengensis
+                    +--| (89)
+                    |  |     +----Althepus_duan
+                    |  |  +--| (91)
+                    |  |  |  +------Althepus_tibiatus
+                    |  +--| (64)
+                    |     |                  +--Althepus_duoji
+                    |     |               +--| (100)
+                    |     |               |  +--Althepus_tuqi
+                    |     |            +--| (100)
+                    |     |            |  +--Althepus_kuan
+                    |     |        +---| (100)
+                    |     |        |   |     +--Althepus_lakmueangensis
+                    |     |        |   |  +--| (99)
+                    |     |        |   |  |  +--Althepus_muangensis
+                    |     |        |   +--| (100)
+                    |     |        |      +**Althepus_tharnlodensis
+                    |     |     +--| (100)
+                    |     |     |  |         +--Althepus_jiandan
+                    |     |     |  |     +---| (100)
+                    |     |     |  |     |   +---Althepus_xianxi
+                    |     |     |  |  +--| (97)
+                    |     |     |  |  |  +--Althepus_flabellaris
+                    |     |     |  +--| (100)
+                    |     |     |     |     +--Althepus_leucosternum
+                    |     |     |     |  +--| (100)
+                    |     |     |     |  |  +--Althepus_tadetuensis
+                    |     |     |     +--| (98)
+                    |     |     |        +------Althepus_tanhuang
+                    |     |  +--| (59)
+                    |     |  |  |     +--Althepus_huoyan
+                    |     |  |  |  +--| (87)
+                    |     |  |  |  |  +--Althepus_natmataungensis
+                    |     |  |  +--| (87)
+                    |     |  |     |   +--Althepus_languensis
+                    |     |  |     +---| (100)
+                    |     |  |         +--Althepus_qiqiu
+                    |     +--| (53)
+                    |        |           +----Althepus_bamensis
+                    |        |        +--| (89)
+                    |        |        |  +-------Althepus_suayaiensis
+                    |        |     +**| (37)
+                    |        |     |  +----------Althepus_shanhu
+                    |        |  +**| (19)
+                    |        |  |  |  +--Althepus_thanlaensis
+                    |        |  |  +--| (95)
+                    |        |  |     +--Althepus_viengkeoensis
+                    |        +--| (46)
+                    |           +-----Althepus_changmao
+              +-----| (100)
+              |     |             +--Althepus_hongguangi
+              |     |          +--| (100)
+              |     |          |  +--Althepus_sepakuensis
+              |     |     +----| (99)
+              |     |     |    |     +--Althepus_javanensis
+              |     |     |    +-----| (100)
+              |     |     |          +**Althepus_qianhuang
+              |     |  +--| (90)
+              |     |  |  +------Althepus_yizhuang
+              |     +--| (72)
+              |        +-------Althepus_guan
+           +--| (86)
+           |  |              +---Leclercera_khaoyai
+           |  |           +--| (100)
+           |  |           |  +---Leclercera_thamkaewensis
+           |  |        +--| (100)
+           |  |        |  +---------Leclercera_yandou
+           |  |     +--| (100)
+           |  |     |  +-----Leclercera_thamsangensis
+           |  |  +--| (95)
+           |  |  |  |                  +--Leclercera_undulata
+           |  |  |  |               +--| (100)
+           |  |  |  |               |  +--Leclercera_shanzi
+           |  |  |  |            +--| (96)
+           |  |  |  |            |  +--Leclercera_yuanzhui
+           |  |  |  |        +---| (100)
+           |  |  |  |        |   +----Leclercera_maochong
+           |  |  |  |     +--| (94)
+           |  |  |  |     |  |    +--Leclercera_banensis
+           |  |  |  |     |  +----| (100)
+           |  |  |  |     |       |  +--Leclercera_dumuzhou
+           |  |  |  |     |       +--| (100)
+           |  |  |  |     |          +--Leclercera_suwanensis
+           |  |  |  |  +--| (71)
+           |  |  |  |  |  |     +---------Leclercera_duandai
+           |  |  |  |  |  |  +--| (81)
+           |  |  |  |  |  |  |  |  +--Leclercera_hponensis
+           |  |  |  |  |  |  |  +--| (100)
+           |  |  |  |  |  |  |     |  +------Leclercera_lizi
+           |  |  |  |  |  |  |     +--| (98)
+           |  |  |  |  |  |  |        |  +--Leclercera_paiensis
+           |  |  |  |  |  |  |        +--| (100)
+           |  |  |  |  |  |  |           +--Leclercera_xiaodai
+           |  |  |  |  |  +--| (80)
+           |  |  |  |  |     |        +--Leclercera_ekteenensis
+           |  |  |  |  |     |     +--| (100)
+           |  |  |  |  |     |     |  |  +--Leclercera_niuqu
+           |  |  |  |  |     |     |  +--| (100)
+           |  |  |  |  |     |     |     +--Leclercera_zhaoi
+           |  |  |  |  |     |  +--| (68)
+           |  |  |  |  |     |  |  +-----Leclercera_yanjing
+           |  |  |  |  |     +--| (97)
+           |  |  |  |  |        |       +--Leclercera_nagarjunensis
+           |  |  |  |  |        |  +----| (100)
+           |  |  |  |  |        |  |    |  +--Leclercera_sanjiao
+           |  |  |  |  |        |  |    +--| (100)
+           |  |  |  |  |        |  |       +--Leclercera_zhamensis
+           |  |  |  |  |        +--| (98)
+           |  |  |  |  |           |  +--Leclercera_sidai
+           |  |  |  |  |           +--| (95)
+           |  |  |  |  |              +---Leclercera_zanggaensis
+           |  |  |  +--| (96)
+           |  |  |     |     +--------Leclercera_jianzuiyu
+           |  |  |     |  +--| (75)
+           |  |  |     |  |  +-----Leclercera_yamaensis
+           |  |  |     +--| (43)
+           |  |  |        +-------------------Leclercera_xiangbabang
+           |  +--| (96)
+           |     |                     +--------Leclercera_spinata
+           |     |              +------| (100)
+           |     |              |      +--Leclercera_mianqiu
+           |     +--------------| (100)
+           |                    +------------Leclercera_selasihensis
+        +--| (84)
+        |  |         +--Luzonacera_chang
+        |  |      +--| (99)
+        |  |      |  |  +--Luzonacera_duan
+        |  |      |  +--| (98)
+        |  |      |     +---Luzonacera_lattuensis
+        |  +------| (100)
+        |         |  +-------Luzonacera_francescoballarini
+        |         +--| (64)
+        |            +-----Luzonacera_peterjaegeri
+   +----| (98)
+   |    |                                    +--Flexicrurum_minutum
+   |    |                                +---| (100)
+   |    |                                |   +--Flexicrurum_flexicrurum
+   |    |                             +--| (99)
+   |    |                             |  +--Flexicrurum_qishi
+   |    |                    +--------| (100)
+   |    |                    |        +--Flexicrurum_longispina
+   |    |         +----------| (100)
+   |    |         |          +-----Qiongocera_hongjunensis
+   |    |      +--| (56)
+   |    |      |  |  +-------Relictocera_qianzi
+   |    |      |  +--| (98)
+   |    |      |     |  +------Relictocera_qiyi
+   |    |      |     +--| (100)
+   |    |      |        |  +---Relictocera_sigen
+   |    |      |        +--| (100)
+   |    |      |           +---Relictocera_wugen
+   |    |  +---| (100)
+   |    |  |   |        +--Psiloderces_fredstonei
+   |    |  |   |     +--| (100)
+   |    |  |   |     |  +--Sinoderces_saraburiensis
+   |    |  |   |  +--| (100)
+   |    |  |   |  |  +---Sinoderces_dewaroopensis
+   |    |  |   +--| (100)
+   |    |  |      |        +----Sinoderces_aiensis
+   |    |  |      |     +--| (100)
+   |    |  |      |     |  |  +--Sinoderces_taichi
+   |    |  |      |     |  +--| (100)
+   |    |  |      |     |     +--Sinoderces_xueae
+   |    |  |      |  +--| (81)
+   |    |  |      |  |  |     +--Sinoderces_exilis
+   |    |  |      |  |  |  +--| (100)
+   |    |  |      |  |  |  |  +--Sinoderces_nawanensis
+   |    |  |      |  |  +--| (100)
+   |    |  |      |  |     +--Sinoderces_luohanensis
+   |    |  |      +--| (100)
+   |    |  |         |        +--Sinoderces_khanensis
+   |    |  |         |     +--| (100)
+   |    |  |         |     |  +--Sinoderces_phathaoensis
+   |    |  |         |  +--| (100)
+   |    |  |         |  |  +--Sinoderces_kieoensis
+   |    |  |         +--| (92)
+   |    |  |            +--Sinoderces_wenshanensis
+   |    +--| (98)
+   |       |                             +---Merizocera_cruciata
+   |       |                          +--| (99)
+   |       |                          |  |  +---Merizocera_kurunegala
+   |       |                          |  +--| (100)
+   |       |                          |     +--Merizocera_peraderiya
+   |       |                       +--| (100)
+   |       |                       |  +----Merizocera_thenna
+   |       |                    +--| (100)
+   |       |                    |  |  +---Merizocera_colombo
+   |       |                    |  +--| (100)
+   |       |                    |     +--Merizocera_kandy
+   |       |                 +--| (100)
+   |       |                 |  |  +---Merizocera_ratnapura
+   |       |                 |  +--| (100)
+   |       |                 |     +---------Merizocera_uva
+   |       |              +--| (59)
+   |       |              |  +----------Merizocera_galle
+   |       |           +--| (59)
+   |       |           |  |  +--------Merizocera_betong
+   |       |           |  +--| (74)
+   |       |           |     |   +--Merizocera_crinita
+   |       |           |     +---| (100)
+   |       |           |         +--Merizocera_mandai
+   |       |        +--| (88)
+   |       |        |  +----------Merizocera_ranong
+   |       |     +--| (98)
+   |       |     |  |     +---Merizocera_phuket
+   |       |     |  +-----| (99)
+   |       |     |        |  +----Merizocera_yala
+   |       |     |        +--| (99)
+   |       |     |           +--Merizocera_krabi
+   |       |  +--| (88)
+   |       |  |  +-------Psiloderces_incomptus
+   |       +--| (99)
+   |          |                          +---Psiloderces_suthepensis
+   |          |                       +--| (100)
+   |          |                       |  +------Thaiderces_chujiao
+   |          |                    +--| (100)
+   |          |                    |  |     +--Thaiderces_vulgaris
+   |          |                    |  |  +--| (100)
+   |          |                    |  |  |  +----Thaiderces_thamphrikensis
+   |          |                    |  +--| (98)
+   |          |                    |     +-----Thaiderces_thamphadaengensis
+   |          |                 +--| (99)
+   |          |                 |  |  +----Thaiderces_fengniao
+   |          |                 |  +--| (99)
+   |          |                 |     +------Thaiderces_haima
+   |          |              +--| (100)
+   |          |              |  |           +---Thaiderces_jian
+   |          |              |  |        +--| (100)
+   |          |              |  |        |  +---Thaiderces_tuoyuan
+   |          |              |  |     +--| (97)
+   |          |              |  |     |  +------Thaiderces_miantiao
+   |          |              |  |  +--| (95)
+   |          |              |  |  |  +--------Thaiderces_jiazi
+   |          |              |  +--| (100)
+   |          |              |     +-------Thaiderces_zuichun
+   |          |           +--| (94)
+   |          |           |  |     +--Thaiderces_djojosudharmoi
+   |          |           |  |  +--| (100)
+   |          |           |  |  |  +----Thaiderces_yangcong
+   |          |           |  +--| (100)
+   |          |           |     |    +--Thaiderces_ngalauindahensis
+   |          |           |     +----| (100)
+   |          |           |          +--Thaiderces_rimbu
+   |          |        +--| (98)
+   |          |        |  |     +---Thaiderces_ganlan
+   |          |        |  +-----| (100)
+   |          |        |        +--Thaiderces_peterjaegeri
+   |          |     +--| (91)
+   |          |     |  |                 +--Psiloderces_bangkiraiensis
+   |          |     |  |              +--| (100)
+   |          |     |  |              |  +--Psiloderces_kalimantan
+   |          |     |  |           +--| (100)
+   |          |     |  |           |  +----Psiloderces_grohotensis
+   |          |     |  |        +--| (95)
+   |          |     |  |        |  |  +--Psiloderces_bolang
+   |          |     |  |        |  +--| (95)
+   |          |     |  |        |     |     +--Psiloderces_malinoensis
+   |          |     |  |        |     |  +--| (100)
+   |          |     |  |        |     |  |  +--Psiloderces_wangou
+   |          |     |  |        |     +--| (95)
+   |          |     |  |        |        +-----Psiloderces_torajanus
+   |          |     |  |     +--| (100)
+   |          |     |  |     |  +-------Psiloderces_palopoensis
+   |          |     |  |  +--| (75)
+   |          |     |  |  |  |    +------Psiloderces_cattienensis
+   |          |     |  |  |  +----| (100)
+   |          |     |  |  |       +----Psiloderces_pingguo
+   |          |     |  +--| (98)
+   |          |     |     |          +--Psiloderces_cuyapoensis
+   |          |     |     |       +--| (99)
+   |          |     |     |       |  |  +--Psiloderces_gawanaensis
+   |          |     |     |       |  +--| (100)
+   |          |     |     |       |     +--Psiloderces_bontocensis
+   |          |     |     |    +--| (100)
+   |          |     |     |    |  +--Psiloderces_xichang
+   |          |     |     +----| (100)
+   |          |     |          +------Psiloderces_heise
+   |          |  +--| (90)
+   |          |  |  +---------------Thaiderces_shuzi
+   |          +--| (77)
+   |             |             +---Merizocera_baoshan
+   |             |          +--| (99)
+   |             |          |  +----Merizocera_tengchong
+   |             |       +--| (99)
+   |             |       |  |  +--Merizocera_kachin
+   |             |       |  +--| (100)
+   |             |       |     +--Merizocera_putao
+   |             |  +----| (100)
+   |             |  |    |     +----Merizocera_hponkanrazi
+   |             |  |    |  +--| (97)
+   |             |  |    |  |  |     +**Merizocera_lincang
+   |             |  |    |  |  |  +--| (100)
+   |             |  |    |  |  |  |  +--Merizocera_yuxi
+   |             |  |    |  |  +--| (100)
+   |             |  |    |  |     +--Merizocera_wenshan
+   |             |  |    +--| (98)
+   |             |  |       +-------Merizocera_wui
+   |             +--| (82)
+   |                |        +--Merizocera_nyingchi
+   |                |  +-----| (100)
+   |                |  |     +--Merizocera_mainling
+   |                +--| (80)
+   |                   +---------Merizocera_tak
++--| (83)
+|  +--------------Aphonopelma_seemanni
+|
++------------Anyphops_barbertonensis
+|
++-----------------------------------------------------------Amblyomma_variegatum
+
+Tree in newick format:
+
+((((((((((Althepus_christae:0.0320532781,(Althepus_menglaensis:0.0096573265,Althepus_qingyuani:0.0033873219)100:0.0042488891)97:0.0060461770,Althepus_erectus:0.0290191630)88:0.0063590856,(Althepus_stonei:0.0287568631,Althepus_phadaengensis:0.0311729049)99:0.0032617419)100:0.0256305784,((Althepus_duan:0.0447084668,Althepus_tibiatus:0.0670453427)91:0.0130826838,((((((Althepus_duoji:0.0195831239,Althepus_tuqi:0.0196829657)100:0.0096766888,Althepus_kuan:0.0238252630)100:0.0146599807,((Althepus_lakmueangensis:0.0094851138,Althepus_muangensis:0.0058924957)99:0.0036746089,Althepus_tharnlodensis:0.0000020295)100:0.0153611482)100:0.0361102268,(((Althepus_jiandan:0.0258539262,Althepus_xianxi:0.0368343991)100:0.0385553704,Althepus_flabellaris:0.0086501089)97:0.0037351128,((Althepus_leucosternum:0.0230331497,Althepus_tadetuensis:0.0206379856)100:0.0119976504,Althepus_tanhuang:0.0630376444)98:0.0123368047)100:0.0113686526)100:0.0122763424,((Althepus_huoyan:0.0297275740,Althepus_natmataungensis:0.0317257386)87:0.0146337588,(Althepus_languensis:0.0077991755,Althepus_qiqiu:0.0059748570)100:0.0371287517)87:0.0132118909)59:0.0062535686,((((Althepus_bamensis:0.0453908536,Althepus_suayaiensis:0.0736782489)89:0.0189189551,Althepus_shanhu:0.0985583501)37:0.0000471471,(Althepus_thanlaensis:0.0230237410,Althepus_viengkeoensis:0.0079946568)95:0.0226424789)19:0.0000025234,Althepus_changmao:0.0589805951)46:0.0072406609)53:0.0025283526)64:0.0130186625)89:0.0292693983,((((Althepus_hongguangi:0.0096836791,Althepus_sepakuensis:0.0141161502)100:0.0231537397,(Althepus_javanensis:0.0047613012,Althepus_qianhuang:0.0000021929)100:0.0585716349)99:0.0502305100,Althepus_yizhuang:0.0612593364)90:0.0149987969,Althepus_guan:0.0751211366)72:0.0056362700)100:0.0558737041,(((((Leclercera_khaoyai:0.0384268162,Leclercera_thamkaewensis:0.0419944839)100:0.0065036875,Leclercera_yandou:0.0852723250)100:0.0178722514,Leclercera_thamsangensis:0.0522282718)100:0.0271710419,((((((Leclercera_undulata:0.0186800996,Leclercera_shanzi:0.0141375731)100:0.0103540814,Leclercera_yuanzhui:0.0198383987)96:0.0127925711,Leclercera_maochong:0.0430646884)100:0.0409679001,(Leclercera_banensis:0.0266750366,(Leclercera_dumuzhou:0.0244906771,Leclercera_suwanensis:0.0288235176)100:0.0080492001)100:0.0471225948)94:0.0173165543,((Leclercera_duandai:0.0851678243,(Leclercera_hponensis:0.0328836495,(Leclercera_lizi:0.0646347468,(Leclercera_paiensis:0.0249454181,Leclercera_xiaodai:0.0290385276)100:0.0257949272)98:0.0086545449)100:0.0175277290)81:0.0102342057,(((Leclercera_ekteenensis:0.0149396965,(Leclercera_niuqu:0.0136319535,Leclercera_zhaoi:0.0194455334)100:0.0038609685)100:0.0275981936,Leclercera_yanjing:0.0582638607)68:0.0073373698,((Leclercera_nagarjunensis:0.0023144237,(Leclercera_sanjiao:0.0040026048,Leclercera_zhamensis:0.0185071266)100:0.0044737064)100:0.0475521320,(Leclercera_sidai:0.0252434825,Leclercera_zanggaensis:0.0384374107)95:0.0074585261)98:0.0132235237)97:0.0107232476)80:0.0085819828)71:0.0029369806,((Leclercera_jianzuiyu:0.0794993690,Leclercera_yamaensis:0.0543285154)75:0.0157097986,Leclercera_xiangbabang:0.1690407177)43:0.0040944498)96:0.0138851601)95:0.0122916084,((Leclercera_spinata:0.0802039531,Leclercera_mianqiu:0.0269810976)100:0.0635117263,Leclercera_selasihensis:0.1139329923)100:0.1284491508)96:0.0149864706)86:0.0115029836,((Luzonacera_chang:0.0242492937,(Luzonacera_duan:0.0316960734,Luzonacera_lattuensis:0.0405353275)98:0.0092644519)99:0.0157342068,(Luzonacera_francescoballarini:0.0754467747,Luzonacera_peterjaegeri:0.0544707655)64:0.0135401919)100:0.0599798574)84:0.0060326077,(((((((Flexicrurum_minutum:0.0036648550,Flexicrurum_flexicrurum:0.0008121280)100:0.0366671694,Flexicrurum_qishi:0.0169305119)99:0.0188677788,Flexicrurum_longispina:0.0263272051)100:0.0836837290,Qiongocera_hongjunensis:0.0585890971)100:0.0962217325,(Relictocera_qianzi:0.0700492770,(Relictocera_qiyi:0.0630679470,(Relictocera_sigen:0.0382101273,Relictocera_wugen:0.0364241763)100:0.0297048168)100:0.0240432085)98:0.0228242618)56:0.0016344129,(((Psiloderces_fredstonei:0.0084486400,Sinoderces_saraburiensis:0.0059267137)100:0.0159508114,Sinoderces_dewaroopensis:0.0342849443)100:0.0286136255,(((Sinoderces_aiensis:0.0460592702,(Sinoderces_taichi:0.0162868461,Sinoderces_xueae:0.0168963947)100:0.0189296253)100:0.0237750604,((Sinoderces_exilis:0.0262318050,Sinoderces_nawanensis:0.0263070852)100:0.0061876251,Sinoderces_luohanensis:0.0314637781)100:0.0137003481)81:0.0013925248,(((Sinoderces_khanensis:0.0127843212,Sinoderces_phathaoensis:0.0084474217)100:0.0113929347,Sinoderces_kieoensis:0.0107830054)100:0.0299008132,Sinoderces_wenshanensis:0.0328127178)92:0.0060434401)100:0.0211843794)100:0.0256439488)100:0.0377894426,((((((((((Merizocera_cruciata:0.0383621925,(Merizocera_kurunegala:0.0356274936,Merizocera_peraderiya:0.0332246393)100:0.0184677407)99:0.0129475103,Merizocera_thenna:0.0443067989)100:0.0105452937,(Merizocera_colombo:0.0406976325,Merizocera_kandy:0.0254155771)100:0.0118356783)100:0.0187799110,(Merizocera_ratnapura:0.0410859436,Merizocera_uva:0.0878554092)100:0.0295609790)100:0.0126432739,Merizocera_galle:0.0988884445)59:0.0052554333,(Merizocera_betong:0.0767631242,(Merizocera_crinita:0.0262710911,Merizocera_mandai:0.0268112904)100:0.0354046935)74:0.0162817905)59:0.0042270531,Merizocera_ranong:0.0930363867)88:0.0070452930,(Merizocera_phuket:0.0405802293,(Merizocera_yala:0.0443077221,Merizocera_krabi:0.0312316322)99:0.0152481404)99:0.0516936012)98:0.0072944309,Psiloderces_incomptus:0.0734710577)88:0.0062653455,(((((((((Psiloderces_suthepensis:0.0372953503,Thaiderces_chujiao:0.0633054819)100:0.0041213859,((Thaiderces_vulgaris:0.0286090491,Thaiderces_thamphrikensis:0.0467650230)100:0.0117188661,Thaiderces_thamphadaengensis:0.0543453395)98:0.0054122928)100:0.0151933617,(Thaiderces_fengniao:0.0499171579,Thaiderces_haima:0.0623542942)99:0.0142105753)99:0.0099485863,((((Thaiderces_jian:0.0383054509,Thaiderces_tuoyuan:0.0378275295)100:0.0166467058,Thaiderces_miantiao:0.0624396358)97:0.0059994831,Thaiderces_jiazi:0.0778234882)95:0.0068557418,Thaiderces_zuichun:0.0719314822)100:0.0194882571)100:0.0107477470,((Thaiderces_djojosudharmoi:0.0337105069,Thaiderces_yangcong:0.0453460707)100:0.0169614564,(Thaiderces_ngalauindahensis:0.0334032897,Thaiderces_rimbu:0.0119952321)100:0.0466798124)100:0.0125938990)94:0.0153062783,(Thaiderces_ganlan:0.0403520022,Thaiderces_peterjaegeri:0.0288158811)100:0.0564399630)98:0.0187454238,((((((Psiloderces_bangkiraiensis:0.0137663836,Psiloderces_kalimantan:0.0271503079)100:0.0179303611,Psiloderces_grohotensis:0.0430894685)100:0.0141244206,(Psiloderces_bolang:0.0326022439,((Psiloderces_malinoensis:0.0210711547,Psiloderces_wangou:0.0239429180)100:0.0185842477,Psiloderces_torajanus:0.0513809563)95:0.0055213203)95:0.0053856907)95:0.0115924602,Psiloderces_palopoensis:0.0698151054)100:0.0227169079,(Psiloderces_cattienensis:0.0652422770,Psiloderces_pingguo:0.0449690678)100:0.0438201739)75:0.0085478351,(((Psiloderces_cuyapoensis:0.0320896543,(Psiloderces_gawanaensis:0.0184069645,Psiloderces_bontocensis:0.0076179302)100:0.0189249768)99:0.0055432612,Psiloderces_xichang:0.0280058104)100:0.0232001593,Psiloderces_heise:0.0616761781)100:0.0460255127)98:0.0157369843)91:0.0111102889,Thaiderces_shuzi:0.1373044926)90:0.0038399530,((((Merizocera_baoshan:0.0379874589,Merizocera_tengchong:0.0488700989)99:0.0170904819,(Merizocera_kachin:0.0247400391,Merizocera_putao:0.0322579873)100:0.0225901640)99:0.0098576632,((Merizocera_hponkanrazi:0.0482472559,((Merizocera_lincang:0.0000029932,Merizocera_yuxi:0.0047514470)100:0.0260382187,Merizocera_wenshan:0.0304088450)100:0.0237632703)97:0.0073609054,Merizocera_wui:0.0708587773)98:0.0066896508)100:0.0430689267,((Merizocera_nyingchi:0.0266615239,Merizocera_mainling:0.0108794468)100:0.0555382760,Merizocera_tak:0.0853707088)80:0.0050674390)82:0.0086219085)77:0.0048634840)99:0.0320177088)98:0.0135754490)98:0.0438920350,Aphonopelma_seemanni:0.1334725641)83:0.0210497439,Anyphops_barbertonensis:0.1151619653,Amblyomma_variegatum:0.5061789361);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -74741.338577
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                +--Althepus_christae
+                             +--| (97)
+                             |  |  +--Althepus_menglaensis
+                             |  +--| (100)
+                             |     +--Althepus_qingyuani
+                          +--| (88)
+                          |  +--Althepus_erectus
+                       +--| (100)
+                       |  |  +--Althepus_stonei
+                       |  +--| (99)
+                       |     +--Althepus_phadaengensis
+                    +--| (89)
+                    |  |     +----Althepus_duan
+                    |  |  +--| (91)
+                    |  |  |  +------Althepus_tibiatus
+                    |  +--| (64)
+                    |     |                  +--Althepus_duoji
+                    |     |               +--| (100)
+                    |     |               |  +--Althepus_tuqi
+                    |     |            +--| (100)
+                    |     |            |  +--Althepus_kuan
+                    |     |        +---| (100)
+                    |     |        |   |     +--Althepus_lakmueangensis
+                    |     |        |   |  +--| (99)
+                    |     |        |   |  |  +--Althepus_muangensis
+                    |     |        |   +--| (100)
+                    |     |        |      +--Althepus_tharnlodensis
+                    |     |     +--| (100)
+                    |     |     |  |         +--Althepus_jiandan
+                    |     |     |  |     +---| (100)
+                    |     |     |  |     |   +---Althepus_xianxi
+                    |     |     |  |  +--| (97)
+                    |     |     |  |  |  +--Althepus_flabellaris
+                    |     |     |  +--| (100)
+                    |     |     |     |     +--Althepus_leucosternum
+                    |     |     |     |  +--| (100)
+                    |     |     |     |  |  +--Althepus_tadetuensis
+                    |     |     |     +--| (98)
+                    |     |     |        +------Althepus_tanhuang
+                    |     |  +--| (59)
+                    |     |  |  |     +--Althepus_huoyan
+                    |     |  |  |  +--| (87)
+                    |     |  |  |  |  +--Althepus_natmataungensis
+                    |     |  |  +--| (87)
+                    |     |  |     |   +--Althepus_languensis
+                    |     |  |     +---| (100)
+                    |     |  |         +--Althepus_qiqiu
+                    |     +--| (53)
+                    |        |           +----Althepus_bamensis
+                    |        |        +--| (89)
+                    |        |        |  +-------Althepus_suayaiensis
+                    |        |     +--| (37)
+                    |        |     |  +----------Althepus_shanhu
+                    |        |  +--| (19)
+                    |        |  |  |  +--Althepus_thanlaensis
+                    |        |  |  +--| (95)
+                    |        |  |     +--Althepus_viengkeoensis
+                    |        +--| (46)
+                    |           +-----Althepus_changmao
+              +-----| (100)
+              |     |             +--Althepus_hongguangi
+              |     |          +--| (100)
+              |     |          |  +--Althepus_sepakuensis
+              |     |     +----| (99)
+              |     |     |    |     +--Althepus_javanensis
+              |     |     |    +-----| (100)
+              |     |     |          +--Althepus_qianhuang
+              |     |  +--| (90)
+              |     |  |  +------Althepus_yizhuang
+              |     +--| (72)
+              |        +-------Althepus_guan
+           +--| (86)
+           |  |              +---Leclercera_khaoyai
+           |  |           +--| (100)
+           |  |           |  +---Leclercera_thamkaewensis
+           |  |        +--| (100)
+           |  |        |  +---------Leclercera_yandou
+           |  |     +--| (100)
+           |  |     |  +-----Leclercera_thamsangensis
+           |  |  +--| (95)
+           |  |  |  |                  +--Leclercera_undulata
+           |  |  |  |               +--| (100)
+           |  |  |  |               |  +--Leclercera_shanzi
+           |  |  |  |            +--| (96)
+           |  |  |  |            |  +--Leclercera_yuanzhui
+           |  |  |  |        +---| (100)
+           |  |  |  |        |   +----Leclercera_maochong
+           |  |  |  |     +--| (94)
+           |  |  |  |     |  |    +--Leclercera_banensis
+           |  |  |  |     |  +----| (100)
+           |  |  |  |     |       |  +--Leclercera_dumuzhou
+           |  |  |  |     |       +--| (100)
+           |  |  |  |     |          +--Leclercera_suwanensis
+           |  |  |  |  +--| (71)
+           |  |  |  |  |  |     +---------Leclercera_duandai
+           |  |  |  |  |  |  +--| (81)
+           |  |  |  |  |  |  |  |  +--Leclercera_hponensis
+           |  |  |  |  |  |  |  +--| (100)
+           |  |  |  |  |  |  |     |  +------Leclercera_lizi
+           |  |  |  |  |  |  |     +--| (98)
+           |  |  |  |  |  |  |        |  +--Leclercera_paiensis
+           |  |  |  |  |  |  |        +--| (100)
+           |  |  |  |  |  |  |           +--Leclercera_xiaodai
+           |  |  |  |  |  +--| (80)
+           |  |  |  |  |     |        +--Leclercera_ekteenensis
+           |  |  |  |  |     |     +--| (100)
+           |  |  |  |  |     |     |  |  +--Leclercera_niuqu
+           |  |  |  |  |     |     |  +--| (100)
+           |  |  |  |  |     |     |     +--Leclercera_zhaoi
+           |  |  |  |  |     |  +--| (68)
+           |  |  |  |  |     |  |  +-----Leclercera_yanjing
+           |  |  |  |  |     +--| (97)
+           |  |  |  |  |        |       +--Leclercera_nagarjunensis
+           |  |  |  |  |        |  +----| (100)
+           |  |  |  |  |        |  |    |  +--Leclercera_sanjiao
+           |  |  |  |  |        |  |    +--| (100)
+           |  |  |  |  |        |  |       +--Leclercera_zhamensis
+           |  |  |  |  |        +--| (98)
+           |  |  |  |  |           |  +--Leclercera_sidai
+           |  |  |  |  |           +--| (95)
+           |  |  |  |  |              +---Leclercera_zanggaensis
+           |  |  |  +--| (96)
+           |  |  |     |     +--------Leclercera_jianzuiyu
+           |  |  |     |  +--| (75)
+           |  |  |     |  |  +-----Leclercera_yamaensis
+           |  |  |     +--| (43)
+           |  |  |        +-------------------Leclercera_xiangbabang
+           |  +--| (96)
+           |     |                     +--------Leclercera_spinata
+           |     |              +------| (100)
+           |     |              |      +--Leclercera_mianqiu
+           |     +--------------| (100)
+           |                    +------------Leclercera_selasihensis
+        +--| (84)
+        |  |         +--Luzonacera_chang
+        |  |      +--| (99)
+        |  |      |  |  +--Luzonacera_duan
+        |  |      |  +--| (98)
+        |  |      |     +---Luzonacera_lattuensis
+        |  +------| (100)
+        |         |  +-------Luzonacera_francescoballarini
+        |         +--| (64)
+        |            +-----Luzonacera_peterjaegeri
+   +----| (98)
+   |    |                                    +--Flexicrurum_minutum
+   |    |                                +---| (100)
+   |    |                                |   +--Flexicrurum_flexicrurum
+   |    |                             +--| (99)
+   |    |                             |  +--Flexicrurum_qishi
+   |    |                    +--------| (100)
+   |    |                    |        +--Flexicrurum_longispina
+   |    |         +----------| (100)
+   |    |         |          +-----Qiongocera_hongjunensis
+   |    |      +--| (56)
+   |    |      |  |  +-------Relictocera_qianzi
+   |    |      |  +--| (98)
+   |    |      |     |  +------Relictocera_qiyi
+   |    |      |     +--| (100)
+   |    |      |        |  +---Relictocera_sigen
+   |    |      |        +--| (100)
+   |    |      |           +---Relictocera_wugen
+   |    |  +---| (100)
+   |    |  |   |        +--Psiloderces_fredstonei
+   |    |  |   |     +--| (100)
+   |    |  |   |     |  +--Sinoderces_saraburiensis
+   |    |  |   |  +--| (100)
+   |    |  |   |  |  +---Sinoderces_dewaroopensis
+   |    |  |   +--| (100)
+   |    |  |      |        +----Sinoderces_aiensis
+   |    |  |      |     +--| (100)
+   |    |  |      |     |  |  +--Sinoderces_taichi
+   |    |  |      |     |  +--| (100)
+   |    |  |      |     |     +--Sinoderces_xueae
+   |    |  |      |  +--| (81)
+   |    |  |      |  |  |     +--Sinoderces_exilis
+   |    |  |      |  |  |  +--| (100)
+   |    |  |      |  |  |  |  +--Sinoderces_nawanensis
+   |    |  |      |  |  +--| (100)
+   |    |  |      |  |     +--Sinoderces_luohanensis
+   |    |  |      +--| (100)
+   |    |  |         |        +--Sinoderces_khanensis
+   |    |  |         |     +--| (100)
+   |    |  |         |     |  +--Sinoderces_phathaoensis
+   |    |  |         |  +--| (100)
+   |    |  |         |  |  +--Sinoderces_kieoensis
+   |    |  |         +--| (92)
+   |    |  |            +--Sinoderces_wenshanensis
+   |    +--| (98)
+   |       |                             +---Merizocera_cruciata
+   |       |                          +--| (99)
+   |       |                          |  |  +---Merizocera_kurunegala
+   |       |                          |  +--| (100)
+   |       |                          |     +--Merizocera_peraderiya
+   |       |                       +--| (100)
+   |       |                       |  +----Merizocera_thenna
+   |       |                    +--| (100)
+   |       |                    |  |  +---Merizocera_colombo
+   |       |                    |  +--| (100)
+   |       |                    |     +--Merizocera_kandy
+   |       |                 +--| (100)
+   |       |                 |  |  +---Merizocera_ratnapura
+   |       |                 |  +--| (100)
+   |       |                 |     +---------Merizocera_uva
+   |       |              +--| (59)
+   |       |              |  +----------Merizocera_galle
+   |       |           +--| (59)
+   |       |           |  |  +--------Merizocera_betong
+   |       |           |  +--| (74)
+   |       |           |     |   +--Merizocera_crinita
+   |       |           |     +---| (100)
+   |       |           |         +--Merizocera_mandai
+   |       |        +--| (88)
+   |       |        |  +----------Merizocera_ranong
+   |       |     +--| (98)
+   |       |     |  |     +---Merizocera_phuket
+   |       |     |  +-----| (99)
+   |       |     |        |  +----Merizocera_yala
+   |       |     |        +--| (99)
+   |       |     |           +--Merizocera_krabi
+   |       |  +--| (88)
+   |       |  |  +-------Psiloderces_incomptus
+   |       +--| (99)
+   |          |                          +---Psiloderces_suthepensis
+   |          |                       +--| (100)
+   |          |                       |  +------Thaiderces_chujiao
+   |          |                    +--| (100)
+   |          |                    |  |     +--Thaiderces_vulgaris
+   |          |                    |  |  +--| (100)
+   |          |                    |  |  |  +----Thaiderces_thamphrikensis
+   |          |                    |  +--| (98)
+   |          |                    |     +-----Thaiderces_thamphadaengensis
+   |          |                 +--| (99)
+   |          |                 |  |  +----Thaiderces_fengniao
+   |          |                 |  +--| (99)
+   |          |                 |     +------Thaiderces_haima
+   |          |              +--| (100)
+   |          |              |  |           +---Thaiderces_jian
+   |          |              |  |        +--| (100)
+   |          |              |  |        |  +---Thaiderces_tuoyuan
+   |          |              |  |     +--| (97)
+   |          |              |  |     |  +------Thaiderces_miantiao
+   |          |              |  |  +--| (95)
+   |          |              |  |  |  +--------Thaiderces_jiazi
+   |          |              |  +--| (100)
+   |          |              |     +-------Thaiderces_zuichun
+   |          |           +--| (94)
+   |          |           |  |     +--Thaiderces_djojosudharmoi
+   |          |           |  |  +--| (100)
+   |          |           |  |  |  +----Thaiderces_yangcong
+   |          |           |  +--| (100)
+   |          |           |     |    +--Thaiderces_ngalauindahensis
+   |          |           |     +----| (100)
+   |          |           |          +--Thaiderces_rimbu
+   |          |        +--| (98)
+   |          |        |  |     +---Thaiderces_ganlan
+   |          |        |  +-----| (100)
+   |          |        |        +--Thaiderces_peterjaegeri
+   |          |     +--| (91)
+   |          |     |  |                 +--Psiloderces_bangkiraiensis
+   |          |     |  |              +--| (100)
+   |          |     |  |              |  +--Psiloderces_kalimantan
+   |          |     |  |           +--| (100)
+   |          |     |  |           |  +----Psiloderces_grohotensis
+   |          |     |  |        +--| (95)
+   |          |     |  |        |  |  +--Psiloderces_bolang
+   |          |     |  |        |  +--| (95)
+   |          |     |  |        |     |     +--Psiloderces_malinoensis
+   |          |     |  |        |     |  +--| (100)
+   |          |     |  |        |     |  |  +--Psiloderces_wangou
+   |          |     |  |        |     +--| (95)
+   |          |     |  |        |        +-----Psiloderces_torajanus
+   |          |     |  |     +--| (100)
+   |          |     |  |     |  +-------Psiloderces_palopoensis
+   |          |     |  |  +--| (75)
+   |          |     |  |  |  |    +------Psiloderces_cattienensis
+   |          |     |  |  |  +----| (100)
+   |          |     |  |  |       +----Psiloderces_pingguo
+   |          |     |  +--| (98)
+   |          |     |     |          +--Psiloderces_cuyapoensis
+   |          |     |     |       +--| (99)
+   |          |     |     |       |  |  +--Psiloderces_gawanaensis
+   |          |     |     |       |  +--| (100)
+   |          |     |     |       |     +--Psiloderces_bontocensis
+   |          |     |     |    +--| (100)
+   |          |     |     |    |  +--Psiloderces_xichang
+   |          |     |     +----| (100)
+   |          |     |          +------Psiloderces_heise
+   |          |  +--| (90)
+   |          |  |  +---------------Thaiderces_shuzi
+   |          +--| (77)
+   |             |             +---Merizocera_baoshan
+   |             |          +--| (99)
+   |             |          |  +----Merizocera_tengchong
+   |             |       +--| (99)
+   |             |       |  |  +--Merizocera_kachin
+   |             |       |  +--| (100)
+   |             |       |     +--Merizocera_putao
+   |             |  +----| (100)
+   |             |  |    |     +----Merizocera_hponkanrazi
+   |             |  |    |  +--| (97)
+   |             |  |    |  |  |     +--Merizocera_lincang
+   |             |  |    |  |  |  +--| (100)
+   |             |  |    |  |  |  |  +--Merizocera_yuxi
+   |             |  |    |  |  +--| (100)
+   |             |  |    |  |     +--Merizocera_wenshan
+   |             |  |    +--| (98)
+   |             |  |       +-------Merizocera_wui
+   |             +--| (82)
+   |                |        +--Merizocera_nyingchi
+   |                |  +-----| (100)
+   |                |  |     +--Merizocera_mainling
+   |                +--| (80)
+   |                   +---------Merizocera_tak
++--| (83)
+|  +--------------Aphonopelma_seemanni
+|
++------------Anyphops_barbertonensis
+|
++-----------------------------------------------------------Amblyomma_variegatum
+
+
+Consensus tree in newick format: 
+
+((((((((((Althepus_christae:0.0319867675,(Althepus_menglaensis:0.0096596472,Althepus_qingyuani:0.0033859065)100:0.0042437085)97:0.0061216221,Althepus_erectus:0.0290187174)88:0.0063539310,(Althepus_stonei:0.0287588908,Althepus_phadaengensis:0.0311718786)99:0.0032625333)100:0.0256302381,((Althepus_duan:0.0447092586,Althepus_tibiatus:0.0670465488)91:0.0130834487,((((((Althepus_duoji:0.0195830892,Althepus_tuqi:0.0196835043)100:0.0096772562,Althepus_kuan:0.0238250231)100:0.0146601441,((Althepus_lakmueangensis:0.0094848216,Althepus_muangensis:0.0058927164)99:0.0036758989,Althepus_tharnlodensis:0.0000025336)100:0.0153591747)100:0.0361091222,(((Althepus_jiandan:0.0258539874,Althepus_xianxi:0.0368348040)100:0.0385557438,Althepus_flabellaris:0.0086504743)97:0.0037335453,((Althepus_leucosternum:0.0230348625,Althepus_tadetuensis:0.0206390204)100:0.0119962579,Althepus_tanhuang:0.0630365747)98:0.0123365014)100:0.0113703467)100:0.0122775572,((Althepus_huoyan:0.0296691533,Althepus_natmataungensis:0.0317314153)87:0.0147022353,(Althepus_languensis:0.0077989929,Althepus_qiqiu:0.0059750164)100:0.0371282769)87:0.0132094987)59:0.0062524342,((((Althepus_bamensis:0.0453916440,Althepus_suayaiensis:0.0736783830)89:0.0189116525,Althepus_shanhu:0.0985593237)37:0.0000765439,(Althepus_thanlaensis:0.0230248402,Althepus_viengkeoensis:0.0079938903)95:0.0226444641)19:0.0000028081,Althepus_changmao:0.0589740145)46:0.0072097633)53:0.0025289905)64:0.0130209878)89:0.0292981754,((((Althepus_hongguangi:0.0096968876,Althepus_sepakuensis:0.0141128931)100:0.0231917106,(Althepus_javanensis:0.0047623307,Althepus_qianhuang:0.0000025270)100:0.0585641970)99:0.0501555171,Althepus_yizhuang:0.0612484901)90:0.0150686210,Althepus_guan:0.0751209574)72:0.0055334888)100:0.0558396050,(((((Leclercera_khaoyai:0.0384234881,Leclercera_thamkaewensis:0.0419952749)100:0.0065042965,Leclercera_yandou:0.0852712932)100:0.0178731627,Leclercera_thamsangensis:0.0522296764)100:0.0271776997,((((((Leclercera_undulata:0.0186807262,Leclercera_shanzi:0.0141366176)100:0.0103549883,Leclercera_yuanzhui:0.0198364361)96:0.0127920481,Leclercera_maochong:0.0430635054)100:0.0409675454,(Leclercera_banensis:0.0266748378,(Leclercera_dumuzhou:0.0244895612,Leclercera_suwanensis:0.0288224280)100:0.0080486414)100:0.0471221609)94:0.0173152321,((Leclercera_duandai:0.0851690267,(Leclercera_hponensis:0.0328824324,(Leclercera_lizi:0.0646337729,(Leclercera_paiensis:0.0249302892,Leclercera_xiaodai:0.0290423529)100:0.0258151781)98:0.0086523969)100:0.0175265375)81:0.0102328148,(((Leclercera_ekteenensis:0.0149388208,(Leclercera_niuqu:0.0136318388,Leclercera_zhaoi:0.0194445757)100:0.0038610667)100:0.0275987019,Leclercera_yanjing:0.0582621326)68:0.0073366299,((Leclercera_nagarjunensis:0.0023180998,(Leclercera_sanjiao:0.0040526020,Leclercera_zhamensis:0.0184778493)100:0.0044107893)100:0.0475595684,(Leclercera_sidai:0.0252418929,Leclercera_zanggaensis:0.0384373352)95:0.0074566413)98:0.0132284335)97:0.0107208518)80:0.0085841216)71:0.0029358309,((Leclercera_jianzuiyu:0.0795036697,Leclercera_yamaensis:0.0543272303)75:0.0155492564,Leclercera_xiangbabang:0.1689249288)43:0.0042562703)96:0.0138803021)95:0.0122933333,((Leclercera_spinata:0.0802022057,Leclercera_mianqiu:0.0269849468)100:0.0633808778,Leclercera_selasihensis:0.1140142249)100:0.1285969506)96:0.0149896406)86:0.0114941882,((Luzonacera_chang:0.0242505964,(Luzonacera_duan:0.0316947866,Luzonacera_lattuensis:0.0405349871)98:0.0092643461)99:0.0157383349,(Luzonacera_francescoballarini:0.0754444765,Luzonacera_peterjaegeri:0.0544687313)64:0.0135354347)100:0.0599850479)84:0.0060373244,(((((((Flexicrurum_minutum:0.0036656114,Flexicrurum_flexicrurum:0.0008126939)100:0.0366673355,Flexicrurum_qishi:0.0169292026)99:0.0188725597,Flexicrurum_longispina:0.0263222626)100:0.0836875612,Qiongocera_hongjunensis:0.0585885174)100:0.0962177079,(Relictocera_qianzi:0.0700482853,(Relictocera_qiyi:0.0630647541,(Relictocera_sigen:0.0382088811,Relictocera_wugen:0.0364243114)100:0.0297064133)100:0.0240447104)98:0.0228224613)56:0.0016355168,(((Psiloderces_fredstonei:0.0084487502,Sinoderces_saraburiensis:0.0059269847)100:0.0159502165,Sinoderces_dewaroopensis:0.0342846911)100:0.0286126782,(((Sinoderces_aiensis:0.0460590661,(Sinoderces_taichi:0.0162872260,Sinoderces_xueae:0.0168958666)100:0.0189287515)100:0.0237754346,((Sinoderces_exilis:0.0262326169,Sinoderces_nawanensis:0.0263064998)100:0.0061884682,Sinoderces_luohanensis:0.0314631040)100:0.0136997628)81:0.0013940190,(((Sinoderces_khanensis:0.0127842027,Sinoderces_phathaoensis:0.0084470438)100:0.0113931520,Sinoderces_kieoensis:0.0107819584)100:0.0299006039,Sinoderces_wenshanensis:0.0328125625)92:0.0060411114)100:0.0211842297)100:0.0256442268)100:0.0377887862,((((((((((Merizocera_cruciata:0.0383621059,(Merizocera_kurunegala:0.0356263121,Merizocera_peraderiya:0.0332232997)100:0.0184676524)99:0.0129478728,Merizocera_thenna:0.0443053955)100:0.0105455523,(Merizocera_colombo:0.0406964684,Merizocera_kandy:0.0254145426)100:0.0118357570)100:0.0187817720,(Merizocera_ratnapura:0.0410902588,Merizocera_uva:0.0878502024)100:0.0295540731)100:0.0126392605,Merizocera_galle:0.0988853238)59:0.0052552533,(Merizocera_betong:0.0767599457,(Merizocera_crinita:0.0262696184,Merizocera_mandai:0.0268119261)100:0.0354050866)74:0.0162829355)59:0.0042287101,Merizocera_ranong:0.0930333772)88:0.0070464019,(Merizocera_phuket:0.0405787125,(Merizocera_yala:0.0443055233,Merizocera_krabi:0.0312303691)99:0.0152488953)99:0.0516913370)98:0.0072959896,Psiloderces_incomptus:0.0734696993)88:0.0062611079,(((((((((Psiloderces_suthepensis:0.0372959868,Thaiderces_chujiao:0.0633036372)100:0.0041221290,((Thaiderces_vulgaris:0.0286093738,Thaiderces_thamphrikensis:0.0467636292)100:0.0117200605,Thaiderces_thamphadaengensis:0.0543433626)98:0.0054121101)100:0.0151935283,(Thaiderces_fengniao:0.0499160779,Thaiderces_haima:0.0623532579)99:0.0142107534)99:0.0099499041,((((Thaiderces_jian:0.0383047740,Thaiderces_tuoyuan:0.0378262037)100:0.0166460367,Thaiderces_miantiao:0.0624383874)97:0.0059998013,Thaiderces_jiazi:0.0778234954)95:0.0068552145,Thaiderces_zuichun:0.0719316955)100:0.0194888119)100:0.0107477816,((Thaiderces_djojosudharmoi:0.0337096901,Thaiderces_yangcong:0.0453442072)100:0.0169611261,(Thaiderces_ngalauindahensis:0.0334011063,Thaiderces_rimbu:0.0119965838)100:0.0466776080)100:0.0125955961)94:0.0153034228,(Thaiderces_ganlan:0.0403500296,Thaiderces_peterjaegeri:0.0288160391)100:0.0564393361)98:0.0187452593,((((((Psiloderces_bangkiraiensis:0.0137667620,Psiloderces_kalimantan:0.0271489622)100:0.0179305521,Psiloderces_grohotensis:0.0430881440)100:0.0141252138,(Psiloderces_bolang:0.0326002080,((Psiloderces_malinoensis:0.0210703834,Psiloderces_wangou:0.0239435293)100:0.0185839355,Psiloderces_torajanus:0.0513803240)95:0.0055212115)95:0.0053856421)95:0.0115940255,Psiloderces_palopoensis:0.0698129698)100:0.0227162959,(Psiloderces_cattienensis:0.0652422334,Psiloderces_pingguo:0.0449684726)100:0.0438198010)75:0.0085489750,(((Psiloderces_cuyapoensis:0.0320888699,(Psiloderces_gawanaensis:0.0184082391,Psiloderces_bontocensis:0.0076177549)100:0.0189230180)99:0.0055432078,Psiloderces_xichang:0.0280060370)100:0.0232008494,Psiloderces_heise:0.0616744126)100:0.0460249472)98:0.0157365026)91:0.0111036215,Thaiderces_shuzi:0.1373018002)90:0.0038493008,((((Merizocera_baoshan:0.0379843421,Merizocera_tengchong:0.0488722612)99:0.0170892253,(Merizocera_kachin:0.0247432198,Merizocera_putao:0.0322521365)100:0.0225928548)99:0.0098571381,((Merizocera_hponkanrazi:0.0482596746,((Merizocera_lincang:0.0000026095,Merizocera_yuxi:0.0047513900)100:0.0260289176,Merizocera_wenshan:0.0304386895)100:0.0237700693)97:0.0073559729,Merizocera_wui:0.0708578796)98:0.0066873615)100:0.0430674604,((Merizocera_nyingchi:0.0266650020,Merizocera_mainling:0.0108777955)100:0.0555313655,Merizocera_tak:0.0853668589)80:0.0050695708)82:0.0086196109)77:0.0048685908)99:0.0320201731)98:0.0135755724)98:0.0438918029,Aphonopelma_seemanni:0.1334742086)83:0.0210469048,Anyphops_barbertonensis:0.1151682937,Amblyomma_variegatum:0.5061963462);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 00:34:56 2027
+Total CPU time used: 684.91661 seconds (0h:11m:24s)
+Total wall-clock time used: 699.5476749 seconds (0h:11m:39s)
+

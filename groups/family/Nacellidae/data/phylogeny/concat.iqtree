@@ -1,0 +1,320 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 41 taxa with 6 partitions and 2840 total sites (33.9033% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	29	381	232	149	111	111	12S.fasta
+   2	DNA	29	400	164	75	219	219	16S.fasta
+   3	DNA	17	719	187	69	512	512	28S.fasta
+   4	DNA	40	606	308	218	279	279	COI.fasta
+   5	DNA	23	411	206	204	168	168	CYTB.fasta
+   6	DNA	26	323	113	88	213	213	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM2+F+R3:12S.fasta,K3Pu+F+I+R2:16S.fasta,K2P+G4:28S.fasta,TN+F+I+R3:COI.fasta,HKY+F+R2:CYTB.fasta,TNe+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM2+F+R3         -3155.105    6332.210 + 3.03e-314    6332.926 + 3.23e-314    6375.581 + 1.48e-323
+   2  K3Pu+F+I+R2       -2036.906    4091.811 + 3.03e-314    4092.273 + 3.23e-314    4127.734 + 1.48e-323
+   3  K2P+G4            -2359.885    4725.770 + 3.03e-314    4725.804 + 3.23e-314    4739.504 + 1.48e-323
+   4  TN+F+I+R3         -6591.503   13205.007 + 3.03e-314   13205.451 + 3.23e-314   13253.482 + 1.48e-323
+   5  HKY+F+R2          -3212.801    6439.601 + 3.03e-314    6439.879 + 3.23e-314    6467.732 + 1.48e-323
+   6  TNe+G4            -1866.928    3741.856 + 3.03e-314    3741.982 + 3.23e-314    3756.967 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM2+F+R3      1.0889  TIM2{2.4409,5.68205,15.9353}+F{0.414327,0.147981,0.158604,0.279088}+R3{0.507908,0.132808,0.338047,0.843708,0.154045,4.20224}
+   2  K3Pu+F+I+R2    0.3239  K3Pu{10.0086,2.40898}+F{0.304276,0.196978,0.212666,0.28608}+I{0.394232}+R2{0.551791,0.903834,0.0539764,9.28688}
+   3  K2P+G4         0.1184  K2P{2.59359}+FQ+G4{0.579066}
+   4  TN+F+I+R3      1.9143  TN{14.1218,6.56103}+F{0.202381,0.164804,0.2441,0.388714}+I{0.370385}+R3{0.312324,0.162952,0.216239,1.97704,0.101051,5.16166}
+   5  HKY+F+R2       2.2620  HKY{7.14564}+F{0.284344,0.226611,0.137326,0.351719}+R2{0.697779,0.194127,0.302221,2.86063}
+   6  TNe+G4         0.3736  TNe{2.72398,4.86622}+FQ+G4{0.169149}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -19212.3989 (s.e. 399.1571)
+Unconstrained log-likelihood (without tree): -12247.2983
+Number of free parameters (#branches + #model parameters): 123
+Akaike information criterion (AIC) score: 38670.7979
+Corrected Akaike information criterion (AICc) score: 38682.0291
+Bayesian information criterion (BIC) score: 39402.8397
+
+Marginal log-likelihood of the tree: -22246.8449
+Marginal Akaike information criterion (mAIC) score: 44739.6899
+
+Total tree length (sum of branch lengths): 5.3419
+Sum of internal branch lengths: 1.1386 (21.3148% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Aplysia_californica' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                           +--Cellana_capensis
+                        +--| (82)
+                        |  +--Cellana_karachiensis
+                     +--| (100)
+                     |  |  +--Cellana_eucosmia
+                     |  +--| (100)
+                     |     +**Cellana_rota
+                  +--| (81)
+                  |  +--Cellana_radiata
+               +--| (82)
+               |  |  +--Cellana_taitensis
+               |  +--| (100)
+               |     +--Cellana_orientalis
+            +--| (79)
+            |  +--Cellana_toreuma
+         +--| (86)
+         |  |     +--Cellana_pricei
+         |  |  +--| (47)
+         |  |  |  +--Cellana_dira
+         |  +--| (60)
+         |     +--Cellana_howensis
+      +--| (43)
+      |  |     +--Cellana_exarata
+      |  |  +--| (95)
+      |  |  |  |  +--Cellana_sandwicensis
+      |  |  |  +--| (99)
+      |  |  |     +--Cellana_talcosa
+      |  +--| (99)
+      |     |     +--Cellana_grata
+      |     |  +--| (90)
+      |     |  |  +--Cellana_mazatlandica
+      |     +--| (90)
+      |        +--Cellana_nigrolineata
+   +--| (31)
+   |  |     +--Cellana_solida
+   |  |  +--| (100)
+   |  |  |  +--Cellana_tramoserica
+   |  +--| (98)
+   |     +--Cellana_testudinaria
++--| (94)
+|  |        +--Cellana_denticulata
+|  |     +--| (100)
+|  |     |  +--Cellana_strigilis
+|  |  +--| (99)
+|  |  |  +--Cellana_ornata
+|  +--| (88)
+|     |        +--Cellana_flava
+|     |     +--| (96)
+|     |     |  +--Cellana_ardosiaea
+|     |  +--| (86)
+|     |  |  +--Cellana_stellifera
+|     +--| (96)
+|        +--Cellana_radians
+|
+|              +**Nacella_concinna
+|           +--| (100)
+|           |  +--Nacella_delesserti
+|        +--| (75)
+|        |  +--Nacella_kerguelenensis
+|     +--| (83)
+|     |  |        +--Nacella_deaurata
+|     |  |     +--| (95)
+|     |  |     |  +--Nacella_flammea
+|     |  |  +--| (100)
+|     |  |  |  |  +--Nacella_magellanica
+|     |  |  |  +--| (95)
+|     |  |  |     +--Nacella_mytilina
+|     |  +--| (100)
+|     |     +--Nacella_clypeater
+|  +--| (100)
+|  |  |     +--Nacella_edgari
+|  |  |  +--| (87)
+|  |  |  |  +--Nacella_terroris
+|  |  +--| (99)
+|  |     +**Nacella_macquariensis
++--| (85)
+|  |    +-----------------------------Lottia_gigantea
+|  +----| (99)
+|       +----Eulepetopsis_vitrea
+|
++-----------------------------------------------------------Aplysia_californica
+
+Tree in newick format:
+
+((((((((((Cellana_capensis:0.0352678674,Cellana_karachiensis:0.0429842676)82:0.0017761070,(Cellana_eucosmia:0.0036960667,Cellana_rota:0.0000010034)100:0.0186105533)100:0.0261016517,Cellana_radiata:0.0522900662)81:0.0090529780,(Cellana_taitensis:0.0273737184,Cellana_orientalis:0.0212741732)100:0.0225167034)82:0.0272620993,Cellana_toreuma:0.0663175338)79:0.0161833936,((Cellana_pricei:0.0805907075,Cellana_dira:0.0421808424)47:0.0070061875,Cellana_howensis:0.0680529796)60:0.0119928494)86:0.0496012070,((Cellana_exarata:0.0390720275,(Cellana_sandwicensis:0.0158375720,Cellana_talcosa:0.0115165269)99:0.0122040345)95:0.0078829569,((Cellana_grata:0.0191759404,Cellana_mazatlandica:0.0127721181)90:0.0071273466,Cellana_nigrolineata:0.0495936613)90:0.0044448619)99:0.0485825443)43:0.0194488981,((Cellana_solida:0.0231013088,Cellana_tramoserica:0.0274023790)100:0.0265730076,Cellana_testudinaria:0.0377208131)98:0.0252184508)31:0.0126622546,(((Cellana_denticulata:0.0062200374,Cellana_strigilis:0.0101217438)100:0.0639438157,Cellana_ornata:0.1044523396)99:0.1341263321,(((Cellana_flava:0.0140390519,Cellana_ardosiaea:0.0143154762)96:0.0092352519,Cellana_stellifera:0.0317085556)86:0.0046461878,Cellana_radians:0.0233862116)96:0.0466164153)88:0.0160211695)94:0.0975674893,(((((Nacella_concinna:0.0002252109,Nacella_delesserti:0.0038503505)100:0.0200716067,Nacella_kerguelenensis:0.0246426817)75:0.0038357455,(((Nacella_deaurata:0.0011735362,Nacella_flammea:0.0015422316)95:0.0006521464,(Nacella_magellanica:0.0007840391,Nacella_mytilina:0.0004107645)95:0.0005282241)100:0.0101281447,Nacella_clypeater:0.0197881742)100:0.0145477900)83:0.0104224965,((Nacella_edgari:0.0014983373,Nacella_terroris:0.0030619412)87:0.0005152569,Nacella_macquariensis:0.0000020585)99:0.0133278214)100:0.0782933708,(Lottia_gigantea:1.0517886973,Eulepetopsis_vitrea:0.1734930958)99:0.1939348335)85:0.0659598495,Aplysia_californica:2.0405954223);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -19215.255007
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                        +--Cellana_capensis
+                     +--| (82)
+                     |  +--Cellana_karachiensis
+                  +--| (100)
+                  |  |  +--Cellana_eucosmia
+                  |  +--| (100)
+                  |     +--Cellana_rota
+               +--| (81)
+               |  +--Cellana_radiata
+            +--| (82)
+            |  |  +--Cellana_taitensis
+            |  +--| (100)
+            |     +--Cellana_orientalis
+         +--| (79)
+         |  +--Cellana_toreuma
+      +--| (86)
+      |  |     +--Cellana_pricei
+      |  |  +--| (47)
+      |  |  |  +--Cellana_dira
+      |  +--| (60)
+      |     +--Cellana_howensis
+   +--| (43)
+   |  |     +--Cellana_exarata
+   |  |  +--| (95)
+   |  |  |  |  +--Cellana_sandwicensis
+   |  |  |  +--| (99)
+   |  |  |     +--Cellana_talcosa
+   |  +--| (99)
+   |     |     +--Cellana_grata
+   |     |  +--| (90)
+   |     |  |  +--Cellana_mazatlandica
+   |     +--| (90)
+   |        +--Cellana_nigrolineata
++--| (94)
+|  |           +--Cellana_denticulata
+|  |        +--| (100)
+|  |        |  +--Cellana_strigilis
+|  |     +--| (99)
+|  |     |  +--Cellana_ornata
+|  |  +--| (88)
+|  |  |  |        +--Cellana_flava
+|  |  |  |     +--| (96)
+|  |  |  |     |  +--Cellana_ardosiaea
+|  |  |  |  +--| (86)
+|  |  |  |  |  +--Cellana_stellifera
+|  |  |  +--| (96)
+|  |  |     +--Cellana_radians
+|  +--| (48)
+|     |     +--Cellana_solida
+|     |  +--| (100)
+|     |  |  +--Cellana_tramoserica
+|     +--| (98)
+|        +--Cellana_testudinaria
+|
+|              +--Nacella_concinna
+|           +--| (100)
+|           |  +--Nacella_delesserti
+|        +--| (75)
+|        |  +--Nacella_kerguelenensis
+|     +--| (83)
+|     |  |        +--Nacella_deaurata
+|     |  |     +--| (95)
+|     |  |     |  +--Nacella_flammea
+|     |  |  +--| (100)
+|     |  |  |  |  +--Nacella_magellanica
+|     |  |  |  +--| (95)
+|     |  |  |     +--Nacella_mytilina
+|     |  +--| (100)
+|     |     +--Nacella_clypeater
+|  +--| (100)
+|  |  |     +--Nacella_edgari
+|  |  |  +--| (87)
+|  |  |  |  +--Nacella_terroris
+|  |  +--| (99)
+|  |     +--Nacella_macquariensis
++--| (85)
+|  |    +-----------------------------Lottia_gigantea
+|  +----| (99)
+|       +----Eulepetopsis_vitrea
+|
++-----------------------------------------------------------Aplysia_californica
+
+
+Consensus tree in newick format: 
+
+(((((((((Cellana_capensis:0.0351927045,Cellana_karachiensis:0.0426526993)82:0.0020222459,(Cellana_eucosmia:0.0036897232,Cellana_rota:0.0000029838)100:0.0185754888)100:0.0260081487,Cellana_radiata:0.0522804457)81:0.0090709055,(Cellana_taitensis:0.0273246976,Cellana_orientalis:0.0212782141)100:0.0224707158)82:0.0271068352,Cellana_toreuma:0.0662395088)79:0.0158102336,((Cellana_pricei:0.0808017660,Cellana_dira:0.0421879847)47:0.0073412218,Cellana_howensis:0.0676071860)60:0.0119985247)86:0.0489371869,((Cellana_exarata:0.0388975257,(Cellana_sandwicensis:0.0158570525,Cellana_talcosa:0.0114857086)99:0.0124011429)95:0.0080316047,((Cellana_grata:0.0190795877,Cellana_mazatlandica:0.0128452472)90:0.0070803782,Cellana_nigrolineata:0.0494775297)90:0.0043275329)99:0.0493610363)43:0.0167930999,((((Cellana_denticulata:0.0061237433,Cellana_strigilis:0.0101906492)100:0.0669677906,Cellana_ornata:0.1010999450)99:0.1328164756,(((Cellana_flava:0.0139769965,Cellana_ardosiaea:0.0143438253)96:0.0091718542,Cellana_stellifera:0.0317465945)86:0.0044032666,Cellana_radians:0.0236588806)96:0.0500573526)88:0.0228878113,((Cellana_solida:0.0230750681,Cellana_tramoserica:0.0273480427)100:0.0268027843,Cellana_testudinaria:0.0373479766)98:0.0256918547)48:0.0036477857)94:0.1071962458,(((((Nacella_concinna:0.0002267904,Nacella_delesserti:0.0038390838)100:0.0200148100,Nacella_kerguelenensis:0.0245644494)75:0.0038463060,(((Nacella_deaurata:0.0011712031,Nacella_flammea:0.0015383904)95:0.0006504879,(Nacella_magellanica:0.0007819834,Nacella_mytilina:0.0004085855)95:0.0005281923)100:0.0101470391,Nacella_clypeater:0.0197159712)100:0.0145347376)83:0.0101336248,((Nacella_edgari:0.0014948660,Nacella_terroris:0.0030546707)87:0.0005125532,Nacella_macquariensis:0.0000026912)99:0.0135165718)100:0.0752980090,(Lottia_gigantea:1.0520456615,Eulepetopsis_vitrea:0.1743055221)99:0.1967962434)85:0.0650435679,Aplysia_californica:2.0399413075);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 21:08:46 2026
+Total CPU time used: 44.834247 seconds (0h:0m:44s)
+Total wall-clock time used: 45.52814078 seconds (0h:0m:45s)
+

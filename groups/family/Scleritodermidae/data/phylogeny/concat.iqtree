@@ -1,0 +1,208 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 16 taxa with 2 partitions and 1164 total sites (30.4338% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	14	496	125	41	345	345	28S.fasta
+   2	DNA	9	668	186	95	448	448	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM+F+G4:28S.fasta,HKY+F+G4:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM+F+G4          -1556.758    3129.516 + 3.01e-314    3129.812 + 3.23e-314    3163.169 + 1.48e-323
+   2  HKY+F+G4          -2253.269    4518.539 + 3.01e-314    4518.666 + 3.23e-314    4545.565 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM+F+G4       0.4669  TIM{0.948812,0.378798,3.26602}+F{0.247624,0.257285,0.32315,0.171941}+G4{0.629675}
+   2  HKY+F+G4       1.3958  HKY{4.51273}+F{0.257309,0.154591,0.216573,0.371527}+G4{0.236071}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -3805.7263 (s.e. 92.1787)
+Unconstrained log-likelihood (without tree): -4598.8726
+Number of free parameters (#branches + #model parameters): 42
+Akaike information criterion (AIC) score: 7695.4526
+Corrected Akaike information criterion (AICc) score: 7698.6747
+Bayesian information criterion (BIC) score: 7907.9565
+
+Marginal log-likelihood of the tree: -4481.7819
+Marginal Akaike information criterion (mAIC) score: 9047.5639
+
+Total tree length (sum of branch lengths): 1.1842
+Sum of internal branch lengths: 0.2530 (21.3642% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Amphimedon_nodosa' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                       +---Aciculites_ciliata
+                    +--| (79)
+                    |  |        +--Microscleroderma_herdmani
+                    |  |     +--| (96)
+                    |  |     |  +--Microscleroderma_novaezelandiae
+                    |  |  +--| (61)
+                    |  |  |  +--Aciculites_manawatawhi
+                    |  +--| (50)
+                    |     +--Aciculites_cribrophora
+                 +--| (60)
+                 |  +--Scleritoderma_nodosum
+              +--| (51)
+              |  |     +**Aciculites_orientalis
+              |  |  +--| (86)
+              |  |  |  +**Aciculites_sulcus
+              |  +--| (97)
+              |     +**Aciculites_pulchra
+           +--| (58)
+           |  +--Scleritoderma_camusi
+        +--| (62)
+        |  +**Scleritoderma_flabelliforme
++-------| (96)
+|       |  +**Scleritoderma_tortuga
+|       +--| (81)
+|          +**Setidium_obtectum
+|
+|      +---------Stelletta_grubii
++------| (95)
+|      +----------Cinachyrella_kuekenthali
+|
++-----------------------------------------------------------Amphimedon_nodosa
+
+Tree in newick format:
+
+(((((((Aciculites_ciliata:0.0459581162,(((Microscleroderma_herdmani:0.0138234716,Microscleroderma_novaezelandiae:0.0034448751)96:0.0246228235,Aciculites_manawatawhi:0.0051307338)61:0.0035477823,Aciculites_cribrophora:0.0197475039)50:0.0076794937)79:0.0107283196,Scleritoderma_nodosum:0.0144500722)60:0.0060194714,((Aciculites_orientalis:0.0000010000,Aciculites_sulcus:0.0000010000)86:0.0042337301,Aciculites_pulchra:0.0000010000)97:0.0172500545)51:0.0029565731,Scleritoderma_camusi:0.0018178927)58:0.0018726342,Scleritoderma_flabelliforme:0.0000010000)62:0.0185389933,(Scleritoderma_tortuga:0.0000010000,Setidium_obtectum:0.0000010000)81:0.0034487637)96:0.0887727021,(Stelletta_grubii:0.1048156351,Cinachyrella_kuekenthali:0.1115049815)95:0.0710128660,Amphimedon_nodosa:0.6028493139);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -3805.728631
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                       +---Aciculites_ciliata
+                    +--| (79)
+                    |  |        +--Microscleroderma_herdmani
+                    |  |     +--| (96)
+                    |  |     |  +--Microscleroderma_novaezelandiae
+                    |  |  +--| (61)
+                    |  |  |  +--Aciculites_manawatawhi
+                    |  +--| (50)
+                    |     +--Aciculites_cribrophora
+                 +--| (60)
+                 |  +--Scleritoderma_nodosum
+              +--| (51)
+              |  |     +--Aciculites_orientalis
+              |  |  +--| (86)
+              |  |  |  +--Aciculites_sulcus
+              |  +--| (97)
+              |     +--Aciculites_pulchra
+           +--| (58)
+           |  +--Scleritoderma_camusi
+        +--| (62)
+        |  +--Scleritoderma_flabelliforme
++-------| (96)
+|       |  +--Scleritoderma_tortuga
+|       +--| (81)
+|          +--Setidium_obtectum
+|
+|      +---------Stelletta_grubii
++------| (95)
+|      +----------Cinachyrella_kuekenthali
+|
++-----------------------------------------------------------Amphimedon_nodosa
+
+
+Consensus tree in newick format: 
+
+(((((((Aciculites_ciliata:0.0459991186,(((Microscleroderma_herdmani:0.0138424748,Microscleroderma_novaezelandiae:0.0034453330)96:0.0245999692,Aciculites_manawatawhi:0.0050891448)61:0.0036279342,Aciculites_cribrophora:0.0197582034)50:0.0076840259)79:0.0107158594,Scleritoderma_nodosum:0.0144619517)60:0.0060311968,((Aciculites_orientalis:0.0000029749,Aciculites_sulcus:0.0000029749)86:0.0042376376,Aciculites_pulchra:0.0000029749)97:0.0172649427)51:0.0029553420,Scleritoderma_camusi:0.0018197346)58:0.0018728620,Scleritoderma_flabelliforme:0.0000024036)62:0.0185178423,(Scleritoderma_tortuga:0.0000029749,Setidium_obtectum:0.0000029749)81:0.0034555701)96:0.0886252037,(Stelletta_grubii:0.1048006211,Cinachyrella_kuekenthali:0.1115367714)95:0.0710802580,Amphimedon_nodosa:0.6032610537);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 00:41:34 2027
+Total CPU time used: 4.756986 seconds (0h:0m:4s)
+Total wall-clock time used: 4.83734417 seconds (0h:0m:4s)
+

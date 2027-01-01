@@ -1,0 +1,264 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 27 taxa with 6 partitions and 4233 total sites (44.2616% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	11	312	225	174	73	73	12S.fasta
+   2	DNA	15	429	262	189	163	163	16S.fasta
+   3	DNA	12	1435	121	46	1316	1316	18S.fasta
+   4	DNA	17	1338	218	67	1178	1178	28S.fasta
+   5	DNA	25	377	172	120	226	226	COI.fasta
+   6	DNA	13	342	153	116	203	203	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TIM+F+G4:12S.fasta,TIM2+F+G4:16S.fasta,TPM2u+I:18S.fasta,TIM3+F+R2:28S.fasta,GTR+F+I+G4:COI.fasta,TIM+R2:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TIM+F+G4          -2522.132    5060.264 + 3.03e-314    5060.739 + 3.23e-314    5090.208 + 1.48e-323
+   2  TIM2+F+G4         -3385.555    6787.110 + 3.03e-314    6787.453 + 3.23e-314    6819.602 + 1.48e-323
+   3  TPM2u+I           -2927.942    5863.885 + 3.03e-314    5863.913 + 3.23e-314    5884.960 + 1.48e-323
+   4  TIM3+F+R2         -3141.322    6300.644 + 3.03e-314    6300.780 + 3.23e-314    6347.434 + 1.48e-323
+   5  GTR+F+I+G4        -3152.328    6326.656 + 3.03e-314    6327.379 + 3.23e-314    6369.910 + 1.48e-323
+   6  TIM+R2            -2065.202    4142.403 + 3.03e-314    4142.654 + 3.23e-314    4165.412 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TIM+F+G4       3.4703  TIM{1.48617,2.29999,4.26874}+F{0.393967,0.135479,0.136929,0.333624}+G4{0.967031}
+   2  TIM2+F+G4      2.4625  TIM2{5.19959,6.1701,11.4949}+F{0.382323,0.141405,0.144143,0.332129}+G4{0.525404}
+   3  TPM2u+F+I      0.1015  TPM2u{2.29127,4.11195}+F{0.259885,0.224289,0.268815,0.247011}+I{0.773583}
+   4  TIM3+F+R2      0.1841  TIM3{0.408752,1.79269,4.12082}+F{0.239292,0.261349,0.311368,0.187991}+R2{0.937323,0.472899,0.0626773,8.88267}
+   5  GTR+F+I+G4     2.9715  GTR{0.45544,10.9453,3.14434,0.601197,4.95726}+F{0.262887,0.177817,0.21156,0.347737}+I{0.442279}+G4{0.421903}
+   6  TIM+F+R2       1.7005  TIM{4.61263,2.1566,8.82495}+F{0.248643,0.280749,0.267293,0.203316}+R2{0.625955,0.0419642,0.374045,2.60325}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -17189.3926 (s.e. 326.4305)
+Unconstrained log-likelihood (without tree): -15338.5114
+Number of free parameters (#branches + #model parameters): 102
+Akaike information criterion (AIC) score: 34582.7851
+Corrected Akaike information criterion (AICc) score: 34587.8728
+Bayesian information criterion (BIC) score: 35230.5531
+
+Marginal log-likelihood of the tree: -20944.4776
+Marginal Akaike information criterion (mAIC) score: 42092.9552
+
+Total tree length (sum of branch lengths): 1.5062
+Sum of internal branch lengths: 0.5255 (34.8894% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Heptathela_kimurai' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                          +------------Atypus_affinis
+                       +--| (78)
+                       |  |            +----Atypus_baotianmanensis
+                       |  |         +--| (49)
+                       |  |         |  |     +--Atypus_yajuni
+                       |  |         |  |  +--| (100)
+                       |  |         |  |  |  +--Atypus_sacculatus
+                       |  |         |  +--| (67)
+                       |  |         |     +-------Atypus_yaozu
+                       |  |      +--| (23)
+                       |  |      |  |        +**Atypus_baotingensis
+                       |  |      |  |  +-----| (95)
+                       |  |      |  |  |     +-----Atypus_ledongensis
+                       |  |      |  +--| (17)
+                       |  |      |     |  +------Atypus_jianfengensis
+                       |  |      |     +--| (19)
+                       |  |      |        +----------Atypus_yanjingensis
+                       |  |   +--| (17)
+                       |  |   |  |     +**Atypus_heterothecus
+                       |  |   |  |  +--| (90)
+                       |  |   |  |  |  +**Atypus_muralis
+                       |  |   |  +--| (56)
+                       |  |   |     +-------Atypus_siyiensis
+                       |  +---| (91)
+                       |      |     +**Atypus_karschi
+                       |      |  +--| (59)
+                       |      |  |  +----------------Sphodros_abboti
+                       |      +--| (26)
+                       |         +--------Atypus_piceus
+               +-------| (100)
+               |       |       +----Sphodros_atlanticus
+               |       +-------| (98)
+               |               +----Sphodros_niger
+            +--| (72)
+            |  |                                +--Calommata_hangzhica
+            |  |                             +--| (97)
+            |  |                             |  |  +-------Calommata_signata
+            |  |                             |  +--| (95)
+            |  |                             |     +--Calommata_yuanjiangica
+            |  +-----------------------------| (100)
+            |                                +----Calommata_jinggangica
+    +-------| (100)
+    |       +--------------------------Atypoides_gertschi
++---| (76)
+|   |             +------------Synothele_arrakis
+|   +-------------| (100)
+|                 +---------------------Aphonopelma_seemanni
+|
+|                           +---------Selenops_insularis
++---------------------------| (100)
+|                           +----------------------Salticus_scenicus
+|
++------------------------------------------------Heptathela_kimurai
+
+Tree in newick format:
+
+((((((Atypus_affinis:0.0472397036,((((Atypus_baotianmanensis:0.0184461916,((Atypus_yajuni:0.0023437981,Atypus_sacculatus:0.0036067764)100:0.0134583822,Atypus_yaozu:0.0295437691)67:0.0055998146)49:0.0014816321,((Atypus_baotingensis:0.0000020393,Atypus_ledongensis:0.0249845619)95:0.0222185685,(Atypus_jianfengensis:0.0289859251,Atypus_yanjingensis:0.0424179690)19:0.0091940258)17:0.0128225139)23:0.0047576409,((Atypus_heterothecus:0.0000025281,Atypus_muralis:0.0000025310)90:0.0082386368,Atypus_siyiensis:0.0300444345)56:0.0018359144)17:0.0061777828,((Atypus_karschi:0.0000024349,Sphodros_abboti:0.0632460623)59:0.0063553161,Atypus_piceus:0.0361212142)26:0.0055904029)91:0.0168104574)78:0.0117149330,(Sphodros_atlanticus:0.0207266906,Sphodros_niger:0.0197078046)98:0.0312202815)100:0.0305682437,((Calommata_hangzhica:0.0114092046,(Calommata_signata:0.0292083785,Calommata_yuanjiangica:0.0094013349)95:0.0027530655)97:0.0138322703,Calommata_jinggangica:0.0213886269)100:0.1096156994)72:0.0144652627,Atypoides_gertschi:0.1014093737)100:0.0319475340,(Synothele_arrakis:0.0505845374,Aphonopelma_seemanni:0.0807111354)100:0.0539038082)76:0.0157874172,(Selenops_insularis:0.0376880723,Salticus_scenicus:0.0849746130)100:0.1034033128,Heptathela_kimurai:0.1782750686);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -17190.399015
+Robinson-Foulds distance between ML tree and consensus tree: 10
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                          +------------Atypus_affinis
+                       +--| (78)
+                       |  |            +----Atypus_baotianmanensis
+                       |  |         +--| (49)
+                       |  |         |  |     +--Atypus_yajuni
+                       |  |         |  |  +--| (100)
+                       |  |         |  |  |  +--Atypus_sacculatus
+                       |  |         |  +--| (67)
+                       |  |         |     +------Atypus_yaozu
+                       |  |      +--| (22)
+                       |  |      |  |     +--Atypus_heterothecus
+                       |  |      |  |  +--| (90)
+                       |  |      |  |  |  +--Atypus_muralis
+                       |  |      |  +--| (56)
+                       |  |      |     +-------Atypus_siyiensis
+                       |  |   +--| (9)
+                       |  |   |  |       +--Atypus_baotingensis
+                       |  |   |  |  +----| (95)
+                       |  |   |  |  |    +-----Atypus_ledongensis
+                       |  |   |  +--| (34)
+                       |  |   |     +--------Atypus_jianfengensis
+                       |  +---| (91)
+                       |      |     +--Atypus_karschi
+                       |      |  +--| (59)
+                       |      |  |  +----------------Sphodros_abboti
+                       |      +--| (27)
+                       |         |  +-----Atypus_piceus
+                       |         +--| (48)
+                       |            +---------Atypus_yanjingensis
+               +-------| (100)
+               |       |       +----Sphodros_atlanticus
+               |       +-------| (98)
+               |               +-----Sphodros_niger
+            +--| (72)
+            |  |                                +--Calommata_hangzhica
+            |  |                             +--| (97)
+            |  |                             |  |  +-------Calommata_signata
+            |  |                             |  +--| (95)
+            |  |                             |     +--Calommata_yuanjiangica
+            |  +-----------------------------| (100)
+            |                                +----Calommata_jinggangica
+    +-------| (100)
+    |       +--------------------------Atypoides_gertschi
++---| (76)
+|   |             +------------Synothele_arrakis
+|   +-------------| (100)
+|                 +---------------------Aphonopelma_seemanni
+|
+|                           +---------Selenops_insularis
++---------------------------| (100)
+|                           +----------------------Salticus_scenicus
+|
++------------------------------------------------Heptathela_kimurai
+
+
+Consensus tree in newick format: 
+
+((((((Atypus_affinis:0.0484944718,((((Atypus_baotianmanensis:0.0204337206,((Atypus_yajuni:0.0024484481,Atypus_sacculatus:0.0035226622)100:0.0141728567,Atypus_yaozu:0.0282457723)67:0.0057170890)49:0.0037259387,((Atypus_heterothecus:0.0000027794,Atypus_muralis:0.0000024467)90:0.0081395581,Atypus_siyiensis:0.0302801309)56:0.0021842873)22:0.0075725544,((Atypus_baotingensis:0.0002385592,Atypus_ledongensis:0.0251793151)95:0.0201205919,Atypus_jianfengensis:0.0350594918)34:0.0137455594)9:0.0000022156,((Atypus_karschi:0.0000023888,Sphodros_abboti:0.0632982987)59:0.0082767379,(Atypus_piceus:0.0236507979,Atypus_yanjingensis:0.0398650297)48:0.0111570621)27:0.0048738800)91:0.0162637147)78:0.0111640172,(Sphodros_atlanticus:0.0192474233,Sphodros_niger:0.0219782979)98:0.0322664025)100:0.0306180257,((Calommata_hangzhica:0.0113521714,(Calommata_signata:0.0292814835,Calommata_yuanjiangica:0.0094336791)95:0.0028764499)97:0.0139498522,Calommata_jinggangica:0.0213574798)100:0.1096529597)72:0.0145287495,Atypoides_gertschi:0.1012756131)100:0.0320757835,(Synothele_arrakis:0.0507756386,Aphonopelma_seemanni:0.0808075972)100:0.0541372716)76:0.0158148948,(Selenops_insularis:0.0376165805,Salticus_scenicus:0.0852751422)100:0.1035815826,Heptathela_kimurai:0.1790807207);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 17:31:29 2026
+Total CPU time used: 30.432755 seconds (0h:0m:30s)
+Total wall-clock time used: 30.97846985 seconds (0h:0m:30s)
+

@@ -1,0 +1,353 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 50 taxa with 4 partitions and 3096 total sites (41.2041% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	13	591	132	309	240	240	16S.fasta
+   2	DNA	41	743	263	181	419	419	28S.fasta
+   3	DNA	43	808	180	90	626	626	COI.fasta
+   4	DNA	19	954	392	258	537	537	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: HKY+F:16S.fasta,TIM3+I+R2:28S.fasta,HKY+F+R2:COI.fasta,TIM2e+I+R2:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  HKY+F             -2474.223    4958.446 + 3.04e-314    4958.549 + 3.23e-314    4980.355 + 1.48e-323
+   2  TIM3+I+R2         -4522.225    9058.449 + 3.04e-314    9058.602 + 3.23e-314    9090.724 + 1.48e-323
+   3  HKY+F+R2          -2805.943    5625.885 + 3.04e-314    5626.025 + 3.23e-314    5658.747 + 1.48e-323
+   4  TIM2e+I+R2        -4945.245    9904.491 + 3.04e-314    9904.609 + 3.23e-314    9938.515 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  HKY+F          0.5508  HKY{1.45554}+F{0.296758,0.176238,0.234122,0.292882}
+   2  TIM3+F+I+R2    0.7574  TIM3{0.521024,3.5131,6.014}+F{0.240453,0.228193,0.296529,0.234824}+I{0.368173}+R2{0.505224,0.732432,0.126603,4.97584}
+   3  HKY+F+R2       0.2114  HKY{5.77577}+F{0.282089,0.168554,0.184661,0.364695}+R2{0.871048,0.355044,0.128952,5.35656}
+   4  TIM2e+I+R2     2.1351  TIM2e{1.69617,1.8487,4.37826}+FQ+I{0.367864}+R2{0.445812,0.472836,0.186324,4.23565}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -14664.4279 (s.e. 260.1750)
+Unconstrained log-likelihood (without tree): -13057.0212
+Number of free parameters (#branches + #model parameters): 125
+Akaike information criterion (AIC) score: 29578.8557
+Corrected Akaike information criterion (AICc) score: 29589.4618
+Bayesian information criterion (BIC) score: 30333.5890
+
+Marginal log-likelihood of the tree: -18644.7210
+Marginal Akaike information criterion (mAIC) score: 37539.4420
+
+Total tree length (sum of branch lengths): 2.2248
+Sum of internal branch lengths: 0.8809 (39.5968% of tree length)
+
+WARNING: 4 near-zero internal branches (<0.0003) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Thouarella_pendulina' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+             +--Anthelia_glauca
+          +--| (100)
+          |  |  +**Anthelia_philippinense
+          |  +--| (100)
+          |     +--Anthelia_ternatana
+       +--| (89)
+       |  |                                             +-------------Anthelia_rosea
+       |  |                                          +--| (59)
+       |  |                                          |  |  +--Xenia_blumi
+       |  |                                          |  +--| (100)
+       |  |                                          |     |  +--Xenia_kuekenthali
+       |  |                                          |     +--| (100)
+       |  |                                          |        +**Xenia_novaecaledoniae
+       |  |                 +------------------------| (93)
+       |  |                 |                        |     +**Heteroxenia_medioensis
+       |  |                 |                        |  +--| (82)
+       |  |                 |                        |  |  +**Heteroxenia_minuta
+       |  |                 |                        +--| (71)
+       |  |                 |                           |     +--Heteroxenia_elisabethae
+       |  |                 |                           |  +--| (96)
+       |  |                 |                           |  |  +--Xenia_puertogalerae
+       |  |                 |                           +--| (52)
+       |  |                 |                              +--Xenia_sansibariana
+       |  |              +--| (72)
+       |  |              |  |  +**Heteroxenia_fuscescens
+       |  |              |  +**| (74)
+       |  |              |     +--Heteroxenia_mindorensis
+       |  |           +--| (55)
+       |  |           |  |                    +**Xenia_umbellata
+       |  |           |  |                 +--| (100)
+       |  |           |  |                 |  +**Xenia_hicksoni
+       |  |           |  |              +--| (85)
+       |  |           |  |              |  |           +--Ovabunda_ainex
+       |  |           |  |              |  |        +**| (55)
+       |  |           |  |              |  |        |  |  +--Ovabunda_arabica
+       |  |           |  |              |  |        |  +--| (99)
+       |  |           |  |              |  |        |     +--Ovabunda_biseriata
+       |  |           |  |              |  |     +--| (97)
+       |  |           |  |              |  |     |  |  +--Ovabunda_faraunensis
+       |  |           |  |              |  |     |  +--| (96)
+       |  |           |  |              |  |     |     +--Ovabunda_verseveldti
+       |  |           |  |              |  |  +--| (95)
+       |  |           |  |              |  |  |  |        +**Ovabunda_crenata
+       |  |           |  |              |  |  |  |     +**| (89)
+       |  |           |  |              |  |  |  |     |  +**Ovabunda_hamsina
+       |  |           |  |              |  |  |  |  +--| (98)
+       |  |           |  |              |  |  |  |  |  +**Ovabunda_impulsatilla
+       |  |           |  |              |  |  |  +--| (95)
+       |  |           |  |              |  |  |     +**Ovabunda_gohari
+       |  |           |  |              |  +--| (99)
+       |  |           |  |              |     +--Ovabunda_macrospiculata
+       |  |           |  |           +--| (100)
+       |  |           |  |           |  +--Ovabunda_andamanensis
+       |  |           |  |        +--| (98)
+       |  |           |  |        |  |  +--Xenia_lepida
+       |  |           |  |        |  +--| (99)
+       |  |           |  |        |     +--Xenia_viridis
+       |  |           |  |     +--| (96)
+       |  |           |  |     |  +--Xenia_fisheri
+       |  |           |  |  +--| (94)
+       |  |           |  |  |  +--Xenia_ternatana
+       |  |           |  +--| (72)
+       |  |           |     +--Xenia_lillieae
+       |  |        +--| (99)
+       |  |        |  |  +--Asterospicularia_laurae
+       |  |        |  +--| (99)
+       |  |        |     +--Asterospicularia_randalli
+       |  |     +--| (92)
+       |  |     |  |           +--Sarcothelia_edmondsoni
+       |  |     |  |        +--| (89)
+       |  |     |  |        |  |  +--Xenia_kusimotoensis
+       |  |     |  |        |  +--| (99)
+       |  |     |  |        |     |  +**Xenia_membranacea
+       |  |     |  |        |     +--| (100)
+       |  |     |  |        |        +**Unomia_stolonifera
+       |  |     |  |     +**| (55)
+       |  |     |  |     |  +--Latissimia_ningalooensis
+       |  |     |  |  +--| (90)
+       |  |     |  |  |  +--Yamazatum_iubatum
+       |  |     |  +--| (94)
+       |  |     |     +--Sansibia_flava
+       |  |  +--| (100)
+       |  |  |  |  +--Sympodium_caeruleum
+       |  |  |  +--| (98)
+       |  |  |     |  +--Sympodium_arbusculum
+       |  |  |     +--| (99)
+       |  |  |        +--Sympodium_yonaguniensis
+       |  +--| (68)
+       |     +--Protodendron_repens
++------| (100)
+|      |  +--Caementabunda_simplex
+|      +--| (100)
+|         +--Conglomeratusclera_coerulea
+|
+|  +---------Pacifigorgia_media
++--| (99)
+|  +----Acanthogorgia_aspera
+|
++---------------------------------------------------------Thouarella_pendulina
+
+Tree in newick format:
+
+((((Anthelia_glauca:0.0280118702,(Anthelia_philippinense:0.0000020622,Anthelia_ternatana:0.0036276234)100:0.0224049875)100:0.0377113631,((((((((Anthelia_rosea:0.1509823056,(Xenia_blumi:0.0361725053,(Xenia_kuekenthali:0.0004898778,Xenia_novaecaledoniae:0.0000010000)100:0.0264282953)100:0.0318135442)59:0.0167238839,((Heteroxenia_medioensis:0.0000028740,Heteroxenia_minuta:0.0000010000)82:0.0008243174,((Heteroxenia_elisabethae:0.0055925617,Xenia_puertogalerae:0.0042653369)96:0.0104164639,Xenia_sansibariana:0.0071013002)52:0.0108266504)71:0.0138026712)93:0.2609559986,(Heteroxenia_fuscescens:0.0000021030,Heteroxenia_mindorensis:0.0013700871)74:0.0003107326)72:0.0311800666,(((((((Xenia_umbellata:0.0000021321,Xenia_hicksoni:0.0000010000)100:0.0056190977,((((Ovabunda_ainex:0.0007357728,(Ovabunda_arabica:0.0003682787,Ovabunda_biseriata:0.0007335823)99:0.0011059091)55:0.0000010000,(Ovabunda_faraunensis:0.0018539098,Ovabunda_verseveldti:0.0003725470)96:0.0003633520)97:0.0017106702,(((Ovabunda_crenata:0.0000010000,Ovabunda_hamsina:0.0000010000)89:0.0000010000,Ovabunda_impulsatilla:0.0000025390)98:0.0007344112,Ovabunda_gohari:0.0000010000)95:0.0008797757)95:0.0013322588,Ovabunda_macrospiculata:0.0064810359)99:0.0053514739)85:0.0012462729,Ovabunda_andamanensis:0.0014994333)100:0.0253104955,(Xenia_lepida:0.0106678793,Xenia_viridis:0.0055691678)99:0.0091296461)98:0.0099058572,Xenia_fisheri:0.0302670727)96:0.0060176113,Xenia_ternatana:0.0408767068)94:0.0084554944,Xenia_lillieae:0.0252511246)72:0.0074451516)55:0.0022948853,(Asterospicularia_laurae:0.0010935622,Asterospicularia_randalli:0.0044676564)99:0.0376929346)99:0.0130675259,((((Sarcothelia_edmondsoni:0.0106958615,(Xenia_kusimotoensis:0.0105150932,(Xenia_membranacea:0.0000028760,Unomia_stolonifera:0.0000010000)100:0.0064756247)99:0.0107357199)89:0.0034227922,Latissimia_ningalooensis:0.0369944655)55:0.0000020850,Yamazatum_iubatum:0.0095661607)90:0.0072257483,Sansibia_flava:0.0112216241)94:0.0072962652)92:0.0123507649,(Sympodium_caeruleum:0.0085381569,(Sympodium_arbusculum:0.0058378063,Sympodium_yonaguniensis:0.0121178609)99:0.0112636546)98:0.0391695764)100:0.0375823068,Protodendron_repens:0.0263544159)68:0.0069896691)89:0.0133454000,(Caementabunda_simplex:0.0332167447,Conglomeratusclera_coerulea:0.0222648866)100:0.0302133707)100:0.0744580721,(Pacifigorgia_media:0.1059192789,Acanthogorgia_aspera:0.0615021256)99:0.0329932683,Thouarella_pendulina:0.6075555653);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -14664.445610
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+             +--Anthelia_glauca
+          +--| (100)
+          |  |  +--Anthelia_philippinense
+          |  +--| (100)
+          |     +--Anthelia_ternatana
+       +--| (89)
+       |  |                                             +-------------Anthelia_rosea
+       |  |                                          +--| (59)
+       |  |                                          |  |  +--Xenia_blumi
+       |  |                                          |  +--| (100)
+       |  |                                          |     |  +--Xenia_kuekenthali
+       |  |                                          |     +--| (100)
+       |  |                                          |        +--Xenia_novaecaledoniae
+       |  |                 +------------------------| (93)
+       |  |                 |                        |     +--Heteroxenia_medioensis
+       |  |                 |                        |  +--| (82)
+       |  |                 |                        |  |  +--Heteroxenia_minuta
+       |  |                 |                        +--| (71)
+       |  |                 |                           |     +--Heteroxenia_elisabethae
+       |  |                 |                           |  +--| (96)
+       |  |                 |                           |  |  +--Xenia_puertogalerae
+       |  |                 |                           +--| (52)
+       |  |                 |                              +--Xenia_sansibariana
+       |  |              +--| (72)
+       |  |              |  |  +--Heteroxenia_fuscescens
+       |  |              |  +--| (74)
+       |  |              |     +--Heteroxenia_mindorensis
+       |  |           +--| (55)
+       |  |           |  |                    +--Xenia_umbellata
+       |  |           |  |                 +--| (100)
+       |  |           |  |                 |  +--Xenia_hicksoni
+       |  |           |  |              +--| (85)
+       |  |           |  |              |  |           +--Ovabunda_ainex
+       |  |           |  |              |  |        +--| (55)
+       |  |           |  |              |  |        |  |  +--Ovabunda_arabica
+       |  |           |  |              |  |        |  +--| (99)
+       |  |           |  |              |  |        |     +--Ovabunda_biseriata
+       |  |           |  |              |  |     +--| (97)
+       |  |           |  |              |  |     |  |  +--Ovabunda_faraunensis
+       |  |           |  |              |  |     |  +--| (96)
+       |  |           |  |              |  |     |     +--Ovabunda_verseveldti
+       |  |           |  |              |  |  +--| (95)
+       |  |           |  |              |  |  |  |        +--Ovabunda_crenata
+       |  |           |  |              |  |  |  |     +--| (89)
+       |  |           |  |              |  |  |  |     |  +--Ovabunda_hamsina
+       |  |           |  |              |  |  |  |  +--| (98)
+       |  |           |  |              |  |  |  |  |  +--Ovabunda_impulsatilla
+       |  |           |  |              |  |  |  +--| (95)
+       |  |           |  |              |  |  |     +--Ovabunda_gohari
+       |  |           |  |              |  +--| (99)
+       |  |           |  |              |     +--Ovabunda_macrospiculata
+       |  |           |  |           +--| (100)
+       |  |           |  |           |  +--Ovabunda_andamanensis
+       |  |           |  |        +--| (98)
+       |  |           |  |        |  |  +--Xenia_lepida
+       |  |           |  |        |  +--| (99)
+       |  |           |  |        |     +--Xenia_viridis
+       |  |           |  |     +--| (96)
+       |  |           |  |     |  +--Xenia_fisheri
+       |  |           |  |  +--| (94)
+       |  |           |  |  |  +--Xenia_ternatana
+       |  |           |  +--| (72)
+       |  |           |     +--Xenia_lillieae
+       |  |        +--| (99)
+       |  |        |  |  +--Asterospicularia_laurae
+       |  |        |  +--| (99)
+       |  |        |     +--Asterospicularia_randalli
+       |  |     +--| (92)
+       |  |     |  |           +--Sarcothelia_edmondsoni
+       |  |     |  |        +--| (89)
+       |  |     |  |        |  |  +--Xenia_kusimotoensis
+       |  |     |  |        |  +--| (99)
+       |  |     |  |        |     |  +--Xenia_membranacea
+       |  |     |  |        |     +--| (100)
+       |  |     |  |        |        +--Unomia_stolonifera
+       |  |     |  |     +--| (55)
+       |  |     |  |     |  +--Latissimia_ningalooensis
+       |  |     |  |  +--| (90)
+       |  |     |  |  |  +--Yamazatum_iubatum
+       |  |     |  +--| (94)
+       |  |     |     +--Sansibia_flava
+       |  |  +--| (100)
+       |  |  |  |  +--Sympodium_caeruleum
+       |  |  |  +--| (98)
+       |  |  |     |  +--Sympodium_arbusculum
+       |  |  |     +--| (99)
+       |  |  |        +--Sympodium_yonaguniensis
+       |  +--| (68)
+       |     +--Protodendron_repens
++------| (100)
+|      |  +--Caementabunda_simplex
+|      +--| (100)
+|         +--Conglomeratusclera_coerulea
+|
+|  +---------Pacifigorgia_media
++--| (99)
+|  +----Acanthogorgia_aspera
+|
++---------------------------------------------------------Thouarella_pendulina
+
+
+Consensus tree in newick format: 
+
+((((Anthelia_glauca:0.0280101983,(Anthelia_philippinense:0.0000028903,Anthelia_ternatana:0.0036251599)100:0.0224008423)100:0.0377071223,((((((((Anthelia_rosea:0.1509958551,(Xenia_blumi:0.0361644843,(Xenia_kuekenthali:0.0004902125,Xenia_novaecaledoniae:0.0000022648)100:0.0264295449)100:0.0318281613)59:0.0167677350,((Heteroxenia_medioensis:0.0000022094,Heteroxenia_minuta:0.0000022648)82:0.0008196176,((Heteroxenia_elisabethae:0.0055905814,Xenia_puertogalerae:0.0042643544)96:0.0104139200,Xenia_sansibariana:0.0071013086)52:0.0108274163)71:0.0137899000)93:0.2609640646,(Heteroxenia_fuscescens:0.0000025800,Heteroxenia_mindorensis:0.0013681330)74:0.0002988050)72:0.0312419863,(((((((Xenia_umbellata:0.0000024128,Xenia_hicksoni:0.0000022605)100:0.0056195439,((((Ovabunda_ainex:0.0007365302,(Ovabunda_arabica:0.0003694898,Ovabunda_biseriata:0.0007343239)99:0.0011060290)55:0.0000021705,(Ovabunda_faraunensis:0.0018545105,Ovabunda_verseveldti:0.0003737548)96:0.0003645849)97:0.0017104425,(((Ovabunda_crenata:0.0000028903,Ovabunda_hamsina:0.0000023157)89:0.0000028903,Ovabunda_impulsatilla:0.0000029506)98:0.0007350294,Ovabunda_gohari:0.0000021705)95:0.0008799328)95:0.0013312624,Ovabunda_macrospiculata:0.0064817291)99:0.0053504377)85:0.0012465800,Ovabunda_andamanensis:0.0014987046)100:0.0252922088,(Xenia_lepida:0.0106638938,Xenia_viridis:0.0055675500)99:0.0091309901)98:0.0098944921,Xenia_fisheri:0.0302616070)96:0.0060041075,Xenia_ternatana:0.0408697349)94:0.0084452729,Xenia_lillieae:0.0252441680)72:0.0074421582)55:0.0022953875,(Asterospicularia_laurae:0.0010932198,Asterospicularia_randalli:0.0044662396)99:0.0376822435)99:0.0130584952,((((Sarcothelia_edmondsoni:0.0106946967,(Xenia_kusimotoensis:0.0105131698,(Xenia_membranacea:0.0000027051,Unomia_stolonifera:0.0000022097)100:0.0064739042)99:0.0107337664)89:0.0016108891,Latissimia_ningalooensis:0.0369876000)55:0.0018129255,Yamazatum_iubatum:0.0095627647)90:0.0072247101,Sansibia_flava:0.0112210139)94:0.0073000530)92:0.0123650264,(Sympodium_caeruleum:0.0085990736,(Sympodium_arbusculum:0.0058366989,Sympodium_yonaguniensis:0.0121161186)99:0.0112509307)98:0.0390506281)100:0.0375838039,Protodendron_repens:0.0263502951)68:0.0069909546)89:0.0133536075,(Caementabunda_simplex:0.0332142261,Conglomeratusclera_coerulea:0.0222615671)100:0.0302064001)100:0.0744478528,(Pacifigorgia_media:0.1059146809,Acanthogorgia_aspera:0.0614965532)99:0.0330003309,Thouarella_pendulina:0.6075284409);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 01:43:39 2027
+Total CPU time used: 30.277794 seconds (0h:0m:30s)
+Total wall-clock time used: 30.73352003 seconds (0h:0m:30s)
+

@@ -1,0 +1,256 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 25 taxa with 5 partitions and 4625 total sites (46.3645% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	11	308	76	15	227	227	16S.fasta
+   2	DNA	14	1674	221	59	1391	1391	18S.fasta
+   3	DNA	8	1433	230	99	1011	1011	28S.fasta
+   4	DNA	23	917	368	274	585	585	COI.fasta
+   5	DNA	9	293	72	32	223	223	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: HKY+I:16S.fasta,HKY+G4:18S.fasta,TN+F+G4:28S.fasta,TIM2+F+I+G4:COI.fasta,TN+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  HKY+I              -846.182    1698.365 + 3.03e-314    1698.444 + 3.23e-314    1709.555 + 1.48e-323
+   2  HKY+G4            -4002.974    8011.948 + 3.03e-314    8011.963 + 3.23e-314    8028.217 + 1.48e-323
+   3  TN+F+G4           -4356.379    8726.758 + 3.03e-314    8726.837 + 3.23e-314    8763.631 + 1.48e-323
+   4  TIM2+F+I+G4       -6297.181   12612.361 + 3.03e-314   12612.560 + 3.23e-314   12655.751 + 1.48e-323
+   5  TN+G4              -950.443    1908.885 + 3.03e-314    1909.024 + 3.23e-314    1923.606 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  HKY+F+I        0.1347  HKY{5.01849}+F{0.246082,0.202757,0.278961,0.272201}+I{0.508977}
+   2  HKY+F+G4       0.0659  HKY{2.60608}+F{0.259346,0.221411,0.277075,0.242168}+G4{0.461782}
+   3  TN+F+G4        0.1824  TN{1.48116,5.68831}+F{0.224202,0.255463,0.31675,0.203585}+G4{0.293488}
+   4  TIM2+F+I+G4    4.5282  TIM2{4.08843,17.3513,92.1474}+F{0.274708,0.213389,0.207148,0.304756}+I{0.554038}+G4{0.466654}
+   5  TN+F+G4        0.2029  TN{3.46048,9.69178}+F{0.223456,0.291273,0.269287,0.215983}+G4{0.126741}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -16438.3750 (s.e. 300.6260)
+Unconstrained log-likelihood (without tree): -18530.6076
+Number of free parameters (#branches + #model parameters): 81
+Akaike information criterion (AIC) score: 33038.7500
+Corrected Akaike information criterion (AICc) score: 33041.6741
+Bayesian information criterion (BIC) score: 33560.3278
+
+Marginal log-likelihood of the tree: -20185.7341
+Marginal Akaike information criterion (mAIC) score: 40533.4681
+
+Total tree length (sum of branch lengths): 7.2309
+Sum of internal branch lengths: 1.1142 (15.4083% of tree length)
+
+WARNING: 2 near-zero internal branches (<0.0002) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Aplysia_californica' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+        +--Gorgoleptis_spiralis
+     +--| (85)
+     |  +--Gorgoleptis_emarginatus
++----| (80)
+|    |                       +--Lepetodrilus_atlanticus
+|    |                    +--| (99)
+|    |                    |  +--Lepetodrilus_concentricus
+|    |                 +--| (97)
+|    |                 |  +--Lepetodrilus_timidus
+|    |              +--| (66)
+|    |              |  +--Lepetodrilus_disco
+|    |           +--| (47)
+|    |           |  |  +--Lepetodrilus_ovalis
+|    |           |  +**| (20)
+|    |           |     +--Lepetodrilus_pustulosus
+|    |        +--| (42)
+|    |        |  |     +--Lepetodrilus_elevatus
+|    |        |  |  +--| (98)
+|    |        |  |  |  +--Lepetodrilus_guaymasensis
+|    |        |  +--| (77)
+|    |        |     |        +**Lepetodrilus_fucensis
+|    |        |     |     +--| (89)
+|    |        |     |     |  |        +--Clypeosectus_curvus
+|    |        |     |     |  |     +--| (98)
+|    |        |     |     |  |     |  +--Clypeosectus_delectus
+|    |        |     |     |  |  +--| (79)
+|    |        |     |     |  |  |  +--Pseudorimula_midatlantica
+|    |        |     |     |  +--| (92)
+|    |        |     |     |     |  +**Lepetodrilus_schrolli
+|    |        |     |     |     +--| (96)
+|    |        |     |     |        +**Pseudorimula_leisei
+|    |        |     |  +--| (93)
+|    |        |     |  |  +--Lepetodrilus_gordensis
+|    |        |     +**| (44)
+|    |        |        +--Lepetodrilus_tevnianus
+|    |     +--| (19)
+|    |     |  +--Lepetodrilus_nux
+|    |  +--| (29)
+|    |  |  +--Pseudolepetodrilus_costaricensis
+|    +--| (50)
+|       |  +--Lepetodrilus_cristatus
+|       +--| (55)
+|          |     +-------Pseudorimula_marianae
+|          +-----| (80)
+|                +---------------------------------------------Notocrater_houbricki
+|
++-------------Diodora_listeri
+|
++------------------------------------------------Aplysia_californica
+
+Tree in newick format:
+
+(((Gorgoleptis_spiralis:0.0298009146,Gorgoleptis_emarginatus:0.0642490730)85:0.0572850019,((((((((Lepetodrilus_atlanticus:0.0084138221,Lepetodrilus_concentricus:0.0156102120)99:0.0310657835,Lepetodrilus_timidus:0.0430020194)97:0.0356113432,Lepetodrilus_disco:0.0614765976)66:0.0152126935,(Lepetodrilus_ovalis:0.0721620968,Lepetodrilus_pustulosus:0.0591393719)20:0.0000022734)47:0.0250107488,((Lepetodrilus_elevatus:0.0206307647,Lepetodrilus_guaymasensis:0.0199579834)98:0.0334848596,(((Lepetodrilus_fucensis:0.0000026289,(((Clypeosectus_curvus:0.0083982549,Clypeosectus_delectus:0.0025461054)98:0.0746357837,Pseudorimula_midatlantica:0.1295328049)79:0.0436709808,(Lepetodrilus_schrolli:0.0000020148,Pseudorimula_leisei:0.0000021328)96:0.0434658024)92:0.0849847077)89:0.0151922328,Lepetodrilus_gordensis:0.0161372619)93:0.0417073454,Lepetodrilus_tevnianus:0.0583992391)44:0.0000025757)77:0.0120899114)42:0.0372878976,Lepetodrilus_nux:0.0610460589)19:0.0044861275,Pseudolepetodrilus_costaricensis:0.1544278340)29:0.0101303496,(Lepetodrilus_cristatus:0.0172358127,(Pseudorimula_marianae:0.3731596515,Notocrater_houbricki:2.0406104926)80:0.2853648530)55:0.0225367147)50:0.0358534797)80:0.2485393914,Diodora_listeri:0.6320244192,Aplysia_californica:2.1852706952);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -16438.397319
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+        +--Gorgoleptis_spiralis
+     +--| (85)
+     |  +--Gorgoleptis_emarginatus
++----| (80)
+|    |                          +--Lepetodrilus_atlanticus
+|    |                       +--| (99)
+|    |                       |  +--Lepetodrilus_concentricus
+|    |                    +--| (97)
+|    |                    |  +--Lepetodrilus_timidus
+|    |                 +--| (66)
+|    |                 |  +--Lepetodrilus_disco
+|    |              +--| (25)
+|    |              |  +--Lepetodrilus_ovalis
+|    |           +--| (47)
+|    |           |  +--Lepetodrilus_pustulosus
+|    |        +--| (42)
+|    |        |  |     +--Lepetodrilus_elevatus
+|    |        |  |  +--| (98)
+|    |        |  |  |  +--Lepetodrilus_guaymasensis
+|    |        |  +--| (77)
+|    |        |     |        +--Lepetodrilus_fucensis
+|    |        |     |     +--| (89)
+|    |        |     |     |  |        +--Clypeosectus_curvus
+|    |        |     |     |  |     +--| (98)
+|    |        |     |     |  |     |  +--Clypeosectus_delectus
+|    |        |     |     |  |  +--| (79)
+|    |        |     |     |  |  |  +--Pseudorimula_midatlantica
+|    |        |     |     |  +--| (92)
+|    |        |     |     |     |  +--Lepetodrilus_schrolli
+|    |        |     |     |     +--| (96)
+|    |        |     |     |        +--Pseudorimula_leisei
+|    |        |     |  +--| (93)
+|    |        |     |  |  +--Lepetodrilus_gordensis
+|    |        |     +--| (44)
+|    |        |        +--Lepetodrilus_tevnianus
+|    |     +--| (41)
+|    |     |  +--Pseudolepetodrilus_costaricensis
+|    |  +--| (29)
+|    |  |  +--Lepetodrilus_nux
+|    +--| (50)
+|       |  +--Lepetodrilus_cristatus
+|       +--| (55)
+|          |     +-------Pseudorimula_marianae
+|          +-----| (80)
+|                +---------------------------------------------Notocrater_houbricki
+|
++-------------Diodora_listeri
+|
++------------------------------------------------Aplysia_californica
+
+
+Consensus tree in newick format: 
+
+(((Gorgoleptis_spiralis:0.0297378095,Gorgoleptis_emarginatus:0.0642161152)85:0.0571045561,(((((((((Lepetodrilus_atlanticus:0.0084111510,Lepetodrilus_concentricus:0.0155827159)99:0.0310293553,Lepetodrilus_timidus:0.0429868616)97:0.0355739359,Lepetodrilus_disco:0.0614019778)66:0.0152089376,Lepetodrilus_ovalis:0.0720381171)25:0.0000024680,Lepetodrilus_pustulosus:0.0590891323)47:0.0250018008,((Lepetodrilus_elevatus:0.0206106439,Lepetodrilus_guaymasensis:0.0199181924)98:0.0334663988,(((Lepetodrilus_fucensis:0.0000021860,(((Clypeosectus_curvus:0.0083882582,Clypeosectus_delectus:0.0025365869)98:0.0745514268,Pseudorimula_midatlantica:0.1292796081)79:0.0436064656,(Lepetodrilus_schrolli:0.0000025841,Pseudorimula_leisei:0.0000021663)96:0.0433988581)92:0.0848473452)89:0.0151936497,Lepetodrilus_gordensis:0.0160936936)93:0.0416360736,Lepetodrilus_tevnianus:0.0582947709)44:0.0000029594)77:0.0120587687)42:0.0378380402,Pseudolepetodrilus_costaricensis:0.1544459690)41:0.0000021858,Lepetodrilus_nux:0.0610332754)29:0.0144037799,(Lepetodrilus_cristatus:0.0173674121,(Pseudorimula_marianae:0.3727359130,Notocrater_houbricki:2.0384331899)80:0.2851506356)55:0.0223125019)50:0.0356918328)80:0.2489790809,Diodora_listeri:0.6314162785,Aplysia_californica:2.1847827719);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 20:04:54 2026
+Total CPU time used: 77.17095 seconds (0h:1m:17s)
+Total wall-clock time used: 78.7561481 seconds (0h:1m:18s)
+

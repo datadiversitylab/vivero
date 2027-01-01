@@ -1,0 +1,336 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 45 taxa with 6 partitions and 5684 total sites (44.0535% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	36	509	372	261	126	126	16S.fasta
+   2	DNA	17	1686	290	151	1379	1379	18S.fasta
+   3	DNA	35	1468	163	59	1349	1349	28S.fasta
+   4	DNA	41	538	288	233	270	270	COI.fasta
+   5	DNA	12	507	54	34	443	443	EF1A.fasta
+   6	DNA	17	976	713	485	195	195	ITS.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: GTR+F+R3:16S.fasta,TIM2+I+G4:18S.fasta,HKY+I+G4:28S.fasta,TIM2+F+I+G4:COI.fasta,TN+G4:EF1A.fasta,TNe+G4:ITS.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  GTR+F+R3          -6875.652   13777.305 + 3.05e-314   13778.040 + 3.23e-314   13832.327 + 1.48e-323
+   2  TIM2+I+G4         -5063.000   10138.001 + 3.05e-314   10138.051 + 3.23e-314   10170.581 + 1.48e-323
+   3  HKY+I+G4          -3325.228    6658.457 + 3.05e-314    6658.484 + 3.23e-314    6679.623 + 1.48e-323
+   4  TIM2+F+I+G4       -8063.173   16144.345 + 3.05e-314   16144.686 + 3.23e-314   16182.936 + 1.48e-323
+   5  TN+G4             -1191.443    2390.886 + 3.05e-314    2390.965 + 3.23e-314    2407.800 + 1.48e-323
+   6  TNe+G4            -7203.754   14415.507 + 3.05e-314   14415.548 + 3.23e-314   14435.041 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  GTR+F+R3       1.5801  GTR{0.616512,4.89574,1.68164,0.51859,2.78687}+F{0.301477,0.110442,0.173096,0.414985}+R3{0.553773,0.133598,0.281849,1.00357,0.164378,3.91271}
+   2  TIM2+F+I+G4    0.1172  TIM2{1.78002,3.23974,5.94665}+F{0.257686,0.229779,0.268072,0.244463}+I{0.484214}+G4{0.489581}
+   3  HKY+F+I+G4     0.0684  HKY{3.01627}+F{0.256733,0.250112,0.281813,0.211342}+I{0.700262}+G4{0.697012}
+   4  TIM2+F+I+G4    5.2244  TIM2{2.22177,7.17193,69.721}+F{0.301072,0.182786,0.182521,0.333621}+I{0.441191}+G4{0.469294}
+   5  TN+F+G4        0.2265  TN{2.66796,10.013}+F{0.282992,0.208103,0.243175,0.26573}+G4{0.157793}
+   6  TNe+G4         1.6969  TNe{1.26184,1.68484}+FQ+G4{2.06805}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -31726.5097 (s.e. 602.3368)
+Unconstrained log-likelihood (without tree): -23553.3368
+Number of free parameters (#branches + #model parameters): 135
+Akaike information criterion (AIC) score: 63723.0193
+Corrected Akaike information criterion (AICc) score: 63729.6379
+Bayesian information criterion (BIC) score: 64620.1497
+
+Marginal log-likelihood of the tree: -37915.0534
+Marginal Akaike information criterion (mAIC) score: 76100.1067
+
+Total tree length (sum of branch lengths): 4.9921
+Sum of internal branch lengths: 1.4812 (29.6713% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Saldula_saltatoria' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                          +--Acanthocrios_furnarii
+                                       +--| (100)
+                                       |  +--Ornithocoris_pallidus
+                                    +--| (98)
+                                    |  |  +---Haematosiphon_inodorus
+                                    |  +--| (84)
+                                    |     +--Psitticimex_uritui
+                                 +--| (97)
+                                 |  +-----Synxenoderus_comosus
+                              +--| (33)
+                              |  +----------Hesperocimex_sonorensis
+                           +--| (61)
+                           |  +---Cyanolicimex_patagonicus
+                        +--| (37)
+                        |  |          +--Aphrania_barys
+                        |  |       +--| (100)
+                        |  |       |  +--Aphrania_recta
+                        |  |    +--| (95)
+                        |  |    |  +---Aphrania_elongata
+                        |  +----| (99)
+                        |       |    +--Cacodmus_sparsilis
+                        |       +----| (100)
+                        |            |  +--Cacodmus_vicinus
+                        |            +--| (100)
+                        |               |  +--Cacodmus_villosus
+                        |               +--| (100)
+                        |                  +--Cacodmus_ignotus
+                     +--| (68)
+                     |  |              +--Cimex_adjunctus
+                     |  |           +--| (100)
+                     |  |           |  +--Cimex_incrassatus
+                     |  |        +--| (96)
+                     |  |        |  |  +**Cimex_pilosellus
+                     |  |        |  +--| (100)
+                     |  |        |     +**Cimex_brevis
+                     |  |     +--| (99)
+                     |  |     |  +--Cimex_latipennis
+                     |  |  +--| (48)
+                     |  |  |  |        +--Cimex_emarginatus
+                     |  |  |  |     +--| (100)
+                     |  |  |  |     |  +--Cimex_lectularius
+                     |  |  |  |  +--| (99)
+                     |  |  |  |  |  +--Cimex_pulveratus
+                     |  |  |  +--| (57)
+                     |  |  |     |           +--Cimex_hemipterus
+                     |  |  |     |        +--| (99)
+                     |  |  |     |        |  |  +--Cimex_japonicus
+                     |  |  |     |        |  +--| (90)
+                     |  |  |     |        |     +--Cimex_pipistrelli
+                     |  |  |     |     +--| (86)
+                     |  |  |     |     |  +--Cimex_hirundinis
+                     |  |  |     |  +--| (96)
+                     |  |  |     |  |  +--Cimex_vicarius
+                     |  |  |     +--| (94)
+                     |  |  |        |            +**Paracimex_avium
+                     |  |  |        |         +--| (91)
+                     |  |  |        |         |  +**Paracimex_borneensis
+                     |  |  |        |      +--| (94)
+                     |  |  |        |      |  +--Paracimex_setosus
+                     |  |  |        +------| (100)
+                     |  |  |               +--Paracimex_chaeturus
+                     |  +--| (75)
+                     |     |  +---------Latrocimex_spectans
+                     |     +--| (72)
+                     |        +------Propicimex_tucmatiani
+                  +--| (67)
+                  |  |        +-----Leptocimex_duplicatus
+                  |  |     +--| (91)
+                  |  |     |  +--Leptocimex_inordinatus
+                  |  +-----| (100)
+                  |        +--Stricticimex_namru
+               +--| (93)
+               |  +-----------Afrocimex_constrictus
+      +--------| (100)
+      |        |            +----Bucimex_chilensis
+      |        +------------| (100)
+      |                     +--Primicimex_cavernis
+   +--| (75)
+   |  |   +------------------------------------------------Lygus_hesperus
+   |  +---| (90)
+   |      +-----------------Corythucha_ciliata
++--| (77)
+|  +-----------------Rhodnius_prolixus
+|
+|       +----------------Anasa_bellator
++-------| (100)
+|       +-------------Elasmucha_laeviventris
+|
++-----------------------Saldula_saltatoria
+
+Tree in newick format:
+
+(((((((((((((Acanthocrios_furnarii:0.0308303678,Ornithocoris_pallidus:0.0304509558)100:0.0258812383,(Haematosiphon_inodorus:0.0585700056,Psitticimex_uritui:0.0344037928)84:0.0136878522)98:0.0204222378,Synxenoderus_comosus:0.0833776742)97:0.0183104804,Hesperocimex_sonorensis:0.1507587192)33:0.0090328772,Cyanolicimex_patagonicus:0.0650849158)61:0.0273041199,(((Aphrania_barys:0.0297739668,Aphrania_recta:0.0326455845)100:0.0452029223,Aphrania_elongata:0.0624704369)95:0.0141329308,(Cacodmus_sparsilis:0.0124006884,(Cacodmus_vicinus:0.0100838584,(Cacodmus_villosus:0.0029426940,Cacodmus_ignotus:0.0010758452)100:0.0089952662)100:0.0101514252)100:0.0710197547)99:0.0709784048)37:0.0227044209,(((((Cimex_adjunctus:0.0152105749,Cimex_incrassatus:0.0430284218)100:0.0160867902,(Cimex_pilosellus:0.0000028376,Cimex_brevis:0.0000010000)100:0.0183083566)96:0.0124259966,Cimex_latipennis:0.0316702592)99:0.0279972503,(((Cimex_emarginatus:0.0243813606,Cimex_lectularius:0.0368184252)100:0.0232547888,Cimex_pulveratus:0.0504592785)99:0.0175167560,((((Cimex_hemipterus:0.0395351455,(Cimex_japonicus:0.0075867468,Cimex_pipistrelli:0.0022947549)90:0.0031529777)99:0.0137461231,Cimex_hirundinis:0.0081008341)86:0.0072244132,Cimex_vicarius:0.0168266336)96:0.0173710963,(((Paracimex_avium:0.0000010000,Paracimex_borneensis:0.0000010000)91:0.0078613280,Paracimex_setosus:0.0034129949)94:0.0177817061,Paracimex_chaeturus:0.0507828789)100:0.1021196164)94:0.0361577474)57:0.0098156007)48:0.0292226070,(Latrocimex_spectans:0.1377479013,Propicimex_tucmatiani:0.0957933885)72:0.0233194960)75:0.0450382189)68:0.0202034675,((Leptocimex_duplicatus:0.0804746360,Leptocimex_inordinatus:0.0421516815)91:0.0158675316,Stricticimex_namru:0.0319942806)100:0.0815863843)67:0.0404439676,Afrocimex_constrictus:0.1657862298)93:0.0240471704,(Bucimex_chilensis:0.0719087160,Primicimex_cavernis:0.0267721487)100:0.1722502618)100:0.1233876309,(Lygus_hesperus:0.6622445655,Corythucha_ciliata:0.2491526872)90:0.0547700199)75:0.0404042299,Rhodnius_prolixus:0.2401307791)77:0.0373341717,(Anasa_bellator:0.2369726022,Elasmucha_laeviventris:0.1864645312)100:0.1108586327,Saldula_saltatoria:0.3221082748);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -31726.635777
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                                          +--Acanthocrios_furnarii
+                                       +--| (100)
+                                       |  +--Ornithocoris_pallidus
+                                    +--| (98)
+                                    |  |  +---Haematosiphon_inodorus
+                                    |  +--| (84)
+                                    |     +--Psitticimex_uritui
+                                 +--| (97)
+                                 |  +-----Synxenoderus_comosus
+                              +--| (60)
+                              |  +---Cyanolicimex_patagonicus
+                           +--| (61)
+                           |  +----------Hesperocimex_sonorensis
+                        +--| (37)
+                        |  |          +--Aphrania_barys
+                        |  |       +--| (100)
+                        |  |       |  +--Aphrania_recta
+                        |  |    +--| (95)
+                        |  |    |  +---Aphrania_elongata
+                        |  +----| (99)
+                        |       |    +--Cacodmus_sparsilis
+                        |       +----| (100)
+                        |            |  +--Cacodmus_vicinus
+                        |            +--| (100)
+                        |               |  +--Cacodmus_villosus
+                        |               +--| (100)
+                        |                  +--Cacodmus_ignotus
+                     +--| (68)
+                     |  |              +--Cimex_adjunctus
+                     |  |           +--| (100)
+                     |  |           |  +--Cimex_incrassatus
+                     |  |        +--| (96)
+                     |  |        |  |  +--Cimex_pilosellus
+                     |  |        |  +--| (100)
+                     |  |        |     +--Cimex_brevis
+                     |  |     +--| (99)
+                     |  |     |  +--Cimex_latipennis
+                     |  |  +--| (48)
+                     |  |  |  |        +--Cimex_emarginatus
+                     |  |  |  |     +--| (100)
+                     |  |  |  |     |  +--Cimex_lectularius
+                     |  |  |  |  +--| (99)
+                     |  |  |  |  |  +--Cimex_pulveratus
+                     |  |  |  +--| (57)
+                     |  |  |     |           +--Cimex_hemipterus
+                     |  |  |     |        +--| (99)
+                     |  |  |     |        |  |  +--Cimex_japonicus
+                     |  |  |     |        |  +--| (90)
+                     |  |  |     |        |     +--Cimex_pipistrelli
+                     |  |  |     |     +--| (86)
+                     |  |  |     |     |  +--Cimex_hirundinis
+                     |  |  |     |  +--| (96)
+                     |  |  |     |  |  +--Cimex_vicarius
+                     |  |  |     +--| (94)
+                     |  |  |        |            +--Paracimex_avium
+                     |  |  |        |         +--| (91)
+                     |  |  |        |         |  +--Paracimex_borneensis
+                     |  |  |        |      +--| (94)
+                     |  |  |        |      |  +--Paracimex_setosus
+                     |  |  |        +------| (100)
+                     |  |  |               +--Paracimex_chaeturus
+                     |  +--| (75)
+                     |     |  +---------Latrocimex_spectans
+                     |     +--| (72)
+                     |        +------Propicimex_tucmatiani
+                  +--| (67)
+                  |  |        +-----Leptocimex_duplicatus
+                  |  |     +--| (91)
+                  |  |     |  +--Leptocimex_inordinatus
+                  |  +-----| (100)
+                  |        +--Stricticimex_namru
+               +--| (93)
+               |  +-----------Afrocimex_constrictus
+      +--------| (100)
+      |        |           +----Bucimex_chilensis
+      |        +-----------| (100)
+      |                    +--Primicimex_cavernis
+   +--| (75)
+   |  |   +------------------------------------------------Lygus_hesperus
+   |  +---| (90)
+   |      +-----------------Corythucha_ciliata
++--| (77)
+|  +-----------------Rhodnius_prolixus
+|
+|       +----------------Anasa_bellator
++-------| (100)
+|       +-------------Elasmucha_laeviventris
+|
++-----------------------Saldula_saltatoria
+
+
+Consensus tree in newick format: 
+
+(((((((((((((Acanthocrios_furnarii:0.0308556401,Ornithocoris_pallidus:0.0305246731)100:0.0257722555,(Haematosiphon_inodorus:0.0582908683,Psitticimex_uritui:0.0344010733)84:0.0139988303)98:0.0201807037,Synxenoderus_comosus:0.0841654859)97:0.0256937991,Cyanolicimex_patagonicus:0.0646519591)60:0.0114832711,Hesperocimex_sonorensis:0.1528197102)61:0.0165679433,(((Aphrania_barys:0.0297187286,Aphrania_recta:0.0327066216)100:0.0452782750,Aphrania_elongata:0.0622906298)95:0.0146013946,(Cacodmus_sparsilis:0.0124091528,(Cacodmus_vicinus:0.0100808385,(Cacodmus_villosus:0.0029366094,Cacodmus_ignotus:0.0010758159)100:0.0089880336)100:0.0101323902)100:0.0706890762)99:0.0715099437)37:0.0225506022,(((((Cimex_adjunctus:0.0152272673,Cimex_incrassatus:0.0430429861)100:0.0160633530,(Cimex_pilosellus:0.0000024910,Cimex_brevis:0.0000028214)100:0.0182962136)96:0.0124120072,Cimex_latipennis:0.0316748765)99:0.0280864828,(((Cimex_emarginatus:0.0244273913,Cimex_lectularius:0.0368017795)100:0.0232656988,Cimex_pulveratus:0.0504567593)99:0.0175172881,((((Cimex_hemipterus:0.0395218626,(Cimex_japonicus:0.0075770300,Cimex_pipistrelli:0.0022921362)90:0.0031516083)99:0.0137383267,Cimex_hirundinis:0.0081014250)86:0.0072219626,Cimex_vicarius:0.0168303352)96:0.0173642114,(((Paracimex_avium:0.0000029441,Paracimex_borneensis:0.0000029778)91:0.0078371664,Paracimex_setosus:0.0033986069)94:0.0177562949,Paracimex_chaeturus:0.0507806501)100:0.1021084591)94:0.0361630738)57:0.0097341810)48:0.0294672722,(Latrocimex_spectans:0.1375448898,Propicimex_tucmatiani:0.0953808868)72:0.0233067573)75:0.0443206059)68:0.0205929532,((Leptocimex_duplicatus:0.0803358186,Leptocimex_inordinatus:0.0420607362)91:0.0159677989,Stricticimex_namru:0.0318167142)100:0.0817259457)67:0.0407645805,Afrocimex_constrictus:0.1664980759)93:0.0237864494,(Bucimex_chilensis:0.0719713353,Primicimex_cavernis:0.0267435022)100:0.1710983379)100:0.1235040532,(Lygus_hesperus:0.6620392923,Corythucha_ciliata:0.2496340715)90:0.0547488410)75:0.0403482591,Rhodnius_prolixus:0.2398318621)77:0.0373341480,(Anasa_bellator:0.2369175958,Elasmucha_laeviventris:0.1866439296)100:0.1110094905,Saldula_saltatoria:0.3216216178);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 18:00:43 2026
+Total CPU time used: 75.194743 seconds (0h:1m:15s)
+Total wall-clock time used: 76.83538294 seconds (0h:1m:16s)
+

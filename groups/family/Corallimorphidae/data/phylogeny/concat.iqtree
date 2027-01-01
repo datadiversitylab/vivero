@@ -1,0 +1,176 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 8 taxa with 2 partitions and 1428 total sites (3.95658% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	7	452	55	14	400	400	16S.fasta
+   2	DNA	8	976	179	59	706	706	28S.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: K2P+I:16S.fasta,TN+F+R2:28S.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  K2P+I              -935.086    1876.171 + 3.04e-314    1876.225 + 3.23e-314    1888.512 + 1.48e-323
+   2  TN+F+R2           -2917.846    5851.692 + 3.04e-314    5851.840 + 3.23e-314    5890.759 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  K2P+I          0.2841  K2P{5.14441}+FQ+I{0.551365}
+   2  TN+F+R2        1.3315  TN{1.59748,8.28707}+F{0.231062,0.243834,0.313536,0.211568}+R2{0.813845,0.22077,0.186155,4.40669}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -3850.8248 (s.e. 82.0352)
+Unconstrained log-likelihood (without tree): -5049.3226
+Number of free parameters (#branches + #model parameters): 23
+Akaike information criterion (AIC) score: 7747.6497
+Corrected Akaike information criterion (AICc) score: 7748.4360
+Bayesian information criterion (BIC) score: 7868.7224
+
+Marginal log-likelihood of the tree: -3936.5234
+Marginal Akaike information criterion (mAIC) score: 7919.0469
+
+Total tree length (sum of branch lengths): 0.7039
+Sum of internal branch lengths: 0.1441 (20.4788% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Edwardsia_elegans' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                    +-----------Corallimorphus_pilatus
+              +-----| (99)
+              |     +--Corynactis_californica
+    +---------| (100)
+    |         +**Corynactis_viridis
++---| (45)
+|   |            +----Amplexidiscus_fenestrafer
+|   |        +---| (44)
+|   |        |   +-----------------Corynactis_australis
+|   +--------| (48)
+|            +------------------Ricordea_florida
+|
++----------------Corallimorphus_profundus
+|
++-----------------------------------------------------------Edwardsia_elegans
+
+Tree in newick format:
+
+((((Corallimorphus_pilatus:0.0519713994,Corynactis_californica:0.0082520931)99:0.0266194425,Corynactis_viridis:0.0000019517)100:0.0424144093,((Amplexidiscus_fenestrafer:0.0207267115,Corynactis_australis:0.0749335511)44:0.0198776090,Ricordea_florida:0.0827131188)48:0.0380447990)45:0.0171907846,Corallimorphus_profundus:0.0724775583,Edwardsia_elegans:0.2486604804);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -3850.824987
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                    +-----------Corallimorphus_pilatus
+              +-----| (99)
+              |     +--Corynactis_californica
+    +---------| (100)
+    |         +--Corynactis_viridis
++---| (45)
+|   |            +---Amplexidiscus_fenestrafer
+|   |        +---| (44)
+|   |        |   +-----------------Corynactis_australis
+|   +--------| (48)
+|            +------------------Ricordea_florida
+|
++----------------Corallimorphus_profundus
+|
++-----------------------------------------------------------Edwardsia_elegans
+
+
+Consensus tree in newick format: 
+
+((((Corallimorphus_pilatus:0.0519810925,Corynactis_californica:0.0082521979)99:0.0266255595,Corynactis_viridis:0.0000023685)100:0.0423860447,((Amplexidiscus_fenestrafer:0.0207254792,Corynactis_australis:0.0749372981)44:0.0198861766,Ricordea_florida:0.0825837924)48:0.0382329599)45:0.0171671722,Corallimorphus_profundus:0.0725256049,Edwardsia_elegans:0.2487207515);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 18:06:35 2026
+Total CPU time used: 1.058033 seconds (0h:0m:1s)
+Total wall-clock time used: 1.156885862 seconds (0h:0m:1s)
+

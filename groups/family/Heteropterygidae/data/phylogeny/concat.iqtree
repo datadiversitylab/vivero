@@ -1,0 +1,391 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 58 taxa with 7 partitions and 6283 total sites (18.9727% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	41	343	213	138	160	160	12S.fasta
+   2	DNA	48	483	303	206	227	227	16S.fasta
+   3	DNA	47	1822	391	133	1511	1511	18S.fasta
+   4	DNA	48	1958	420	249	1500	1500	28S.fasta
+   5	DNA	46	765	396	284	426	426	COI.fasta
+   6	DNA	50	572	334	214	301	301	COII.fasta
+   7	DNA	43	340	145	72	243	243	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: GTR+F+I+G4:12S.fasta,GTR+F+I+G4:16S.fasta,TN+R2:18S.fasta,GTR+F+I+R2:28S.fasta,TIM2+F+I+G4:COI.fasta,TIM+F+R4:COII.fasta,TPM2u+I+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  GTR+F+I+G4        -4233.433    8488.867 + 3.04e-314    8489.664 + 3.23e-314    8531.082 + 1.48e-323
+   2  GTR+F+I+G4        -6506.248   13034.496 + 3.04e-314   13035.057 + 3.23e-314   13080.477 + 1.48e-323
+   3  TN+R2             -6048.325   12106.649 + 3.04e-314   12106.682 + 3.23e-314   12134.188 + 1.48e-323
+   4  GTR+F+I+R2        -8307.378   16638.757 + 3.04e-314   16638.917 + 3.23e-314   16705.713 + 1.48e-323
+   5  TIM2+F+I+G4      -10860.298   21738.596 + 3.04e-314   21738.834 + 3.23e-314   21780.355 + 1.48e-323
+   6  TIM+F+R4          -8322.381   16670.762 + 3.04e-314   16671.414 + 3.23e-314   16727.300 + 1.48e-323
+   7  TPM2u+I+G4        -2247.860    4505.720 + 3.04e-314    4505.900 + 3.23e-314    4524.865 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  GTR+F+I+G4     0.9557  GTR{0.0561083,7.59027,2.16046,0.0900348,2.32363}+F{0.288251,0.105979,0.163573,0.442197}+I{0.367684}+G4{0.838953}
+   2  GTR+F+I+G4     0.9040  GTR{0.35413,6.09193,3.02754,0.0968098,1.60256}+F{0.278597,0.0983511,0.180756,0.442297}+I{0.406262}+G4{0.999244}
+   3  TN+F+R2        0.0736  TN{2.81251,5.43543}+F{0.233871,0.238162,0.288491,0.239476}+R2{0.910458,0.303148,0.0895422,8.08553}
+   4  GTR+F+I+R2     0.1801  GTR{0.974107,2.01336,1.89797,0.394015,3.3341}+F{0.202773,0.282479,0.327074,0.187673}+I{0.575362}+R2{0.357003,1.37335,0.0676347,7.53623}
+   5  TIM2+F+I+G4    4.0665  TIM2{3.0528,4.7769,100}+F{0.345919,0.165834,0.148266,0.339981}+I{0.468717}+G4{0.430789}
+   6  TIM+F+R4       3.1650  TIM{6.19074,2.74352,65.5621}+F{0.386942,0.175272,0.135607,0.302179}+R4{0.544246,0.00512241,0.112839,0.190508,0.252402,0.984124,0.0905122,8.0356}
+   7  TPM2u+F+I+G4   0.3253  TPM2u{0.721576,3.02638}+F{0.230225,0.298579,0.301156,0.17004}+I{0.660158}+G4{1.50186}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -46486.7174 (s.e. 907.3078)
+Unconstrained log-likelihood (without tree): -27051.3205
+Number of free parameters (#branches + #model parameters): 184
+Akaike information criterion (AIC) score: 93341.4347
+Corrected Akaike information criterion (AICc) score: 93352.5990
+Bayesian information criterion (BIC) score: 94582.6257
+
+Marginal log-likelihood of the tree: -54413.9833
+Marginal Akaike information criterion (mAIC) score: 109195.9667
+
+Total tree length (sum of branch lengths): 6.0385
+Sum of internal branch lengths: 1.3368 (22.1374% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Neohirasea_maerens' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                          +---Aretaon_asperrimus
+                     +----| (100)
+                     |    +---Aretaon_muscosus
+                  +--| (81)
+                  |  |        +---Brasidas_bakeri
+                  |  |     +--| (73)
+                  |  |     |  |  +--Brasidas_samarensis
+                  |  |     |  +--| (100)
+                  |  |     |     +----Brasidas_cavernosus
+                  |  |  +--| (84)
+                  |  |  |  |  +--Brasidas_foveolatus
+                  |  |  |  +--| (100)
+                  |  |  |     +--Brasidas_lacerta
+                  |  +--| (100)
+                  |     |  +---Obrimus_bicolanus
+                  |     +--| (99)
+                  |        +--Obrimus_bufo
+               +--| (69)
+               |  |  +------Eubulides_igorrote
+               |  +--| (38)
+               |     |     +-------Mearnsiana_bullosa
+               |     |  +--| (54)
+               |     |  |  |  +----Stenobrimus_bolivari
+               |     |  |  +--| (72)
+               |     |  |     +--------Pterobrimus_depressus
+               |     +--| (49)
+               |        |   +--Sungaya_inexpectata
+               |        +---| (100)
+               |            |  +--Trachyaretaon_carmelae
+               |            +--| (98)
+               |               +---Trachyaretaon_echinatus
+            +--| (76)
+            |  +-------Theramenes_exiguus
+         +--| (100)
+         |  |       +-----Tisamenus_serratorius
+         |  |    +--| (64)
+         |  |    |  +-------Tisamenus_hebardi
+         |  +----| (99)
+         |       +--Tisamenus_deplanatus
+      +--| (53)
+      |  |                       +--Dares_breitensteini
+      |  |                 +-----| (100)
+      |  |                 |     +------Dares_ulula
+      |  |             +---| (97)
+      |  |             |   |        +---Dares_murudensis
+      |  |             |   |     +--| (99)
+      |  |             |   |     |  +------Dares_verrucosus
+      |  |             |   |  +--| (100)
+      |  |             |   |  |  +---Dares_philippinensis
+      |  |             |   +--| (98)
+      |  |             |      +-----Dares_validispinus
+      |  |         +---| (100)
+      |  |         |   +--------------Epidares_nolimetangere
+      |  |      +--| (79)
+      |  |      |  |                 +------Orestes_bachmaensis
+      |  |      |  |              +--| (100)
+      |  |      |  |              |  +-------Orestes_subcylindricus
+      |  |      |  |           +--| (65)
+      |  |      |  |           |  |     +--Orestes_draegeri
+      |  |      |  |           |  |  +--| (100)
+      |  |      |  |           |  |  |  +--Orestes_mouhotii
+      |  |      |  |           |  +--| (70)
+      |  |      |  |           |     |      +--Orestes_shirakii
+      |  |      |  |           |     |   +--| (98)
+      |  |      |  |           |     |   |  +--Orestes_japonicus
+      |  |      |  |           |     +---| (100)
+      |  |      |  |           |         +--Orestes_dittmari
+      |  |      |  |        +--| (92)
+      |  |      |  |        |  |  +------Orestes_krijnsi
+      |  |      |  |        |  +--| (76)
+      |  |      |  |        |     +-------Planispectrum_hongkongense
+      |  |      |  |     +--| (88)
+      |  |      |  |     |  +--------Pylaemenes_coronatus
+      |  |      |  |  +--| (91)
+      |  |      |  |  |  +-------Pylaemenes_pui
+      |  |      |  +--| (89)
+      |  |      |     +----------Pylaemenes_sepilokensis
+      |  |  +---| (92)
+      |  |  |   +--------Planispectrum_bengalense
+      |  +--| (65)
+      |     |          +------------------------------------------Hoploclonia_cuspidata
+      |     +----------| (100)
+      |                |  +-------Hoploclonia_gecko
+      |                +--| (98)
+      |                   +---------Orestes_guangxiensis
+   +--| (73)
+   |  |              +---Haaniella_dehaanii
+   |  |           +--| (97)
+   |  |           |  +--Haaniella_echinata
+   |  |        +--| (63)
+   |  |        |  +-----Haaniella_gorochovi
+   |  |     +--| (56)
+   |  |     |  |     +--Haaniella_saussurei
+   |  |     |  |  +--| (97)
+   |  |     |  |  |  +---Haaniella_scabra
+   |  |     |  +--| (82)
+   |  |     |     +----Haaniella_grayii
+   |  |  +--| (86)
+   |  |  |  +-----------Heteropteryx_dilatata
+   |  +--| (100)
+   |     |    +--Haaniella_muelleri
+   |     +----| (98)
+   |          +---Haaniella_gintingi
++--| (75)
+|  |     +--------------------Abrosoma_festinatum
+|  |  +--| (78)
+|  |  |  +---------------Bacillus_rossius
+|  +--| (75)
+|     |  +------------------Phyllium_jacobsoni
+|     +--| (76)
+|        +-------------Spinonemia_chilensis
+|
++-------------Pseudophasma_scabriusculum
+|
++------------Neohirasea_maerens
+
+Tree in newick format:
+
+(((((((((Aretaon_asperrimus:0.0496912196,Aretaon_muscosus:0.0515757985)100:0.0555872512,(((Brasidas_bakeri:0.0524804579,(Brasidas_samarensis:0.0147496427,Brasidas_cavernosus:0.0552291442)100:0.0180357112)73:0.0053276489,(Brasidas_foveolatus:0.0154454350,Brasidas_lacerta:0.0133821269)100:0.0296438569)84:0.0078101646,(Obrimus_bicolanus:0.0495992158,Obrimus_bufo:0.0327522935)99:0.0190297779)100:0.0337375728)81:0.0078495752,(Eubulides_igorrote:0.0745394911,((Mearnsiana_bullosa:0.0949159124,(Stenobrimus_bolivari:0.0609474108,Pterobrimus_depressus:0.1000907313)72:0.0246641128)54:0.0098750491,(Sungaya_inexpectata:0.0314815494,(Trachyaretaon_carmelae:0.0407944578,Trachyaretaon_echinatus:0.0504327349)98:0.0147501732)100:0.0434969431)49:0.0055843216)38:0.0053011175)69:0.0085124879,Theramenes_exiguus:0.0900849277)76:0.0085195196,((Tisamenus_serratorius:0.0683633880,Tisamenus_hebardi:0.0916505165)64:0.0115554107,Tisamenus_deplanatus:0.0301397000)99:0.0552882555)100:0.0267673273,((((((Dares_breitensteini:0.0154231101,Dares_ulula:0.0741290187)100:0.0723113752,(((Dares_murudensis:0.0436327952,Dares_verrucosus:0.0782921987)99:0.0086168014,Dares_philippinensis:0.0466978545)100:0.0250396274,Dares_validispinus:0.0643809075)98:0.0341141470)97:0.0485565280,Epidares_nolimetangere:0.1634547973)100:0.0518736117,((((((Orestes_bachmaensis:0.0787782429,Orestes_subcylindricus:0.0894675572)100:0.0266498225,((Orestes_draegeri:0.0380816465,Orestes_mouhotii:0.0396601329)100:0.0356905205,((Orestes_shirakii:0.0214746237,Orestes_japonicus:0.0238638528)98:0.0047618807,Orestes_dittmari:0.0220203798)100:0.0472565126)70:0.0115341665)65:0.0045393134,(Orestes_krijnsi:0.0742501007,Planispectrum_hongkongense:0.0943850916)76:0.0133878565)92:0.0176420966,Pylaemenes_coronatus:0.1029991578)88:0.0080351998,Pylaemenes_pui:0.0939749327)91:0.0116859891,Pylaemenes_sepilokensis:0.1242353027)89:0.0323245033)79:0.0243652353,Planispectrum_bengalense:0.0962645178)92:0.0496068366,(Hoploclonia_cuspidata:0.4596423699,(Hoploclonia_gecko:0.0947169464,Orestes_guangxiensis:0.1113575148)98:0.0250949408)100:0.1230978433)65:0.0151221705)53:0.0063519203,(((((Haaniella_dehaanii:0.0486564922,Haaniella_echinata:0.0422074605)97:0.0163019899,Haaniella_gorochovi:0.0725848550)63:0.0087069495,((Haaniella_saussurei:0.0407179815,Haaniella_scabra:0.0505433148)97:0.0151282316,Haaniella_grayii:0.0574878651)82:0.0050660271)56:0.0035861116,Heteropteryx_dilatata:0.1275182227)86:0.0200067140,(Haaniella_muelleri:0.0362289828,Haaniella_gintingi:0.0527232842)98:0.0576919653)100:0.0390594876)73:0.0141852843,((Abrosoma_festinatum:0.2296000579,Bacillus_rossius:0.1746733949)78:0.0316811591,(Phyllium_jacobsoni:0.2012136484,Spinonemia_chilensis:0.1533786761)76:0.0068282859)75:0.0135480780)75:0.0159844481,Pseudophasma_scabriusculum:0.1518645936,Neohirasea_maerens:0.1428036385);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -46486.718370
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                          +---Aretaon_asperrimus
+                     +----| (100)
+                     |    +---Aretaon_muscosus
+                  +--| (81)
+                  |  |        +---Brasidas_bakeri
+                  |  |     +--| (73)
+                  |  |     |  |  +--Brasidas_samarensis
+                  |  |     |  +--| (100)
+                  |  |     |     +----Brasidas_cavernosus
+                  |  |  +--| (84)
+                  |  |  |  |  +--Brasidas_foveolatus
+                  |  |  |  +--| (100)
+                  |  |  |     +--Brasidas_lacerta
+                  |  +--| (100)
+                  |     |  +---Obrimus_bicolanus
+                  |     +--| (99)
+                  |        +--Obrimus_bufo
+               +--| (69)
+               |  |  +------Eubulides_igorrote
+               |  +--| (38)
+               |     |     +-------Mearnsiana_bullosa
+               |     |  +--| (54)
+               |     |  |  |  +----Stenobrimus_bolivari
+               |     |  |  +--| (72)
+               |     |  |     +--------Pterobrimus_depressus
+               |     +--| (49)
+               |        |   +--Sungaya_inexpectata
+               |        +---| (100)
+               |            |  +--Trachyaretaon_carmelae
+               |            +--| (98)
+               |               +---Trachyaretaon_echinatus
+            +--| (76)
+            |  +-------Theramenes_exiguus
+         +--| (100)
+         |  |       +-----Tisamenus_serratorius
+         |  |    +--| (64)
+         |  |    |  +-------Tisamenus_hebardi
+         |  +----| (99)
+         |       +--Tisamenus_deplanatus
+      +--| (53)
+      |  |                       +--Dares_breitensteini
+      |  |                 +-----| (100)
+      |  |                 |     +------Dares_ulula
+      |  |             +---| (97)
+      |  |             |   |        +---Dares_murudensis
+      |  |             |   |     +--| (99)
+      |  |             |   |     |  +------Dares_verrucosus
+      |  |             |   |  +--| (100)
+      |  |             |   |  |  +---Dares_philippinensis
+      |  |             |   +--| (98)
+      |  |             |      +-----Dares_validispinus
+      |  |         +---| (100)
+      |  |         |   +--------------Epidares_nolimetangere
+      |  |      +--| (79)
+      |  |      |  |                 +------Orestes_bachmaensis
+      |  |      |  |              +--| (100)
+      |  |      |  |              |  +-------Orestes_subcylindricus
+      |  |      |  |           +--| (65)
+      |  |      |  |           |  |     +--Orestes_draegeri
+      |  |      |  |           |  |  +--| (100)
+      |  |      |  |           |  |  |  +--Orestes_mouhotii
+      |  |      |  |           |  +--| (70)
+      |  |      |  |           |     |      +--Orestes_shirakii
+      |  |      |  |           |     |   +--| (98)
+      |  |      |  |           |     |   |  +--Orestes_japonicus
+      |  |      |  |           |     +---| (100)
+      |  |      |  |           |         +--Orestes_dittmari
+      |  |      |  |        +--| (92)
+      |  |      |  |        |  |  +------Orestes_krijnsi
+      |  |      |  |        |  +--| (76)
+      |  |      |  |        |     +-------Planispectrum_hongkongense
+      |  |      |  |     +--| (88)
+      |  |      |  |     |  +--------Pylaemenes_coronatus
+      |  |      |  |  +--| (91)
+      |  |      |  |  |  +-------Pylaemenes_pui
+      |  |      |  +--| (89)
+      |  |      |     +----------Pylaemenes_sepilokensis
+      |  |  +---| (92)
+      |  |  |   +--------Planispectrum_bengalense
+      |  +--| (65)
+      |     |          +------------------------------------------Hoploclonia_cuspidata
+      |     +----------| (100)
+      |                |  +-------Hoploclonia_gecko
+      |                +--| (98)
+      |                   +---------Orestes_guangxiensis
+   +--| (73)
+   |  |              +---Haaniella_dehaanii
+   |  |           +--| (97)
+   |  |           |  +--Haaniella_echinata
+   |  |        +--| (63)
+   |  |        |  +-----Haaniella_gorochovi
+   |  |     +--| (56)
+   |  |     |  |     +--Haaniella_saussurei
+   |  |     |  |  +--| (97)
+   |  |     |  |  |  +---Haaniella_scabra
+   |  |     |  +--| (82)
+   |  |     |     +----Haaniella_grayii
+   |  |  +--| (86)
+   |  |  |  +-----------Heteropteryx_dilatata
+   |  +--| (100)
+   |     |    +--Haaniella_muelleri
+   |     +----| (98)
+   |          +---Haaniella_gintingi
++--| (75)
+|  |     +--------------------Abrosoma_festinatum
+|  |  +--| (78)
+|  |  |  +---------------Bacillus_rossius
+|  +--| (75)
+|     |  +------------------Phyllium_jacobsoni
+|     +--| (76)
+|        +-------------Spinonemia_chilensis
+|
++-------------Pseudophasma_scabriusculum
+|
++------------Neohirasea_maerens
+
+
+Consensus tree in newick format: 
+
+(((((((((Aretaon_asperrimus:0.0496934362,Aretaon_muscosus:0.0515791624)100:0.0555920227,(((Brasidas_bakeri:0.0524837952,(Brasidas_samarensis:0.0147519734,Brasidas_cavernosus:0.0552318444)100:0.0180364067)73:0.0053273800,(Brasidas_foveolatus:0.0154462851,Brasidas_lacerta:0.0133833572)100:0.0296460272)84:0.0078114550,(Obrimus_bicolanus:0.0496026267,Obrimus_bufo:0.0327534467)99:0.0190291188)100:0.0337405241)81:0.0078505310,(Eubulides_igorrote:0.0745452595,((Mearnsiana_bullosa:0.0949223417,(Stenobrimus_bolivari:0.0609562292,Pterobrimus_depressus:0.1001005459)72:0.0246572782)54:0.0098753243,(Sungaya_inexpectata:0.0314834590,(Trachyaretaon_carmelae:0.0407969207,Trachyaretaon_echinatus:0.0504357247)98:0.0147506061)100:0.0434993171)49:0.0055848225)38:0.0053014158)69:0.0085144794,Theramenes_exiguus:0.0900892667)76:0.0085220033,((Tisamenus_serratorius:0.0683754053,Tisamenus_hebardi:0.0916569551)64:0.0116234616,Tisamenus_deplanatus:0.0301499383)99:0.0551842583)100:0.0267685199,((((((Dares_breitensteini:0.0154190067,Dares_ulula:0.0741384512)100:0.0723523788,(((Dares_murudensis:0.0436368283,Dares_verrucosus:0.0782988958)99:0.0086152428,Dares_philippinensis:0.0467032415)100:0.0250468237,Dares_validispinus:0.0643800212)98:0.0340420881)97:0.0486592507,Epidares_nolimetangere:0.1634670586)100:0.0518691703,((((((Orestes_bachmaensis:0.0787873298,Orestes_subcylindricus:0.0894763837)100:0.0266515541,((Orestes_draegeri:0.0380859568,Orestes_mouhotii:0.0396645236)100:0.0356939464,((Orestes_shirakii:0.0214766374,Orestes_japonicus:0.0238676255)98:0.0047625825,Orestes_dittmari:0.0220222086)100:0.0472630933)70:0.0115358466)65:0.0045413024,(Orestes_krijnsi:0.0742657275,Planispectrum_hongkongense:0.0943965541)76:0.0133772906)92:0.0176442184,Pylaemenes_coronatus:0.1030100024)88:0.0080364954,Pylaemenes_pui:0.0939840174)91:0.0116867391,Pylaemenes_sepilokensis:0.1242473316)89:0.0323265551)79:0.0243704469,Planispectrum_bengalense:0.0962756721)92:0.0496151757,(Hoploclonia_cuspidata:0.4596970168,(Hoploclonia_gecko:0.0947204120,Orestes_guangxiensis:0.1113697301)98:0.0251010009)100:0.1230938588)65:0.0151246912)53:0.0063517699,(((((Haaniella_dehaanii:0.0486600027,Haaniella_echinata:0.0422091418)97:0.0163022405,Haaniella_gorochovi:0.0725896585)63:0.0087088265,((Haaniella_saussurei:0.0407223644,Haaniella_scabra:0.0505465852)97:0.0151266940,Haaniella_grayii:0.0574922879)82:0.0050649649)56:0.0035856588,Heteropteryx_dilatata:0.1275264106)86:0.0200085988,(Haaniella_muelleri:0.0357647767,Haaniella_gintingi:0.0527868199)98:0.0582369051)100:0.0390515226)73:0.0141887021,((Abrosoma_festinatum:0.2296339270,Bacillus_rossius:0.1746943177)78:0.0316716589,(Phyllium_jacobsoni:0.2012289856,Spinonemia_chilensis:0.1533928433)76:0.0068280543)75:0.0135492772)75:0.0159802409,Pseudophasma_scabriusculum:0.1518805937,Neohirasea_maerens:0.1428197006);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 19:19:56 2026
+Total CPU time used: 189.232819 seconds (0h:3m:9s)
+Total wall-clock time used: 193.3650479 seconds (0h:3m:13s)
+

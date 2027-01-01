@@ -1,0 +1,230 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 20 taxa with 4 partitions and 2582 total sites (34.1538% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	12	354	91	30	275	275	16S.fasta
+   2	DNA	10	1325	87	26	1239	1239	28S.fasta
+   3	DNA	19	577	209	178	366	366	COI.fasta
+   4	DNA	17	326	92	51	242	242	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TVM+I:16S.fasta,TN+F+I:28S.fasta,TPM3u+F+I+G4:COI.fasta,TN+F+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TVM+I              -985.758    1983.517 + 3.03e-314    1983.759 + 3.23e-314    2006.732 + 1.48e-323
+   2  TN+F+I            -2463.377    4940.753 + 3.03e-314    4940.838 + 3.23e-314    4977.077 + 1.48e-323
+   3  TPM3u+F+I+G4      -3701.199    7418.397 + 3.03e-314    7418.651 + 3.23e-314    7453.260 + 1.48e-323
+   4  TN+F+G4           -1160.206    2334.412 + 3.03e-314    2334.764 + 3.23e-314    2360.920 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TVM+F+I        0.3365  TVM{3.87359,21.5132,18.9367,1.79148}+F{0.29602,0.182997,0.252373,0.26861}+I{0.625425}
+   2  TN+F+I         0.0870  TN{2.43503,10.1287}+F{0.242831,0.250734,0.317124,0.189311}+I{0.861636}
+   3  TPM3u+F+I+G4   3.7452  TPM3u{0.0001,13.7632}+F{0.246919,0.18035,0.213121,0.35961}+I{0.618015}+G4{1.16458}
+   4  TN+F+G4        0.5724  TN{1.42743,5.47752}+F{0.240574,0.31033,0.26945,0.179646}+G4{0.170106}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -8300.1179 (s.e. 212.0715)
+Unconstrained log-likelihood (without tree): -7852.8302
+Number of free parameters (#branches + #model parameters): 67
+Akaike information criterion (AIC) score: 16734.2357
+Corrected Akaike information criterion (AICc) score: 16737.8602
+Bayesian information criterion (BIC) score: 17126.6091
+
+Marginal log-likelihood of the tree: -10121.0798
+Marginal Akaike information criterion (mAIC) score: 20376.1595
+
+Total tree length (sum of branch lengths): 1.4113
+Sum of internal branch lengths: 0.3309 (23.4475% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Aplysia_californica' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                            +--Sabatia_bathymophila
+                         +--| (87)
+                         |  +--Sabatia_pustulosa
+        +----------------| (100)
+        |                |                    +--Scaphander_cancellatus
+        |                |                 +--| (58)
+        |                |                 |  +--------------Nipponoscaphander_japonicus
+        |                |              +--| (51)
+        |                |              |  +--Scaphander_teramachii
+        |                |           +--| (31)
+        |                |           |  |           +--Scaphander_grandis
+        |                |           |  |        +--| (95)
+        |                |           |  |        |  +--Scaphander_meridionalis
+        |                |           |  |     +--| (52)
+        |                |           |  |     |  |  +--Scaphander_mundus
+        |                |           |  |     |  +--| (97)
+        |                |           |  |     |     +--Scaphander_nobilis
+        |                |           |  |  +--| (54)
+        |                |           |  |  |  +--Scaphander_gracilis
+        |                |           |  +--| (55)
+        |                |           |     +---Scaphander_punctostriatus
+        |                |        +--| (39)
+        |                |        |  |  +--Scaphander_interruptus
+        |                |        |  +--| (89)
+        |                |        |     +--Scaphander_otagoensis
+        |                |     +--| (31)
+        |                |     |  |    +---Scaphander_darius
+        |                |     |  +----| (100)
+        |                |     |       +--Scaphander_watsoni
+        |                |  +--| (45)
+        |                |  |  +**Scaphander_semicallus
+        |                +--| (52)
+        |                   +------Scaphander_lignarius
++-------| (88)
+|       +---------------Philinopsis_speciosa
+|
++----------------Hermania_scabra
+|
++-----------------------------------------------------------Aplysia_californica
+
+Tree in newick format:
+
+((((Sabatia_bathymophila:0.0203162038,Sabatia_pustulosa:0.0095963690)87:0.0085042694,(((((((Scaphander_cancellatus:0.0068111931,Nipponoscaphander_japonicus:0.1134245811)58:0.0087767351,Scaphander_teramachii:0.0140927746)51:0.0021186505,((((Scaphander_grandis:0.0035823421,Scaphander_meridionalis:0.0126299029)95:0.0032072731,(Scaphander_mundus:0.0052646206,Scaphander_nobilis:0.0107364646)97:0.0044664127)52:0.0013049268,Scaphander_gracilis:0.0041250433)54:0.0021397838,Scaphander_punctostriatus:0.0358053911)55:0.0042103413)31:0.0036910092,(Scaphander_interruptus:0.0131969114,Scaphander_otagoensis:0.0179377070)89:0.0053222995)39:0.0070671269,(Scaphander_darius:0.0307622141,Scaphander_watsoni:0.0185091426)100:0.0411839629)31:0.0032683936,Scaphander_semicallus:0.0000024948)45:0.0136296878,Scaphander_lignarius:0.0568167993)52:0.0255552332)100:0.1294969257,Philinopsis_speciosa:0.1241210443)88:0.0669651150,Hermania_scabra:0.1297873395,Aplysia_californica:0.4528484848);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -8300.117809
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                            +--Sabatia_bathymophila
+                         +--| (87)
+                         |  +--Sabatia_pustulosa
+        +----------------| (100)
+        |                |                    +--Scaphander_cancellatus
+        |                |                 +--| (58)
+        |                |                 |  +--------------Nipponoscaphander_japonicus
+        |                |              +--| (51)
+        |                |              |  +--Scaphander_teramachii
+        |                |           +--| (31)
+        |                |           |  |           +--Scaphander_grandis
+        |                |           |  |        +--| (95)
+        |                |           |  |        |  +--Scaphander_meridionalis
+        |                |           |  |     +--| (52)
+        |                |           |  |     |  |  +--Scaphander_mundus
+        |                |           |  |     |  +--| (97)
+        |                |           |  |     |     +--Scaphander_nobilis
+        |                |           |  |  +--| (54)
+        |                |           |  |  |  +--Scaphander_gracilis
+        |                |           |  +--| (55)
+        |                |           |     +---Scaphander_punctostriatus
+        |                |        +--| (39)
+        |                |        |  |  +--Scaphander_interruptus
+        |                |        |  +--| (89)
+        |                |        |     +--Scaphander_otagoensis
+        |                |     +--| (31)
+        |                |     |  |    +---Scaphander_darius
+        |                |     |  +----| (100)
+        |                |     |       +--Scaphander_watsoni
+        |                |  +--| (45)
+        |                |  |  +--Scaphander_semicallus
+        |                +--| (52)
+        |                   +------Scaphander_lignarius
++-------| (88)
+|       +---------------Philinopsis_speciosa
+|
++----------------Hermania_scabra
+|
++----------------------------------------------------------Aplysia_californica
+
+
+Consensus tree in newick format: 
+
+((((Sabatia_bathymophila:0.0202714149,Sabatia_pustulosa:0.0096237118)87:0.0087513391,(((((((Scaphander_cancellatus:0.0069422658,Nipponoscaphander_japonicus:0.1133883538)58:0.0086138914,Scaphander_teramachii:0.0140903423)51:0.0021191030,((((Scaphander_grandis:0.0035835184,Scaphander_meridionalis:0.0126254468)95:0.0032062557,(Scaphander_mundus:0.0052643660,Scaphander_nobilis:0.0107334351)97:0.0044654469)52:0.0013036740,Scaphander_gracilis:0.0041240763)54:0.0021410196,Scaphander_punctostriatus:0.0357988454)55:0.0042084533)31:0.0036914435,(Scaphander_interruptus:0.0131971739,Scaphander_otagoensis:0.0179390571)89:0.0053328708)39:0.0070824847,(Scaphander_darius:0.0307711262,Scaphander_watsoni:0.0185046516)100:0.0411739667)31:0.0032796256,Scaphander_semicallus:0.0000021728)45:0.0136151432,Scaphander_lignarius:0.0568476760)52:0.0251597796)100:0.1296162472,Philinopsis_speciosa:0.1241138704)88:0.0669102806,Hermania_scabra:0.1297991825,Aplysia_californica:0.4527502584);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Jan  1 00:38:51 2027
+Total CPU time used: 8.474023 seconds (0h:0m:8s)
+Total wall-clock time used: 8.621076107 seconds (0h:0m:8s)
+

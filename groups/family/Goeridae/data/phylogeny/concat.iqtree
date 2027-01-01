@@ -1,0 +1,311 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 41 taxa with 2 partitions and 1083 total sites (33.7207% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	10	483	145	86	356	356	CAD.fasta
+   2	DNA	41	600	247	211	350	350	COI.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: HKY+G4:CAD.fasta,GTR+F+I+G4:COI.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  HKY+G4            -1863.852    3733.703 + 3.02e-314    3733.754 + 3.23e-314    3746.243 + 1.48e-323
+   2  GTR+F+I+G4        -6767.543   13557.085 + 3.02e-314   13557.534 + 3.23e-314   13605.452 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  HKY+F+G4       0.6805  HKY{5.4701}+F{0.281699,0.192098,0.250387,0.275816}+G4{0.139344}
+   2  GTR+F+I+G4     1.2572  GTR{1.35929,24.4648,27.0363,6.38357,99.9834}+F{0.317817,0.163551,0.148198,0.370434}+I{0.501717}+G4{0.702379}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -8559.7058 (s.e. 363.3033)
+Unconstrained log-likelihood (without tree): -4044.5359
+Number of free parameters (#branches + #model parameters): 95
+Akaike information criterion (AIC) score: 17309.4117
+Corrected Akaike information criterion (AICc) score: 17327.8919
+Bayesian information criterion (BIC) score: 17783.2233
+
+Marginal log-likelihood of the tree: -8921.6501
+Marginal Akaike information criterion (mAIC) score: 18033.3001
+
+Total tree length (sum of branch lengths): 3.4039
+Sum of internal branch lengths: 0.6142 (18.0450% of tree length)
+
+WARNING: 4 near-zero internal branches (<0.0009) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Agrypnia_deflata' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+                                  +--------------------------------Archithremma_ulachensis
+                               +--| (90)
+                               |  +----------------------Limnephilus_centralis
+                           +---| (74)
+                           |   +-----------------Apatania_zonella
+                        +--| (36)
+                        |  |          +----------Goerita_semata
+                        |  |  +-------| (95)
+                        |  |  |       +---------------Goerita_betteni
+                        |  +--| (49)
+                        |     |          +--Goeracea_genota
+                        |     +----------| (100)
+                        |                +-------Goeracea_oregona
+                     +--| (68)
+                     |  +------------------Lepania_cascada
+                +----| (91)
+                |    +-------------------Larcasia_akagiae
+             +**| (26)
+             |  +------------Larcasia_lannaensis
+         +---| (47)
+         |   +-------------Larcasia_partita
+      +**| (5)
+      |  |          +---------Silo_nigricornis
+      |  |       +--| (62)
+      |  |       |  |  +---Silo_rufescens
+      |  |       |  +--| (99)
+      |  |       |     +-------------Lithax_obscurus
+      |  |    +--| (94)
+      |  |    |  +------------Lithax_niger
+      |  +----| (80)
+      |       +-------Silonella_aurata
+   +--| (28)
+   |  +----------------Goera_baishanzuensis
++--| (61)
+|  |               +-------------------------------------Farula_praelonga
+|  |           +---| (81)
+|  |           |   +------------Goera_uniformis
+|  |        +--| (74)
+|  |        |  +----------Goera_tungusensis
+|  |     +--| (30)
+|  |     |  |                         +**Goera_altofissura
+|  |     |  |             +-----------| (100)
+|  |     |  |             |           +**Goera_fissa
+|  |     |  |     +-------| (100)
+|  |     |  |     |       |   +------Goera_horni
+|  |     |  |     |       +---| (97)
+|  |     |  |     |           |  +--Goera_japonica
+|  |     |  |     |           +**| (65)
+|  |     |  |     |              +--Goera_squamifera
+|  |     |  |  +--| (77)
+|  |     |  |  |  |     +-----Goera_calcarata
+|  |     |  |  |  |  +--| (97)
+|  |     |  |  |  |  |  +---Goera_townesi
+|  |     |  |  |  +--| (91)
+|  |     |  |  |     +------------Goera_pilosa
+|  |     |  +--| (42)
+|  |     |     +------------Goera_archaon
+|  |  +**| (12)
+|  |  |  |  +------------------Gastrocentrides_sumatranus
+|  |  |  +--| (87)
+|  |  |     +-----------Goera_mandana
+|  +--| (36)
+|     |        +-------------Goera_curvispina
+|     |     +--| (33)
+|     |     |  |           +----Silo_graellsii
+|     |     |  |        +--| (73)
+|     |     |  |        |  +---Silo_piceus
+|     |     |  +--------| (100)
+|     |     |           +-------Silo_pallipes
+|     |  +--| (28)
+|     |  |  |  +------Goera_fuscula
+|     |  |  +--| (98)
+|     |  |     +-----Goera_stylata
+|     +--| (9)
+|        +-----------------Goera_tenuis
+|
++----------------------------Agrypnia_deflata
+|
+|  +---------Goera_matuilla
++--| (94)
+   +----------Goera_redsat
+
+Tree in newick format:
+
+(((((((((((Archithremma_ulachensis:0.1792526165,Limnephilus_centralis:0.1262611456)90:0.0183294374,Apatania_zonella:0.0959425161)74:0.0246741533,((Goerita_semata:0.0609256839,Goerita_betteni:0.0854660193)95:0.0461198123,(Goeracea_genota:0.0136651177,Goeracea_oregona:0.0457511580)100:0.0636264831)49:0.0139496308)36:0.0035070638,Lepania_cascada:0.1015852273)68:0.0208207393,Larcasia_akagiae:0.1088441660)91:0.0283295318,Larcasia_lannaensis:0.0735493709)26:0.0000028404,Larcasia_partita:0.0794982062)47:0.0251370977,(((Silo_nigricornis:0.0537056929,(Silo_rufescens:0.0257721355,Lithax_obscurus:0.0774859002)99:0.0166274326)62:0.0057797529,Lithax_niger:0.0694502531)94:0.0107024592,Silonella_aurata:0.0463135561)80:0.0282110751)5:0.0005734152,Goera_baishanzuensis:0.0935534436)28:0.0077113538,(((((Farula_praelonga:0.2074101168,Goera_uniformis:0.0704623349)81:0.0248802299,Goera_tungusensis:0.0609924883)74:0.0073969406,((((Goera_altofissura:0.0000010039,Goera_fissa:0.0000010039)100:0.0668343307,(Goera_horni:0.0402831337,(Goera_japonica:0.0048601562,Goera_squamifera:0.0066210900)65:0.0000021158)97:0.0257202233)100:0.0475366288,((Goera_calcarata:0.0347413027,Goera_townesi:0.0255881610)97:0.0211977831,Goera_pilosa:0.0733438323)91:0.0119777368)77:0.0069539110,Goera_archaon:0.0733742908)42:0.0052061625)30:0.0039719093,(Gastrocentrides_sumatranus:0.1048304498,Goera_mandana:0.0643345608)87:0.0177155830)12:0.0000021833,(((Goera_curvispina:0.0761962274,((Silo_graellsii:0.0305425604,Silo_piceus:0.0224899815)73:0.0119430849,Silo_pallipes:0.0451052390)100:0.0481756582)33:0.0067191494,(Goera_fuscula:0.0407138921,Goera_stylata:0.0323674316)98:0.0176439301)28:0.0086881214,Goera_tenuis:0.0994275830)9:0.0041730844)36:0.0024331786)61:0.0108886416,Agrypnia_deflata:0.1549451518,(Goera_matuilla:0.0566522267,Goera_redsat:0.0604898700)94:0.0168953166);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -8561.638276
+Robinson-Foulds distance between ML tree and consensus tree: 14
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                            +--------------------------------Archithremma_ulachensis
+                         +--| (90)
+                         |  +----------------------Limnephilus_centralis
+                     +---| (74)
+                     |   +-----------------Apatania_zonella
+                  +--| (36)
+                  |  |          +----------Goerita_semata
+                  |  |  +-------| (95)
+                  |  |  |       +---------------Goerita_betteni
+                  |  +--| (49)
+                  |     |           +--Goeracea_genota
+                  |     +-----------| (100)
+                  |                 +-------Goeracea_oregona
+               +--| (68)
+               |  +------------------Lepania_cascada
+          +----| (91)
+          |    +-------------------Larcasia_akagiae
+      +---| (47)
+      |   |  +------------Larcasia_lannaensis
+      |   +--| (50)
+      |      +-------------Larcasia_partita
+   +--| (28)
+   |  |            +---------Silo_nigricornis
+   |  |         +--| (62)
+   |  |         |  |  +---Silo_rufescens
+   |  |         |  +--| (99)
+   |  |         |     +-------------Lithax_obscurus
+   |  |      +--| (94)
+   |  |      |  +------------Lithax_niger
+   |  |  +---| (80)
+   |  |  |   +-------Silonella_aurata
+   |  +--| (38)
+   |     +-----------------Goera_baishanzuensis
++--| (61)
+|  |                  +-------------------------------------Farula_praelonga
+|  |              +---| (81)
+|  |              |   +------------Goera_uniformis
+|  |           +--| (74)
+|  |           |  +----------Goera_tungusensis
+|  |        +--| (24)
+|  |        |  |  +-----------------Gastrocentrides_sumatranus
+|  |        |  +--| (87)
+|  |        |     +-----------Goera_mandana
+|  |     +--| (9)
+|  |     |  +-----------------Goera_tenuis
+|  |  +--| (10)
+|  |  |  |                             +--Goera_altofissura
+|  |  |  |                 +-----------| (100)
+|  |  |  |                 |           +--Goera_fissa
+|  |  |  |        +--------| (100)
+|  |  |  |        |        |   +------Goera_horni
+|  |  |  |        |        +---| (97)
+|  |  |  |        |            |  +--Goera_japonica
+|  |  |  |        |            +--| (65)
+|  |  |  |        |               +--Goera_squamifera
+|  |  |  |     +--| (77)
+|  |  |  |     |  |     +-----Goera_calcarata
+|  |  |  |     |  |  +--| (97)
+|  |  |  |     |  |  |  +----Goera_townesi
+|  |  |  |     |  +--| (91)
+|  |  |  |     |     +-------------Goera_pilosa
+|  |  |  |  +--| (42)
+|  |  |  |  |  +-------------Goera_archaon
+|  |  |  +--| (34)
+|  |  |     +--------------Goera_curvispina
+|  +--| (36)
+|     |     +-------Goera_fuscula
+|     |  +--| (98)
+|     |  |  +----Goera_stylata
+|     +--| (16)
+|        |            +----Silo_graellsii
+|        |         +--| (73)
+|        |         |  +---Silo_piceus
+|        +---------| (100)
+|                  +-------Silo_pallipes
+|
++----------------------------Agrypnia_deflata
+|
+|  +---------Goera_matuilla
++--| (94)
+   +----------Goera_redsat
+
+
+Consensus tree in newick format: 
+
+(((((((((Archithremma_ulachensis:0.1821448724,Limnephilus_centralis:0.1283551446)90:0.0183468526,Apatania_zonella:0.0975178939)74:0.0250585506,((Goerita_semata:0.0615258480,Goerita_betteni:0.0874294538)95:0.0464605161,(Goeracea_genota:0.0140307153,Goeracea_oregona:0.0464235552)100:0.0653346151)49:0.0142437555)36:0.0034059193,Lepania_cascada:0.1038685042)68:0.0211520457,Larcasia_akagiae:0.1110792427)91:0.0299966667,(Larcasia_lannaensis:0.0733698120,Larcasia_partita:0.0807076773)50:0.0000025874)47:0.0225797465,((((Silo_nigricornis:0.0547795808,(Silo_rufescens:0.0264171725,Lithax_obscurus:0.0786565938)99:0.0165398053)62:0.0040222170,Lithax_niger:0.0728101349)94:0.0131741006,Silonella_aurata:0.0458282539)80:0.0239458573,Goera_baishanzuensis:0.0994508463)38:0.0039800803)28:0.0070892251,((((((Farula_praelonga:0.2076727985,Goera_uniformis:0.0745187911)81:0.0253893599,Goera_tungusensis:0.0607055398)74:0.0077342950,(Gastrocentrides_sumatranus:0.1024198017,Goera_mandana:0.0684221902)87:0.0154442548)24:0.0031134613,Goera_tenuis:0.1010437113)9:0.0045832295,(((((Goera_altofissura:0.0000026313,Goera_fissa:0.0000026313)100:0.0690509720,(Goera_horni:0.0409973703,(Goera_japonica:0.0049350833,Goera_squamifera:0.0067154068)65:0.0000024528)97:0.0254511690)100:0.0509888770,((Goera_calcarata:0.0343961360,Goera_townesi:0.0269908603)97:0.0200544332,Goera_pilosa:0.0767693765)91:0.0108609995)77:0.0040916232,Goera_archaon:0.0808501805)42:0.0050310220,Goera_curvispina:0.0854336275)34:0.0048780110)10:0.0025834066,((Goera_fuscula:0.0434920312,Goera_stylata:0.0308774261)98:0.0169091159,((Silo_graellsii:0.0302681885,Silo_piceus:0.0237568843)73:0.0129234195,Silo_pallipes:0.0448400891)100:0.0577300215)16:0.0084065242)36:0.0028736969)61:0.0136586118,Agrypnia_deflata:0.1606270620,(Goera_matuilla:0.0566023005,Goera_redsat:0.0636555196)94:0.0143152537);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 19:05:36 2026
+Total CPU time used: 40.706837 seconds (0h:0m:40s)
+Total wall-clock time used: 41.46849012 seconds (0h:0m:41s)
+

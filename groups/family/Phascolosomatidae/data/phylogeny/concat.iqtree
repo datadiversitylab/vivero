@@ -1,0 +1,221 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 17 taxa with 5 partitions and 3854 total sites (7.43918% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	15	285	84	45	193	193	16S.fasta
+   2	DNA	17	1193	237	100	956	956	18S.fasta
+   3	DNA	15	1606	210	112	1340	1340	28S.fasta
+   4	DNA	16	448	186	140	273	273	COI.fasta
+   5	DNA	15	322	104	72	222	222	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM3u+I+R2:16S.fasta,HKY+R2:18S.fasta,TN+F+I+G4:28S.fasta,TIM2+F+I+G4:COI.fasta,TIM2+F+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM3u+I+R2        -1281.906    2575.811 + 3.03e-314    2576.113 + 3.23e-314    2597.726 + 1.48e-323
+   2  HKY+R2            -3725.510    7459.019 + 3.03e-314    7459.053 + 3.23e-314    7479.356 + 1.48e-323
+   3  TN+F+I+G4         -4424.706    8865.412 + 3.03e-314    8865.502 + 3.23e-314    8908.464 + 1.48e-323
+   4  TIM2+F+I+G4       -3162.569    6343.137 + 3.03e-314    6343.548 + 3.23e-314    6380.080 + 1.48e-323
+   5  TIM2+F+G4         -1656.863    3329.726 + 3.03e-314    3330.186 + 3.23e-314    3359.922 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM3u+F+I+R2   0.7884  TPM3u{0.422743,5.7286}+F{0.263951,0.21992,0.256887,0.259242}+I{0.520953}+R2{0.38237,0.785057,0.0966772,7.23871}
+   2  HKY+F+R2       0.2055  HKY{2.19858}+F{0.236429,0.225252,0.281205,0.257114}+R2{0.871587,0.312563,0.128413,5.66587}
+   3  TN+F+I+G4      0.2094  TN{2.30559,7.13634}+F{0.237075,0.257838,0.32257,0.182517}+I{0.501486}+G4{0.487433}
+   4  TIM2+F+I+G4    6.2392  TIM2{4.18074,3.77225,74.4579}+F{0.281315,0.225022,0.225446,0.268217}+I{0.50475}+G4{0.483372}
+   5  TIM2+F+G4      0.7848  TIM2{1.91694,2.9953,8.16239}+F{0.226128,0.315104,0.275948,0.182819}+G4{0.158501}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -14243.5195 (s.e. 282.0341)
+Unconstrained log-likelihood (without tree): -13252.8438
+Number of free parameters (#branches + #model parameters): 71
+Akaike information criterion (AIC) score: 28629.0390
+Corrected Akaike information criterion (AICc) score: 28631.7423
+Bayesian information criterion (BIC) score: 29073.2766
+
+Marginal log-likelihood of the tree: -15640.6732
+Marginal Akaike information criterion (mAIC) score: 31423.3464
+
+Total tree length (sum of branch lengths): 1.9991
+Sum of internal branch lengths: 0.2701 (13.5119% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Sipunculus_nudus' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+   +---Antillesoma_antillarum
++--| (78)
+|  +--------------Lithacrosiphon_cristatus
+|
+|     +-----------------Apionsoma_misakianum
+|  +--| (33)
+|  |  +-----Apionsoma_pectinatum
++--| (27)
+|  |                       +---Phascolosoma_agassizii
+|  |                    +--| (100)
+|  |                    |  |   +--Phascolosoma_carneum
+|  |                    |  +---| (100)
+|  |                    |      +--Phascolosoma_stephensoni
+|  |                 +--| (95)
+|  |                 |  |     +---Phascolosoma_albolineatum
+|  |                 |  |  +--| (97)
+|  |                 |  |  |  +---Phascolosoma_vermiculum
+|  |                 |  +--| (98)
+|  |                 |     +---Phascolosoma_noduliferum
+|  |            +----| (96)
+|  |            |    |  +---Phascolosoma_granulatum
+|  |            |    +--| (99)
+|  |            |       +---------Phascolosoma_puntarenae
+|  |        +---| (80)
+|  |        |   +-------------------------------------------------Apionsoma_murinae
+|  |     +--| (80)
+|  |     |  +--------Phascolosoma_turnerae
+|  |  +--| (34)
+|  |  |  +---Phascolosoma_arcuatum
+|  +--| (24)
+|     +------Phascolosoma_capitatum
+|
++--------------------------------------------------------Sipunculus_nudus
+
+Tree in newick format:
+
+((Antillesoma_antillarum:0.0353989117,Lithacrosiphon_cristatus:0.1304107861)78:0.0197447176,((Apionsoma_misakianum:0.1545291792,Apionsoma_pectinatum:0.0543039803)33:0.0047047052,(((((((Phascolosoma_agassizii:0.0336531427,(Phascolosoma_carneum:0.0028474921,Phascolosoma_stephensoni:0.0225704177)100:0.0403445271)100:0.0234205364,((Phascolosoma_albolineatum:0.0390973649,Phascolosoma_vermiculum:0.0357000579)97:0.0128337870,Phascolosoma_noduliferum:0.0393500205)98:0.0151764083)95:0.0115905552,(Phascolosoma_granulatum:0.0343457667,Phascolosoma_puntarenae:0.0865652330)99:0.0202290092)96:0.0426896973,Apionsoma_murinae:0.4165549452)80:0.0363222765,Phascolosoma_turnerae:0.0757401398)80:0.0137458298,Phascolosoma_arcuatum:0.0349289904)34:0.0137156827,Phascolosoma_capitatum:0.0597861285)24:0.0107797732)27:0.0048160829,Sipunculus_nudus:0.4731772729);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -14244.647838
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+      +---Antillesoma_antillarum
+   +--| (78)
+   |  +--------------Lithacrosiphon_cristatus
++--| (37)
+|  |     +-----------------Apionsoma_misakianum
+|  |  +--| (33)
+|  |  |  +-----Apionsoma_pectinatum
+|  +--| (34)
+|     |                   +--Phascolosoma_agassizii
+|     |                +--| (100)
+|     |                |  |   +--Phascolosoma_carneum
+|     |                |  +---| (100)
+|     |                |      +--Phascolosoma_stephensoni
+|     |             +--| (95)
+|     |             |  |     +---Phascolosoma_albolineatum
+|     |             |  |  +--| (97)
+|     |             |  |  |  +---Phascolosoma_vermiculum
+|     |             |  +--| (98)
+|     |             |     +---Phascolosoma_noduliferum
+|     |         +---| (96)
+|     |         |   |  +---Phascolosoma_granulatum
+|     |         |   +--| (99)
+|     |         |      +---------Phascolosoma_puntarenae
+|     |     +---| (80)
+|     |     |   +-----------------------------------------------Apionsoma_murinae
+|     |  +--| (80)
+|     |  |  +-------Phascolosoma_turnerae
+|     +--| (25)
+|        +-----Phascolosoma_capitatum
+|
++--Phascolosoma_arcuatum
+|
++----------------------------------------------------Sipunculus_nudus
+
+
+Consensus tree in newick format: 
+
+(((Antillesoma_antillarum:0.0351900183,Lithacrosiphon_cristatus:0.1308147463)78:0.0188656696,((Apionsoma_misakianum:0.1548798473,Apionsoma_pectinatum:0.0537395789)33:0.0055075986,((((((Phascolosoma_agassizii:0.0338902547,(Phascolosoma_carneum:0.0028592908,Phascolosoma_stephensoni:0.0226166185)100:0.0401842695)100:0.0235244933,((Phascolosoma_albolineatum:0.0393532741,Phascolosoma_vermiculum:0.0356203820)97:0.0131708875,Phascolosoma_noduliferum:0.0391457397)98:0.0153398956)95:0.0111288256,(Phascolosoma_granulatum:0.0345446795,Phascolosoma_puntarenae:0.0864220454)99:0.0206998031)96:0.0424730569,Apionsoma_murinae:0.4166205715)80:0.0385015357,Phascolosoma_turnerae:0.0733240117)80:0.0234950553,Phascolosoma_capitatum:0.0588532179)25:0.0097734622)34:0.0102563244)37:0.0124123780,Phascolosoma_arcuatum:0.0264610217,Sipunculus_nudus:0.4580392787);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 23:13:13 2026
+Total CPU time used: 12.521086 seconds (0h:0m:12s)
+Total wall-clock time used: 12.74500585 seconds (0h:0m:12s)
+

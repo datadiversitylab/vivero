@@ -1,0 +1,226 @@
+IQ-TREE 3.1.4 built Sep 10 2026
+
+Partition file name: 3.Phylogeny/genes
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 1234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 19 taxa with 3 partitions and 934 total sites (16.5164% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	14	245	57	23	190	190	16S.fasta
+   2	DNA	17	361	138	104	234	234	COI.fasta
+   3	DNA	16	328	100	71	224	224	H3.fasta
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: TPM3+G4:16S.fasta,TVM+F+I+G4:COI.fasta,TNe+G4:H3.fasta
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  TPM3+G4            -803.419    1614.837 + 3.04e-314    1615.004 + 3.23e-314    1628.842 + 1.48e-323
+   2  TVM+F+I+G4        -2557.638    5135.276 + 3.04e-314    5135.904 + 3.23e-314    5174.164 + 1.48e-323
+   3  TNe+G4            -1596.563    3201.126 + 3.04e-314    3201.250 + 3.23e-314    3216.298 + 1.48e-323
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  TPM3+G4        0.3299  TPM3{0.0598367,2.60836}+FQ+G4{0.181109}
+   2  TVM+F+I+G4     1.7296  TVM{0.0269254,12.3884,8.64409,0.869637}+F{0.256958,0.190855,0.281728,0.270459}+I{0.602425}+G4{0.927207}
+   3  TNe+G4         0.6975  TNe{4.77053,8.72923}+FQ+G4{0.183229}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -4953.5897 (s.e. 191.1980)
+Unconstrained log-likelihood (without tree): -2941.9460
+Number of free parameters (#branches + #model parameters): 52
+Akaike information criterion (AIC) score: 10011.1793
+Corrected Akaike information criterion (AICc) score: 10017.4359
+Bayesian information criterion (BIC) score: 10262.8321
+
+Marginal log-likelihood of the tree: -5580.2108
+Marginal Akaike information criterion (mAIC) score: 11264.4215
+
+Total tree length (sum of branch lengths): 1.9193
+Sum of internal branch lengths: 0.2559 (13.3330% of tree length)
+
+WARNING: 2 near-zero internal branches (<0.0011) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Aplysia_punctata' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
+               +-----------Antiopella_barbarensis
+           +---| (91)
+           |   |     +----Antiopella_capensis
+           |   +-----| (100)
+           |         +---Antiopella_longidentata
+      +----| (39)
+      |    |           +-----Bonisa_nakaza
+      |    |        +--| (26)
+      |    |        |  |        +---------Janolus_anulatus
+      |    |        |  |     +--| (85)
+      |    |        |  |     |  +-------Janolus_comis
+      |    |        |  |  +--| (46)
+      |    |        |  |  |  +---------------------Janolus_mirabilis
+      |    |        |  +--| (34)
+      |    |        |     +------Janolus_hyalinus
+      |    |     +--| (29)
+      |    |     |  |           +----Janolus_flavoanulatus
+      |    |     |  |        +--| (55)
+      |    |     |  |        |  +--Janolus_tricellariodes
+      |    |     |  |     +--| (72)
+      |    |     |  |     |  +-----------Janolus_toyamensis
+      |    |     |  |  +--| (63)
+      |    |     |  |  |  +---Janolus_incrustans
+      |    |     |  +--| (16)
+      |    |     |     |  +------------------------Antiopella_cristata
+      |    |     |     +**| (6)
+      |    |     |        +------------Caldukia_affinis
+      |    |  +**| (22)
+      |    |  |  +------------------Curnon_granulosa
+      |    +--| (30)
+      |       +-------------------Antiopella_fusca
++-----| (84)
+|     +------------------Facelina_bostoniensis
+|
++-----------Nudibranchus_exiguus
+|
++-----------------------------------------------------------Aplysia_punctata
+
+Tree in newick format:
+
+((((Antiopella_barbarensis:0.0767028671,(Antiopella_capensis:0.0361184517,Antiopella_longidentata:0.0265433470)100:0.0412185109)91:0.0250618558,((((Bonisa_nakaza:0.0412641500,(((Janolus_anulatus:0.0647800163,Janolus_comis:0.0545722137)85:0.0193337856,Janolus_mirabilis:0.1369223776)46:0.0086225282,Janolus_hyalinus:0.0445285380)34:0.0064441596)26:0.0144883039,((((Janolus_flavoanulatus:0.0316509253,Janolus_tricellariodes:0.0118042404)55:0.0137408272,Janolus_toyamensis:0.0780277561)72:0.0036199919,Janolus_incrustans:0.0284764179)63:0.0112986960,(Antiopella_cristata:0.1538763251,Caldukia_affinis:0.0794622693)6:0.0000025778)16:0.0171230164)29:0.0133458430,Curnon_granulosa:0.1190348574)22:0.0000023309,Antiopella_fusca:0.1258155280)30:0.0098546380)39:0.0307592771,Facelina_bostoniensis:0.1160511989)84:0.0409862724,Nudibranchus_exiguus:0.0737905541,Aplysia_punctata:0.3639892866);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -4955.253016
+Robinson-Foulds distance between ML tree and consensus tree: 6
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+              +-----------Antiopella_barbarensis
+          +---| (91)
+          |   |     +----Antiopella_capensis
+          |   +-----| (100)
+          |         +---Antiopella_longidentata
+      +---| (39)
+      |   |              +------Bonisa_nakaza
+      |   |           +--| (31)
+      |   |           |  |        +----Janolus_flavoanulatus
+      |   |           |  |     +--| (55)
+      |   |           |  |     |  +--Janolus_tricellariodes
+      |   |           |  |  +--| (72)
+      |   |           |  |  |  +------------Janolus_toyamensis
+      |   |           |  +--| (63)
+      |   |           |     +-----Janolus_incrustans
+      |   |        +--| (20)
+      |   |        |  |           +---------Janolus_anulatus
+      |   |        |  |        +--| (85)
+      |   |        |  |        |  +--------Janolus_comis
+      |   |        |  |     +--| (46)
+      |   |        |  |     |  +---------------------Janolus_mirabilis
+      |   |        |  |  +--| (34)
+      |   |        |  |  |  +-----Janolus_hyalinus
+      |   |        |  +--| (20)
+      |   |        |     +------------------------Antiopella_cristata
+      |   |     +--| (29)
+      |   |     |  +------------Caldukia_affinis
+      |   |  +--| (22)
+      |   |  |  +-----------------Curnon_granulosa
+      |   +--| (30)
+      |      +-------------------Antiopella_fusca
++-----| (84)
+|     +------------------Facelina_bostoniensis
+|
++----------Nudibranchus_exiguus
+|
++-----------------------------------------------------------Aplysia_punctata
+
+
+Consensus tree in newick format: 
+
+((((Antiopella_barbarensis:0.0757501607,(Antiopella_capensis:0.0357904655,Antiopella_longidentata:0.0267004033)100:0.0404277035)91:0.0259878028,(((((Bonisa_nakaza:0.0436006549,(((Janolus_flavoanulatus:0.0309873962,Janolus_tricellariodes:0.0123050535)55:0.0104538472,Janolus_toyamensis:0.0815777520)72:0.0024711328,Janolus_incrustans:0.0391373120)63:0.0213381242)31:0.0105662630,((((Janolus_anulatus:0.0618794506,Janolus_comis:0.0576762555)85:0.0207314540,Janolus_mirabilis:0.1357571843)46:0.0096113891,Janolus_hyalinus:0.0400550078)34:0.0000022603,Antiopella_cristata:0.1552124290)20:0.0078828169)20:0.0178274174,Caldukia_affinis:0.0796213030)29:0.0099265857,Curnon_granulosa:0.1128317428)22:0.0000024652,Antiopella_fusca:0.1247281904)30:0.0092860336)39:0.0296815553,Facelina_bostoniensis:0.1163781463)84:0.0404659448,Nudibranchus_exiguus:0.0714849674,Aplysia_punctata:0.3631944304);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 3.Phylogeny/concat.treefile -p 3.Phylogeny/concat.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s <alignment.phy> --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Dec 31 19:59:46 2026
+Total CPU time used: 8.673486 seconds (0h:0m:8s)
+Total wall-clock time used: 8.789332867 seconds (0h:0m:8s)
+
