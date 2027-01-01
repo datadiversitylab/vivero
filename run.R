@@ -1,4 +1,4 @@
-# Vivero: dated trees for groups that do not have one
+# Vivero: phylogenies for groups without a dated tree
 #
 # In RStudio, use Background Jobs > Start Background Job and choose this file.
 # In the terminal, use Rscript run.R
@@ -67,7 +67,8 @@ published <- saved("dated-trees", function() read.published(taxonomy))
 coverage <- rbind(saved("atlas", read.atlas), published$coverage)
 ranks <- strsplit(rules$value[rules$rule == "rank"], ";")[[1]]
 groups <- do.call(rbind, lapply(ranks, find.groups, taxonomy, coverage))
-new <- c("sequenced_percent", "genera_percent", "genes", "nuclear_genes", "studies")
+new <- c("sequenced_percent", "genera_percent", "genes", "nuclear_genes", "studies",
+         "monophyly")
 groups[new] <- NA
 groups$version <- ""
 
@@ -161,20 +162,18 @@ for (j in seq_along(ready)) {
   }
   release.group(file.path("work", groups$rank[i], groups$group[i]))
   groups$status[i] <- "released"
-  if (!built[[j]]$monophyletic) groups$reason[i] <- "Not monophyletic in our tree"
 }
 
 tested <- chosen & !passed & groups$status != "error"
 groups$status[tested] <- "not selected"
 
 # Released groups stay in Vivero, also when they are not part of this run
-old <- list.files("groups", "^group.csv$", recursive = TRUE, full.names = TRUE)
-for (file in old) {
-  x <- read.group(file)
-  i <- which(groups$rank == x$rank & groups$group == x$group)
-  if (length(i) == 0) next
-  groups$version[i] <- x$version
-  groups$studies[i] <- x$studies
+released <- read.released()
+for (i in seq_len(NROW(released))) {
+  same <- groups$rank == released$rank[i] & groups$group == released$group[i]
+  groups$version[same] <- released$version[i]
+  groups$studies[same] <- released$studies[i]
+  groups$monophyly[same] <- released$monophyly[i]
 }
 
 # Keep the previous decisions of the groups that were not part of this run
@@ -198,7 +197,7 @@ runs <- rbind(runs[runs$version != release, ], data.frame(
   iqtree = versions$version[versions$name == "IQ-TREE"]))
 write.csv(runs, "register/runs.csv", row.names = FALSE)
 
-make.site(decisions)
+make.site(read.group("register/decisions.csv"), released)
 
 # With errors or without trees, the next run continues with this version. Tests
 # always continue

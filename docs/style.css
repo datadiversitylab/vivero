@@ -17,13 +17,16 @@ header, main, footer { max-width: 960px; margin: 0 auto; padding: 0 24px; }
 header {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
+  align-items: center;
   gap: 8px 28px;
   padding-top: 28px;
   padding-bottom: 20px;
   border-bottom: 1px solid var(--line);
 }
 header .name {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   margin-right: auto;
   font: 600 26px Georgia, "Times New Roman", serif;
   color: var(--leaf);
@@ -51,6 +54,22 @@ td.number, th.number { text-align: right; font-variant-numeric: tabular-nums; }
   color: var(--leaf);
   font-size: 15px;
 }
+.label.doubt { background: #f6ead6; color: #7a4b12; }
+input, select, button { font: inherit; }
+input, select { width: 100%; padding: 9px 12px; color: var(--ink); background: #fff; border: 1px solid #8a968f; border-radius: 6px; }
+button { border: 0; cursor: pointer; }
+:focus-visible { outline: 3px solid #8fb8a2; outline-offset: 2px; }
+[hidden] { display: none !important; }
+.search { display: flex; gap: 10px; max-width: 680px; margin: 28px 0; }
+.filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px 16px; margin: 28px 0 20px; }
+.filters .wide { grid-column: 1 / -1; }
+.filters label { color: var(--soft); font-size: 15px; }
+#list td:last-child { min-width: 260px; }
+#list td:nth-child(4) { white-space: nowrap; }
+.bars { max-width: none; padding: 0; list-style: none; }
+.bars li { display: grid; grid-template-columns: 150px 1fr 48px; gap: 14px; align-items: center; padding: 5px 0; }
+.bars i { display: block; height: 14px; border-radius: 3px; background: var(--leaf); }
+.bars span:last-child { text-align: right; font-variant-numeric: tabular-nums; }
 .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px 24px; margin: 28px 0; padding: 0; max-width: none; }
 .facts div { border-top: 2px solid var(--leaf); padding-top: 8px; }
 .facts dt { color: var(--soft); font-size: 15px; }

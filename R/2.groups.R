@@ -11,14 +11,14 @@ find.groups <- function(rank, taxonomy, coverage) {
   species <- taxonomy$species[taxonomy$species[[rank]] != "", ]
   places <- unique(data.frame(group = species[[rank]], family = species$family,
                               kingdom = species$kingdom))
+  first <- species[!duplicated(species[[rank]]), ]
   size <- table(species[[rank]])
   groups <- data.frame(rank = rank, group = names(size), species = as.vector(size))
-  groups$kingdom <- places$kingdom[match(groups$group, places$group)]
+  columns <- c("kingdom", "phylum", "class", "order")
+  groups[columns] <- first[match(groups$group, first[[rank]]), columns]
   # The same name in two places is not a single group
   repeated <- places$group[duplicated(places$group)]
-  groups <- groups[!groups$group %in% repeated &
-                     groups$species >= rule("min_species") &
-                     groups$species <= rule("max_species"), ]
+  groups <- groups[!groups$group %in% repeated & groups$species >= rule("min_species"), ]
 
   x <- data.frame(group = species[[rank]][match(coverage$id, species$id)], coverage)
   x <- x[x$group %in% groups$group, ]
@@ -36,6 +36,9 @@ find.groups <- function(rank, taxonomy, coverage) {
   has.tree <- groups$dated_percent >= rule("max_dated")
   groups$status[has.tree] <- "not selected"
   groups$reason[has.tree] <- "Already in a published dated tree"
+  too.large <- !has.tree & groups$species > rule("max_species")
+  groups$status[too.large] <- "not selected"
+  groups$reason[too.large] <- "Too many species"
   row.names(groups) <- NULL
   groups
 }

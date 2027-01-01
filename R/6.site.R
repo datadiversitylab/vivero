@@ -12,7 +12,12 @@ safe <- function(x) {
   gsub(">", "&gt;", gsub("<", "&lt;", x, fixed = TRUE), fixed = TRUE)
 }
 
-make.table <- function(x) {
+# Empty cells of the register are read as NA when the whole column is empty
+blank <- function(x) ifelse(is.na(x), "", as.character(x))
+
+big <- function(x) format(x, big.mark = ",", trim = TRUE)
+
+make.table <- function(x, attributes = "") {
   number <- ifelse(sapply(x, is.numeric), " class=\"number\"", "")
   head <- paste0("<th", number, ">", names(x), "</th>", collapse = "")
   cells <- lapply(seq_along(x), function(i) {
@@ -20,7 +25,7 @@ make.table <- function(x) {
   })
   rows <- do.call(paste0, cells)
   paste0("<div class=\"table\"><table>\n<tr>", head, "</tr>\n",
-         paste0("<tr>", rows, "</tr>", collapse = "\n"), "\n</table></div>")
+         paste0("<tr", attributes, ">", rows, "</tr>", collapse = "\n"), "\n</table></div>")
 }
 
 write.page <- function(file, title, content, root = "") {
@@ -30,8 +35,8 @@ write.page <- function(file, title, content, root = "") {
 }
 
 make.citation <- function(group = NULL) {
-  paste0("Rom&aacute;n-Palacios, C. (", substr(release, 1, 4), "). Vivero: dated trees for ",
-         "groups that do not have one. Version ", release, ". ",
+  paste0("Rom&aacute;n-Palacios, C. (", substr(release, 1, 4), "). Vivero: phylogenies for ",
+         "groups without a dated tree. Version ", release, ". ",
          if (!is.null(group)) paste0("Tree of ", group, ". "),
          if (doi != "") paste0("https://doi.org/", doi) else
            "https://github.com/datadiversitylab/vivero")
@@ -71,6 +76,14 @@ plot.group <- function(folder, file) {
   points(x[high], y[high], pch = 19, cex = 0.7, col = "#2f6b4a")
 }
 
+# Link to the list of families with a search or a filter
+link <- function(text, ..., root = "") {
+  values <- c(...)
+  query <- paste0(names(values), "=", vapply(values, URLencode, "", reserved = TRUE),
+                  collapse = "&amp;")
+  paste0("<a href=\"", root, "families.html?", query, "\">", text, "</a>")
+}
+
 make.group.page <- function(x, all, trees) {
   folder <- file.path("groups", x$rank, x$group)
   dir.create(file.path("docs", x$rank), showWarnings = FALSE)
@@ -78,9 +91,16 @@ make.group.page <- function(x, all, trees) {
   place <- paste("https://github.com/datadiversitylab/vivero", c("raw", "tree"), release,
                  folder, sep = "/")
   dated <- x$ages_from != "none"
-  mixed <- if (x$monophyletic) "" else
-    paste0("<p><span class=\"label\">Not monophyletic</span> Species of other groups are inside ",
-           x$group, " in our tree. We only show the species of ", x$group, ".</p>")
+  mixed <- if (x$monophyly == "Monophyletic") "" else
+    paste0("<p>Species of other groups are inside ", x$group, " in our best tree, ",
+           if (x$monophyly == "Uncertain") "but without high support." else
+             "with at least 95% support.", " We only show the species of ", x$group, ".</p>")
+  labels <- c(age.label(x$studies, x$ages_from),
+              if (x$monophyly == "Uncertain") "Monophyly is uncertain" else x$monophyly)
+  doubt <- c(FALSE, x$monophyly != "Monophyletic")
+  within <- c(if (blank(x$phylum) != "") link(x$phylum, phylum = x$phylum, root = "../"),
+              if (blank(x$class) != "") link(x$class, search = x$class, root = "../"),
+              if (blank(x$order) != "") link(x$order, search = x$order, root = "../"))
   species <- read.csv(file.path(folder, "species.csv"))
   missing <- species[species$genes %in% c(NA, ""), ]
   absent <- if (nrow(missing) == 0) "All the species are in the tree." else
@@ -104,10 +124,13 @@ make.group.page <- function(x, all, trees) {
   }
   
   content <- fill("group.html", list(
-    group = x$group, place = paste0("A ", x$rank, " in ", x$order, " (", x$class,
-                                    "). Built in version ", x$version, "."),
-    label = age.label(x$studies, x$ages_from), mixed = mixed, sampled = x$sampled,
-    species = x$species, one.gene = x$one_gene,
+    group = x$group, mixed = mixed,
+    place = paste0("A ", x$rank, " in ", paste(within, collapse = ", "),
+                   ". Built in version ", x$version, "."),
+    labels = paste0("<span class=\"label", ifelse(doubt, " doubt", ""), "\">", labels,
+                    "</span>", collapse = " "),
+    sampled = x$sampled, species = x$species, one.gene = x$one_gene,
+    genera = length(strsplit(x$genera, " ")[[1]]),
     n.genes = length(strsplit(x$genes, ";")[[1]]), supported = x$supported,
     crown = if (dated) paste0("<div><dt>Age of the group</dt><dd>", x$crown,
                               " Ma</dd></div>") else "",
@@ -124,42 +147,126 @@ make.group.page <- function(x, all, trees) {
              root = "../")
 }
 
-make.site <- function(decisions) {
+# The reason of each group without a tree, with the values of the rules
+make.details <- function(x) {
+  details <- blank(x$reason)
+  tell <- function(reason, text) {
+    i <- blank(x$reason) == reason
+    details[i] <<- text[i]
+  }
+  tell("Too few genes",
+       paste0(ifelse(x$genes %in% 1, "Only one gene has", "None of our genes has"),
+              " enough species, and it needs ", rule("min_genes")))
+  tell("No nuclear genes", paste("It has", x$genes, "genes, and none of them is nuclear"))
+  tell("Few species with sequences",
+       paste0(x$sequenced_percent, "% of its species have sequences, and it needs ",
+              rule("min_sequenced"), "%"))
+  tell("Few genera with sequences",
+       paste0(x$genera_percent, "% of its genera have sequences, and it needs ",
+              rule("min_genera"), "%"))
+  tell("No relatives with sequences",
+       rep("Its relatives do not have enough sequences", nrow(x)))
+  tell("Already in a published dated tree",
+       paste0("A published dated tree has ", x$dated_percent, "% of its species"))
+  tell("Too many species",
+       paste0("It has ", big(x$species), " species, and our limit is ",
+              big(rule("max_species"))))
+  details[x$status == "enough data"] <- "It has enough sequences, and the tree is next"
+  details[x$status == "error"] <- "The pipeline stopped"
+  details
+}
+
+# One row per group, first the ones with a tree
+make.list <- function(x, groups) {
+  found <- match(paste(x$rank, x$group), paste(groups$rank, groups$group))
+  tree <- groups[found, ]
+  has.tree <- !is.na(found)
+  status <- rep("Not yet", nrow(x))
+  status[x$reason %in% "Already in a published dated tree"] <- "Published tree"
+  status[x$reason %in% "Too many species"] <- "Too large"
+  status[has.tree] <- "Tree"
+  ages <- ifelse(has.tree, ifelse(tree$ages_from == "none", "No", "Yes"), "")
+  details <- ifelse(has.tree,
+                    paste0(tree$sampled, " of ", tree$species, " species, ",
+                           lengths(strsplit(blank(tree$genes), ";")), " genes, ",
+                           tolower(age.label(tree$studies, tree$ages_from)),
+                           ifelse(tree$monophyly == "Monophyletic", "",
+                                  ifelse(tree$monophyly == "Uncertain",
+                                         ", monophyly is uncertain", ", not monophyletic"))),
+                    make.details(x))
+  words <- paste(x$group, blank(x$kingdom), blank(x$phylum), blank(x$class),
+                 blank(x$order), blank(tree$genera))
+  rows <- data.frame(
+    Family = ifelse(has.tree, paste0("<a href=\"", x$rank, "/", x$group, ".html\">",
+                                     x$group, "</a>"), x$group),
+    Phylum = blank(x$phylum), Class = blank(x$class), Status = status, Details = details)
+  attributes <- paste0(" data-search=\"", words, "\" data-status=\"", status,
+                       "\" data-phylum=\"", blank(x$phylum), "\" data-ages=\"", ages,
+                       "\" data-monophyly=\"", blank(tree$monophyly), "\"")
+  first <- order(!has.tree, x$group)
+  list(table = make.table(rows[first, ], attributes[first]), status = status)
+}
+
+# Number of trees in the largest phyla
+make.bars <- function(phylum) {
+  n <- sort(table(phylum), decreasing = TRUE)
+  top <- head(n, 8)
+  others <- sum(n) - sum(top)
+  bar <- function(name, n) {
+    paste0("<li><span>", name, "</span><span><i style=\"width:", round(100 * n / max(top)),
+           "%\"></i></span><span>", n, "</span></li>")
+  }
+  names <- vapply(names(top), function(x) link(x, status = "Tree", phylum = x), "")
+  paste(c("<ul class=\"bars\">", bar(names, as.vector(top)),
+          if (others > 0) bar("Others", others), "</ul>"), collapse = "\n")
+}
+
+make.site <- function(decisions, groups) {
   unlink("docs", recursive = TRUE)
   dir.create("docs")
   file.create("docs/.nojekyll")
-  file.copy("site/style.css", "docs")
-  files <- list.files("groups", "^group.csv$", recursive = TRUE, full.names = TRUE)
-  groups <- do.call(rbind, lapply(files, read.group))
+  file.copy(file.path("site", c("style.css", "families.js", "logo.png")), "docs")
   trees <- rule("trees")
-  
-  table <- "<p>The first trees are growing.</p>"
-  if (!is.null(groups)) {
-    groups <- groups[order(groups$class, groups$order, groups$group), ]
-    for (i in seq_len(nrow(groups))) make.group.page(groups[i, ], groups, trees)
-    table <- make.table(data.frame(
-      Group = paste0("<a href=\"", groups$rank, "/", groups$group, ".html\">", groups$group, "</a>"),
-      Class = groups$class, Order = groups$order,
-      Species = paste(groups$sampled, "of", groups$species),
-      Genes = lengths(strsplit(groups$genes, ";")),
-      Ages = age.label(groups$studies, groups$ages_from), Version = as.character(groups$version)))
-  }
+  for (i in seq_len(NROW(groups))) make.group.page(groups[i, ], groups, trees)
+
+  families <- make.list(decisions, groups)
+  phyla <- sort(setdiff(blank(decisions$phylum), ""))
+  write.page("families.html", "Families - Vivero", fill("families.html", list(
+    table = families$table,
+    phyla = paste0("<option>", phyla, "</option>", collapse = "\n"))))
+
+  n <- function(status) sum(families$status == status)
+  number <- function(x, text, ...) link(paste(big(x), text), status = "Tree", ...)
+  examined <- data.frame(
+    Families = c(n("Tree"), n("Not yet"), n("Published tree"), n("Too large")),
+    Status = c(link("With a tree", status = "Tree"), link("Not yet", status = "Not yet"),
+               link("Published tree", status = "Published tree"),
+               link("Too large", status = "Too large")),
+    Meaning = c("We built a tree for them.",
+                "They do not have enough sequences. We check them again in every version.",
+                "Another study already has a dated tree for them.",
+                paste("They have more than", big(rule("max_species")), "species.")))
   write.page("index.html", "Vivero", fill("home.html", list(
-    trees = trees, table = table, citation = make.citation())))
-  
-  few <- sum(decisions$status == "waiting")
-  waiting <- decisions[decisions$status %in% c("enough data", "error"), ]
-  waiting$reason[waiting$status == "enough data"] <- "It has enough sequences, and the tree is next"
-  waiting$reason[waiting$status == "error"] <- "The pipeline stopped"
-  table <- "<p>There are no groups waiting.</p>"
-  if (nrow(waiting) > 0)
-    table <- make.table(data.frame(Group = waiting$group, Species = waiting$species,
-                                   Reason = safe(waiting$reason)))
-  write.page("waiting.html", "Not yet - Vivero", fill("waiting.html", list(
-    table = table, few = few)))
-  
+    trees = trees, citation = make.citation(), n.trees = big(NROW(groups)),
+    n.species = big(sum(groups$sampled)),
+    n.genera = big(length(unique(unlist(strsplit(as.character(groups$genera), " "))))),
+    n.phyla = length(unique(groups$phylum)),
+    with.ages = number(sum(groups$ages_from != "none"), "have ages", ages = "Yes"),
+    without.ages = number(sum(groups$ages_from == "none"), "only have relationships",
+                          ages = "No"),
+    monophyletic = number(sum(groups$monophyly == "Monophyletic"), "families are monophyletic",
+                          monophyly = "Monophyletic"),
+    mixed = number(sum(groups$monophyly == "Not monophyletic"), "are not",
+                   monophyly = "Not monophyletic"),
+    uncertain = number(sum(groups$monophyly == "Uncertain"), "are uncertain",
+                       monophyly = "Uncertain"),
+    bars = if (NROW(groups) > 0) make.bars(groups$phylum) else "",
+    examined = make.table(examined))))
+
+  reasons <- sort(table(decisions$reason[families$status != "Tree"]), decreasing = TRUE)
   write.page("methods.html", "Methods - Vivero", fill("methods.html", list(
     trees = trees,
+    reasons = make.table(data.frame(Reason = names(reasons), Families = as.vector(reasons))),
     rules = make.table(data.frame(Rule = safe(rules$rule), Value = safe(rules$value),
                                   Why = safe(rules$reason), Reference = safe(rules$reference))),
     sources = make.table(data.frame(Source = safe(sources$source), Version = safe(sources$version),

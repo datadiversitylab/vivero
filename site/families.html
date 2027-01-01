@@ -1,0 +1,34 @@
+<h1>Families</h1>
+<p class="lead">All the families that we examined, with their tree or the reason why they do not have one.</p>
+<div class="filters">
+<label class="wide">Search <input type="search" id="search" placeholder="Family, genus, order or class"></label>
+<label>Status <select id="status">
+<option value="">All</option>
+<option value="Tree">With a tree</option>
+<option>Not yet</option>
+<option>Published tree</option>
+<option>Too large</option>
+</select></label>
+<label>Phylum <select id="phylum">
+<option value="">All</option>
+{{phyla}}
+</select></label>
+<label>Ages <select id="ages">
+<option value="">All</option>
+<option value="Yes">With ages</option>
+<option value="No">Without ages</option>
+</select></label>
+<label>Monophyly <select id="monophyly">
+<option value="">All</option>
+<option>Monophyletic</option>
+<option>Not monophyletic</option>
+<option>Uncertain</option>
+</select></label>
+</div>
+<p id="count" aria-live="polite"></p>
+<div id="list">
+{{table}}
+</div>
+<p><button class="button" id="more" hidden>Show more</button></p>
+<p>Only the families with a tree can be found by genus. If you work with a family without one, new sequences in GenBank are the best way to help. The same list is in <a href="https://github.com/datadiversitylab/vivero/blob/main/register/decisions.csv">decisions.csv</a>.</p>
+<script src="families.js"></script>
