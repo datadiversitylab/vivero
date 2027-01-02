@@ -89,7 +89,8 @@ find.steps <- function(group, view) {
   })
 }
 
-# Two relatives per step and one outgroup from the last step
+# Two families per step, with three species from each one in the first step, and one
+# outgroup from the last step
 find.relatives <- function(x, taxonomy, view, targets, usual) {
   steps <- find.steps(x$group, view)
   chosen <- NULL
@@ -109,8 +110,10 @@ find.relatives <- function(x, taxonomy, view, targets, usual) {
       n.genes <- tapply(good$gene, good$name, function(y) length(unique(y)))
       sites <- tapply(good$Length, good$name, sum)
       if (max(n.genes) < rule("min_genes")) next
-      name <- names(n.genes)[order(-n.genes, -sites)][1]
-      good <- good[good$name == name, ]
+      best <- names(n.genes)[order(-n.genes, -sites)]
+      best <- best[n.genes[best] >= rule("min_genes")]
+      best <- best[order(duplicated(good$genus[match(best, good$name)]))]
+      good <- good[good$name %in% head(best, if (i == 1) 3 else 1), ]
       good$role <- "relative"
       good$step <- i
       chosen <- rbind(chosen, good)
@@ -126,8 +129,9 @@ find.relatives <- function(x, taxonomy, view, targets, usual) {
 }
 
 # Small versions of the published trees with the same tips as ours. A family has
-# one tip per genus, a genus has one tip per species, and each relative has one
-# tip, from its genus or its family. Trees with only the relatives are also used
+# one tip per genus, a genus has one tip per species, and each relative has the tip
+# of its genus. When no genus of its family is there, the first relative has the tip
+# of the family. Trees with only the relatives are also used
 match.published <- function(view, tips, rank, group) {
   own <- tips[tips$role == "group", ]
   own <- if (rank == "family") unique(own$genus) else own$label
@@ -142,10 +146,11 @@ match.published <- function(view, tips, rank, group) {
     new <- rep(NA_character_, Ntip(tree))
     inside <- units %in% group & old %in% own
     new[inside] <- old[inside]
-    for (j in seq_len(nrow(relatives))) {
-      same <- genera == relatives$genus[j]
-      if (!any(same)) same <- units %in% relatives[[rank]][j]
-      new[same] <- relatives$label[j]
+    for (unit in unique(relatives[[rank]])) {
+      same <- relatives[relatives[[rank]] == unit, ]
+      found <- match(genera, same$genus)
+      if (all(is.na(found))) found[units %in% unit] <- 1
+      new[!is.na(found)] <- same$label[found[!is.na(found)]]
     }
     if (length(unique(new[!is.na(new)])) < 3) next
     tree$tip.label <- ifelse(is.na(new), "", new)

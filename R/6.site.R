@@ -91,10 +91,10 @@ make.group.page <- function(x, all, trees) {
   place <- paste("https://github.com/datadiversitylab/vivero", c("raw", "tree"), release,
                  folder, sep = "/")
   dated <- x$ages_from != "none"
-  mixed <- if (x$monophyly == "Monophyletic") "" else
-    paste0("<p>Species of other groups are inside ", x$group, " in our best tree, ",
-           if (x$monophyly == "Uncertain") "but without high support." else
-             "with at least 95% support.", " We only show the species of ", x$group, ".</p>")
+  mixed <- switch(x$monophyly, Monophyletic = "",
+    Uncertain = paste0("<p>Our data cannot tell if ", x$group, " is monophyletic.</p>"),
+    paste0("<p>Species of other groups are inside ", x$group, " in our tree, with at least ",
+           "95% support. We only show the species of ", x$group, ".</p>"))
   labels <- c(age.label(x$studies, x$ages_from),
               if (x$monophyly == "Uncertain") "Monophyly is uncertain" else x$monophyly)
   doubt <- c(FALSE, x$monophyly != "Monophyletic")
@@ -160,7 +160,10 @@ make.details <- function(x) {
   tell("No nuclear genes", paste("It has", x$genes, "genes, and none of them is nuclear"))
   tell("Few species with sequences",
        paste0(x$sequenced_percent, "% of its species have sequences, and it needs ",
-              rule("min_sequenced"), "%"))
+              rule("min_sequenced"), "% or ", rule("enough_sequenced"), " species"))
+  tell("Too few species for a tree",
+       paste0("It has ", x$sequenced, " species with sequences, and it needs ",
+              rule("min_tips")))
   tell("Few genera with sequences",
        paste0(x$genera_percent, "% of its genera have sequences, and it needs ",
               rule("min_genera"), "%"))

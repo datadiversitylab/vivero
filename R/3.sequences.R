@@ -19,9 +19,17 @@ find.accessions <- function(organisms, genes, taxonomy, limit) {
   parts <- split(organisms, ceiling(seq_along(organisms) / 40))
   found <- lapply(seq_along(titles), function(i) {
     do.call(rbind, lapply(parts, function(part) {
+      # An incomplete list is searched again, and accepted only in the last attempt
+      attempt <- 0
       x <- retry(function() {
-        acc.table.retrieve(clades = part, genes = titles[i], speciesLevel = FALSE,
-                           combine = TRUE, maxSeqs = limit)
+        attempt <<- attempt + 1
+        withCallingHandlers(
+          acc.table.retrieve(clades = part, genes = titles[i], speciesLevel = FALSE,
+                             combine = TRUE, maxSeqs = limit),
+          warning = function(w) {
+            if (attempt < 4 && grepl("sequences were retrieved", conditionMessage(w)))
+              stop(conditionMessage(w), call. = FALSE)
+          })
       })
       if (NROW(x) == 0) NULL else x
     }))
@@ -102,7 +110,8 @@ find.other.genes <- function(group) {
 measure.group <- function(x, used, listed, targets) {
   used <- used[used$reason == "", ]
   targets <- targets[targets$gene %in% used$gene, ]
-  x$sequenced_percent <- percent(length(unique(used$name)), nrow(listed))
+  x$sequenced <- length(unique(used$name))
+  x$sequenced_percent <- percent(x$sequenced, nrow(listed))
   x$genera_percent <- percent(length(unique(used$genus)), length(unique(listed$genus)))
   x$genes <- nrow(targets)
   x$nuclear_genes <- sum(targets$genome == "nuclear")
@@ -112,7 +121,9 @@ measure.group <- function(x, used, listed, targets) {
 failed.rule <- function(x) {
   if (x$genes < rule("min_genes")) return("Too few genes")
   if (x$nuclear_genes < rule("min_nuclear")) return("No nuclear genes")
-  if (x$sequenced_percent < rule("min_sequenced")) return("Few species with sequences")
+  if (x$sequenced_percent < rule("min_sequenced") && x$sequenced < rule("enough_sequenced"))
+    return("Few species with sequences")
+  if (x$sequenced < rule("min_tips")) return("Too few species for a tree")
   if (x$genera_percent < rule("min_genera")) return("Few genera with sequences")
   ""
 }
@@ -122,7 +133,7 @@ failed.rule <- function(x) {
 search.group <- function(x, taxonomy) {
   genera <- unique(taxonomy$species$genus[taxonomy$species[[x$rank]] == x$group])
   targets <- genes[grepl(x$kingdom, genes$kingdom), ]
-  list(accessions = find.accessions(unique(c(x$group, genera)), targets, taxonomy, 20000))
+  list(accessions = find.accessions(unique(c(x$group, genera)), targets, taxonomy, 100000))
 }
 
 # Check if the sequences of one group are enough for a tree

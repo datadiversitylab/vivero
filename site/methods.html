@@ -4,7 +4,7 @@
 <ol>
 <li>We look for groups of animals and plants without a dated tree in the Phylogenetic Species Atlas, and then in other published dated trees.</li>
 <li>We search GenBank with <a href="https://docs.ropensci.org/phruta/">phruta</a>, match the names to the Catalogue of Life and keep one sequence for each species and gene. We choose the one that covers more of the part of the gene that most species have.</li>
-<li>We choose the relatives and the outgroup from published dated trees. When there are none, we use the classification.</li>
+<li>We choose the outgroups from published dated trees. When there are none, we use the classification. We use up to three species from each of the closest groups and one from the others, and the most distant one roots the tree. We do not force the groups to be monophyletic.</li>
 <li>We align the genes with DECIPHER and infer the trees with IQ-TREE.</li>
 <li>We date the trees with ages from published studies. Each tree of the set uses the ages of one study and the relationships of one bootstrap tree.</li>
 </ol>
@@ -17,7 +17,7 @@
 <li>Some species have only one gene, and their position is less certain. The page of each group has their number.</li>
 <li>When no dated study includes a group, we use the ages of its relatives. These trees have the label "Ages from relatives only".</li>
 <li>With ages from only one study, the intervals are too narrow. Published studies often reuse the same fossils, and this can also make the intervals narrow.</li>
-<li>Some groups are not monophyletic in our trees. They have the label "Not monophyletic" when a node with at least 95% support joins some of their species with other groups, and "Monophyly is uncertain" when the support is lower. This can be real, or it can come from few genes or from wrong names in GenBank.</li>
+<li>The label "Monophyletic" needs a node with at least 95% support that separates the group from the outgroups. "Not monophyletic" needs a node with the same support that joins some of its species with them. In the other trees our data cannot tell, and the label is "Monophyly is uncertain". A group that is not monophyletic can be real, or it can come from few genes, few outgroups or wrong names in GenBank. These labels are not taxonomic conclusions.</li>
 <li>Only species with sequences are in the trees. The list of missing species is in the page of each group.</li>
 <li>Names in GenBank can be wrong. We do not check the identification of each sequence.</li>
 <li>A species can be in the tree of its family and in the tree of its genus. The ages can be different.</li>

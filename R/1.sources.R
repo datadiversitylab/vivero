@@ -50,7 +50,12 @@ read.taxonomy <- function() {
   x <- x[x$rank == "species" & x$epithet != "" & x$infra == "", ]
   x$name <- paste(x$genus, x$epithet)
 
-  species <- x[grepl("accepted", x$status) & x$kingdom %in% c("Animalia", "Plantae"), ]
+  # A sequence cannot be assigned to a name that is accepted in two kingdoms or in two
+  # families, such as Ficus variegata
+  species <- x[grepl("accepted", x$status), ]
+  repeated <- unique(species[c("name", "kingdom", "family")])
+  repeated <- repeated[repeated$name %in% repeated$name[duplicated(repeated$name)], ]
+  species <- species[species$kingdom %in% c("Animalia", "Plantae"), ]
   species <- species[!duplicated(species[c("kingdom", "family", "name")]), ]
   species <- species[c("id", "name", "genus", "family", "superfamily", "order",
                        "class", "phylum", "kingdom")]
@@ -69,7 +74,7 @@ read.taxonomy <- function() {
   synonyms <- unique(data.frame(name = synonyms$name, id = synonyms$accepted))
   synonyms <- synonyms[!synonyms$name %in% synonyms$name[duplicated(synonyms$name)], ]
   synonyms$kingdom <- species$kingdom[match(synonyms$id, species$id)]
-  list(species = species, synonyms = synonyms)
+  list(species = species, synonyms = synonyms, repeated = repeated)
 }
 
 # The same name can be used for an animal and a plant
@@ -77,14 +82,16 @@ one.kingdom <- function(taxonomy, kingdom) {
   lapply(taxonomy, function(x) x[x$kingdom == kingdom, ])
 }
 
-# Accepted species for each name, with missing values when there is none. The
-# taxonomy must have only one kingdom
+# Accepted species for each name, with missing values when there is none or when the
+# name is repeated. The taxonomy must have only one kingdom
 accept.names <- function(x, taxonomy) {
   species <- taxonomy$species
   synonyms <- taxonomy$synonyms
   accepted <- match(x, species$name)
   synonym <- match(synonyms$id[match(x, synonyms$name)], species$id)
-  found <- species[ifelse(is.na(accepted), synonym, accepted), ]
+  rows <- ifelse(is.na(accepted), synonym, accepted)
+  rows[x %in% taxonomy$repeated$name] <- NA
+  found <- species[rows, ]
   row.names(found) <- NULL
   found
 }

@@ -155,18 +155,21 @@ used.versions <- function() {
                          sapply(packages, function(x) as.character(packageVersion(x)))))
 }
 
-# A node with high support can join some species of the group with other groups.
-# Without one, the monophyly of the group is uncertain
+# A node with high support can separate the group from the others, or join some of its
+# species with them. Without one, the monophyly of the group is uncertain
 check.monophyly <- function(folder) {
   tree <- read.tree(file.path(folder, "data", "phylogeny", "concat.treefile"))
   tips <- read.csv(file.path(folder, "data", "taxonomy.csv"))
   own <- tree$tip.label %in% tips$label[tips$role == "group"]
   nodes <- Ntip(tree) + which(as.numeric(tree$node.label) >= 95)
-  against <- vapply(nodes, function(node) {
+  result <- vapply(nodes, function(node) {
     below <- seq_along(own) %in% tips.below(tree, node)
-    any(own & below) && any(own & !below) && any(!own & below) && any(!own & !below)
-  }, logical(1))
-  if (any(against)) "Not monophyletic" else "Uncertain"
+    if (all(own == below) || all(own != below)) return("Monophyletic")
+    if (any(own & below) && any(own & !below) && any(!own & below) && any(!own & !below))
+      return("Not monophyletic")
+    "Uncertain"
+  }, "")
+  c(setdiff(result, "Uncertain"), "Uncertain")[1]
 }
 
 # All the released groups, with their phylum, genera and monophyly
@@ -179,7 +182,7 @@ read.released <- function() {
     tree <- read.tree(file.path(folder, "tree.tre"))
     x$phylum <- tips$phylum[tips$role == "group"][1]
     x$genera <- paste(sort(unique(sub("_.*", "", tree$tip.label))), collapse = " ")
-    x$monophyly <- if (x$monophyletic) "Monophyletic" else check.monophyly(folder)
+    x$monophyly <- check.monophyly(folder)
     x
   }))
 }

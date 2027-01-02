@@ -7,7 +7,7 @@
 
 iqtree <- "iqtree3"
 only <- NULL        # Names of groups, such as "Brachycentridae". NULL runs all of them
-build <- TRUE      # FALSE only checks which groups have enough sequences in GenBank
+build <- TRUE       # FALSE only checks which groups have enough sequences in GenBank
 testing <- FALSE    # TRUE writes everything in the test folder and nothing in Vivero
 doi <- ""           # DOI for all the versions, from Zenodo
 
@@ -67,8 +67,8 @@ published <- saved("dated-trees", function() read.published(taxonomy))
 coverage <- rbind(saved("atlas", read.atlas), published$coverage)
 ranks <- strsplit(rules$value[rules$rule == "rank"], ";")[[1]]
 groups <- do.call(rbind, lapply(ranks, find.groups, taxonomy, coverage))
-new <- c("sequenced_percent", "genera_percent", "genes", "nuclear_genes", "studies",
-         "monophyly")
+new <- c("sequenced", "sequenced_percent", "genera_percent", "genes", "nuclear_genes",
+         "studies", "monophyly")
 groups[new] <- NA
 groups$version <- ""
 
@@ -153,6 +153,7 @@ for (j in seq_along(ready)) {
   used <- strsplit(built[[j]]$genes, ";")[[1]]
   groups$genes[i] <- length(used)
   groups$nuclear_genes[i] <- sum(genes$genome[genes$gene %in% used] == "nuclear")
+  groups$sequenced[i] <- built[[j]]$sampled
   groups$sequenced_percent[i] <- percent(built[[j]]$sampled, built[[j]]$species)
   if (!passed[i]) next
   if (failed.rule(groups[i, ]) != "") {
@@ -180,6 +181,7 @@ for (i in seq_len(NROW(released))) {
 decisions <- groups
 if (!is.null(only) && file.exists("register/decisions.csv")) {
   previous <- read.group("register/decisions.csv")
+  previous[setdiff(names(groups), names(previous))] <- NA
   decisions <- rbind(groups[chosen, ], previous[!previous$group %in% only, ])
 }
 decisions <- decisions[order(decisions$rank, decisions$group), ]
