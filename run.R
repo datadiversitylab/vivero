@@ -7,7 +7,7 @@
 
 iqtree <- "iqtree3"
 only <- NULL        # Names of groups, such as "Brachycentridae". NULL runs all of them
-build <- TRUE       # FALSE only checks which groups have enough sequences in GenBank
+build <- TRUE      # FALSE only checks which groups have enough sequences in GenBank
 testing <- FALSE    # TRUE writes everything in the test folder and nothing in Vivero
 doi <- ""           # DOI for all the versions, from Zenodo
 
@@ -133,6 +133,8 @@ cores <- max(1, parallel::detectCores() - 2)
 ready <- which(chosen & groups$status == "ready")
 jobs <- max(1, min(length(ready), cores))
 threads <- max(1, min(4, floor(cores / jobs)))
+# The single-core version of IQ-TREE stops when it gets more than one thread
+if (any(grepl("single-core", system2(iqtree, "--version", stdout = TRUE)))) threads <- 1
 note("Building ", length(ready), " groups")
 built <- parallel::mclapply(ready, function(i) {
   folder <- file.path("work", groups$rank[i], groups$group[i])
